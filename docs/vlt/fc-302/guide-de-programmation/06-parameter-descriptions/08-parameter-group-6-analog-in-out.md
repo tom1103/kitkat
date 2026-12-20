@@ -48,7 +48,7 @@ for a time period defined in parameter 6-00 Live Zero Timeout Time, then the fun
 
 - Parameter 6-01 Live Zero Timeout Function
 
-#### l Parameter 8-04 Control Word Timeout Function
+#### Parameter 8-04 Control Word Timeout Function
 
 |**Option**|**Name**|**Description**|
 |---|---|---|

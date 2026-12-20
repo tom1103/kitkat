@@ -169,7 +169,7 @@ Les filtres intégrés optimisent les performances CEM, réduisent les harmoniqu
 
 **REMARQUE**
 
-##### l Retirer le cache du bornier à l’aide d’un tournevis, voir .
+##### Retirer le cache du bornier à l’aide d’un tournevis, voir .
 
 ![](_img/p0020-04.png){width=684px}
 

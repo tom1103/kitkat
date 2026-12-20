@@ -916,7 +916,7 @@ Set the time and date of the internal clock. The internal clock can be used for 
 
 <span id="page-70"></span>
 
-### l Preventive maintenance
+### Preventive maintenance
 
 It is possible to program the clock for daylight saving time/summertime, weekly working days/non-working days including 20 exceptions, for example, holidays. Although the clock settings can be set via the LCP, they can also be set along with timed actions and preventive maintenance functions using the VLT Motion Control Tool MCT 10.
 

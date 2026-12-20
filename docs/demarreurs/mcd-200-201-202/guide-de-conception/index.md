@@ -26,7 +26,7 @@
 
 ### Manuel de configuration MCD 200
 
-### ■ Table des matières
+### Table des matières
 
 |**Vue d’ensemble de la série MCD 200**<br>.................................|..................<br>3|
 |---|---|
@@ -67,15 +67,19 @@
 |Applications typiques<br>...........................................................................|.................. 25|
 |Amélioration du facteur de puissance ...................................................|.................. 26|
 
+<span id="page-3"></span>
+
+### Manuel de configuration MCD 200
+
 ## Sommaire
 
 ```{toctree}
 :maxdepth: 2
 
-01-n-avertissements
-02-n-vue-d-ensemble-de-la-serie-mcd-200
-03-n-mcd-201
-04-n-mcd-202
-05-n-accessoires
-06-n-guide-d-application-du-demarrage-progressif
+01-avertissements
+02-vue-d-ensemble-de-la-serie-mcd-200
+03-mcd-201
+04-mcd-202
+05-accessoires
+06-guide-d-application-du-demarrage-progressif
 ```

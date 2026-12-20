@@ -1,16 +1,10 @@
-# n Accessoires
+# Accessoires
 
-<span id="page-21"></span>
-
-## Manuel de configuration MCD 200
-
-## ■ Accessoires
-
-## ■ Vue d’ensemble
+## Vue d’ensemble
 
 Les accessoires optionnels suivants sont disponibles pour les démarreurs progressifs MCD 200 :
 
-## ■ MCD 200 clavier afficheur à distance
+## MCD 200 clavier afficheur à distance
 
 Référence de commande : 175G9004
 
@@ -64,25 +58,25 @@ Le clavier afficheur à distance Danfoss peut être utilisé avec les MCD 201, M
 
 Voir le Manuel d’utilisation du clavier afficheur à distance pour des détails complémentaires.
 
-## ■ MCD 200 module Modbus
+## MCD 200 module Modbus
 
 Référence de commande : 175G9000
 
 Le module Modbus prend en charge Modbus RTU et AP ASCII. Voir le Manuel d’utilisation du module Modbus pour des détails complémentaires.
 
-## ■ MCD 200 module Profibus
+## MCD 200 module Profibus
 
 Référence de commande : 175G9001
 
 Le module Profibus peut être utilisé avec des démarreurs progressifs MCD 200 pour le contrôle et la surveillance via un réseau Profibus. Voir le Manuel d’utilisation du module Profibus pour des détails complémentaires.
 
-## ■ MCD 200 module DeviceNet
+## MCD 200 module DeviceNet
 
 Référence de commande : 175G9002
 
 Le module DeviceNet peut être utilisé avec des démarreurs progressifs MCD 200 pour le contrôle et la surveillance via un réseau DeviceNet. Voir le Manuel d’utilisation du module DeviceNet pour des détails complémentaires.
 
-## ■ MCD 200 module AS-i
+## MCD 200 module AS-i
 
 Référence de commande : 175G9003
 
@@ -90,7 +84,7 @@ En cours de développement.
 
 <span id="page-22"></span>
 
-## ■ Logiciel PC pour MCD
+## Logiciel PC pour MCD
 
 Le logiciel PC pour MCD de Danfoss peut être utilisé avec les MCD 201, MCD 202 et MCD 3000 afin de fournir la fonctionnalité suivante aux réseaux pouvant comprendre jusqu’à 99 démarreurs progressifs.
 
@@ -104,3 +98,7 @@ Le logiciel PC pour MCD de Danfoss peut être utilisé avec les MCD 201, MCD 202
 |Réglages des paramètres de<br>téléchargement en aval|||•|
 
 En outre, chaque démarreur progressif MCD 200 connecté au réseau doit être muni d’un module Modbus (175G9000) ou d’un clavier afficheur à distance (175G9004). Voir le Manuel d’utilisation du logiciel PC pour des détails complémentaires.
+
+<span id="page-23"></span>
+
+## Manuel de configuration MCD 200

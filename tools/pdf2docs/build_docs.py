@@ -122,10 +122,12 @@ def clean_page(text, edges_to_drop, img_map):
         m = re.match(r"^#{1,6}\s+(.*)$", l)
         if m and SAFETY.match(re.sub(r"<[^>]+>|\*", "", m.group(1)).strip()):
             l = "**%s**" % re.sub(r"<[^>]+>|\*", "", m.group(1)).strip()
-        # titres : sans gras parasite
+        # titres : sans gras parasite ni puce Wingdings
         m = re.match(r"^(#{1,6})\s+(.*)$", l)
         if m:
-            l = "%s %s" % (m.group(1), re.sub(r"\*\*|__", "", m.group(2)).strip())
+            t = re.sub(r"\*\*|__", "", m.group(2)).strip()
+            t = re.sub(r"^(?:[■●•▪◆]|[nlq§](?=\s+[A-ZÀ-Ý0-9]))\s+", "", t)
+            l = "%s %s" % (m.group(1), t)
         out.append(l.rstrip())
     text = "\n".join(out)
     return re.sub(r"\n{3,}", "\n\n", text).strip()
@@ -146,6 +148,8 @@ def doc_edges(pages):
 
 class Node:
     def __init__(self, title, level, page):
+        # puce Wingdings en tete de signet ("n Avertissements")
+        title = re.sub(r"^\s*(?:[■●•▪◆]|[nlq§](?=\s+[A-ZÀ-Ý0-9]))\s+", "", title)
         self.title, self.level, self.page = title.strip(), level, page
         self.start = self.end = 0
         self.children = []

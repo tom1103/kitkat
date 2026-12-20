@@ -1,16 +1,10 @@
-# n Guide d ' application du démarrage progressif
+# Guide d’application du démarrage progressif
 
-<span id="page-23"></span>
-
-## Manuel de configuration MCD 200
-
-## ■ Guide d’application du démarrage progressif
-
-## ■ Guide d’application
+## Guide d’application
 
 Ce chapitre fournit des données utiles pour la sélection et l’application de démarreurs progressifs.
 
-## ■ Démarrage à tension réduite
+## Démarrage à tension réduite
 
 Démarrés dans des conditions de pleine tension, les moteurs CA asynchrones tirent initialement du courant à rotor bloqué (LRC) et produisent un couple à rotor bloqué (LRT). Au fur et à mesure que le moteur accélère, le courant diminue et le couple augmente jusqu’au couple de décrochage afin de tomber aux niveaux de plein régime. Aussi bien la grandeur que la forme des courbes de courant et de couple dépendent de la conception du moteur.
 
@@ -110,7 +104,7 @@ démarrage requis et la surchauffe du moteur. Certains contrôleurs non équilib
 
 Connexion bipasse externe ou interne : les thyristors d’un démarreur progressif peuvent être dérivés dès lors que le moteur est à plein régime. Cela réduit la production de chaleur et évite d’endommager le thyristor en raison des événements de surcourant ou de surtension qui surviennent au cours du fonctionnement du moteur. Certains démarreurs progressifs sont dotés de contacteurs de bipasse intégrés tandis que d’autres disposent de bornes pour raccorder un contacteur de bipasse externe.
 
-## ■ Comprendre les caractéristiques du démarreur
+## Comprendre les caractéristiques du démarreur
 
 La valeur maximale d’un démarreur progressif est calculée de manière à ce que la température de jonction des modules de puissance (SCR) ne dépasse pas 125 °C. La température de jonction des SCR est influencée par cinq paramètres opérationnels : _courant du moteur, courant de démarrage, durée de démarrage, nombre de démarrages par heure, temps inactif_ . L’ensemble des caractéristiques d’un démarreur progressif donné doit tenir compte de tous ces paramètres. L’appréciation du courant seul ne suffit pas pour décrire la capacité du démarreur.
 
@@ -145,7 +139,7 @@ Afin de comparer les caractéristiques de courant de différents démarreurs, il
 
 Il existe deux codes AC53 :
 
-## ■ Sélection du modèle
+## Sélection du modèle
 
 1. AC53a : pour les démarreurs progressifs utilisés sans contacteur de bipasse. Par exemple, le code AC53a suivant décrit un démarreur progressif capable de fournir un courant de service de 256 A et un courant de démarrage de 4,5 x FLC (courant nominal du moteur) pendant 30 s, 10 fois par heure, lorsque le moteur tourne pendant 70 % de chaque cycle de fonctionnement (cycle de fonctionnement = 60 minutes/démarrages par heure).
 ����������������������������
@@ -230,7 +224,7 @@ Pour sélectionner le modèle MCD 200 correct :
 
 Les exigences de courant de démarrage ci-dessus sont typiques et conviennent dans la plupart des circonstances. Cependant, les exigences de couple de démarrage, ainsi que les performances des moteurs et des machines varient. Contacter Danfoss si l’application requiert des cycles de fonctionnement autres que ceux répertoriés dans ce manuel.
 
-## ■ Applications typiques
+## Applications typiques
 
 Les démarreurs progressifs MCD 200 présentent des avantages pour quasiment toutes les applications de démarrage de moteurs. Les principaux avantages sont mis en évidence dans le schéma ci-dessous.
 

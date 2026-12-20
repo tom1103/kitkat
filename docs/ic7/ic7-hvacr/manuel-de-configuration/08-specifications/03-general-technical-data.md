@@ -105,7 +105,7 @@ The following I/Os are supported in the integrated I/O of the drive:
 
 <span id="page-50"></span>
 
-##### l 24 V and 10 V reference for digital and analog I/O
+## 24 V and 10 V reference for digital and analog I/O
 
 The Ethernet-based standard control board (B5E) also supports 24 V external supply.
 

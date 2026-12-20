@@ -1,12 +1,6 @@
-# n Vue d ' ensemble de la série MCD 200
+# Vue d’ensemble de la série MCD 200
 
-<span id="page-4"></span>
-
-## Manuel de configuration MCD 200
-
-## ■ Vue d’ensemble de la série MCD 200
-
-## ■ Description
+## Description
 
 La série de démarreurs progressifs MCD 200 de Danfoss comprend deux gammes séparées :
 
@@ -22,7 +16,7 @@ Ce manuel fait référence aux démarreurs progressifs MCD 200, MCD 201 et MCD 2
 
 Les démarreurs progressifs MCD 200 incluent une fonction de bipasse intégrale qui contourne les SCR du démarreur progressif durant le fonctionnement. Ceci réduit la dissipation de chaleur pendant le fonctionnement et adapte le MCD 200 à une installation à l’intérieur de protections non ventilées sans avoir besoin de recourir à un commutateur de bipasse externe.
 
-## ■ Référence de commande
+## Référence de commande
 
 ![](_img/p0004-12.png){width=299px}
 
@@ -30,7 +24,7 @@ Les démarreurs progressifs MCD 200 incluent une fonction de bipasse intégrale 
 
 ## Manuel de configuration MCD 200
 
-## ■ Caractéristiques
+## Caractéristiques
 
 |**Modèle MCD**<br>**200**|**Caractéristiques continues (bipasse interne)**<br>**@ température ambiante de 40 °C, < 1 000 mètres**|
 |---|---|
@@ -72,7 +66,7 @@ Pour le modèle 22 48 A : AC53b 4-6:354 kW : 48 A : Courant du démarreur. AC53b
 
 ## Manuel de configuration MCD 200
 
-## ■ Données techniques générales
+## Données techniques générales
 
 ## Alimentation secteur (L1, L2, L3) :
 
@@ -154,7 +148,7 @@ Courant de court-circuit nominal MCD 200-045 à MCD 200-110 ....................
 
 ## Manuel de configuration MCD 200
 
-## ■ Installation mécanique
+## Installation mécanique
 
 ![](_img/p0008-03.png){width=531px}
 
@@ -165,7 +159,7 @@ mm (pouce)
 |MCD 200-007 ~ MCD 200-030|30 mm|Oui|
 |MCD 200-037 ~ MCD 200-110|Indisponible|Oui|
 
-## ■ Dimensions et poids
+## Dimensions et poids
 
 mm (pouce)
 
@@ -195,13 +189,13 @@ MCD 201-075 ~ MCD 201-110 (6,1 kg/13,5 lbs)
 
 ## Manuel de configuration MCD 200
 
-## ■ Taille des câbles
+## Taille des câbles
 
 ![](_img/p0010-03.png){width=597px}
 
 Fil 75 ºC. N’utiliser que des conducteurs en cuivre.
 
-## ■ Fusibles semiconducteurs
+## Fusibles semiconducteurs
 
 Les fusibles semiconducteurs peuvent être utilisés avec les démarreurs progressifs MCD 200. L’usage de fusibles semiconducteurs fournira une coordination de type 2 et réduira la probabilité de dommages SCR par suite de courants de surcharge transitoires et de courts-circuits. Les démarreurs progressifs MCD
 
@@ -231,7 +225,7 @@ s’adresser à Ferraz.
 
 ## Manuel de configuration MCD 200
 
-## ■ Questions fréquemment posées
+## Questions fréquemment posées
 
 - **_Quel est le courant minimum admissible du moteur lors de l’utilisation d’un démarreur progressif MCD 201 à boucle ouverte ?_** Il n’existe pas de courant minimum lors de l’utilisation d’un démarreur progressif MCD 201 à boucle ouverte.
 
@@ -261,7 +255,7 @@ Taille 3 (75 ~ 110 kilowatts) : 100 000 exploitations.
 
    - Un contacteur de ligne peut être obligatoire pour une installation spécifique. Cette exigence sera valable en cas d’utilisation d’un démarreur progressif biphasé ou d’un démarreur progressif triphasé (voir la Note de produit pour plus de détail).
 
-## • _Comment déterminer les fusibles adéquats pour le circuit de dérivation du moteur (type 1) lors de l’utilisation d’un démarreur progressif MCD 200 ?_
+## _Comment déterminer les fusibles adéquats pour le circuit de dérivation du moteur (type 1) lors de l’utilisation d’un démarreur progressif MCD 200 ?_
 
 - Pour des réglages de "Limite de courant" ≤ 350 % et des temps de démarrage ≤ 15 secondes, la caractéristique nominale des fusibles d’alimentation secteur standard (gG) doit être 1,75 x le courant nominal du moteur. Si des fusibles adaptés au moteur (gM) sont utilisés, leur caractéristique nominale doit être 1,5 x le courant nominal du moteur.
 
@@ -271,7 +265,7 @@ Pour des réglages de "limite de courant" > 350 % et des temps de démarrage > 1
 
 Lorsque l’installation le spécifie ou lorsqu’une coordination de type 2 est requise. Le MCD 200 est dérivé en interne, par conséquent les SCR sont utilisés uniquement lors du démarrage et d’un arrêt progressif.
 
-## • _Quelle est la consommation électrique de l’alimentation de commande du MCD 200 ?_
+## _Quelle est la consommation électrique de l’alimentation de commande du MCD 200 ?_
 
 La consommation permanente de l’alimentation de commande est de 100 mA maximum, aussi bien pour les modèles CV1 que pour les modèles CV3. Cependant le courant d’appel de courte durée au niveau du commutateur d’activation de l’alimentation de commande peut atteindre 10 A pour les modèles CV3 et 2 A pour les modèles CV1 (en raison de l’alimentation SMPS).
 
@@ -306,3 +300,7 @@ Non, le MCD 201 produira un démarrage progressif limité. La rampe d’augmenta
 L’impédance d’entrée N1/N2 est d’environ 400 k @ 300 VCA et 5,6 k @ 24 VCA/VCC. Tout le câblage de commande, pour de longs fonctionnements, doit être réalisé à l’aide d’un câble à paire torsadée ou d’un câble blindé avec l’écran mis à la terre à une extrémité. Le câblage de commande doit être séparé des câbles de puissance par une distance minimum de 300 mm. Si les longues distances de câble ne peuvent pas être évitées, la meilleure garantie contre les parasites est d’installer un relais à proximité directe du démarreur progressif MCD 200.
 
 - **_Pourquoi est -il nécessaire d’appliquer une tension de contrôle avant (ou pendant) la tension secteur ?_**
+
+<span id="page-13"></span>
+
+## Manuel de configuration MCD 200

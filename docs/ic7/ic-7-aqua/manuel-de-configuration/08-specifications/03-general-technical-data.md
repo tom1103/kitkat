@@ -94,7 +94,7 @@ The standard configuration for drives with the standard control board (B5S, B5E)
 
 <span id="page-50"></span>
 
-##### l STO feedback signal
+##### STO feedback signal
 
 The following I/Os are supported in the integrated I/O of the drive:
 
