@@ -1,0 +1,85 @@
+# 10.6 Moteur
+
+Tous les moteurs asynchrones triphasés standard peuvent être utilisés avec un variateur.
+
+|**Borne**|**Fonction**|
+|---|---|
+|96|U/T1|
+|97|V/T2|
+|98|W/T3|
+|99|Terre|
+
+**Tableau 10.17 Bornes du câble du moteur assurant une rotation dans le sens horaire (réglage d’usine par défaut)**
+
+Le sens de rotation peut être modifié en inversant deux phases côté moteur ou en changeant le réglage du paramétre 4-10 Direction vit. moteur.
+
+Le contrôle de la rotation du moteur peut être effectué à l’aide du paramétre 1-28 Motor Rotation Check et en suivant les étapes indiquées dans l’Illustration 10.9.
+
+![](../_img/p0157-09.png){width=308px}
+
+**Illustration 10.9 Changement de la rotation du moteur**
+
+## 10.6.1 Protection thermique du moteur
+
+Le relais thermique électronique du variateur a reçu une certification UL pour la protection unique du moteur contre la surcharge, lorsque le paramétre 1-90 Protect. thermique mot. est réglé sur ETR Alarme et le paramétre 1-24 Courant moteur est réglé sur le courant nominal du moteur (voir la plaque signalétique du moteur).
+
+Pour la protection thermique du moteur, il est également possible d’utiliser l’option VLT<sup>®</sup> PTC Thermistor Card MCB 112. Cette carte offre une garantie ATEX pour protéger les moteurs dans les zones potentiellement explosives Zone 1/21 et Zone 2/22. Lorsque le paramétre 1-90 Protect. thermique mot. réglé sur [20] ATEX ETR est combiné avec l’option MCB 112, il est alors possible de contrôler un moteur Ex-e dans des zones potentiellement explosives. Consulter le guide de programmation pour obtenir un complément d’informations sur la configuration du variateur pour un fonctionnement en toute sécurité des moteurs Ex-e.
+
+## 10.6.2 Montage des moteurs en parallèle
+
+Le variateur est capable de contrôler plusieurs moteurs connectés en parallèle. Pour connaître les différentes configurations de moteurs connectés en parallèle, voir l'Illustration 10.10.
+
+Il convient de noter les points suivants en cas d'utilisation d'un raccordement en parallèle des moteurs :
+
+- Faire fonctionner des applications avec moteurs parallèles en mode U/F (Volt par Hertz).
+
+- Le mode VVC<sup>+</sup> peut être utilisé dans certaines applications.
+
+- La consommation totale de courant des moteurs ne peut pas excéder le courant nominal de sortie IINV pour le variateur.
+
+- Des problèmes peuvent survenir au démarrage et à vitesse réduite, si les dimensions des moteurs sont très différentes, parce que la résistance ohmique relativement grande dans le stator des petits moteurs entraîne une tension supérieure au démarrage et à vitesse réduite.
+
+- Le relais thermique électronique (ETR) du variateur ne peut pas être utilisé comme protection du moteur contre la surcharge. Une protection additionnelle du moteur contre la surcharge doit être prévue en intégrant des thermistances dans chaque moteur ou dans les relais thermiques individuels.
+
+- Quand les moteurs sont connectés en parallèle, le paramétre 1-02 Source codeur arbre moteur ne peut pas être utilisé et le paramétre 1-01 Principe Contrôle Moteur doit être réglé sur [0] U/f.
+
+<span id="page-158"></span>
+
+![](../_img/p0158-03.png){width=483px}
+
+![](../_img/p0158-04.png){width=649px}
+
+**Illustration 10.10 Divers raccordements en parallèle des moteurs**
+
+<span id="page-159"></span>
+
+## 10.6.3 Isolation du moteur
+
+Pour des longueurs de câble du moteur inférieures ou égales à la longueur de câble maximale répertoriée dans le chapitre 7.6 Spécifications du câble, utiliser l'isolation de moteur nominale indiquée dans le Tableau 10.18. Si un moteur présente une valeur d'isolation nominale inférieure, Danfoss recommande d'utiliser un filtre dU/dt ou sinus.
+
+|**Tension secteur nominale**|**Isolation du moteur**|
+|---|---|
+|UN≤420 V|ULLstandard = 1 300 V|
+|420 V < UN≤500 V|ULLrenforcée = 1 600 V|
+|500 V < UN≤600 V|ULLrenforcée = 1 800 V|
+|600 V < UN≤690 V|ULLrenforcée = 2 000 V|
+
+**Tableau 10.18 Caractéristiques de l'isolation du moteur**
+
+## 10.6.4 Courants des paliers de moteur
+
+Pour éliminer les courants de palier circulant dans tous les moteurs installés avec le variateur, installer des paliers isolés côté opposé à l'accouplement. Pour minimiser les courants de paliers et d'arbre, veiller à une mise à la terre correcte du variateur, du moteur, de la machine entraînée et du moteur à la machine entraînée.
+
+### Stratégies d'atténuation standard :
+
+- Utiliser un palier isolé.
+
+- Installer un système de mise à la terre de l'arbre ou utiliser un accouplement isolant.
+
+- Appliquer un lubrifiant conducteur.
+
+- Utiliser si possible des réglages minimum de la vitesse.
+
+- Veiller à ce que la tension secteur soit équilibrée par rapport à la terre. Cela peut s'avérer difficile pour les réseaux IT, TT, TN-CS ou les systèmes de colonne mis à la terre.
+
+- Utiliser un filtre dU/dt ou sinus.

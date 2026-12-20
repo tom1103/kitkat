@@ -1,0 +1,3 @@
+# 7.1 Introduction à la gestion des événements et des défauts
+
+Pendant le fonctionnement, le variateur surveille les conditions de fonctionnement, la communication, les changements de certains réglages et d’autres conditions. Si une modification de réglages ou de conditions de fonctionnement nécessite des informations ou une autre action de la part de l’opérateur, un événement est émis. L’événement peut être une simple notification ou une demande d’action. Les détails de l’événement contiennent des informations destinées à aider l’opérateur à comprendre la situation et, si nécessaire, à prendre les mesures appropriées pour analyser et résoudre le problème.

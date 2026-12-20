@@ -1,0 +1,99 @@
+# 6.6 Raccordements supplémentaires
+
+Les bornes 81 et 82 sont des bornes de résistance de freinage.
+
+## 6.6.1 Raccordement du bus CC
+
+La borne de bus CC est utilisée pour une alimentation CC de secours, le circuit intermédiaire étant fourni par une source externe. Elle utilise les bornes 88 et 89.
+
+Pour plus d'informations, contacter Danfoss.
+
+## 6.6.2 Répartition de la charge
+
+Utiliser les bornes 88 et 89 pour la répartition de la charge.
+
+Le câble de raccordement doit être blindé et la longueur maximale entre le variateur de fréquence et la barre de courant continu est limitée à 25 m. La répartition de la charge permet de relier le circuit intermédiaire de plusieurs variateurs de fréquence.
+
+**AVERTISSEMENT**
+
+**Noter la présence de tensions allant jusqu'à 1 099 V CC sur les bornes.**
+
+**La répartition de la charge nécessite un équipement supplémentaire et implique certaines précautions à prendre en matière de sécurité. Pour de plus amples informations, consulter les instructions relatives à la répartition de la charge.**
+
+**AVERTISSEMENT**
+
+**Noter que la coupure du secteur peut ne pas isoler le variateur de fréquence en raison de la connexion du circuit intermédiaire.**
+
+## 6.6.3 Installation du câble de la résistance de freinage
+
+Le câble de raccordement à la résistance de freinage doit être blindé et la longueur maximale entre le variateur de fréquence et la barre de courant continu est limitée à 25 m.
+
+1. Relier le blindage à la plaque conductrice arrière du variateur de fréquence et à l'armoire métallique de la résistance de freinage à l'aide d'étriers de serrage.
+
+2. Dimensionner la section du câble de la résistance de freinage en fonction du couple de freinage.
+
+Voir les Instructions de freinage pour plus de détails sur une installation sans danger.
+
+**AVIS!**
+
+**En cas de court-circuit dans le frein IGBT, empêcher la perte de puissance dans la résistance de freinage en utilisant un interrupteur de secteur ou un contacteur afin de déconnecter le variateur de fréquence du secteur. Seul le variateur de fréquence doit contrôler le contacteur.**
+
+**ATTENTION**
+
+**Noter que des tensions pouvant atteindre 1 099 V CC peuvent se produire aux bornes, selon la tension d'alimentation.**
+
+## 6.6.4 Connexion d'un PC au variateur de fréquence
+
+Pour contrôler le variateur de fréquence à partir d'un PC, installer le logiciel de programmation MCT 10. Le PC est connecté via un câble USB standard (hôte/ dispositif) ou via l'interface RS-485.
+
+L'USB est un bus série utilisant 4 fils blindés dont la broche 4 (terre) est reliée au blindage du port USB du PC. Avec la connexion d'un PC à un variateur de fréquence via le câble USB, il existe un risque d'endommagement du contrôleur hôte USB du PC. Tous les PC standard sont fabriqués sans isolation galvanique au niveau du port USB. Toute différence de potentiel à la terre liée au non-respect des recommandations décrites dans le Manuel d'utilisation (Raccordement au secteur CA) peut endommager le contrôleur hôte USB via le blindage du câble USB. Il est conseillé d'utiliser un isolateur USB avec isolation galvanique pour protéger le contrôleur hôte USB du PC contre les différences de potentiel à la terre lors de la connexion du PC à un variateur de fréquence via un câble USB.
+
+Il est déconseillé d'utiliser un câble de puissance PC avec une fiche de terre lorsque le PC est connecté au variateur de fréquence via un câble USB. En effet, il réduit la différence de potentiel à la terre, mais ne supprime pas toutes les différences liées à la connexion de la terre et du blindage au port USB du PC.
+
+<span id="page-131"></span>
+
+## 6.6.6 MCT 31
+
+L'outil informatique de calcul des harmoniques MCT 31 simplifie l'estimation de la distorsion harmonique dans une application donnée. Il est possible de calculer la distorsion harmonique des variateurs de fréquence de Danfoss ou d'une autre marque équipés de dispositifs de réduction des harmoniques supplémentaires, tels que des filtres AHF Danfoss et des redresseurs à 12-18 impulsions.
+
+## Référence :
+
+Commander le CD contenant l'outil pour PC MCT 31 à l'aide du numéro de code 130B1031.
+
+**Illustration 6.60 Connexion USB**
+
+## 6.6.5 Logiciel PC
+
+## Stockage des données dans le PC via Logiciel de programmation MCT 10
+
+1. Connecter un PC à l'unité via le port de communication USB.
+
+2. Ouvrir Logiciel de programmation MCT 10.
+
+3. Sélectionner le port USB dans la section Réseau.
+
+4. Sélectionner Copier.
+
+5. Sélectionner la section Projet.
+
+6. Sélectionner Coller.
+
+7. Sélectionner Enregistrer sous.
+
+Tous les paramètres sont maintenant stockés.
+
+## Transfert de données du LCP vers le variateur de fréquence via Logiciel de programmation MCT 10
+
+1. Connecter un PC à l'unité via le port de communication USB.
+
+2. Ouvrir Logiciel de programmation MCT 10.
+
+3. Sélectionner Ouvrir – les fichiers archivés s'affichent.
+
+4. Ouvrir le fichier approprié.
+
+5. Choisir Écrire au variateur.
+
+Tous les paramètres sont maintenant transférés vers le variateur de fréquence.
+
+Le logiciel MCT 31 peut également être téléchargé à [l'adresse www.danfoss.com/BusinessAreas/DrivesSolutions/](http://www.danfoss.com/BusinessAreas/DrivesSolutions/Softwaredownload/) [Softwaredownload/.](http://www.danfoss.com/BusinessAreas/DrivesSolutions/Softwaredownload/)

@@ -10,3 +10,7 @@ hugo_stats.json
 
 # Outils locaux de generation du dictionnaire (scripts, PDF telecharges, extractions)
 /scratchpad/
+
+# Chaine PDF -> Read the Docs : PDF telecharges, conversions intermediaires, build Sphinx
+/.pdfcache/
+/docs/_build/

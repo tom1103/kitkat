@@ -1,0 +1,177 @@
+# 10.17 Présentation des harmoniques
+
+Les charges non linéaires comme celles présentes avec les variateurs ne peuvent pas absorber le courant uniformément à partir de la ligne électrique. Ce courant non sinusoïdal présente des composants qui sont des multiples de la fréquence fondamentale du courant. Ces composants sont appelés harmoniques. Il est important de contrôler la distorsion harmonique totale de l'alimentation secteur. Même si les harmoniques de courant n'affectent pas directement la consommation d'énergie électrique, elles génèrent de la chaleur dans les câbles et les transformateurs, qui peut affecter d'autres dispositifs sur la même ligne électrique.
+
+## 10.17.1 Analyse des harmoniques
+
+Étant donné que les harmoniques accroissent les déperditions de chaleur, il est important de penser aux harmoniques lors de la conception des systèmes afin d'éviter toute surcharge du transformateur, des bobines d'induction et du câblage. Si nécessaire, analyser les harmoniques du système afin de déterminer les effets de l'équipement.
+
+Un courant non sinusoïdal peut être transformé par la méthode de Fourier en courants sinusoïdaux de fréquences différentes, c'est-à-dire en harmoniques de courant IN différentes dont la fréquence fondamentale est égale à 50 ou 60 Hz.
+
+|**Abréviation**|**Description**|
+|---|---|
+|f1|Fréquence fondamentale (50 ou 60 Hz)|
+|I1|Courant à la fréquence fondamentale|
+|U1|Tension à la fréquence fondamentale|
+|In|Courant à la n<sup>e</sup>fréquence harmonique|
+|Un|Tension à la n<sup>e</sup>fréquence harmonique|
+|n|Ordre des harmoniques|
+
+La distorsion de la tension d'alimentation secteur dépend de la taille des harmoniques de courant multipliée par l'impédance secteur à la fréquence concernée. La distorsion de tension totale (THDi) est calculée à partir de chacun des harmoniques de courant selon la formule :
+
+_U_ 25 + _U_ 27 + ... + _U_ 2n _THDi_ =
+
+U
+
+## 10.17.2 Effet des harmoniques dans un système de distribution de puissance
+
+Sur l'Illustration 10.30, un transformateur est connecté côté primaire à un point de couplage commun PCC1, sur l'alimentation en moyenne tension. Le transformateur présente une impédance Zxfr et alimente plusieurs charges. Le point de couplage commun où toutes les charges sont connectées est PCC2. Chaque charge se connecte via des câbles présentant une impédance Z1, Z2, Z3.
+
+![](../_img/p0194-14.png){width=307px}
+
+**Tableau 10.45 Abréviations associées aux harmoniques**
+
+||**Courant**|**Harmo**|**niques de co**|**urant (In)**|
+|---|---|---|---|---|
+||**fondamental**||||
+||**(I1)**||||
+|Courant|I1|I5|I7|I11|
+|Fréquence|50 Hz|250 Hz|350 Hz|550 Hz|
+|moteur|||||
+
+|PCC|Point de couplage commun|
+|---|---|
+|MT|Moyenne tension|
+|BT|Basse tension|
+|Zxfr|Impédance du transformateur|
+|Z#|Résistance et inductance de modélisation dans le<br>câblage|
+
+**Illustration 10.30 Petit réseau de distribution**
+
+**Tableau 10.46 Courants fondamentaux et harmoniques de courant**
+
+|**Courant**|**Harm**|**oniques**|**de co**|**urant**||
+|---|---|---|---|---|---|
+||IRMS|I1|I5|I7|I11-49|
+|Courant d'entrée|1,0|0,9|0,5|0,2|< 0,1|
+
+**Tableau 10.47 Harmoniques de courant <> Courant d'entrée RMS**
+
+Les harmoniques de courant prélevées par des charges non linéaires provoquent une distorsion de la tension en raison de la baisse de cette dernière sur les impédances du réseau de distribution. Des impédances supérieures entraînent des niveaux plus élevés de distorsion de la tension.
+
+<span id="page-195"></span>
+
+La distorsion de courant est liée aux performances des appareils et à la charge individuelle. La distorsion de tension est quant à elle liée aux performances du système. Il est impossible de déterminer la distorsion de tension sur le PCC en ne connaissant que les performances d'harmoniques de la charge. Pour prévoir la distorsion sur le PCC, la configuration du système de distribution et les impédances associées doivent être identifiées.
+
+Un terme couramment utilisé pour décrire l'impédance d'un réseau est le rapport de court-circuit Rsce, défini comme le rapport entre la puissance apparente de courtcircuit de l'alimentation au point PCC (Ssc) et la puissance
+
+![](../_img/p0195-05.png){width=265px}
+
+![](../_img/p0195-06.png){width=189px}
+
+**Effets négatifs des harmoniques**
+
+- Les harmoniques de courant contribuent à des pertes système (dans le câblage, le transformateur).
+
+- La distorsion de tension des harmoniques entraîne des perturbations sur les autres charges et augmente leurs pertes.
+
+## 10.17.3 Normes CEI sur les harmoniques
+
+Dans la plupart des pays européens, la base de l'estimation objective de la qualité du secteur est la loi sur la compatibilité électromagnétique des dispositifs (EMVG). La conformité à ces réglementations garantit que tous les dispositifs et réseaux connectés aux systèmes de distribution électrique répondent à l'usage prévu sans générer de problèmes.
+
+|**Standard**|**Définition**|
+|---|---|
+|EN 61000-2-2, EN|Définissent les limites de tension secteur|
+|61000-2-4, EN|requises par les réseaux d'alimentation|
+|50160|industriels et publics.|
+|EN 61000-3-2,|Régulent la perturbation secteur générée|
+|61000-3-12|par les dispositifs connectés dans des<br>produits à courant plus faible.|
+|EN 50178|Surveille les équipements électroniques<br>utilisés sur les installations électriques.|
+
+**Tableau 10.48 Normes de conception EN pour la qualité de la puissance du secteur**
+
+Deux normes européennes traitent des harmoniques sur la plage de fréquences 0-9 kHz :
+
+### EN 61000-2-2 (Niveaux de compatibilité pour les perturbations conduites à basse fréquence et la transmission des signaux sur les réseaux publics d'alimentation à basse tension)
+
+La norme EN 61000-2-2 définit les exigences des niveaux de compatibilité du point de couplage commun (PCC) des systèmes CA basse tension sur un réseau d'alimentation public. Les limites sont spécifiées uniquement pour la tension des harmoniques et la distorsion harmonique totale de la tension. La norme EN 61000-2-2 ne définit pas les limites pour les harmoniques de courant. Dans les cas où la distorsion harmonique totale THD(V) = 8 %, les limites du PCC sont identiques à celles spécifiées dans la norme EN 61000-2-4 pour la classe 2.
+
+### EN 61000-2-4 (Niveaux de compatibilité dans les installations industrielles pour les perturbations conduites à basse fréquence)
+
+La norme EN 61000-2-4 définit les exigences des niveaux de compatibilité sur les réseaux industriels et privés. Cette norme définit également les trois classes suivantes d'environnements électromagnétiques :
+
+- La classe 1 concerne les niveaux de compatibilité inférieurs au réseau d'alimentation public qui affectent les équipements sensibles aux interférences (équipement de laboratoire, quelques appareils d'automatisation et certains dispositifs de protection).
+
+- La classe 2 concerne les niveaux de compatibilité égaux au réseau d'alimentation public. Elle s'applique aux PCC sur le réseau d'alimentation public et aux points de couplage internes (IPC) sur les réseaux d'alimentation industriels ou privés. Tout équipement conçu pour fonctionner sur un réseau d'alimentation public est autorisé dans cette classe.
+
+- La classe 3 concerne les niveaux de compatibilité supérieurs au réseau d'alimentation public. Cette classe s'applique uniquement aux IPC dans les environnements industriels. Utiliser cette classe quand les équipements suivants sont présents :
+
+   - grands variateurs ;
+
+   - machines à souder ;
+
+   - grands moteurs démarrant fréquemment ;
+
+   - charges variant rapidement.
+
+Généralement, une classe ne peut pas être définie au préalable sans tenir compte de l'équipement prévu et des procédés destinés à être utilisés dans l'environnement. Les variateurs VLT<sup>®</sup> High-Power Drives respectent les limites de
+
+<span id="page-196"></span>
+
+la classe 3 dans des conditions de système d'alimentation typique (RSC > 10 ou Vk Line < 10 %).
+
+|**Ordre des**<br>**harmoniques (h)**|**Classe 1 (Vh%) **|**Classe 2 (Vh%)**|**Classe 3 (Vh**<br>**%)**|
+|---|---|---|---|
+|5|3|6|8|
+|7|3|5|7|
+|11|3|3,5|5|
+|13|3|3|4,5|
+|17|2|2|4|
+|17˂h ≤ 49|2,27 x (17/h) -|2,27 x (17/h) -|4,5 x (17/h) -|
+||0,27|0,27|0,5|
+
+## 10.17.6 Calcul d'harmoniques
+
+Utiliser le logiciel gratuit Danfoss MCT 31 afin de déterminer le degré de pollution en termes de tension sur le réseau, ainsi que les mesures à prendre. Le VLT<sup>®</sup> Harmonic Calculation MCT 31 est disponible sur [www.danfoss.com.](http://www.danfoss.com)
+
+**Tableau 10.49 Niveaux de compatibilité des harmoniques**
+
+||**Classe 1**|**Classe 2**<br>**Classe 3**|
+|---|---|---|
+|THDv|5%|8%<br>10%|
+
+**Tableau 10.50 Niveaux de compatibilité pour la distorsion harmonique totale THDv**
+
+## 10.17.4 Compatibilité harmonique
+
+Les variateurs Danfoss sont conformes aux normes suivantes :
+
+- IEC61000-2-4
+
+- IEC61000-3-4
+
+- G5/4
+
+## 10.17.5 Atténuation des harmoniques
+
+Dans les situations où une suppression supplémentaire des harmoniques est nécessaire, Danfoss propose le matériel d'atténuation suivant :
+
+- VLT<sup>®</sup> 12-pulse Drives
+
+- VLT<sup>®</sup> Low Harmonic Drives
+
+- VLT<sup>®</sup> Advanced Harmonic Filters
+
+- VLT<sup>®</sup> Advanced Active Filters
+
+Le choix de la solution appropriée dépend de plusieurs facteurs :
+
+- réseau (distorsion de fond, déséquilibre du réseau, résonance et type d'alimentation (transformateur/générateur)) ;
+
+- application (profil, nombre et taille des charges) ;
+
+- exigences/réglementations locales/nationales (comme IEEE 519, CEI et G5/4) ;
+
+- coût total de propriété (coûts initiaux, rendement et maintenance).
+
+<span id="page-197"></span>
