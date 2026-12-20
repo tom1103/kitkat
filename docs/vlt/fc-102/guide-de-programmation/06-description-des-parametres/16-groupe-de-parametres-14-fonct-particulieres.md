@@ -77,7 +77,7 @@ Régler la fréquence à laquelle le type de modulation passe de SFAVM à 60 AVM
 
 ||**REMARQUE**|
 |---|---|
-|La surmodul|ation entraîne une ondulation du couple accrue alors que les harmoniques augmentent.|
+|La surmodulation entraîne une ondulation du couple accrue alors que les harmoniques augmentent.||
 |**Option**|**Nom**<br>**Description**|
 |[0]*|Inactif<br>Sélectionner[0] Inactifpour que la tension de sortie ne soit pas<br>surmodulée afin d’éviter toute ondulation du couple sur l’arbre<br>moteur.|
 |[1]|Actif<br>Sélectionner[1] Actifpour activer la fonction de surmodulation<br>pour la tension de sortie. C’est le bon choix lorsqu’il est nécessaire<br>d’avoir une tension de sortie supérieure à 95 % de la tension<br>d’entrée (typique en cas de fonctionnement sursynchrone). La<br>tension de sortie est augmentée selon le degré de surmodulation.<br>Le contrôle en principe de contrôle de flux fournit un courant de<br>sortie jusqu’à 98 % du courant d’entrée, indépendamment du<br>paramètre 14-03 Surmodulation.|
@@ -194,7 +194,7 @@ La différence entre la sauvegarde cinétique avec ou sans arrêt est que la der
 |||A<br>Fonctionnement normal|B<br>Panne secteur|
 |||C<br>Sauvegarde cinétique|D<br>Arrêt|
 |[6]|Alarme|||
-|[7]|Kin. back-up, trip w recovery|Cette option est valide uniquem|ent pour VVC+. La s|
+|[7]|Kin. back-up, trip w recovery|Cette option est valide uniquement pour VVC+. La s||
 
 Cette option est valide uniquement pour VVC+. La sauvegarde cinétique avec récupération combine les fonctions de sauvegarde cinétique et de sauvegarde cinétique avec arrêt. Elle permet de sélectionner l’une ou l’autre, selon la vitesse de récupération définie au paramètre 14-15 Kin. Back-up Trip Recovery Level. Si le réseau n’est pas rétabli, le variateur décélère jusqu’à 0 tr/min et s’arrête. Si le réseau est rétabli alors que la sauvegarde cinétique est en cours à une vitesse supérieure à la valeur du paramètre 14-15 Kin. Back-up Trip Recovery Level, le fonctionnement normal reprend. Cela équivaut à [4] Sauvegarde cinétique. Le niveau CC pendant _[7] Kin. back-up, trip w recovery_ est le paramètre 14-11 Tension secteur à la panne secteur x 1,35.
 

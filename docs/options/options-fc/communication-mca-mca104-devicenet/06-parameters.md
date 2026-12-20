@@ -24,21 +24,21 @@
 
 #### Programming Guide
 
-|**8-4**|**9  BTM Er**|**ror Log**|**8-53  Start S**|**elect**|
+|**8-4**|**9  BTM Error Log**||**8-53  Start Select**||
 |---|---|---|---|---|
-|**Ra**|**nge:**|**Function:**|**Option:**|**Function:**|
+|**Range:**||**Function:**|**Option:**|**Function:**|
 |0.25|5*[0.000|-<br>List of parameters that failed during||Select control of the frequency converter start|
 ||9999.25|5]<br>bulk transfer mode. The value after the<br>decimal break is the fault code (255<br>||function via the terminals (digital input) and/or<br>via the fieldbus.|
 |||stands for no error).|[0]<br>Digital|Activates a start command via a digital input.|
-|**8-5**|**0  Coastin**|**g Select**|input<br>[1]<br>Bus|Activates a start command via the serial|
-|**Op**|**tion:**|**Function:**||communication port or fieldbus option.|
+|**8-5**|**0  Coasting Select**||input<br>[1]<br>Bus|Activates a start command via the serial|
+|**Option:**||**Function:**||communication port or fieldbus option.|
 |||Select control of the coasting function via the<br>terminals (digital input) and/or via the bus.|[2]<br>Logic<br>AND|Activates a start command via the fieldbus/<br>serial communication port and also via 1 of the|
 |[0]|Digital<br>it|Activates start command via a digital input.||digital inputs.|
 |[1]|npu<br>B|Atit tt d i th il|[3]* Logic OR|Activates a start command via the fieldbus/|
 ||us|cvaes sar comman va e sera<br>communication port or fieldbus option.||serial communication port or via 1 of the digital<br>|
 |||i||inputs.|
-|[2]|Logic AN|D<br>Activates start command via the fieldbus/serial|||
-|||communication port and 1 extra digital input.|**8-54  Reversi**|**ng Select**|
+|[2]|Logic AND<br>Activates start command via the fieldbus/serial||||
+|||communication port and 1 extra digital input.|**8-54  Reversing Select**||
 |[3]*|Logic OR|Activates start command via the fieldbus/serial|**Option:**|**Function:**|
 |||communication port or via 1 of the digital|[0] Digital|Select control of the frequency converter reverse|
 |||inputs.|input|function via the terminals (digital input) and/or|
@@ -46,14 +46,14 @@
 |**8-5**|**1  Quick**|**Stop Select**|||
 ||||[1] Bus|Activates the reverse command via the serial|
 |Sele<br>|ct control<br>|of the quick stop function via the terminals (digital<br>||communication port or fieldbus option.|
-|inp|ut) and/or v|ia the bus.|[2] Logic AND|Activates the reverse command via the fieldbus/|
-|**Op**|**tion:**|**Function:**||i<br>serial communication port and also via 1 of the|
+|input) and/or via the bus.|||[2] Logic AND|Activates the reverse command via the fieldbus/|
+|**Option:**||**Function:**||i<br>serial communication port and also via 1 of the|
 |[0]<br>||Digital input<br>||digital inputs.|
 |[1]<br>||Bus<br>|[3] Logic OR|Activates the reverse command via the fieldbus/|
 |[2]<br>||Logic AND<br>||serial communication port or via 1 of the digital|
 |[3]*||Logic OR||inuts|
 |**8-5**<br>|**2  DC Bra**<br>|**ke Select**<br>|**8-55  Set-up**|p.<br>**Select**|
-|**Op**|**tion:**|**Function:**|||
+|**Option:**||**Function:**|||
 |||Select control of the DC brake via the terminals|**Option:**|**Function:**|
 ||i<br>|(digital input) and/or via the fieldbus.<br>**NOTICE**||Select control of the frequency converter set-up<br>selection via the terminals (digital input) and/or<br>via the fieldbus.|
 ||<br> <br>|**Whenparameter 1-10 Motor Construction is**<br>**set to[1] PM non-salient SPM, only selection**<br>|[0]<br>Digital<br>input|Activates the set-up selection via a digital input.|
@@ -181,7 +181,7 @@
 
 |**10-12  Pr  i**|**ocess Data Config Read**||**10-12  P  i**|**rocess Data Config Read**|
 |---|---|---|---|---|
-|Select the|process read data for I/O assembly insta|nces 101/151.|Select the|process read data for I/O assembly instances 101/151.|
+|Select the|process read data for I/O assembly instances 101/151.||Select the|process read data for I/O assembly instances 101/151.|
 |<br>Elements [<br>and [1] of    i|<br>2] and [3] of this array can be selected.<br>the array are fixed.|<br>Elements [0]|<br>Elements<br>and [1] of    i|<br>[2] and [3] of this array can be selected. Elements [0]<br>the array are fixed.|
 |**Option:**||**Function:**|**Option:**|**Function:**|
 |[1670]|Pulse Output #29 [Hz]||[3461]|Axis Status|
@@ -222,7 +222,7 @@
 |[3430]|PCD 10 Read from MCO||15|CAN overrun.|
 |[3440]|Digital Inputs||**Table 61**|**Warning Bits**|
 |[3441]|Digital Outputs||**.**||
-|[3450]|Actual Position||**10-14  N**|**et Reference**|
+|[3450]|Actual Position||**10-14  Net Reference**||
 |[3451]|Commanded Position||<br>Read onl|<br>from LCP|
 |[3452]|Actual Master Position||y|.|
 |[3453]|Slave Index Position||**Option:**|**Function:**|

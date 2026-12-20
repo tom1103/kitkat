@@ -59,32 +59,24 @@ L’Illustration 10.6 présente les connecteurs de variateur amovibles. Les fonc
 
 ### Manuel de configuration
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|**Borne**<br>**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|---|---|---|
-|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des|39<br>–|–|Commune à la sortie<br>analogique.|
-||||entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour|42<br>Paramétre 6-50<br>Terminal 42<br>Output|[0] Inactif|Sortie analogique<br>programmable.<br>0-20 mA ou<br>4-20 mA à un<br>maximum de 500Ω.|
-||||toutes les charges de<br>24 V.|50<br>–|+10 V CC|Tension d’alimen-<br>tation analogique de|
-|18|Paramétre 5-10<br>Terminal 18<br>Digital Input|[8]<br>Démarrage|Entrées digitales.|||10 V CC pour un<br>potentiomètre ou une<br>thermistance. 15 mA|
-|19|Paramétre 5-11|[10]||||maximum.|
-||Terminal 19<br>Digital Input|Inversion||53<br>Groupe de<br>paramètres 6-1*|Référence|Entrée analogique.<br>Pour tension ou|
-|32|Paramétre 5-14|[0] Inactif||Entrée ANA 1||courant. Sélectionner|
-||Terminal 32<br>Digital Input|||54<br>Groupe de<br>paramètres 6-2*|Retour|mA ou V par les<br>commutateurs A53 et|
-|33|Paramétre 5-15|[0] Inactif||Entrée ANA 2||A54.|
-||Terminal 33|||55<br>–|–|Commun des entrées|
-||Digital Input|||||analogiques|
-|27|Paramétre 5-12<br>Terminal 27<br>Digital Input|[2] Lâchage|Pour entrée ou sortie<br>digitale. Le réglage<br>par défaut est Entrée.|**Tableau 10.7 Descriptions d**<br>**analogique**|**es bornes d’**|**entrée/sortie**|
-|29|Paramétre 5-13<br>Terminal 29|[14] Jogging||**Bornes des relais**||0|
-||Digital Input|||||561|
-|20|–|–|Borne commune pour<br>les entrées digitales<br>et potentiel de 0 V|RELAY 1<br>RELAY 2<br>01    02    03<br>04    05    0|6|130BF1|
-||||pour l’alimentation<br>24 V.|**Illustration 10.8 Bornes des**|**relais 1 et 2**||
-|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>n’est pas utilisée, un<br>cavalier est nécessaire<br>entre la borne 12 (ou|**•**<br>Relais 1 et 2. L’em<br>configuration du<br>d’utilisation.|placement<br>i  variateur. Se|dépend de la<br>i    reporter aumanuel|
-||||<br>13) et la borne 37.<br>Cela permet au<br>variateur de|**•**<br>Bornes sur un éq<br>les instructions fo<br>optionnel.|uipement in<br>urnies avec|tégré en option. Voir<br>l’équipement|
-||||fonctionner avec les||||
-||||valeurs de program-<br>mation par défaut.|**Borne**<br>**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-
-![](../_img/p0165-04.png){width=294px}
+|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|**Borne**||**Paramètre**||**Réglage**<br>**par défaut**||**Description**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|39<br>42<br>50||–<br>Paramétre 6-50<br>Terminal 42<br>Output<br>–||[0] Inactif<br>+10 V CC|–|Commune à la sortie<br>analogique.<br>Sortie analogique<br>programmable.<br>0-20 mA ou<br>4-20 mA à un<br>maximum de 500 Ω .<br>Tension d’alimen-<br>tation analogique de||
+|18|Paramétre 5-10<br>Terminal 18<br>Digital Input|[8]<br>Démarrage|Entrées digitales.|||||||10 V CC pour un<br>potentiomètre ou une<br>thermistance. 15 mA||
+|19|Paramétre 5-11<br>Terminal 19<br>Digital Input|[10]<br>Inversion||53||Groupe de<br>paramètres 6-1*||Référence||maximum.<br>Entrée analogique.<br>Pour tension ou||
+|32|Paramétre 5-14<br>Terminal 32<br>Digital Input|[0] Inactif||54||Entrée ANA 1<br>Groupe de<br>paramètres 6-2*||Retour||courant. Sélectionner<br>mA ou V par les<br>commutateurs A53 et||
+|33|Paramétre 5-15<br>Terminal 33<br>Digital Input|[0] Inactif||55||Entrée ANA 2<br>–|||–|A54.<br>Commun des entrées<br>analogiques||
+|27|Paramétre 5-12<br>Terminal 27<br>Digital Input|[2] Lâchage Pour entrée ou sortie|digitale. Le réglage<br>par défaut est Entrée.|**Tableau 10.7 Descriptions des bornes d’entrée/sortie**<br>**analogique**||||||||
+|29|Paramétre 5-13<br>Terminal 29|[14] Jogging||**Bornes des relais**||||||||
+|20|Digital Input<br>–|–|les entrées digitales<br>Borne commune pour<br>et potentiel de 0 V<br>pour l’alimentation<br>24 V.|RELAY 1<br>01    02    03<br>**Illustration 10.8 Bornes des relais 1 et 2**|||RELAY 2<br>04    05    06||||130BF156 10|
+|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>n’est pas utilisée, un<br>cavalier est nécessaire<br>entre la borne 12 (ou|**•**|Relais 1 et 2. L’emplacement dépend de la<br>conﬁguration du variateur. Se reporter au manuel<br>d’utilisation .|||||||
 
 - Bornes sur un équipement intégré en option. Voir les instructions fournies avec l’équipement optionnel.
+
+||||13) et la borne 37.<br>Cela permet au<br>variateur de<br>fonctionner avec les<br>valeurs de program-<br>mation par défaut.|**Borne**||**Paramètre**||**Réglage**<br>**par défaut**||**Description**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+
+![](../_img/p0165-04.png){width=294px}
 
 |**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
 |---|---|---|---|

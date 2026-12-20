@@ -24,7 +24,7 @@ T = temps de cycle en secondes tb est le temps de freinage en secondes (du temps
 
 **Illustration 10.11 Cycle de freinage type**
 
-||||**M**|**odèle**|||
+||||**Modèle**||||
 |---|---|---|---|---|---|---|
 ||**N110K**|**N132**|**N160**|**N200**|**N250**|**N315**|
 |Temps de cycle (s)|600|600|600|600|600|600|
@@ -65,7 +65,7 @@ T = temps de cycle en secondes tb est le temps de freinage en secondes (du temps
 
 <span id="page-172"></span>
 
-|||||**Mod**|**èle**|||
+|||||**Modèle**||||
 |---|---|---|---|---|---|---|---|
 |||**N450**|**N500**|**N560**|**N630**|**N710**|**N800**|
 |Freinage nominal|Temps de cycle (s)|600|600|600|600|600|600|

@@ -158,7 +158,7 @@ Constant current/current ramp – here shown with kickstart
 |**Short circuit capability**||
 |Coordination with semiconductor fuses|Type 2|
 |Coordination with HRC fuses|Type 1|
-|**Electromagnetic capability (compliant wit**|**h EU Directive 2014/35/EU)**|
+|**Electromagnetic capability (compliant with EU Directive 2014/35/EU)**||
 |EMC Immunity|IEC 60947-4-2|
 |EMC Emissions|IEC 60947-4-2 Class B|
 |**Inputs**||

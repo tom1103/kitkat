@@ -433,7 +433,7 @@ The general recommendations include:
 
 **Table 77: Clearances for Service Access**
 
-|**Frame**<sup>(1)</sup>|**Recommended space for a**|**ccess**||
+|**Frame**<sup>(1)</sup>|**Recommended space for access**|||
 |---|---|---|---|
 ||**Above (A) [mm (in)]**|**Below (B) [mm (in)]**|**Front (C) [mm (in)]**|
 |FA02|200 (7.9)<sup>(2)(2)</sup>|200 (7.9)<sup>(2)</sup>|100 (3.9)|

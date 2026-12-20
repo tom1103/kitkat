@@ -376,11 +376,13 @@ This parameter shows the current status of baseline capturing. The baseline must
 |[3]||Baseline completed|||
 |[4]||Baseline failed|||
 |[5]||Online inadequate data|||
-|**5-22 Progress**<br>**Default value:**|0%||**Parameter type:**|Readout|
-|**Setup:**|All setups||**Conversion index:**|0|
-|**Data type:**|Uint8||**Change during operation:**|True|
 
 ### 45-22 Progress
+
+|**Default value:**|0%||**Parameter type:**|Readout|
+|---|---|---|---|---|
+|**Setup:**|All setups||**Conversion index:**|0|
+|**Data type:**|Uint8||**Change during operation:**|True|
 
 Shows the progress of baseline computation. 0% indicates that the baseline computation is not started, and 100% indicates that baseline computation is completed.
 
@@ -571,15 +573,17 @@ The values can be specified in parameter 45-33 Alarm High and parameter 45-38 Al
 
 <span id="page-659"></span>
 
-|**Parameter ID**||**Description**||
-|---|---|---|---|
-|45-32.5||Threshold configuration of sensor 4 vibration||
-|45-32.6<br>**5-33 Alarm High**||Threshold configuration of cavitation||
-|**Default value:**|Size related|**Parameter type:**|Array [7]|
-|**Setup:**|All setup|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|**Parameter ID**||**Description**|||
+|---|---|---|---|---|
+|45-32.5||Threshold configuration of sensor 4 vibration|||
+|45-32.6||Threshold configuration of cavitation|||
 
 ### 45-33 Alarm High
+
+|**Default value:**|Size related||**Parameter type:**|Array [7]|
+|---|---|---|---|---|
+|**Setup:**|All setup||**Conversion index:**|-2|
+|**Data type:**|Uint16||**Change during operation:**|True|
 
 Type the threshold value for high alarm notification. Based on the type of alarm mode selected by the user, a high alarm threshold is calculated.
 
@@ -768,19 +772,21 @@ The parameters in this parameter group support the generation of the CBM thresho
 
 <span id="page-663"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[6]|Gen. now - sensor 1|Based on the selections, generate threshold for sensor 1 from<br>actual baseline data.|
-|[7]|Gen. now - sensor 2|Based on the selections, generate threshold for sensor 2 from<br>actual baseline data.|
-|[8]|Gen. now - sensor 3|Based on the selections, generate threshold for sensor 3 from<br>actual baseline data.|
-|[9]|Gen. now - sensor 4|Based on the selections, generate threshold for sensor 4 from<br>actual baseline data.|
-|[10]|Extend auto gen.|After baseline has finished successfully, generate all function<br>thresholds from the actual baseline data factored with the extend<br>factor value.|
-|[11]|Gen. now - cavitation|Based on the selections, generate cavitation thresholds from the<br>actual baseline date.|
-|**5-46 Threshold**<br>**Default value:**|**Limits**<br>[0] Limits OK|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[6]|Gen. now - sensor 1|Based on the selections, generate threshold for sensor 1 from<br>actual baseline data.||
+|[7]|Gen. now - sensor 2|Based on the selections, generate threshold for sensor 2 from<br>actual baseline data.||
+|[8]|Gen. now - sensor 3|Based on the selections, generate threshold for sensor 3 from<br>actual baseline data.||
+|[9]|Gen. now - sensor 4|Based on the selections, generate threshold for sensor 4 from<br>actual baseline data.||
+|[10]|Extend auto gen.|After baseline has finished successfully, generate all function<br>thresholds from the actual baseline data factored with the extend<br>factor value.||
+|[11]|Gen. now - cavitation|Based on the selections, generate cavitation thresholds from the<br>actual baseline date.||
 
 ### 45-46 Threshold Limits
+
+|**Default value:**|[0] Limits OK|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Clear the threshold limit warning when the threshold is at an acceptable level.
 
@@ -826,17 +832,19 @@ Select an analog input source for receiving sensor signals. Scaling of analog in
 
 **Table 77: Parameter Index**
 
-|**Parameter ID**||**Description**||
-|---|---|---|---|
-|45-50.0||Sensor 1 vibration configuration||
-|45-50.1||Sensor 2 vibration configuration||
-|45-50.2||Sensor 3 vibration configuration||
-|45-50.3||Sensor 4 vibration configuration||
-|**5-51 Sensor 1 Unit**<br>**Default value:**|[0] None|**Parameter type:**|Option, Array [4]|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|**Parameter ID**||**Description**|||
+|---|---|---|---|---|
+|45-50.0||Sensor 1 vibration configuration|||
+|45-50.1||Sensor 2 vibration configuration|||
+|45-50.2||Sensor 3 vibration configuration|||
+|45-50.3||Sensor 4 vibration configuration|||
 
 ### 45-51 Sensor 1 Unit
+
+|**Default value:**|[0] None||**Parameter type:**|Option, Array [4]|
+|---|---|---|---|---|
+|**Setup:**|All setups||**Conversion index:**|–|
+|**Data type:**|Uint8||**Change during operation:**|True|
 
 Use the parameter to set unit of monitoring signals from the sensor. The unit is specified on the vibration sensor.
 
@@ -895,15 +903,19 @@ Use this parameter to activate the resonance region supply imbalance control. En
 |**Default value:**|Size related|**Parameter type:**|Range, 0 - 200%|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>**5-63 Imbalance**|Uint16<br>**Limit**|**Change during operation:**|True|
-|**Default value:**|0.50%|**Parameter type:**|Range, 0.05 - 10%|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>**5-64 Imbalance**|Uint16<br>**Value**|**Change during operation:**|True|
-|**Default value:**|0%|**Parameter type:**|Readout|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 45-63 Imbalance Limit
 
+|**Default value:**|0.50%|**Parameter type:**|Range, 0.05 - 10%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|True|
+
 ### 45-64 Imbalance Value
+
+|**Default value:**|0%|**Parameter type:**|Readout|
+|---|---|---|---|
 
 ![](../_img/p0665-13.png){width=701px}
 
@@ -911,14 +923,16 @@ Use this parameter to activate the resonance region supply imbalance control. En
 
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
-|**Data type:**<br>his parameter sho<br>**5-65 DC-link Rip**|Uint16<br>ws the actual value of the supply imbalance.<br>**ple Limit**|**Change during operation:**|True|
-|**Default value:**|0.35%|**Parameter type:**|0.05 - 10%|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|True|
 
 This parameter shows the actual value of the supply imbalance.
 
 ### 45-65 DC-link Ripple Limit
+
+|**Default value:**|0.35%|**Parameter type:**|0.05 - 10%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 When the motor output frequency matches the frequency of the DC-link voltage ripple, the threshold offset value activates.
 

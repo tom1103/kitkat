@@ -103,7 +103,7 @@ As the connections to some option positions are established via other options, t
 
 **Table 6: Number of Functional Extensions per Frame**
 
-|**Frame**||**Standard co**<br>**(B5S, B5E)**|**ntrol board**|**Advanced c**|**ontrol boar**|**d (A5S, A5E)**||||
+|**Frame**||**Standard co**<br>**(B5S, B5E)**|**ntrol board**|**Advanced control board (A5S, A5E)**||||||
 |---|---|---|---|---|---|---|---|---|---|
 |||**Number of**<br>**options**|**Slot A**|**Number of**<br>**options**|**Slot A**|**Slot B**|**Slot C**|**Slot D**|**Slot E**|
 |IP20/UL|FA02a|1|O|–|–|–|–|–|–|

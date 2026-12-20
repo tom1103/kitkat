@@ -137,7 +137,7 @@ Unités d’alimentation de secours, de commande et en étoile programmables sur
 
 ## Dimensions et poids<sup>1]</sup> : Modules onduleur et AFE, filtres LCL
 
-|**Type de**|**module**|**Ond**|**uleur**|**AF**|**E**|**Filtres LCL**|
+|**Type de**|**module**|**Onduleur**||**AFE**||**Filtres LCL**|
 |---|---|---|---|---|---|---|
 |**Format**||**IM10**|**IM11**|**AM10**|**AM11**|**LCL10/LCL11**|
 |[mm]|Largeur|170|210|170|210|260|
@@ -153,7 +153,7 @@ Unités d’alimentation de secours, de commande et en étoile programmables sur
 
 ## Dimensions et poids<sup>2]</sup> : Modules onduleur, AFE et NFE avec unité d’intégration courte
 
-|**Type de**|**module**|**Onduleur avec un**|**ité d’intégration**|**AFE avec unité**|**d’intégration**|**NFE avec unité d’intégration**|
+|**Type de**|**module**|**Onduleur avec unité d’intégration**||**AFE avec unité**|**d’intégration**|**NFE avec unité d’intégration**|
 |---|---|---|---|---|---|---|
 |**Format**||**IR10**|**IR11**|**AR10**|**AR11**|**NR11**|
 |[mm]|Largeur|235|235|235|235|235|
@@ -177,7 +177,7 @@ Les valeurs de poids concernent le module avec une unité d’intégration vide,
 
 ## Dimensions et poids<sup>2]</sup> : Modules onduleur, AFE et NFE avec unité d’intégration standard
 
-|**Type de**|**module**|**Onduleur avec un**|**ité d’intégration**|**AFE avec unité**|**d’intégration**|**NFE avec unité d’intégration**|
+|**Type de**|**module**|**Onduleur avec unité d’intégration**||**AFE avec unité**|**d’intégration**|**NFE avec unité d’intégration**|
 |---|---|---|---|---|---|---|
 |**Format**||**IR10**|**IR11**|**AR10**|**AR11**|**NR11**|
 |[mm]|Largeur|235|235|235|235|235|

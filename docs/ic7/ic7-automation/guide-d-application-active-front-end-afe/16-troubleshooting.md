@@ -62,7 +62,7 @@
 
 ![](_img/p0166-02.png){width=92px}
 
-|**Group**|**Numbe**|**r**<br>**Name**|**Description**|**Possible causes**|**Mitigation Actions**|
+|**Group**|**Number<br>Name**||**Description**|**Possible causes**|**Mitigation Actions**|
 |---|---|---|---|---|---|
 ||5135|Temp. Protection 4|Temperature protection<br>4 is triggered. The<br>temperature has<br>exceeded the<br>configured value.|||
 ||5136|Temp. Protection 5|Temperature protection<br>5 is triggered. The<br>temperature has<br>exceeded the<br>configured value.|||
@@ -80,7 +80,7 @@
 
 ![](_img/p0167-02.png){width=92px}
 
-|**Group**|**Numbe**|**r**<br>**Name**|**Description**|**Possible causes**|**Mitigation Actions**|
+|**Group**|**Number<br>Name**||**Description**|**Possible causes**|**Mitigation Actions**|
 |---|---|---|---|---|---|
 ||||threshold.|||
 ||5145|Thermistor Monitor 3|The input of thermistor<br>monitor 3 has exceeded<br>the 4 kilo ohm<br>threshold.|||
@@ -98,7 +98,7 @@
 
 ![](_img/p0168-02.png){width=92px}
 
-|**Group**|**Numbe**|**r**<br>**Name**|**Description**|**Possible causes**|**Mitigation Actions**|
+|**Group**|**Number<br>Name**||**Description**|**Possible causes**|**Mitigation Actions**|
 |---|---|---|---|---|---|
 ||4105|Inverter Temp. High 2|The temperature of the<br>inverter heat sink has<br>reached a critical level.|||
 ||4110|IGBT Temp. High|An inverter IGBT<br>overtemperature has<br>been detected.|High ambient<br>temperature.<br>Insufficient cooling.<br>Overloading of the<br>drive.|Reduce the ambient<br>temperature, the output<br>current and/or the<br>switching frequency.<br>Check the cooling and<br>the condition of the<br>heat sink.|
@@ -116,7 +116,7 @@
 
 ![](_img/p0169-02.png){width=92px}
 
-|**Group**|**Numbe**|**r**<br>**Name**|**Description**|**Possible causes**|**Mitigation Actions**|
+|**Group**|**Number<br>Name**||**Description**|**Possible causes**|**Mitigation Actions**|
 |---|---|---|---|---|---|
 |||||excessive cooling.|an external heater to<br>increase the<br>temperature around the<br>drive.|
 ||4116|Power Unit Temp. Low|The internal air<br>temperature of the<br>drive is below the<br>normal operating range.|<br>Low ambient<br>temperature.<br>Insufficient heating or<br>excessive cooling.|The drive is operated at<br>a too low ambient<br>temperature. Consider<br>an external heater to<br>avoid this warning or<br>fault.|
@@ -190,7 +190,7 @@
 
 ![](_img/p0173-02.png){width=92px}
 
-|**Group**|**Numbe**|**r**<br>**Name**|**Description**|**Possible causes**|**Mitigation Actions**|
+|**Group**|**Number<br>Name**||**Description**|**Possible causes**|**Mitigation Actions**|
 |---|---|---|---|---|---|
 ||4855|Internal Fault|An internal fault has<br>been detected related<br>to temporal operations.<br>Note the occurrence<br>number for further<br>troubleshooting<br>directions.|Software issue.<br>Control board<br>overloading.<br>Faulty connection to<br>one or more nodes.<br>Faulty circuit boards.|Cycle power.<br>Check that all boards<br>are properly powered,<br>installed, connected,<br>and wired together.<br>Check the condition of<br>all circuit boards|
 ||4856|Internal Fault|An internal fault has<br>been detected related<br>to asynchronous<br>operations. Note the<br>occurrence number for<br>further troubleshooting<br>directions.||.<br>Reduce control board<br>loading.<br>Contact the Danfoss<br>supplier or the service<br>department if the fault<br>persists.|
@@ -208,7 +208,7 @@
 
 ![](_img/p0174-02.png){width=92px}
 
-|**Group**|**Numbe**|**r**<br>**Name**|**Description**<br>over parameter<br>selection.|**Possible causes**|**Mitigation Actions**|
+|**Group**|**Number<br>Name**||**Description**<br>over parameter<br>selection.|**Possible causes**|**Mitigation Actions**|
 |---|---|---|---|---|---|
 |0x61f7|4800|Low Storage Space|The available storage<br>space for the file system<br>is low.|Too many parameter<br>backups, datalogger, or<br>event log files within<br>the drive’s file system.|Transfer parameter<br>backups, logs and or<br>datalogger files to<br>external memory to free<br>upspace.|
 ||4801|Data Logger Storage|Volume restriction limits<br>are preventing<br>additional datalogger<br>capture files from being<br>stored.|<br>Low storage space.<br>Demanding datalogger<br>settings.|Transfer files to external<br>memory to free up<br>space.<br>Reduce the sampling<br>time, logging window<br>or number of signals.|
@@ -223,7 +223,7 @@
 
 ![](_img/p0175-02.png){width=92px}
 
-|**Group**|**Numbe**|**r**<br>**Name**|**Description**|**Possible causes**|**Mitigation Actions**|
+|**Group**|**Number<br>Name**||**Description**|**Possible causes**|**Mitigation Actions**|
 |---|---|---|---|---|---|
 |||Fault|communication fault to<br>an optional node has<br>been detected. Note the<br>occurrence number for<br>further troubleshooting<br>directions.|||
 ||4654|Control Node<br>Disconnected|Internal communication<br>route to one or more<br>control nodes have<br>been disconnected in a<br>drive-to-drive system.|Control board or<br>extender board is not<br>powered.<br>Faulty connection.<br>Faulty control node or<br>extender board.|Check the control board<br>and associated extender<br>board for power,<br>connection, or defect<br>issues.|

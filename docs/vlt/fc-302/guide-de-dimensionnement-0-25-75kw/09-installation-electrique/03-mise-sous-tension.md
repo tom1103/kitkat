@@ -214,7 +214,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la norme NEC 2009. Danfoss recommande l'utilisation de la sélection suivante :
 
-|||**Taille**|**de fusible max. reco**|**mmandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**<sup>**1)**</sup>|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |0.25-0.37|KTN-R-05|JKS-05|JJN-05|FNQ-R-5|KTK-R-5|LP-CC-5|
@@ -233,7 +233,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 **Tableau 9.7 200-240 V, Protections de types A, B et C**
 
-|||**Taille de fusible m**|**ax. recommandée**||
+|||**Taille de fusible max. recommandée**|||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**SIBA**<br>**Type RK1**|**Littel fuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type CC**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**<sup>**3)**</sup>|
 |0.25-0.37|5017906-005|KLN-R-05|ATM-R-05|A2K-05-R|
@@ -252,7 +252,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 <span id="page-131"></span>
 
-||**T**|**aille de fusible max. recomma**|**ndée**||
+||**Taille de fusible max. recommandée**||||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type JFHR2**<sup>**2)**</sup>|**Littel fuse**<br>**JFHR2**|**Ferraz-**<br>**Shawmut**<br>**JFHR2**<sup>**4)**</sup>|**Ferraz-**<br>**Shawmut J**|
 |0.25-0.37|FWX-5|-|-|HSJ-6|
@@ -279,7 +279,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 - 4) Les fusibles A50X de FERRAZ SHAWMUT peuvent remplacer les fusibles A25X pour les variateurs de fréquence de 240 V.
 
-|||**Taille**|**de fusible max. reco**|**mmandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |0,37-1.1|KTS-R-6|JKS-6|JJS-6|FNQ-R-6|KTK-R-6|LP-CC-6|
@@ -300,7 +300,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 <span id="page-132"></span>
 
-|||**Taille de fusible m**|**ax. recommandée**||
+|||**Taille de fusible max. recommandée**|||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**SIBA**<br>**Type RK1**|**Littel fuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type CC**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**|
 |0,37-1.1|5017906-006|KLS-R-6|ATM-R-6|A6K-6-R|
@@ -344,7 +344,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 <span id="page-133"></span>
 
-|||**Taille**|**de fusible max. reco**|**mmandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |0.75-1.1|KTS-R-5|JKS-5|JJS-6|FNQ-R-5|KTK-R-5|LP-CC-5|
@@ -365,7 +365,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 **Tableau 9.13 525-600 V, types de protection A, B et C**
 
-||**Taill**|**e de fusible max. recommand**|**ée**||
+||**Taille de fusible max. recommandée**||||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**SIBA**<br>**Type RK1**|**Littel fuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**|**Ferraz-**<br>**Shawmut J**|
 |0.75-1.1|5017906-005|KLS-R-005|A6K-5-R|HSJ-6|
@@ -390,7 +390,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 ### Manuel de configuration
 
-|||**Taille**|**de fusible max. reco**|**mmandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |1,1|KTS-R-5|JKS-5|JJS-6|FNQ-R-5|KTK-R-5|LP-CC-5|
@@ -411,7 +411,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 **Tableau 9.15 525-690 V, protections de types A, B et C**
 
-|||||**Taille de f**|**usible max. recom**|**mandée**|||
+|||||**Taille de fusible max. recommandée**|||||
 |---|---|---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Fusible**<br>**d'entrée**<br>**max.**|**Bussmann**<br>**E52273**<br>**RK1/JDDZ**|**Bussmann**<br>**E4273**<br>**J/JDDZ**|**Bussmann**<br>**E4273**<br>**T/JDDZ**|**SIBA**<br>**E180276**<br>**RK1/JDDZ**|**LittelFuse**<br>**E81895**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E163267/E2137**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E2137**<br>**J/HSJ**|
 |11|30 A|KTS-R-30|JKS-30|JKJS-30|5017906-030|KLS-R-030|A6K-30-R|HST-30|

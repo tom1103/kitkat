@@ -137,7 +137,7 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes au NEC 
 
 L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir 100 000 Arms (symétriques), 240 V, 480 V, 500 V ou 600 V en fonction de la tension nominale du variateur de fréquence. Avec des fusibles adaptés, le courant nominal de court-circuit du variateur de fréquence (SCCR) s'élève à 100 000 Arms.
 
-|||**Taille**|**de fusible max. reco**|**mmandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**<sup>**1)**</sup>|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |1,1|KTN-R-10|JKS-10|JJN-10|FNQ-R-10|KTK-R-10|LP-CC-10|
@@ -155,7 +155,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 **Tableau 6.23 200-240 V, protections de types A, B et C**
 
-|||**Taille de fusible m**|**ax. recommandée**||
+|||**Taille de fusible max. recommandée**|||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**SIBA**<br>**Type RK1**|**Littelfuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type CC**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**<sup>**3)**</sup>|
 |1,1|5017906-010|KLN-R-10|ATM-R-10|A2K-10-R|
@@ -177,7 +177,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 ## Manuel de configuration
 
-||**T**|**aille de fusible max. recomma**|**ndée**||
+||**Taille de fusible max. recommandée**||||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type JFHR2**<sup>**2)**</sup>|**Littelfuse**<br>**JFHR2**|**Ferraz-**<br>**Shawmut**<br>**JFHR2**<sup>**4)**</sup>|**Ferraz-**<br>**Shawmut J**|
 |1,1|FWX-10|-|-|HSJ-10|
@@ -205,7 +205,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 <span id="page-114"></span>
 
-|||**Taille**|**de fusible max. recom**|**mandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |1,1|KTS-R-6|JKS-6|JJS-6|FNQ-R-6|KTK-R-6|LP-CC-6|
@@ -226,7 +226,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 **Tableau 6.26 380-480 V, protections de types A, B et C**
 
-|||**Taille de fusible m**|**ax. recommandée**||
+|||**Taille de fusible max. recommandée**|||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**SIBA**<br>**Type RK1**|**Littelfuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type CC**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**|
 |1.1-2.2|5017906-010|KLS-R-10|ATM-R-10|A6K-10-R|
@@ -268,7 +268,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 1) Les fusibles A50QS de Ferraz-Shawmut peuvent remplacer les fusibles A50P.
 
-|||**Taille**|**de fusible max. reco**|**mmandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |1,1|KTS-R-5|JKS-5|JJS-6|FNQ-R-5|KTK-R-5|LP-CC-5|
@@ -291,7 +291,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 ## Installation électrique
 
-||**Taill**|**e de fusible max. recommand**|**ée**||
+||**Taille de fusible max. recommandée**||||
 |---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**SIBA**<br>**Type RK1**|**Littelfuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**|**Ferraz-**<br>**Shawmut J**|
 |1,1|5017906-005|KLS-R-005|A6K-5-R|HSJ-6|
@@ -314,7 +314,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 1) Les fusibles 170M de Bussmann présentés utilisent l'indicateur visuel -/80 : les fusibles avec indicateur –TN/80 Type T, -/110 ou TN/110 Type T de même taille et même intensité peuvent être substitués.
 
-|||**Taille**|**de fusible max. reco**|**mmandée**|||
+|||**Taille**|**de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |1,1|KTS-R-5|JKS-5|JJS-6|FNQ-R-5|KTK-R-5|LP-CC-5|
@@ -339,7 +339,7 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 ## Manuel de configuration
 
-|||||**Taille de**|**fusible max. recom**|**mandée**|||
+|||||**Taille de**|**fusible max. recommandée**||||
 |---|---|---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW]**|**Fusible**<br>**d'entrée**<br>**max.**|**Bussmann**<br>**E52273**<br>**RK1/JDDZ**|**Bussmann**<br>**E4273**<br>**J/JDDZ**|**Bussmann**<br>**E4273**<br>**T/JDDZ**|**SIBA**<br>**E180276**<br>**RK1/JDDZ**|**LittelFuse**<br>**E81895**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E163267/E2137**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E2137**<br>**J/HSJ**|
 |11-15|30 A|KTS-R-30|JKS-30|JKJS-30|5017906-030|KLS-R-030|A6K-30-R|HST-30|

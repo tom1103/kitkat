@@ -87,29 +87,27 @@ To change the setup after a timeout, configure as follows:
 
 <span id="page-49"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[4]|Max. speed|Runs the motor at maximum frequency until communication<br>resumes.|
-|[5]|Stop and trip|Stops the motor, then resets the drive to restart:<br>l<br>Via the fieldbus.<br>l<br>Via [_Reset_].|
-|||l<br>Via a digital input.|
-|[6]|Qstop and trip|Stops the motor with the quick stop ramp (parameter3-81 Quick<br>Stop Ramp Time). Perform a reset to restart the drive.|
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.1X or newer.|
-|[7]|Select setup 1|Changes the setup after a control word timeout. If communication<br>resumes after a timeout, parameter8-05 End-of-Timeout Function<br>either resumes the setup used before the timeout, or retains the<br>setup endorsed by the timeout function.|
-|[8]|Select setup 2|See[7] Select set-up 1.|
-|[9]|Select setup 3|See[7] Select set-up 1.|
-|[10]|Select setup 4|See[7] Select set-up 1.|
-|[16]|Activate emcy mode|This option automatically triggers fire mode/emergency mode on<br>communication loss and returns to normal when communication<br>resumes.|
-|[20]|N2 override release|NOTE:This option is only available in FC 102 and FC 202.|
-|[26]|Trip|Only available in FC 302 with VLT® Motion Controller Option MCO<br>302.|
-|[27]|Forced stop and trip||
-|||NOTE:This option is only available in FC 102 and FC 202.|
-|[30]|Warning only||
-|-05 End-of-Time|<br>out Function|NOTE:This option is only available in FC 102 and FC 202.|
-|**Default value:**|[1] Resume set-up|**Parameter type:**<br>Option|
-|**Setup:**|1 setup|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[4]|Max. speed|Runs the motor at maximum frequency until communication<br>resumes.|||
+|[5]|Stop and trip|Stops the motor, then resets the drive to restart:<br>l<br>l<br>l|Via the fieldbus.<br>Via [ Reset ].<br>Via a digital input.||
+|[6]|Qstop and trip|Stops the motor with the quick stop ramp (parameter 3-81 Quick<br>Stop Ramp Time ). Perform a reset to restart the drive.<br>version 48.1X or newer.|NOTE: This option is only available in FC 302 with IMC software||
+|[7]|Select setup 1|Changes the setup after a control word timeout. If communication<br>resumes after a timeout, parameter 8-05 End-of-Timeout Function<br>either resumes the setup used before the timeout, or retains the<br>setup endorsed by the timeout function.|||
+|[8]|Select setup 2|See [7] Select set-up 1 .|||
+|[9]|Select setup 3|See [7] Select set-up 1 .|||
+|[10]|Select setup 4|See [7] Select set-up 1 .|||
+|[16]|Activate emcy mode|This option automatically triggers fire mode/emergency mode on<br>communication loss and returns to normal when communication<br>resumes.|||
+|[20]|N2 override release||NOTE: This option is only available in FC 102 and FC 202.||
+|[26]|Trip|Only available in FC 302 with VLT® Motion Controller Option MCO<br>302.|||
+|[27]|Forced stop and trip||NOTE: This option is only available in FC 102 and FC 202.||
+|[30]|Warning only||NOTE: This option is only available in FC 102 and FC 202.||
 
 ### 8-05 End-of-Timeout Function
+
+|**Default value:**|[1] Resume set-up|**Parameter type:**||Option|
+|---|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||True|
 
 Select the action after receiving a valid control word following a timeout. This parameter is active only when parameter 8-04 Control Word Timeout Function is set to:
 
@@ -123,15 +121,17 @@ Select the action after receiving a valid control word following a timeout. This
 
 <span id="page-50"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Hold set-up|Retains the setup selected in parameter8-04 Control Word<br>Timeout Functionand shows a warning until parameter8-06 Reset<br>Control Word Timeouttoggles. Then the drive resumes its original<br>setup.|
-|[1]*<br>-06 Reset Contro|Resume setup<br>l Word Timeout|Resumes the setup that was active before the timeout.|
-|**Default value:**|[0] Do not reset|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Hold set-up|Retains the setup selected in parameter 8-04 Control Word<br>Timeout Function and shows a warning until parameter 8-06 Reset<br>Control Word Timeout toggles. Then the drive resumes its original<br>setup.||
+|[1]*|Resume setup|Resumes the setup that was active before the timeout.||
 
 ### 8-06 Reset Control Word Timeout
+
+|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 This parameter is active only when [0] Hold set-up has been selected in parameter 8-05 End-of-Timeout Function.
 

@@ -200,7 +200,7 @@ Votre variateur est équipé d’une protection matérielle de pointe contre les
 |Sorties digitales (DO)|2 (0/24 V)<br>Les sorties digitales sont reconfigurées<br>à partir des entrées digitales|
 |Sorties relais  (RO)|2 (NO/NF), 2 A/250 V CA|
 |Tensions auxiliaires|Sortie 10 V (10 mA), sortie 24 V (150 mA),<br>entrée d’alimentation externe 24 V (2 a)|
-|**Options de bus de terrain (inté**|**grées)**|
+|**Options de bus de terrain (intégrées)**||
 |Ethernet|Modbus TCP, EtherNet/IP, PROFINET RT,<br>PROFINET RT/S2<sup>3]</sup>, EtherCAT|
 |Série|Modbus RTU|
 |Autres protocoles|MQTT<sup>3]</sup>, OPCUA<sup>3]</sup>|

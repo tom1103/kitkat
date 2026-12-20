@@ -9,9 +9,9 @@ objets, qui peuvent être programmés pour surveiller des signaux de processus :
 ||||||PCD|||||
 |---|---|---|---|---|---|---|---|---|---|
 ||0|||1||2|||3|
-||CT|W|M|RV|P|CD|[2]||PCD|
+||CTW||MRV||PCD||[2]||PCD|
 |Du contrôleur|04|7C|20|00|00||00|00|00|
-||ST|W|M|AV|P|CD|[2]||PCD[3]|
+||STW||MAV||PCD||[2]||PCD[3]|
 |Du variateur de<br>fréquence|0F|07|20|00|3F||A6|00|08|
 |Octet #|1|2|3|4|5||6|7|8|
 

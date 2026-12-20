@@ -18,22 +18,26 @@ Shows the current system time and date.
 
 <span id="page-298"></span>
 
-|**Data Type:**<br>DATE_AND_TIME|**Access Type:**|Read/Write|
-|---|---|---|
-|8.1.2 Active NTP Server<br>hows the active network time protocol (NTP) server.<br>**Default Value:**<br>–|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**<br>6230|**Unit:**|–|
-|**Data Type:**<br>STRING<br>8.1.3 Last Time Received (NTP)<br>hows the last time received from a network time protocol server.|**Access Type:**|Read Only|
-|**Default Value:**<br>–|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**<br>6235|**Unit:**|–|
-|**Data Type:**<br>DATE_AND_TIME|**Access Type:**|Read Only|
+|**Data Type:**|DATE_AND_TIME|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 #### P 8.1.2 Active NTP Server
 
 Shows the active network time protocol (NTP) server.
 
+|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
+|---|---|---|---|
+|**Parameter Number:**|6230|**Unit:**|–|
+|**Data Type:**|STRING|**Access Type:**|Read Only|
+
 #### P 8.1.3 Last Time Received (NTP)
 
 Shows the last time received from a network time protocol server.
+
+|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
+|---|---|---|---|
+|**Parameter Number:**|6235|**Unit:**|–|
+|**Data Type:**|DATE_AND_TIME|**Access Type:**|Read Only|
 
 ## Group 8.2 Units
 
@@ -51,17 +55,23 @@ The following are the selections for the parameter.
 |**Selection Number**|**Selection Name**|**Selection Description**||
 |---|---|---|---|
 |0|SI (metric units)|International system of units.||
-|1<br>8.2.3 Speed Unit<br>elect the speed unit.|USCS (United States customary units)|United States customary units.||
-|**Default Value:**|0 (Hz)|**Parameter Type:**|Selection|
-|**Parameter Number:**|2813|**Unit:**|–|
-|**Data Type:**<br>he following are the s|USINT<br>elections for the parameter.|**Access Type:**|Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Hz|Use Hz as the speed unit.||
-|1|RPM|Use RPM as the speed unit.||
+|1|USCS (United States customary units)|United States customary units.||
 
 #### P 8.2.3 Speed Unit
 
 Select the speed unit.
+
+|**Default Value:**|0 (Hz)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|2813|**Unit:**|–|
+|**Data Type:**|USINT|**Access Type:**|Read/Write|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Hz|Use Hz as the speed unit.||
+|1|RPM|Use RPM as the speed unit.||
 
 <span id="page-299"></span>
 
@@ -101,39 +111,43 @@ Select the parameter for the left field in the status line.
 
 <span id="page-300"></span>
 
-|**Data Type:**<br>he following are the|UDINT<br>selections for the parameter.|**Access Type:**<br>Read/Write|
-|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|0|None|Nothing selected.|
-|65001|Actual Output Value|Shows the actual output value depending on the operation mode.|
-|65002|Actual Reference Value|Shows the actual setpoint value depending on the operation<br>mode.|
-|9011|Motor Electrical Speed|Shows the motor shaft speed in electrical domain.|
-|9000|Motor Current|Shows the actual motor current.|
-|9010|Motor Shaft Speed|Shows the shaft speed in RPM.|
-|9009|Motor Torque|Shows the actual motor torque.|
-|1708|Relative Motor Torque|Shows the motor torque in % of the nominal motor torque.|
-|9005|Motor Voltage|Shows the actual motor voltage.|
-|9008|Motor Shaft Power|Shows the actual power at the motor shaft.|
-|9042|Motor Shaft Power Filtered|Shows the filtered power at the motor shaft with a filter time of 1<br>second.|
-|6075|Process Controller Output|Shows the output speed of the process controller, used as the<br>speed reference for the speed controller.|
-|6090|Process Controller Feedback|Shows the process controller feedback.|
-|1718|Speed Reference|Shows the speed reference.|
-|6092|Process Controller Setpoint|Readout of the process controller setpoint.|
-|6151|Final Speed Reference|Shows the value of the speed reference before feeding it to the<br>speed controller.|
-|6153|Control Panel Speed Reference|Shows the value of the speed reference given from the control<br>panel.|
-|9044|DC-link Voltage|Shows the actual DC-link voltage.|
-|9041|Grid Frequency|Shows the actual grid frequency.|
-|9040|Line-To-Line Voltage (RMS)|Shows the average line-to-line voltage (RMS).|
-|9048|L1-L2 Line Voltage (RMS)|Shows the L1-L2 line voltage (RMS).|
-|9049|L2-L3 Line Voltage (RMS)|Shows the L2-L3 line voltage (RMS).|
-|9050|L3-L1 Line Voltage (RMS)|Shows the L3-L1 line voltage (RMS).|
-|9047|Grid Voltage Imbalance|Shows the grid voltage imbalance in %. A value greater than 3%<br>may indicate grid problems.|
-|6179|Auxiliary PID Feedback|Shows the auxiliary PID feedback.|
-|6180|Auxiliary PID Reference|Shows the auxiliary PID reference.|
-|21091|Logic Running Mode|Select the running mode for Logic.|
-|21094|Logic State|Shows the current active state in Logic.|
-|21095|Logic Time In Current State|Shows the time that the current state in Logic has been active.|
-|9015|Output Frequency|Shows the output frequency.|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+|---|---|---|---|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|None|Nothing selected.||
+|65001|Actual Output Value|Shows the actual output value depending on the operation mode.||
+|65002|Actual Reference Value|Shows the actual setpoint value depending on the operation<br>mode.||
+|9011|Motor Electrical Speed|Shows the motor shaft speed in electrical domain.||
+|9000|Motor Current|Shows the actual motor current.||
+|9010|Motor Shaft Speed|Shows the shaft speed in RPM.||
+|9009|Motor Torque|Shows the actual motor torque.||
+|1708|Relative Motor Torque|Shows the motor torque in % of the nominal motor torque.||
+|9005|Motor Voltage|Shows the actual motor voltage.||
+|9008|Motor Shaft Power|Shows the actual power at the motor shaft.||
+|9042|Motor Shaft Power Filtered|Shows the filtered power at the motor shaft with a filter time of 1<br>second.||
+|6075|Process Controller Output|Shows the output speed of the process controller, used as the<br>speed reference for the speed controller.||
+|6090|Process Controller Feedback|Shows the process controller feedback.||
+|1718|Speed Reference|Shows the speed reference.||
+|6092|Process Controller Setpoint|Readout of the process controller setpoint.||
+|6151|Final Speed Reference|Shows the value of the speed reference before feeding it to the<br>speed controller.||
+|6153|Control Panel Speed Reference|Shows the value of the speed reference given from the control<br>panel.||
+|9044|DC-link Voltage|Shows the actual DC-link voltage.||
+|9041|Grid Frequency|Shows the actual grid frequency.||
+|9040|Line-To-Line Voltage (RMS)|Shows the average line-to-line voltage (RMS).||
+|9048|L1-L2 Line Voltage (RMS)|Shows the L1-L2 line voltage (RMS).||
+|9049|L2-L3 Line Voltage (RMS)|Shows the L2-L3 line voltage (RMS).||
+|9050|L3-L1 Line Voltage (RMS)|Shows the L3-L1 line voltage (RMS).||
+|9047|Grid Voltage Imbalance|Shows the grid voltage imbalance in %. A value greater than 3%<br>may indicate grid problems.||
+|6179|Auxiliary PID Feedback|Shows the auxiliary PID feedback.||
+|6180|Auxiliary PID Reference|Shows the auxiliary PID reference.||
+|21091|Logic Running Mode|Select the running mode for Logic.||
+|21094|Logic State|Shows the current active state in Logic.||
+|21095|Logic Time In Current State|Shows the time that the current state in Logic has been active.||
+|9015|Output Frequency|Shows the output frequency.||
 
 <span id="page-301"></span>
 
@@ -935,13 +949,15 @@ Select the time mode. Auto enables NTP.
 
 <span id="page-320"></span>
 
-|**Data Type:**<br>he following are the|USINT<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|USINT|**Access Type:**|Read/Write|
 |---|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Manual|Disables NTP.||
-|1|Auto (NTP)|||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Manual|Disables NTP.||
+|1|Auto (NTP)|||
 
 #### P 8.4.2 Date and Time
 

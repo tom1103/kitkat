@@ -197,14 +197,16 @@ Shows the speed of the power card fan C.
 
 |**Setup:**|All setups|**Conversion index:**|67|
 |---|---|---|---|
-|**Data type:**<br>hows the speed of<br>3-24 FPC Fan E S|Uint16<br>the power card fan D.<br>peed|**Change during operation:**|True|
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [4]|
-|**Setup:**|All setups|**Conversion index:**|67|
 |**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the speed of the power card fan D.
 
 #### 43-24 FPC Fan E Speed
+
+|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [4]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|67|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the speed of the power card fan E.
 
@@ -255,14 +257,16 @@ View the time when the logged event occurred. Time is measured in seconds from d
 
 |**Setup:**|All setups|**Conversion index:**|0|
 |---|---|---|---|
-|**Data type:**<br>iew at which date<br>3-38 Warning Lo|TimeOfDay<br>and time the logged event occurred.<br>g: Speed|**Change during operation:**|False|
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [30]|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Int32|**Change during operation:**|False|
+|**Data type:**|TimeOfDay|**Change during operation:**|False|
 
 View at which date and time the logged event occurred.
 
 #### 43-38 Warning Log: Speed
+
+|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [30]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|67|
+|**Data type:**|Int32|**Change during operation:**|False|
 
 View the actual motor speed value when the logged event occurred.
 

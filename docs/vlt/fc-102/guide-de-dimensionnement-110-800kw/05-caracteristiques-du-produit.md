@@ -470,7 +470,7 @@ L’Illustration 5.11 se base sur les caractéristiques d’une pompe fournies d
 
 **Illustration 5.10 Trois systèmes habituels d’économies d’énergie**
 
-|**m³/h**|**Rép**|**artition**|**Régula**|**tion par vanne**|**Contrô**|**le d’entraînement**|
+|**m³/h**|**Répartition**||**Régulation par vanne**||**Contrôle d’entraînement**||
 |---|---|---|---|---|---|---|
 ||**%**|**Heures**|**Puissance**|**Consommation**|**Puissance**|**Consommation**|
 ||||**A1-B1**|**kWh**|**A1-C1**|**kWh**|

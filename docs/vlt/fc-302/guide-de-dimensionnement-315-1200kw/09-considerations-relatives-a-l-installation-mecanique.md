@@ -199,7 +199,7 @@ Des kits de refroidissement par canal arrière sont disponibles pour évacuer le
 
 Assurer la circulation d'air nécessaire au-dessus du dissipateur de chaleur.
 
-|**Boîtier**|**Mo**|**dèles**|**Ventilateur de porte/ventilateur**|**Ventilateur de dissipateur de chaleur**|
+|**Boîtier**|**Modèles**||**Ventilateur de porte/ventilateur**|**Ventilateur de dissipateur de chaleur**|
 |---|---|---|---|---|
 ||||**supérieur [m³/h (cfm)]**|**[m³/h (cfm)]**|
 ||**380-500 V**|**525-690 V**|||

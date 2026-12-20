@@ -18,7 +18,7 @@ Les pertes de puissance du variateur de fréquence sont répertoriées au <u>Tab
 
 **Tableau 43: Perte de puissance par unité**
 
-|**Code produit**<sup>(1)(1)</sup>|**Surcharge faib**|**le**|**Surcharge élev**|**ée**|**Surcharge éle**<br>**sif**|**vée avec usage inten-**|
+|**Code produit**<sup>(1)(1)</sup>|**Surcharge faible**||**Surcharge élevée**||**Surcharge éle**<br>**sif**|**vée avec usage inten-**|
 |---|---|---|---|---|---|---|
 ||**Ptyp**<br>(2)(2)**[W]**|**Pmax**<br>(3)(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|
 |05-01A3|26|31|26|31|24|27|
@@ -36,7 +36,7 @@ Les pertes de puissance du variateur de fréquence sont répertoriées au <u>Tab
 
 **Tableau 43: Perte de puissance par unité - (suite)**
 
-|**Code produit**<sup>(1)(1)</sup>|**Surcharge faib**|**le**|**Surcharge élev**|**ée**|**Surcharge éle**<br>**sif**|**vée avec usage inten-**|
+|**Code produit**<sup>(1)(1)</sup>|**Surcharge faible**||**Surcharge élevée**||**Surcharge éle**<br>**sif**|**vée avec usage inten-**|
 |---|---|---|---|---|---|---|
 ||**Ptyp**<br>(2)(2)**[W]**|**Pmax**<br>(3)(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|
 |05-24A0|128|315|128|315|95|207|

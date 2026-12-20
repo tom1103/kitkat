@@ -178,39 +178,40 @@ Pressure control with a digital input for the START/STOP signal, a fixed setpoin
 
 The parameters whose settings differ from the default settings are bolded in the parameter table.
 
-|iC7|99.11||||
-|---|---|---|---|---|
-|+24 V<br>+24 V<br>|11<br>12<br>m5||||
-|<br>D I1<br>D I2<br>DI/DO1<br>DI/DO2<br>D I3<br>D I4<br>GND<br>GND<br>Digital I/O (X11)|13<br>14<br>15<br>16<br>17<br>18<br>19<br>20<br>Start/Stop<br>e30b<br>Coast Inverse||||
-|AO1<br>+10 V<br>AI 1<br>AI 2<br>GND<br>Analog I/O (X12)|31<br>32<br>33<br>34<br>35<br>4 - 20 mA<br>Feedback Signal||||
-|Relay 1<br>(X102)|Drive ready<br>01<br>02<br>03||||
-|elay 2<br>X102)|04<br>05<br><br>Fault||||
-|R<br>(<br>**Figure 72: Wi**<br>**Table 20: Sett**|06<br>**ring Diagram for Pressure Control**<br>**ings for Pressure Control**||||
-|**Index**|**Parameter**|**Setting**|**Unit**|**Parameter**|
-|_Operation m_|_ode settings and digital inputs for commands_|||**number**|
-|5.5.6.9|Combined Coast Inverse Input A|**Fieldbus coast**||4724|
-|5.5.6.10|Combined Coast Inverse Input B|**Integrated I/O T18 Digital Input**||4744|
-|5.4.2.16|Operation Mode|**Process control**||2500|
-|5.5.2.1|Control Place Selection|Combined Control||114|
-|5.5.6.1|Combined Start Input A|Fieldbus Start||4722|
-|5.5.6.2|Combined Start Input B|Integrated I/O T13 Digital Input||4742|
-|5.5.6.3|Advanced Start Logic|**OR**||1933|
-|8.2.3|Speed Unit|Hz||2813|
-|5.8.3.1|Maximum Speed Limit|50|Hz|1729|
-|5.8.3.3|Minimum Speed Limit|0|Hz|1722|
-|**5.10.2.3**|**Process Unit**|**bar**||**6628**|
-|_Source, rang_|_e, and terminal settings for the reference signal_||||
-|5.5.6.20|Cmb. Process Reference Source|**Fieldbus reference, Preset reference**||6054|
-|5.10.2.4|Process Input Max. Limit|**5**|bar|6013|
-|5.10.2.5|Process Input Min. Limit|0|bar|6014|
-|5.10.3.9|Preset Process Reference Selector|Preset 1||6032|
-|**5.10.3.13**|**Preset Process Ref. 1**|**Entered value**|**bar**|**6037**|
-|_Range and t_|_erminal settings for the feedback signal_||||
-|5.10.4.1|Feedback Mode|Feedback 1||6106|
+|Digital I/O (X11)<br>+24 V<br>+24 V<br>D I1<br>D I2<br>DI/DO1<br>DI/DO2<br>D I3<br>D I4|iC7|11<br>12<br>13<br>14<br>17<br>18<br>15<br>16|Start/Stop<br>Coast Inverse||e30bm599.11||||
+|---|---|---|---|---|---|---|---|---|
+|GND||19|||||||
+|GND||20|||||||
+|Analog I/O (X12)<br>AO1<br>+10 V<br>AI 1<br>AI 2<br>GND||32<br>31<br>33<br>34<br>35|4 - 20 mA|Feedback Signal|||||
+|(X102)<br>Relay 1||01<br>02<br>03|Drive ready||||||
+|(X102)<br>Relay 2||04<br>05<br>06|Fault||||||
 
 **Figure 72: Wiring Diagram for Pressure Control**
 
 **Table 20: Settings for Pressure Control**
+
+|**Index**||**Parameter**||||**Setting**|**Unit**|**Parameter**<br>**number**|
+|---|---|---|---|---|---|---|---|---|
+|Operation mode settings and digital inputs for commands|||||||||
+|5.5.6.9||Combined Coast Inverse Input A||||**Fieldbus coast**||4724|
+|5.5.6.10||Combined Coast Inverse Input B||||**Integrated I/O T18 Digital Input**||4744|
+|5.4.2.16||Operation Mode||||**Process control**||2500|
+|5.5.2.1||Control Place Selection||||Combined Control||114|
+|5.5.6.1||Combined Start Input A||||Fieldbus Start||4722|
+|5.5.6.2||Combined Start Input B||||Integrated I/O T13 Digital Input||4742|
+|5.5.6.3||Advanced Start Logic||||**OR**||1933|
+|8.2.3||Speed Unit||||Hz||2813|
+|5.8.3.1||Maximum Speed Limit||||50|Hz|1729|
+|5.8.3.3||Minimum Speed Limit||||0|Hz|1722|
+|**5.10.2.3**||**Process Unit**||||**bar**||**6628**|
+|Source, range, and terminal settings for the reference signal|||||||||
+|5.5.6.20||Cmb. Process Reference Source||||**Fieldbus reference, Preset reference**||6054|
+|5.10.2.4||Process Input Max. Limit||||**5**|bar|6013|
+|5.10.2.5||Process Input Min. Limit||||0|bar|6014|
+|5.10.3.9||Preset Process Reference Selector||||Preset 1||6032|
+|**5.10.3.13**||**Preset Process Ref. 1**||||**Entered value**|**bar**|**6037**|
+|Range and terminal settings for the feedback signal|||||||||
+|5.10.4.1||Feedback Mode||||Feedback 1||6106|
 
 <span id="page-88"></span>
 

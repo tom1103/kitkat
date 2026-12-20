@@ -536,33 +536,38 @@ L'utilisation du variateur convient sur un circuit capable de délivrer un coura
 
 ## 7.4 Puissance et données du moteur
 
-|Puissance du moteur (U, V, W)||
-|---|---|
-|Tension de sortie|0-100 % de la tension d'alimentation|
-|fréquence sortie|0-590 Hz<sup>1)</sup>|
-|Fréquence de sortie en mode Flux|0-300 Hz|
-|Commutation sur la sortie|Illimitée|
-|Temps de rampe|0,01-3 600 s|
-|1) Dépend de la tension et de la puissance<br>Caractéristiques de couple||
-|Couple de démarrage (couple constant)|Maximum 150 % pendant 60 s<sup>1), 2)</sup>|
-|Surcouple (couple constant)<br>1) Le pourcentage se réfère au courant nominal du variateur.<br>2) Une fois toutes les 10 minutes.|Maximum 150 % pendant 60 s<sup>1), 2)</sup>|
-|7.5 Conditions ambiantes<br>Environnement||
-|Boîtiers E1/F1/F2/F3/F4/F8/F9/F10/F11/F12/F13|IP21/Type 1, IP54/Type 12|
-|Boîtier E2|IP00/Châssis|
-|Essai de vibration|1,0g|
-|Humidité relative<br>5-95 % (CEI 721-3-3 ; classe 3|K3 (sans condensation) pendant le fonctionnement)|
-|Environnement agressif (CEI 60068-2-43) test H2S|Classe Kd|
-|Gaz agressifs (CEI 60721-3-3)|Classe 3C3|
-|Méthode d'essai conforme à CEI 60068-2-43|H2S (10jours)|
-|Température ambiante (en mode de commutation SFAVM)||
-|- avec déclassement|Maximum 55°C (131°F)<sup>1)</sup>|
-|- avec puissance de sortie totale des moteurs EFF2 typiques (jusqu'à 90 %|du courant de sortie)<br>Maximum 50°C (122°F)<sup>1)</sup>|
-|- avec courant de sortie FC continu max.|Maximum 45°C (113°F)<sup>1)</sup>|
-|Température ambiante min. en pleine exploitation|0°C (32°F)|
-|Température ambiante min. en exploitation réduite|-10°C (14°F)|
-|Température durant le stockage/transport|-25 à +65/70°C (13 à 149/158°F)|
+|Puissance du moteur (U, V, W)|||||||
+|---|---|---|---|---|---|---|
+|Tension de sortie||0-100 % de la tension d'alimentation|||||
+|fréquence sortie|||||0-590 Hz 1)||
+|Fréquence de sortie en mode Flux|||||0-300 Hz||
+|Commutation sur la sortie|||||Illimitée||
+|Temps de rampe|||||0,01-3 600 s||
+|1) Dépend de la tension et de la puissance|||||||
+|Caractéristiques de couple|||||||
+|Couple de démarrage (couple constant)|||Maximum 150 % pendant 60 s 1), 2)||||
+|Surcouple (couple constant)|||Maximum 150 % pendant 60 s 1), 2)||||
+|1) Le pourcentage se réfère au courant nominal du variateur.|||||||
+|2) Une fois toutes les 10 minutes.|||||||
 
 ## 7.5 Conditions ambiantes
+
+|Environnement|||||||
+|---|---|---|---|---|---|---|
+|Boîtiers E1/F1/F2/F3/F4/F8/F9/F10/F11/F12/F13||||IP21/Type 1, IP54/Type 12|||
+|Boîtier E2|||||IP00/Châssis||
+|Essai de vibration||||||1,0 g|
+|Humidité relative|5-95 % (CEI 721-3-3 ; classe 3K3 (sans condensation) pendant le fonctionnement)||||||
+|Environnement agressif (CEI 60068-2-43) test H 2 S|||||Classe Kd||
+|Gaz agressifs (CEI 60721-3-3)|||||Classe 3C3||
+|Méthode d'essai conforme à CEI 60068-2-43|||||H2S (10 jours)||
+|Température ambiante (en mode de commutation SFAVM)|||||||
+|- avec déclassement||||Maximum 55 ° C (131 ° F) 1)|||
+|- avec puissance de sortie totale des moteurs EFF2 typiques (jusqu'à 90 % du courant de sortie)||||Maximum 50 ° C (122 ° F) 1)|||
+|- avec courant de sortie FC continu max.||||Maximum 45 ° C (113 ° F) 1)|||
+|Température ambiante min. en pleine exploitation|||||0 ° C (32 ° F)||
+|Température ambiante min. en exploitation réduite|||||-10 ° C (14 ° F)||
+|Température durant le stockage/transport|||-25 à +65/70 ° C (13 à 149/158 ° F)||||
 
 <span id="page-55"></span>
 
@@ -707,7 +712,7 @@ L'alimentation 24 V CC est isolée galvaniquement de la tension d'alimentation (
 |Charge maximale sur les bornes (CC-1)<sup>1)</sup>sur 1-3 (NF) (charge résistive)|50 V CC, 2 A|
 |Charge maximale sur les bornes (CC-13)<sup>1)</sup>sur 1-3 (NF) (charge inductive)|24 V CC, 0,1 A|
 |Charge minimale sur les bornes sur 1-3 (NF), 1-2 (NO)|24 V CC 10 mA, 24 V CA 2 mA|
-|Environnement conforme à la norme EN 60664-1<br>Catégori|e de surtension III/degré de pollution 2|
+|Environnement conforme à la norme EN 60664-1<br>Catégorie de surtension III/degré de pollution 2||
 |**N° de borne relais 02**|4-6 (interruption), 4-5 (établissement)|
 |Charge maximale sur les bornes (CA-1)<sup>1)</sup>sur 4-5 (NO) (charge résistive)<sup>2), 3)</sup>|400 V CA, 2 A|
 |Charge maximale sur les bornes (CA-15)<sup>1)</sup>sur 4-5 (NO) (charge inductiveàcosφ0,4)|240 V CA, 0,2 A|
@@ -718,7 +723,7 @@ L'alimentation 24 V CC est isolée galvaniquement de la tension d'alimentation (
 |Charge maximale sur les bornes (CC-1)<sup>1)</sup>sur 4-6 (NF) (charge résistive)|50 V CC, 2 A|
 |Charge maximale sur les bornes (CC-13)<sup>1)</sup>sur 4-6 (NF) (charge inductive)|24 V CC, 0,1 A|
 |Charge minimale sur les bornes sur 4-6 (NF), 4-5 (NO)|24 V CC 10 mA, 24 V CA 2 mA|
-|Environnement conforme à la norme EN 60664-1<br>Catégori|e de surtension III/degré de pollution 2|
+|Environnement conforme à la norme EN 60664-1<br>Catégorie de surtension III/degré de pollution 2||
 |Les contacts de relais sont isolés galvaniquement du reste du circuit par une isolation ren<br>1) CEI 60947 parties 4 et 5.<br>2) Catégorie de surtension II.<br>3) Applications UL 300 V CA 2 A.|forcée (PELV).|
 |Carte de commande, sortie +10 V CC||
 |N° de borne|50|

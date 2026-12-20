@@ -69,37 +69,48 @@ Indique la sortie du contrôleur de process en Hz. Il s’agit de la référence
 
 <span id="page-225"></span>
 
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 |---|---|---|---|
-|**5.10.1.3 Valeur de**<br>ffiche la valeur réelle<br>**Valeur par défaut :**|**consigne**<br>de la consigne.<br>NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**<br>**paramètre :**|6092|**Unité :**|–|
-|**Type de données :**<br>**5.10.1.4 Valeur de**|REAL<br>**retour**|**Type d’accès :**|Lecture seule|
-|ffiche la valeur réelle<br>**Valeur par défaut :**|du retour.<br>NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**<br>**paramètre :**|6090|**Unité :**|UnitéDeProcessPersonnalisée|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**5.10.1.5 Valeur de**<br>ffiche la valeur réelle<br>**Valeur par défaut :**|**l’anticipation avancée**<br>de l'anticipation avancée.<br>NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**<br>**paramètre :**|6086|**Unité :**|–|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**5.10.1.6 Valeur re**<br>ndique la valeur réell<br>**Valeur par défaut :**|**tour 1**<br>e du retour 1.<br>NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**|6080|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.3 Valeur de consigne
 
 Affiche la valeur réelle de la consigne.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6092|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 ### P 5.10.1.4 Valeur de retour
 
 Affiche la valeur réelle du retour.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|6090|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.5 Valeur de l’anticipation avancée
 
 Affiche la valeur réelle de l'anticipation avancée.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6086|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 ### P 5.10.1.6 Valeur retour 1
 
 Indique la valeur réelle du retour 1.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6080|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.7 Valeur retour 2
 
@@ -122,16 +133,18 @@ Affiche la valeur de la référence de process donnée par le panneau de command
 
 <span id="page-226"></span>
 
-|**Type de données :**<br>**5.10.1.10 Contrôl**|REAL<br>**eur de process activé**|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 |---|---|---|---|
-|ndique si le contrôleu<br>**Valeur par défaut :**|r de process est actif ou non.<br>NA|**Type de paramètre :**|Sélection|
-|**Numéro de**|6053|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.10 Contrôleur de process activé
 
 Indique si le contrôleur de process est actif ou non.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|6053|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture seule|
 
 ![](../../_img/p0226-05.png){width=362px}
 
@@ -282,24 +295,31 @@ Configurer la référence de process min. pour l’entrée.
 
 <span id="page-229"></span>
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (-1000000 à 1000000)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|6047|**Unité :**|UnitéDeProcessPersonnalisée|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|**5.10.3.6 Maximu**<br>onfigurer la référenc<br>**Valeur par défaut :**|**m référence de process 1**<br>e de process max. pour l’entrée.<br>10|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**<br>**paramètre :**|6048|**Unité :**|UnitéDeProcessPersonnalisée|
-|**Type de données :**<br>**5.10.3.7 Minimum**|REAL<br>**référence de process 2**|**Type d’accès :**|Lecture/écriture|
-|onfigurer la référenc<br>**Valeur par défaut :**|e de process min. pour l’entrée.<br>–|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**<br>**paramètre :**|6033|**Unité :**|UnitéDeProcessPersonnalisée|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|6047|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.3.6 Maximum référence de process 1
 
 Configurer la référence de process max. pour l’entrée.
 
+|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6048|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+
 ### P 5.10.3.7 Minimum référence de process 2
 
 Configurer la référence de process min. pour l’entrée.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6033|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.3.8 Maximum référence de process 2
 
@@ -420,16 +440,18 @@ Configurer la valeur de la référence prédéfinie.
 
 #### Description des paramètres
 
-|**Type de données :**<br>**5.10.3.21 Temps**|REAL<br>**Type d’accès :**<br>**de montée de la rampe référence de process**|Lecture/écriture|
-|---|---|---|
-|onfigurer la vitesse d<br>**Valeur par défaut :**|e montée de la rampe pour atteindre le point de consigne.<br>10000<br>**Type de paramètre :**|Plage (0 à 1000000)|
-|**Numéro de**|6005<br>**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**|REAL<br>**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|---|---|---|---|
 
 ### P 5.10.3.21 Temps de montée de la rampe référence de process
 
 Configurer la vitesse de montée de la rampe pour atteindre le point de consigne.
+
+|**Valeur par défaut :**|10000|**Type de paramètre :**|Plage (0 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6005|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.3.22 Temps de descente de la rampe référence de process
 
@@ -482,20 +504,23 @@ Sélectionner la fonction pour combiner les retours 1 et 2.
 
 <span id="page-233"></span>
 
-|**Numéro de**|6008|**Unité :**<br>–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|Retour 1|Utiliser uniquement la valeur de la source du retour 1.|
-|1|Retour 2|Utiliser uniquement la valeur de la source du retour 2.|
-|2|Somme|Ajouter des références des sources 1 et 2 ensemble.|
-|3|Différence|Soustraire la source 2 de la source 1.|
-|4|Moyenne|Valeur moyenne des sources 1 et 2.|
-|5|Minimum|Utiliser la valeur la plus basse des sources 1 et 2.|
-|6|Maximum|Utiliser la valeur la plus élevée des sources 1 et 2.|
+|**Numéro de**|6008|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Retour 1|Utiliser uniquement la valeur de la source du retour 1.||
+|1|Retour 2|Utiliser uniquement la valeur de la source du retour 2.||
+|2|Somme|Ajouter des références des sources 1 et 2 ensemble.||
+|3|Différence|Soustraire la source 2 de la source 1.||
+|4|Moyenne|Valeur moyenne des sources 1 et 2.||
+|5|Minimum|Utiliser la valeur la plus basse des sources 1 et 2.||
+|6|Maximum|Utiliser la valeur la plus élevée des sources 1 et 2.||
 
 ### P 5.10.4.2 Type retour 1
 
@@ -537,22 +562,28 @@ Configurer la valeur de mise à l’échelle min. du retour.
 
 <span id="page-234"></span>
 
-|**Type de données :**<br>**5.10.4.5 Entrée an**<br>électionner l’entrée o|REAL<br>**alogique retour 1**<br>u une valeur fixe prédéfinie pour le retour.|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 |---|---|---|---|
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|6027|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
-|**5.10.4.6 Conversi**<br>électionner une fonc<br>**Valeur par défaut :**|**on retour 1**<br>tion de conversion pour le retour.<br>0 (Linéaire)|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|6009|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.4.5 Entrée analogique retour 1
 
 Sélectionner l’entrée ou une valeur fixe prédéfinie pour le retour.
 
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|6027|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+
 ### P 5.10.4.6 Conversion retour 1
 
 Sélectionner une fonction de conversion pour le retour.
+
+|**Valeur par défaut :**|0 (Linéaire)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|6009|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 
@@ -566,17 +597,20 @@ Voici les sélections pour le paramètre.
 
 Sélectionner le type de retour.
 
-|**Valeur par défaut :**|0 (Retour désactivé)|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|0 (Retour désactivé)|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**|6022|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
-|0|Retour désactivé|||
-|1|Borne de retour analogique|Utiliser la valeur de retour de l’|entrée analogique.|
-|2|Retour bus de terrain|Utiliser la valeur de retour du b|us de terrain.|
+|**Numéro de**|6022|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Retour désactivé|||
+|1|Borne de retour analogique|Utiliser la valeur de retour de l’entrée analogique.||
+|2|Retour bus de terrain|Utiliser la valeur de retour du bus de terrain.||
 
 ### P 5.10.4.8 Maximum retour 2
 
@@ -589,16 +623,18 @@ Configurer la valeur de mise à l’échelle max. du retour.
 
 <span id="page-235"></span>
 
-|**Type de données :**<br>**5.10.4.9 Minimum**|REAL<br>**retour 2**|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 |---|---|---|---|
-|onfigurer la valeur d<br>**Valeur par défaut :**|e mise à l’échelle min. du retour.<br>–|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**|6018|**Unité :**|UnitéDeProcessPersonnalisée|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.4.9 Minimum retour 2
 
 Configurer la valeur de mise à l’échelle min. du retour.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6018|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.4.10 Entrée analogique retour 2
 
@@ -649,17 +685,20 @@ Configurer le gain proportionnel du contrôleur du PID.
 
 <span id="page-236"></span>
 
-|**Numéro de**<br>**paramètre :**|6065|**Unité :**|–|
+|**Numéro de**|6065|**Unité :**|–|
 |---|---|---|---|
-|**Type de données :**<br>**5.10.5.2 Temps d’**<br>onfigurer le temps d|REAL<br>**intégration**<br>’intégration du contrôleur du PID.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0 à 1000000)|
-|**Numéro de**|6058|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.5.2 Temps d’intégration
 
 Configurer le temps d’intégration du contrôleur du PID.
+
+|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6058|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.10.5.3 Réinitialisation intégrale
 
@@ -785,18 +824,22 @@ Configurer la valeur de mise à l’échelle du controleur de l'anticipation ava
 
 Sélectionner la source de référence pour le contrôleur d'anticipation avancée.
 
-|**Valeur par défaut :**|0 (Aucun)|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|6019|**Unité :**<br>–|
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|Aucun|Aucune source sélectionnée.|
-|1|Entrée référence 1|Utiliser la référence de la référence 1 E/S.|
-|2|Entrée référence 2|Utiliser la référence de la référence E/S 2.|
-|3|Référence d’entrée analogique 1+2|Utiliser la somme des valeurs des sources E/S 1 et 2 comme source<br>de référence.|
-|4|Référence du bus de terrain|Utiliser la valeur du bus de terrain comme source de référence.|
+|**Valeur par défaut :**|0 (Aucun)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|6019|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Aucun|Aucune source sélectionnée.||
+|1|Entrée référence 1|Utiliser la référence de la référence 1 E/S.||
+|2|Entrée référence 2|Utiliser la référence de la référence E/S 2.||
+|3|Référence d’entrée analogique 1+2|Utiliser la somme des valeurs des sources E/S 1 et 2 comme source<br>de référence.||
+|4|Référence du bus de terrain|Utiliser la valeur du bus de terrain comme source de référence.||
 
 ### P 5.10.6.5 Entrée référence de l'anticipation avancée 1
 

@@ -107,15 +107,17 @@ View the temperature sensor type detected at input X48/10.
 
 <span id="page-679"></span>
 
-|**Data type:**<br>et the alarm fun|Uint8<br>ction.|**Change during operation:**|True|
+|**Data type:**|Uint8|**Change during operation:**|True|
 |---|---|---|---|
+
+Set the alarm function.
+
 |**Option**|**Name**|**Description**||
+|---|---|---|---|
 |[0]|Off|||
 |[2]|Stop|||
 |[5]*|Stop and trip|||
 |[27]|Forced stop and trip|||
-
-Set the alarm function.
 
 ## 6.34.2 35-1* Temp. Input X48/4
 

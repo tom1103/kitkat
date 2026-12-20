@@ -92,14 +92,16 @@ This parameter shows the mean and 3 standard deviations of stator winding readin
 |**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>his parameter shows|Uint16<br>the average of stator winding|**Change during operation:**<br>readings for the active baseline.|True|
-|**7-09 Actual Min**<br>**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|True|
 
 This parameter shows the average of stator winding readings for the active baseline.
 
 ### 47-09 Actual Min
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 The parameter shows the minimum value of motor stator windings for active baseline.
 
@@ -148,14 +150,16 @@ This parameter shows the average of stator winding readings for the previous bas
 
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
-|**Data type:**<br>he parameter show<br>**7-15 Previous C**|Uint16<br>s the minimum value of motor<br>**ounter**|**Change during operation:**<br>stator windings for previous baseline.|True|
-|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 The parameter shows the minimum value of motor stator windings for previous baseline.
 
 ### 47-15 Previous Counter
+
+|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the previous minutes to capture monitoring values for speed points.
 
@@ -390,20 +394,24 @@ This parameter shows the maximum value for load envelope readings for the previo
 
 |**Data type:**|Uint16|**Change during operation:**|False|
 |---|---|---|---|
-|his parameter sho<br>**7-40 Previous M**<br>**Default value:**|ws the mean and 3 standard deviat<br>**ean**<br>0%|ions of load envelope readings for the previou<br>**Parameter type:**|s baseline.<br>Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>his parameter sho<br>**7-41 Previous M**|Uint16<br>ws the average of load envelope re<br>**ean - 3 Std. Dev.**|**Change during operation:**<br>adings for the previous baseline.|False|
-|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows the mean and 3 standard deviations of load envelope readings for the previous baseline.
 
 ### 47-40 Previous Mean
 
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
+
 This parameter shows the average of load envelope readings for the previous baseline.
 
 ### 47-41 Previous Mean - 3 Std. Dev.
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows the mean minus 3 standard deviations of load envelope readings for the previous baseline.
 
@@ -510,14 +518,16 @@ This parameter shows the average of Sensor 1 readings for the previous baseline.
 
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
-|**Data type:**<br>he parameter show<br>**7-53 Previous C**|Uint16<br>s the minimum value of Sensor 1 for the<br>**ounter**|**Change during operation:**<br>previous baseline.|False|
-|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the minimum value of Sensor 1 for the previous baseline.
 
 ### 47-53 Previous Counter
+
+|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the previous minutes to capture monitoring values for Sensor 1.
 
@@ -692,15 +702,17 @@ This parameter shows the mean and 3 standard deviations of Sensor 3 readings for
 
 <span id="page-690"></span>
 
-|**Data type:**<br>his parameter shows t<br>**7-72 Previous Min**|Uint16<br>**Change during operation:**<br>he average of Sensor 3 readings for the previous baseline.|False|
-|---|---|---|
-|**Default value:**|0%<br>**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups<br>**Conversion index:**|-2|
-|**Data type:**|Uint16<br>**Change during operation:**|False|
+|**Data type:**|Uint16|**Change during operation:**|False|
+|---|---|---|---|
 
 This parameter shows the average of Sensor 3 readings for the previous baseline.
 
 ### 47-72 Previous Min
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the minimum value of Sensor 3 for the previous baseline.
 
@@ -874,14 +886,16 @@ The parameter shows the maximum value of the previous baseline statistical data 
 
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
-|**Data type:**<br>he parameter sho<br>**7-91 Previous M**|Uint16<br>ws the mean + 3 standard deviat<br>**ean**|**Change during operation:**<br>ion value of the previous baseline statistical data|False<br>captured for cavitation|
-|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the mean + 3 standard deviation value of the previous baseline statistical data captured for cavitation values.
 
 ### 47-91 Previous Mean
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the mean value of the previous baseline statistical data captured for cavitation values.
 

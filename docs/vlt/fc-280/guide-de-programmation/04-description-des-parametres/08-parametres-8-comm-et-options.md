@@ -10,9 +10,9 @@
 
 |**8-42  PC  i**|**D Write Configuration**||
 |---|---|---|
-|Sélectionn|er les paramètres à attribuer aux télégra|mmes des|
+|Sélectionner les paramètres à attribuer aux télégrammes des|||
 |<br>PCD. Nom<br>télégramm<br>inscrites d<br>de donné|<br>bre de PCD disponibles en fonction du t<br>e. Les valeurs contenues dans les PCD s<br>ans les paramètres sélectionnés sous for<br>es.|<br>ype de<br>ont ensuite<br>me de valeurs|
-|**Option:**|**F**|**onction:**|
+|**Option:**|**Fonction:**||
 |[3]|[341] Ramp 1 Ramp up time||
 |[4]|[342] Ramp 1 Ramp down time||
 |[5]|[351] Ramp 2 Ramp up time||

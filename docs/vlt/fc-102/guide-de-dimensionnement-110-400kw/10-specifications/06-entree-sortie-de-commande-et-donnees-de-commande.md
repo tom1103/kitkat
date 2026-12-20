@@ -59,7 +59,7 @@ Les entrées analogiques sont isolées galvaniquement de la tension d’alimenta
 |Résistance max. à la masse de la sortie analogique|500Ω|
 |Précision de la sortie analogique|Erreur maximale : 0,8 % de l'échelle totale|
 |Résolution de la sortie analogique|8 bits|
-|La sortie analogique est isolée galvaniquement de la tension d'alimentation (P|ELV) et d'autres bornes haute tension.|
+|La sortie analogique est isolée galvaniquement de la tension d'alimentation (PELV) et d'autres bornes haute tension.||
 |Carte de commande, communication série RS485||
 |N° de borne|68 (P, TX+, RX+), 69 (N, TX-, RX-)|
 |Borne n° 61|Commun des bornes 68 et 69|
@@ -103,7 +103,7 @@ L’alimentation 24 V CC est isolée galvaniquement de la tension d’alimentati
 |Charge maximale sur les bornes (CC-1)<sup>1)</sup>sur 1-3 (NF) (charge résistive)|50 V CC, 2 A|
 |Charge maximale sur les bornes (CC-13)<sup>1)</sup>sur 1-3 (NF) (charge inductive)|24 V CC, 0,1 A|
 |Charge minimale sur les bornes sur 1-3 (NF), 1-2 (NO)|24 V CC 10 mA, 24 V CA 2 mA|
-|Environnement conforme à la norme EN 60664-1<br>Catégori|e de surtension III/degré de pollution 2|
+|Environnement conforme à la norme EN 60664-1<br>Catégorie de surtension III/degré de pollution 2||
 |**N° de borne relais 02**|4-6 (interruption), 4-5 (établissement)|
 |Charge maximale sur les bornes (CA-1)<sup>1)</sup>sur 4-5 (NO) (charge résistive)<sup>2), 3)</sup>|400 V CA, 2 A|
 |Charge maximale sur les bornes (CA-15)<sup>1)</sup>sur 4-5 (NO) (charge inductiveàcosφ0,4)|240 V CA, 0,2 A|
@@ -114,7 +114,7 @@ L’alimentation 24 V CC est isolée galvaniquement de la tension d’alimentati
 |Charge maximale sur les bornes (CC-1)<sup>1)</sup>sur 4-6 (NF) (charge résistive)|50 V CC, 2 A|
 |Charge maximale sur les bornes (CC-13)<sup>1)</sup>sur 4-6 (NF) (charge inductive)|24 V CC, 0,1 A|
 |Charge minimale sur les bornes sur 4-6 (NF), 4-5 (NO)|24 V CC 10 mA, 24 V CA 2 mA|
-|Environnement conforme à la norme EN 60664-1<br>Catégori|e de surtension III/degré de pollution 2|
+|Environnement conforme à la norme EN 60664-1<br>Catégorie de surtension III/degré de pollution 2||
 |Les contacts de relais sont isolés galvaniquement du reste du circuit par une isolation ren<br>1) CEI 60947 parties 4 et 5.<br>2) Catégorie de surtension II.<br>3) Applications UL 300 V CA 2 A.|forcée (PELV).|
 |Carte de commande, sortie +10 V CC||
 |N° de borne|50|

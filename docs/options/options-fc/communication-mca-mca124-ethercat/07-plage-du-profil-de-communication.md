@@ -49,7 +49,7 @@ Tableau 7.1 Aperçu des objets de communication
 
 Cet objet décrit le type de dispositif et sa fonctionnalité. Il comporte un champ de 16 bits décrivant le profil de dispositif utilisé et un autre champ de 16 bits fournissant des informations complémentaires sur la fonctionnalité optionnelle du dispositif.
 
-|Informations c|omplémentaires|Numéro de|profil de|
+|Informations complémentaires||Numéro de|profil de|
 |---|---|---|---|
 |||dispositif||
 |Bits de mode|Bits de type|Bits||

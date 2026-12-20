@@ -532,17 +532,21 @@ Configurer le point (en % du courant nominal du moteur) auquel l’inductance Ld
 
 <span id="page-119"></span>
 
-|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (0 à 300)|
+|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (0 à 300)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|426|**Unité :**|%|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
-|**4.2.4.6 Inductanc**<br>onfigurer l’inductanc<br>**Valeur par défaut :**|**e de l’axe q - Lq**<br>e non saturée de l’axe q du mote<br>85.00|ur. Remplacé par AMA.<br>**Type de paramètre :**|Plage (0.00 à 1000.00)|
-|**Numéro de**<br>**paramètre :**|427|**Unité :**|mH|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
+|**Numéro de**|426|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
 
 #### P 4.2.4.6 Inductance de l’axe q - Lq
 
 Configurer l’inductance non saturée de l’axe q du moteur. Remplacé par AMA.
+
+|**Valeur par défaut :**|85.00|**Type de paramètre :**|Plage (0.00 à 1000.00)|
+|---|---|---|---|
+|**Numéro de**|427|**Unité :**|mH|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
 
 #### P 4.2.4.7 Inductance de l’axe q Lq-Sat
 
@@ -746,17 +750,21 @@ Configurer le point de tension 1 de la courbe U/f.
 
 Configurer le point de tension 2 de la courbe U/f.
 
-|**Valeur par défaut :**|160|**Type de paramètre :**|Plage (0 à \*)|
+|**Valeur par défaut :**|160|**Type de paramètre :**|Plage (0 à \*)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2602|**Unité :**|V|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|**4.3.2.4 Point de te**<br>onfigurer le point de<br>**Valeur par défaut :**|**nsion 3**<br>tension 3 de la courbe U/f.<br>240|**Type de paramètre :**|Plage (0 à \*)|
-|**Numéro de**<br>**paramètre :**|2603|**Unité :**|V|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|2602|**Unité :**|V|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 4.3.2.4 Point de tension 3
 
 Configurer le point de tension 3 de la courbe U/f.
+
+|**Valeur par défaut :**|240|**Type de paramètre :**|Plage (0 à \*)|
+|---|---|---|---|
+|**Numéro de**|2603|**Unité :**|V|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 4.3.2.5 Point de tension 4
 
@@ -946,17 +954,21 @@ Configurer la référence du courant nominal du moteur en % du courant nominal d
 
 Configurer la vitesse en dessous de laquelle le contrôle courant minimal à faible vitesse est utilisée.
 
-|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (1 à \*)|
+|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (1 à \*)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2838|**Unité :**|Hz|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|**4.3.3.11 Gain de t**<br>onfigurer le gain de<br>**Valeur par défaut :**|**ension du contrôle injection HF**<br>tension pour l’injection HF par rapport à la<br>100|tension recommandée.<br>**Type de paramètre :**|Plage (5 à 2000)|
-|**Numéro de**<br>**paramètre :**|2821|**Unité :**|%|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|2838|**Unité :**|Hz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 4.3.3.11 Gain de tension du contrôle injection HF
 
 Configurer le gain de tension pour l’injection HF par rapport à la tension recommandée.
+
+|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (5 à 2000)|
+|---|---|---|---|
+|**Numéro de**|2821|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 4.3.3.12 Largeur de bande du contrôle d'injection HF
 
@@ -1088,31 +1100,35 @@ Configurer la compensation de charge à faible vitesse en % de la chute de tensi
 
 Configurer le gain d’atténuation des résonances en % du glissement nominal pour les moteurs à induction et 0,1 fois la fréquence nominale pour les moteurs à aimants permanents.
 
-|**Valeur par défaut :**|100<br>**Type de paramètre :**|Plage (0 à 50000)|
-|---|---|---|
-|**Numéro de**|2806<br>**Unité :**|%|
-|**paramètre :**|||
-|**Type de données :**<br>**4.3.4.6 Cste temp**<br>onfigurer la constant|REAL<br>**Type d’accès :**<br>**s Tc filtre passe-haut atténuation des résonnances**<br>e de temps passe-haut de l’atténuation des résonances.|Lecture/écriture|
-|**Valeur par défaut :**|50.00<br>**Type de paramètre :**|Plage (0.00 à 100000.00)|
+|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (0 à 50000)|
+|---|---|---|---|
+|**Numéro de**|2806|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 4.3.4.6 Cste temps Tc filtre passe-haut atténuation des résonnances
 
 Configurer la constante de temps passe-haut de l’atténuation des résonances.
 
+|**Valeur par défaut :**|50.00|**Type de paramètre :**|Plage (0.00 à 100000.00)|
+|---|---|---|---|
+
 <span id="page-129"></span>
 
-|**Numéro de**|2807|**Unité :**|ms|
+|**Numéro de**|2807|**Unité :**|ms|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**4.3.4.7 Cste temp**<br>onfigurer la constant|REAL<br>**s Tc filtre passe-bas atté**<br>e de temps passe-bas de l’a|**Type d’accès :**<br>**nuation des résonance**<br>tténuation des résonances.|Lecture/écriture|
-|**Valeur par défaut :**|1,00|**Type de paramètre :**|Plage (0.00 à 100000.00)|
-|**Numéro de**|2808|**Unité :**|ms|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 4.3.4.7 Cste temps Tc filtre passe-bas atténuation des résonance
 
 Configurer la constante de temps passe-bas de l’atténuation des résonances.
+
+|**Valeur par défaut :**|1,00|**Type de paramètre :**|Plage (0.00 à 100000.00)|
+|---|---|---|---|
+|**Numéro de**|2808|**Unité :**|ms|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 4.3.4.9 Cste temps Tc filtre passe-haut atténuation des résonances (moteur synchrone)
 

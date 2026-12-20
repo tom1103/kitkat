@@ -27,6 +27,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalog  # noqa: E402
+import tablefix  # noqa: E402
 
 CONV_DIR = os.path.join(catalog.ROOT, ".pdfcache", "conv")
 OPT_DIR = os.path.join(catalog.ROOT, ".pdfcache", "opt")
@@ -97,8 +98,10 @@ def image_ref(path, img_map):
     return "![](\x01IMG/%s)%s" % (name, "{width=%dpx}" % round(w * 96 / 150) if w else "")
 
 
-def clean_page(text, edges_to_drop, img_map):
+def clean_page(text, edges_to_drop, img_map, words=None):
     text = clean_mark(text)
+    if words:
+        text = tablefix.merge_split_cells(text, words)
     text = re.sub(r"<!-- Start of picture text -->(.*?)<!-- End of picture text -->",
                   lambda m: picture_block(m, text), text, flags=re.S)
     lines = text.split("\n")
@@ -207,15 +210,40 @@ def synth_toc(pages):
         [t for t in toc if SKIP_TOC.match(t[1])]
 
 
-def skipped_pages(toc, n):
-    """Pages du sommaire imprime et de l'index alphabetique (signets SKIP_TOC)."""
+def looks_like_toc(text):
+    """Page de sommaire : la plupart des lignes finissent par un numero de page."""
+    lines = [l for l in re.split(r"\n|<br>", text) if re.search(r"[A-Za-zÀ-ÿ]{3}", l)]
+    if not lines:
+        return False
+    hits = sum(1 for l in lines if re.search(r"(\.{3,}|…)\s*\d+|[\s|]\d{1,3}\s*\|?\s*$", l))
+    return hits >= 3 and hits >= 0.4 * len(lines)
+
+
+def skipped_pages(toc, n, pages=None):
+    """Pages du sommaire imprime et de l'index alphabetique (signets SKIP_TOC).
+    `pages` (texte par page) est donne pour un sommaire reconstitue : on n'ecarte alors
+    que les pages qui ont l'allure d'un sommaire."""
+    if pages is not None:
+        out = set()
+        for _, t, p in toc:
+            if not SKIP_TOC.match(t):
+                continue
+            q = p
+            while q <= n and q < p + 15 and looks_like_toc(pages.get(q, "")):
+                out.add(q)
+                q += 1
+        return out
     entries = [(lvl, t, p) for lvl, t, p in toc if p >= 1 and t.strip()]
     out = set()
     for i, (lvl, t, p) in enumerate(entries):
         if not SKIP_TOC.match(t):
             continue
-        nxt = next((q for l2, _, q in entries[i + 1:] if l2 <= lvl and q > p), n + 1)
-        out.update(range(p, min(nxt, n + 1)))
+        # jusqu'au signet suivant, quel que soit son niveau ; sans signet suivant :
+        # l'index va jusqu'a la fin, le sommaire n'occupe que sa page. Dans tous les cas
+        # au plus quelques pages, pour ne jamais ecarter le contenu du document.
+        is_index = re.match(r"^\s*index\s*$", t, re.I)
+        nxt = next((q for _, _, q in entries[i + 1:] if q > p), n + 1 if is_index else p + 1)
+        out.update(range(p, min(nxt, n + 1, p + (30 if is_index else 15))))
     return out
 
 
@@ -383,6 +411,11 @@ def optimize_image(src, key, short, img_dir):
     return name
 
 
+def page_words(pdf, p):
+    """Mots de la page p du PDF, seulement si elle contient un tableau (cout)."""
+    return tablefix.page_words(pdf[p - 1])
+
+
 def prune_images(out_dir, img_dir):
     """Supprime les images extraites qui ne sont citees dans aucune page du document."""
     used = set()
@@ -422,14 +455,19 @@ def build_document(doc):
             img_map[f] = optimize_image(os.path.join(src_img, f), doc["key"], short, img_dir)
 
     edges = doc_edges(raw) if n >= 4 else set()
+    import pymupdf
+    pdf = pymupdf.open(os.path.join(catalog.ROOT, ".pdfcache", "pdf", doc["key"] + ".pdf"))
     toc = info["toc"]
-    if not toc:
-        toc = synth_toc({p: clean_page(raw[p], edges, img_map) for p in raw})
-    skip = skipped_pages(toc, n)
+    if toc:
+        skip = skipped_pages(toc, n)
+    else:
+        cleaned = {p: clean_page(raw[p], edges, img_map) for p in raw}
+        toc = synth_toc(cleaned)
+        skip = skipped_pages(toc, n, cleaned)
     full, page_starts = "", {}
     for p in range(1, n + 1):
         page_starts[p] = len(full)
-        body = "" if p in skip else clean_page(raw[p], edges, img_map)
+        body = "" if p in skip else clean_page(raw[p], edges, img_map, page_words(pdf, p))
         full += PAGE_MARK % p + "\n\n" + body + "\n\n"
     page_starts[n + 1] = page_starts[n + 2] = len(full)
 

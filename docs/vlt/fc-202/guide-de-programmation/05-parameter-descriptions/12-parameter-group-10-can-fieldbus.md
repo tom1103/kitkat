@@ -97,12 +97,14 @@ Select the instance (telegram) for data transmission. The instances available de
 |[1]|Instance 101/151|||
 |[2]|Instance 20/70|||
 |[3]|Instance 21/71|||
-|[6]<br>**0-11 Process Da**|Instance 102/152<br>**ta Config Write**|||
-|**Default value:**|–|**Parameter type:**|Option, Array [4]|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[6]|Instance 102/152|||
 
 ### 10-11 Process Data Config Write
+
+|**Default value:**|–|**Parameter type:**|Option, Array [4]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Select the process write data for I/O Assembly Instances 101/151. Elements [2] and [3] of this array can be selected. Elements [0] and [1] of the array are fixed.
 
@@ -156,11 +158,13 @@ Select the process write data for I/O Assembly Instances 101/151. Elements [2] a
 |[1682]|Fieldbus REF 1|||
 |[1685]|FC port CTW 1|||
 |[1686]|FC port REF 1|||
-|**0-12 Process Da**<br>**Default value:**|**ta Config Read**<br>–|**Parameter type:**|Option, Array [4]|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 10-12 Process Data Config Read
+
+|**Default value:**|–|**Parameter type:**|Option, Array [4]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Select the process read data for I/O Assembly Instances 101/151. Elements [2] and [3] of this array can be selected. Elements [0] and [1] of the array are fixed.
 
@@ -378,7 +382,7 @@ View a DeviceNet-specific warning word. One bit is assigned to every warning. Re
 |13||RX queue overrun||
 |14||TX queue overrun||
 |15||CAN overrun||
-|**10-14 Net Referen**|**ce**|||
+|**10-14 Net Reference**||||
 |**Default value:**|[0] Off|**Parameter type:**|Option|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
@@ -390,11 +394,11 @@ View a DeviceNet-specific warning word. One bit is assigned to every warning. Re
 |**Default value:**|[0] Off|**Parameter type:**|Option|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
-|<br>Select the control so|urce in instances 21/71 and 20/70.|||
+|<br>Select the control source in instances 21/71 and 20/70.||||
 |**Option**|**Name**|**Description**||
 |[0]*|Off|||
 |[1]|On|||
-|5.12.3**10-2* CO**|**S Filters**|||
+|5.12.310-2* COS Filters||||
 |**10-20 COS Filter 1**||||
 |**Default value:**|0|**Parameter type:**|Range, 0 - 65535|
 |**Setup:**|All setups|**Conversion index:**|0|
@@ -455,16 +459,18 @@ This parameter is used to activate a function that stores all parameter values i
 
 <span id="page-262"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|Deactivates the non-volatile storage function.|
-|[1]|Store edit setup|Stores all parameter values from the active setups in the non-<br>volatile memory. The selection returns to[0] Offwhen all values<br>have been stored.|
-|[2]<br>**0-32 Devicenet**|Store all setups<br>**Revision**|Stores all parameter values for all setups in the non-volatile<br>memory. The selection returns to[0] Offwhen all parameter<br>values have been stored.|
-|**Default value:**|0|**Parameter type:**<br>Readout, Array [2]|
-|**Setup:**|All setups|**Conversion index:**<br>0|
-|**Data type:**|Uint16|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|Deactivates the non-volatile storage function.||
+|[1]|Store edit setup|Stores all parameter values from the active setups in the non-<br>volatile memory. The selection returns to [0] Off when all values<br>have been stored.||
+|[2]|Store all setups|Stores all parameter values for all setups in the non-volatile<br>memory. The selection returns to [0] Off when all parameter<br>values have been stored.||
 
 ### 10-32 Devicenet Revision
+
+|**Default value:**|0|**Parameter type:**|Readout, Array [2]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 The DeviceNet revision number. This parameter is used for EDS file creation.
 

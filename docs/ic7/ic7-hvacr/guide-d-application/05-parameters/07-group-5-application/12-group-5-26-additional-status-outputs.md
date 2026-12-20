@@ -290,16 +290,18 @@ Select an output for analog signal 4.
 
 <span id="page-214"></span>
 
-|**Parameter Number:**<br>2396|**Unit:**|–|
-|---|---|---|
-|**Data Type:**<br>UINT<br>5.26.5.4.3 Analog Signal 4 Scale Minimum|**Access Type:**|Read/Write|
-|et the minimum value used for the scaling of analog signal 4.<br>**Default Value:**<br>0|**Parameter Type:**|Range (-30000 — 30000)|
-|**Parameter Number:**<br>2397|**Unit:**|–|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Parameter Number:**|2396|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 ### P 5.26.5.4.3 Analog Signal 4 Scale Minimum
 
 Set the minimum value used for the scaling of analog signal 4.
+
+|**Default Value:**|0|**Parameter Type:**|Range (-30000 — 30000)|
+|---|---|---|---|
+|**Parameter Number:**|2397|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.26.5.4.4 Analog Signal 4 Scale Maximum
 

@@ -218,7 +218,7 @@ Sélectionner [3] Process au par. 1-00 Mode Config. afin d'utiliser le régulate
 
 Le régulateur PID maintient une vitesse de moteur constante indépendamment des variations de charge sur le moteur.
 
-||**1-01 Principe Co**|**ntrôle Moteur**|||
+||**1-01 Principe Contrôle Moteur**||||
 |---|---|---|---|---|
 |**1-00 Mode Config.**|**U/f**|**Contrôle vectoriel**<br>**avancéVVC**<sup>**plus**</sup>|**Flux ss capteur**|**Flux retour moteur**|
 |[0] Boucle ouverte vit.|ACTIF|ACTIF|ACTIF|N.A.|
@@ -251,7 +251,7 @@ Tableau 3.2 résume les caractéristiques éventuellement configurables pour le 
 
 <span id="page-27"></span>
 
-|**Paramètre**|**Description de la f**|**onction**|
+|**Paramètre**|**Description de la fonction**||
 |---|---|---|
 ||Un filtre passe-bas<br>temps de filtre tro<br>régulateur PID de<br>Réglages pratiques<br>(PPR) :|atténue les oscillations du signal de retour et améliore la stabilité de l'état. Un<br>p important risque cependant de détériorer la performance dynamique du<br>vitesse.<br>du paramètre 7-06 pris selon le nombre d'impulsions par tour depuis le codeur|
 |7-06 PID vit.tps filtre|**Codeur PPR**|**7-06 PID vit.tps filtre**|
@@ -259,7 +259,7 @@ Tableau 3.2 résume les caractéristiques éventuellement configurables pour le 
 ||1024|5 ms|
 ||2048|2 ms|
 ||4096|1 ms|
-|7-07 Rapport démultiplic. ret.PID<br>vit.|Le variateur de fré|quence multiplie le retour vitesse par ce rapport.|
+|7-07 Rapport démultiplic. ret.PID<br>vit.|Le variateur de fréquence multiplie le retour vitesse par ce rapport.||
 |7-08 Facteur d'anticipation PID<br>vitesse|Le signal de référe<br>augmente laperfo|nce contourne le contrôleur de vitesse de la valeur spécifiée. Cette fonction<br>rmance dynamique de la boucle de contrôle de la vitesse.|
 |7-09 Speed PID Error Correction<br>w/ Ramp|L'erreur de vitesse<br>dépasse la valeur d|entre la rampe et la vitesse réelle est comparée au réglage de ce paramètre. Si elle<br>e ceparamètre, elle est corrigée via la rampe de manière contrôlée.|
 
@@ -269,14 +269,14 @@ Tableau 3.2 résume les caractéristiques éventuellement configurables pour le 
 
 |**Fonction**|**Paramètre**|**Réglage**|
 |---|---|---|
-|1) Veiller à ceque le moteur fonctionne correctement. Pro|céder comme suit :||
+|1) Veiller à ceque le moteur fonctionne correctement. Procéder comme suit :|||
 |Régler les paramètres du moteur conformément aux<br>données de laplaque signalétique|1-2*|Tel que spécifié par la plaque signalétique du moteur|
 |Exécuter une adaptation automatique du moteur|1-29 Adaptation<br>auto. au moteur<br>(AMA)|[1] Exécuter un AMA complet|
-|2) Vérifierque le moteur fonctionne etque le codeur est|correctement raccord|é. Procéder comme suit :|
+|2) Vérifierque le moteur fonctionne etque le codeur est|correctement raccordé. Procéder comme suit :||
 |Appuyer sur la touche [Hand On] du LCP. Vérifier que le<br>moteur fonctionne et noter son sens de rotation (qui<br>sera donc le « senspositif »).||Définir une référence positive.|
 |Aller au par.16-20 Angle moteur. Faire doucement<br>tourner le moteur dans le sens positif. La rotation doit<br>être aussi lente que possible (seulement quelques tours<br>par minute) de manière à pouvoir déterminer si la valeur<br>aupar.16-20 Angle moteuraugmente ou diminue.|16-20 Angle<br>moteur|N.A. (paramètre en lecture seule) Remarque : une valeur<br>croissante repart à 0 lorsqu'elle atteint 65535.|
 |Si le par.16-20 Angle moteurdécroît, modifier le sens de<br>rotation du codeur aupar.5-71 Sens cod.born.32 33.|5-71 Sens<br>cod.born.32 33|[1] Sens antihoraire (si le par.16-20 Angle moteurdécroît)|
-|3) Veiller à ceque les limites du variateur soient réglées s|ur des valeurs sûres.||
+|3) Veiller à ceque les limites du variateur soient réglées sur des valeurs sûres.|||
 |Définir des limites acceptables pour les références.|3-02 Référence<br>minimale<br>3-03 Réf. max.|0 tr/min (par défaut)<br>1 500 tr/min (défaut)|
 |Vérifier que les réglages des rampes correspondent aux<br>capacités du variateur et aux spécifications de fonction-<br>nement autorisées de l’application.|3-41 Temps<br>d'accél. rampe 1<br>3-42 Temps décél.<br>rampe 1|réglage par défaut<br>réglage par défaut|
 
@@ -287,10 +287,10 @@ Tableau 3.2 résume les caractéristiques éventuellement configurables pour le 
 |Définir des limites acceptables pour la vitesse et la<br>fréquence du moteur.<br>4) Configurer la commande de vitesse et sélectionner lep|4-11 Vit. mot.,<br>limite infér. [tr/<br>min]<br>4-13 Vit.mot.,<br>limite supér. [tr/<br>min]<br>4-19 Frq.sort.lim.ht<br>e<br>rincipe de contrôle d|0 tr/min (par défaut)<br>1 500 tr/min (par défaut)<br>60 Hz (valeur par défaut 132 Hz)<br>u moteur|
 |Activation de la commande de vitesse|1-00 Mode Config.|[1] Boucle fermée vit.|
 |Sélection du principe de contrôle du moteur|1-01 Principe<br>Contrôle Moteur|[3] Flux retour moteur|
-|5) Configurer la référence et la mettre à l’échellepar rapp|ort à la commande d|e vitesse|
+|5) Configurer la référence et la mettre à l’échellepar rapport à la commande de vitesse|||
 |Définir l'entrée ANA 53 comme source de référence|3-15 Ress.? Réf. 1|Inutile (par défaut)|
 |Régler l'entrée ANA 53 0 tr/min (0 V) sur 1 500 tr/min<br>(10 V)|6-1*|Inutile (par défaut)|
-|6) Configurer le signal du codeur 24 V HTL comme signal|de retourpour le co|ntrôle du moteur et de la vitesse|
+|6) Configurer le signal du codeur 24 V HTL comme signal|de retourpour le contrôle du moteur et de la vitesse||
 |Définir les entrées digitales 32 et 33 comme entrées du<br>codeur HTL|5-14 E.digit.born.32<br>5-15 E.digit.born.33|[0] Inactif (par défaut)|
 |Choisir la borne 32/33 comme signal de retour du<br>moteur|1-02 Source<br>codeur arbre<br>moteur|Inutile (par défaut)|
 |Choisir la borne 32/33 comme signal de retour du PID<br>de vitesse|7-00 PID vit.source<br>ret.|Inutile (par défaut)|

@@ -72,35 +72,33 @@ L’Illustration 10.6 présente les connecteurs de variateur amovibles. Les fonc
 
 <span id="page-154"></span>
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|---|---|---|---|
-|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et|53|Groupe de<br>paramètres 6-1*<br>Entrée ANA 1|Référence|Entrée analogique.<br>Pour tension ou<br>courant. Sélectionner|
-||||des transformateurs<br>externes. Le courant<br>de sortie maximal est|54|Groupe de<br>paramètres 6-2*<br>Entrée ANA 2|Retour|mA ou V par les<br>commutateurs A53 et<br>A54.|
-||||de 200 mA pour<br>toutes les charges de|55|–|–|Commun des entrées<br>analogiques|
-||||24 V.|||||
-|18|Paramétre 5-10<br>E.digit.born.18|[8]<br>Démarrage|Entrées digitales.|**Tableau 1**|**0.7 Descriptions d**|**es bornes d’**|**entrée/sortie analogiq**|
-|19|Paramétre 5-11|[10]||**Bornes des**|**relais**|||
-||E.digit.born.19|Inversion||||||
-|32|Paramétre 5-14<br>E.digit.born.32|[0] Inactif||RELAY 1|RELAY 2|||
-|33|Paramétre 5-15|[0] Inactif||01    02    0|3<br>04    05    0|6||
-||E.digit.born.33|||**Illtti**|**108 B d**|**li 1 t 2**||
-|27|Paramétre 5-12<br>E.digit.born.27|[2] Lâchage|Pour entrée ou sortie<br>digitale. Le réglage|**usrao**|**. ornes es**|**reas  e**||
-|29|Paramétre 5-13<br>|[14] Jogging|par défaut est Entrée.|**•**<br>R|elais 1 et 2. L’em|placement|dépend de la|
-||E.digit.born.29|||ci|nfiguration du|i  variateur Se|i    reporter aumanue|
-|20|–|–|Borne commune pour<br>les entrées digitales<br>et potentiel de 0 V<br>pour l’alimentation<br>24 V.|i<br>d’<br>**•**<br>B<br>le<br>o|i<br>utilisation.<br>ornes sur un éq<br>s instructions fo<br>ptionnel.|i  .<br>uipement in<br>urnies avec|i<br>tégré en option. Voi<br>l’équipement|
-|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>’|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-||||nest pas utilisée, un<br>cavalier est nécessaire<br>entre la borne 12 (ou<br>|01, 02, 03|Paramétre 5-40<br>Fonction relais<br>[0]|[0] Inactif|Sortie relais RT. Pour<br>tension CA ou CC et<br>des charges résistives|
-||||13) et la borne 37.<br>Cela permet au<br>variateur de|04, 05, 06|Paramétre 5-40<br>Fonction relais|[0] Inactif|<br>ou inductives.|
-||||<br>fonctionner avec les||[1]|||
-||||valeurs de program-<br>mation par défaut.|**Tableau 1**|**0.8 Descriptions d**|**es bornes de**|**relais**|
+|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|**Borne**|**Paramètre**||**Réglage**<br>**par défaut**||**Description**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|53<br>54<br>55|Groupe de<br>paramètres 6-1*<br>Entrée ANA 1<br>Groupe de<br>paramètres 6-2*<br>Entrée ANA 2<br>–||Référence<br>Retour|–|Entrée analogique.<br>Pour tension ou<br>courant. Sélectionner<br>mA ou V par les<br>commutateurs A53 et<br>A54.<br>Commun des entrées<br>analogiques||
 
 **Tableau 10.7 Descriptions des bornes d’entrée/sortie analogique**
 
-![](../_img/p0154-05.png){width=305px}
+|18|Paramétre 5-10<br>E.digit.born.18|[8]<br>Démarrage|Entrées digitales.||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|19|Paramétre 5-11|[10]||**Bornes des relais**|||||||
+|32|E.digit.born.19<br>Paramétre 5-14<br>E.digit.born.32|[0] Inactif<br>Inversion||RELAY 1||RELAY 2||||130BF156 10|
+|33|Paramétre 5-15<br>E.digit.born.33|[0] Inactif||01    02    03<br>**Illustration 10.8 Bornes des relais 1 et 2**||04    05    06|||||
+|27|Paramétre 5-12<br>E.digit.born.27|[2] Lâchage Pour entrée ou sortie|digitale. Le réglage||||||||
+|29|Paramétre 5-13|[14] Jogging|par défaut est Entrée.||||||||
 
 - Relais 1 et 2. L’emplacement dépend de la configuration du variateur. Se reporter au manuel d’utilisation.
 
+||E.digit.born.29||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|20|–|–|Borne commune pour<br>les entrées digitales||||||||
+
 - Bornes sur un équipement intégré en option. Voir les instructions fournies avec l’équipement optionnel.
+
+||||et potentiel de 0 V<br>pour l’alimentation<br>24 V.||||||||
+|---|---|---|---|---|---|---|---|---|---|---|
+|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>n’est pas utilisée, un<br>cavalier est nécessaire<br>entre la borne 12 (ou<br>13) et la borne 37.<br>Cela permet au<br>variateur de<br>fonctionner avec les<br>valeurs de program-<br>mation par défaut.|**Borne**<br>01, 02, 03<br>04, 05, 06<br>**Tableau 10.8 Descriptions des bornes de relais**|**Paramètre**<br>Paramétre 5-40<br>Fonction relais<br>[0]<br>Paramétre 5-40<br>Fonction relais<br>[1]||**Réglage**<br>**par défaut**<br>[0] Inactif<br>[0] Inactif||**Description**<br>Sortie relais RT. Pour<br>tension CA ou CC et<br>des charges résistives<br>ou inductives.||
+
+![](../_img/p0154-05.png){width=305px}
 
 **Tableau 10.6 Descriptions des bornes d’entrée/sortie digitale**
 

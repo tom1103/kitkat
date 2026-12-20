@@ -113,35 +113,38 @@ NOTE: This option is only available in FC 302. Use the result of digital input 2
 
 <span id="page-420"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[222]|Homing OK||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X.|
-|[223]|On target|NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X.|
-|[224]|Position error|NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X.|
-|[225]|Position limit||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X.|
-|[226]|Touch on target|NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X.|
-|[227]|Touch activated.|NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X.|
-|[228]|Comparator 6|Use the result of comparator 6.|
-|[229]|Comparator 7|Use the result of comparator 7.|
-|[230]|Comparator 8|Use the result of comparator 8.|
-|[231]|Comparator 9|Use the result of comparator 9.|
-|[232]|Logic rule 6|Use the result of logic rule 6.|
-|[233]|Logic rule 7|Use the result of logic rule 7.|
-|[234]|Logic rule 8|Use the result of logic rule 8.|
-|[235]|Logic rule 9|Use the result of logic rule 9.|
-|[238]|RS flipflop 8|See parameter group13-1* Comparators.|
-|[239]<br>3-02 Stop Event|RS flipflop 9|See parameter group13-1* Comparators.|
-|**Default value:**|–|**Parameter type:**<br>Option, Array [4]|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|elect the boolean (tr<br>**Option**|ue or false) input to deactivate sm<br>**Name**|art logic control.<br>**Description**|
-|[0]<br>[1]|False<br>True|For descriptions of options[0] False–[61] Logic rule 5, see<br>parameter13-01 Start Event.|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[222]|Homing OK|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
+|[223]|On target|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
+|[224]|Position error|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
+|[225]|Position limit|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
+|[226]|Touch on target|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
+|[227]|Touch activated.|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
+|[228]|Comparator 6|Use the result of comparator 6.|||
+|[229]|Comparator 7|Use the result of comparator 7.|||
+|[230]|Comparator 8|Use the result of comparator 8.|||
+|[231]|Comparator 9|Use the result of comparator 9.|||
+|[232]|Logic rule 6|Use the result of logic rule 6.|||
+|[233]|Logic rule 7|Use the result of logic rule 7.|||
+|[234]|Logic rule 8|Use the result of logic rule 8.|||
+|[235]|Logic rule 9|Use the result of logic rule 9.|||
+|[238]|RS flipflop 8|See parameter group 13-1* Comparators .|||
+|[239]|RS flipflop 9|See parameter group 13-1* Comparators .|||
 
 ## 13-02 Stop Event
 
+|**Default value:**|–|**Parameter type:**||Option, Array [4]|
+|---|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||True|
+
 Select the boolean (true or false) input to deactivate smart logic control.
+
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0]|False|For descriptions of options [0] False – [61] Logic rule 5 , see<br>parameter 13-01 Start Event .|||
+|[1]|True||||
 
 ![](../../_img/p0420-04.png){width=701px}
 

@@ -41,20 +41,24 @@ Shows the value received in PCD3 of the fieldbus telegram.
 
 |**Data type:**|Uint16|**Change during operation:**|True|
 |---|---|---|---|
-|hows the value rec<br>**4-05 PCD 5 Writ**<br>**Default value:**|eived in PCD4 of the fieldbus telegram.<br>**e to MCO**<br>0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>hows the value rec<br>**4-06 PCD 6 Writ**|Uint16<br>eived in PCD5 of the fieldbus telegram.<br>**e to MCO**|**Change during operation:**|True|
-|**Default value:**|0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the value received in PCD4 of the fieldbus telegram.
 
 ### 34-05 PCD 5 Write to MCO
 
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
+
 Shows the value received in PCD5 of the fieldbus telegram.
 
 ### 34-06 PCD 6 Write to MCO
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the value received in PCD6 of the fieldbus telegram.
 
@@ -72,14 +76,16 @@ Shows the value received in PCD7 of the fieldbus telegram.
 |**Default value:**|0|**Parameter type:**|Readout|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>hows the value rec|Uint16<br>eived in PCD8 of the fieldbus telegram.|**Change during operation:**|True|
-|**4-09 PCD 9 Writ**<br>**Default value:**|**e to MCO**<br>0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the value received in PCD8 of the fieldbus telegram.
 
 ### 34-09 PCD 9 Write to MCO
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the value received in PCD9 of the fieldbus telegram.
 
@@ -160,13 +166,15 @@ Shows the value sent in PCD6 of the fieldbus telegram.
 |**Setup:**|All setups|**Conversion index:**|0|
 |---|---|---|---|
 |**Data type:**|Uint16|**Change during operation:**|True|
-|hows the value se<br>**4-28 PCD 8 Rea**<br>**Default value:**|nt in PCD7 of the fieldbus telegram.<br>**d from MCO**<br>0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the value sent in PCD7 of the fieldbus telegram.
 
 ### 34-28 PCD 8 Read from MCO
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Shows the value sent in PCD8 of the fieldbus telegram.
 

@@ -57,7 +57,7 @@ Configure the IP default gateway of the option. Read-only if parameter 12-00 IP 
 
 <span id="page-264"></span>
 
-|**Data ty**|**pe:**<br>OctStr[4]<br>**Change during operation:**|True|
+|**Data type:<br>OctStr[4]<br>Change during operation:**||True|
 |---|---|---|
 ||**NOTE:**A power cycle is necessary after setting the IP parameters manually.||
 
@@ -112,15 +112,17 @@ This parameter is read-only. It shows the link status of the Ethernet ports. Ind
 
 <span id="page-265"></span>
 
-|**Index**|**Description**|||
-|---|---|---|---|
-|[0]*|No link|||
-|[1]|Link|||
-|**2-11 Link Duration**<br>**Default value:**|Size related|**Parameter type:**|Readout, Array [2]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|TimeDifferenceWithDateIndication|**Change during operation:**|True|
+|**Index**||**Description**|||
+|---|---|---|---|---|
+|[0]*||No link|||
+|[1]||Link|||
 
 ### 12-11 Link Duration
+
+|**Default value:**|Size related||**Parameter type:**|Readout, Array [2]|
+|---|---|---|---|---|
+|**Setup:**|All setups||**Conversion index:**|0|
+|**Data type:**|TimeDifferenceWithDateIndication||**Change during operation:**|True|
 
 Shows the duration of the present link on each port in dd:hh:mm:ss.
 
@@ -458,39 +460,45 @@ This parameter is read-only. It shows the EtherNet/IP-specific 16-bit status wor
 
 **Table 38: 16-Bit Status Word, EtherNet/IP**
 
-|**Bit**|**Description**||
-|---|---|---|
-|0|Owned||
-|1|Not used||
-|2|Configured||
-|3|Not used||
-|4|Not used||
-|5|Not used||
-|6|Not used||
-|7|Not used||
-|8|Minor recoverable fault||
-|9|Minor unrecoverable fault||
-|10|Major recoverable fault||
-|11|Major unrecoverable fault||
-|12|Not used||
-|13|Not used||
-|14|Not used||
-|15<br>**2-31 Net Reference**|Not used||
-|**Default value:**<br>[0] Off|**Parameter type:**|Option|
-|**Setup:**<br>2 setups|**Conversion index:**|–|
-|**Data type:**<br>Uint8<br>hows the reference source in instance 21/71.|**Change during operation:**|True|
-|**Option**<br>**Name**|**Description**||
-|[0]*<br>Off|||
-|[1]<br>On|||
-|**2-32 Net Control**<br>**Default value:**<br>[0] Off|**Parameter type:**|Option|
-|**Setup:**<br>2 setups|**Conversion index:**|–|
-|**Data type:**<br>Uin8|**Change during operation:**|True|
+|**Bit**||**Description**||
+|---|---|---|---|
+|0||Owned||
+|1||Not used||
+|2||Configured||
+|3||Not used||
+|4||Not used||
+|5||Not used||
+|6||Not used||
+|7||Not used||
+|8||Minor recoverable fault||
+|9||Minor unrecoverable fault||
+|10||Major recoverable fault||
+|11||Major unrecoverable fault||
+|12||Not used||
+|13||Not used||
+|14||Not used||
+|15||Not used||
 
 ### 12-31 Net Reference
 
+|**Default value:**|[0] Off|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
 #### Shows the reference source in instance 21/71.
 
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|||
+|[1]|On|||
+
 ### 12-32 Net Control
+
+|**Default value:**|[0] Off|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uin8|**Change during operation:**|True|
 
 Shows the control source in instance 21/71.
 
@@ -500,11 +508,13 @@ Shows the control source in instance 21/71.
 |---|---|---|---|
 |[0]*|Off|||
 |[1]|On|||
-|**2-33 CIP Revision**<br>**Default value:**|Size related|**Parameter type:**|Readout, Array [2]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 12-33 CIP Revision
+
+|**Default value:**|Size related|**Parameter type:**|Readout, Array [2]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 This parameter is read-only. It shows the CIP version of the option software.
 
@@ -722,9 +732,11 @@ Enables/disables the built-in FTP server.
 |[0]*|Disabled|Disable the built-in FTP server.||
 |[1]|Enabled|Enable the built-in FTP server.||
 |[2]|Enabled with TLS|||
-|**2-81 HTTP Server**<br>**Default value:**|[0] Disabled|**Parameter type:**|Option|
 
 ### 12-81 HTTP Server
+
+|**Default value:**|[0] Disabled|**Parameter type:**|Option|
+|---|---|---|---|
 
 ![](../_img/p0276-16.png){width=701px}
 
@@ -736,42 +748,44 @@ Enables/disables the built-in FTP server.
 |Enables/disables th<br>**Option**|e built-in HTTP (web) server.<br>**Name**|**Description**||
 |[0]*|Disabled|Disable the built-in HTTP (web|) server.|
 |[1]|Enabled|Enable the built-in HTTP (web)|server.|
-|**12-82 SMTP Serv**|**ice**|||
+|**12-82 SMTP Service**||||
 |**Default value:**|[0] Disabled|**Parameter type:**|Option|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**<br>Enables/disables th<br>|Uint8<br>e built-in SMTP (e-mail) service on the option.<br>|**Change during operation:**<br>|True|
 |**Option**|**Name**|**Description**||
-|[0]*|Disabled|Disable the SMTP (e-mail) serv|ice on the option.|
-|[1]|Enabled|Enable the SMTP (e-mail) servi|ce on the option.|
-|**12-83 SNMP Age**|**nt**|||
+|[0]*|Disabled|Disable the SMTP (e-mail) service on the option.||
+|[1]|Enabled|Enable the SMTP (e-mail) service on the option.||
+|**12-83 SNMP Agent**||||
 |**Default value:**|[1] Enabled|**Parameter type:**|Option|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |Use this parameter<br>**Option**|to either enable or disable the SNMP agent.<br>**Name**|**Description**||
 |[0]|Disabled|Disable the SNMP agent.||
 |[1]*|Enabled|Enable the SNMP agent.||
-|**12-84 Address C**|**onflict Detection**|||
+|**12-84 Address Conflict Detection**||||
 |**Default value:**|[1] Enabled|**Parameter type:**|Option|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**<br>Use this parameter|Uint8<br>to detect and resolve IP address conflict.|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
 |[0]|Disabled|||
 |[1]*|Enabled|||
-|**12-85 ACD Last C**|**onflict**|||
+|**12-85 ACD Last Conflict**||||
 |**Default value:**|0|**Parameter type:**|Range, 0 - 2147483647|
 |**Setup:**|2 setups|**Comversion index:**|0|
 
 <span id="page-278"></span>
 
-|**Data type:**<br>he name of the IP a<br>**2-86 NTP Host S**|OctStr[35]<br>ddress causing the most recent address conflict.<br>**erver**|**Change during operation:**|True|
+|**Data type:**|OctStr[35]|**Change during operation:**|True|
 |---|---|---|---|
-|**Default value:**|0|**Parameter type:**|Range, 0 - 48|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[48]|**Change during operation:**|True|
 
 The name of the IP address causing the most recent address conflict.
 
 ### 12-86 NTP Host Server
+
+|**Default value:**|0|**Parameter type:**|Range, 0 - 48|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|VisStr[48]|**Change during operation:**|True|
 
 Enter the IPv4/IPv6 address, the FQDN, or the hostname of the NTP server.
 
@@ -810,10 +824,12 @@ Enables/disables advanced cable diagnosis function. If enabled, the distance to 
 |---|---|---|---|
 |[0]*|Disabled|||
 |[1]|Enabled|||
-|**2-91 MDI-X**<br>**Default value:**|[1] Enabled|**Parameter type:**|Option|
-|**Setup:**|2 setups|**Conversion index:**|–|
 
 ### 12-91 MDI-X
+
+|**Default value:**|[1] Enabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
 
 ![](../_img/p0278-18.png){width=701px}
 
@@ -821,15 +837,17 @@ Enables/disables advanced cable diagnosis function. If enabled, the distance to 
 
 **NOTE:** Disabling of the auto-crossover function requires crossed Ethernet cables for daisy-chaining the options.
 
-|**Option**||**Name**||**Description**|
-|---|---|---|---|---|
-|[0]||Disabled||Disables the automatic cross-over function.|
-|[1]*<br>**2-92 IGMP Snoo**|**ping**|Enabled||Enables the automatic cross-over function.|
-|**Default value:**|[1] Enabled||**Parameter type:**|Option|
-|**Setup:**|2 setups||**Conversion index:**|–|
-|**Data type:**|Uint8||**Change during oper**|**ation:**<br>True|
+|**Option**||**Name**||**Description**||
+|---|---|---|---|---|---|
+|[0]||Disabled||Disables the automatic cross-over function.||
+|[1]*||Enabled||Enables the automatic cross-over function.||
 
 ### 12-92 IGMP Snooping
+
+|**Default value:**|[1] Enabled||**Parameter type:**||Option|
+|---|---|---|---|---|---|
+|**Setup:**|2 setups||**Conversion index:**||–|
+|**Data type:**|Uint8||**Change during operation:**||True|
 
 Enabling the IGMP snooping function prevents flooding of the Ethernet protocol stack. Multicast packets are only forwarded to ports that are a member of the multicast group.
 

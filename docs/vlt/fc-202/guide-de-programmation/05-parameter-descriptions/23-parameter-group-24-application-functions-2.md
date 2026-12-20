@@ -84,7 +84,7 @@ All alarms are logged as usual, and critical emergency mode alarms are logged in
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
-|**NOTE:**Be<br>test.|fore adjusting the PID controlle|r, set parameter24-09 Emergency Mode Alarm H|andlingto[9] Trip, all alarms/|
+|**NOTE:**Be<br>test.|fore adjusting the PID controller, set parameter24-09 Emergency Mode Alarm H||andlingto[9] Trip, all alarms/|
 
 **NOTE:** If [2] Enable-run reverse is selected in parameter 24-00 Emergency Mode Function, [3] Closed loop cannot be selected in parameter 24-01 Emergency Mode Configuration.
 
@@ -221,53 +221,57 @@ Select the external reference input to be used for emergency mode. In open-loop 
 
 <span id="page-512"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[23]|Analog input X42/1||
-|[24]|Analog input X42/3||
-|[25]|Analog input X42/5||
-|[29]|Analog input X48/2||
-|[33]|PCD bus||
-|[37]|Analog input X49/1||
-|[38]|Analog input X49/3||
-|[39]|Analog input X49/5||
-|[133]|Fieldbus REF 1|A reference value can also come via selected fieldbus.|
-|**4-07 Emergency**<br>**Default value:**|**Mode Feedback Source**<br>[0] No function|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[23]|Analog input X42/1|||
+|[24]|Analog input X42/3|||
+|[25]|Analog input X42/5|||
+|[29]|Analog input X48/2|||
+|[33]|PCD bus|||
+|[37]|Analog input X49/1|||
+|[38]|Analog input X49/3|||
+|[39]|Analog input X49/5|||
+|[133]|Fieldbus REF 1|A reference value can also come via selected fieldbus.||
 
 ### 24-07 Emergency Mode Feedback Source
 
+|**Default value:**|[0] No function|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
 In emergency mode closed-loop operation, feedback is requested for the internal PID controller. Select the feedback input to be used for the feedback signal.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[1]|Analog input 53||
-|[2]|Analog input 54||
-|[3]|Pulse input 29||
-|[4]|Pulse input 33||
-|[7]|Analog input X30/11||
-|[8]|Analog input X30/12||
-|[9]|Analog input X42/1||
-|[10]|Analog input X42/3||
-|[11]|Analog input X42/5||
-|[16]|Analog input X49/1||
-|[17]|Analog input X49/3||
-|[18]|Analog input X49/5||
-|[99]|Normal feedback||
-|[100]|Bus feedback 1|Different feedback channels can be selected via fieldbus network.|
-|[101]|Bus feedback 2|Different feedback channels can be selected via fieldbus network.|
-|[102]|Bus feedback 3|Different feedback channels can be selected via fieldbus network.|
-|**4-09 Emergency**<br>**Default value:**|**Mode Alarm Handling**<br>[0] Trip+reset, critical alarms|**Parameter type:**<br>Option|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|No function|||
+|[1]|Analog input 53|||
+|[2]|Analog input 54|||
+|[3]|Pulse input 29|||
+|[4]|Pulse input 33|||
+|[7]|Analog input X30/11|||
+|[8]|Analog input X30/12|||
+|[9]|Analog input X42/1|||
+|[10]|Analog input X42/3|||
+|[11]|Analog input X42/5|||
+|[16]|Analog input X49/1|||
+|[17]|Analog input X49/3|||
+|[18]|Analog input X49/5|||
+|[99]|Normal feedback|||
+|[100]|Bus feedback 1|Different feedback channels can be selected via fieldbus network.||
+|[101]|Bus feedback 2|Different feedback channels can be selected via fieldbus network.||
+|[102]|Bus feedback 3|Different feedback channels can be selected via fieldbus network.||
 
 ### 24-09 Emergency Mode Alarm Handling
+
+|**Default value:**|[0] Trip+reset, critical alarms|**Parameter type:**|Option|
+|---|---|---|---|
 
 <span id="page-513"></span>
 
 |**Setup:**|2 setups<br>**Conversion index:**<br>–|
 |---|---|
-|**Data ty**|**pe:**<br>Uint8<br>**Change during operation:**<br>False|
+|**Data type:<br>Uint8<br>Change during operation:<br>False**||
 ||**NOTE:**Warranty-affecting alarms. Certain alarms can affect the lifetime of the drive. Should 1 of these ignored alarms<br>occur while in emergency mode, the alarms are logged and stored in the emergency-mode log.|
 ||**NOTE:**The setting in parameter14-20 Reset Modeis disregarded if emergency mode is active (see parameter group24-0*<br>Emergency Mode).|
 

@@ -176,13 +176,15 @@ View the warning number and look up its meaning in the chapter _Troubleshooting_
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Int16|**Change during operation:**|False|
-|iew an extra descri<br>**3-32 Warning Lo**<br>**Default value:**|ption of the warning.<br>**g: Time**<br>0 s|**Parameter type:**|Readout, Array [30]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
 
 View an extra description of the warning.
 
 ### 43-32 Warning Log: Time
+
+|**Default value:**|0 s|**Parameter type:**|Readout, Array [30]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|False|
 
 View the time when the logged event occurred. Time is measured in seconds from drive start-up.
 
@@ -212,10 +214,18 @@ View an extra description of the error.
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|-3|
 |**Data type:**|Int32|**Change during operation:**|False|
-|**3-36 Warning Lo**<br>**Default value:**|**g: Current Demand**<br>0%|**Parameter type:**|Readout, Array [30]|
+
+### 43-36 Warning Log: Current Demand
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [30]|
+|---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>**3-37 Warning Lo**|Uint8<br>**g: Process Ctrl Unit**|**Change during operation:**|False|
+|**Data type:**|Uint8|**Change during operation:**|False|
+
+### 43-37 Warning Log: Process Ctrl Unit
+
 |**Default value:**|[0] None|**Parameter type:**|Readout, Array [30]|
+|---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|False|
 |**Option**|**Name**|**Description**||
@@ -228,12 +238,8 @@ View an extra description of the error.
 |[20]|l/s|||
 |[21]|l/min|||
 |[22]|l/h|||
-|[23]|m<sup>3</sup>/s|||
-|[24]|m<sup>3</sup>/min|||
-
-### 43-36 Warning Log: Current Demand
-
-### 43-37 Warning Log: Process Ctrl Unit
+|[23]|m 3 /s|||
+|[24]|m 3 /min|||
 
 ![](../_img/p0641-11.png){width=702px}
 
@@ -249,7 +255,7 @@ View an extra description of the error.
 |---|---|---|---|
 |[174]|in Hg|||
 |[180]|HP|||
-|**43-38 Warning L**|**og: Speed**|||
+|**43-38 Warning Log: Speed**||||
 |**Default value:**|0 RPM|**Parameter type:**|Readout, Array [30]|
 |**Setup:**|All setups|**Conversion index:**|67|
 |**Data type:**|Int32|**Change during operation:**|False|

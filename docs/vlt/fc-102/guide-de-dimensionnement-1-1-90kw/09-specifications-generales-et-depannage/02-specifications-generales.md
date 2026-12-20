@@ -147,7 +147,7 @@ L'alimentation 24 V CC est isolée galvaniquement de la tension d'alimentation (
 |Charge max. sur les bornes(CC-1)<sup>1)</sup>sur 4-6(NF) (charge résistive)|50 V CC,2 A|
 |Charge max. sur les bornes(CC-13)<sup>1)</sup>sur 4-6(NF) (charge inductive)|24 V CC,0,1 A|
 |Charge min. sur les bornes 1-3(NF),1-2(NO),4-6(NF),4-5(NO)|24 V CC 10 mA,24 V CA 20 mA|
-|Environnement conforme à la norme EN 60664-1<br>catég|orie de surtension III/degré depollution 2|
+|Environnement conforme à la norme EN 60664-1<br>catégorie de surtension III/degré depollution 2||
 
 ## 1) CEI 60947 parties 4 et 5
 

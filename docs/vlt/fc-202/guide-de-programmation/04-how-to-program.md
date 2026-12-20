@@ -469,7 +469,7 @@ Among other features, the Function Set-ups also include parameters for selecting
 
 **Table 7: Q3-1 General Settings**
 
-||**Q3-1 Gene**|**ral settings**||
+||**Q3-1 General settings**|||
 |---|---|---|---|
 |**Q3-10 Clock settings**|**Q3-11 Display settings**|**Q3-12 Analog output**|**Q3-13 Relays**|
 |Parameter0-70 Date and Time|Parameter0-20 Display Line 1.1<br>Small|Parameter6-50 Terminal 42<br>Output|Relay 1⇨Parameter5-40<br>Function Relay|
@@ -483,7 +483,7 @@ Among other features, the Function Set-ups also include parameters for selecting
 
 **Table 7: Q3-1 General Settings - (continued)**
 
-||**Q3-1 Gen**|**eral settings**||
+||**Q3-1 General settings**|||
 |---|---|---|---|
 |**Q3-10 Clock settings**|**Q3-11 Display settings**|**Q3-12 Analog output**|**Q3-13 Relays**|
 |Parameter0-76 DST/|Parameter0-24 Display Line 3|–|Option relay 9⇨Parameter|

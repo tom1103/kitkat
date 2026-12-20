@@ -517,7 +517,7 @@ Select the byte order.
 |---|---|---|
 |0|Big Endian|Byte order is defined as big-endian - The most significant value to<br>the left.|
 |1|Little Endian|Byte order is defined as little-endian - The least significant value to<br>the left.|
-|P 10.3.3.2.4 Word Or|der||
+|P 10.3.3.2.4 Word Order|||
 |Select the word order.|||
 |**Default Value:**|1 (Little Endian)|**Parameter Type:**<br>Selection|
 |**Parameter Number:**|7063|**Unit:**<br>–|

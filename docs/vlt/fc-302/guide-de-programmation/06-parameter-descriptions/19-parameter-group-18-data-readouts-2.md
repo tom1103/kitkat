@@ -512,15 +512,17 @@ View the actual switching frequency value. The value may differ from the value s
 
 <span id="page-594"></span>
 
-|**Data type:**<br>iew alarm word 4 a<br>8-68 Warning W|Uint32<br>s a hexadecimal value.<br>ord 4|**Change during operation:**|False|
-|---|---|---|---|
-|**Default value:**|0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Uint32|**Change during operation:**|False|
+|---|---|---|---|
 
 View alarm word 4 as a hexadecimal value.
 
 ### 18-68 Warning Word 4
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|False|
 
 View warning word 4 as a hexadecimal value.
 

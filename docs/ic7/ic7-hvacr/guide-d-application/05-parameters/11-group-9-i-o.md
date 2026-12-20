@@ -365,18 +365,22 @@ Select whether the signal of the terminal is inverted.
 
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**||
-|0|Non-Inverted|The signal is not inverted.||
-|1<br>9.4.4.3 T15 Fast De<br>et the fast debounce|Inverted<br>bounce Filtering Time<br>filtering time for the terminal.|The signal is logically inverted.||
-|**Default Value:**|–|**Parameter Type:**|Range (0.00 — 63.50)|
-|**Parameter Number:**|2289|**Unit:**|μs|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Non-Inverted|The signal is not inverted.||
+|1|Inverted|The signal is logically inverted.||
 
 #### P 9.4.4.3 T15 Fast Debounce Filtering Time
 
 Set the fast debounce filtering time for the terminal.
+
+|**Default Value:**|–|**Parameter Type:**|Range (0.00 — 63.50)|
+|---|---|---|---|
+|**Parameter Number:**|2289|**Unit:**|μs|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.4.4.4 T15 Standard Debounce Filtering Time
 
@@ -950,17 +954,19 @@ Set the voltage or current representing 0% of the signal.
 
 Set the voltage or current representing 100% of the signal.
 
-|**Default Value:**<br>10|**Parameter Type:**|Range (0 — 20)|
-|---|---|---|
-|**Parameter Number:**<br>2271|**Unit:**|–|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
-|9.5.2.5 T33 Filter Time<br>et the filter time for the terminal.<br>**Default Value:**<br>–|**Parameter Type:**|Range (0.00 — 60000.00)|
-|**Parameter Number:**<br>2270|**Unit:**|ms|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Default Value:**|10|**Parameter Type:**|Range (0 — 20)|
+|---|---|---|---|
+|**Parameter Number:**|2271|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.5.2.5 T33 Filter Time
 
 Set the filter time for the terminal.
+
+|**Default Value:**|–|**Parameter Type:**|Range (0.00 — 60000.00)|
+|---|---|---|---|
+|**Parameter Number:**|2270|**Unit:**|ms|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.5.2.6 T33 Live Zero Threshold Value
 
@@ -1011,25 +1017,31 @@ Select the type of the terminal. If voltage is selected, the unit is V. If curre
 |**Parameter Number:**|2279|**Unit:**|–|
 |---|---|---|---|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**||
-|1|Voltage|Terminal set to voltage mode.||
-|2<br>9.5.3.3 T34 Minimu<br>et the voltage or curre|Current<br>m Value<br>nt representing 0% of the signal.|Terminal set to current mode.||
-|**Default Value:**|4|**Parameter Type:**|Range (0 — 20)|
-|**Parameter Number:**|2278|**Unit:**|–|
-|**Data Type:**<br>9.5.3.4 T34 Maximu<br>et the voltage or curre|REAL<br>m Value<br>nt representing 100% of the signal.|**Access Type:**|Read/Write|
-|**Default Value:**|20|**Parameter Type:**|Range (0 — 20)|
-|**Parameter Number:**|2277|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|1|Voltage|Terminal set to voltage mode.||
+|2|Current|Terminal set to current mode.||
 
 #### P 9.5.3.3 T34 Minimum Value
 
 Set the voltage or current representing 0% of the signal.
 
+|**Default Value:**|4|**Parameter Type:**|Range (0 — 20)|
+|---|---|---|---|
+|**Parameter Number:**|2278|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+
 #### P 9.5.3.4 T34 Maximum Value
 
 Set the voltage or current representing 100% of the signal.
+
+|**Default Value:**|20|**Parameter Type:**|Range (0 — 20)|
+|---|---|---|---|
+|**Parameter Number:**|2277|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.5.3.5 T34 Filter Time
 

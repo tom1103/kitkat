@@ -25,15 +25,17 @@ Shows the average line-to-line voltage (RMS).
 
 <span id="page-125"></span>
 
-|**Data Type:**<br>REAL<br>1.1.3 L1-L2 Line Voltage (RMS)<br>hows the L1-L2 line voltage (RMS).|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**<br>9048|**Unit:**|V|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 ### P 1.1.3 L1-L2 Line Voltage (RMS)
 
 Shows the L1-L2 line voltage (RMS).
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9048|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 1.1.4 L2-L3 Line Voltage (RMS)
 

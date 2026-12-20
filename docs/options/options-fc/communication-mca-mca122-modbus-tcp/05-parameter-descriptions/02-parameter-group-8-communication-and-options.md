@@ -457,17 +457,18 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 
 <span id="page-51"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[234]|Light load+evacuation|NOTE:This option is only available in FC 302.|
-|||Use this option to ensure that the drive runs in the direction which<br>requires least energy (UPS capacity), during an emergency and to<br>operate the drive at reduced DC-voltage for evacuating people in<br>case of power failure.|
-|[235]|Setup bit 0||
-|[236]|Setup bit 1||
-|-19 Product Code<br>**Default value:**|Size related|**Parameter type:**<br>Array [2]|
-|**Setup:**|1 setup|**Conversion index:**<br>0|
-|**Data type:**|Uint32|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[234]|Light load+evacuation|Use this option to ensure that the drive runs in the direction which<br>requires least energy (UPS capacity), during an emergency and to<br>operate the drive at reduced DC-voltage for evacuating people in<br>case of power failure.|NOTE: This option is only available in FC 302.||
+|[235]|Setup bit 0||||
+|[236]|Setup bit 1||||
 
 ### 8-19 Product Code
+
+|**Default value:**|Size related|**Parameter type:**||Array [2]|
+|---|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**||0|
+|**Data type:**|Uint32|**Change during operation:**||True|
 
 Select 0 to read out the actual fieldbus product code according to the mounted fieldbus option. Select 1 to read out the actual vendor ID.
 

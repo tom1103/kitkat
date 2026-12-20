@@ -31,7 +31,7 @@ Sur l'Illustration 10.30, un transformateur est connecté côté primaire à un 
 
 **Tableau 10.45 Abréviations associées aux harmoniques**
 
-||**Courant**|**Harmo**|**niques de co**|**urant (In)**|
+||**Courant**|**Harmoniques de courant (In)**|||
 |---|---|---|---|---|
 ||**fondamental**||||
 ||**(I1)**||||
@@ -50,7 +50,7 @@ Sur l'Illustration 10.30, un transformateur est connecté côté primaire à un 
 
 **Tableau 10.46 Courants fondamentaux et harmoniques de courant**
 
-|**Courant**|**Harm**|**oniques**|**de co**|**urant**||
+|**Courant**|**Harmoniques**||**de courant**|||
 |---|---|---|---|---|---|
 ||IRMS|I1|I5|I7|I11-49|
 |Courant d'entrée|1,0|0,9|0,5|0,2|< 0,1|

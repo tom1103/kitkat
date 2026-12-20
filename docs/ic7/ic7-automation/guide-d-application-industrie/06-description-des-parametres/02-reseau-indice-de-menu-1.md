@@ -158,40 +158,50 @@ Indique la puissance réactive du réseau.
 
 Indique la puissance réactive du réseau en % de la puissance nominale du réseau.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000 à 1000)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000 à 1000)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|9052|**Unité :**|%|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**1.1.16 Facteur de**<br>ndique le facteur de p<br>**Valeur par défaut :**|**puissance du réseau**<br>uissance du réseau.<br>NA|**Type de paramètre :**|Plage (-1 à 1)|
-|**Numéro de**|9053|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Numéro de**|9052|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 #### P 1.1.16 Facteur de puissance du réseau
 
 Indique le facteur de puissance du réseau.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1 à 1)|
+|---|---|---|---|
+|**Numéro de**|9053|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 #### P 1.1.25 Courant réseau de phase 1 (RMS)
 
 Indique le courant réseau (RMS) de la phase 1.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 10000)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 10000)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|9066|**Unité :**|A|
-|**Type de données :**<br>**1.1.26 Courant ré**|REAL<br>**seau de phase 2 (RMS)**|**Type d’accès :**|Lecture seule|
-|ndique le courant rés<br>**Valeur par défaut :**|eau (RMS) de la phase 2.<br>NA|**Type de paramètre :**|Plage (0 à 10000)|
-|**Numéro de**<br>**paramètre :**|9067|**Unité :**|A|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**1.1.27 Courant ré**<br>ndique le courant rés<br>**Valeur par défaut :**|**seau de phase 3 (RMS)**<br>eau (RMS) de la phase 3.<br>NA|**Type de paramètre :**|Plage (0 à 10000)|
-|**Numéro de**<br>**paramètre :**|9068|**Unité :**|A|
+|**Numéro de**|9066|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 #### P 1.1.26 Courant réseau de phase 2 (RMS)
 
 Indique le courant réseau (RMS) de la phase 2.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 10000)|
+|---|---|---|---|
+|**Numéro de**|9067|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 #### P 1.1.27 Courant réseau de phase 3 (RMS)
 
 Indique le courant réseau (RMS) de la phase 3.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 10000)|
+|---|---|---|---|
+|**Numéro de**|9068|**Unité :**|A|
+|**paramètre :**||||
 
 ![](../_img/p0087-17.png){width=701px}
 
@@ -278,16 +288,20 @@ Voici les sélections pour le paramètre.
 
 Sélectionner la réponse en cas de détection d’absence d’une phase réseau.
 
-|**Valeur par défaut :**|1 (Défaut)|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|2338|**Unité :**<br>–|
-|**Type de données :**|UDINT|**Type d’accès :**<br>Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|1|Défaut|Le variateur émet un défaut et s’arrête.|
-|2|Déclassement auto|Le variateur continue de fonctionner avec des performances<br>déclassées.|
-|3|Avertissement|Le variateur émet un avertissement.|
+|**Valeur par défaut :**|1 (Défaut)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|2338|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UDINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|1|Défaut|Le variateur émet un défaut et s’arrête.||
+|2|Déclassement auto|Le variateur continue de fonctionner avec des performances<br>déclassées.||
+|3|Avertissement|Le variateur émet un avertissement.||
 
 #### P 1.3.3 Protection contre la sous-tension
 

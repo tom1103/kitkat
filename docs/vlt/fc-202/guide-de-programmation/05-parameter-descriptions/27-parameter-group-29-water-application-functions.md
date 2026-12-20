@@ -60,14 +60,16 @@ Set the filling speed for filling horizontal pipe systems. The speed can be sele
 
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
-|**Data type:**<br>et the specified time f<br>**9-04 Pipe Fill Rate**|Uint32<br>or filling of horizontal pipe systems.|**Change during operation:**|True|
-|**Default value:**|0.001 ProcessCtrlUnit|**Parameter type:**|Range, 0.001 - 999999.999<br>ProcessCtrlUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 Set the specified time for filling of horizontal pipe systems.
 
 ### 29-04 Pipe Fill Rate
+
+|**Default value:**|0.001 ProcessCtrlUnit|**Parameter type:**|Range, 0.001 - 999999.999<br>ProcessCtrlUnit|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-3|
+|**Data type:**|Int32|**Change during operation:**|True|
 
 This parameter specifies the fill rate in units using the PI controller. Fill-rate units use feedback functionality. This function is used for filling up vertical pipe systems. The function is active when the filling time has expired, until the pipe fill setpoint set in parameter 29-05 Filled Setpoint is reached.
 
@@ -148,13 +150,15 @@ Depending on the application and the purpose of using it, this feature can be us
 |**Setup:**|2 setups|**Conversion index:**|0|
 |---|---|---|---|
 |**Data type:**|Uint32|**Change during operation:**|False|
-|he number of cycle<br>**9-11 Derag at St**<br>**Default value:**|s the drive derags.<br>**art/Stop**<br>[0] Off|**Parameter type:**|Option|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 The number of cycles the drive derags.
 
 ### 29-11 Derag at Start/Stop
+
+|**Default value:**|[0] Off|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 ![](../_img/p0579-04.png){width=362px}
 
@@ -212,17 +216,19 @@ The time that the drive remains off before starting another derag pulse. Allows 
 |**Default value:**|0|**Parameter type:**|Readout|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>hows the number|Uint32<br>of deragging events.|**Change during operation:**|True|
-|**9-17 Reset Dera**<br>**Default value:**|**g Counter**<br>[0] Do not reset|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Do not reset|This option does not reset der|agging counter.|
-|[1]|Reset counter|This option resets the deraggi|ng counter.|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 Shows the number of deragging events.
 
 ### 29-17 Reset Derag Counter
+
+|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]*|Do not reset|This option does not reset deragging counter.||
+|[1]|Reset counter|This option resets the deragging counter.||
 
 ### 29-18 Rev. Derag Speed [RPM]
 
@@ -332,15 +338,17 @@ Set the derag power at low speed in hp.
 
 <span id="page-583"></span>
 
-|**Data type:**<br>et the output spee<br>**9-29 High Spee**|Uint16<br>d used for registration of derag p<br>**d [Hz]**|**Change during operation:**<br>ower at high speed in RPM.|True|
-|---|---|---|---|
-|**Default value:**|Size related|**Parameter type:**|Range, 0.0 - par. 4-14|
-|**Setup:**|All setups|**Conversion index:**|-1|
 |**Data type:**|Uint16|**Change during operation:**|True|
+|---|---|---|---|
 
 Set the output speed used for registration of derag power at high speed in RPM.
 
 ### 29-29 High Speed [Hz]
+
+|**Default value:**|Size related|**Parameter type:**|Range, 0.0 - par. 4-14|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-1|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Set the output speed used for registration of derag power at high speed in Hz.
 
@@ -769,26 +777,34 @@ Shows the volume of pumped water for a certain time period.
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
-|se this parameter t<br>**Option**|o set parameter29-65 Totalized Volumeto 0.<br>**Name**|**Description**||
-|[0]*|Do not reset|Parameter29-65 Totalized Vol|umeis not reset.|
-|[1]|Do reset|Parameter29-65 Totalized Vol|umeis reset to 0.|
-|**9-68 Reset Actu**<br>**Default value:**|**al Volume**<br>[0] Do not reset|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|se this parameter t<br>**Option**|o set parameter29-66 Actual Volumeto 0.<br>**Name**|**Description**||
-|[0]*|Do not reset|Parameter29-66 Actual Volum|eis not reset.|
-|[1]<br>**9-69 Flow**|Do reset|Parameter29-66 Actual Volum|eis reset to 0.|
-|**Default value:**|0 FlowMeterUnit|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
 
 Use this parameter to set parameter 29-65 Totalized Volume to 0.
 
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Do not reset|Parameter 29-65 Totalized Volume is not reset.||
+|[1]|Do reset|Parameter 29-65 Totalized Volume is reset to 0.||
+
 ### 29-68 Reset Actual Volume
+
+|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Use this parameter to set parameter 29-66 Actual Volume to 0.
 
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Do not reset|Parameter 29-66 Actual Volume is not reset.||
+|[1]|Do reset|Parameter 29-66 Actual Volume is reset to 0.||
+
 ### 29-69 Flow
+
+|**Default value:**|0 FlowMeterUnit|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|False|
 
 Shows the actual flow rate.
 

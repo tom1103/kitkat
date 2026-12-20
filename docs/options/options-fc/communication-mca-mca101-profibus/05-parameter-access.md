@@ -192,7 +192,7 @@ The DP-V1 parameter response telegram consists of 2 data blocks:
 |**PROFIBUS**|**Data**|**unit**|||||**PROFIBUS**|
 |---|---|---|---|---|---|---|---|
 |**telegram**|**DP-V**|**1**|||**PROFIdrive**|**V3.0**|**telegram**|
-|**header**|**comm**|**and/**|**respo**|**nse**|**parameter**||**trailer**|
+|**header**|**comm**|**and/**|**response**||**parameter**||**trailer**|
 ||||||**channel**|||
 ||DU<br>0|DU<br>1|DU<br>2|DU<br>3|Req./Res.<br>Header|Data||
 
@@ -682,45 +682,33 @@ Find the size index and the conversion index for each parameter from the paramet
 |35|V2|Bit sequence|
 |54|–|Time difference without date<br>indication|
 
-|**Physical**|**Size**|**SI unit name**|**SI unit**|**Conver-**|**Conver-**|7|O4<br>Unsigned|
-|---|---|---|---|---|---|---|---|
-|**quantity**|**index**||**symbol**|**sion**|**sion**|9|–<br>Visible stri|
-|||||**index**|**factor**|10|–<br>Byte strin|
-||0|No dimension||||33|N2<br>Standardiz|
-|||Second|s|0<br>|1<br>|35|V2<br>Bit sequen|
-|||||-1<br>|0.1<br>|54|–<br>Time diffe|
-|||||-2|0.01||indication|
-|Time|4|Millisecond|ms|-3|0.001|||
-|||Minute<br>Hour|min<br>h|70<br>74|60<br>3600|**Table 5.19**|**Supported Data Types**|
-|||Day|d|77|86400|5.4.4 Sta|ndardized Value|
-|||Watt hour|Wh|0|1|||
-|Energy|8|Kilowatt hour<br>Megawatt hour|kWh<br>MWh|3<br>6|1000<br>10<sup>6</sup>|The frequen<br>converter in|cy reference value transmits t<br>the form of a 16-bit word. Th|
-|||Milliwatt|mW|-3|0.001|in integers|(0–32767). The value 16384 (4|
-|Power|9|Watt<br>Kilowatt<br>Megawatt|W<br>kW<br>MW|0<br>3<br>6|1<br>1000<br>10<sup>6</sup>|correspond<br>the aid of t<br>0%=0 (0h),|s to 100%. Negative numbers<br>he 2s complement.<br>100%=2<sup>14</sup>(4000 h)|
-|Rotation|11|Rotation per|RPM|67|1|||
-|||minute||||Data type|N2|
-|||Newton meter|Nm|0|1|Range|-200% to +200%|
-|Torque|16|Kilo newton<br>meter|kNm|3|1000|Resolution<br>|2<sup>-14</sup>=0.0061%<br>|
-|Tempera-|17|Degree celsius|ºC|0|1|Length|2 bytes|
-|ture||||||**Table 5.20**|**N2 Data Type**|
-|||Millivolt|mV|-3|0.001|||
-|Voltage|21|Volt<br>Kilovolt|V<br>kV|0<br>3|1<br>1000|Msb is the i        i|first bit after the sign bit in th i|
-|||Milliampere|mA|-3|0.001|**•**<br>Si|gn bit = 0 = positive number.|
-|Current|22|Ampere<br>Kilo ampere|A<br>kA|0<br>3|1<br>1000|<br>**•**<br>Si|<br>gn bit = 1 = negative number.|
-|||Milliohm|mΩ|-3|0.001|**Bit**|**Byte 1**<br>**Byte**|
-|Resistance|23|Ohm|Ω|0|1|**8**|SIGN<br>2<sup>7</sup>|
-|||Kiloohm|kΩ|3|1000|**7**|<sup>14</sup><br><sup>6</sup>|
-|Ratio|24|Percent|%|0|1|**6**|2<br>2<br><sup>13</sup><br><sup>5</sup>|
-|Relative|27|Percent|%|0|1||2<br>2|
-|change||||||**5**|2<sup>12</sup><br>24|
-|||Hertz|Hz|0|1|**4**|2<sup>11</sup><br>2<sup>3</sup>|
-|||Kilohertz|kHz|3|1000|**3**|2<sup>10</sup><br>2<sup>2</sup>|
-|Frequency|28|Megahertz|MHz|6|10<sup>6</sup>|**2**|2<sup>9</sup><br>2<sup>1</sup>|
-|||Gigahertz|GHz|9|10<sup>9</sup>|**1**|2<br>2<sup>0</sup>|
+|**Physical**|**Size**|**SI unit name**|**SI unit**|**Conver-**|**Conver-**|7|||O4|Unsigned||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**quantity**|**index**<br>0|No dimension<br>Second|**symbol**<br>s|**sion**<br>**index**<br>0<br>-1<br>-2|**sion**<br>**factor**<br>1<br>0.1<br>0.01|9<br>10<br>33<br>35<br>54|||–<br>–<br>N2<br>V2<br>–|Visible stri<br>Byte string<br>Standardiz<br>Bit sequen<br>Time diﬀer<br>indication||
+|Time|4|Millisecond<br>Minute<br>Hour<br>Day<br>Watt hour|ms<br>min<br>h<br>d<br>Wh|-3<br>70<br>74<br>77<br>0|0.001<br>60<br>3600<br>86400<br>1|**Table 5.19 Supported Data Types**<br>5.4.4 Standardized Value||||||
+|Energy|8|Kilowatt hour|kWh|3|1000|||||||
 
 The frequency reference value transmits to the frequency converter in the form of a 16-bit word. The value transmits in integers (0–32767). The value 16384 (4000 hex) corresponds to 100%. Negative numbers are formed with the aid of the 2s complement. 0%=0 (0h), 100%=2<sup>14</sup> (4000 h)
 
+|||Megawatt hour<br>Milliwatt<br>Watt|MWh<br>mW<br>W|6<br>-3<br>0|10 6<br>0.001<br>1|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Power|9|Kilowatt<br>Megawatt|kW<br>MW|3<br>6|1000<br>10 6|||||||
+|Rotation|11|Rotation per<br>minute<br>Newton meter|RPM<br>Nm|67<br>0|1<br>1|Data type<br>Range|||N2<br>-200% to +200%|||
+|Torque|16|Kilo newton<br>meter|kNm|3|1000|Resolution<br>Length|||2 -14 =0.0061%<br>2 bytes|||
+|Tempera-|17|Degree celsius|ºC|0|1|||||||
+|ture||Millivolt|mV|-3|0.001|**Table 5.20 N2 Data Type**||||||
+|Voltage|21|Volt|V|0|1|||||||
+
 Msb is the first bit after the sign bit in the first byte.
+
+|||Kilovolt<br>Milliampere|kV<br>mA|3<br>-3|1000<br>0.001|**•**|Sign bit = 0 = positive number.|||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Current|22|Ampere<br>Kilo ampere<br>Milliohm|A<br>kA<br>m Ω|0<br>3<br>-3|1<br>1000<br>0.001|**•**<br>**Bit**|Sign bit = 1 = negative number.|**Byte 1**|||**Byte 2**|
+|Resistance|23|Kiloohm<br>Ohm|k Ω<br>Ω|0<br>3|1<br>1000|**7**<br>**8**||2 14<br>SIGN|||2 6<br>2 7|
+|Ratio|24|Percent|%|0|1|**6**||2 13|||2 5|
+|Relative|27|Percent|%|0|1|||||||
+|change||Hertz<br>Kilohertz|Hz<br>kHz|0<br>3|1<br>1000|**5**<br>**4**<br>**3**||2 12<br>2 11<br>2 10|||24<br>2 3<br>2 2|
+|Frequency|28|Megahertz<br>Gigahertz|MHz<br>GHz|6<br>9|10 6<br>10 9|**2**<br>**1**||2 9<br>2|||2 1<br>2 0|
 
 |**Bit**|**Byte 1**|**Byte 2**|
 |---|---|---|

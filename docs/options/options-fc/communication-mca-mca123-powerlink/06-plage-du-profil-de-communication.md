@@ -73,7 +73,7 @@ Tableau 6.1 Aperçu des objets de communication
 
 Cet objet décrit le type de dispositif et sa fonctionnalité. Il comporte un champ de 16 bits décrivant le profil de dispositif utilisé et un autre champ de 16 bits fournissant des informations complémentaires sur la fonctionnalité optionnelle du dispositif.
 
-|Informa|tions c|omplémentaires|Numéro de profil de|
+|Informations complémentaires|||Numéro de profil de|
 |---|---|---|---|
 ||||dispositif|
 |Bits de|mode|Bits de type|Bits|
@@ -261,9 +261,9 @@ Cet objet sert à configurer et à récupérer les paramètres des interfaces du
 
 Ces indices d'objet décrivent le mappage de l'objet contenu dans la charge utile du RPDO aux entrées du dictionnaire d'objets.
 
-|Indice, sous-indice<br>Signif|ication|
+|Indice, sous-indice<br>Signification||
 |---|---|
-|1600h 0<br>Nomb|re de sous-indicespris en charge|
+|1600h 0<br>Nombre de sous-indicespris en charge||
 |1600h 1<br>12-21|Proc./Ecrit.config.données, Indice [0]|
 |1600h 2<br>12-21|Proc./Ecrit.config.données, Indice [1]|
 |1600h 3<br>12-21|Proc./Ecrit.config.données, Indice [2]|

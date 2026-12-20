@@ -334,22 +334,24 @@ Ce paramètre définit l’entrée du variateur à traiter comme la source du si
 
 <span id="page-476"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[21]|Pressure 1||
-|[22]|Pressure 2||
-|[99]|Normal feedback||
-|[100]|Retour du bus 1||
-|[101]|Retour du bus 2||
-|[102]|Retour bus 3||
-|[104]|Sensorless flow|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.|
-|[105]|Sensorless pressure|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.|
-|[110]|Air pres. to flow||
-|1-15 Consigne ext.<br>Valeur par défaut :|1<br>0 ExtPID1Unit|Type de paramètre :<br>Plage, -999999,999 à<br>999999,999 Ext.PID1Unit|
-|Process :|Tous les process|Indice de conversion :<br>-3|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :<br>Vrai|
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[21]|Pressure 1|||
+|[22]|Pressure 2|||
+|[99]|Normal feedback|||
+|[100]|Retour du bus 1|||
+|[101]|Retour du bus 2|||
+|[102]|Retour bus 3|||
+|[104]|Sensorless flow|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.||
+|[105]|Sensorless pressure|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.||
+|[110]|Air pres. to flow|||
 
 #### 21-15 Consigne ext. 1
+
+|Valeur par défaut :|0 ExtPID1Unit|Type de paramètre :|Plage, -999999,999 à<br>999999,999 Ext.PID1Unit|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|-3|
+|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
 
 La référence de consigne est utilisée dans la boucle fermée étendue 1. La valeur Consigne ext. 1 est ajoutée à la valeur Source référence ext. 1 sélectionnée au paramètre 21-13 Source référence ext. 1.
 
@@ -893,11 +895,13 @@ Ce paramètre définit l’entrée du variateur à traiter comme la source du si
 |---|---|---|---|
 |[39]|Entrée ANA X49/5|||
 |[133]|Fieldbus REF 1|||
-|1-54 Source retou<br>Valeur par défaut :|r ext. 3<br>[0] Pas de fonction|Type de paramètre :|Option|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 21-54 Source retour ext. 3
+
+|Valeur par défaut :|[0] Pas de fonction|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 Ce paramètre définit l’entrée du variateur à traiter comme la source du signal de retour du contrôleur de boucle fermée 3. Les entrées analogiques X30/11 et X30/12 font référence aux entrées du VLT® General Purpose I/O Card MCB 101.
 
@@ -932,13 +936,15 @@ Ce paramètre définit l’entrée du variateur à traiter comme la source du si
 
 |**Option**|**Nom**|**Description**||
 |---|---|---|---|
-|[105]|Sensorless pressure|Nécessite une configuration<br>MCT 10 avec module sans ca|à l’aide du VLT® Motion Control Tool<br>pteur.|
+|[105]|Sensorless pressure|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.||
 |[110]|Air pres. to flow|||
-|1-55 Consigne ext.<br>Valeur par défaut :|3<br>0 ExtPID3Unit|Type de paramètre :|Plage, -999999,999 à<br>999999,999 Ext.PID3Unit|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
 
 21-55 Consigne ext. 3
+
+|Valeur par défaut :|0 ExtPID3Unit|Type de paramètre :|Plage, -999999,999 à<br>999999,999 Ext.PID3Unit|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|-3|
+|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
 
 La référence de consigne est utilisée dans la boucle fermée étendue 1. La valeur Consigne ext. 1 est ajoutée à la valeur Source référence ext. 3 sélectionnée au paramètre 21-53 Source référence ext. 3.
 

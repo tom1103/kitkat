@@ -203,11 +203,13 @@ Overvoltage control (OVC) reduces the risk of the drive tripping due to an overv
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[0]|Disabled|No OVC required.||
-|[2]*<br>**-19 Over-voltag**|Enabled<br>**e Gain**|Activates OVC.||
-|**Default value:**|100%|**Parameter type:**|Range, 10 - 200%|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[2]*|Enabled|Activates OVC.||
 
 #### 2-19 Over-voltage Gain
+
+|**Default value:**|100%|**Parameter type:**|Range, 10 - 200%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Use this parameter for adjusting the overvoltage gain for parameter 2-17 Over-voltage Controlin the low-speed area.

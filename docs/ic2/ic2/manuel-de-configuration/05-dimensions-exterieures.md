@@ -12,7 +12,7 @@
 
 **Tableau 40: Tailles et dimensions du boîtier de protection IP20/type ouvert**
 
-|**Protection**|**Hauteur [m**|**m (po)]**||**Largeur [m**|**m (po)]**|**Profondeur**<br>**[mm (in)]**<sup>(1)</sup>|**Trous de**<br>**fixation [mm**<br>**(po)]**|**Poids**<br>**maximal [kg**<br>**(lb)]**<sup>(2)</sup>|
+|**Protection**|**Hauteur [mm (po)]**|||**Largeur [mm (po)]**||**Profondeur**<br>**[mm (in)]**<sup>(1)</sup>|**Trous de**<br>**fixation [mm**<br>**(po)]**|**Poids**<br>**maximal [kg**<br>**(lb)]**<sup>(2)</sup>|
 |---|---|---|---|---|---|---|---|---|
 ||**A**|**A1**<sup>(3)</sup>|**a**|**B**|**b**|**C**|**D**||
 |MA01c|150 (5,9)|216 (8,5)|140,4 (5,5)|70 (2,8)|55 (2,2)|143 (5,6)|4,5 (0,18)|1,0 (2,4)|

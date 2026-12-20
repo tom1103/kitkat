@@ -220,15 +220,17 @@ Select the action of the stop button in the control panel. Selecting 'Stop, Hold
 
 <span id="page-206"></span>
 
-|**Parameter Number:**|110|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**|UINT|**Access Type:**<br>Read/Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|Stop|Push stop button to stop the motor.|
-|1|Coast Stop|Push stop button to coast the motor.|
-|2|Stop, Hold to Coast|Push stop button to stop. If pressed for 2 s, motor coasts.|
+|**Parameter Number:**|110|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Stop|Push stop button to stop the motor.||
+|1|Coast Stop|Push stop button to coast the motor.||
+|2|Stop, Hold to Coast|Push stop button to stop. If pressed for 2 s, motor coasts.||
 
 ### P 5.5.3.10 Control Panel Speed Reference Source
 

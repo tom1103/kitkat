@@ -74,7 +74,7 @@ La sortie est mesurée à 690 V (kW) et 575 V (HP).
 
 |**Taille de boîtier**|**D1h**|**D2h**|**D3h**|**D4h**|**D5h**|**D6h**|**D7h**|**D8h**|
 |---|---|---|---|---|---|---|---|---|
-|**Dimensionnement puiss**|**ance**<sup>1)</sup>||||||||
+|**Dimensionnement puissance<sup>1)</sup>**|||||||||
 |Sortie à 400 V (kW)|110–160|200–315|110–160|200–315|110–160|110–160|200–315|200–315|
 |Sortie à 460 V (HP)|150–250|300–450|150–250|300–450|150–250|150–250|300–450|300–450|
 |**Protection nominale**|||||||||
@@ -163,7 +163,7 @@ La sortie est mesurée à 690 V (kW) et 575 V (HP).
 
 |**Taille de boîtier**|**D1h**|**D2h**|**D3h**|**D4h**|**D5h**|**D6h**|**D7h**|**D8h**|
 |---|---|---|---|---|---|---|---|---|
-|**Dimensionnement puiss**|**ance**<sup>1)</sup>||||||||
+|**Dimensionnement puissance<sup>1)</sup>**|||||||||
 |Sortie à 690 V (kW)|75–160|200–400|75–160|200–400|75–160|75–160|200–400|200–400|
 |Sortie à 575 V (HP)|75–200|250–400|75–200|250–400|75–200|75–200|250–400|250–400|
 |**Protection nominale**|||||||||

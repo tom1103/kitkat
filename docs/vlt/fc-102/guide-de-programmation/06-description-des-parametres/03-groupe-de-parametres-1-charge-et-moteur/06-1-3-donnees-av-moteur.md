@@ -240,18 +240,20 @@ Règle l’amplitude de l’impulsion d’essai pendant la détection de positio
 
 Utiliser ce paramètre pour optimiser le couple estimé sur toute la plage de vitesse. Le couple estimé est calculé à partir de la puissance de l’arbre Parbre = Pm - Rs x I<sup>2</sup> . S’assurer que la valeur Rs est correcte. La valeur Rs dans cette formule est égale à la perte de puissance dans le moteur, le câble et le variateur. Lorsque ce paramètre est actif, le variateur calcule la valeur Rs à la mise sous tension, afin de garantir une estimation de couple et des performances optimales. Utiliser cette fonction lorsqu’il n’est pas possible d’ajuster le paramètre 1-30 Résistance stator (Rs) sur chaque variateur pour compenser la longueur de câble, les pertes du variateur et l’écart de température sur le moteur.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[1]|1er dém. après tens°|Étalonne lors du premier démarrage après la mise sous tension<br>et conserve cette valeur jusqu’à la réinitialisation par un cycle de<br>puissance.|
-|[2]|Chaque dém.|Étalonne à chaque démarrage pour compenser une éventuelle<br>modification de la température du moteur depuis le dernier<br>démarrage. La valeur est réinitialisée après un cycle de puissance.|
-|[3]|1st start with store|Le variateur étalonne le couple lors du premier démarrage après la<br>mise sous tension. Cette option sert à mettre à jour les paramètres<br>du moteur :<br>l<br>Paramètre 1-30 Résistance stator (Rs).<br>l<br>Paramètre 1-33 Réactance fuite stator (X1).<br>l<br>Paramètre 1-34 Réactance de fuite rotor (X2).<br>l<br>Paramètre 1-37 Inductance axe d (Ld).|
-|[4]|Every start with store|Le variateur étalonne le couple à chaque démarrage pour<br>compenser une éventuelle modification de la température du<br>moteur depuis le dernier démarrage. Cette option sert à mettre à<br>jour les paramètres du moteur :<br>l<br>Paramètre 1-30 Résistance stator (Rs).<br>l<br>Paramètre 1-33 Réactance fuite stator (X1).<br>l<br>Paramètre 1-34 Réactance de fuite rotor (X2).<br>l<br>Paramètre 1-37 Inductance axe d (Ld).|
-|-48 d-axis Inducta<br>Valeur par défaut :|nce Sat. Point<br>Dépend de la taille|Type de paramètre :<br>Plage, 1 à 500 %|
-|Process :|Tous les process|Indice de conversion :<br>0|
-|Type de données :|Int16|Changement pendant<br>l’exploitation :<br>Vrai|
+|**Option**|**Nom**|**Description**|||
+|---|---|---|---|---|
+|[0]*|Inactif||||
+|[1]|1er dém. après tens°|Étalonne lors du premier démarrage après la mise sous tension<br>et conserve cette valeur jusqu’à la réinitialisation par un cycle de<br>puissance.|||
+|[2]|Chaque dém.|Étalonne à chaque démarrage pour compenser une éventuelle<br>modification de la température du moteur depuis le dernier<br>démarrage. La valeur est réinitialisée après un cycle de puissance.|||
+|[3]|1st start with store|Le variateur étalonne le couple lors du premier démarrage après la<br>mise sous tension. Cette option sert à mettre à jour les paramètres<br>du moteur :<br>l<br>l<br>l<br>l|Paramètre 1-30 Résistance stator (Rs) .<br>Paramètre 1-33 Réactance fuite stator (X1).<br>Paramètre 1-34 Réactance de fuite rotor (X2) .<br>Paramètre 1-37 Inductance axe d (Ld).||
+|[4]|Every start with store|Le variateur étalonne le couple à chaque démarrage pour<br>compenser une éventuelle modification de la température du<br>moteur depuis le dernier démarrage. Cette option sert à mettre à<br>jour les paramètres du moteur :<br>l<br>l<br>l<br>l|Paramètre 1-30 Résistance stator (Rs) .<br>Paramètre 1-33 Réactance fuite stator (X1).<br>Paramètre 1-34 Réactance de fuite rotor (X2) .<br>Paramètre 1-37 Inductance axe d (Ld).||
 
 1-48 d-axis Inductance Sat. Point
+
+|Valeur par défaut :|Dépend de la taille|Type de paramètre :||Plage, 1 à 500 %|
+|---|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :||0|
+|Type de données :|Int16|Changement pendant<br>l’exploitation :||Vrai|
 
 <span id="page-100"></span>
 

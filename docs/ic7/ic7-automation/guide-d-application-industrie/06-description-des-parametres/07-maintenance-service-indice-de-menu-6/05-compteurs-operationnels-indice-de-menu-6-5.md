@@ -30,18 +30,20 @@ Indique l’énergie consommée.
 
 <span id="page-277"></span>
 
-|**Numéro de**|2002|**Unité :**|kWh|
+|**Numéro de**|2002|**Unité :**|kWh|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|ULINT|**Type d’accès :**|Lecture seule|
-|**6.5.4 Défauts de t**<br>ndique le nombre tot<br>**Valeur par défaut :**|**erre**<br>al de défauts de terre.<br>0|**Type de paramètre :**|Plage (0 à 50000)|
-|**Numéro de**|2004|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture seule|
+|**paramètre :**||||
+|**Type de données :**|ULINT|**Type d’accès :**|Lecture seule|
 
 ### P 6.5.4 Défauts de terre
 
 Indique le nombre total de défauts de terre.
+
+|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0 à 50000)|
+|---|---|---|---|
+|**Numéro de**|2004|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture seule|
 
 ### P 6.5.5 Défauts surtension
 

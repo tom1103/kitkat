@@ -30,19 +30,21 @@ Affiche le courant nominal de l’unité.
 
 Affiche la tension réelle du bus CC.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
 |---|---|---|---|
-|**Numéro de**|9044|**Unité :**|V|
-|**paramètre :**||||
-|**Type de données :**<br>**2.1.7 Puissance d**<br>ffiche la puissance ré|REAL<br>**u bus CC**<br>elle du bus CC.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|5117|**Unité :**|kW|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Numéro de**|9044|**Unité :**|V|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 #### P 2.1.7 Puissance du bus CC
 
 Affiche la puissance réelle du bus CC.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|5117|**Unité :**|kW|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 #### P 2.1.10 Courant RMS de la phase U
 
@@ -57,16 +59,18 @@ Indique le courant RMS de la phase U.
 
 <span id="page-92"></span>
 
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 |---|---|---|---|
-|**2.1.11 Courant R**<br>ndique le courant RM<br>**Valeur par défaut :**|**MS de la phase V**<br>S de la phase V.<br>NA|**Type de paramètre :**|Plage (0 à \*)|
-|**Numéro de**|9021|**Unité :**|A|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 #### P 2.1.11 Courant RMS de la phase V
 
 Indique le courant RMS de la phase V.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
+|---|---|---|---|
+|**Numéro de**|9021|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 #### P 2.1.12 Courant RMS de la phase W
 
@@ -552,27 +556,37 @@ Voici les sélections pour le paramètre.
 
 Sélectionner le mode de protection contre la surcharge thermique du redresseur.
 
-|**Valeur par défaut :**|1 (Défaut)|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|1 (Défaut)|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2340|**Unité :**|–|
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**|Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**||
-|1|Défaut|Le variateur émet un défaut et|s’arrête.|
-|2|Déclassement auto|Le variateur continue de foncti<br>déclassées.|onner avec des performances|
+|**Numéro de**|2340|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|1|Défaut|Le variateur émet un défaut et s’arrête.||
+|2|Déclassement auto|Le variateur continue de fonctionner avec des performances<br>déclassées.||
 
 #### P 2.3.1.6 Réponse surcharge thermique de l’onduleur
 
 Sélectionner le mode de protection contre la surcharge thermique de l’onduleur.
 
-|**Valeur par défaut :**|1 (Défaut)|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|1 (Défaut)|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2341|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
-|1|Défaut|Le variateur émet un défaut et|s’arrête.|
-|2|Déclassement auto|Le variateur continue de foncti<br>déclassées.|onner avec des performances|
+|**Numéro de**|2341|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+
+Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|1|Défaut|Le variateur émet un défaut et s’arrête.||
+|2|Déclassement auto|Le variateur continue de fonctionner avec des performances<br>déclassées.||
 
 #### P 2.3.1.7 Réponse défaut de terre 0
 
@@ -751,18 +765,20 @@ Configurer la mise à l’échelle du temps de dérivation de la commande de sou
 
 <span id="page-104"></span>
 
-|**Numéro de**|1808|**Unité :**|%|
+|**Numéro de**|1808|**Unité :**|%|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**2.3.3.8 Niveau d’a**<br>onfigurer le niveau d|REAL<br>**ctivation du contrôle de sous-tension**<br>’activation du contrôle de sous-tension.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|1817|**Unité :**|V|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 2.3.3.8 Niveau d’activation du contrôle de sous-tension
 
 Configurer le niveau d’activation du contrôle de sous-tension.
+
+|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|1817|**Unité :**|V|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 2.3.3.12 Temps de décélération lors d'une perte de puissance
 
@@ -790,18 +806,21 @@ Configurer la fréquence de commutation maximale.
 
 Configurer la fréquence de commutation minimale.
 
-|**Valeur par défaut :**|1,00|**Type de paramètre :**|Plage (\* à \*)|
+|**Valeur par défaut :**|1,00|**Type de paramètre :**|Plage (\* à \*)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2925|**Unité :**|kHz|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|**2.4.3 Fréquence d**<br>onfigurer la fréquen<br>**Valeur par défaut :**|**e commutation**<br>ce de commutation.<br>1,00|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|2920|**Unité :**|kHz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|2925|**Unité :**|kHz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 2.4.3 Fréquence de commutation
 
 Configurer la fréquence de commutation.
+
+|**Valeur par défaut :**|1,00|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|2920|**Unité :**|kHz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 <span id="page-105"></span>
 

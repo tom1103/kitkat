@@ -97,7 +97,7 @@ The address switches enable setting of baudrate and node ID:
 
 **Table 3.1 Switches 8 and 7**
 
-|||**Sw**|**itch**|||**Node ID**|
+|||**Switch**||||**Node ID**|
 |---|---|---|---|---|---|---|
 |**6**|**5**|**4**|**3**|**2**|**1**||
 |On|On|On|On|On|On|Parameter|

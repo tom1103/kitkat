@@ -65,11 +65,11 @@ Figure 12: Control Panel elements.
 |**Legend**|**Name of Element**|**Description**||
 |---|---|---|---|
 |1|Fieldbus Indicators|The LEDs indic<br>•<br>**[ST]**<br>`o`<br>`o`<br>•<br>**[X1]**<br>`o`<br>`o`<br>•<br>**[X2]**<br>`o`<br>`o`|ate the status of the communication interface X1 and X2.<br>Green blinking LED indicates that the communication<br>interfaces are in normal operating state.<br>Red blinking LED indicates that an error has occurred, and<br>communication is not possible.<br>Green blinking LED indicates data exchange on<br>communication interface X1.<br>Red blinking LED indicates an error during data exchange on<br>communication interface X1.<br>Green blinking LED indicates data exchange on<br>communication interface X2.<br>Red blinking LED indicates an error during data exchange on<br>communication interface X2.|
-|2|Display|Enables acces<br>information a|s to content and settings. The display provides detailed<br>bout the status of the converter.|
+|2|Display|Enables acces<br>information as to content and settings. The display provides detailed<br>bout the status of the converter.||
 |3|Converter Status Indicators|The LEDs indic<br>•<br>**[WARN]**<br>`o`<br>•<br>**[READY]**<br>`o`<br>`o`<br>•<br>**[FAULT]**<br>`o`<br>The status of t<br>color indicator|ate the status of the converter.<br>When this text is lit in yellow, it indicates a warning-level event.<br> <br>When this text is lit in white, it indicates that the converter is<br>ready for operation.<br>When this text is blinking white (1 Hz), it indicates that the<br>converter is powered on but is not ready.<br>When this text is lit in red, it indicates a fault.<br>he converter is also indicated by the Halo, which has the same<br>s as the converter status texts on the controlpanel.|
 |4|Back button|Navigates to t<br>menu.|he previously viewed screen or a menu level above the current|
-|5|REM/LOC|Toggles the co|nverter between remote and local operation.|
-|6|Run button|Starts the ope|ration of the converter.|
+|5|REM/LOC|Toggles the converter between remote and local operation.||
+|6|Run button|Starts the operation of the converter.||
 |7|RUN LED|The indicator<br>•<br>**On:**Start<br>•<br>**Off:**The c|has the following states:<br>command is applied and the converter is modulating.<br>onverter has stopped,and the start command is not applied.|
 
 <span id="page-27"></span>

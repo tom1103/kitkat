@@ -322,12 +322,14 @@ Select the 1st logical operator to use on the boolean inputs from parameter 13-4
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[244]|SL digital output E|||
-|[245]<br>**3-43 Logic Rule**|SL digital output F<br>**Operator 2**|||
-|**Default value:**|–|**Parameter type:**|Option, Array [10]|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[245]|SL digital output F|||
 
 ## 13-43 Logic Rule Operator 2
+
+|**Default value:**|–|**Parameter type:**|Option, Array [10]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the 2nd logical operator to be used on the boolean input calculated in:
 
@@ -345,27 +347,29 @@ Select the 2nd logical operator to be used on the boolean input calculated in:
 
 - Parameter 13-42 Logic Rule Boolean 2.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|DISABLED||
-|[1]|AND||
-|[2]|OR||
-|[3]|AND NOT||
-|[4]|OR NOT||
-|[5]|NOT AND||
-|[6]|NOT OR||
-|[7]|NOT AND NOT||
-|[8]<br>**3-44 Logic Rule**|NOT OR NOT<br>**Boolean 3**||
-|**Default value:**|–|**Parameter type:**<br>Option, Array [10]|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|False|Select the 3rd boolean (true or false) input for the selected logic<br>rule. See parameter13-01 Start Eventand parameter13-02 Stop<br>Eventfor more information.|
-|[1]|True||
-|[2]|Running||
-|[3]|In range||
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|DISABLED|||
+|[1]|AND|||
+|[2]|OR|||
+|[3]|AND NOT|||
+|[4]|OR NOT|||
+|[5]|NOT AND|||
+|[6]|NOT OR|||
+|[7]|NOT AND NOT|||
+|[8]|NOT OR NOT|||
 
 ## 13-44 Logic Rule Boolean 3
+
+|**Default value:**|–|**Parameter type:**|Option, Array [10]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]|False|Select the 3rd boolean (true or false) input for the selected logic<br>rule. See parameter 13-01 Start Event and parameter 13-02 Stop<br>Event for more information.||
+|[1]|True|||
+|[2]|Running|||
+|[3]|In range|||
 
 <span id="page-314"></span>
 

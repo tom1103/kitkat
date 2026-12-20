@@ -24,26 +24,25 @@
 
 ### Contenu
 
-|Contenu||Atteignez la disponibilité optimale de votre système<br>– grâce à la surveillance conditionnelle ..............................................**18**|
+|||Atteignez la disponibilité optimale de votre système<br>– grâce à la surveillance conditionnelle.............................................. **18**<br>Variateur en tant que contrôleur.............................................................. **20**|
 |---|---|---|
-|||Variateur en tant que contrôleur .............................................................**20**|
-|S’intégrer parfaitement dans le futur ....................................................|**4**|Le maître incontesté de toutes les technologies de moteur....**21**|
+|S’intégrer parfaitement dans le futur.....................................................|**4**|Le maître incontesté de toutes les technologies de moteur .... **21**|
 |Toujours performant........................................................................................|**5**|Installation simplifiée – Obtenez une mise|
-|Conçu pour une intégration facile||en service plus rapide grâce au SmartStart ......................................**22**|
-|dans toutes les applications .......................................................................|**6**|– Variateur avec connectivité sans fil.....................................................**23**|
-|Conçu pour un démarrage rapide et facile .......................................|**7**|Accéder au variateur à distance ...............................................................**24**|
-|Fonctionnalité étendue pour une utilisation||Mise en service personnalisée...................................................................**25**|
-|à haute performance ......................................................................................|**8**|FCD 302 : le concept tout-en-un|
-|Intégration de la numérisation pour réduire||qui réduit le coût total de possession ..................................................**26**|
-|les coûts de maintenance ............................................................................|**9**|FCD 302 : le concept tout-en-un|
-|Flexible, modulaire et adaptable. Conçu pour durer ..................|**10**|Tout ce dont vous avez besoin en un seul boîtier ........................**28**|
-|VLT® FlexConcept® – plus rapide et plus économique ..............|**12**|Simplicité modulaire – VLT® AutomationDrive|
-|Flexibilité de l’application pour un accroissement||Protections A, B et C.........................................................................................**30**|
-|de votre activité ..................................................................................................|**13**|Modularité haute puissance – VLT® AutomationDrive|
-|Contrôleur de mouvement intégré – pour les applications||Protections D, E et F .........................................................................................**32**|
-|de positionnement et de synchronisation ........................................|**14**|Fonctionnalité étendue pour|
-|Précision et vitesse améliorées .................................................................|**16**|une exploitation de haute performance|
-|La sécurité qui s’adapte à vos besoins .................................................|**17**|– Variateurs en armoire VLT® AutomationDrive ..............................**34**|
+|Conçu pour une intégration facile||en service plus rapide grâce au SmartStart....................................... **22**|
+|dans toutes les applications........................................................................|**6**|– Variateur avec connectivité sans fil..................................................... **23**|
+|Conçu pour un démarrage rapide et facile.......................................|**7**|Accéder au variateur à distance............................................................... **24**|
+|Fonctionnalité étendue pour une utilisation||Mise en service personnalisée................................................................... **25**|
+|à haute performance.......................................................................................|**8**|FCD 302 : le concept tout-en-un|
+|Intégration de la numérisation pour réduire||qui réduit le coût total de possession................................................... **26**|
+|les coûts de maintenance............................................................................|**9**|FCD 302 : le concept tout-en-un|
+|Flexible, modulaire et adaptable. Conçu pour durer................... **10**||Tout ce dont vous avez besoin en un seul boîtier........................ **28**|
+|VLT® FlexConcept® – plus rapide et plus économique............... **12**||Simplicité modulaire – VLT® AutomationDrive|
+|Flexibilité de l’application pour un accroissement||Protections A, B et C......................................................................................... **30**|
+|de votre activité.................................................................................................. **13**||Modularité haute puissance – VLT® AutomationDrive|
+|Contrôleur de mouvement intégré – pour les applications||Protections D, E et F.......................................................................................... **32**|
+|de positionnement et de synchronisation........................................ **14**||Fonctionnalité étendue pour|
+|Précision et vitesse améliorées.................................................................. **16**||une exploitation de haute performance|
+|La sécurité qui s’adapte à vos besoins.................................................. **17**||– Variateurs en armoire VLT® AutomationDrive............................... **34**|
 
 <span id="page-3"></span>
 

@@ -232,9 +232,9 @@ Les résultats des essais suivants ont été obtenus sur un système regroupant 
 
 **Consulter le Tableau 9.19 pour les câbles moteur parallèles.**
 
-|**Filtre de type**<br>**RFI**||**Ém**|**ission transmi**|**se**|**Émis**|**sion par rayonne**|**ment**|
+|**Filtre de type**<br>**RFI**||**Émission transmise**|||**Émission par rayonnement**|||
 |---|---|---|---|---|---|---|---|
-|||**Lon**|**gueur de câble**|**[m]**||||
+|||**Longueur de câble**||**[m]**||||
 |**Normes et**<br>**exigences**|**EN 55011/CISPR 11**|**Classe B**|**Classe A**<br>**groupe 1**|**Classe A**<br>**Groupe 2**|**Classe B**|**Classe A**<br>**Groupe 1**|**Classe A**<br>**Groupe 2**|
 ||**EN/CEI 61800-3**|**Catégorie C1**|**Catégorie C2**|**Catégorie C3**|**Catégorie C1**|**Catégorie C2**|**Catégorie C3**|
 |**H1**||||||||

@@ -286,15 +286,17 @@ Use this parameter to select the type of SS1 safety function.
 |---|---|---|---|
 |[0]*|Delay|||
 |[1]|Ramp (slope)|||
-|[2]<br>2-41 Ramp Profile|Ramp (time)|||
+|[2]|Ramp (time)|||
+
+#### 42-41 Ramp Profile
+
 |**Default value:**|[0] Linear|**Parameter type:**|Option, Array [2]|
+|---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|False|
 |**Option**|**Name**|**Description**||
 |[0]*|Linear|||
 |[2]|S-ramp const time|||
-
-#### 42-41 Ramp Profile
 
 #### 42-42 Delay Time
 
@@ -403,15 +405,17 @@ Maximum speed allowed when the SLS function is active.
 |**Option**|**Name**|**Description**||
 |[0]*|STO|||
 |[1]|SS1-a|||
-|[2]<br>2-53 Start Ramp|SS1-b|||
+|[2]|SS1-b|||
+
+#### 42-53 Start Ramp
+
 |**Default value:**|[0] No|**Parameter type:**|Option, Array [2]|
+|---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|False|
 |**Option**|**Name**|**Description**||
 |[0]*|No|||
 |[1]|Yes|||
-
-#### 42-53 Start Ramp
 
 #### 42-54 Ramp Down Time
 
@@ -426,15 +430,17 @@ Ramp-down time for the start ramp.
 
 #### 42-60 Telegram Selection
 
-|**Default value:**|[0] None<br>**Parameter type:**|Option|
-|---|---|---|
-|**Setup:**|1 setup<br>**Conversion index:**|–|
-|**Data type:**<br>elect the fieldbus t|Uint8<br>**Change during operation:**<br>ype and a telegram configuration for the VLT® Safety Option MCB 15x.|False|
-|**Option**|**Name**<br>**Description**||
-|[0]*|None||
-|[1]|PROFIsafe Std. Tel. 30||
+|**Default value:**|[0] None|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|False|
 
 Select the fieldbus type and a telegram configuration for the VLT® Safety Option MCB 15x.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|None|||
+|[1]|PROFIsafe Std. Tel. 30|||
 
 <span id="page-725"></span>
 
@@ -497,14 +503,16 @@ Shows the safety option status word 2 as a hexadecimal value. For example, it co
 
 |**Setup:**|All setups|**Conversion index:**|0|
 |---|---|---|---|
-|**Data type:**<br>iew the safe contr<br>2-83 Safe Status|Uint32<br>ol word as a hexadecimal value.<br>Word|**Change during operation:**|True|
-|**Default value:**|0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Uint32|**Change during operation:**|True|
 
 View the safe control word as a hexadecimal value.
 
 #### 42-83 Safe Status Word
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 View the safe status word as a hexadecimal value.
 

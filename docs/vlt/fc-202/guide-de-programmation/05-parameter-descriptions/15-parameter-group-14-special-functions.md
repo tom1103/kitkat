@@ -413,20 +413,21 @@ Replace the drive or control card. The red indicator light on the control card i
 
 Select [2] Initialisation to reset all parameter values to default settings, except for: Parameter 15-03 Power Up's, parameter 15-04 Over Temp's, and parameter 15-05 Over Volt's. The drive resets during the next power-up. Parameter 14-22 Operation Mode also returns to the default setting [0] Normal operation.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Normal operation|Normal operation of the drive with the motor in the selected<br>application.|
-|[1]|Control card test|Remember to set switches S201 (A53) and S202 (A54) as specified<br>in the parameter description when performing a control card test.<br>Otherwise, the test fails.|
-|[2]|Initialisation|Select this option to perform initialization. The drive resets during<br>the next power-up. This option does not clear the service logs.|
-|[3]|Boot mode||
-|[5]|Clear service logs|**NOTE:**Save the log information using VLT® Motion Control Tool<br>MCT 10 before clearing the service logs.|
-|||Select this option and perform a power cycle to clear the log.|
-|[6]<br>**4-24 Trip Delay**|Clear param. log<br>**at Current Limit**||
-|**Default value:**|60 s|**Parameter type:**<br>Range, 0 - 60 s|
-|**Setup:**|All setups|**Conversion index:**<br>0|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0]*|Normal operation|Normal operation of the drive with the motor in the selected<br>application.|||
+|[1]|Control card test|Remember to set switches S201 (A53) and S202 (A54) as specified<br>in the parameter description when performing a control card test.<br>Otherwise, the test fails.|||
+|[2]|Initialisation|Select this option to perform initialization. The drive resets during<br>the next power-up. This option does not clear the service logs.|||
+|[3]|Boot mode||||
+|[5]|Clear service logs|MCT 10 before clearing the service logs.<br>Select this option and perform a power cycle to clear the log.|**NOTE:** Save the log information using VLT® Motion Control Tool||
+|[6]|Clear param. log||||
 
 #### 14-24 Trip Delay at Current Limit
+
+|**Default value:**|60 s|**Parameter type:**||Range, 0 - 60 s|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||0|
+|**Data type:**|Uint8|**Change during operation:**||True|
 
 Enter the current limit trip delay in s. When the output current reaches the current limit (parameter 4-18 Current Limit), a warning is triggered. When the current limit warning has been continuously present for the period specified in this parameter, the drive trips. To run continuously in current limit without tripping, set the parameter to 60 s. Thermal monitoring of the drive remains active.
 
@@ -661,7 +662,7 @@ Select the type of output filter connected.
 |[5]|All-mode Filter|**NOTICE**|
 |||**ALL-MODE FILTERING**<br>Enables all-mode filter operating condition and ensures<br>that the filter is operated within the safe range of switching<br>frequencies.<br>l Use this setting only for VLT® MCC 201 All-Mode Filters.|
 |||When setting the option for VLT® MCC 201 All-mode Filter, the<br>parameter enables all-mode filter operating conditions, which<br>include settings for a minimum allowed limit to the switching<br>frequency and ensure the filter is operated within the safe range<br>of switching frequencies.<br>The option supports all control principle operations of the filter.<br>Set parameter14-56 Capacitance Output Filterand parameter<br>14-57 Inductance Output Filter.<br>Setting the option allows the modulation pattern to be set to<br>stator flux asynchronous vector modulation (SFAVM), which<br>reduces the acoustic switching noise from the filter.|
-|**14-56 Capacit**|**ance Output Filter**||
+|**14-56 Capacitance Output Filter**|||
 
 |**Default value:**|Size related|**Parametery type:**|Range, 0.1 - 6500 uF|
 |---|---|---|---|
@@ -808,13 +809,15 @@ This is an array parameter with 26 elements. Each of the bits can be configured 
 
 |**Option**|**Name**|**Description**|
 |---|---|---|
-|[0]|Off|Use[0] Offwith caution as it ignores all warnings and alarms for<br>the selected source.|
+|[0]|Off|Use [0] Off with caution as it ignores all warnings and alarms for<br>the selected source.|
 |[1]|Warning||
-|[2]|Trip|Changing a fault level from default option[3] Trip Lockto[2] Tri<br>leads to the automatic reset of the alarm. For alarms involving<br>overcurrent, the drive has a hardware protection that issues a 3-<br>minute recovery after 2 consecutive overcurrent incidents. This<br>hardware protection cannot be overruled.|
-|[3]|Trip lock||
-|[4]|Trip w. delayed reset|This option adds a delay between automatic resets, otherwise|
+|[2]|Trip||
 
 Changing a fault level from default option [3] Trip Lock to [2] Trip leads to the automatic reset of the alarm. For alarms involving overcurrent, the drive has a hardware protection that issues a 3- minute recovery after 2 consecutive overcurrent incidents. This hardware protection cannot be overruled.
+
+|[3]|Trip lock||
+|---|---|---|
+|[4]|Trip w. delayed reset|This option adds a delay between automatic resets, otherwise|
 
 This option adds a delay between automatic resets, otherwise it is the same as option [2] Trip. The delay prevents a situation where reset is attempted repeatedly for an overcurrent situation. Hardware protection of the drive forces the 3-minute recovery time after 2 consecutive overcurrents (within a short time window).
 

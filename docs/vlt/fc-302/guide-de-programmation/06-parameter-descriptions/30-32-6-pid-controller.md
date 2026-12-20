@@ -131,12 +131,14 @@ Sample time of the profile generator. Increasing the time speeds up the executio
 
 <span id="page-648"></span>
 
-|**Data type:**<br>2-74 Position Err|Int16<br>or Filter Time|**Change during operation:**|True|
-|---|---|---|---|
-|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 10000 ms|
-|**Setup:**|2 setups|**Conversion index:**|-3|
 |**Data type:**|Int16|**Change during operation:**|True|
+|---|---|---|---|
 
 32-74 Position Error Filter Time
+
+|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 10000 ms|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|-3|
+|**Data type:**|Int16|**Change during operation:**|True|
 
 The position error is only activated if the position error value set in parameter 32-67 Max. Tolerated Position Error is exceeded for a time longer than the setting in this parameter.

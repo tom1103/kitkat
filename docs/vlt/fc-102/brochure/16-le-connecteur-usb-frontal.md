@@ -404,62 +404,52 @@ Sur l’interface RS 485 des bornes 68 (P+) et 69 (N-), le variateur peut être 
 
 ## Appareil de base sans extensions
 
-|**Alimentation secteur (L1, L2, L3)**|200-240 V CA|**Carte de commande**<br>Interface USB|1,1 (Pleine vitesse)|
+|**Alimentation secteur (L1, L2, L3)**|200-240 V CA|**Carte de commande**<br>Interface USB|1,1 (Pleine vitesse)|
 |---|---|---|---|
-|Tension d’alimentation|380-480 V CA<br>525-600 V CA|Fiche USB|<br>Type « B »|
-||<br>525-690 V CA|Interface RS485|Jusqu’à 115 kbaud|
-|Fréquence d’alimentation|50/60 Hz|Charge max. (10 V)<br>|15 mA<br>|
-|Facteur de puissance (cos φ)|>098|Charge max. (24 V)|200 mA|
-|au droit du variateur|,|**Sorties relais**||
-|Commutation sur l’alimentation|1–2 titin/min|Sorties relais programmables|2|
-|d’entrée L1, L2, L3|acvaos|Max des bornes (CA)||
-|**Caractéristiques de sortie (T1, T2**|**, T3)**|<br>sur la carte de puissance 1-3|240 V CA 2 A|
-|<br>Tension de sortie|<br>0-100 % de la tension d'alimentation|<br>(NF), 1-2 (NO), 4-6 (NF)|,|
-|Fréquence de sortie|0-590 Hz|Charge max. de la borne (AC -1)||
-|Commutation sur la sortie|2-16 kHz|sur la carte de puissance 4-5<br>(NO)|400 V CA, 2 A|
+|Tension d’alimentation|380-480 V CA<br>525-600 V CA<br>525-690 V CA|Fiche USB<br>Interface RS485|Type « B »<br>Jusqu’à 115 kbaud|
+|Fréquence d’alimentation|50/60 Hz|Charge max. (10 V)|15 mA|
+|Facteur de puissance (cos φ)<br>au droit du variateur|>0,98|Charge max. (24 V)<br>**Sorties relais**|200 mA|
+|Commutation sur l’alimentation<br>d’entrée L1, L2, L3|1–2 activations/min|Sorties relais programmables<br>Max des bornes (CA)|2|
+|**Caractéristiques de sortie (T1, T2, T3)**||sur la carte de puissance 1-3|240 V CA, 2 A|
+|Tension de sortie|0-100 % de la tension d'alimentation|(NF), 1-2 (NO), 4-6 (NF)||
+|Fréquence de sortie|0-590 Hz|Charge max. de la borne (AC -1)||
+|Commutation sur la sortie|2-16 kHz|sur la carte de puissance 4-5<br>(NO)|400 V CA, 2 A|
 |Temps de rampe|0,01-3600 s|||
 |**Entrées digitales**||Min. des bornes sur la carte<br>de puissance||
-|Entrées digitales<br>bl|6*|<br>1-3 (NF), 1-2 (NO)<br>|24 V CC 10 mA, 24 V CA 20 mA|
-|programmaes||4-6 (NF), 4-5 (NO)<br>||
-|Modifiable sur la sortie digitale|2 (bornes 27, 29)|4-5 (établissement)||
+|Entrées digitales<br>programmables|6*|1-3 (NF), 1-2 (NO)<br>4-6 (NF), 4-5 (NO)|24 V CC 10 mA, 24 V CA 20 mA|
+|Modiﬁable sur la sortie digitale|2 (bornes 27, 29)|4-5 (établissement)||
 |Logique|PNP ou NPN|**Environnement/extérieur**||
-|Niveau de tension|0-24 V DC|Classe de protection contre|IP : 00/20/21/54/55/66|
-|Tension maximale sur l’entrée|28 V CC|<br>les infiltrations|Type UL : Châssis/1/12/3R/4X|
+|Niveau de tension|0-24 V DC|Classe de protection contre|IP : 00/20/21/54/55/66|
+|Tension maximale sur l’entrée|28 V CC|les inﬁltrations|Type UL : Châssis/1/12/3R/4X|
 |Résistance interne, Ri|Environ 4 kΩ|Essai de vibration|0,7 g|
-|Intervalle de balayage|5 ms||5-95 % (CEI 721-3-3) ; classe 3K3<br>|
-|*Deux des entrées peuvent être utilisées|comme sorties digitales|Humidité relative max.|(sans condensation) pendant le<br>fonctionnement|
-|**Entrées analogiques**<br>||Température ambiante|-10 à +50 °C sans déclassement<br>(moteur IE2 et châssis A,B et C)|
-|Entrées analogiques|2|Isolation alvaniue||
-|Modes|Tension ou courant|gq<br>de toutes les|alimentations d’E/S selon la norme PELV|
+|Intervalle de balayage|5 ms|Humidité relative max.|5-95 % (CEI 721-3-3) ; classe 3K3<br>(sans condensation) pendant le|
+|*Deux des entrées peuvent être utilisées comme sorties digitales|||fonctionnement|
+|**Entrées analogiques**||Température ambiante|-10 à +50 °C sans déclassement<br>(moteur IE2 et châssis A,B et C)|
+|Entrées analogiques<br>Modes|Tension ou courant<br>2|Isolation galvanique<br>de toutes les|alimentations d’E/S selon la norme PELV|
 |Niveau de tension|0 à +10 V (échelonnable)|Environnement agressif|Conçu pour 3C3 (CEI 60721-3-3)|
-|Niveau de courant|0/4 à 20 mA (échelonnable)||Isolation PELV :<br>|
-|Précision des entrées|'||Le variateur peut fonctionner à une|
-|analogiques|Erreur max. : 0,5 % de léchelle totale||altitude maximale de 2 000 m (6 560 pi)<br>sans u'une isolation sulémentaire ne|
-|**Entrées impulsions**|||q  pp<br>|
-||||soit nécessaire pour répondre à la norme<br>|
-|Entrées impulsions<br>bl|2*||ISO61800-5-1.|
-|programmaes|||Rfidi|
-|Niveau de tension|0-24 V DC (logique positive PNP)|Altitude de fonctionnement|erossement :<br>Le variateur fonctionne à des altitudes<br>|
-|Précision d'entrée impulsions<br>(0,1-1 kHz)|Erreur max. : 0,1 % de l'échelle totale||allant jusqu'à<br>1 000 m (3 280 pi) sans déclassement,<br>'à|
-|* Deux des entrées digitales peuvent êtr|e utilisées pour les entrées impulsions.||jusqu 3 500 m<br>(11 482 pi) avec déclassement|
-|**Sorties digitales**|||<br>pour les formats A-B-C,<br>t 'à 3 000  (9 842 i)|
-|Entrées digitales/impulsions|||e jusqu   m   p avec<br>|
-|<br>bl|2||déclassement pour les formats D-E-F.|
-|programmaes||||
-|Niveau de tension à<br>|0-24 V DC|**Température ambiante**<br>||
-|la sortie digitale/en fréquence||Tous les variateurs de la série fon<br>|ctionnent à des températures comprises entre<br>|
-|Courant de sortie max.<br>(radiateur ou source)|40 mA|-10 °C et 45 °C sans déclasseme<br>de température de fonctionnem<br>Pour plus d'informations, se repo|nt. Dans des conditions spéciales, la plage<br>ent s'étend de -25 °C à +55 °C.<br>rter au manuel de configuration.|
-|Fréquence de sortie maximale<br>|0-32 kHz|**Communication par bus de ter**|**rain**|
-|Précision de la sortie<br>en fréquence|Erreur max. : 0,1 % de l'échelle totale|Intégré en standard :<br>l|En option :<br>®|
-|**Sorties analogiques**||Protocoe FC<br>N2 Metasys|VLT PROFIBUS DP V1 MCA 101<br>VLT® DeviceNet MCA 104|
-|Sorties analogiques||FLN Apogee|VLT® LonWorks MCA 108|
-|<br>programmables|1|<br>Modbus RTU<br>|VLT® BACnet MCA 109<br>®|
-|Plage de courant à la sortie<br>|0/4-20 mA|BACnet (intégré)|VLT PROFINET MCA 120<br>VLT® EtherNet/IP MCA 121|
-|analogique|||VLT® Modbus TCP MCA 122|
-|Charge max. à la sortie<br>analogique (bride 30)|500 Ω||VLT® BACnet/IP MCA 125<br>|
-|<br>Précision de la sortie analogique|Erreur max. : 0,5 % de l'échelle totale|**Mode de protection pour le te**<br>Pi hi éli|**mps de service le plus long possible**<br>d   l h|
+|Niveau de courant|0/4 à 20 mA (échelonnable)||Isolation PELV :|
+|Précision des entrées<br>analogiques|Erreur max. : 0,5 % de l'échelle totale||altitude maximale de 2 000 m (6 560 pi)<br>Le variateur peut fonctionner à une|
+|**Entrées impulsions**|||soit nécessaire pour répondre à la norme<br>sans qu'une isolation supplémentaire ne|
+|Entrées impulsions<br>programmables|2*||ISO61800-5-1.|
+|Niveau de tension|0-24 V DC (logique positive PNP)|Altitude de fonctionnement|Le variateur fonctionne à des altitudes<br>Refroidissement :|
+|Précision d'entrée impulsions<br>(0,1-1 kHz)|Erreur max. : 0,1 % de l'échelle totale||1 000 m (3 280 pi) sans déclassement,<br>allant jusqu'à<br>jusqu'à 3 500 m|
+|* Deux des entrées digitales peuvent être utilisées pour les entrées impulsions.|||(11 482 pi) avec déclassement|
+|**Sorties digitales**|||pour les formats A-B-C,|
+|Entrées digitales/impulsions<br>programmables|2||déclassement pour les formats D-E-F.<br>et jusqu'à 3 000 m (9 842 pi) avec|
+|Niveau de tension à<br>la sortie digitale/en fréquence|0-24 V DC|**Température ambiante**||
 
 Tous les variateurs de la série fonctionnent à des températures comprises entre -10 °C et 45 °C sans déclassement. Dans des conditions spéciales, la plage de température de fonctionnement s'étend de -25 °C à +55 °C. Pour plus d'informations, se reporter au manuel de configuration.
+
+|Courant de sortie max.<br>(radiateur ou source)|40 mA|||
+|---|---|---|---|
+|Fréquence de sortie maximale|0-32 kHz|**Communication par bus de terrain**||
+|Précision de la sortie<br>en fréquence|Erreur max. : 0,1 % de l'échelle totale|Intégré en standard :|En option :|
+|**Sorties analogiques**||Protocole FC<br>N2 Metasys|VLT® PROFIBUS DP V1 MCA 101<br>VLT® DeviceNet MCA 104|
+|Sorties analogiques<br>programmables|1|FLN Apogee<br>Modbus RTU|VLT® LonWorks MCA 108<br>VLT® BACnet MCA 109|
+|Plage de courant à la sortie<br>analogique|0/4-20 mA|BACnet (intégré)|VLT® PROFINET MCA 120<br>VLT® EtherNet/IP MCA 121<br>VLT® Modbus TCP MCA 122|
+|Charge max. à la sortie<br>analogique (bride 30)|500 Ω|**Mode de protection pour le temps de service le plus long possible**|VLT® BACnet/IP MCA 125|
+|Précision de la sortie analogique|Erreur max. : 0,5 % de l'échelle totale|Protection thermique électronique du moteur contre les surcharges||
+
 Protection thermique électronique du moteur contre les surcharges Protection contre les températures trop élevées
 
 Le variateur CA est protégé contre les courts-circuits aux bornes U, V, W du moteur.
@@ -518,9 +508,9 @@ Le variateur de fréquence est protégé contre les défauts de mise à la terre
 
 ## [T2] 3 x 200-240 V AC
 
-|||**Surchar**|**ge normale (1**|**10 % 1 min/**|**10 min)**|||**Taille d f**|**e coffret**||
+|||**Surcharge normale (1**||**10 % 1 min/**|**10 min)**|||**Taille d f**|**e coffret**||
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code**<br>|**Courant**<br>|**de sortie**<br>|**Puissance**<br>**’**|**de sortie**<br>|**Courant**<br>**’**|**Perte de**<br>**puissance**|**In**|**dice de prot**|**ection [CEI/U**|**L]**|
+|**Code**<br>|**Courant**<br>|**de sortie**<br>|**Puissance**<br>**’**|**de sortie**<br>|**Courant**<br>**’**|**Perte de**<br>**puissance**|**Indice de protection [CEI/U**|||**L]**|
 |**de type**|**(3 x 20**|**-240 V)**|**darbre**|**ypique**|**dentrée continu**|<br>**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**208 V**|**Hp à**<br>**230 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
 |**P1K1**|6,6|7,3|1,1|1,5|5,9|63|**A2**|**A2***|**A4/A5****|**A4/A5****|
@@ -570,10 +560,10 @@ Le variateur de fréquence est protégé contre les défauts de mise à la terre
 
 ## [T6] 3 x 525-600 V CA
 
-|||**Surchar**|**ge normale (1**|**10 % 1 min/**|**10 min)**|||**Taille d f**|**e coffret**||
+|||**Surcharge normale (1**||**10 % 1 min/**|**10 min)**|||**Taille d f**|**e coffret**||
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code**<br>|**Courant**<br>|**de sortie**<br>|**Puissance**<br>|**de sortie**<br>|**Courant**<br>|**Perte de**<br>**uissance**|**In**|**dice de prot**|**ection [CEI/U**|**L]**|
-|**de type**|**(3 x 52**|**5-600 V)**|**d’arbre t**|**ypique**|**d’entrée continu**|**p**<br>**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
+|**Code**<br>|**Courant**<br>|**de sortie**<br>|**Puissance**<br>|**de sortie**<br>|**Courant**<br>|**Perte de**<br>**uissance**|**Indice de protection [CEI/U**|||**L]**|
+|**de type**|**(3 x 52**|**5-600 V)**|**d’arbre typique**||**d’entrée continu**|**p**<br>**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**575 V**|**Hp à**<br>**575 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
 |**P1K1**|2,4|2,6|1,1|1,5|2,4|50|**A3**|**A3**|**A5**|**A5**|
 |**P1K5**|2,7|3|1,5|2|2,7|65|**A3**|**A3**|**A5**|**A5**|
@@ -623,7 +613,7 @@ Le variateur de fréquence est protégé contre les défauts de mise à la terre
 
 |**Taille de f**|**coffret**|**A**|**2**|**A**|**3**|**A4**|**A5**|**VLT® HV**<br>**B1**|**AC Drive**<br>**B2**|**B3**|**B4**|**C1**|**C2**|**C3**|**C4**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Indice de**|**protection [CEI/UL]**|**IP20**<br>**Châssis**|**IP21**<br>**Type 1**|**IP20**<br>**Châssis**|**IP21**<br>**Type 1**|**IP55 / T**<br>**IP66 / T**|**ype 12**<br>**ype 4X**|**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 / C**|**hâssis**|**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 / C**|**hâssis**|
+|**Indice de**|**protection [CEI/UL]**|**IP20**<br>**Châssis**|**IP21**<br>**Type 1**|**IP20**<br>**Châssis**|**IP21**<br>**Type 1**|**IP55 / T<br>IP66 / Type 12<br>ype 4X**||**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 / Châssis**||**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 / Châssis**||
 ||**Hauteur**|268|375|268|375|390|420|480|650|399|520|680|770|550|660|
 ||**Hauteur avec plaque de connexion**<br>**à la terre**|374|–|374|–|–|–|–|–|420|595|–|–|630|800|
 ||**Largeur**|90|90|130|130|200|242|242|242|165|230|308|370|308|370|
@@ -691,7 +681,7 @@ C3 IP20
 
 |**[1] Ap**<br>102|**plication**(caractères 4-6)<br>VLT® HVAC Drive FC 102|**[5]  Filt**<br>**- EN**|**re RFI, borne et options de surveillance**<br>**/CEI 61800-3**(caractères 16-17)|
 |---|---|---|---|
-|**[2] Pui**|**ssance**(caractère 7-10)|H1|Filtre RFI classe A1/B (C1)|
+|**[2] Puissance(caractère 7-10)**||H1|Filtre RFI classe A1/B (C1)|
 |P1K1|1,1 kW / 1,5 Hp|H2|Filtre RFI classe A2 (C3)|
 |P1K5|1,5 kW / 2,0 Hp|H3<br>|Filtre RFI classe A1/B<sup>**1)**</sup><br>|
 |P2K2|2,2 kW / 3,0 Hp|H4|Filtre RFI classe A1 (C2)|
@@ -704,32 +694,32 @@ C3 IP20
 |P11K|11 kW / 15 Hp|||
 |P15K|15 kW / 20 H|T|Arrêt de sécurité sans frein|
 |P18K|p<br>185 kW / 25 H|U|Frein IGBT + arrêt de sécurité|
-|P22K|,    p<br>22 kW / 30 H|**[7] Écr**|**an LCP**(caractère 19)|
-|P30K|p<br>30 kW / 40 H|X|Sans afficheur LCP|
+|P22K|,    p<br>22 kW / 30 H|**[7] Écran LCP(caractère 19)**||
+|P30K|p<br>30 kW / 40 HX||Sans afficheur LCP|
 |P37K|p<br>37 kW / 50 Hp|N|Panneau de commande local numérique<br>(LCP 101)|
 |P45K|45 kW / 60 Hp|G|Panneau de commande local graphique (LCP 102)|
 |P55K<br>|55 kW / 75 Hp<br>|W|Panneau de communication sans fil (LCP-103)|
-|P75K|75 kW / 100 Hp|**[8] Tro**|**picalisation PCB -CEI 721-3-3**(caractère 20)|
+|P75K|75 kW / 100 Hp|**[8] Tropicalisation PCB -CEI 721-3-3(caractère 20)**||
 |P90K|90 kW / 125 Hp|<br>X|<br>PCB tropicalisé standard de classe 3C2|
-|**[3] Ten**|**sion secteur**(caractère 11-12)|C|<br>PCB tropicalisée, classe 3C3|
-|T2|3 x 200-240 V CA|**[9] Ent**|**rée secteur**(caractère 21)|
+|**[3] Tension secteur(caractère 11-12)**||C|<br>PCB tropicalisée, classe 3C3|
+|T2|3 x 200-240 V CA|**[9] Entrée secteur(caractère 21)**||
 |T4|3 x 380-480 V CA|X|<br>Pas d’option secteur|
 |T6|3 x 525-600 V CA|1|Sectionneur secteur|
 |T7|3 x 525-690 V CA||(uniquement boîtiers A4, A5, B1, B2, C1 et C2)|
 |**[4] IP/**|**UL protections nominales**(caractères 13-15)|8|Sectionneur secteur et répartition de la charge<br>i bîi B B2 C  C2|
-|**IP20 / T**|**ypes de châssis**||(unquement oters 1, , 1 et )|
+|**IP20 / Types de châssis**|||(unquement oters 1, , 1 et )|
 |E20|IP20/Châssis|D|Bornes de répartition de la charge<br>i bîi B1 B2 C1 C2|
 |P20|IP20/Châssis + plaque arrière||(unquement oters , , , )<br>|
-|||**[10]  Op**|**tion matériel A**(caractère 22)|
+|||**[10]  Option matériel A(caractère 22)**||
 |**IP21 /**<br>|**L Boîtiers de type 1**<br>|X|entrées de câble standard|
 |E21|IP21 / Type 1|O|Eé d âbl éi filé|
 |P21|IP21/Type 1 + plaque arrière|S|ntre e ce mtrque (enie)<br>Entrée de câble imériale|
-|**IP55/U**|**L Boîtiers de type 12**|**[11]  O**|p<br>**tion matériel B**(caractère 23)|
+|**IP55/UL Boîtiers de type 12**||**[11]  O**|p<br>**tion matériel B**(caractère 23)|
 |E55|IP55/Type 12|||
 |P55|<br>IP55/Type 12 + plaque arrière|X<br>**[12] Ve**|pas d'adaptation<br>**rsion spéciale**(caractère 24-27)|
 |Y55|IP55/ Type 12 + plaque arrière<br>(boîtier A4, pas d’options C)|<br>SXXX<br>|<br>Dernière version du logiciel standard<br>|
 |Z55|IP55/Type 12(boîtier A4 pas d'options C)|LX1X|Surveillance conditionnelle|
-|**Boîtier**|,<br>**s UL type 3R**|**[13] La**|**ngue du LCP**(caractère 28)|
+|**Boîtier**|,<br>**s UL type 3R**|**[13] Langue du LCP(caractère 28)**||
 |E3R|UL Type 3R(Amérique du Nord uniquement)|X|Ensemble de langues standard comprenant<br>l’anglais, l’allemand, le français, l’espagnol, le|
 ||UL Type 3R + plaque arrière(Amérique du Nord||<br>danois, l’italien, le finlandais, etc.|
 |P3R|<br>uniquement)|**Conta**|i<br>**tez Danfoss pour les autres options de langues**|
@@ -742,7 +732,7 @@ C3 IP20
 |||AJ<br>AL|VLT® BACnet MCA 109<br>VLT® PROFINET MCA 120|
 |||AN<br>AQ<br>AK|VLT® EtherNet/IP MCA 121<br>VLT® Modbus TCP MCA 122<br>VLT® BACnet/IP MCA 125|
 
-|**[15] O**|**ptions B**(caractères 31-32)|
+|**[15] Options B(caractères 31-32)**||
 |---|---|
 |BX|Pas d'option|
 |BK|VLT® General Purpose MCB 101|
@@ -777,7 +767,7 @@ N’oubliez pas que toutes les combinaisons ne sont pas possibles. Vous obtiendr
 
 ## [T2] 3 x 200-240 V CA
 
-|||**Surch**|**arge normale (1**|**10 % 1 min/10**|**min)**||**T  f**|**aille de coffret**||
+|||**Surcharge normale (1**||**10 % 1 min/10**|**min)**||**T  f**|**aille de coffret**||
 |---|---|---|---|---|---|---|---|---|---|
 |**Code de**<br>**type**|**Courant**<br>**(3 x 20**|**de sortie**<br>**0-240 V)**|**Puissance**<br>**d’arbre t**|**de sortie**<br>**ypique**|**Courant d’entrée**<br>**continu**|**Perte de**<br>**puissance estimée**|**Indice d**<br>**IP20**|**e protection [C**<br>**IP21**|**EI/UL]**<br>**IP54**|
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 208 V**|**HP à 230 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
@@ -846,10 +836,10 @@ N’oubliez pas que toutes les combinaisons ne sont pas possibles. Vous obtiendr
 
 ## Dimensions, boîtier de taille D
 
-|||||||**VLT® HVA**|**C Drive**|||||
+|||||||**VLT® HVAC Drive**||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |**Taille d f**|**e coffret**|**D1h**|**D2h**|**D3h**|**D3h**<sup>**(1)**</sup>|**D4h**|**D4h**<sup>**(1)**</sup>|**D5h**<sup>**(2)**</sup>|**D6h**<sup>**(3)**</sup>|**D7h**<sup>**(4)**</sup>|**D8h**<sup>**(5)**</sup>|
-|**Indice**|**de protection [CEI/UL]**|**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||**IP20 / C**|**hâssis**|||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||
+|**Indice**|**de protection [CEI/UL]**|**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||**IP20 / Châssis**||||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||
 ||**Hauteur**|901,0|1107,0|909,0|1027|1122,0|1294|1324,0|1663,0|1978,0|2284,0|
 |**[mm]**|**Largeur**|325,0|420,0|250,0|250,0|350,0|350,0|325,0|325,0|420,0|420,0|
 ||**Profondeur**|378,4|378,4|375,0|375,0|375,0|375,0|381,0|381,0|386,0|406,0|
@@ -873,10 +863,10 @@ D6h et D8h peuvent également accepter un sectionneur secteur
 
 ## Encombrement, boîtiers de tailles E et F
 
-||||||**VLT® HV**|**AC Drive**||||
+||||||**VLT® HVAC Drive**|||||
 |---|---|---|---|---|---|---|---|---|---|
 |**Châssis**||**E1h**|**E2h**|**E3h**|**E4h**|**F1**|**F2**|**F3**|**F4**|
-|**Indice d**|**e protection [CEI/UL]**|**IP21 / T**<br>**IP54 / T**|**ype 1**<br>**ype 12**|**IP20 / C**|**hâssis**||**IP21 / T**<br>**IP54 / T**|**ype 1**<br>**ype 12**||
+|**Indice d**|**e protection [CEI/UL]**|**IP21 / T<br>IP54 / Type 1<br>ype 12**||**IP20 / Châssis**|||**IP21 / T<br>IP54 / Type 1<br>ype 12**|||
 ||**Hauteur**|2043,0|2043,0|1578,0|1578,0|2204,0|2204,0|2204,0|2204,0|
 |**[mm]**|**Largeur**|602,0|698,0|506,0|604,0|1400,0|1800,0|2000,0|2400,0|
 ||**Profondeur**|513,0|513,0|482,0|482,0|606,0|606,0|606,0|606,0|
@@ -902,10 +892,10 @@ F
 
 ## [T4] 6 x 380-480 V CA
 
-||||**Surcharg**|**e normale (11**|**0 % 1 min/10 m**|**in)**||||**Taille d f**|**e coffret**||
+||||**Surcharge normale (11**||**0 % 1 min/10 min)**|||||**Taille d f**|**e coffret**||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|||**Courant**|**de sortie**|||||**Perte**<br>|**Ind**|**ice de prot**|**ection [CEI/**|**UL]**|
-|**Code**<br>**de type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**de**<br>**puis-**<br>**sance**<br>**estimée**|**IP21/T**|**ype 1**|**IP54/T**|**ype 12**|
+|||**Courant**|**de sortie**|||||**Perte**<br>|**Indice de protection [CEI/**|||**UL]**|
+|**Code**<br>**de type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**de**<br>**puis-**<br>**sance**<br>**estimée**|**IP21/Type 1**||**IP54/Type 12**||
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 400 V**|**Hp à 460 V**|**[A] à**<br>**400 V**|**[W]**|**Sans**<br>**options.**|**Avec**<br>**options**|**Sans**<br>**options.**|**Avec**<br>**options**|
 |**P315**|600|660|540|594|315|450|590|6790|**F8**|**F9**|**F8**|**F9**|
 |**P355**|658|724|590|649|355|500|647|7701|**F8**|**F9**|**F8**|**F9**|
@@ -920,10 +910,10 @@ F
 
 ## [T7] 6 x 525-690 V CA
 
-||||**Surcharg**|**e normale (11**|**0 % 1 min/10 m**|**in)**||||**Taille d f**|**e coffret**||
+||||**Surcharge normale (11**||**0 % 1 min/10 min)**|||||**Taille d f**|**e coffret**||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|||**Courant**|**de sortie**|||||**Perte**<br>|**Ind**|**ice de prot**|**ection [CEI/**|**UL]**|
-|**Code**<br>**de type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**de**<br>**puis-**<br>**sance**<br>**estimée**|**IP21/T**|**ype 1**|**IP54/T**|**ype 12**|
+|||**Courant**|**de sortie**|||||**Perte**<br>|**Indice de protection [CEI/**|||**UL]**|
+|**Code**<br>**de type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**de**<br>**puis-**<br>**sance**<br>**estimée**|**IP21/Type 1**||**IP54/Type 12**||
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 690 V**|**Hp à 575 V**|**[A] à**<br>**690 V**|**[W]**|**Sans**<br>**options.**|**Avec**<br>**options**|**Sans**<br>**options.**|**Avec**<br>**options**|
 |**P450**|470|517|450|495|450|450|434|5529|**F8**|**F9**|**F8**|**F9**|
 |**P500**|523|575|500|550|500|500|482|6239|**F8**|**F9**|**F8**|**F9**|
@@ -938,7 +928,7 @@ F
 
 ## Dimensions, boîtier de taille F
 
-|||||**VLT® HV**|**AC Drive**|||
+|||||**VLT® HVAC Drive**||||
 |---|---|---|---|---|---|---|---|
 |**Taille d f**|**e coffret**|**F8**|**F9**|**F10**|**F11**|**F12**|**F13**|
 |**Indice**|**de protection [CEI/UL]**|||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**|||
@@ -1001,7 +991,7 @@ F
 |T4|3 x 380-480 V CA<br>|ype  – ana e ventaton arrre<br>en acier inoxdable|
 |T7|3 x 525-690 V CA<br>690 V kW. Voir manuels pour 575 V Hp<br>C5J|y<br>+ canal de ventilation arrière + appareil<br>de chauffage|
 |**[4] IP/**|**UL protections nominales**(caractères 13-15)<br>E5J|IP54 / Type 12 – Refroidissement par l'arrière<br>f|
-|**IP20 / T**|**ypes de châssis**<br>|+ appareil de chauffage<br>f|
+|**IP20 / Types de châssis<br>**||+ appareil de chauffage<br>f|
 |E21|IP21 / Type 1<br>E5S|IP54/Type 12 - N3R prêt + chauffage|
 |E2M|<br>IP21 /  Type 1 + blindage secteur<br>**IP66 / U**|**L Boîtiers de type 4X**|
 |E2D|IP21 / Type 1(boîtiers D1h, D5h, D6h)<br>E66|IP66 / Type 4X|
@@ -1060,9 +1050,9 @@ Données électriques et dimensions – VLT® Low Harmonic Drive et VLT® Advanc
 
 ## [T4] 3 x 380 - 480 V CA – VLT® Low Harmonic Drive
 
-||||**Surc**|**harge norma**|**le (110 % 1 min**|**/10 min)**|||**Taille d f**|**e coffret**|
+||||**Surcharge normale (110 % 1 min**|||**/10 min)**|||**Taille d f**|**e coffret**|
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code**||**Courant**|**de sortie**||**Puissance**|**de sortie**|**Courant d’en-**|**Perte de**<br>|**Indice de prot**|**ection [CEI/UL]**|
+|**Code**||**Courant**|**de sortie**||**Puissance**|**de sortie**|**Courant d’en-**|**Perte de**<br>|**Indice de protection [CEI/UL]**||
 |**de type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**d’arbre**|**typique**|**trée continu**|**puissance**<br>**estimée**|**IP21**|**IP54**|
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 400 V**|**Hp à 460 V**|**[A] à 400 V**|**[W]**|**Type 1**|**Type 12**|
 |**N160**|315|347|302|332|160|250|304|8725|**D1n**|**D1n**|
@@ -1075,9 +1065,9 @@ Données électriques et dimensions – VLT® Low Harmonic Drive et VLT® Advanc
 
 ## [T4] 3 x 380-480 V CA VLT® Advanced Active Filter
 
-|||**Su**|**rcharge n**|**ormale (1**|**10 % 1 mi**|**n/10 min**|**à régulati**|**on autom**|**atique)**||**Taille d f**|**e coffret**|
+|||**Surcharge normale (1**|||**10 % 1 min/10 min**||**à régulation automatique)**||||**Taille d f**|**e coffret**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code**||||**Couran**|**t corrigé**||||**Fusible**<br>|**Perte de**<br>|**Indice de prot**|**ection [CEI/UL]**|
+|**Code**||||**Courant corrigé**|||||**Fusible**<br>|**Perte de**<br>|**Indice de protection [CEI/UL]**||
 |<br>**de type**|**à 4**|**00 V**|**à 4**|**60 V**|**à 48**|**0 V**|**à 5**|**00 V**|**recommandé et**<br>**sectionneur***|**puissance**<br>**estimée**|**IP21**|**IP54**|
 |**AAF006**|**Cont.**|**Port**|**Cont.**|**Port**|**Cont.**|**Port**|**Cont.**|**Port**|**[A]**|**[W]**|**Type 1**|**Type 12**|
 |**A190**|260|390|240|360|260|390|240|360|350|5000|**D14**|**D14**|
@@ -1092,7 +1082,7 @@ Données électriques et dimensions – VLT® Low Harmonic Drive et VLT® Advanc
 ||||**VLT® Low Harmonic Drive**||**VLT® Advanced**|**Active Filter**|
 |---|---|---|---|---|---|---|
 |**Taille d f**|**e coffret**|**D1n**|**D2n**|**E9**|**D14**|**E1**|
-|**Indice**|**de protection [CEI/UL]**||**IP21 / Type 1**<br>**IP54 / Type 12**||**IP21 / Ty**<br>**IP54 / Ty**|**pe 1**<br>**pe 12**|
+|**Indice**|**de protection [CEI/UL]**||**IP21 / Type 1**<br>**IP54 / Type 12**||**IP21 / Ty<br>IP54 / Type 1<br>pe 12**||
 ||**Hauteur**|1780|1780|2000,7|1780,0|2000,0|
 |**[mm]**|**Largeur**|929,2|1024,2|1200,0|600,0|600,0|
 ||**Profondeur**|418,4|418,4|538,0|418,4|538,0|
@@ -1156,9 +1146,9 @@ Les différents VLT® Active Filters peuvent être configurés facilement confor
 
 ## [T4] 3 x 380-480 V CA – surcharge normale
 
-||||**Surcharge**|**normale (110 %**|**1 min/10 mi**|**n)**|||**Taille d f**|**e coffret**|
+||||**Surcharge**|**normale (110 %**|**1 min/10 min)**||||**Taille d f**|**e coffret**|
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code**||**Courant d**|**e sortie**||**Puissance**|**de sortie**|**Perte de**<br>**i**|**Courant**<br>**d’é**|**Protectio**|**n nominale**|
+|**Code**||**Courant de sortie**|||**Puissance**|**de sortie**|**Perte de**<br>**i**|**Courant**<br>**d’é**|**Protection nominale**||
 ||||||**’**||**ussance**|**entre**|||
 |**de type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**darbre**|**typique**|<br>**estimée**|<br>**continu**|**IP21**|**IP54**|
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**400 V**|**Hp à**<br>**460 V**|**[W]**|**[A]**|**NEMA 1**|**NEMA 12**|
@@ -1176,9 +1166,9 @@ Les différents VLT® Active Filters peuvent être configurés facilement confor
 
 ## [T7] 3 x 525-690 V CA – surcharge normale
 
-||||**Surcharge**|**normale (110 %**|**1 min/10 mi**|**n)**|||**Taille d f**|**e coffret**|
+||||**Surcharge**|**normale (110 %**|**1 min/10 min)**||||**Taille d f**|**e coffret**|
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code**<br>||**Courant d**|**e sortie**||**Puissance**<br>**’**|**de sortie**<br>|**Perte de**<br>**puissance**|**Courant**<br>**d’entrée**|**Protectio**|**n nominale**|
+|**Code**<br>||**Courant de sortie**|||**Puissance**<br>**’**|**de sortie**<br>|**Perte de**<br>**puissance**|**Courant**<br>**d’entrée**|**Protection nominale**||
 |**de type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre**|**ypique**|<br>**estimée**|**continu**|**IP21**|**IP54**|
 |**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**690 V**|**Hp à**<br>**575 V**|**[W]**|**[A]**|**NEMA 1**|**NEMA 12**|
 |**N110**|137|151|131|144|110|125|1796|132|**D9h**|**D9h**|
@@ -1199,7 +1189,7 @@ Les différents VLT® Active Filters peuvent être configurés facilement confor
 
 ## Dimensions du variateur en armoire
 
-||VLT® HV|AC Drive|||
+||VLT® HVAC Drive||||
 |---|---|---|---|---|
 ||**D9h**|**D10h**|**E5h**|**E6h**|
 |**Variateur en armoire**|||||
@@ -1318,7 +1308,7 @@ A1 Prise CA + éclairage d’armoire A2 Bornes d’E/S étendues A3 Réchauffage
 |**[16] Éc**|d’isolement<br>**ran LCP**(caractère 25)|
 |L|LCP à la porte|
 |N|Sans LCP|
-|**[17] Ni**|**veau de protection**(caractère 26-27)|
+|**[17] Niveau de protection(caractère 26-27)**||
 |21<br>54|IP21<br>IP54|
 
 <span id="page-66"></span>

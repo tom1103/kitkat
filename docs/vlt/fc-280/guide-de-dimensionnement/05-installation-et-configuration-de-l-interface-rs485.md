@@ -245,9 +245,9 @@ Un bloc de paramètres est utilisé pour le transfert de paramètres entre le ma
 
 Les bits 12 à 15 sont utilisés pour le transfert d'ordres de paramètres du maître à l'esclave ainsi que pour la réponse traitée par l'esclave et renvoyée au maître.
 
-|||**Ordre**|**s de**|**paramètres maître**⇒**esclave**|
+|||**Ordres de**||**paramètres maître**⇒**esclave**|
 |---|---|---|---|---|
-||**Numér**|**o bit**||**Ordre de paramètre**|
+||**Numéro bit**|||**Ordre de paramètre**|
 |15|14|13|12||
 |0|0|0|0|Pas d'ordre.|
 |0|0|0|1|Lire la valeur du paramètre.|
@@ -261,7 +261,7 @@ Les bits 12 à 15 sont utilisés pour le transfert d'ordres de paramètres du ma
 
 <span id="page-61"></span>
 
-||||**Rép**|**onse esclave**⇒**maître**|
+||||**Réponse esclave⇒maître**||
 |---|---|---|---|---|
 |**N**|**umér**|**o bit**||**Réponse**|
 |15|14|13|12||
@@ -597,8 +597,8 @@ En Modbus, toutes les données sont organisées dans des registres de bobines et
 
 |**Bobine**|**0**|**1**|
 |---|---|---|
-|01|Référence prédéfinie ls|b|
-|02|Référence prédéfinie m|sb|
+|01|Référence prédéfinie lsb||
+|02|Référence prédéfinie msb||
 |03|Freinage CC|Pas de freinage CC|
 |04|Arrêt en roue libre|Pas d'arrêt en roue libre|
 |05|Arrêt rapide|Pas d'arrêt rapide|

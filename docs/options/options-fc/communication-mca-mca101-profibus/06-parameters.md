@@ -16,24 +16,24 @@ Not all product series support all parameters, just as the parameter settings ma
 
 <span id="page-40"></span>
 
-|**8-5**|**2  DC Bra**|**ke Select**|**8-55  Set-up S**|**elect**||
+|**8-5**|**2  DC Brake Select**||**8-55  Set-up Select**|||
 |---|---|---|---|---|---|
-|**Op**|**tion:**|**Function:**|**Option:**|**Function**|**:**|
-|||Select control of the DC brake via the terminals||Select con|trol of the frequency converter set-up|
+|**Option:**||**Function:**|**Option:**|**Function**|**:**|
+|||Select control of the DC brake via the terminals||Select control of the frequency converter set-up||
 |||(digital input) and/or via the fieldbus.<br>**NOTICE**||selection v<br>via the fiel|ia the terminals (digital input) and/or<br>idbus.|
-|||**Whenparameter 1-10 Motor Construction is**<br>**set to[1] PM non-salient SPM, only selection**|[0]<br>Digital<br>input|Activates t|he set-up selection via a digital input.|
+|||**Whenparameter 1-10 Motor Construction is**<br>**set to[1] PM non-salient SPM, only selection**|[0]<br>Digital<br>input|Activates the set-up selection via a digital input.||
 |||<br>**[0] Digital input is available.**|[1]<br>Bus|Activates t<br>communic   i|he set-up selection via the serial<br>ation port or fieldbus option.|
 |[0]|Digital<br>input|Activates a start command via a digital input.|[2]<br>Logic<br>AND|Activates t     i<br>serial com|he set-up selection via the fieldbus/<br>munication port and via 1 of the|
-|[1]|Bus|Activates a start command via the serial communi-||digital inp|uts.|
+|[1]|Bus|Activates a start command via the serial communi-||digital inputs.||
 |||cation port or fieldbus option.|[3]* Logic OR|Activates t     i|he set-up selection via the fieldbus/|
-|[2]|Logic|Activates a start command via the fieldbus/serial||serial com|munication port or via 1 of the digital|
+|[2]|Logic|Activates a start command via the fieldbus/serial||serial communication port or via 1 of the digital||
 ||AND|communication port, and also via 1 of the digital||inputs.||
 |||inputs.||||
-|[3]|Logic OR|Activates a start command via the fieldbus/serial|**8-56  Preset R**|**eference S**|**elect**|
+|[3]|Logic OR|Activates a start command via the fieldbus/serial|**8-56  Preset Reference Select**|||
 |||i<br>communication port, or via 1 of the digital inputs.|**Option:**|**Function**|**:**|
-|||||Select con|trol of the preset reference selection|
-|**8-5**|**3  Start S**|**elect**||via the ter|minals (digital input) and/or via the|
-|**Op**|**tion:**|**Function:**||fieldbus.||
+|||||Select control of the preset reference selection||
+|**8-5**|**3  Start Select**|||via the terminals (digital input) and/or via the||
+|**Option:**||**Function:**||fieldbus.||
 |||Select control of the frequency converter start<br>function via the terminals (digital input) and/or<br>i|[0]<br>Digital<br>input|Activates<br>input.|preset reference selection via a digital|
 |||via the fieldbus.|[1]<br>Bus|Activates|preset reference selection via the|
 |[0]|Digital|Activates a start command via a digital input.||serial com   i|munication port or fieldbus option.|
@@ -45,8 +45,8 @@ Not all product series support all parameters, just as the parameter settings ma
 |||i<br>serial communication port or via 1 of the digital|**8-90  Bus Jog**|**1 Speed**||
 |||inputs.|**Range:**||**Function:**|
 ||||100 RPM*[ 0 -|par. 4-13|Enter the jog speed. Activate this|
-|**8-5**|**4  Revers**|**ing Select**|<br>RPM]||<br>fixed jog speed via the serial port|
-|**Op**|**tion:**|**Function:**|||or fieldbus option.|
+|**8-5**|**4  Reversing Select**||<br>RPM]||<br>fixed jog speed via the serial port|
+|**Option:**||**Function:**|||or fieldbus option.|
 |[0]|Digital|Select control of the frequency converter reverse||||
 |||<br>|**8-91  Bus Jo**|**2 Seed**||
 ||input|function via the terminals (digital input) and/or|**g**|**p**||
@@ -71,7 +71,7 @@ Not all product series support all parameters, just as the parameter settings ma
 |---|---|---|---|---|---|
 |Array|[1000]||Array|[1000]||
 |Read|only||Read|only||
-|**Optio**|**n:**|**Function:**|**Optio**|**n:**|**Function:**|
+|**Option:**||**Function:**|**Option:**||**Function:**|
 |||parameter 9-16 PCD|[1613]|Frequency||
 |||Read Configuration.|[1614]|Motor current||
 |[0]*|None||[1615]|Frequency [%]||
@@ -127,50 +127,50 @@ Not all product series support all parameters, just as the parameter settings ma
 
 #### VLT<sup>®</sup> PROFIBUS DP MCA 101
 
-|**9-23**|**Parameters for Signals**||**9-23**|**Parame**|**ters for Signals**||
+|**9-23**|**Parameters for Signals**||**9-23**|**Parameters for Signals**|||
 |---|---|---|---|---|---|---|
 |Array<br>Read|[1000]<br>only||Array<br>Read|[1000]<br>only|||
-|**Optio**|**n:**|**Function:**|**Opti**|**on:**||**Function:**|
-|[1682]|Fieldbus REF 1||[3457]|Synchro|nizing Error||
+|**Option:**||**Function:**|**Option:**|||**Function:**|
+|[1682]|Fieldbus REF 1||[3457]|Synchronizing Error|||
 |[1684]|Comm. Option STW||[3458]|Actual|Velocity||
 |[1685]|FC Port CTW 1||[3459]|Actual|Master Velocity||
-|[1686]|FC Port REF 1||[3460]|Synchro|nizing Status||
-|[1687]|Bus Readout Alarm/Warning||[3461]|Axis Sta|tus||
+|[1686]|FC Port REF 1||[3460]|Synchronizing Status|||
+|[1687]|Bus Readout Alarm/Warning||[3461]|Axis Status|||
 |[1689]|Configurable Alarm/Warning Wor|i  d|[3462]|Program|Status||
 |[1690]|Alarm Word||[3464]|MCO 30|2 Status||
 |[1691]|Alarm Word 2||[3465]|MCO 30|2 Control||
-|[1692]|Warning Word||[3470]|MCO Al|arm Word 1||
-|[1693]|Warning Word 2||[3471]|MCO Al|arm Word 2||
-|[1694]|Ext. Status Word||[3644]|Termina|l X49/7 Bus Control||
-|[1836]|Analog Input X48/2 [mA]||[3654]|Termina|l X49/9 Bus Control||
-|[1837]|Temp. Input X48/4||[3664]|Termina|l X49/11 Bus Control||
-|[1838]|Temp. Input X48/7||[4280]|Safe Op|tion Status||
-|[1839]|Temp. Input X48/10||[4282]|Safe Co|ntrol Word||
-|[1843]|Analog Out X49/7||[4283]|Safe Sta|tus Word||
+|[1692]|Warning Word||[3470]|MCO Alarm Word 1|||
+|[1693]|Warning Word 2||[3471]|MCO Alarm Word 2|||
+|[1694]|Ext. Status Word||[3644]|Terminal X49/7 Bus Control|||
+|[1836]|Analog Input X48/2 [mA]||[3654]|Terminal X49/9 Bus Control|||
+|[1837]|Temp. Input X48/4||[3664]|Terminal X49/11 Bus Control|||
+|[1838]|Temp. Input X48/7||[4280]|Safe Option Status|||
+|[1839]|Temp. Input X48/10||[4282]|Safe Control Word|||
+|[1843]|Analog Out X49/7||[4283]|Safe Status Word|||
 |[1844]|Analog Out X49/9||[4285]|Active|Safe Func.||
-|[1845]|Analog Out X49/11||[4287]|Time U|ntil Manual Test||
+|[1845]|Analog Out X49/11||[4287]|Time Until Manual Test|||
 |[1860]|Digital Input 2||||||
 |[3310]|Sync Factor Master||**9-27**<br>|**Param**<br>|**ter Edit**<br>||
-|[3311]|Sync Factor Slave||**Opti**|**on:**|**Function:**||
+|[3311]|Sync Factor Slave||**Option:**||**Function:**||
 |[3401]|PCD 1 Write to MCO||||Edit parameters via:||
 |[3402]|PCD 2 Write to MCO||||**•**<br>PROFIBUS.||
 |[3403]|PCD 3 Write to MCO||||**•**<br>The standard RS4|85 interface.|
 |[3404] <br>|PCD 4 Write to MCO<br>||||**•**<br>The LCP.||
-|[3405] <br>[3406]|PCD 5 Write to MCO<br> PCD 6 Write to MCO||[0]|Disabled|Disables editing via PROFI|BUS.|
-|[3407]|PCD 7 Write to MCO||[1]*|Enabled|Enables editing via PROFIB|US.|
+|[3405] <br>[3406]|PCD 5 Write to MCO<br> PCD 6 Write to MCO||[0]|Disabled|Disables editing via PROFIBUS.||
+|[3407]|PCD 7 Write to MCO||[1]*|Enabled|Enables editing via PROFIBUS.||
 |[3408]|PCD 8 Write to MCO||||||
-|[3409]|PCD 9 Write to MCO||**9-28**|**Proces**|**s Control**||
-|[3410]|PCD 10 Write to MCO||**Opti**|**on:**|**Function:**||
+|[3409]|PCD 9 Write to MCO||**9-28**|**Process Control**|||
+|[3410]|PCD 10 Write to MCO||**Option:**||**Function:**||
 |[3421]|PCD 1 Read from MCO||||Process control (setting of|control word, speed|
-|[3422]|PCD 2 Read from MCO||||reference, and process dat|a) is possible via either|
+|[3422]|PCD 2 Read from MCO||||reference, and process data) is possible via either||
 |[3423]|PCD 3 Read from MCO||||PROFIBUS or standard field|ibus, but not both|
-|[3424]|PCD 4 Read from MCO||||simultaneously. Local cont|rol is always possible via|
-|[3425]|PCD 5 Read from MCO||||the LCP. Control via proces|s control is possible via|
+|[3424]|PCD 4 Read from MCO||||simultaneously. Local control is always possible via||
+|[3425]|PCD 5 Read from MCO||||the LCP. Control via process control is possible via||
 |[3426]|PCD 6 Read from MCO||||either terminals or fieldbu|is depending on the|
 |[3427]|PCD 7 Read from MCO||||settings inparameter 8-50|Coasting Selectto|
-|[3428]|PCD 8 Read from MCO||||parameter 8-56 Preset Refer|ence Select.|
-|[3429]|PCD 9 Read from MCO||[0]<br>|Disable|Disables process control vi|a PROFIBUS master|
-|[3430]|PCD 10 Read from MCO||||class 1 and enables proces|s control via standard|
+|[3428]|PCD 8 Read from MCO||||parameter 8-56 Preset Reference Select.||
+|[3429]|PCD 9 Read from MCO||[0]<br>|Disable|Disables process control via PROFIBUS master||
+|[3430]|PCD 10 Read from MCO||||class 1 and enables process control via standard||
 |<br>[3440]|<br> Digital Inputs||||<br>fieldbus or PROFIBUS mast|<br>i   er class 2.|
 |[3441]|Digital Outputs||[1]<br>|Enable|Enables process control via|PROFIBUS master class|
 |[3450]|Actual Position||*<br>|cyclic|<br>1 and disables process con|<br>trol via standard|

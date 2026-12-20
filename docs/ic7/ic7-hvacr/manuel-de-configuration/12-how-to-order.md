@@ -407,7 +407,7 @@ Danfoss recommends using Danfoss filters with iC7-HVACR frequency converters. Fo
 
 **Table 110: Selection Table for Advanced Harmonic Filter OF7P2, 380–415 V, 50 Hz Grid**
 
-|**Frequency con**|**verter**||**Advanced Har**|**monic Filter OF7**|**P2**|||
+|**Frequency converter**|||**Advanced Harmonic Filter OF7**||**P2**|||
 |---|---|---|---|---|---|---|---|
 |**Product code**|**Overload rat-**|**Rated input**|**Rated current**|**IP20/UL Open**|**Type**|||
 ||**ing**|**current 380–**<br>**414 V, RMS [A]**|**380–415 V 50**<br>**Hz [A]**|**THDi: 5%**||**THDi: 10%**||
@@ -436,9 +436,9 @@ Danfoss recommends using Danfoss filters with iC7-HVACR frequency converters. Fo
 
 **Table 110: Selection Table for Advanced Harmonic Filter OF7P2, 380–415 V, 50 Hz Grid -** (continued)
 
-|**Frequency con**|**verter**||**Advanced Har**|**monic Filter OF**|**7P2**|||
+|**Frequency converter**|||**Advanced Harmonic Filter OF**||**7P2**|||
 |---|---|---|---|---|---|---|---|
-|**Product code**|**Overload rat-**|**Rated input**|**Rated current**|**IP20/UL Ope**|**n Type**|||
+|**Product code**|**Overload rat-**|**Rated input**|**Rated current**|**IP20/UL Open Type**||||
 ||**ing**|**current 380–**<br>**414 V, RMS [A]**|**380–415 V 50**<br>**Hz [A]**|**THDi: 5%**||**THDi: 10%**||
 |||||**Frame**|**Code number**|**Frame**|**Code number**|
 |3N04-245A|LO|236|–|P2AX7i|132N6815|P2AX7i|132N6832|
@@ -470,9 +470,9 @@ Danfoss recommends using Danfoss filters with iC7-HVACR frequency converters. Fo
 
 **Table 112: Selection Table for Advanced Harmonic Filter OF7P2, 380–415 V, 60 Hz Supply**
 
-|**Frequency**<br>**converter**|||**Advanced Har**|**monic Filter OF**|**7P2**|||
+|**Frequency**<br>**converter**|||**Advanced Harmonic Filter OF**||**7P2**|||
 |---|---|---|---|---|---|---|---|
-|**Product code**|**Overload rat-**<br>|**Rated input**<br>|**Rated current**<br>|**IP20/UL Ope**|**n Type**|||
+|**Product code**|**Overload rat-**<br>|**Rated input**<br>|**Rated current**<br>|**IP20/UL Open Type**||||
 ||**ing**|**current 380–**<br>**414 V, RMS [A]**|**380–415 V**<br>**60 Hz [A]**|**THDi: 5%**||**THDi: 10%**||
 |||||**Frame**|**Code number**|**Frame**|**Code number**|
 |3N04-03A0|LO|2.6|–|P2AX1i|132N6491|P2AX1i|132N6785|
@@ -522,7 +522,7 @@ Danfoss recommends using Danfoss filters with iC7-HVACR frequency converters. Fo
 
 **Table 114: Selection Table for Advanced Harmonic Filter OF7P2, 440–480 V, 60 Hz Supply**
 
-|**Frequency con**|**verter**||**Advanced Har**|**monic Filter OF7**|**P2**|||
+|**Frequency converter**|||**Advanced Harmonic Filter OF7**||**P2**|||
 |---|---|---|---|---|---|---|---|
 |**Product code**|**Overload rat-**|**Rated input**|**Rated current**|**IP20/UL Open**|**Type**|||
 ||**ing**|**current 415–**<br>**480 V, RMS [A]**|**440–480 V 60**<br>**Hz [A]**|**THDi: 5%**||**THDi: 10%**||
@@ -551,9 +551,9 @@ Danfoss recommends using Danfoss filters with iC7-HVACR frequency converters. Fo
 
 **Table 114: Selection Table for Advanced Harmonic Filter OF7P2, 440–480 V, 60 Hz Supply -** (continued)
 
-|**Frequency con**|**verter**||**Advanced Har**|**monic Filter OF**|**7P2**|||
+|**Frequency converter**|||**Advanced Harmonic Filter OF**||**7P2**|||
 |---|---|---|---|---|---|---|---|
-|**Product code**|**Overload rat-**|**Rated input**|**Rated current**|**IP20/UL Ope**|**n Type**|||
+|**Product code**|**Overload rat-**|**Rated input**|**Rated current**|**IP20/UL Open Type**||||
 ||**ing**|**current 415–**<br>**480 V, RMS [A]**|**440–480 V 60**<br>**Hz [A]**|**THDi: 5%**||**THDi: 10%**||
 |||||**Frame**|**Code number**|**Frame**|**Code number**|
 |3N04-245A|LO|231|–|P2AX7i|132N6512|P2AX7i|132N6799|
@@ -588,7 +588,7 @@ Danfoss recommends using Danfoss filters with iC7-HVACR frequency converters. Fo
 
 |**IP21 upgrade kit (accessory)**||||**Backplate**|
 |---|---|---|---|---|
-|**Basic kit**||**Kit with integrated capacitor disco**|**nnect circuitry**||
+|**Basic kit**||**Kit with integrated capacitor disconnect circuitry**|||
 |**Name**|**Code number**|**Name**|**Code number**|**Code number**|
 |IP21/UL Type 1 kit - P2KX1b|136B3119|IP21/UL Type 1 kit w/contactor -<br>P2KX1b|136B3132|130B3283|
 |IP21/UL Type 1 kit - P2KX2b|136B3120|IP21/UL Type 1 kit w/contactor -<br>P2KX2b|136B3133|130B3284|
@@ -633,9 +633,9 @@ For information on installing filters, see _iC7 Series Sine-wave Filter OF7S1 In
 
 **Table 118: Selection Table for Sine-wave Filter OF7S1 for iC7-HVACR Frames Fx02–Fx08**
 
-|**Frequency c**|**onverter**|||**Sine-wave f**|**ilter**|||||
+|**Frequency converter**||||**Sine-wave filter**||||||
 |---|---|---|---|---|---|---|---|---|---|
-|**Product**|**Overload**|**Rated outp**|**ut current**|**Rated curre**|**nt**|**IP00/UL Ope**|**n Type**|**IP20/UL Op**|**en Type**<sup>(1)</sup>|
+|**Product**|**Overload**|**Rated output current**||**Rated current**||**IP00/UL Open Type**||**IP20/UL Open Type<sup>(1)</sup>**||
 |**code**|**rating**|**380–414 V**<br>**[A]**|**415–480 V**<br>**[A]**|**380–440 V**<br>**[A]**|**441–500 V**<br>**[A]**|**Code num-**<br>**ber**|**Frame**|**Code num-**<br>**ber**|**Frame**|
 |3N04-03A0|LO|3.0|2.1|4.0|3.4|132H5061|S1C02|132H5071|S1A02|
 |3N04-04A0|LO|4.0|3.4|4.0|3.4|132H5061|S1C02|132H5071|S1A02|
@@ -659,7 +659,7 @@ _1) Optional IP21/UL Type 1 kit available._
 
 **Table 119: Selection Table for Sine-wave Filter OF7S1 for iC7-HVACR Frames, Fx09–Fx12**
 
-|**Frequency conv**|**erter**|||**Sine-wave filter**|||
+|**Frequency converter**||||**Sine-wave filter**|||
 |---|---|---|---|---|---|---|
 |**Product code**|**Overload rating**|**Rated output**<br>**current 380–**|**Rated output**<br>**current 441–**|**380–500 V [A]**<sup>(1)</sup>|**Sine-wave filter**<br>**model code**|**IP00 code num-**<br>**ber**|
 |||**440 V [A]**|**500 V [A]**||||
@@ -672,7 +672,7 @@ _1) Optional IP21/UL Type 1 kit available._
 
 **Table 119: Selection Table for Sine-wave Filter OF7S1 for iC7-HVACR Frames, Fx09–Fx12 -** (continued)
 
-|**Frequency conv**|**erter**|||**Sine-wave filter**|||
+|**Frequency converter**||||**Sine-wave filter**|||
 |---|---|---|---|---|---|---|
 |**Product code**|**Overload rating**|**Rated output**<br>**current 380–**<br>**440 V [A]**|**Rated output**<br>**current 441–**<br>**500 V [A]**|**380–500 V [A]**<sup>(1)</sup>|**Sine-wave filter**<br>**model code**|**IP00 code num-**<br>**ber**|
 |3N04-302A|LO|302|302|385|SIN-0410-5-0-P|181B0459|
@@ -710,7 +710,7 @@ For filters not included in table <u>Table 118, contact Danfoss.</u>
 
 **Table 121: Selection Table for IP21/UL Type 1 Upgrade Kits**
 
-|**Sine-wave filter (IP2**|**0/UL Open type)**|**IP21/UL Type 1 acce**|**ssory kits**||
+|**Sine-wave filter (IP2**|**0/UL Open type)**|**IP21/UL Type 1 accessory kits**|||
 |---|---|---|---|---|
 |**Code number**|**Frame**|**Code number**|**Description**|**Frame**|
 |132H5070|S1A02|136B2782|IP21/UL Type 1 kit -<br>S1K02b|S1K02b|
@@ -720,7 +720,7 @@ For filters not included in table <u>Table 118, contact Danfoss.</u>
 
 **Table 121: Selection Table for IP21/UL Type 1 Upgrade Kits -** (continued)
 
-|**Sine-wave filter (IP2**|**0/UL Open type)**|**IP21/UL Type 1 acce**|**ssory kits**||
+|**Sine-wave filter (IP2**|**0/UL Open type)**|**IP21/UL Type 1 accessory kits**|||
 |---|---|---|---|---|
 |**Code number**|**Frame**|**Code number**|**Description**|**Frame**|
 |132H5072|S1A02|136B2782|IP21/UL Type 1 kit -<br>S1K02b|S1K02b|

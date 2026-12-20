@@ -41,7 +41,7 @@ Si [9] Positioning est sélectionné au paramètre 1-00 Mode Config., ce paramè
 |Process :|Tous les process|Indice de conversion :|–|
 |Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 |**Option**|**Nom**|**Description**||
-|[0]|Somme|Additionne les sources de ré|férence prédéfinies et externes.|
+|[0]|Somme|Additionne les sources de référence prédéfinies et externes.||
 |[1]|Externe/prédéfinie|Utiliser la source de référenc<br>entre externe et prédéfinie s<br>digitale.|e externe ou prédéfinie. Le passage<br>’effectue via un ordre ou une entrée|
 
 #### 3-05 Intervalle à la référence
@@ -194,11 +194,13 @@ Sélectionner l’entrée de référence à utiliser pour le premier signal de r
 |---|---|---|---|
 |[39]|Entrée ANA X49/5|||
 |[133]|Fieldbus REF 1|||
-|-16 Source référen<br>Valeur par défaut :|ce 2<br>[20] Potentiomètre digital|Type de paramètre :|Option|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 #### 3-16 Source référence 2
+
+|Valeur par défaut :|[20] Potentiomètre digital|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 Sélectionner l’entrée de référence à utiliser pour le deuxième signal de référence. Le paramètre 3-15 Source référence 1, le paramètre 3-16 Source référence 2 et le paramètre 3-17 Source référence 3 définissent jusqu’à trois signaux de référence différents. La somme de ces signaux de référence définit la référence réelle. Lorsque le paramètre 1-00 Mode Config. est réglé sur [9] Positioning. Configurer le paramètre 3-16 Source référence 2 pour sélectionner la source de la position cible.
 

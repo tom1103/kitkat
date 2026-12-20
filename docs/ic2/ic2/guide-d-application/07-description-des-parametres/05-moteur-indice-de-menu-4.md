@@ -238,7 +238,7 @@ Saisir le courant nominal du moteur indiqué sur la plaque signalétique du mote
 
 |||**REMARQUE**||
 |---|---|---|---|
-|La modification de|ce paramètre affecte les réglag|es des autres paramètres.||
+|La modification de|ce paramètre affecte les réglages des autres paramètres.|||
 |**Valeur par défaut :**|Dépend de la taille|**Type de paramètre :**|Plage (0,01-1000,00)|
 |**Numéro de**|124|**Unité :**|A|
 |**paramètre :**||||
@@ -250,7 +250,7 @@ Sélectionner la valeur de fréquence du moteur indiquée dans les données de l
 
 |||**REMARQUE**||
 |---|---|---|---|
-|La modification de|ce paramètre affecte les réglag|es des autres paramètres.||
+|La modification de|ce paramètre affecte les réglages des autres paramètres.|||
 |**Valeur par défaut :**|Dépend de la taille|**Type de paramètre :**|Plage (dépend de la taille)|
 |**Numéro de**|123|**Unité :**|Hz|
 |**paramètre :**||||
@@ -481,17 +481,21 @@ Sélectionner le type de largeur de bande de contrôle moteur.
 
 <span id="page-129"></span>
 
-|**Numéro de**<br>**paramètre :**|108|**Unité :**<br>–|
-|---|---|---|
-|**Type de données :**|enum|**Type d’accès :**<br>Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|0|haute|Pour réponse ultradynamique.|
-|1|Moyenne|Optimisé pour un fonctionnement en état stable et régulier.|
-|2|basse|Optimisé pour un fonctionnement en état stable et régulier avec<br>la réponse dynamique la plus faible.|
-|3|Adaptatif 1|Optimisé pour un fonctionnement en état stable et régulier, avec<br>une atténuation active supplémentaire.|
-|4|Adaptatif 2|Se concentre sur les moteurs PM à faible inductance. Cette option<br>est une alternative à[3] Adaptatif 1.|
+|**Numéro de**|108|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|haute|Pour réponse ultradynamique.||
+|1|Moyenne|Optimisé pour un fonctionnement en état stable et régulier.||
+|2|basse|Optimisé pour un fonctionnement en état stable et régulier avec<br>la réponse dynamique la plus faible.||
+|3|Adaptatif 1|Optimisé pour un fonctionnement en état stable et régulier, avec<br>une atténuation active supplémentaire.||
+|4|Adaptatif 2|Se concentre sur les moteurs PM à faible inductance. Cette option<br>est une alternative à [3] Adaptatif 1 .||
 
 ### 7.5.3.2 Freinage CA (indice de menu 4.4.2)
 
@@ -919,7 +923,7 @@ Sélectionner [1] Arrêt 10 s pour afficher un défaut en cas d’absence de pha
 |**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
 |**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
 |**sélection**||||
-|0|Off|Aucun défaut ne s’affiche en ca|s d’absence de phase moteur.|
+|0|Off|Aucun défaut ne s’affiche en cas d’absence de phase moteur.||
 |1|Arrêt 10 s|Un défaut s’affiche en cas d’ab|sence de phase moteur.|
 
 ### P 4.6.13 Niveau défaut
@@ -969,7 +973,7 @@ Détection de rotor bloqué pour le moteur PM.
 |**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
 |**sélection**||||
 |0|Inactif|La fonction n’est pas active.||
-|1|Actif|Protection de rotor bloqué pou|r les moteurs PM.|
+|1|Actif|Protection de rotor bloqué pour les moteurs PM.||
 
 ### P 4.6.15 Sync. tps détect° rotor bloqué [s]
 

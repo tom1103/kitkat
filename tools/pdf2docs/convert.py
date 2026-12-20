@@ -23,12 +23,13 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalog  # noqa: E402
+import tablefix  # noqa: E402
 
 PDF_DIR = os.path.join(catalog.ROOT, ".pdfcache", "pdf")
 CONV_DIR = os.path.join(catalog.ROOT, ".pdfcache", "conv")
 SLICE = 25          # pages par tache
 DPI = 150           # resolution de rendu des images et schemas
-VERSION = 1         # a incrementer si les reglages de conversion changent
+VERSION = 2         # a incrementer si les reglages de conversion changent (2 : tablefix)
 
 
 def fingerprint(path):
@@ -83,11 +84,14 @@ def convert_slice(key, first, last):
         use_ocr=False,
         show_progress=False,
     )
+    fixed = 0
     for c in chunks:
         n = c["metadata"]["page_number"]  # 1 = premiere page
+        text, k = tablefix.fix_page(doc[n - 1], c)
+        fixed += k
         with open(os.path.join(out, "pages", "%d.md" % n), "w", encoding="utf-8") as f:
-            f.write(c["text"])
-    return last - first
+            f.write(text)
+    return last - first, fixed
 
 
 def main():
@@ -120,7 +124,7 @@ def main():
         total_pages += d.page_count
 
     print("%d PDF a convertir, %d pages, %d processus" % (len(todo), total_pages, args.jobs), flush=True)
-    t0, done_pages = time.time(), 0
+    t0, done_pages, fixed_tables = time.time(), 0, 0
     remaining = {key: n for key, n, *_ in todo}
     info = {key: (fp, toc, meta, n) for key, n, fp, toc, meta in todo}
     with ProcessPoolExecutor(args.jobs, initializer=worker_init) as ex:
@@ -131,11 +135,12 @@ def main():
         for fut in as_completed(futs):
             key = futs[fut]
             try:
-                k = fut.result()
+                k, nfix = fut.result()
             except Exception as e:  # noqa: BLE001
                 print("ERREUR", key, e, flush=True)
                 continue
             done_pages += k
+            fixed_tables += nfix
             remaining[key] -= k
             if remaining[key] == 0:
                 fp, toc, meta, n = info[key]
@@ -145,7 +150,7 @@ def main():
             el = time.time() - t0
             print("%5d/%d pages  %4.0f s  reste ~%4.0f s" % (
                 done_pages, total_pages, el, el / done_pages * (total_pages - done_pages)), flush=True)
-    print("Conversion terminee en %.0f s" % (time.time() - t0))
+    print("Conversion terminee en %.0f s, %d tableaux fusionnes corriges" % (time.time() - t0, fixed_tables))
 
 
 if __name__ == "__main__":

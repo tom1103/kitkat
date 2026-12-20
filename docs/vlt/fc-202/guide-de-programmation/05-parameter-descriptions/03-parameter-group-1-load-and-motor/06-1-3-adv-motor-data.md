@@ -244,15 +244,17 @@ Use this parameter to optimize the torque estimate in the full speed range. The 
 
 <span id="page-96"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[3]|1st start with store|The drive calibrates the torque at the 1st start-up after power-up.<br>This option is used to update motor parameters:<br>l<br>Parameter1-30 Stator Resistance (Rs).<br>l<br>Parameter1-33 Stator Leakage Reactance (X1).<br>l<br>Parameter1-34 Rotor Leakage Reactance (X2).<br>l<br>Parameter1-37 d-axis Inductance (Ld).|
-|[4]<br>**-48 d-axis Induc**|Every start with store<br>**tance Sat. Point**|The drive calibrates the torque at every start-up, compensating for<br>a possible change in motor temperature since last start-up. This<br>option is used to update motor parameters:<br>l<br>Parameter1-30 Stator Resistance (Rs).<br>l<br>Parameter1-33 Stator Leakage Reactance (X1).<br>l<br>Parameter1-34 Rotor Leakage Reactance (X2).<br>l<br>Parameter1-37 d-axis Inductance (Ld).|
-|**Default value:**|Size related|**Parameter type:**<br>Range, 1 - 500%|
-|**Setup:**|All setups|**Conversion index:**<br>0|
-|**Data type:**|Int16|**Change during operation:**<br>False|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[3]|1st start with store|The drive calibrates the torque at the 1st start-up after power-up.<br>This option is used to update motor parameters:<br>l<br>l<br>l<br>l|Parameter 1-30 Stator Resistance (Rs).<br>Parameter 1-33 Stator Leakage Reactance (X1).<br>Parameter 1-34 Rotor Leakage Reactance (X2).<br>Parameter 1-37 d-axis Inductance (Ld).||
+|[4]|Every start with store|The drive calibrates the torque at every start-up, compensating for<br>a possible change in motor temperature since last start-up. This<br>option is used to update motor parameters:<br>l<br>l<br>l<br>l|Parameter 1-30 Stator Resistance (Rs).<br>Parameter 1-33 Stator Leakage Reactance (X1).<br>Parameter 1-34 Rotor Leakage Reactance (X2).<br>Parameter 1-37 d-axis Inductance (Ld).||
 
 ### 1-48 d-axis Inductance Sat. Point
+
+|**Default value:**|Size related|**Parameter type:**||Range, 1 - 500%|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||0|
+|**Data type:**|Int16|**Change during operation:**||False|
 
 **NOTE:** Run an AMA to set the value of this parameter. Edit the value manually only when the application requires a value other than the one determined by AMA.
 

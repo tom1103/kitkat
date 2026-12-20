@@ -63,15 +63,17 @@ Shows the value of speed reference before the ramp generator.
 
 <span id="page-176"></span>
 
-|**Data Type:**<br>REAL<br>5.8.1.9 Speed Reference After Ramp<br>hows the value of the speed reference after the ramp generator.|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**<br>6150|**Unit:**|Hz|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 ### P 5.8.1.9 Speed Reference After Ramp
 
 Shows the value of the speed reference after the ramp generator.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
+|---|---|---|---|
+|**Parameter Number:**|6150|**Unit:**|Hz|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 5.8.1.10 Final Speed Reference
 
@@ -176,15 +178,17 @@ Set the speed value which activates the high speed fault after a delay.
 
 <span id="page-178"></span>
 
-|**Data Type:**<br>5.8.3.6 High Speed<br>et the delay time afte|REAL<br>Fault Delay<br>r which a fault is issued if the s|**Access Type:**<br>peed set for high speed fault is exceeded.|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 |---|---|---|---|
-|**Default Value:**|10|**Parameter Type:**|Range (0 — 360)|
-|**Parameter Number:**|1202|**Unit:**|s|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
 
 ### P 5.8.3.6 High Speed Fault Delay
 
 Set the delay time after which a fault is issued if the speed set for high speed fault is exceeded.
+
+|**Default Value:**|10|**Parameter Type:**|Range (0 — 360)|
+|---|---|---|---|
+|**Parameter Number:**|1202|**Unit:**|s|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
 
 ### P 5.8.3.7 Start Speed Fault
 
@@ -297,9 +301,13 @@ Select the preset reference. The preset reference can be selected as a fixed val
 
 |**Parameter Number:**|702|**Unit:**|–|
 |---|---|---|---|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+
+The following are the selections for the parameter.
+
 |**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Bit Selection|Use digital inputs to select t|he preset reference number.|
+|---|---|---|---|
+|0|Bit Selection|Use digital inputs to select the preset reference number.||
 |1|Preset 1|Use preset 1.||
 |2|Preset 2|Use preset 2.||
 |3|Preset 3|Use preset 3.||
@@ -308,8 +316,6 @@ Select the preset reference. The preset reference can be selected as a fixed val
 |6|Preset 6|Use preset 6.||
 |7|Preset 7|Use preset 7.||
 |8|Preset 8|Use preset 8.||
-
-The following are the selections for the parameter.
 
 ### P 5.8.4.8 Preset Speed 1
 
@@ -494,15 +500,17 @@ Set the ramp time for increasing/decreasing the reference while reference freeze
 
 <span id="page-185"></span>
 
-|**Data Type:**<br>REAL<br>5.8.5.5 Freeze Ramp Delay<br>et the delay before ramping the reference while r|**Access Type:**<br>eference freeze is active.|Read/Write|
-|---|---|---|
-|**Default Value:**<br>4|**Parameter Type:**|Range (0 — 3600)|
-|**Parameter Number:**<br>1004|**Unit:**|s|
-|**Data Type:**<br>UDINT|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.8.5.5 Freeze Ramp Delay
 
 Set the delay before ramping the reference while reference freeze is active.
+
+|**Default Value:**|4|**Parameter Type:**|Range (0 — 3600)|
+|---|---|---|---|
+|**Parameter Number:**|1004|**Unit:**|s|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
 
 ### P 5.8.5.6 Freeze Step Delta
 

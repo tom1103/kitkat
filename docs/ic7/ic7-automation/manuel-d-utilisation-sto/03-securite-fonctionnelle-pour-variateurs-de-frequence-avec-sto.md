@@ -256,7 +256,7 @@ Pour réaliser un essai de mise en service :
 
 **Tableau 6: Essai de mise en service en mode de redémarrage manuel**
 
-|**Procédu**|**re d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |1|Mettre le variateur de fréquence sous tension.|☐|
 |2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
@@ -266,7 +266,7 @@ Pour réaliser un essai de mise en service :
 
 **Tableau 6: Essai de mise en service en mode de redémarrage manuel -** (suite)
 
-|**Procédu**|**re d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |4|Couper l’alimentation 24 V CC des deux bornes d’entrée STO à l’aide du dispositif de sécurité, pen-<br>dant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau<br>n’est pas interrompue).|☐|
 |5|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
@@ -282,7 +282,7 @@ Pour réaliser un essai de mise en service :
 
 **Tableau 7: Essai de mise en service en mode de redémarrage automatique**
 
-|**Procédu**|**re d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |1|Mettre le variateur de fréquence sous tension.|☐|
 |2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
@@ -323,7 +323,7 @@ Le signal de retour est actif chaque fois que la fonction STO est activée en in
 
 **Tableau 8: Test fonctionnel utilisant le signal de retour STO**
 
-|**Procédu**|**re d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |1|Mettre le variateur de fréquence sous tension.|☐|
 |2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
@@ -345,7 +345,7 @@ Il est également possible de vérifier la fonction STO sans signal de retour. D
 
 **Tableau 9: Test fonctionnel sans utiliser le signal de retour STO**
 
-|**Procéd**|**ure d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |1|Mettre le variateur de fréquence sous tension.|☐|
 |2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
@@ -373,7 +373,7 @@ Si le signal de retour STO est utilisé, effectuer un test supplémentaire pour 
 
 **Tableau 10: Test de diagnostic du signal de retour STO**
 
-|**Procédu**|**re d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |1|Mettre le variateur de fréquence sous tension.|☐|
 |2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
@@ -382,7 +382,7 @@ Si le signal de retour STO est utilisé, effectuer un test supplémentaire pour 
 
 **Tableau 10: Test de diagnostic du signal de retour STO -** (suite)
 
-|**Procéd**|**ure d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |3|Démarrer le moteur.|☐|
 |4|Vérifier que la sortie de retour STO n’indique pas une STO active.|☐|

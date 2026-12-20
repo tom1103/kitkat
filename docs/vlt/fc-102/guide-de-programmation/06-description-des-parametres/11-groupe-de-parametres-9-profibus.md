@@ -374,11 +374,13 @@ l LCP
 |**Option**|**Nom**|**Description**||
 |---|---|---|---|
 |[0]|Désactivé|||
-|[1]*<br>-28 CTRL process|Activé|||
-|Valeur par défaut :|[1] Maître cycl.activé|Type de paramètre :|Option|
-|Process :|2 process|Indice de conversion :|–|
+|[1]*|Activé|||
 
 #### 9-28 CTRL process
+
+|Valeur par défaut :|[1] Maître cycl.activé|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|2 process|Indice de conversion :|–|
 
 <span id="page-254"></span>
 
@@ -575,11 +577,13 @@ Sélectionner process à programmer pendant fct.
 |[2]|Proc.2|||
 |[3]|Proc.3|||
 |[4]|Proc.4|||
-|[9]*<br>-71 Sauv.Données|Process actuel<br>Profibus|||
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|Process :|Tous les process|Indice de conversion :|–|
+|[9]*|Process actuel|||
 
 #### 9-71 Sauv.Données Profibus
+
+|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
 
 ![](../_img/p0257-16.png){width=720px}
 

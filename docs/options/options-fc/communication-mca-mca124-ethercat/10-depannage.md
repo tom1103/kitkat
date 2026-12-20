@@ -207,48 +207,35 @@ Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la
 
 <span id="page-49"></span>
 
-|Borne||Bit 00/0|1, 13/14|Fonction|Bit (Hex)|Bit de|Mot d'alarme (16-90 Mot|N° alarme|
-|---|---|---|---|---|---|---|---|---|
-|Msb|Lsb|Msb|Lsb|Réf.prédéfinie, N°process||diagnostic|d'alarme)||
-|0|0|0|0|1||de l'unité|||
-|0|0|0|1|2|00000001|48|Ctrl freinage|28|
-|0|0|1|0|3|00000002|49|Surtempérature carte de|29|
-|0|0|1|1|4|||puissance||
-|0|1|0|0|2|00000004|50|Défaut de mise à la terre|14|
-|0|1|0|1|2|00000008|51|Surtempérature carte de|65|
-|0|1|1|0|4|||commande||
-|0|1|1|1|4|00000010|52|Reset dépas. temps|18|
-|1|0|0|0|3|00000020|53|Surcourant|13|
-|1|0|0|1|4|00000040|54|Limite de couple|12|
-|1|0|1|0|3|00000080|55|Surchauffe therm. mot.|11|
-|1|0|1|1|4|00000100|40|Surchauffe mot.|10|
-|1|1|0|0|4|00000200|41|Surcharge onduleur|9|
-|1|1|0|1|4|00000400|42|Soustension CC|8|
-|1|1|1|0|4|00000800|43|Surtension CC|7|
-||||||00001000|44|Court-circuit|16|
-|Tablea|u 10.15|[3] Digita|l ou bus||00002000|45|Erreur charge|33|
-||||||00004000|46|Pertephase secteur|4|
-|10.1.|5 Mot|s d'ala|rme et|d'avertissement|00008000|47|AMApas OK|50|
-||||||00010000|32|Déf zéro signal|2|
-|es mo|t d'alar|me, mot|d'avertis|sement et mot d'avertis-|00020000|33|Erreur interne|38|
-|emen|t EtherC|AT sont|présenté|s à l'écran au format|00040000|34|Frein surcharge|26|
-|hexadé|cimal.|En prése|nce de p|lusieurs avertissements ou|00080000|35|Phase U abs.|30|
-|alarme|s, leur t|otal est|affiché. L|es mots d'avertissement,|00100000|36|Phase V abs.|31|
-|d'alarm|e et d'|alarme Et|herCAT|peuvent également être|00200000|37|Phase W abs.|32|
-|affiché<br>16-92|s via le<br>Mot ave|bus série<br>rtis.et12|aux par<br>-59 Ether|.16-90 Mot d'alarme,<br>CAT Status.|00400000|38|Défaut communication<br>bus|34|
-||||||00800000|39|Panne alimentation 24 V|47|
-||||||01000000|24|Défaut secteur|36|
-||||||02000000|25|Panne alimentation 1,8 V|48|
-||||||04000000|26|Court-circuit résistance de<br>freinage|25|
-||||||08000000|27|Panne hacheur de<br>freinage|27|
-||||||10000000|28|Modif. option|67|
-||||||20000000|29|Init. variateur|80|
-||||||40000000|30|Arrêt de sécurité|68|
-||||||80000000|31|Frein mécanique bas|63|
+|Borne||Bit 00/01, 13/14||Fonction|Bit (Hex)|Bit de||Mot d'alarme ( 16-90 Mot|N° alarme||
+|---|---|---|---|---|---|---|---|---|---|---|
+|Msb|Lsb|Msb|Lsb|Réf. prédéfinie, N° process||diagnostic||d'alarme )|||
+|0|0|0|0|1||de l'unité|||||
+|0|0|0|1|2|00000001||48|Ctrl freinage||28|
+|0|0|1|0|3|00000002||49|Surtempérature carte de||29|
+|0|0|1|1|4||||puissance|||
+|0|1|0|0|2|00000004||50|Défaut de mise à la terre||14|
+|0|1|0|1|2|00000008||51|Surtempérature carte de||65|
+|0|1|1|0|4||||commande|||
+|0|1|1|1|4|00000010||52|Reset dépas. temps||18|
+|1|0|0|0|3|00000020||53|Surcourant||13|
+|1|0|0|1|4|00000040||54|Limite de couple||12|
+|1|0|1|0|3|00000080||55|Surchauffe therm. mot.||11|
+|1|0|1|1|4|00000100||40|Surchauffe mot.||10|
+|1|1|0|0|4|00000200||41|Surcharge onduleur||9|
+|1|1|0|1|4|00000400||42|Soustension CC||8|
+|1|1|1|0|4|00000800<br>00001000||43<br>44|Surtension CC<br>Court-circuit||7<br>16|
+|Tableau 10.15 [3] Digital ou bus|||||00002000<br>00004000||45<br>46|Erreur charge<br>Perte phase secteur||33<br>4|
 
 ### 10.1.5 Mots d'alarme et d'avertissement
 
+||||||00008000<br>00010000<br>00020000||47<br>32<br>33|AMA pas OK<br>Déf zéro signal<br>Erreur interne||50<br>2<br>38|
+|---|---|---|---|---|---|---|---|---|---|---|
+
 Les mot d'alarme, mot d'avertissement et mot d'avertissement EtherCAT sont présentés à l'écran au format hexadécimal. En présence de plusieurs avertissements ou alarmes, leur total est affiché. Les mots d'avertissement, d'alarme et d'alarme EtherCAT peuvent également être affichés via le bus série aux par. 16-90 Mot d'alarme, 16-92 Mot avertis. et 12-59 EtherCAT Status.
+
+||||||00040000<br>00080000<br>00100000<br>00200000<br>00400000<br>00800000<br>01000000<br>02000000<br>04000000<br>08000000<br>10000000<br>20000000<br>40000000<br>80000000||34<br>35<br>36<br>37<br>38<br>39<br>24<br>25<br>26<br>27<br>28<br>29<br>30<br>31|Frein surcharge<br>Phase U abs.<br>Phase V abs.<br>Phase W abs.<br>Défaut communication<br>bus<br>Panne alimentation 24 V<br>Défaut secteur<br>Panne alimentation 1,8 V<br>Court-circuit résistance de<br>freinage<br>Panne hacheur de<br>freinage<br>Modif. option<br>Init. variateur<br>Arrêt de sécurité<br>Frein mécanique bas||26<br>30<br>31<br>32<br>34<br>47<br>36<br>48<br>25<br>27<br>67<br>80<br>68<br>63|
+|---|---|---|---|---|---|---|---|---|---|---|
 
 Tableau 10.16 FC 301/FC 302
 

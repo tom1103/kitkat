@@ -382,16 +382,20 @@ Sélectionner la variable qui doit être surveillée par le comparateur. C’est
 
 Sélectionner l’opérateur à utiliser dans la comparaison. C’est un paramètre sous forme de tableau contenant les opérateurs des comparateurs 0 à 5.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|1311|**Unité :**<br>–|
-|**Type de données :**|enum|**Type d’accès :**<br>Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|0|Inférieur à (<)|Le résultat de l’évaluation est TRUE si la variable sélectionnée auP<br>8.4.3.1 Opérande comparateurest inférieure à la valeur fixe duP<br>8.4.3.3 Valeur comparateur. Le résultat de l’évaluation est FALSE<br>si la variable sélectionnée auP 8.4.3.1 Opérande comparateurest<br>supérieure à la valeur fixe duP 8.4.3.3 Valeur comparateur.|
-|1|Environ égal (~)|Le résultat de l’évaluation est TRUE si la variable sélectionnée auP<br>8.4.3.1 Opérande comparateurest environ égale à la valeur fixe du<br>P 8.4.3.3 Valeur comparateur.|
-|2|Supérieur à (>)|Logique inversée de la sélection 0.|
+|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|1311|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Inférieur à (<)|Le résultat de l’évaluation est TRUE si la variable sélectionnée au P<br>8.4.3.1 Opérande comparateur est inférieure à la valeur fixe du P<br>8.4.3.3 Valeur comparateur . Le résultat de l’évaluation est FALSE<br>si la variable sélectionnée au P 8.4.3.1 Opérande comparateur est<br>supérieure à la valeur fixe du P 8.4.3.3 Valeur comparateur .||
+|1|Environ égal (~)|Le résultat de l’évaluation est TRUE si la variable sélectionnée au P<br>8.4.3.1 Opérande comparateur est environ égale à la valeur fixe du<br>P 8.4.3.3 Valeur comparateur .||
+|2|Supérieur à (>)|Logique inversée de la sélection 0.||
 
 #### P 8.4.3.3 Valeur comparateur
 

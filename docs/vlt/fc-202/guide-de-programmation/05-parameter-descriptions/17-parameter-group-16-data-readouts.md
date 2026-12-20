@@ -571,12 +571,14 @@ View the setting of terminal 54.
 |**Index**||**Name**|||
 |---|---|---|---|---|
 |[0]*||Current|||
-|[1]<br>**6-64 Analog Inp**|**ut 54**|Voltage|||
-|**Default value:**|0||**Parameter type:**|Readout|
-|**Setup:**|All setups||**Conversion index:**|-3|
-|**Data type:**|Int32||**Changes during operation:**|True|
+|[1]||Voltage|||
 
 ### 16-64 Analog Input 54
+
+|**Default value:**|0||**Parameter type:**|Readout|
+|---|---|---|---|---|
+|**Setup:**|All setups||**Conversion index:**|-3|
+|**Data type:**|Int32||**Changes during operation:**|True|
 
 View the actual value at input 54.
 
@@ -679,15 +681,17 @@ View the present value of counter B. Counters are useful as comparator operands,
 
 <span id="page-402"></span>
 
-|**Data type:**<br>iew the actual valu<br>**6-76 Analog In**|Int32<br>**Change during operation:**<br>e at input X30/11 of VLT® General Purpose I/O MCB 101.<br>**X30/12**|True|
-|---|---|---|
-|**Default value:**|0<br>**Parameter type:**|Readout|
-|**Setup:**|All setups<br>**Conversion index:**|-3|
-|**Data type:**|Int32<br>**Change during operation:**|True|
+|**Data type:**|Int32|**Change during operation:**|True|
+|---|---|---|---|
 
 View the actual value at input X30/11 of VLT® General Purpose I/O MCB 101.
 
 ### 16-76 Analog In X30/12
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-3|
+|**Data type:**|Int32|**Change during operation:**|True|
 
 View the actual value at input X30/12 of VLT® General Purpose I/O MCB 101.
 
@@ -924,26 +928,28 @@ The following table details the display of the maintenance word.
 
 **Table 46: Maintenance Word - (continued)**
 
-|**Position 4**⇒|**Valve**|**Fan bearings**|**Pump bearings**|**Motor bearings**|
+|**Position 4** ⇒|**Valve**|**Fan bearings**|**Pump bearings**|**Motor bearings**|
 |---|---|---|---|---|
-|**Position 3**⇒|**Pump seals**|**Temperature transmit-**<br>**ter**|**Flow transmitter**|**Pressure transmitter**|
-|**Position 2**⇒|**Drive system health**<br>**check**|**Drive cooling fan**|**Filter**|**Fan belt**|
-|**Position 1**⇒|**–**|**–**|**–**|**Warranty**|
-|5hex|–|+|–|+|
-|6hex|–|+|+|–|
-|7hex|–|+|+|+|
-|8hex|+|–|–|–|
-|9hex|+|–|–|+|
-|Ahex|+|–|+|–|
-|Bhex|+|–|+|+|
-|Chex|+|+|–|–|
-|Dhex|+|+|–|+|
-|Ehex|+|+|+|–|
-|Fhex|+|+|+|+|
-|**xample:**The preven<br>Position|tive maintenance word shows<br>1|040Ahex:<br>2|3|4|
-|Hex value|0|4|0|A|
+|**Position 3** ⇒|**Pump seals**|**Temperature transmit-**<br>**ter**|**Flow transmitter**|**Pressure transmitter**|
+|**Position 2** ⇒|**Drive system health**<br>**check**|**Drive cooling fan**|**Filter**|**Fan belt**|
+|**Position 1** ⇒|**–**|**–**|**–**|**Warranty**|
+|5 hex|–|+|–|+|
+|6 hex|–|+|+|–|
+|7 hex|–|+|+|+|
+|8 hex|+|–|–|–|
+|9 hex|+|–|–|+|
+|A hex|+|–|+|–|
+|B hex|+|–|+|+|
+|C hex|+|+|–|–|
+|D hex|+|+|–|+|
+|E hex|+|+|+|–|
+|F hex|+|+|+|+|
 
 **Example:** The preventive maintenance word shows 040Ahex:
+
+|Position|1|2|3|4|
+|---|---|---|---|---|
+|Hex value|0|4|0|A|
 
 - The 1st digit 0 indicates that no items from the 4th row require maintenance.
 

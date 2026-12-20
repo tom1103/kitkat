@@ -964,14 +964,16 @@ Set the IPv4 address of the requested NTP server 1.
 
 |**Parameter Number:**|6233|**Unit:**|–|
 |---|---|---|---|
-|**Data Type:**<br>8.4.4 NTP Server 2|STRING|**Access Type:**|Read/Write|
-|et the IPv4 address of<br>**Default Value:**|the requested NTP server 2.<br>–|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**|6234|**Unit:**|–|
 |**Data Type:**|STRING|**Access Type:**|Read/Write|
 
 #### P 8.4.4 NTP Server 2
 
 Set the IPv4 address of the requested NTP server 2.
+
+|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
+|---|---|---|---|
+|**Parameter Number:**|6234|**Unit:**|–|
+|**Data Type:**|STRING|**Access Type:**|Read/Write|
 
 #### P 8.4.5 RTC Battery Monitor
 

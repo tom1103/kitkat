@@ -20,7 +20,7 @@ Les fusibles de type aR sont recommandés pour les boîtiers D1h–D8h. Voir le 
 
 **Tableau 10.9 Tailles de fusible semi-conducteur/de ligne pour D1h–D8h**
 
-|**Mod–**|||||**Options de fu**|**sible**|||
+|**Mod–**|||||**Options de fusible**||||
 |---|---|---|---|---|---|---|---|---|
 |**èle**|**Bussman**|**LittelFuse**|**LittelFuse**|**Bussmann**|**Siba**|**Ferraz-**<br>**Shawmut**|**Ferraz-Shawmut**<br>**(Europe)**|**Ferraz-Shawmut**<br>**(Amérique du**<br>**Nord)**|
 |N110|170M2619|LA50QS300-4|L50S-300|FWH-300A|20 189 20.315|A50QS300-4|6,9URD31D08A0315|A070URD31KI0315|

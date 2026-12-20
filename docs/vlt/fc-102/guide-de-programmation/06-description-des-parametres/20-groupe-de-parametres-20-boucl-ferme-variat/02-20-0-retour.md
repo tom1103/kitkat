@@ -190,26 +190,27 @@ Il est possible d’utiliser jusqu’à trois signaux de retour différents pour
 
 <span id="page-444"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[18]|Entrée ANA X49/5||
-|[19]|Pressure 3||
-|[20]|Pressure 4||
-|[21]|Pressure 1||
-|[22]|Pressure 2||
-|[99]|Normal feedback||
-|[100]|Retour du bus 1||
-|[101]|Retour du bus 2||
-|[102]|Retour bus 3||
-|[104]|Sensorless flow|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.|
-|[105]|Sensorless pressure|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.|
-|[110]<br>0-04 Conversion re|Air Pres. to Flow<br>tour 2||
-|Valeur par défaut :|[0] Linéaire|Type de paramètre :<br>Option|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>Faux|
-|||l’exploitation :|
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[18]|Entrée ANA X49/5|||
+|[19]|Pressure 3|||
+|[20]|Pressure 4|||
+|[21]|Pressure 1|||
+|[22]|Pressure 2|||
+|[99]|Normal feedback|||
+|[100]|Retour du bus 1|||
+|[101]|Retour du bus 2|||
+|[102]|Retour bus 3|||
+|[104]|Sensorless flow|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.||
+|[105]|Sensorless pressure|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.||
+|[110]|Air Pres. to Flow|||
 
 ### 20-04 Conversion retour 2
+
+|Valeur par défaut :|[0] Linéaire|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
 
 Ce paramètre permet d’appliquer une fonction de conversion au retour 2.
 
@@ -352,17 +353,19 @@ Il est possible d’utiliser jusqu’à trois signaux de retour différents pour
 
 <span id="page-448"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[102]|Retour bus 3||
-|[104]|Sensorless flow|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.|
-|[105]|Sensorless pressure|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.|
-|[110]<br>0-07 Conversion re|Air Pres. to Flow<br>tour 3||
-|Valeur par défaut :|[0] Linéaire|Type de paramètre :<br>Option|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Faux|
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[102]|Retour bus 3|||
+|[104]|Sensorless flow|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.||
+|[105]|Sensorless pressure|Nécessite une configuration à l’aide du VLT® Motion Control Tool<br>MCT 10 avec module sans capteur.||
+|[110]|Air Pres. to Flow|||
 
 20-07 Conversion retour 3
+
+|Valeur par défaut :|[0] Linéaire|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
 
 Ce paramètre permet d’appliquer une fonction de conversion au retour 3.
 

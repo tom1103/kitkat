@@ -166,11 +166,11 @@ Illustration 6.4
 |05|Gel|Marche active|
 |06|Arrêt rampe|Démarrage|
 |07|Pas de fonction|Reset|
-|08|Rése|rvé|
-|09|Rése|rvé|
-|10|Rése|rvé|
+|08|Réservé||
+|09|Réservé||
+|10|Réservé||
 |11|Jog1 OFF|Jog1 ON|
-|12|Rése|rvé|
+|12|Réservé||
 |13|Sélection de|process (LSB)|
 |14|Sélection dep|rocess (MSB)|
 |15|Sens avant|Inversion|
@@ -270,7 +270,7 @@ Bit 14 = "0" : le moteur n'est pas en marche. Bit 14 = "1" : le variateur de fr�
 
 Bit 15, réservé à Danfoss.
 
-|8-10  Pr|ofil de contrôle||
+|8-10  Profil de contrôle|||
 |---|---|---|
 |Option:||Fonction:|
 |[0]*|Profil FC||

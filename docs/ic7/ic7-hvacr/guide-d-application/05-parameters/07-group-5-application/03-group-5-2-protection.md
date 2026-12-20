@@ -81,15 +81,17 @@ Select an input for external event 2.
 
 <span id="page-147"></span>
 
-|**Data Type:**<br>UINT<br>5.2.2.6 External Event 2 Response<br>elect the response to an external event.|**Access Type:**|Read/Write|
-|---|---|---|
-|**Default Value:**<br>9 (Fault, Ramp down to stop)|**Parameter Type:**|Selection|
-|**Parameter Number:**<br>4562|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.2.2.6 External Event 2 Response
 
 Select the response to an external event.
+
+|**Default Value:**|9 (Fault, Ramp down to stop)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|4562|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 

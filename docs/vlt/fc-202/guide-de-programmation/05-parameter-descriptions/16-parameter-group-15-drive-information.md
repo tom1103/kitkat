@@ -664,15 +664,17 @@ Parameters in this group are array parameters where up to 10 fault logs can be v
 
 <span id="page-381"></span>
 
-|**Data type:**<br>iew the error code<br>**5-31 Alarm Log:**|Uint16<br>and look up its meaning in6.1.2<br>**Value**|**Change during operation:**<br><br>Alarm/Warning Code List<br>in the chapter_Trouble_|False<br>_shooting_.|
+|**Data type:**|Uint16|**Change during operation:**|False|
 |---|---|---|---|
-|**Default value:**|0|**Parameter type:**|Readout, Array [10]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int16|**Change during operation:**|False|
 
 View the error code and look up its meaning in 6.1.2 <u>Alarm/Warning Code List in the chapter</u> _Troubleshooting_ .
 
 ### 15-31 Alarm Log: Value
+
+|**Default value:**|0|**Parameter type:**|Readout, Array [10]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Int16|**Change during operation:**|False|
 
 View an extra description of the error. This parameter is mostly used with _alarm 38, internal fault_ .
 
@@ -890,13 +892,15 @@ View the power card code number.
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|VisStr[20]|**Change during operation:**|False|
-|iew the LCP ID nu<br>**5-49 SW ID Cont**<br>**Default value:**|mber.<br>**rol Card**<br>0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|VisStr[20]|**Change during operation:**|False|
 
 View the LCP ID number.
 
 ### 15-49 SW ID Control Card
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|VisStr[20]|**Change during operation:**|False|
 
 View the control card software version number.
 
@@ -946,15 +950,17 @@ Shows the special configuration file names.
 
 <span id="page-386"></span>
 
-|**Data type:**<br>hows the Smart Set<br>**5-59 Filename**|VisStr[16]<br>up file name.|**Change during operation:**|True|
+|**Data type:**|VisStr[16]|**Change during operation:**|True|
 |---|---|---|---|
-|**Default:**|Size related|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|VisStr[16]|**Change during operation:**|False|
 
 Shows the Smart Setup file name.
 
 ### 15-59 Filename
+
+|**Default:**|Size related|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|VisStr[16]|**Change during operation:**|False|
 
 Shows the currently used customer-specific initial values (CSIV) file name.
 
@@ -1008,15 +1014,17 @@ View the installed option serial number.
 
 <span id="page-387"></span>
 
-|**Data type:**<br>iew application ve<br>**5-70 Option in S**|VisStr[30]<br>rsion that is running in options i<br>**lot A**|**Change during operation:**<br>nstalled in slots A, B, C0, and C1.|False|
-|---|---|---|---|
-|**Default value:**|0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|VisStr[30]|**Change during operation:**|False|
+|---|---|---|---|
 
 View application version that is running in options installed in slots A, B, C0, and C1.
 
 ### 15-70 Option in Slot A
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|VisStr[30]|**Change during operation:**|False|
 
 View the type code string for the option installed in slot A and a translation of the type code string. For example, for type code string _AX_ , the translation is _No option_ .
 

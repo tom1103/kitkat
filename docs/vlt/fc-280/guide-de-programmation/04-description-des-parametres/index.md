@@ -8,7 +8,7 @@
 
 <span id="page-30"></span>
 
-|**0-20  Dis**|**play Line 1.1 Small**||**0-21  Di**|**splay Line 1.2 Small**||
+|**0-20  Display Line 1.1 Small**|||**0-21  Display Line 1.2 Small**|||
 |---|---|---|---|---|---|
 |Sélectionn    fi|er une variable à afficher sur la ligne|fi    1, à gauche.|Sélection    fi|ner une variable à afficher sur la ligne|fi    1, au milieu.|
 |**Option:**||**Fonction:**|**Option:**||**Fonction:**|
@@ -57,7 +57,7 @@
 |[3450]|Actual Position||[1665]|Analog output 42 [mA]||
 |[3456]|Track Error||[1666]|Digital Output||
 ||||[1667]|Pulse input 29[Hz]||
-|**0-21  Dis**|**play Line 1.2 Small**||[1668]|Pulse Input 33 [Hz]||
+|**0-21  Display Line 1.2 Small**|||[1668]|Pulse Input 33 [Hz]||
 |Sélectionn    fi|er une variable à afficher sur la ligne|fi    1, au milieu.|[1669]|<br>Pulse Output 27 [Hz]||
 |**Option:**||**Fonction:**|[1671]|<br>Relay output||
 |[0]|None||[1672]|Counter A||
@@ -66,7 +66,7 @@
 
 <span id="page-31"></span>
 
-|**0-21  Dis**|**play Line 1.2 Small**||
+|**0-21  Display Line 1.2 Small**|||
 |---|---|---|
 |Sélectionn    fi|er une variable à afficher sur la ligne 1,|fi     au milieu.|
 |**Option:**||**Fonction:**|
@@ -111,7 +111,7 @@
 |[3430]|PCD 10 Read For Application||
 |[3450]|Actual Position||
 |[3456]|Track Error||
-|**0-22  Dis**|**play Line 1.3 Small**||
+|**0-22  Display Line 1.3 Small**|||
 |Sélectionn    fi|er une variable à afficher sur la ligne 1,|fi     à droite.|
 |**Option:**||**Fonction:**|
 |[0]|None||
@@ -121,7 +121,7 @@
 |[748]|PCD Feed Forward||
 |[953]|Profibus Warning Word||
 
-|**0-22  Dis**|**play Line 1.3 Small**|
+|**0-22  Display Line 1.3 Small**||
 |---|---|
 |Sélectionn    fi|er une variable à afficher sur la ligne 1, à droite.|
 |**Option:**|**Fonction:**|
@@ -178,7 +178,7 @@
 
 <span id="page-32"></span>
 
-|**0-22  Dis**|**play Line 1.3 Small**||
+|**0-22  Display Line 1.3 Small**|||
 |---|---|---|
 |Sélectionn    fi|er une variable à afficher sur la ligne 1,|fi     à droite.|
 |**Option:**||**Fonction:**|
@@ -220,7 +220,7 @@
 |[3430]|PCD 10 Read For Application||
 |[3450]|Actual Position||
 |[3456]|Track Error||
-|**0-23  Dis**|**play Line 2 Large**||
+|**0-23  Display Line 2 Large**|||
 |Sélectionn    fi|er une variable à afficher sur la ligne 2.||
 |**Option:**||**Fonction:**|
 |[0]|None||
@@ -232,7 +232,7 @@
 |[1005]|Readout Transmit Error Counter||
 |[1006]<br>[1230]|Readout Receive Error Counter<br>Warning Parameter||
 
-|**0-23  Dis**|**play Line 2 Large**||
+|**0-23  Display Line 2 Large**|||
 |---|---|---|
 |Sélectionn    fi|er une variable à afficher sur la ligne 2.||
 |**Option:**||**Fonction:**|
@@ -289,7 +289,7 @@
 
 <span id="page-33"></span>
 
-|**0-23  Di**|**splay Line 2 Large**||**0-24  D**|**isplay Line 3 Large**||
+|**0-23  Display Line 2 Large**|||**0-24  Display Line 3 Large**|||
 |---|---|---|---|---|---|
 |Sélection    fi|ner une variable à afficher sur la ligne 2.||Sélection    fi|ner une variable à afficher sur la ligne 3.||
 |**Option:**||**Fonction:**|**Option:**||**Fonction:**|
@@ -329,7 +329,7 @@
 |[3450]|Actual Position||[1665]|Analog output 42 [mA]||
 |[3456]|Track Error||[1666]|Digital Output||
 ||||[1667]|Pulse input 29[Hz]||
-|**0-24  Di**|**splay Line 3 Large**||[1668]|Pulse Input 33 [Hz]||
+|**0-24  Display Line 3 Large**|||[1668]|Pulse Input 33 [Hz]||
 |Sélection    fi|ner une variable à afficher sur la ligne 3.||[1669]|Pulse Output 27 [Hz]||
 |**Option:**||**Fonction:**|[1671]|Relay output||
 |[0]|None||[1672]|Counter A||
@@ -347,61 +347,61 @@
 
 <span id="page-34"></span>
 
-|**0-24  Di**|**splay Lin**|**e 3 Large**||**0-30  Custo**|**m Readout Uni**|**t**||
+|**0-24  Display Line 3 Large**||||**0-30  Custom Readout Unit**||||
 |---|---|---|---|---|---|---|---|
 |Sélection    fi|ner une v  fi|ariable à afficher sur la ligne 3.||Programmer u   fi|ne valeur à affic|fiher sur le LCP. L|fi    a valeur|
 |**Option:**|||**Fonction:**|sélectionnée p<br>|résente une rela<br>|tion linéaire, car<br>|rée ou cubique par<br>'|
-|[1694]|Ext. Stat|us Word||rapport à la v|tesse. Cette rela|ion dépend de|unité sélectionnée.|
-|[1695]|Ext. Stat|us Word 2||**Option:**|||**Fonction:**|
-|[1697]|Alarm W|ord 3||[31]|kg/min|||
+|[1694]|Ext. Status Word|||rapport à la v|tesse. Cette rela|ion dépend de|unité sélectionnée.|
+|[1695]|Ext. Status Word 2|||**Option:**|||**Fonction:**|
+|[1697]|Alarm Word 3|||[31]|kg/min|||
 |[1890]|Process|PID Error||[32]<br>|kg/h<br>|||
 |[1891]|Process|PID Output||[33]<br>|t/min<br>|||
 |[1892]|Process|PID Clamped Output||[34]|t/h|||
 |[1893]|Process|PID Gain Scaled Output||[40]|m/s|||
-|[2117]|Ext. 1 R|eference [Unit]||[41]|m/min|||
-|[2118]|Ext. 1 Fe|edback [Unit]||[45]|m|||
-|[2119]|Ext. 1 O|utput [%]||[60]|°C|||
-|[3401]|PCD 1 W|rite For Application||[70]|mbar|||
-|[3402]|PCD 2 W|rite For Application||[71]|bar|||
-|[3403]|PCD 3 W|rite For Application||[72]|Pa|||
-|[3404]|PCD 4 W|rite For Application||[73]|kPa|||
-|[3405]|PCD 5 W|rite For Application||[74]|m WG|||
-|[3406]|PCD 6 W|rite For Application||[80]|kW|||
-|[3407]|PCD 7 W|rite For Application||[120]|GPM|||
-|[3408]|PCD 8 W|rite For Application||[121]|gal/s|||
-|[3409]|PCD 9 W|rite For Application||[122]|gal/min|||
+|[2117]|Ext. 1 Reference [Unit]|||[41]|m/min|||
+|[2118]|Ext. 1 Feedback [Unit]|||[45]|m|||
+|[2119]|Ext. 1 Output [%]|||[60]|°C|||
+|[3401]|PCD 1 Write For Application|||[70]|mbar|||
+|[3402]|PCD 2 Write For Application|||[71]|bar|||
+|[3403]|PCD 3 Write For Application|||[72]|Pa|||
+|[3404]|PCD 4 Write For Application|||[73]|kPa|||
+|[3405]|PCD 5 Write For Application|||[74]|m WG|||
+|[3406]|PCD 6 Write For Application|||[80]|kW|||
+|[3407]|PCD 7 Write For Application|||[120]|GPM|||
+|[3408]|PCD 8 Write For Application|||[121]|gal/s|||
+|[3409]|PCD 9 Write For Application|||[122]|gal/min|||
 |[3410]|PCD 10|Write For Application||[123]|gal/h|||
-|[3421]|PCD 1 R|ead For Application||[124]|CFM<br>|||
-|[3422]|PCD 2 R|ead For Application||[127]|ft³/h|||
-|[3423]|PCD 3 R|ead For Application||[140]|ft/s|||
-|[3424]|PCD 4 R|ead For Application||[141]|ft/min|||
-|[3425]|PCD 5 R|ead For Application||[160]|°F|||
-|[3426]|PCD 6 R|ead For Application||[170]|psi|||
-|[3427]|PCD 7 R|ead For Application||[171]|lb/in2|||
-|[3428]|PCD 8 R|ead For Application||[172]|in WG|||
-|[3429]|PCD 9 R|ead For Application||[173]|ft WG|||
+|[3421]|PCD 1 Read For Application|||[124]|CFM<br>|||
+|[3422]|PCD 2 Read For Application|||[127]|ft³/h|||
+|[3423]|PCD 3 Read For Application|||[140]|ft/s|||
+|[3424]|PCD 4 Read For Application|||[141]|ft/min|||
+|[3425]|PCD 5 Read For Application|||[160]|°F|||
+|[3426]|PCD 6 Read For Application|||[170]|psi|||
+|[3427]|PCD 7 Read For Application|||[171]|lb/in2|||
+|[3428]|PCD 8 Read For Application|||[172]|in WG|||
+|[3429]|PCD 9 Read For Application|||[173]|ft WG|||
 |[3430]|PCD 10|Read For Application||[180]|HP|||
-|[3450]|Actual P|osition||**0-31  Custo**|**m Readout Mi**|**Value**||
-|[3456]|Track Er|ror||||||
+|[3450]|Actual Position|||**0-31  Custom Readout Mi**||**Value**||
+|[3456]|Track Error|||||||
 |||||**Range:**||**Fonction:**||
-|**0-30  Cu**|**stom Re**|**adout Unit**||0 CustomRea-|[ 0 -|Ce paramètre i|définit la valeur|
+|**0-30  Custom Readout Unit**||||0 CustomRea-|[ 0 -|Ce paramètre i|définit la valeur|
 |Program    fi|mer une v  fi|aleur à afficher sur le LCP. La vale|fi     ur|doutUnit*|999999.99<br>|minimale de l  i<br>|a lecture définie<br>|
-|sélection|née prése|nte une relation linéaire, carrée o|u cubique par||CustomRea-|par l'utilisateu|r (à vitesse nulle). Il|
-|rapport à|la vitesse|. Cette relation dépend de l'unité|sélectionnée.||doutUnit]|est possible d|e sélectionner une|
+|sélectionnée présente une relation linéaire, carrée ou cubique par|||||CustomRea-|par l'utilisateu|r (à vitesse nulle). Il|
+|rapport à|la vitesse|. Cette relation dépend de l'unité|sélectionnée.||doutUnit]|est possible de sélectionner une||
 |**Option:**<br>||**Fon**<br>|**ction:**|||valeur différen<br>uniquement lo|fte de 0<br>rs de la sélection|
 |[0]||None||||<br>'|<br>|
-|*||||||dune unité lin|éaire au|
+|*||||||dune unité linéaire au||
 |[1]||%||||aramétre 0-3|Custom Readout|
 |[5]||PPM||||p<br>Unit. Pour les|<br>unités quadratique|
 |[10]||1/min||||<br>et cubique, la|<br>valeur minimale|
 |[11]||RPM<br>||||<br>est 0.||
 |[12]||Pulse/s||||||
-|[20]||l/s||**0-32  Custo**|**m Readout Ma**|**x Value**||
+|[20]||l/s||**0-32  Custom Readout Max Value**||||
 |[21]<br>||l/min<br>||**Range:**||**Fonction:**||
 |[22]||l/h||100 Custom-|[ 0.0 -|Ce paramètr i|e définit la valeur|
 |[23]||m³/s<br>||<br>ReadoutUnit*|<br>999999.99|i<br>maximale à fi|i<br>afficher lorsque la|
-|[24]||m³/min<br>|||CustomRea-|vitesse du m|oteur a atteint la|
-|[25]<br>[30]||m³/h<br>kg/s|||doutUnit]|valeur réglé|e pour le|
+|[24]||m³/min<br>|||CustomRea-|vitesse du moteur a atteint la||
+|[25]<br>[30]||m³/h<br>kg/s|||doutUnit]|valeur réglée pour le||
 
 <span id="page-35"></span>
 

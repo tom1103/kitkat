@@ -63,13 +63,15 @@ Enable the auxiliary PID controller.
 
 <span id="page-233"></span>
 
-|**Data Type:**<br>he following are the|BOOL<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 |---|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Disabled|Disables the function.||
-|1|Enabled|Enables the function.||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Disables the function.||
+|1|Enabled|Enables the function.||
 
 ### P 5.34.1.2.2 On Reference Tolerance
 
@@ -282,15 +284,17 @@ Set the maximum scaling value of the feedback.
 
 <span id="page-237"></span>
 
-|**Data Type:**<br>5.34.1.4.4 Analog I<br>et the minimum scali|REAL<br>nput Feedback Min.<br>ng value of the feedback.|**Access Type:**|Read/Write|
-|---|---|---|---|
-|**Default Value:**|–|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**|6176|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.34.1.4.4 Analog Input Feedback Min.
 
 Set the minimum scaling value of the feedback.
+
+|**Default Value:**|–|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6176|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.34.1.4.5 Feedback Filter Tc
 
@@ -342,15 +346,17 @@ Set a limit for the differentiator gain. If there is no limit, the differentiato
 
 <span id="page-238"></span>
 
-|**Data Type:**<br>REAL<br>5.34.1.5.5 PID Inverted<br>nverts the output of the PID controller.|**Access Type:**|Read/Write|
-|---|---|---|
-|**Default Value:**<br>False|**Parameter Type:**|Range (False — True)|
-|**Parameter Number:**<br>6191|**Unit:**|–|
-|**Data Type:**<br>BOOL|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.34.1.5.5 PID Inverted
 
 Inverts the output of the PID controller.
+
+|**Default Value:**|False|**Parameter Type:**|Range (False — True)|
+|---|---|---|---|
+|**Parameter Number:**|6191|**Unit:**|–|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 
 ## Group 5.34.2 Controller 2
 
@@ -634,20 +640,24 @@ Select the input or a predefined fixed value for the feedback.
 
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
-|5.34.2.4.3 Analog I<br>et the maximum scali<br>**Default Value:**|nput Feedback Max.<br>ng value of the feedback.<br>10|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**|6264|**Unit:**|–|
-|**Data Type:**<br>5.34.2.4.4 Analog I<br>et the minimum scali|REAL<br>nput Feedback Min.<br>ng value of the feedback.|**Access Type:**|Read/Write|
-|**Default Value:**|–|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**|6265|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.34.2.4.3 Analog Input Feedback Max.
 
 Set the maximum scaling value of the feedback.
 
+|**Default Value:**|10|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6264|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+
 ### P 5.34.2.4.4 Analog Input Feedback Min.
 
 Set the minimum scaling value of the feedback.
+
+|**Default Value:**|–|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6265|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.34.2.4.5 Feedback Filter Tc
 
@@ -699,13 +709,15 @@ Set a limit for the differentiator gain. If there is no limit, the differentiato
 |---|---|---|---|
 |**Parameter Number:**|6277|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
-|5.34.2.5.5 PID Inver<br>nverts the output of th<br>**Default Value:**|ted<br>e PID controller.<br>False|**Parameter Type:**|Range (False — True)|
-|**Parameter Number:**|6279|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 
 ### P 5.34.2.5.5 PID Inverted
 
 Inverts the output of the PID controller.
+
+|**Default Value:**|False|**Parameter Type:**|Range (False — True)|
+|---|---|---|---|
+|**Parameter Number:**|6279|**Unit:**|–|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 
 ## Group 5.34.3 Controller 3
 
@@ -750,15 +762,17 @@ Indicates if the controlled process is operating on the current reference.
 
 <span id="page-245"></span>
 
-|**Data Type:**<br>BOOL<br>5.34.3.1.5 Auxiliary PID On Reference Output<br>elect an output for indicating if the auxiliary process is oper|**Access Type:**<br>ating on the current reference.|Read Only|
-|---|---|---|
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|**Parameter Number:**<br>6322|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|**Data Type:**|BOOL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 ### P 5.34.3.1.5 Auxiliary PID On Reference Output
 
 Select an output for indicating if the auxiliary process is operating on the current reference.
+
+|**Default Value:**|–|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6322|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 ## Group 5.34.3.2 General Settings
 

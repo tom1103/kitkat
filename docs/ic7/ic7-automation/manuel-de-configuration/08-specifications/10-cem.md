@@ -57,7 +57,7 @@ Les variateurs sont conçus pour être conformes à l’une des quatre catégori
 
 |**Catégorie CEM (code du**|**Châssis**|**Catégorie de**|**conformité EN/CEI**|**61800-3**||||
 |---|---|---|---|---|---|---|---|
-|**modèle)**||**Émission tran**|**smise**||**Émissi**<br>**ment**|**on par ray**|**onne-**|
+|**modèle)**||**Émission transmise**|||**Émissi**<br>**ment**|**on par ray**|**onne-**|
 |||**C1**|**C2**|**C3**|**C1**|**C2**|**C3**|
 |||**Longueur de**|**câble [m (pi)]**|||||
 |F1 – Filtre combiné C1 et<br>C2|Fx02-Fx08|50 (164)|150 (492)|150 (492)|Non|Oui|Oui|

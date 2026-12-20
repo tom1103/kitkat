@@ -127,16 +127,18 @@ Shows the raw singleturn angle at the latest zero pulse on channel 2. The value 
 
 <span id="page-58"></span>
 
-|**Parameter Number:**<br>4012|**Unit:**|–|
-|---|---|---|
-|**Data Type:**<br>UDINT<br>9.1.8 Channel 2 Encoder Status Word|**Access Type:**|Read Only|
-|hows a status indication for the encoder connected to channel 2.<br>**Default Value:**<br>NA|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**<br>4018|**Unit:**|–|
-|**Data Type:**<br>WORD|**Access Type:**|Read Only|
+|**Parameter Number:**|4012|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UDINT|**Access Type:**|Read Only|
 
 #### P 9.1.8 Channel 2 Encoder Status Word
 
 Shows a status indication for the encoder connected to channel 2.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
+|---|---|---|---|
+|**Parameter Number:**|4018|**Unit:**|–|
+|**Data Type:**|WORD|**Access Type:**|Read Only|
 
 **Table 48: Channel 2 Encoder Status Word Bit Descriptions**
 
@@ -570,16 +572,18 @@ Set the excitation frequency according to the specifications of the connected re
 
 <span id="page-66"></span>
 
-|**Parameter Number:**<br>4004|**Unit:**|Hz|
-|---|---|---|
-|**Data Type:**<br>UINT<br>9.7.3 Number of Pole Pairs<br>et the number of pole pairs of the connected resolver.|**Access Type:**|Read/Write|
-|**Default Value:**<br>1|**Parameter Type:**|Range (1 — 255)|
-|**Parameter Number:**<br>4003|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|**Parameter Number:**|4004|**Unit:**|Hz|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 #### P 9.7.3 Number of Pole Pairs
 
 Set the number of pole pairs of the connected resolver.
+
+|**Default Value:**|1|**Parameter Type:**|Range (1 — 255)|
+|---|---|---|---|
+|**Parameter Number:**|4003|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 #### P 9.7.4 Tranformation Ratio
 

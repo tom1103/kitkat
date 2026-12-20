@@ -32,12 +32,12 @@ Les entrées digitales et les sorties digitales programmées sont pré-programma
 
 |**Option**|**Nom**|**Description**||
 |---|---|---|---|
-|[0]*|Entrée|Définit la borne 27 comme u|ne entrée digitale.|
-|[1]|Sortie|Définit la borne 27 comme u|ne sortie digitale.|
+|[0]*|Entrée|Définit la borne 27 comme une entrée digitale.||
+|[1]|Sortie|Définit la borne 27 comme une sortie digitale.||
 |5-02 Mode born.29||||
 |Valeur par défaut :|[0] Entrée|Type de paramètre :|Option|
 |Process :|Tous les process|Indice de conversion :|–|
 |Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 |**Option**|**Nom**|**Description**||
-|[0]*|Entrée|Définit la borne 29 comme u|ne entrée digitale.|
-|[1]|Sortie|Définit la borne 29 comme u|ne sortie digitale.|
+|[0]*|Entrée|Définit la borne 29 comme une entrée digitale.||
+|[1]|Sortie|Définit la borne 29 comme une sortie digitale.||

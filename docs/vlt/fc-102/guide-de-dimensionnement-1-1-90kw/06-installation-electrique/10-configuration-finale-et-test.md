@@ -8,7 +8,7 @@ Pour tester la configuration et s'assurer que le variateur de fréquence fonctio
 
 ![](../_img/p0137-17.png){width=293px}
 
-|BAUER D-7|3734 ESLI|NGEN|||
+|BAUER D-7|3734 ESLINGEN||||
 |---|---|---|---|---|
 |3~ MOTOR|NR. 18274|21 2003|||
 |S/E005A9|||||

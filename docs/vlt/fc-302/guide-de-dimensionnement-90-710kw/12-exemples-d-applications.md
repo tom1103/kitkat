@@ -118,49 +118,31 @@ Les applications exigeant une commande de frein mécanique nécessitent normalem
 
 **AVIS!**
 
-|**es thermistances doivent**|**présenter une isolation**||||**Para**|**mètres**|
-|---|---|---|---|---|---|---|
-|**enforcée ou double pour s**|**atisfaire aux exigences**|FC||.10|**Fonction**|**Réglage**|
-|**’isolation PELV**||||39|Paramétre 4-30|[1] Warnin|
-|**.**||+24 V|12|B8||g|
-|||+24 V|13|30B|Fonction perte|(Avertissement)|
-||**Paramètres**|D IN|18|1|signal de retour||
-||**Fonction**<br>**Réglage**|D IN|19||moteur||
-|VLT|Paramétre 1-90<br>[2] Arrêt|COM|20||Paramétre 4-31|100 RPM|
-|+24 V<br> <br>12<br>|Motor Thermal<br> <br>thermistance|D IN|27||Erreur vitesse|(100 tr/min)|
-|+24 V<br>D IN<br>13<br>18|Protection|D IN<br>D IN|29<br>32||signal de retour<br>||
-|D IN<br>19|Paramétre 1-93 T<br>[1] Entrée ANA|<br>D IN|33||moteur<br>||
-|COM<br>20|hermistor Source<br>53|D IN|37||Paramétre 4-32<br>|5 s|
-|D IN<br>27|* = valeur par défaut||||Fonction tempo.||
-|D IN<br>29||+10 V|50||signal de retour||
-|D IN<br>32|**Remarques/commentaires :**|A IN|53||moteur||
-|D IN<br>33|Si seul un avertissement est|A IN|54||Paramétre 7-00|[2] MCB 102|
-|D IN<br>37|souhaité, régler le|COM|55||PID vit.source||
-||paramétre 1-90 Motor Thermal|A OUT|42||ret.||
-|+10 V<br> <br>50|Protectionsur[1] Avertis.|COM|39||Paramétre 17-1|1024*|
-|A IN<br> <br>53|Thermist.||||1 Résolution||
-|A IN<br><br>54|||01||(PPR)||
-|COM<br>55||R1|02||||
-|A OUT<br>42|||03||Paramétre 13-0<br>|[1] On (Actif)|
-||||||0 SL Controller||
-|COM<br>39|||||||
-||||||Mode||
-|86.12<br>U - I||R2|04<br>05||Paramétre 13-0<br>|[19] Avertis-|
-|BB6|||06||1 Événement de|sement|
-|130<br>A53|||||démarrage||
-||||||Paramétre 13-0<br>2 Événement|[44] Touche<br>Reset|
-||||||d'arrêt||
-|**Tableau 12.12 Configuration**<br>**thermistance moteur**|**i de câblage pour une**||||Paramétre 13-1<br>0 Opérande<br>comparateur|[21] N° avertiss.|
-||||||Paramétre 13-1<br>1 Opérateur<br>comparateur|[1] ≈ (égal)*|
-||||||Paramétre 13-1<br>2 Comparator<br>Value|90|
-||||||Paramétre 13-5|[22]|
-||||||<br>1 Événement<br>contr. log<br>avancé|Comparateur 0|
-||||||Paramétre 13-5<br>2 Action contr.<br>logique avancé|[32] Déf. sort.<br>dig. A bas|
-||||||Paramétre 5-40|[80] Sortie|
-||||||Fonction relais|digitale A|
-||||||* = valeur par d|éfaut|
+|||||||||||||||**Paramètres**|||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 **Les thermistances doivent présenter une isolation renforcée ou double pour satisfaire aux exigences d’isolation PELV.**
+
+|||||**Fonction**|**Paramètres**||**Réglage**|+24 V<br>+24 V<br>D IN<br>D IN|FC|12<br>13<br>18<br>19|130BB839.10|Paramétre 4-30<br>Fonction perte<br>signal de retour<br>moteur|**Fonction**||[1] Warning<br>(Avertissement)|**Réglage**|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|VLT|||Paramétre 1-90|||[2] Arrêt||COM||20||Paramétre 4-31|||100 RPM||
+|+24 V|12||Motor Thermal|||thermistance||D IN||27||Erreur vitesse|||(100 tr/min)||
+|+24 V<br>D IN<br>D IN|13<br>18<br>19||Protection<br>Paramétre 1-93 T|||[1] Entrée ANA||D IN<br>D IN<br>D IN||29<br>32<br>33||signal de retour<br>moteur|||||
+|COM|20||hermistor Source|||53||D IN||37||Paramétre 4-32|||5 s||
+|D IN|27||* = valeur par défaut|||||||||Fonction tempo.|||||
+|D IN|29|||||||+10 V||50||signal de retour|||||
+|D IN|32||**Remarques/commentaires :**|||||A IN||53||moteur|||||
+|D IN|33||Si seul un avertissement est|||||A IN||54||Paramétre 7-00|||[2] MCB 102||
+|D IN|37||souhaité, régler le<br>paramétre 1-90 Motor Thermal|||||COM<br>A OUT||55<br>42||PID vit.source<br>ret.|||||
+|+10 V|50||Protection sur [1] Avertis.|||||COM||39||Paramétre 17-1|||1024*||
+|A IN|53||Thermist.|||||||||1 Résolution|||||
+|A IN|54|||||||||01||(PPR)|||||
+|COM|55|||||||R1||02||Paramétre 13-0|||[1] On (Actif)||
+|A OUT|42|||||||||03||0 SL Controller|||||
+|COM|39|||||||||04||Mode|||||
+|A53<br>U - I||130BB686.12||||||R2||05<br>06||Paramétre 13-0<br>1 Événement de<br>démarrage<br>Paramétre 13-0<br>2 Événement<br>d'arrêt<br>Paramétre 13-1|||[19] Avertis-<br>sement<br>[44] Touche<br>Reset<br>[21] N° avertiss.||
+|**Tableau 12.12 Conﬁguration de câblage pour une**||||||||||||0 Opérande|||||
+|**thermistance moteur**||||||||||||comparateur<br>Paramétre 13-1<br>1 Opérateur<br>comparateur<br>Paramétre 13-1<br>2 Comparator<br>Value<br>Paramétre 13-5<br>1 Événement<br>contr. log<br>avancé<br>Paramétre 13-5<br>2 Action contr.<br>logique avancé<br>Paramétre 5-40<br>Fonction relais<br>* = valeur par défaut|||[1] ≈ (égal)*<br>90<br>[22]<br>Comparateur 0<br>[32] Déf. sort.<br>dig. A bas<br>[80] Sortie<br>digitale A||
 
 <span id="page-196"></span>
 

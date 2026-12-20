@@ -35,15 +35,15 @@ La configuration de base du variateur comprend les étapes suivantes.
 ||**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
 |---|---|---|---|---|
 ||1.2.1|Type de réseau|TN|2942|
-|**2.**|Configurez les r|églages du module de puissance.|||
+|**2.**|Configurez les réglages du module de puissance.||||
 ||**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
 ||2.2.1.1|Classe de tension de l’unité|Plage de tension faible|2832|
 ||2.2.1.2|Mode de surcharge|Surcharge élevée (HO1)|2833|
-|**3.**|Configurez le m|ode d’exploitation.|||
+|**3.**|Configurez le mode d’exploitation.||||
 ||**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
 ||5.4.2.16|Operation Mode|Speed control|2500|
 ||5.4.2.19|Motor Feedback Mode|Boucle ouverte|2502|
-|**4.**|Configurez les r|églages de la source de commande.|||
+|**4.**|Configurez les réglages de la source de commande.||||
 ||**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
 ||5.5.2.1|Control Place Selection|Contrôle avancé|114|
 ||5.5.3.1.2|Mode de commande locale|Autoriser le contrôle local|107|
@@ -265,7 +265,7 @@ La procédure est décrite à l’aide du schéma de câblage suivant.
 |**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
 |---|---|---|---|
 |5.4.2.16|Operation Mode|Torque control|2500|
-|**4.**<br>Configurer le ty|pe de référence de couple utilisé pour la s|ource de commande avancée.||
+|4.<br>Configurer le type de référence de couple utilisé pour la source de commande avancée.||||
 |**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
 |5.5.6.2.4|Adv. Torque Reference|Fieldbus reference, Reference 1 input|1929|
 |5.5.6.2.5|Adv. Torque Reference Logic|Sum|1919|

@@ -267,19 +267,21 @@ Select the process control reference sources for when the drive is in local cont
 
 <span id="page-159"></span>
 
-|**Parameter Number:**|6051|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**<br>he following are the s|WORD<br>elections for the parameter.|**Access Type:**<br>Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|1|Control Panel Reference|Use the reference from the control panel.|
-|2|Fieldbus Reference|Use reference from the fieldbus.|
-|3|Reference 1 Input|Use the reference from I/O reference 1.|
-|4|Reference 2 Input|Use the reference from I/O reference 2.|
-|5|Preset Reference|Use reference from the preset reference.|
-|6|Wet Bulb Temperature Setpoint|Use the reference from the Wet Bulb Temperature and approach<br>calculation.|
-|9|Logic Reference|Use reference from Logic.|
+|**Parameter Number:**|6051|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|WORD|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|1|Control Panel Reference|Use the reference from the control panel.||
+|2|Fieldbus Reference|Use reference from the fieldbus.||
+|3|Reference 1 Input|Use the reference from I/O reference 1.||
+|4|Reference 2 Input|Use the reference from I/O reference 2.||
+|5|Preset Reference|Use reference from the preset reference.||
+|6|Wet Bulb Temperature Setpoint|Use the reference from the Wet Bulb Temperature and approach<br>calculation.||
+|9|Logic Reference|Use reference from Logic.||
 
 ## Group 5.5.4 Fieldbus Control
 

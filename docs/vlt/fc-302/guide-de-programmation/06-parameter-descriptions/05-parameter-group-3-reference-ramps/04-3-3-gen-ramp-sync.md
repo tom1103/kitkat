@@ -129,7 +129,7 @@ NOTE: This parameter is only available in FC 302 with IMC software version 48.7X
 |[8]|Sine|Connects the CAM table points with a full sine wave.|
 |[9]|Cosine|Connects the CAM table points with a full cosine wave.|
 |[10]|End|Always select this option for the last point of the curve.|
-|3-39 CAM Foll|ower Gain||
+|3-39 CAM Follower Gain|||
 
 |**Default value:**|100.0|**Parameter type:**|Range, 0.0 - 500.0%|
 |---|---|---|---|

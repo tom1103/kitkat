@@ -45,15 +45,17 @@ Shows the actual motor speed.
 
 <span id="page-214"></span>
 
-|**Data Type:**<br>5.27.1.54 Fieldbus|INT<br>Speed Reference|**Access Type:**|Read Only|
+|**Data Type:**|INT|**Access Type:**|Read Only|
 |---|---|---|---|
-|hows the fieldbus spe<br>**Default Value:**|ed reference.<br>NA|**Parameter Type:**|Range (-1000 — 1000)|
-|**Parameter Number:**|1345|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.27.1.54 Fieldbus Speed Reference
 
 Shows the fieldbus speed reference.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (-1000 — 1000)|
+|---|---|---|---|
+|**Parameter Number:**|1345|**Unit:**|Hz|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.27.1.89 Fieldbus Control Word 2
 

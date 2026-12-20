@@ -131,23 +131,23 @@ Select options to define the function of the relays. Relay 1 [0], relay 2 [1]. W
 
 **Table 36: Local Reference Active**
 
-|**Reference site s**<br>**erence Site**|**et in parameter 3-13 Ref-**|**Local refere**|**nce active [120]**|**Remote reference active [121]**|
+|**Reference site s**<br>**erence Site**|**et in parameter 3-13 Ref-**|**Local reference active [120]**||**Remote reference active [121]**|
 |---|---|---|---|---|
 |Reference site: L<br>Reference Site[2]|ocal parameter3-13<br>Local|1||0|
 |Reference site: R<br>Reference Site[1]|emote parameter3-13<br>Remote|0||1|
-|Reference site: Li|nked to Hand/ Auto||||
+|Reference site: Linked to Hand/ Auto|||||
 |Hand||1||0|
 |Hand⇒off||1||0|
 |Auto⇒off||0||0|
 |Auto||0||1|
 |**Option**|**Name**||**Description**||
 |[121]|Remote ref active||Output is high wh<br>or[0] Linked to ha|en parameter3-13 Reference Site=[1] Remote<br>nd/auto while the LCP.|
-|[122]|No alarm||Output is high wh|en no alarm is present.|
+|[122]|No alarm||Output is high when no alarm is present.||
 |[123]|Start command active||Output is high wh<br>input, bus connec<br>been the last com|en the start command is high (that is via digital<br>tion, [_Hand On_], or [_Auto On_]), and a stop has<br>mand.|
 |[124]|Running reverse||Output is high wh<br>logical product of|en the drive is running counterclockwise (the<br>the status bits running AND reverse).|
 |[125]|Drive in hand mode||Output is high wh<br>the LED light abo|en the drive is in hand-on mode (as indicated by<br>ve [_Hand On_]).|
 |[126]|Drive in auto mode||Output is high wh<br>LED light on abov|en the drive is in auto-on mode (as indicated by<br>e [_Auto On_]).|
-|[150]|CBM warning||NOTE:This o|ption is only available in FC 302.|
+|[150]|CBM warning||NOTE:This option is only available in FC 302.||
 |[151]|ATEX ETR cur. alarm||Selectable if para<br>to[20] ATEX ETRo<br>_cur.lim.alarm_is ac|meter1-90 Motor Thermal Protectionis set<br>r[21] Advanced ETR. If_alarm 164, ATEX ETR_<br>tive, the output is 1.|
 |[152]|ATEX ETR freq. alarm||Selectable if para<br>to[20] ATEX ETRo<br>_freq.lim.alarm_is a|meter1-90 Motor Thermal Protectionis set<br>r[21] Advanced ETR. If_alarm 166, ATEX ETR_<br>ctive, the output is 1.|
 

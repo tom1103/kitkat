@@ -43,7 +43,7 @@ Il est aussi possible de lire les entrées analogiques, d’écrire sur les sort
 
 |**Borne**|**Paramètres**|**Borne**|**Paramètres**|**Borne**|**Paramètres**|
 |---|---|---|---|---|---|
-|Entrées analog|iques (lecture)|Entrées analogiques (|lecture)|Relais||
+|Entrées analogiques (lecture)||Entrées analogiques (|lecture)|Relais||
 |X42/1|Paramètre 18-30|53|Paramètre 16-62|Relais bornes 1, 2, 3|Paramètre 16-71|
 ||Entrée ANA X42/1||Entrée ANA 53||Sortie relais [bin]|
 |X42/3|Paramètre 18-31|54|Paramètre 16-64|Relais bornes 4, 5, 6|Paramètre 16-71|
@@ -57,7 +57,7 @@ Il est aussi possible de lire les entrées analogiques, d’écrire sur les sort
 
 |**Borne**|**Paramètres**|**Borne**|**Paramètres**|**Borne**<br>**Paramètres**|
 |---|---|---|---|---|
-|Sorties analogi|ques (écriture)|Sorties analog|iques (écriture)||
+|Sorties analogiques (écriture)||Sorties analogiques (écriture)|||
 |X42/7|Paramètre 18-33<br>Sortie ANA X42/7 [V]|42|Paramètre 6-53 Ctrl<br>bus sortie born. 42|**REMARQUE**|
 |X42/9<br>X42/11|Paramètre 18-34<br>Sortie ANA X42/9 [V]<br>Paramètre 18-35<br>Sortie ANA X42/11<br>[V]|–<br>–|–<br>–|Activer les sorties relais via le mot<br>de contrôle bit 11 (relais 1) et bit 12<br>(relais 2).|
 
@@ -408,35 +408,36 @@ Ce groupe de paramètres contient des paramètres de configuration de la mise à
 
 Règle la fonction de la borne X42/7 comme sortie de courant analogique.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[52]|MCO||
-|[86]|Capteur de pression 1||
-|[88]|Capteur de pression 2||
-|[93]|Capteur de pression 3||
-|[100]|Fréqu. sortie 0-100|0 à 100 Hz, (0 à 10 V)|
-|[101]|Référence min-max|Référence minimale à référence maximale, (0 à 10 V).|
-|[102]|Retour +200%|-200 % à +200 % duparamètre 3-03 Réf. max.(0 à 10 V)|
-|[103]|Courant moteur 0-Imax|0 à courant maximum de l’onduleur (paramètre 16-37 ImaxVLT), (0<br>à 10 V).|
-|[104]|Couple rel./limit|0 à limite de couple (paramètre 4-16 Mode moteur limite couple),<br>(0 à 10 V).|
-|[105]|Couple rel./Evaluer|0 à couple moteur nominal, (0 à 10 V).|
-|[106]|Puissance|0 à puissance nominale du moteur, (0 à 10 V).|
-|[107]|Vitesse|0 à limite vitesse haute (paramètre 4-13 Vit.mot., limite supér. [tr/<br>min]etparamètre 4-14 Vitesse moteur limite haute [Hz]), (0-10 V).|
-|[113]|Boucle fermée ét. 1|0 à 100 %, (0 à 10 V).|
-|[114]|Boucle fermée ét. 2|0 à 100 %, (0 à 10 V).|
-|[115]|Boucle fermée ét. 3|0 à 100 %, (0 à 10 V).|
-|[117]|Shaft power||
-|[121]|Air pres. to flow||
-|[139]|Ctrl bus|0 à 100 %, (0 à 10 V).|
-|[141]|Tempo. ctrl bus|0 à 100 %, (0 à 10 V).|
-|[186]|Capteur de pression 4||
-|6-41 Échelle min.<br>Valeur par défaut :|borne X42/7<br>0 %|Type de paramètre :<br>Plage, 0 à 200 %|
-|Process :|Tous les process|Indice de conversion :<br>-2|
-|Type de données :|Int16|Changement pendant<br>Vrai|
-|||l’exploitation :|
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[0]*|Inactif|||
+|[52]|MCO|||
+|[86]|Capteur de pression 1|||
+|[88]|Capteur de pression 2|||
+|[93]|Capteur de pression 3|||
+|[100]|Fréqu. sortie 0-100|0 à 100 Hz, (0 à 10 V)||
+|[101]|Référence min-max|Référence minimale à référence maximale, (0 à 10 V).||
+|[102]|Retour +200%|-200 % à +200 % du paramètre 3-03 Réf. max. (0 à 10 V)||
+|[103]|Courant moteur 0-Imax|0 à courant maximum de l’onduleur ( paramètre 16-37 ImaxVLT ), (0<br>à 10 V).||
+|[104]|Couple rel./limit|0 à limite de couple ( paramètre 4-16 Mode moteur limite couple ),<br>(0 à 10 V).||
+|[105]|Couple rel./Evaluer|0 à couple moteur nominal, (0 à 10 V).||
+|[106]|Puissance|0 à puissance nominale du moteur, (0 à 10 V).||
+|[107]|Vitesse|0 à limite vitesse haute ( paramètre 4-13 Vit.mot., limite supér. [tr/<br>min] et paramètre 4-14 Vitesse moteur limite haute [Hz] ), (0-10 V).||
+|[113]|Boucle fermée ét. 1|0 à 100 %, (0 à 10 V).||
+|[114]|Boucle fermée ét. 2|0 à 100 %, (0 à 10 V).||
+|[115]|Boucle fermée ét. 3|0 à 100 %, (0 à 10 V).||
+|[117]|Shaft power|||
+|[121]|Air pres. to flow|||
+|[139]|Ctrl bus|0 à 100 %, (0 à 10 V).||
+|[141]|Tempo. ctrl bus|0 à 100 %, (0 à 10 V).||
+|[186]|Capteur de pression 4|||
 
 26-41 Échelle min. borne X42/7
+
+|Valeur par défaut :|0 %|Type de paramètre :|Plage, 0 à 200 %|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|-2|
+|Type de données :|Int16|Changement pendant<br>l’exploitation :|Vrai|
 
 Mettre à l’échelle la valeur minimale de sortie du signal analogique sélectionné à la borne X42/7, comme % du niveau maximal du signal. Par exemple, si 0 V (ou 0 Hz) est requis à 25 % de la valeur de sortie maximale, programmer 25 %. Les valeurs de mise à l’échelle jusqu’à 100 % ne peuvent jamais dépasser le réglage correspondant du paramètre 26-42 Échelle max. borne X42/7.
 

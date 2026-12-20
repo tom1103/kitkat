@@ -140,7 +140,7 @@ Pour commander des variateurs avec un autre ensemble de langues, contacter le bu
 
 ### 13.2.1 Numéros de commande pour les options A : Bus de terrain
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>Profibus DP MCA 101|130B1100|130B1200|
@@ -162,7 +162,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.2 Numéros de commande pour les options B : Extensions fonctionnelles
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>General Purpose I/O MCB 101|130B1125|130B1212|
@@ -180,7 +180,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 13.2.3 Numéros de commande pour les options C : contrôle de mouvement et carte relais
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>Motion Control Option MCO 305|130B1134|130B1234|
@@ -193,7 +193,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.4 Numéros de commande des options D : alimentation de secours 24 V
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>24 V DC Supply MCB 107|130B1108|130B1208|
@@ -241,7 +241,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 |Socle, E1-E2|Le kit de socle est un socle haut de 400 mm (15,8 po) qui permet au<br>variateur d'être monté au sol. La façade du socle a des ouvertures<br>pour faciliter l'entrée d'air pour refroidir les composants de puissance.<br>Uniquement pour les boîtiers E1-E2.|176F6739|
 |Plaque d'options d'entrée, E1-E2|Permet d'ajouter des fusibles, un sectionneur et des fusibles, un RFI,<br>un RFI et des fusibles, ou encore un RFI, un sectionneur et des<br>fusibles. Uniquement pour les boîtiers E1-E2.|Contacter l'usine|
 |Conversion IP20, E2|Fournit au variateur une protection nominale contre les infiltrations<br>IP20/Châssis protégé. Uniquement pour les boîtiers E2.|176F1884|
-|**Kits de refroidissement par le ca**|**nal de ventilation arrière**||
+|**Kits de refroidissement par le canal de ventilation arrière**|||
 |Entrée arrière/sortie arrière, E1|Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière<br>du variateur. Le kit inclut un couvercle supérieur et un couvercle<br>inférieur pour boîtier E1 avec une protection nominale IP21/54 (Type<br>1/12).|176F1946|
 |Entrée arrière/sortie arrière, E2|Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière<br>du variateur. Le kit inclut un couvercle supérieur et un couvercle<br>inférieur pour boîtier E2 avec une protection nominale IP00 (Châssis).|Boîtier soudé – 176F1861<br>Boîtier Rittal – 176F1783|
 |Entrée arrière/sortie arrière, F1-<br>F13|Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière<br>du variateur. Les plaques sont déjà incluses sur le variateur. Contacter<br>l'usine pour obtenir des instructions concernant l'installation.|Contacter l'usine|

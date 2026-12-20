@@ -303,7 +303,7 @@ Régler la fréquence de commutation afin de trouver un juste équilibre entre l
 |---|---|---|
 |**Numéro de**<br>**paramètre :**<br>1401|**Unité :**|–|
 |**Type de données :**<br>enum|**Type d’accès :**|Lecture/écriture|
-|**Numéro de sélection**|**Nom de la sélection (dépe**|**nd de la taille)**|
+|**Numéro de sélection**|**Nom de la sélection (dépend de la taille)**||
 |2|2.0 kHz||
 |3|3.0 kHz||
 |4|4.0 kHz||

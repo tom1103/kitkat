@@ -60,11 +60,13 @@ Use this parameter to either enable or disable the SNMP agent.
 |---|---|---|---|
 |[0]|Disabled|Disable the SNMP agent.||
 |[1]*|Enabled|Enable the SNMP agent.||
-|2-84 Address Co<br>**Default value:**|nflict Detection<br>[1] Enabled|**Parameter type:**|Option|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 12-84 Address Conflict Detection
+
+|**Default value:**|[1] Enabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Use this parameter to detect and resolve IP address conflict.
 

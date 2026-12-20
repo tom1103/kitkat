@@ -76,15 +76,17 @@ Select the trigger for the start function.
 
 <span id="page-64"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the start function.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the start function.|
-|-54 Reversing Se<br>**Default value:**|lect<br>–|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the start function.||
+|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the start function.||
 
 ## 8-54 Reversing Select
+
+|**Default value:**|–|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the trigger for the reversing function.
 

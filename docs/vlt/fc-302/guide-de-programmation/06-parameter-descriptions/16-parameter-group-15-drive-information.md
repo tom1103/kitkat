@@ -41,13 +41,15 @@ Register the power consumption of the motor as an average value over 1 hour. Res
 
 |**Data type:**|Uint32|**Change during operation:**|False|
 |---|---|---|---|
-|iew the number of ti<br>5-04 Over Temp's<br>**Default value:**|mes the drive has been powered up.<br>0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
 
 View the number of times the drive has been powered up.
 
 #### 15-04 Over Temp's
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 View the number of drive temperature faults.
 

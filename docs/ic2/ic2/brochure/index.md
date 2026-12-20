@@ -200,27 +200,29 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 
 ##### Alimentation réseau (L1, L2, L3)
 
-|Tension d’alimentation|100-120 V (-15 %/+10 %)<br>200-240 V (-15 %/+10 %)<br>380-480 V (-15 %/+10 %)|
+|Tension d’alimentation|100-120 V (-15 %/+10 %)<br>200-240 V (-15 %/+10 %)<br>380-480 V (-15 %/+10 %)|
 |---|---|
-|Fréquence d’alimentation|50/60 Hz|
+|Fréquence d’alimentation|50/60 Hz|
 |Facteur de puissance total (cos φ)|Près de l’unité (> 0,98)|
-|Fréquence de commutation sur l’alimentation d’entrée L1, L2, L3|Commutation 2 fois/minute maximum|
+|Fréquence de commutation sur l’alimentation d’entrée L1, L2, L3|Commutation 2 fois/minute maximum|
 |**Caractéristiques de sortie (U, V, W)**||
-|Tension de sortie|0 à 100 % de la tension d’alimentation|
+|Tension de sortie|0 à 100 % de la tension d’alimentation|
 |Commutation sur la sortie|Illimitée|
-|Temps de rampe|0,01–3 600 s|
-|Plage de fréquences|Moteur à induction<br>• 0-200 Hz (mode VVC+)<br>• 0-500 Hz (mode U/f)<br>Moteur PM<br>• 0-400 Hz (mode VVC+)|
+|Temps de rampe|0,01–3 600 s|
+|Plage de fréquences|Moteur à induction<br>• 0-200 Hz (mode VVC+)<br>• 0-500 Hz (mode U/f)<br>Moteur PM<br>• 0-400 Hz (mode VVC+)|
 |**Capacité de surcharge**||
-|Surcouple|150 % pendant 60 s toutes les 10 minutes|
-|Surcouple au démarrage|200 % pendant 1 s|
+|Surcouple|150 % pendant 60 s toutes les 10 minutes|
+|Surcouple au démarrage|200 % pendant 1 s|
 |**Entrées et sorties digitales programmables**||
 |Entrées digitales/sorties digitales*|5/1|
 |Logique|PNP ou NPN|
-|Niveau de tension<br>Remarque : une entrée digitale peut être configurée comme sortie digitale.|0/24 V CC|
-|**Entrée et sortie impulsions**||
-|Entrée/sortie impusionnelles**|1/1, niveau de tension 0/24 V CC|
+|Niveau de tension|0/24 V CC|
 
 *Remarque : une entrée digitale peut être configurée comme sortie digitale.
+
+|**Entrée et sortie impulsions**||
+|---|---|
+|Entrée/sortie impusionnelles**|1/1, niveau de tension 0/24 V CC|
 
 **Remarque : une entrée digitale peut être configurée comme entrée impulsions. Une autre entrée digitale peut être configurée comme sortie impulsions.
 
@@ -253,7 +255,7 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 |Intermittent (1 x 100-120 V)|[A]|17,4|38,4|
 |**CEM et hâcheur de freinage**||||
 |Filtre de type CEM||C|4|
-|Hacheur de freinage intégré||N|on|
+|Hacheur de freinage intégré||Non||
 |**Environnement**||||
 |Perte de puissance<sup>1]</sup>|[W]|18|24|
 |Rendement<sup>1]</sup>|[%]|97,4|98,2|
@@ -275,7 +277,7 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 |Intermittent (1 x 200-240 V)|[A]|8,3|15,6|26,4|37|
 |**CEM et hâcheur de freinage**||||||
 |Filtre de type CEM|||C1|/C4||
-|Hacheur de freinage intégré|||N|on||
+|Hacheur de freinage intégré|||Non|||
 |**Environnement**||||||
 |Perte de puissance<sup>1]</sup>|[W]|16|31|46|61|
 |Rendement<sup>1]</sup>|[%]|97,5|97,6|97,6|97,9|
@@ -297,7 +299,7 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 |Intermittent (3 x 200-240 V)|[A]|5,7|8,3|18,8|26,6|35,3|49,5|63,0|63,0|
 |<br>**CEM et hâcheur de freinage**||||||||||
 |Filtre de type CEM|||||C|4||||
-|Hacheur de freinage intégré||N|on|||O|ui|||
+|Hacheur de freinage intégré||Non||||Oui||||
 |**Environnement**||||||||||
 |Perte de puissance<sup>1]</sup>|[W]|21|36|53|80|92|162|228|385|
 |Rendement<sup>1]</sup>|[%]|97,3|97,4|97,9|97,7|97,5|97,7|97,6|97,3|

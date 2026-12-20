@@ -606,12 +606,14 @@ Réinitialise tous les éléments des compteurs du paramètre 25-85 Tps fct rela
 |**Option**|**Nom**|**Description**||
 |---|---|---|---|
 |[0]*|Pas de reset|||
-|[1]<br>5-87 Verr. inversé|Reset|||
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 511|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+|[1]|Reset|||
 
 #### 25-87 Verr. inversé
+
+|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 511|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|0|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
 
 Afficher l’état de verrouillage des compresseurs raccordés.
 

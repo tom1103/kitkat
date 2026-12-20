@@ -83,31 +83,24 @@ Les Tableau 7.1 à Tableau 7.3 décrivent les messages d'état affichés.
 
 <span id="page-45"></span>
 
-|Pas tension|(Uniquement sur les variateurs de fréquence<br>avec alimentation 24 V externe installée).<br>L'alimentation secteur du variateur de<br>fréquence a été coupée et la carte de|En attente|En mode Auto On, le variateur de fréquence<br>démarre le moteur avec un signal de<br>démarrage via une entrée digitale ou la<br>communication série.|
-|---|---|---|---|
-||commande est alimentée par l'alimentation 24<br>V externe.|Retard démar.|Auparamétre 1-71 Start Delay, une tempori-<br>sation pour le démarrage est définie. Un ordre|
-|Mode protect.|Le mode de protection est actif. L'unité a<br>détecté un état critique (surcourant ou<br>surtension).||de démarrage est activé et le moteur démarre<br>une fois que la temporisation de démarrage<br>expire.|
-||**•** <sup>Pour éviter un déclenchement, la</sup><br>fréquence de commutation est réduite à 4<br>kHz.|Démar. av./ar.|[12] Marche sens hor.et[13] Marche sens<br>antihor.ont été sélectionnés comme options<br>de deux entrées digitales différentes (groupe|
-||**•** <sup>Si cela est possible, le mode de protection</sup><br>se termine après environ 10 s.||de paramètres 5-1* Entrées digitales). Le moteur<br>démarre en avant ou en arrière selon la borne<br>qui est activée.|
-||**•** <sup>Le mode de protection peut être restreint</sup><br>auparamétre 14-26 Trip Delay at Inverter<br>Fault.|Arrêt|<br>Le variateur de fréquence a reçu un ordre<br>d'arrêt par le biais du LCP, d'une entrée<br>digitale ou de la communication série.|
-|Arrêt rapide|Le moteur décélère en utilisant le<br>paramétre 3-81 Quick Stop Ramp Time.<br>**•** <sup>[4] Arrêt rapide NF est choisi comme</sup><br>fonction d'une entrée digitale (groupe de<br>paramètres 5-1* Entrée digitales). La borne<br>correspondante n'est pas active.|Arrêt|Une alarme s'est produite et le moteur est<br>arrêté. Une fois que la cause de l'alarme a été<br>éliminée, le variateur de fréquence peut être<br>réinitialisé manuellement en appuyant sur la<br>touche [Reset] ou à distance via les bornes de<br>commande ou la communication série.|
-||**•** <sup>La fonction d'arrêt rapide a été activée via</sup><br>la communication série.|Alarme<br>verrouillée|Une alarme s'est produite et le moteur est<br>arrêté. Une fois que la cause de l'alarme a été<br>éliminée le variateur de fréquence doit être|
-|Marche rampe|Le moteur accélère/décélère à l'aide de la<br>rampe d'accélération/décélération active. La<br>référence, une valeur limite ou un arrêt n'a pas<br>encore été atteint.||,<br>éteint puis rallumé. Le variateur de fréquence<br>peut être réinitialisé manuellement en<br>appuyant sur la touche [Reset] ou à distance<br>i l b d d  l i|
-|Réf. haute|La somme de toutes les références actives est<br>supérieure à la limite de référence définie au||va es ornes e commane ou a commun-<br>cation série.|
-||paramétre 4-55 Warning Reference High.|**Tableau 7.3 Éta**|**t d'exploitation**|
-|Réf. basse|La somme de toutes les références actives est<br>inférieure à la limite de référence définie au<br>|**AVIS!**||
-||paramétre 4-54 Warning Reference Low.|**En mode auto/**|**distant, le variateur de fréquence**|
-|F.sur réf|Le variateur de fréquence fonctionne dans la<br>plage de référence. La valeur du signal de<br>retour correspond à la valeur de consigne.|<br>**nécessite des o**<br>|<br>**rdres externes pour réaliser les fonctions.**<br>'  '|
-|Demande de fct|<br>Un ordre de démarrage a été donné, mais le<br>moteur reste arrêté jusqu'à la réception d'un<br>'|7.3 Types<br>**Avertissement**|avertissement et dalarme<br>**s**|
-||signal dautorisation de marche via une entrée<br>diil|Un avertisseme|nt est émis lorsqu'une situation d'alarme es|
-||gtae.|imminente ou l|orsqu'une condition de fonctionnement|
-|Fonctionne|Le variateur de fréquence fait tourner le<br>moteur.|<br>anormale est p   f<br>même lorsque|<br>résente. Un avertissement s'efface de lui-<br>la condition anormale est supprimée.|
-|Mode veille|La fonction d'économie d'énergie est activée.<br>Le moteur s'est arrêté mais il redémarre<br>automatiquement lorsque nécessaire.|<br>**Alarmes**<br>Une alarme sig<br>|<br>nale une erreur qui nécessite une attention<br>|
-|Vit. haute|<br>La vitesse du moteur est supérieure à la valeur<br>réglée auparamétre 4-53 Warning Speed High.|particulière im<br>un arrêt ou un<br>|médiatement. La panne déclenche toujours<br>e alarme verrouillée. Réinitialiser le système<br>|
-|Vit. basse|La vitesse du moteur est inférieure à la valeur|après une alar|e.|
-||réglée auparamétre 4-52 Warning Speed Low.|**Arrêt**||
+|Pas tension|(Uniquement sur les variateurs de fréquence<br>avec alimentation 24 V externe installée).<br>L'alimentation secteur du variateur de<br>fréquence a été coupée et la carte de<br>commande est alimentée par l'alimentation 24<br>V externe.||En attente<br>Retard démar.|En mode Auto On, le variateur de fréquence<br>démarre le moteur avec un signal de<br>démarrage via une entrée digitale ou la<br>communication série.<br>Au paramétre 1-71 Start Delay , une tempori-<br>sation pour le démarrage est déﬁnie. Un ordre|
+|---|---|---|---|---|
+|Mode protect.|Le mode de protection est actif. L'unité a<br>détecté un état critique (surcourant ou<br>surtension).<br>**•** Pour éviter un déclenchement, la<br>**•** Si cela est possible, le mode de protection<br>**•** Le mode de protection peut être restreint|fréquence de commutation est réduite à 4<br>kHz.<br>se termine après environ 10 s.<br>au paramétre 14-26 Trip Delay at Inverter<br>Fault .|Démar. av./ar.<br>Arrêt|de démarrage est activé et le moteur démarre<br>une fois que la temporisation de démarrage<br>expire.<br>[12] Marche sens hor. et [13] Marche sens<br>antihor. ont été sélectionnés comme options<br>de deux entrées digitales diﬀérentes ( groupe<br>de paramètres 5-1* Entrées digitales ). Le moteur<br>démarre en avant ou en arrière selon la borne<br>qui est activée.<br>Le variateur de fréquence a reçu un ordre<br>d'arrêt par le biais du LCP, d'une entrée<br>digitale ou de la communication série.|
+|Arrêt rapide|Le moteur décélère en utilisant le<br>paramétre 3-81 Quick Stop Ramp Time .<br>**•** [4] Arrêt rapide NF est choisi comme<br>**•** La fonction d'arrêt rapide a été activée via|fonction d'une entrée digitale ( groupe de<br>paramètres 5-1* Entrée digitales ). La borne<br>correspondante n'est pas active.<br>la communication série.|Arrêt<br>Alarme<br>verrouillée|Une alarme s'est produite et le moteur est<br>arrêté. Une fois que la cause de l'alarme a été<br>éliminée, le variateur de fréquence peut être<br>réinitialisé manuellement en appuyant sur la<br>touche [Reset] ou à distance via les bornes de<br>commande ou la communication série.<br>Une alarme s'est produite et le moteur est<br>arrêté. Une fois que la cause de l'alarme a été<br>éliminée, le variateur de fréquence doit être|
+|Marche rampe|Le moteur accélère/décélère à l'aide de la<br>rampe d'accélération/décélération active. La<br>référence, une valeur limite ou un arrêt n'a pas<br>encore été atteint.|||éteint puis rallumé. Le variateur de fréquence<br>peut être réinitialisé manuellement en<br>appuyant sur la touche [Reset] ou à distance<br>via les bornes de commande ou la communi-|
+|Réf. haute|La somme de toutes les références actives est<br>supérieure à la limite de référence déﬁnie au<br>paramétre 4-55 Warning Reference High .||**Tableau 7.3 État d'exploitation**|cation série.|
+|Réf. basse|La somme de toutes les références actives est<br>inférieure à la limite de référence déﬁnie au<br>paramétre 4-54 Warning Reference Low .||**AVIS!**<br>**En mode auto/distant, le variateur de fréquence**||
+|F.sur réf|Le variateur de fréquence fonctionne dans la<br>plage de référence. La valeur du signal de||**nécessite des ordres externes pour réaliser les fonctions.**||
+|Demande de fct|retour correspond à la valeur de consigne.<br>Un ordre de démarrage a été donné, mais le<br>moteur reste arrêté jusqu'à la réception d'un<br>signal d'autorisation de marche via une entrée||7.3 Types d'avertissement et d'alarme<br>**Avertissements**||
 
 Un avertissement est émis lorsqu'une situation d'alarme est imminente ou lorsqu'une condition de fonctionnement anormale est présente. Un avertissement s'efface de luimême lorsque la condition anormale est supprimée.
+
+||digitale.||||
+|---|---|---|---|---|
+|Fonctionne|Le variateur de fréquence fait tourner le<br>moteur.||||
+|Mode veille|La fonction d'économie d'énergie est activée.<br>Le moteur s'est arrêté mais il redémarre<br>automatiquement lorsque nécessaire.||**Alarmes**<br>Une alarme signale une erreur qui nécessite une attention||
+|Vit. haute|La vitesse du moteur est supérieure à la valeur<br>réglée au paramétre 4-53 Warning Speed High .||particulière immédiatement. La panne déclenche toujours<br>un arrêt ou une alarme verrouillée. Réinitialiser le système||
+|Vit. basse|La vitesse du moteur est inférieure à la valeur<br>réglée au paramétre 4-52 Warning Speed Low .||après une alarme.<br>**Arrêt**||
 
 Une alarme est émise lorsque le variateur de fréquence est déclenché, c'est-à-dire lorsque le variateur suspend son fonctionnement pour éviter toute détérioration du système. Le moteur tourne en roue libre jusqu'à l'arrêt. La logique du variateur de fréquence continue à fonctionner
 

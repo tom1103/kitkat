@@ -217,22 +217,26 @@ Set the U/f curve voltage point 0.
 
 <span id="page-167"></span>
 
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
-|---|---|---|
-|4.3.2.2 Voltage Point 1<br>et the U/f curve voltage point 1.<br>**Default Value:**<br>80|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**<br>2601|**Unit:**|V|
-|**Data Type:**<br>REAL<br>4.3.2.3 Voltage Point 2<br>et the U/f curve voltage point 2.|**Access Type:**|Read/Write|
-|**Default Value:**<br>160|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**<br>2602|**Unit:**|V|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 4.3.2.2 Voltage Point 1
 
 Set the U/f curve voltage point 1.
 
+|**Default Value:**|80|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|2601|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+
 ### P 4.3.2.3 Voltage Point 2
 
 Set the U/f curve voltage point 2.
+
+|**Default Value:**|160|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|2602|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 4.3.2.4 Voltage Point 3
 
@@ -728,15 +732,17 @@ Set the proportional gain of the current limit controller.
 
 <span id="page-176"></span>
 
-|**Data Type:**<br>4.3.4.15 Current Li<br>et the integration tim|REAL<br>miter Ti<br>e of the current limit contro|**Access Type:**<br>ller. The value is scaled to % of the nominal setting.|Read/Write|
-|---|---|---|---|
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 500)|
-|**Parameter Number:**|3194|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 #### P 4.3.4.15 Current Limiter Ti
 
 Set the integration time of the current limit controller. The value is scaled to % of the nominal setting.
+
+|**Default Value:**|100|**Parameter Type:**|Range (0 — 500)|
+|---|---|---|---|
+|**Parameter Number:**|3194|**Unit:**|%|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 4.3.4.16 Motor Voltage Reserve
 

@@ -32,7 +32,7 @@ For the North American market: The ETR functions provide class 20 motor overload
 |[10]|ETR trip 4|Same as[4] ETR trip 1but for setup 4.|
 |[20]|ATEX ETR|Activates the thermal monitoring function for Ex-e motors for<br>ATEX. Enables parameter1-94 ATEX ETR cur.lim. speed reduction,<br>parameter1-98 ATEX ETR interpol. points freq., and parameter<br>1-99 ATEX ETR interpol points current.|
 |[21]|Advanced ETR||
-|**1-91 Motor Exter**|**nal Fan**||
+|**1-91 Motor External Fan**|||
 |**Default value:**|[0] No|**Parameter type:**<br>Option|
 
 <span id="page-110"></span>
@@ -43,7 +43,7 @@ For the North American market: The ETR functions provide class 20 motor overload
 |**Option**|**Name**|**Description**||
 |[0]*|No|No external fan is required, that is the mo<br>speed.|tor is derated at low|
 |[1]|Yes|Applies an external motor fan (external v<br>derating of the motor is required at low s<br>in the illustration below (fout= 1 x fM,N) is|entilation), so no<br>peed. The upper curve<br>followed if the motor|
-|||current is lower than nominal motor curr|ent (see parameter1-24|
+|||current is lower than nominal motor current (see parameter1-24||
 |||Motor Current). If the motor current exce<br>operation time still decreases as if no fan|eds nominal current, the<br>was installed.|
 |||t [s]|052.13|
 |||2000|e75za|
@@ -66,7 +66,7 @@ For the North American market: The ETR functions provide class 20 motor overload
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
-|**NOTE:**Th|is parameter cannot be adjuste|d while the motor is running.||
+|NOTE:This parameter cannot be adjusted while the motor is running.||||
 
 **NOTE:** Set digital input to [0] PNP - Active at 24 V in parameter 5-00 Digital I/O Mode. **NOTE:** When using VLT® PTC Thermistor Card MCB 112 always always select [0] None.
 
@@ -82,19 +82,23 @@ Select the input to which the thermistor (PTC sensor) should be connected. An an
 |[3]|Digital input 18|||
 |[4]|Digital input 19|||
 |[5]|Digital input 32|||
-|[6]<br>**-94 ATEX ETR Cu**|Digital input 33<br>**r. Lim. Speed Reduction**|||
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|**Setup:**|2 setups|**Conversion index:**|-1|
-|**Data type:**<br>nly visible if param<br>**-95 Thermistor**|Uint16<br>eter1-90 Motor Thermal Protectionis s<br>**Sensor Type**|**Change during operation:**<br>et to[20] ATEX ETR.|True|
-|**Default value:**|[0] KTY Sensor 1|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[6]|Digital input 33|||
 
 ### 1-94 ATEX ETR Cur. Lim. Speed Reduction
+
+|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|-1|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Only visible if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR.
 
 ### 1-95 Thermistor Sensor Type
+
+|**Default value:**|[0] KTY Sensor 1|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 ![](../../_img/p0111-05.png){width=362px}
 
@@ -128,7 +132,7 @@ Select analog input terminal 54 to be used for connection of KTY/Pt1000/Ni1000 t
 |---|---|---|---|
 |[0]*|None|||
 |[2]|Analog input 54|||
-|**1-97 Thermistor T**|**hreshold Level**|||
+|**1-97 Thermistor Threshold Level**||||
 |**Default value:**|80 °C|**Parameter type:**|Range, -40...220 °C|
 |**Setup:**|1 setup|**Conversion index:**|100|
 |**Data type:**|Int16|**Change during operation:**|True|

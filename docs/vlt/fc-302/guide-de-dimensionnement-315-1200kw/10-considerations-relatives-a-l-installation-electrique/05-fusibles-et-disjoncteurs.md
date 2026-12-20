@@ -167,7 +167,7 @@ Les fusibles 170M de Bussmann présentés utilisent l'indicateur visuel -/80. Le
 
 L'utilisation des fusibles suivants convient sur un circuit capable de délivrer 100 000 Arms (symétriques), 240 V, 480 V, 500 V ou 600 V en fonction de la tension nominale du variateur. Avec des fusibles adaptés, le courant nominal de court-circuit du variateur (SCCR) s'élève à 100000 Arms.
 
-|**Modèle**|**Taille de**<br>**boîtier**|**Cali**|**bre**|**Bussmann P/N**|**Spare**<br>**Bussmann P/N**|**Perte de puiss**<br>**fusib**|**ance estimée du**<br>**le [W]**|
+|**Modèle**|**Taille de**<br>**boîtier**|**Calibre**||**Bussmann P/N**|**Spare**<br>**Bussmann P/N**|**Perte de puiss**<br>**fusib**|**ance estimée du**<br>**le [W]**|
 |---|---|---|---|---|---|---|---|
 |||**[V] (UL)**|**[A]**|||**400 V**|**460 V**|
 |P250|F8-F9|700|700|170M4017|176F8591|25|19|
@@ -183,7 +183,7 @@ L'utilisation des fusibles suivants convient sur un circuit capable de délivrer
 
 **Tableau 10.26 Fusibles secteur, 380-500 V**
 
-|**Modèle**|**Taille de**<br>**boîtier**|**Cali**|**bre**|**Bussmann P/N**|**Spare**<br>**Bussmann P/N**|**Perte de puissa**<br>**fusib**|**nce estimée du**<br>**le [W]**|
+|**Modèle**|**Taille de**<br>**boîtier**|**Calibre**||**Bussmann P/N**|**Spare**<br>**Bussmann P/N**|**Perte de puissa**<br>**fusib**|**nce estimée du**<br>**le [W]**|
 |---|---|---|---|---|---|---|---|
 |||**[V] (UL)**|**[A]**|||**600 V**|**690 V**|
 |P355|F8-F9|700|630|170M4016|176F8335|13|10|
@@ -225,7 +225,7 @@ L'utilisation des fusibles suivants convient sur un circuit capable de délivrer
 
 1) Les fusibles 170M de Bussmann présentés utilisent l'indicateur visuel -/80. Les fusibles avec indicateur -TN/80 Type T, -/110 ou TN/110 Type T de même taille et même intensité peuvent être remplacés pour un usage externe. Pour respecter les exigences UL, utiliser les fusibles répertoriés d'au moins 500 V UL avec courant nominal associé.
 
-|**Boîtier**|**Modèles**|**Type**|**Réglages de disjoncte**|**ur par défaut**|
+|**Boîtier**|**Modèles**|**Type**|**Réglages de disjoncteur par défaut**||
 |---|---|---|---|---|
 ||||**Niveau de déclenchement [A]**|**Temps [s]**|
 |F3|380-500 V, modèle : P450<br>525-690 V, modèle : P630-P710|Merlin Gerin<br>NPJF36120U31AABSCYP|1200|0,5|

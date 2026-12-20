@@ -68,7 +68,7 @@ Les résultats des essais donnés dans le Tableau 2.14 ont été obtenus sur un 
 
 <span id="page-42"></span>
 
-|**Type de**<br>**filtre**<br>**(externe)**|**Tension d'alim**|**entation/puis**|**sance nominale**|**Classe A2/E**|**N 55011**<br>|**Classe A1**|**/EN 55011**|**Classe B/**|**EN 55011**|
+|**Type de**<br>**filtre**<br>**(externe)**|**Tension d'alim**|**entation/puis**|**sance nominale**|**Classe A2/EN 55011<br>**||**Classe A1**|**/EN 55011**|**Classe B/**|**EN 55011**|
 |---|---|---|---|---|---|---|---|---|---|
 ||**3 x**<br>**380-480 V**|**3 x**<br>**200-240 V**|**1 x 200-240 V**|**Par**<br>**conduction**|**Rayonnée**<br>**s**|**Par**<br>**conduction **|<sup>**Rayonnées**</sup>|**Par**<br>**conduction **|<sup>**Rayonnées**</sup>|
 ||0,37-22 kW<br>(0,5-30 HP)|–|–|100 m (328 pi)|Oui<sup>1)</sup>|100 m<br>(328 pi)|Oui|25 m<br>(82 pi)|–|

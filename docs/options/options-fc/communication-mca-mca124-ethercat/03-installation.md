@@ -56,10 +56,10 @@ Une longueur de câble maximale de 100 m est autorisée entre les commutateurs.
 
 ### 3.1.3 Câbles EtherCAT
 
-|Type de câble|Spécifications||EtherCAT In|Port|Et|herCAT Out P|ort<br>.10|
+|Type de câble|Spécifications||EtherCAT In|Port|EtherCAT Out Port<br>.10|||
 |---|---|---|---|---|---|---|---|
 |Ethernet standard|Ethernet standard (conforme à la<br>norme IEEE 802.3), 100Base-TX<br>(FastEthernet)||||||130BC176|
-|Type de câble|S/FTP (paire torsadée blindée et|||||||
+|Type de câbleS/FTP (paire torsadée blindée et||||||||
 ||écrantée, ISO (CEI 11801 ou EN 50173)),<br>CAT 5e|||||||
 |Amortissement|23,2 dB (à 100 MHz et 100 m chacun)|||N<br>I||T<br>U<br>O||
 |Amortissement<br>diaphonique|24 dB (à 100 MHz et 100 m chacun)|Status LED<br>Link/Activity<br>||STATUS<br>Link/Act IN|MCA124<br>EtherCAT|Option A<br>130B5546||

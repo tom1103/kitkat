@@ -23,16 +23,18 @@ Utiliser ce paramètre pour afficher le mot de défaut 2 en code hexadécimal.
 
 <span id="page-141"></span>
 
-|**Type de données :**|uint32|**Type d’accès :**|Lecture|
+|**Type de données :**|uint32|**Type d’accès :**|Lecture|
 |---|---|---|---|
-|5.1.3 Mot de défau<br>tiliser ce paramètre p<br>**Valeur par défaut :**|t 3<br>our afficher le mot de défa<br>0|ut 3 en code hexadécimal.<br>**Type de paramètre :**|Plage (0-4294967295)|
-|**Numéro de**|1697|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|uint32|**Type d’accès :**|Lecture|
 
 ### P 5.1.3 Mot de défaut 3
 
 Utiliser ce paramètre pour afficher le mot de défaut 3 en code hexadécimal.
+
+|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0-4294967295)|
+|---|---|---|---|
+|**Numéro de**|1697|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|uint32|**Type d’accès :**|Lecture|
 
 ### P 5.1.4 Mot d’avertissement 1
 
@@ -83,18 +85,20 @@ Utiliser ce paramètre pour afficher le mot d’état envoyé par le variateur v
 
 <span id="page-142"></span>
 
-|**Numéro de**|1603|**Unité :**|–|
+|**Numéro de**|1603|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>5.1.9 Mot d’état él|uint16<br>argi|**Type d’accès :**|Lecture|
-|tiliser ce paramètre p<br>**Valeur par défaut :**|our afficher le mot d’état él<br>0|argi en code hexadécimal.<br>**Type de paramètre :**|Plage (0-4294967295)|
-|**Numéro de**|1694|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|uint32|**Type d’accès :**|Lecture|
+|**paramètre :**||||
+|**Type de données :**|uint16|**Type d’accès :**|Lecture|
 
 ### P 5.1.9 Mot d’état élargi
 
 Utiliser ce paramètre pour afficher le mot d’état élargi en code hexadécimal.
+
+|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0-4294967295)|
+|---|---|---|---|
+|**Numéro de**|1694|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|uint32|**Type d’accès :**|Lecture|
 
 ### P 5.1.10 Mot d’état élargi 2
 

@@ -261,7 +261,7 @@ La longueur de câble est de 150 m maximum lorsque l'on utilise une paire torsad
 |1-24 Courant moteur|Plaque signalétique|
 |1-25 Vit.nom.moteur|Plaque signalétique|
 |1-26 Couple nominal cont.<br>moteur|Plaque signalétique|
-|L'AMA est impossible sur le|s moteurs PM|
+|L'AMA est impossible sur les moteurs PM||
 |1-30 Résistance stator (Rs)|Fiche technique du moteur|
 |30-80 Inductance axe d<br>(Ld)|Fiche technique du moteur (mH)|
 |1-39 Pôles moteur|Fiche technique du moteur|
@@ -680,7 +680,7 @@ Le système de contrôle de la sécurité
 |Résistance d'entrée|env. 120Ω|
 |Fréquence maximale|410 KHz|
 |Résistance aux courts-circuits|Oui|
-|Longueur de<br>< 150 m (testé avec un câble blindé - He|idenhain AWM Style 20963 80 °C 30 V E63216, 100 m de câble|
+|Longueur de<br>< 150 m (testé avec un câble blindé - Heidenhain AWM Style 20963 80 °C 30 V E63216, 100 m de câble||
 |câble|de moteur blindé, pas de charge sur le moteur)|
 
 <span id="page-170"></span>

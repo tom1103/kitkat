@@ -96,16 +96,18 @@ Set the minimum scaling value of the input signal.
 
 <span id="page-253"></span>
 
-|**Parameter Number:**<br>6710|**Unit:**|–|
-|---|---|---|
-|**Data Type:**<br>REAL<br>5.35.3.3 Signal Converter 2 Max. Scaling<br>et the maximum scaling value of the input signal.|**Access Type:**|Read/Write|
-|**Default Value:**<br>10|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**<br>6707|**Unit:**|–|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Parameter Number:**|6710|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.35.3.3 Signal Converter 2 Max. Scaling
 
 Set the maximum scaling value of the input signal.
+
+|**Default Value:**|10|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6707|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.35.3.4 Signal Converter 2 Method
 

@@ -571,16 +571,18 @@ Set the value of the preset reference.
 
 <span id="page-236"></span>
 
-|**Parameter Number:**<br>703|**Unit:**|Hz|
-|---|---|---|
-|**Data Type:**<br>REAL<br>5.8.4.9 Preset Speed 2<br>et the value of the preset reference.|**Access Type:**|Read/Write|
-|**Default Value:**<br>20|**Parameter Type:**|Range (-1000 — 1000)|
-|**Parameter Number:**<br>704|**Unit:**|Hz|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Parameter Number:**|703|**Unit:**|Hz|
+|---|---|---|---|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## P 5.8.4.9 Preset Speed 2
 
 Set the value of the preset reference.
+
+|**Default Value:**|20|**Parameter Type:**|Range (-1000 — 1000)|
+|---|---|---|---|
+|**Parameter Number:**|704|**Unit:**|Hz|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## P 5.8.4.10 Preset Speed 3
 
@@ -779,13 +781,15 @@ Enable freeze initialization. If enabled, freeze reference is initialized to the
 
 <span id="page-240"></span>
 
-|**Data Type:**<br>he following are the|BOOL<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 |---|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Disabled|Disables the function.||
-|1|Enabled|Enables the function.||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Disables the function.||
+|1|Enabled|Enables the function.||
 
 ## P 5.8.5.8 Freeze Ramp/Step Mode
 
@@ -1182,15 +1186,17 @@ Set the ramp acceleration decrease time for S-ramp.
 
 <span id="page-247"></span>
 
-|**Data Type:**<br>REAL<br>5.8.6.5.6 S-Ramp 4 Decel. Increase Time<br>et the ramp deceleration increase time for S-ramp.|**Access Type:**|Read/Write|
-|---|---|---|
-|**Default Value:**<br>1|**Parameter Type:**|Range (0 — 10000)|
-|**Parameter Number:**<br>1120|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ## P 5.8.6.5.6 S-Ramp 4 Decel. Increase Time
 
 Set the ramp deceleration increase time for S-ramp.
+
+|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
+|---|---|---|---|
+|**Parameter Number:**|1120|**Unit:**|s|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## P 5.8.6.5.7 S-Ramp 4 Decel. Decrease Time
 
@@ -1364,14 +1370,16 @@ Set the bypass hysteresis speed band, high limit.
 |**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
 |---|---|---|---|
 |**Parameter Number:**|4521|**Unit:**|Hz|
-|**Data Type:**<br>5.8.8.3 Band 2, Low|REAL<br>Limit|**Access Type:**|Read/Write|
-|et the bypass hystere<br>**Default Value:**|sis speed band, low limit.<br>–|**Parameter Type:**|Range (0 — 100)|
-|**Parameter Number:**|4522|**Unit:**|Hz|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## P 5.8.8.3 Band 2, Low Limit
 
 Set the bypass hysteresis speed band, low limit.
+
+|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
+|---|---|---|---|
+|**Parameter Number:**|4522|**Unit:**|Hz|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## P 5.8.8.4 Band 2, High Limit
 

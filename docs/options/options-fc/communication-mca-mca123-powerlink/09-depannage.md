@@ -211,7 +211,7 @@ Effet du mode de contrôle sur la fonction des par. 8-55 Sélect.proc. et 8-56 S
 
 Si [0] Entrée dig. est sélectionné, les bornes contrôlent les fonctions de process et de référence prédéfinie.
 
-|B|orne|Bit 00/|01, 13/14|Fonction|
+|Borne||Bit 00/|01, 13/14|Fonction|
 |---|---|---|---|---|
 |Msb|Lsb|Msb|Lsb|Réf.prédéfinie N°process|
 |0|0|0|0|1|
@@ -256,7 +256,7 @@ Tableau 9.14 [1] Communication série
 
 Si [2] Digital et bus est sélectionné, les deux signaux doivent être activés pour exécuter la fonction.
 
-|B|orne|Bit 00/|01, 13/14|Fonction|
+|Borne||Bit 00/|01, 13/14|Fonction|
 |---|---|---|---|---|
 |Msb|Lsb|Msb|Lsb|Réf.prédéfinie N°process|
 |0|0|0|0|1|
@@ -280,7 +280,7 @@ Tableau 9.15 [2] Digital et bus
 
 Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la fonction.
 
-|B|orne|Bit 00/|01, 13/14|Fonction|
+|Borne||Bit 00/|01, 13/14|Fonction|
 |---|---|---|---|---|
 |Msb|Lsb|Msb|Lsb|Réf.prédéfinie, N°process|
 |0|0|0|0|1|
@@ -355,7 +355,7 @@ Mot d'alarme, mot d'avertissement et mot d'état POWERLINK sont affichés en for
 |10000000|28|Modif. option|67|80000000|95|Mot d'avertissement 2|-|
 |20000000|29|Init. variateur|80|||(mot d'état élargi)||
 |40000000|30|Arrêt de sécurité|68|||||
-|80000000|31|Frein mécanique bas|63|Tableau 9.|18 Bits de m|ot d'avertissement||
+|80000000|31|Frein mécanique bas|63|Tableau 9.|18 Bits de mot d'avertissement|||
 
 Tableau 9.17 Bits de mot d'alarme
 

@@ -390,18 +390,22 @@ Select whether the signal of the terminal is inverted.
 
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**||
-|0|Non-Inverted|The signal is not inverted.||
-|1<br>9.4.4.3 T15 Fast De<br>et the fast debounce|Inverted<br>bounce Filtering Time<br>filtering time for the terminal.|The signal is logically inverted.||
-|**Default Value:**|–|**Parameter Type:**|Range (0.00 — 63.50)|
-|**Parameter Number:**|2289|**Unit:**|μs|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Non-Inverted|The signal is not inverted.||
+|1|Inverted|The signal is logically inverted.||
 
 #### P 9.4.4.3 T15 Fast Debounce Filtering Time
 
 Set the fast debounce filtering time for the terminal.
+
+|**Default Value:**|–|**Parameter Type:**|Range (0.00 — 63.50)|
+|---|---|---|---|
+|**Parameter Number:**|2289|**Unit:**|μs|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.4.4.4 T15 Standard Debounce Filtering Time
 
@@ -617,14 +621,16 @@ Set the frequency representing 100% of the signal.
 
 |**Parameter Number:**|2055|**Unit:**|Hz|
 |---|---|---|---|
-|**Data Type:**<br>9.4.5.9 T16 Digital|REAL<br>Output Type|**Access Type:**|Read/Write|
-|elect the operating lo<br>**Default Value:**|gic for the digital output.<br>0 (Tri state)|**Parameter Type:**|Selection|
-|**Parameter Number:**|2056|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.4.5.9 T16 Digital Output Type
 
 Select the operating logic for the digital output.
+
+|**Default Value:**|0 (Tri state)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|2056|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 
@@ -972,17 +978,19 @@ Set the voltage or current representing 100% of the signal.
 
 <span id="page-404"></span>
 
-|**Data Type:**<br>REAL<br>.11.2.3.2 Input T33 (Menu Index 9.5.2)<br>9.5.2.1 T33 Terminal Mode|**Access Type:**|Read/Write|
-|---|---|---|
-|elect the mode for the terminal.<br>**Default Value:**<br>6 (Analog Input)|**Parameter Type:**|Selection|
-|**Parameter Number:**<br>2020|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 #### 8.11.2.3.2 Input T33 (Menu Index 9.5.2)
 
 ##### P 9.5.2.1 T33 Terminal Mode
 
 Select the mode for the terminal.
+
+|**Default Value:**|6 (Analog Input)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|2020|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 
@@ -1144,28 +1152,30 @@ Select which type of temperature sensor is connected to the terminal.
 
 <span id="page-407"></span>
 
-|**Data Type:**<br>he following are the|UINT<br>selections for the parameter.|**Access Type:**<br>Read/Write|
-|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|0|No sensor|No sensor selected.|
-|4|Pt1000|Pt1000 temperature sensor (1kΩ at 0°C ambient).|
-|5|Ni1000Tk5000|Ni1000Tk5000 TC5 standard temperature sensor (1kΩ at 0°C<br>ambient).|
-|6|Ni1000Tk6180|Ni1000Tk6180 DIN43760 standard temperature sensor (1kΩ at 0°C<br>ambient).|
-|7|KTY84-1x0|KTY84-1x0 temperature sensor (1kΩ at 100°C ambient).|
-|8|KTY84-151|KTY84-151 temperature sensor (950-1000 Ω at 100°C ambient).|
-|9|KTY84-152|KTY84-152 temperature sensor (1000-1050 Ω at 100°C ambient).|
-|10|KTY81/82-1x0|KTY81/82-1x0 temperature sensor (1kΩ at 25°C ambient).|
-|11|KTY81/82-121|KTY81/82-121 temperature sensor (980-1000 Ω at 25°C ambient).|
-|12|KTY81/82-122|KTY81/82-122 temperature sensor (1000-1020 Ω at 25°C ambient).|
-|13|KTY81/82-151|KTY81/82-151 temperature sensor (950-1000 Ω at 25°C ambient).|
-|14|KTY81/82-152|KTY81/82-152 temperature sensor (1000-1050 Ω at 25°C ambient).|
-|15|KTY81/82-2x0|KTY81/82-2x0 temperature sensor (2kΩ at 25°C ambient).|
-|16|KTY81/82-221|KTY81/82-221 temperature sensor (1960-2000 Ω at 25°C ambient).|
-|17|KTY81/82-222|KTY81/82-222 temperature sensor (2000-2040 Ω at 25°C ambient).|
-|18|KTY81/82-251|KTY81/82-251 temperature sensor (1900-2000 Ω at 25°C ambient).|
-|19|KTY81/82-252|KTY81/82-252 temperature sensor (2000-2100 Ω at 25°C ambient).|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|No sensor|No sensor selected.||
+|4|Pt1000|Pt1000 temperature sensor (1kΩ at 0°C ambient).||
+|5|Ni1000Tk5000|Ni1000Tk5000 TC5 standard temperature sensor (1kΩ at 0°C<br>ambient).||
+|6|Ni1000Tk6180|Ni1000Tk6180 DIN43760 standard temperature sensor (1kΩ at 0°C<br>ambient).||
+|7|KTY84-1x0|KTY84-1x0 temperature sensor (1kΩ at 100°C ambient).||
+|8|KTY84-151|KTY84-151 temperature sensor (950-1000 Ω at 100°C ambient).||
+|9|KTY84-152|KTY84-152 temperature sensor (1000-1050 Ω at 100°C ambient).||
+|10|KTY81/82-1x0|KTY81/82-1x0 temperature sensor (1kΩ at 25°C ambient).||
+|11|KTY81/82-121|KTY81/82-121 temperature sensor (980-1000 Ω at 25°C ambient).||
+|12|KTY81/82-122|KTY81/82-122 temperature sensor (1000-1020 Ω at 25°C ambient).||
+|13|KTY81/82-151|KTY81/82-151 temperature sensor (950-1000 Ω at 25°C ambient).||
+|14|KTY81/82-152|KTY81/82-152 temperature sensor (1000-1050 Ω at 25°C ambient).||
+|15|KTY81/82-2x0|KTY81/82-2x0 temperature sensor (2kΩ at 25°C ambient).||
+|16|KTY81/82-221|KTY81/82-221 temperature sensor (1960-2000 Ω at 25°C ambient).||
+|17|KTY81/82-222|KTY81/82-222 temperature sensor (2000-2040 Ω at 25°C ambient).||
+|18|KTY81/82-251|KTY81/82-251 temperature sensor (1900-2000 Ω at 25°C ambient).||
+|19|KTY81/82-252|KTY81/82-252 temperature sensor (2000-2100 Ω at 25°C ambient).||
 
 ### 8.11.2.4 Group 9.6 Relay Delays
 

@@ -410,7 +410,7 @@ Trouvez la combinaison adaptée entre votre application et les fonctions de dém
 |**Sorties**|0|0|2 sorties digitales|3 sorties digitales/<br>1 sortie analogique|
 |**Commande**|Commande à 2 fils<br>3 commutateurs rotatifs|Commande à 2-3 fils<br>3 commutateurs rotatifs<br>Opérateur à distance|Commande à 2-3 fils<br>8 commutateurs rotatifs<br>Opérateur à distance|Commande à 2 fils<br>Affichage graphique intégré<br>Affichage graphique<br>à distance|
 |**Fonctions intégrées**|-|-|-|Commande en marche arrière<br>Nettoyage/décolmatage<br>de la pompe<br>Alimentation continue<br>et bien d’autres encore|
-|**Options**|Aucune|PROFIB|US, PROFINET, EtherNet/IP, Modbu|s TCP<sup>1]</sup>|
+|**Options**|Aucune|PROFIBUS, PROFINET, EtherNet/IP, Modbus TCP<sup>1]</sup>|||
 
 1] Pour plus de détails, reportez-vous aux Options, page 26.
 
@@ -730,9 +730,9 @@ Pour les caractéristiques électriques, voir **[Eltwin SMC en ligne](https://ww
 
 Pour différentes conditions de fonctionnement, utilisez le logiciel d’évaluation WinSTART
 
-|||||**Bip**|**asse intern**|**e**|||||
+|||||**Bipasse interne**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage normal**|||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 40|°C|||4|x FLC, 20 s, 40|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -759,9 +759,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|1154|355|600|800|1 100|959|300|500|600|950|
 |MCD6-1250B|1 250|400|700|900|1 200|1 156|355|600|800|1 050|
 
-||||**Fonct**|**ionnement c**|**ontinu (sans**|**bipasse interne**|**)**||||
+||||**Fonctionnement continu (sans**|||**bipasse interne**|**)**||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage norma**|**l**||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600|3,5|x FLC, 15 s,|40 °C, cycle d’ut|ilisation de 50|%|4 x|FLC, 20 s, 4|0 °C, cycle d’uti|lisation de 50|%|
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -776,9 +776,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|979|300|500|700|900|838|250|450|600|800|
 |MCD6-1134C|1134|355|600|800|1 100|964|315|500|700|900|
 
-|||||**Bip**|**asse extern**|**e**|||||
+|||||**Bipasse externe**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage normal**|||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 40|°C|||4|x FLC, 20 s, 40|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -792,9 +792,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 
 #### CEI – Connexion à 3 fils (en ligne) – 50 °C
 
-|||||**Bip**|**asse intern**|**e**|||||
+|||||**Bipasse interne**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage normal**|||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 50|°C|||4|x FLC, 20 s, 50|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -821,9 +821,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|1 078|315|600|750|1 000|895|280|500|600|800|
 |MCD6-1250B|1 130|355|650|800|1 200|1 075|355|600|700|1 000|
 
-||||**Fonc**|**tionnement c**|**ontinu (sans**|**bipasse interne**|**)**||||
+||||**Fonctionnement continu (sans**|||**bipasse interne**|**)**||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage norma**|**l**||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600|3,5|x FLC, 15 s, 5|0 °C, cycle d’ut|ilisation de 50|%|4 x|FLC, 20 s, 5|0 °C, cycle d’uti|lisation de 50|%|
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -838,9 +838,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|890|280|500|600|800|779|250|450|550|700|
 |MCD6-1134C|990|315|550|700|900|893|280|500|600|800|
 
-|||||**Bip**|**asse extern**|**e**|||||
+|||||**Bipasse externe**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage normal**|||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 50|°C|||4|x FLC, 20 s, 50|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -854,9 +854,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 
 #### CEI – Connexion à 6 fils (triangle intérieur) – 40 °C
 
-|||||**Bip**|**asse intern**|**e**|||||
+|||||**Bipasse interne**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage normal**|||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 40|°C|||4|x FLC, 20 s, 40|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -883,9 +883,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|1731|500|900|1 200|1 600|1 438|450|800|1 000|1 300|
 |MCD6-1250B|1 875|600|1 000|1 300|1 700|1 734|500|1 000|1 200|1 600|
 
-||||**Fonct**|**ionnement c**|**ontinu (sans**|**bipasse interne**|**)**||||
+||||**Fonctionnement continu (sans**|||**bipasse interne**|**)**||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage norma**|**l**||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600|3,5|x FLC, 15 s,|40 °C, cycle d’ut|ilisation de 50|%|4 x|FLC, 20 s, 4|0 °C, cycle d’uti|lisation de 50|%|
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -900,9 +900,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|1 468|450|800|1 000|1 300|1257|400|700|800|1 200|
 |MCD6-1134C|1701|500|900|1 200|1 600|1 446|450|800|1 000|1 300|
 
-|||||**Bip**|**asse extern**|**e**|||||
+|||||**Bipasse externe**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage norma**|**l**||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 40|°C|||4|x FLC, 20 s, 40|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -916,9 +916,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 
 #### CEI – Connexion à 6 fils (triangle intérieur) – 50 °C
 
-|||||**Bip**|**asse intern**|**e**|||||
+|||||**Bipasse interne**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage normal**|||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 50|°C|||4|x FLC, 20 s, 50|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -945,9 +945,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|1617|500|900|1 100|1 500|1 343|400|800|900|1 200|
 |MCD6-1250B|1695|500|950|1 200|1 600|1613|500|900|1 100|1 600|
 
-||||**Fonc**|**tionnement c**|**ontinu (sans**|**bipasse interne**|**)**||||
+||||**Fonctionnement continu (sans**|||**bipasse interne**|**)**||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage norma**|**l**||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600|3,5|x FLC, 15 s, 5|0 °C, cycle d’ut|ilisation de 50|%|4 x|FLC, 20 s, 5|0 °C, cycle d’uti|lisation de 50|%|
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -962,9 +962,9 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|1 335|400|800|950|1 200|1 169|355|600|800|1 100|
 |MCD6-1134C|1 485|450|850|1 000|1 400|1 340|400|800|900|1 200|
 
-|||||**Bip**|**asse extern**|**e**|||||
+|||||**Bipasse externe**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|
-||||**Usage norma**|**l**||||**Usage intensi**|**f**||
+||||**Usage normal**|||||**Usage intensif**|||
 |MCD 600||3,|5 x FLC, 15 s, 50|°C|||4|x FLC, 20 s, 50|°C||
 ||FLC||Puissance du|moteur [kW]||FLC||Puissance du|moteur [kW]||
 ||Courant (A)|230 V|400 V|500 V|690 V|Courant (A)|230 V|400 V|500 V|690 V|
@@ -1005,11 +1005,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|1 055|400|850|1 000|843|350|700|800|
 |MCD6-1250B|1 249|500|1 000|1 300|971|400|800|1 000|
 
-|||**Fon**|**ctionnement co**|**ntinu (sans bip**|**asse interne)**||||
+|||**Fonctionnement continu (sans bipasse interne)**|||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
-|MCD 600|3,5 x FLC|, 30 s, 40 °C, cyc|le d’utilisation d|e 50 %|4,5 x FL|C, 30 s, 40 °C, cyc|le d’utilisation d|e 50 %|
-||Courant|Puiss|ance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+|||**Usage**|**normal**|||**Usage intensif**|||
+|MCD 600|3,5 x FLC|, 30 s, 40 °C, cycle d’utilisation de 50 %|||4,5 x FLC, 30 s, 40 °C, cycle d’utilisation de 50 %||||
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0160C|159|60|125|150|130|50|100|125|
 |MCD6-0215C|198|75|150|200|161|60|125|150|
@@ -1022,11 +1022,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|920|350|700|850|740|300|600|700|
 |MCD6-1134C|1 044|450|800|1 000|864|350|700|900|
 
-||||**Bip**|**asse externe**|||||
+||||**Bipasse externe**||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
+|||**Usage**|**normal**|||**Usage intensif**|||
 |MCD 600||3,5 x FLC,|30 s, 40 °C|||4,5 x FLC, 3|0 s, 40 °C||
-||Courant|Puiss|ance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0590C|621|250|500|600|483|200|400|500|
 |MCD6-0667C|699|250|550|700|544|200|450|500|
@@ -1038,10 +1038,10 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 
 #### NEMA – Connexion à 3 fils (en ligne) – 50 °C
 
-|||**Usage**|**Bip**<br>**normal**|**asse interne**||**Usage i**|**ntensif**||
+|||**Usage**|**Bip**<br>**normal**|**asse interne**||**Usage intensif**|||
 |---|---|---|---|---|---|---|---|---|
 |MCD 600||3,5 x FLC,|30 s, 50 °C|||4,5 x FLC,|30 s, 50 °C||
-||Courant<br>|Puiss|ance du moteur|[CV]|Courant<br>|Puiss|ance du moteur|[CV]|
+||Courant<br>|Puissance du moteur||[CV]|Courant<br>|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0020B|17|5|10|15|14|3|10|10|
 |MCD6-0034B|28|10|20|25|22|7,5|15|20|
@@ -1066,11 +1066,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|984|400|800|1 000|768|300|600|800|
 |MCD6-1250B|1 130|450|900|1 100|903|350|700|900|
 
-|||**Fon**|**ctionnement co**|**ntinu (sans bip**|**asse interne)**||||
+|||**Fonctionnement continu (sans bipasse interne)**|||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
-|MCD 600|3,5 x FLC|, 30 s, 50 °C, cyc|le d’utilisation d|e 50 %|4,5 x FL|C, 30 s, 50 °C, cyc|le d’utilisation d|e 50 %|
-||Courant|Puiss|ance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+|||**Usage**|**normal**|||**Usage intensif**|||
+|MCD 600|3,5 x FLC|, 30 s, 50 °C, cycle d’utilisation de 50 %|||4,5 x FLC, 30 s, 50 °C, cycle d’utilisation de 50 %||||
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0160C|146|50|100|150|118|40|75|100|
 |MCD6-0215C|176|60|125|150|144|50|100|150|
@@ -1083,11 +1083,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|864|350|700|900|722|300|600|700|
 |MCD6-1134C|966|400|800|1 000|784|300|600|800|
 
-||||**Bip**|**asse externe**|||||
+||||**Bipasse externe**||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
+|||**Usage**|**normal**|||**Usage intensif**|||
 |MCD 600||3,5 x FLC,|30 s, 50 °C|||4,5 x FLC,|30 s, 50 °C||
-||Courant|Puiss|ance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0590C|551|200|450|500|429|230 V|350|450|
 |MCD6-0667C|634|250|500|600|493|150|400|500|
@@ -1099,7 +1099,7 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 
 #### NEMA – Connexion à 6 fils (triangle intérieur) – 40 °C
 
-|||**Usage**|**Bip**<br>**normal**|**asse interne**||**Usage i**|**ntensif**||
+|||**Usage**|**Bip**<br>**normal**|**asse interne**||**Usage intensif**|||
 |---|---|---|---|---|---|---|---|---|
 |MCD 600||3,5 x FLC,|30 s, 40 °C|||4,5 x FLC, 3|0 s, 40 °C||
 ||Courant<br>|Puiss<br>|ance du moteur<br>|[CV]<br>|Courant<br>|Puiss<br>|ance du moteur<br>|[CV]<br>|
@@ -1127,11 +1127,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|1 583|600|1 300|1 500|1 265|500|1 000|1 300|
 |MCD6-1250B|1 874|700|1 500|1 700|1457|600|1 200|1 500|
 
-|||**Fon**|**ctionnement co**|**ntinu (sans bip**|**asse interne)**||||
+|||**Fonctionnement continu (sans bipasse interne)**|||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
-|MCD 600|3,5 x FLC|, 30 s, 40 °C, cy|cle d’utilisation d|e 50 %|4,5 x FL|C, 30 s, 40 °C, cyc|le d’utilisation d|e 50 %|
-||Courant|Puiss|ance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+|||**Usage**|**normal**|||**Usage intensif**|||
+|MCD 600|3,5 x FLC|, 30 s, 40 °C, cycle d’utilisation de 50 %|||4,5 x FLC, 30 s, 40 °C, cycle d’utilisation de 50 %||||
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0160C|242|75|200|250|192|75|150|200|
 |MCD6-0215C|302|100|250|300|242|75|200|250|
@@ -1144,11 +1144,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|1380|500|1 100|1 400|1 110|450|900|1 100|
 |MCD6-1134C|1 566|600|1 300|1 500|1 296|500|1 000|1 300|
 
-||||**Bip**|**asse externe**|||||
+||||**Bipasse externe**||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
+|||**Usage**|**normal**|||**Usage intensif**|||
 |MCD 600||3,5 x FLC,|30 s, 40 °C|||4,5 x FLC,|30 s, 40 °C||
-||Courant|Puiss|ance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0590C|932|350|700|900|725|300|600|700|
 |MCD6-0667C|1 056|450|800|1 100|816|300|600|800|
@@ -1160,10 +1160,10 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 
 #### NEMA – Connexion à 6 fils (triangle intérieur) – 50 °C
 
-|||**Usage**|**Bip**<br>**normal**|**asse interne**||**Usage i**|**ntensif**||
+|||**Usage**|**Bip**<br>**normal**|**asse interne**||**Usage intensif**|||
 |---|---|---|---|---|---|---|---|---|
 |MCD 600||3,5 x FLC,|30 s, 50 °C|||4,5 x FLC,|30 s, 50 °C||
-||Courant<br>|Puis|sance du moteur|[CV]|Courant<br>|Puiss|ance du moteur|[CV]|
+||Courant<br>|Puissance du moteur||[CV]|Courant<br>|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0020B|26|7,5|15|20|21|5|15|15|
 |MCD6-0034B|42|15|30|40|33|10|20|30|
@@ -1188,11 +1188,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-1154B|1 476|600|1 200|1 500|1 152|450|900|1 200|
 |MCD6-1250B|1695|700|1 400|1 600|1 355|500|1 100|1 400|
 
-|||**Fon**|**ctionnement co**|**ntinu (sans bip**|**asse interne)**||||
+|||**Fonctionnement continu (sans bipasse interne)**|||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
-|MCD 600|3,5 x FLC|, 30 s, 50 °C, cy|cle d’utilisation d|e 50 %|4,5 x FL|C, 30 s, 50 °C, cyc|le d’utilisation d|e 50 %|
-||Courant|Puis|sance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+|||**Usage**|**normal**|||**Usage intensif**|||
+|MCD 600|3,5 x FLC|, 30 s, 50 °C, cycle d’utilisation de 50 %|||4,5 x FLC, 30 s, 50 °C, cycle d’utilisation de 50 %||||
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0160C|219|75|150|200|180|60|150|150|
 |MCD6-0215C|264|100|200|250|216|75|150|200|
@@ -1205,11 +1205,11 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 |MCD6-0979C|1 296|500|1 000|1 300|1 083|450|900|1 100|
 |MCD6-1134C|1449|600|1 200|1 500|1 176|500|950|1 200|
 
-||||**Bip**|**asse externe**|||||
+||||**Bipasse externe**||||||
 |---|---|---|---|---|---|---|---|---|
-|||**Usage**|**normal**|||**Usage i**|**ntensif**||
+|||**Usage**|**normal**|||**Usage intensif**|||
 |MCD 600||3,5 x FLC,|30 s, 50 °C|||4,5 x FLC,|30 s, 50 °C||
-||Courant|Puiss|ance du moteur|[CV]|Courant|Puiss|ance du moteur|[CV]|
+||Courant|Puissance du moteur||[CV]|Courant|Puissance du moteur||[CV]|
 ||Courant (A)|230 V|460 V|575 V|Courant (A)|230 V|460 V|575 V|
 |MCD6-0590C|840|350|700|800|644|250|500|600|
 |MCD6-0667C|960|400|800|900|740|300|600|700|

@@ -347,7 +347,7 @@ Data objects CiA 402 control word and CiA 402 status word can be used to control
 
 **Table 16: CiA 402 Control Word Commands**
 
-|**Command**|**Control wor**|**d bits**||||**Transitions**|
+|**Command**|**Control word bits**|||||**Transitions**|
 |---|---|---|---|---|---|---|
 ||**Bit 7**|**Bit 3**|**Bit 2**|**Bit 1**|**Bit 0**||
 |Shutdown|0|X|1|1|0|2.6.8|

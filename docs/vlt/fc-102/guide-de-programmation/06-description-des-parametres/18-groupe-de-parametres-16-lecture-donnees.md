@@ -215,17 +215,19 @@ Affiche la résistance stator étalonnée.
 
 ### 16-26 Puissance filtrée[kW]
 
-|Valeur par défaut :|0 kW|Type de paramètre :|Plage, 0 à 10000 kW|
+|Valeur par défaut :|0 kW|Type de paramètre :|Plage, 0 à 10000 kW|
 |---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :<br>ffiche la résistance s|Int32<br>tator étalonnée.|Changement pendant<br>l’exploitation :|Faux|
-|6-27 Puissance filt<br>Valeur par défaut :|rée[CV]<br>0 CV|Type de paramètre :|Plage, 0 à 10000 CV|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Faux|
+|Process :|Tous les process|Indice de conversion :|0|
+|Type de données :|Int32|Changement pendant<br>l’exploitation :|Faux|
 
 Affiche la résistance stator étalonnée.
 
 16-27 Puissance filtrée[CV]
+
+|Valeur par défaut :|0 CV|Type de paramètre :|Plage, 0 à 10000 CV|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|-3|
+|Type de données :|Int32|Changement pendant<br>l’exploitation :|Faux|
 
 Affiche la résistance stator étalonnée.
 

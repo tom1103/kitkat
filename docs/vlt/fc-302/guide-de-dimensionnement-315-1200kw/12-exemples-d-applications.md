@@ -132,12 +132,12 @@ Les applications exigeant une commande de frein mécanique nécessitent normalem
 
 ![](_img/p0212-03.png){width=386px}
 
-|**Param**|**ètres**|
+|**Paramètres**||
 |---|---|
 |**Fonction**|**Réglage**|
 |Paramétre 5-40|[80] Sortie|
 |Fonction relais|digitale A|
-|* = valeur par d|éfaut|
+|* = valeur par défaut||
 
 **Remarques/commentaires :** Si la limite dans la surveillance du signal de retour est dépassée, l’avertissement 90, Surv. codeur apparaît. Le SLC surveille l’avertissement 90, Surv. codeur et s’il devient VRAI, le relais 1 est déclenché. L’équipement externe peut nécessiter un entretien. Si l’erreur de signal de retour redescend sous la limite en moins de 5 s, le variateur continue à fonctionner et l’avertissement disparaît. Réinitialiser le relais 1 en appuyant sur [Reset] sur le LCP.
 

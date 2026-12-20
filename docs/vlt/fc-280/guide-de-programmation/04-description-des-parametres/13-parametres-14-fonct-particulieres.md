@@ -2,11 +2,11 @@
 
 ![](../_img/p0089-04.png){width=658px}
 
-|**14-07  Dea**|**d Time**|**Compensation Level**|
+|**14-07  Dead Time**||**Compensation Level**|
 |---|---|---|
 |**Range:**||**Fonction:**|
 |Size<br>related*<br> <br>|[0 -<br>100 ]|Niveau de compensation de temps mort<br>appliquée en pourcentage. Un haut niveau<br>(> 90 %) optimise la réponse dynamique<br>du moteur. Un niveau compris entre 50 et<br>90 % convient à la minimisation de l'ondu-<br>lation du couple moteur et à la dynamique<br>du moteur. Un niveau 0 désactive la<br>compensation du temps mort.|
-|**14-08  Da**|**mping G**|**ain Factor**|
+|**14-08  Damping Gain Factor**|||
 |**Range:**||**Fonction:**|
 |Size related*|[0 - 10|0 %] Coefficient d'amortissement pour la<br>compensation de la tension du circuit<br>intermédiaire.|
 

@@ -59,7 +59,7 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 |[1]|Revers no index|||
 |[2]|Forward and index|||
 |[3]|Forward no index|||
-|6.32.2 33-1* S|ynchronization|||
+|6.32.2 33-1* Synchronization||||
 |33-10 Sync Factor|Master|||
 |**Default value:**|1|**Parameter type:**|Range, -1073741824 -<br>1073741823|
 |**Setup:**|2 setups|**Conversion index:**|–|
@@ -75,15 +75,15 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 |---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Data type:**|Int32|**Change during operation:**|True|
-|33-13 Accuracy W|indow for Position Sync.|||
+|33-13 Accuracy Window for Position Sync.||||
 |**Default value:**|1000|**Parameter type:**|Range, -1073741824 -<br>1073741823|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Data type:**|Int32|**Change during operation:**|True|
-|33-14 Relative Sla|ve Velocity Limit|||
+|33-14 Relative Slave Velocity Limit||||
 |**Default value:**|0%|**Parameter type:**|0 - 100%|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Default value:**|Uint8|**Change during operation:**|True|
-|33-15 Marker Num|ber for Master|||
+|33-15 Marker Number for Master||||
 |**Default value:**|1|**Parameter type:**|Range, 1 - 10000|
 |**Setup:**|2 setups|**Conversion index:**|0|
 
@@ -91,7 +91,7 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 
 |**Data type:**|Uint16|**Change during operation:**|True|
 |---|---|---|---|
-|33-16 Marker Nu|mber for Slave|||
+|33-16 Marker Number for Slave||||
 |**Default value:**|1|**Parameter type:**|Range, 1 - 10000|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Data type:**|Uint16|**Change during operation:**|True|
@@ -99,7 +99,7 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 |**Default value:**|4096|**Parameter type:**|Range, 0 - 1073741823|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Data type:**|Uint32|**Change during operation:**|True|
-|33-18 Slave Mark|er Distance|||
+|33-18 Slave Marker Distance||||
 |**Default value:**|4096|**Parameter type:**|Range, 0 - 1073741823|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Data type:**<br>33-19 Master Mar|Uint32<br>ker Type|**Change during operation:**|True|
@@ -111,7 +111,7 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 |[1]|Encoder Z negative|||
 |[2]|Ext. marker positive|||
 |[3]|Ext. marker negative|||
-|33-20 Slave Mark|er Type|||
+|33-20 Slave Marker Type||||
 
 |**Default value:**|[0] Encoder Z positive|**Parameter type:**|Option|
 |---|---|---|---|
@@ -180,14 +180,26 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 |**Default value:**|1|**Parameter type:**|Range, 0 - 10000|
 |---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**<br>3-26 Velocity Fil|Uint16<br>ter|**Change during operation:**|True|
+|**Data type:**|Uint16|**Change during operation:**|True|
+
+33-26 Velocity Filter
+
 |**Default value:**|0 us|**Parameter type:**|Range, -1073741824 -<br>1073741823 us|
+|---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|-6|
-|**Data type:**<br>3-27 Offset Filte|Int32<br>r Time|**Change during operation:**|True|
+|**Data type:**|Int32|**Change during operation:**|True|
+
+33-27 Offset Filter Time
+
 |**Default value:**|0 ms|**Parameter type:**|Range, 0 - 1073741823 ms|
+|---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|-3|
 |**Data type:**|Uint32|**Change during operation:**|True|
-|3-28 Marker Filt<br>**Default value:**|er Configuration<br>[0] Marker Filter 1|**Parameter type:**|Option|
+
+33-28 Marker Filter Configuration
+
+|**Default value:**|[0] Marker Filter 1|**Parameter type:**|Option|
+|---|---|---|---|
 |**Setup:**|2 seutps|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
@@ -196,12 +208,6 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 |[2]|Correction syncfact|||
 |[4]|Correction time|||
 |[16]|No marker dist. corr|||
-
-33-26 Velocity Filter
-
-33-27 Offset Filter Time
-
-33-28 Marker Filter Configuration
 
 ### 33-29 Filter Time for Marker Filter
 
@@ -243,11 +249,13 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 |---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Data type:**|Uint32|**Change during operation:**|True|
-|3-34 Slave Marke<br>**Default value:**|r Filter Time<br>0 ms|**Parameter type:**|Range, 0 - 1073741823 ms|
-|**Setup:**|2 setups|**Conversion index:**|-3|
-|**Data type:**|Uint32|**Change during operation:**|True|
 
 ### 33-34 Slave Marker Filter Time
+
+|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 1073741823 ms|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|-3|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 ## 6.32.3 33-4* Limit Handling
 
@@ -315,11 +323,13 @@ When this parameter is set to active, the drive continuously checks whether the 
 |---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|-3|
 |**Data type:**|Uint8|**Change during operation:**|True|
-|3-46 Target Win<br>**Default value:**|dow LimitValue<br>1|**Parameter type:**|Range, 1 - 10000|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 33-46 Target Window LimitValue
+
+|**Default value:**|1|**Parameter type:**|Range, 1 - 10000|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 ![](../_img/p0656-14.png){width=701px}
 
@@ -473,7 +483,11 @@ Defines the size of the target window with user unit. A position is only viewed 
 |[13]|Start prog. exe no|||
 |[14]|Start prog. exe nc|||
 |[15]|Program select|||
-|3-55 Terminal X5<br>**Default value:**|7/6 Digital Input<br>[0] No function|**Parameter type:**|Option|
+
+### 33-55 Terminal X57/6 Digital Input
+
+|**Default value:**|[0] No function|**Parameter type:**|Option|
+|---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
@@ -493,8 +507,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 |[13]|Start prog. exe no|||
 |[14]|Start prog. exe nc|||
 |[15]|Program select|||
-
-### 33-55 Terminal X57/6 Digital Input
 
 ### 33-56 Terminal X57/7 Digital Input
 
@@ -804,11 +816,13 @@ Defines the size of the target window with user unit. A position is only viewed 
 |---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|0|
 |**Data type:**|Int8|**Change during operation:**|True|
-|3-81 Power-up S<br>**Default value:**|tate<br>[1] Motor on|**Parameter type:**|Option|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 33-81 Power-up State
+
+|**Default value:**|[1] Motor on|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 ![](../_img/p0667-09.png){width=720px}
 
@@ -818,14 +832,14 @@ Defines the size of the target window with user unit. A position is only viewed 
 |---|---|---|---|
 |[0]|Motor off|||
 |[1]*|Motor on|||
-|33-82 Drive Statu|s Monitoring|||
+|33-82 Drive Status Monitoring||||
 |**Default value:**|[1] On|**Parameter type:**|Option|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
 |[0]|Off|||
 |[1]*|On|||
-|33-83 Behavior af|terError|||
+|33-83 Behavior afterError||||
 |**Default value:**|[0] Coast|**Parameter type:**|Option|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
@@ -861,8 +875,12 @@ Defines the size of the target window with user unit. A position is only viewed 
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[0]*|No|||
-|[1]<br>3-86 Terminal at|Yes<br>Alarm|||
+|[1]|Yes|||
+
+### 33-86 Terminal at Alarm
+
 |**Default value:**|[0] Relay 1|**Parameter type:**|Option|
+|---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
@@ -870,8 +888,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 |[1]|Relay 2|||
 |[2]|Terminal 27 digital output|||
 |[3]|Terminal 29 digital output|||
-
-### 33-86 Terminal at Alarm
 
 ### 33-87 Terminal State at Alarm
 

@@ -199,7 +199,7 @@ The 2 operators can be selected from a long list. As a special case, the same di
 |[243]|SL digital output D||
 |[244]|SL digital output E||
 |[245]|SL digital output F||
-|13-16 RS-FF O|perand R||
+|13-16 RS-FF Operand R|||
 
 |**Default value:**|–|**Parameter type:**|Option, Array [10]|
 |---|---|---|---|

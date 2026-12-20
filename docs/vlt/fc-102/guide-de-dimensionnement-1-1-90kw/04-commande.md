@@ -228,7 +228,7 @@ Les filtres harmoniques sont utilisés pour réduire les harmoniques du secteur.
 
 - AHF 005 : distorsion de courant de 5 %
 
-|**IAHF,N [A]**|**Moteur typique utilisé [kW]**|**Référenc**|**e Danfoss**|**Taille du variateur de**|
+|**IAHF,N [A]**|**Moteur typique utilisé [kW]**|**Référence Danfoss**||**Taille du variateur de**|
 |---|---|---|---|---|
 |||**AHF 005**|**AHF 010**|**fréquence**|
 |10|1,1-4|175G6600|175G6622|P1K1, P4K0|
@@ -329,7 +329,7 @@ La correspondance variateur de fréquence/filtre est préalablement calculée d'
 
 <span id="page-83"></span>
 
-|**IAHF,N [A]**|**Moteur typique utilisé [kW]**|**Référenc**|**e Danfoss**|**Taille du variateur de**|
+|**IAHF,N [A]**|**Moteur typique utilisé [kW]**|**Référence Danfoss**||**Taille du variateur de**|
 |---|---|---|---|---|
 |||**AHF 005**|**AHF 010**|**fréquence**|
 |43|45|130B2328|130B2293||
@@ -355,7 +355,7 @@ La correspondance variateur de fréquence/filtre est préalablement calculée d'
 
 ### 4.2.3 Références : modules de filtre sinus, 200-500 V CA
 
-|**Taille du variat**|**eur de fréquenc**|**e**|**Fréquence de**|**Fréquence de**|**Référence**|**Référence**|**Courant filtre**|
+|**Taille du variateur de fréquence**|||**Fréquence de**|**Fréquence de**|**Référence**|**Référence**|**Courant filtre**|
 |---|---|---|---|---|---|---|---|
 |**200-240**<br>**[V CA]**|**380-440**<br>**[V CA]**|**440-480**<br>**[V CA]**|**commutation**<br>**minimale [kHz]**|<br>**sortie max. [Hz]**|**IP20**|**IP00**|**nominal à 50 Hz**<br>**[A]**|
 ||P1K1|P1K1|5|120|130B2441|130B2406|4,5|

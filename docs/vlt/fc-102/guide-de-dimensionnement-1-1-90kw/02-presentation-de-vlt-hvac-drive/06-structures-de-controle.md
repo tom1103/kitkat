@@ -273,11 +273,11 @@ Dans un système de ventilation, la température doit pouvoir être maintenue à
 
 |**Fonction**|**Paramètre**|**Réglage**|
 |---|---|---|
-|1) Veiller à ce que le mote<br>comme suit :|ur fonctionn|e correctement. Procéder|
+|1) Veiller à ce que le mote<br>comme suit :|ur fonctionne correctement. Procéder||
 |Régler les paramètres du<br>moteur conformément<br>aux données de la<br>plaque signalétique.|1-2*|Tel que spécifié par la<br>plaque signalétique du<br>moteur|
 |Lancer une adaptation<br>automatique au moteur.<br>2) Vérifierque le moteur t|1-29<br>ourne dans le|[1] AMA activée compl.,<br>puis lancer la fonction<br>AMA.<br>bon sens.|
 |Lancer un contrôle de la<br>rotation du moteur.|1-28|Si le moteur tourne<br>dans le mauvais sens,<br>couper l'alimentation<br>secteur temporairement<br>et inverser deux des<br>phases du moteur.|
-|3) Veiller à ce que les limit<br>valeurs sûres.|es du variate|ur soient réglées sur des|
+|3) Veiller à ce que les limit<br>valeurs sûres.|es du variateur soient réglées sur des||
 
 ![](../_img/p0046-09.png){width=313px}
 

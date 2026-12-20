@@ -85,7 +85,7 @@ Before the commissioning test:
 
 **Table 20: Commissioning Test for STO**
 
-|**Test pro**|**cedure**|**Approved**|
+|**Test procedure**||**Approved**|
 |---|---|---|
 |1|Power on the INU.|☐|
 |2|Make sure that the other STO function parameters are configured correctly.|☐|
@@ -99,7 +99,7 @@ Before the commissioning test:
 
 **Table 20: Commissioning Test for STO -** (continued)
 
-|**Test pro**|**cedure**|**Approved**|
+|**Test procedure**||**Approved**|
 |---|---|---|
 |8|Verify that the motor coasts.<br>It may take a long time for the motor to stop.|☐|
 |9|If a control panel is mounted, check ifSTO activatedis shown on the control panel.|☐|
@@ -114,7 +114,7 @@ Before the commissioning test:
 
 **Table 21: Commissioning Test for STO Applications using Safe Stop 1 Time-controlled (SS1-t)**
 
-|**Test pro**|**cedure**|**Approved**|
+|**Test procedure**||**Approved**|
 |---|---|---|
 |1|Power on the INU.|☐|
 |2|Make sure that the SS1-t function parameters are configured correctly.|☐|

@@ -402,17 +402,19 @@ Parameters for defining the conditions for alternation of variable-speed pump (l
 
 Lead pump alternation equalizes the use of pumps by periodically changing the pump that is speed-controlled. This ensures that pumps are equally used over time. Alternation equalizes the usage of pumps by always selecting the pump with the lowest number of hours run to stage on next.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|No alternation of lead-pump function takes place. If parameter<br>25-02 Motor Startis set to other than[0] Direct on line, it is not<br>possible to set this parameter to options other than[0] Off.|
-|[1]|At staging|Alternation of the lead-pump function takes place when staging<br>another pump.|
-|[2]|At command|Alternation of the lead-pump function takes place at an external<br>command signal or a preprogrammed event. See parameter25-51<br>Alternation Eventfor available options.|
-|[3]|At staging or command|Alternation of the lead pump takes place at staging or according<br>to[2] At command.|
-|**5-51 Alternatio**<br>**Default value:**|**n Event**<br>[0] External|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Off|No alternation of lead-pump function takes place. If parameter<br>25-02 Motor Start is set to other than [0] Direct on line , it is not<br>possible to set this parameter to options other than [0] Off .||
+|[1]|At staging|Alternation of the lead-pump function takes place when staging<br>another pump.||
+|[2]|At command|Alternation of the lead-pump function takes place at an external<br>command signal or a preprogrammed event. See parameter 25-51<br>Alternation Event for available options.||
+|[3]|At staging or command|Alternation of the lead pump takes place at staging or according<br>to [2] At command .||
 
 ### 25-51 Alternation Event
+
+|**Default value:**|[0] External|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 This parameter is only active if the options [2] At command or [3] At staging or command have been selected in parameter 25-50 Lead Pump Alternation. If an alternation event is selected, the alternation of lead pump takes place every time the event occurs.
 
@@ -593,11 +595,13 @@ Resets all elements in parameter 25-85 Relay ON Time counters.
 |---|---|---|---|
 |[0]*|Do not reset|||
 |[1]|Reset|||
-|**5-87 Inverse Int**<br>**Default value:**|**erlock**<br>0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 25-87 Inverse Interlock
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 View the interlock status of the connected compressors.
 
@@ -616,14 +620,16 @@ In this parameter, it is possible to disable 1 or more of the fixed lead pumps. 
 
 <span id="page-536"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|The pump is active for staging/destaging.|
-|[1]|On|The pump interlock command is given. If a pump runs, it is<br>immediately destaged. If the pump does not run, it is not allowed<br>to stage on.|
-|**5-91 Manual Alt**<br>**Default value:**|**ernation**<br>0|**Parameter type:**<br>Range, 0 - par. 25-06|
-|**Setup:**|All setups|**Conversion index:**<br>0|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|The pump is active for staging/destaging.||
+|[1]|On|The pump interlock command is given. If a pump runs, it is<br>immediately destaged. If the pump does not run, it is not allowed<br>to stage on.||
 
 ### 25-91 Manual Alternation
+
+|**Default value:**|0|**Parameter type:**|Range, 0 - par. 25-06|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Readout parameter for the actual variable-speed pump in the system. When an alternation takes place, the lead pump parameter is updated to reflect the current variable-speed pump in the system. If no lead pump is selected (cascade controller disabled or all pumps interlocked), the display shows N1.

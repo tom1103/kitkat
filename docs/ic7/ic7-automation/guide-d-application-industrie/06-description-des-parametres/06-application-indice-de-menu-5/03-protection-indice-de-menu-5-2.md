@@ -35,15 +35,18 @@ Sélectionner la réponse en cas de signal d’absence de surveillance de refroi
 
 <span id="page-136"></span>
 
-|**Type de données :**|UINT|**Type d’accès :**<br>Lecture/écriture|
-|---|---|---|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|0|Avertissement en cours de fonctionnement|Le variateur émet un avertissement s’il est en marche.|
-|1|Avertissement|Le variateur émet immédiatement un avertissement.|
-|2|Avertissement, défaut après temporisation<br>en cours de fonctionnement|Le variateur émet immédiatement un avertissement et, si le<br>variateur est en cours de fonctionnement, l’avertissement se<br>transforme en défaut après temporisation.|
-|3|Avertissement et défaut après<br>temporisation en cours de fonctionnement|À l’arrêt, aucune réponse n’est donnée. En cours de<br>fonctionnement, le variateur émet immédiatement un<br>avertissement. L’avertissement se transforme en défaut après<br>temporisation.|
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|---|---|---|---|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Avertissement en cours de fonctionnement|Le variateur émet un avertissement s’il est en marche.||
+|1|Avertissement|Le variateur émet immédiatement un avertissement.||
+|2|Avertissement, défaut après temporisation<br>en cours de fonctionnement|Le variateur émet immédiatement un avertissement et, si le<br>variateur est en cours de fonctionnement, l’avertissement se<br>transforme en défaut après temporisation.||
+|3|Avertissement et défaut après<br>temporisation en cours de fonctionnement|À l’arrêt, aucune réponse n’est donnée. En cours de<br>fonctionnement, le variateur émet immédiatement un<br>avertissement. L’avertissement se transforme en défaut après<br>temporisation.||
 
 ## 6.6.3.2 Événement externe (indice de menu 5.2.2)
 
@@ -51,19 +54,21 @@ Voici les sélections pour le paramètre.
 
 Sélectionner une entrée pour l’événement externe.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**|4557|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**<br>**5.2.2.3 Réponse é**|UINT<br>**vénement externe 1**|**Type d’accès :**|Lecture/écriture|
-|électionner la répon<br>**Valeur par défaut :**|se à un événement externe.<br>9 (Défaut, rampe vers roue libre)|**Type de paramètre :**|Sélection|
-|**Numéro de**|4559|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|4557|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.2.2.3 Réponse événement externe 1
 
 Sélectionner la réponse à un événement externe.
+
+|**Valeur par défaut :**|9 (Défaut, rampe vers roue libre)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|4559|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 
@@ -85,18 +90,20 @@ Sélectionner une entrée pour l’événement externe.
 
 <span id="page-137"></span>
 
-|**Numéro de**|4560|**Unité :**|–|
+|**Numéro de**|4560|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.2.2.6 Réponse é**<br>électionner la répons|UINT<br>**vénement externe 2**<br>e à un événement externe.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|9 (Défaut, rampe vers roue libre)|**Type de paramètre :**|Sélection|
-|**Numéro de**|4562|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.2.2.6 Réponse événement externe 2
 
 Sélectionner la réponse à un événement externe.
+
+|**Valeur par défaut :**|9 (Défaut, rampe vers roue libre)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|4562|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 
@@ -176,7 +183,7 @@ Indique la température mesurée pour la protection thermique.
 |P 5.2.3.1.4 Temp. pr<br>Indique la températur<br>**Valeur par défaut :**|otection 4<br>e mesurée pour la protection thermique.<br>NA|**Type de paramètre :**|Plage (-300 à 300)|
 |**Numéro de**<br>**paramètre :**|5203|**Unité :**|°C|
 |**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|P 5.2.3.1.5 Temp. pr|otection 5|||
+|P 5.2.3.1.5 Temp. protection 5||||
 
 Indique la température mesurée pour la protection thermique.
 
@@ -185,28 +192,35 @@ Indique la température mesurée pour la protection thermique.
 |**Numéro de**|5204|**Unité :**|°C|
 |**paramètre :**||||
 |**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|P 5.2.3.1.6 Temp. pr|otection 6|||
+|P 5.2.3.1.6 Temp. protection 6||||
 |Indique la températur<br>**Valeur par défaut :**|e mesurée pour la protection thermique.<br>NA|**Type de paramètre :**|Plage (-300 à 300)|
 
 <span id="page-139"></span>
 
-|**Numéro de**<br>**paramètre :**|5205|**Unité :**|°C|
+|**Numéro de**|5205|**Unité :**|°C|
 |---|---|---|---|
-|**Type de données :**<br>.6.3.3.2**Protectio**<br>5.2.3.2.1 Entrée te<br>électionner l’entrée d|REAL<br>**n temp. 1 (indice de menu 5.2.3.2)**<br>mp. 1<br>u capteur de température pour la protection th|**Type d’accès :**<br>ermique.|Lecture seule|
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|5206|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
-|5.2.3.2.2 Temp. 1 l<br>onfigurer le niveau d<br>**Valeur par défaut :**|imite 1<br>e température pour émettre un avertissement.<br>120|**Type de paramètre :**|Plage (-300 à 300)|
-|**Numéro de**<br>**paramètre :**|5207|**Unité :**|°C|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 6.6.3.3.2 **Protection temp. 1 (indice de menu 5.2.3.2)** P 5.2.3.2.1 Entrée temp. 1
 
 Sélectionner l’entrée du capteur de température pour la protection thermique.
 
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|5206|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+
 P 5.2.3.2.2 Temp. 1 limite 1
 
 Configurer le niveau de température pour émettre un avertissement.
+
+|**Valeur par défaut :**|120|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
+|**Numéro de**|5207|**Unité :**|°C|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.2.3.2.3 Temp. 1 limite 2
 
@@ -370,16 +384,18 @@ Configurer le niveau de température pour émettre un avertissement.
 
 <span id="page-142"></span>
 
-|**Type de données :**<br>REAL|**Type d’accès :**|Lecture/écriture|
-|---|---|---|
-|5.2.3.5.3 Temp. 4 limite 2<br>onfigurer le niveau de température pour génére<br>**Valeur par défaut :**<br>150|r une réponse de protection.<br>**Type de paramètre :**|Plage (-300 à 300)|
-|**Numéro de**<br>5220|**Unité :**|°C|
-|**paramètre :**|||
-|**Type de données :**<br>REAL|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|---|---|---|---|
 
 P 5.2.3.5.3 Temp. 4 limite 2
 
 Configurer le niveau de température pour générer une réponse de protection.
+
+|**Valeur par défaut :**|150|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
+|**Numéro de**|5220|**Unité :**|°C|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.2.3.5.4 Réponse temp. 4 limite 2
 
@@ -406,39 +422,47 @@ P 5.2.3.6.1 Entrée temp. 5
 
 Sélectionner l’entrée du capteur de température pour la protection thermique.
 
-|**Valeur par défaut :**|–<br>**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|5222<br>**Unité :**|–|
-|**Type de données :**|UINT<br>**Type d’accès :**|Lecture/écriture|
-|5.2.3.6.2 Temp. 5 l<br>onfigurer le niveau d<br>**Valeur par défaut :**|imite 1<br>e température pour émettre un avertissement.<br>120<br>**Type de paramètre :**|Plage (-300 à 300)|
-|**Numéro de**<br>**paramètre :**|5223<br>**Unité :**|°C|
-|**Type de données :**<br>5.2.3.6.3 Temp. 5 l|REAL<br>**Type d’accès :**<br>imite 2|Lecture/écriture|
-|onfigurer le niveau d<br>**Valeur par défaut :**|e température pour générer une réponse de protection.<br>150<br>**Type de paramètre :**|Plage (-300 à 300)|
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|5222|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 P 5.2.3.6.2 Temp. 5 limite 1
 
 Configurer le niveau de température pour émettre un avertissement.
 
+|**Valeur par défaut :**|120|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
+|**Numéro de**|5223|**Unité :**|°C|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+
 P 5.2.3.6.3 Temp. 5 limite 2
 
 Configurer le niveau de température pour générer une réponse de protection.
+
+|**Valeur par défaut :**|150|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
 
 ![](../../_img/p0142-18.png){width=701px}
 
 <span id="page-143"></span>
 
-|**Numéro de**|5224|**Unité :**|°C|
+|**Numéro de**|5224|**Unité :**|°C|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>5.2.3.6.4 Réponse<br>électionner la répons|REAL<br>temp. 5 limite 2<br>e en cas de dépassement de limite.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|9 (Défaut, rampe vers roue libre)|**Type de paramètre :**|Sélection|
-|**Numéro de**|5225|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.2.3.6.4 Réponse temp. 5 limite 2
 
 Sélectionner la réponse en cas de dépassement de limite.
+
+|**Valeur par défaut :**|9 (Défaut, rampe vers roue libre)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|5225|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 
@@ -603,17 +627,19 @@ Sélectionner la réponse en cas de perte de connexion au panneau de commande ou
 
 <span id="page-146"></span>
 
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**<br>Lecture/écriture|
-|---|---|---|
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|**sélection**|||
-|0|Pas de réponse|L’événement est ignoré.|
-|2|Info|L’événement est enregistré dans le journal des événements.|
-|4|Avertissement – Non volatile|Le variateur émet un avertissement qui reste actif jusqu’à ce qu’il<br>soit acquitté par une réinitialisation.|
-|9|Défaut, rampe vers roue libre|Émet un défaut, décélère et se met en roue libre.|
-|10|Défaut|Le variateur émet un défaut et met le moteur en roue libre.|
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|---|---|---|---|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Pas de réponse|L’événement est ignoré.||
+|2|Info|L’événement est enregistré dans le journal des événements.||
+|4|Avertissement – Non volatile|Le variateur émet un avertissement qui reste actif jusqu’à ce qu’il<br>soit acquitté par une réinitialisation.||
+|9|Défaut, rampe vers roue libre|Émet un défaut, décélère et se met en roue libre.||
+|10|Défaut|Le variateur émet un défaut et met le moteur en roue libre.||
 
 ### P 5.2.9.2 Temporisation de perte connexion IHM
 
@@ -658,14 +684,16 @@ Sélectionner la réponse du variateur en cas de panne du codeur/résolveur.
 
 <span id="page-147"></span>
 
-|**Numéro de**|4600|**Unité :**<br>–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**|UINT|**Type d’accès :**<br>Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|3|Passer en boucle ouverte et continuer|Le variateur passe en mode boucle ouverte et continue de<br>fonctionner.|
-|9|Basculer en boucle ouverte et décélérer|Le variateur passe en mode boucle ouverte et décélère jusqu’à|
-||jusqu’à l’arrêt|s’arrêter.|
-|10|Roue libre|Le variateur met le moteur en roue libre.|
+|**Numéro de**|4600|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|3|Passer en boucle ouverte et continuer|Le variateur passe en mode boucle ouverte et continue de<br>fonctionner.||
+|9|Basculer en boucle ouverte et décélérer<br>jusqu’à l’arrêt|Le variateur passe en mode boucle ouverte et décélère jusqu’à<br>s’arrêter.||
+|10|Roue libre|Le variateur met le moteur en roue libre.||

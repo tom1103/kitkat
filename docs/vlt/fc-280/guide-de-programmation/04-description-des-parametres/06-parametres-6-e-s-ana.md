@@ -10,9 +10,9 @@
 
 <span id="page-71"></span>
 
-|**6-91**|**Terminal 42 Analog O**|**utput**||**6-92**|**Terminal 42 Digital O**|**utput**|
+|**6-91**|**Terminal 42 Analog Output**|||**6-92**|**Terminal 42 Digital Output**||
 |---|---|---|---|---|---|---|
-|**Opti**|**on:**||**Fonction:**|**Opti**|**on:**|**Fonction:**|
+|**Option:**|||**Fonction:**|**Option:**||**Fonction:**|
 |[0]*|No operation|||[36]|Control word bit 11||
 |[100]|Output frequency|||[37]|Control word bit 12||
 |[101]|Reference|||[40]|Out of ref range||
@@ -28,9 +28,9 @@
 |[143]|Ext. CL 1|||[62]|Comparator 2||
 |[254]|DC Link Voltage|||[63]|Comparator 3||
 |||||[64]|Comparator 4||
-|**6-92**|**Terminal 42 Digital O**|**utput**|||<br>||
+|**6-92**|**Terminal 42 Digital Output**||||<br>||
 |||||[65]|Comparator 5||
-|**Opti**|**on:**|**Fonction:**||[70]|Logic rule 0||
+|**Option:**||**Fonction:**||[70]|Logic rule 0||
 |[0]*|No operation|||[71]|Logic rule 1||
 |[1]|Control Ready|||[72]|Logic rule 2||
 |[2]|Drive ready|||[73]|Logic rule 3||

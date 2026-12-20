@@ -87,7 +87,7 @@
 |Protection IP20 (FC 301 uniquement)|A1|A1|A1|A1|A1|-|-|-|-|-|
 |Protection IP20/IP21|A2|A2|A2|A2|A2|A2|A2|A2|A3|A3|
 |Protection IP55, IP66|A4/A5|A4/A5|A4/A5|A4/A5|A4/A5|A4/A5|A4/A5|A4/A5|A5|A5|
-|**Courant de sortie Surcharge élevée de 160 %p  **|**endant 1**|**minute**|||||||||
+|**Courant de sortie Surcharge élevée de 160 %pendant 1**||**minute**|||||||||
 |Sortie d'arbre [kW]|0,37|0,55|0,75|1,1|1,5|2,2|3|4|5,5|7,5|
 |Continu (380-440 V) [A]|1,3|1,8|2,4|3,0|4,1|5,6|7,2|10|13|16|
 |Intermittent (380-440 V) [A]|2,1|2,9|3,8|4,8|6,6|9,0|11,5|16|20,8|25,6|
@@ -295,7 +295,7 @@
 |Continu (551-690 V) [A]|1,4|2,0|2,9|4,0|4,9|6,7|9,0|
 |Intermittent (551-690 V) [A]|2,3|3,2|4,6|6,5|7,9|10,8|14,4|
 |**Spécifications supplémentaires**||||||||
-|Section max. de câble<sup>4)</sup>pour secteur, moteur, frein et<br>répartition de la charge [mm<sup>2</sup>] ([AWG])|||4, 4, 4 (12|, 12, 12) (mi|n. 0,2 (24)|||
+|Section max. de câble<sup>4)</sup>pour secteur, moteur, frein et<br>répartition de la charge [mm<sup>2</sup>] ([AWG])|||4, 4, 4 (12|, 12, 12) (min. 0,2 (24)||||
 |Section max. de câble<sup>4)</sup>pour sectionneur<br>[mm<sup>2</sup>] ([AWG])|||6,|4, 4 (10, 12,|12)|||
 |Perte de puissance estimée à charge nominale max.<br>[W]<sup>3)</sup>|44|60|88|120|160|220|300|
 |Rendement<sup>2)</sup>|0,96|0,96|0,96|0,96|0,96|0,96|0,96|
@@ -412,7 +412,7 @@ En cas de tension secteur basse ou de chute de la tension secteur, le variateur 
 |Commutation sur l'entrée d'alimentation L1,L2,L3(mises sous tension) ≤7,5 kW|maximum 2 fois/min|
 |Commutation sur l'entrée d'alimentation L1,L2,L3(hausses depuissance)11-75 kW|maximum 1 fois/min|
 |Commutation sur l'entrée d'alimentation L1,L2,L3(mises sous tension) ≥90 kW|maximum 1 fois/2 min|
-|Environnement conforme à la norme EN 60664-1<br>catégorie de s|urtension III/degré depollution 2|
+|Environnement conforme à la norme EN 60664-1<br>catégorie de surtension III/degré depollution 2||
 
 L'utilisation de l'unité convient sur un circuit limité à 100 000 ampères symétriques RMS, 240/500/600/690 V maximum.
 

@@ -340,15 +340,17 @@ Utiliser ce paramètre pour sélectionner le mode de fonctionnement du variateur
 
 <span id="page-195"></span>
 
-|**Numéro de**<br>1422|**Unité :**|–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**<br>enum<br>oici les sélections pour le paramètre.|**Type d’accès :**|Lecture/écriture|
-|**Numéro de sélection**|**Nom de la sélection**||
-|0|Fonctionnement normal||
-|2|Initialisation||
+|**Numéro de**|1422|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de sélection**||**Nom de la sélection**||
+|---|---|---|---|
+|0||Fonctionnement normal||
+|2||Initialisation||
 
 #### P 6.6.9 Code service
 

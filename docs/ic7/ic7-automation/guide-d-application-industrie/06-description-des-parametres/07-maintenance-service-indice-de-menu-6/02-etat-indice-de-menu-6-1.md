@@ -100,18 +100,20 @@ Indique le courant au point de couplage commun en % du courant nominal du résea
 
 Indique le courant actif en % du courant nominal réseau.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000 à 1000)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000 à 1000)|
 |---|---|---|---|
-|**Numéro de**|9062|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**1.1.11 % courant**<br>ndique le courant réa<br>**Valeur par défaut :**|**actif réseau**<br>ctif en % du courant nominal du réseau.<br>NA|**Type de paramètre :**|Plage (-300 à 300)|
-|**Numéro de**|9063|**Unité :**|%|
-|**paramètre :**||||
+|**Numéro de**|9062|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 1.1.11 % courant actif réseau
 
 Indique le courant réactif en % du courant nominal du réseau.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
+|**Numéro de**|9063|**Unité :**|%|
+|**paramètre :**||||
 
 ![](../../_img/p0253-19.png){width=701px}
 
@@ -183,16 +185,18 @@ Indique le courant réseau (RMS) de la phase 1.
 
 <span id="page-255"></span>
 
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 |---|---|---|---|
-|**1.1.26 Courant ré**<br>ndique le courant rés<br>**Valeur par défaut :**|**seau de phase 2 (RMS)**<br>eau (RMS) de la phase 2.<br>NA|**Type de paramètre :**|Plage (0 à 10000)|
-|**Numéro de**|9067|**Unité :**|A|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 1.1.26 Courant réseau de phase 2 (RMS)
 
 Indique le courant réseau (RMS) de la phase 2.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 10000)|
+|---|---|---|---|
+|**Numéro de**|9067|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 1.1.27 Courant réseau de phase 3 (RMS)
 
@@ -220,41 +224,47 @@ Indique les harmoniques de courant totales (THC) du courant de réseau.
 
 Indique le réglage de la tension nominale résultant du réglage du paramètre « 2.2.1.1 Classe de tension de l’unité ».
 
-|**Valeur par défaut :**|400|**Type de paramètre :**|Plage (0 à \*)|
+|**Valeur par défaut :**|400|**Type de paramètre :**|Plage (0 à \*)|
 |---|---|---|---|
-|**Numéro de**|2830|**Unité :**|V|
-|**paramètre :**||||
-|**Type de données :**<br>**2.1.2 Courant no**<br>ffiche le courant nom|REAL<br>**minal de l’unité**<br>inal de l’unité.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|23|**Type de paramètre :**|Plage (0 à \*)|
-|**Numéro de**|2831|**Unité :**|A|
-|**paramètre :**||||
-|**Type de données :**<br>**2.1.3 Tension bus**|REAL<br>**CC**|**Type d’accès :**|Lecture seule|
-|ffiche la tension réell<br>**Valeur par défaut :**|e du bus CC.<br>NA|**Type de paramètre :**|Plage (0 à \*)|
+|**Numéro de**|2830|**Unité :**|V|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 2.1.2 Courant nominal de l’unité
 
 Affiche le courant nominal de l’unité.
 
+|**Valeur par défaut :**|23|**Type de paramètre :**|Plage (0 à \*)|
+|---|---|---|---|
+|**Numéro de**|2831|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 ### P 2.1.3 Tension bus CC
 
 Affiche la tension réelle du bus CC.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
+|---|---|---|---|
 
 ![](../../_img/p0255-19.png){width=701px}
 
 <span id="page-256"></span>
 
-|**Numéro de**|9044|**Unité :**|V|
+|**Numéro de**|9044|**Unité :**|V|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**2.1.7 Puissance d**|REAL<br>**u bus CC**|**Type d’accès :**|Lecture seule|
-|ffiche la puissance ré<br>**Valeur par défaut :**|elle du bus CC.<br>NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|5117|**Unité :**|kW|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 2.1.7 Puissance du bus CC
 
 Affiche la puissance réelle du bus CC.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|5117|**Unité :**|kW|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 2.1.10 Courant RMS de la phase U
 
@@ -290,32 +300,37 @@ Indique le courant RMS de la phase W.
 
 Indique la limite actuelle du courant de sortie par rapport au courant nominal du moteur.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 300)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 300)|
 |---|---|---|---|
-|**Numéro de**|2700|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**2.1.15 Températu**<br>ndique la températur<br>**Valeur par défaut :**|**re du radiateur**<br>e du radiateur du module de puissance.<br>NA|**Type de paramètre :**|Plage (-50 à 200)|
+|**Numéro de**|2700|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 2.1.15 Température du radiateur
 
 Indique la température du radiateur du module de puissance.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-50 à 200)|
+|---|---|---|---|
+
 ![](../../_img/p0256-19.png){width=701px}
 
 <span id="page-257"></span>
 
-|**Numéro de**<br>**paramètre :**|2950|**Unité :**|°C|
+|**Numéro de**|2950|**Unité :**|°C|
 |---|---|---|---|
-|**Type de données :**<br>**2.1.16 Vitesse du**<br>ndique la vitesse du v|REAL<br>**ventilateur principal**<br>entilateur de refroidissement principal.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 32767)|
-|**Numéro de**|2931|**Unité :**|tr/min|
-|**paramètre :**||||
-|**Type de données :**|INT|**Type d’accès :**|Lecture seule|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 2.1.16 Vitesse du ventilateur principal
 
 Indique la vitesse du ventilateur de refroidissement principal.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 32767)|
+|---|---|---|---|
+|**Numéro de**|2931|**Unité :**|tr/min|
+|**paramètre :**||||
+|**Type de données :**|INT|**Type d’accès :**|Lecture seule|
 
 ### P 2.1.17 Vitesse du ventilateur interne
 
@@ -429,24 +444,31 @@ Indique le courant actuel du moteur en % du courant nominal du moteur.
 
 Indique le courant RMS de la phase U.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|9020|**Unité :**|A|
-|**Type de données :**<br>**4.1.4 Courant RM**<br>ndique le courant RM|REAL<br>**S de la phase V**<br>S de la phase V.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
-|**Numéro de**<br>**paramètre :**|9021|**Unité :**|A|
-|**Type de données :**<br>**4.1.5 Courant RM**|REAL<br>**S de la phase W**|**Type d’accès :**|Lecture seule|
-|ndique le courant RM<br>**Valeur par défaut :**|S de la phase W.<br>NA|**Type de paramètre :**|Plage (0 à \*)|
-|**Numéro de**<br>**paramètre :**|9022|**Unité :**|A|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Numéro de**|9020|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 4.1.4 Courant RMS de la phase V
 
 Indique le courant RMS de la phase V.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
+|---|---|---|---|
+|**Numéro de**|9021|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 ### P 4.1.5 Courant RMS de la phase W
 
 Indique le courant RMS de la phase W.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à \*)|
+|---|---|---|---|
+|**Numéro de**|9022|**Unité :**|A|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 4.1.6 Tension moteur
 
@@ -466,7 +488,7 @@ Indique la tension actuelle du moteur en % de la tension nominale du moteur.
 |---|---|---|---|
 |**Numéro de**<br>**paramètre :**|9006|**Unité :**|%|
 |**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**P 4.1.11 Couple mo**|**teur**|||
+|**P 4.1.11 Couple moteur**||||
 |Indique le couple actu<br>**Valeur par défaut :**|el moteur.<br>NA|**Type de paramètre :**|Plage (-10000000 à 10000000)|
 |**Numéro de**|9009|**Unité :**|Nm|
 |**paramètre :**||||
@@ -661,18 +683,20 @@ Indique l’état actuel du mot d’état du contrôleur de limites du moteur. L
 
 <span id="page-263"></span>
 
-|**Numéro de**|1715|**Unité :**|–|
+|**Numéro de**|1715|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.1.5 Mot d’état d**<br>ffiche le mot d’état p|WORD<br>**éfaut 1**<br>our le défaut 1.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|6203|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|DWORD|**Type d’accès :**|–|
+|**paramètre :**||||
+|**Type de données :**|WORD|**Type d’accès :**|Lecture seule|
 
 ### P 5.1.5 Mot d’état défaut 1
 
 Affiche le mot d’état pour le défaut 1.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|6203|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|DWORD|**Type d’accès :**|–|
 
 ### P 5.1.8 Mot d’état avertissement 1
 
@@ -698,12 +722,17 @@ Affiche le mot d’état spécifique à l’application.
 
 Indique l’état actif actuel dans la logique.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**|21094|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**|Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**||
+|**Numéro de**|21094|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+
+Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
 |0|Aucun état|Aucun état actif.||
 |1|État 1|État 1 actif.||
 |2|État 2|État 2 actif.||
@@ -731,31 +760,41 @@ Indique la durée pendant laquelle l’état actuel de la logique a été actif.
 
 Indique la température mesurée pour la protection thermique.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-300 à 300)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-300 à 300)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|5200|**Unité :**|°C|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**5.2.3.1.2 Temp. pr**<br>ndique la températur<br>**Valeur par défaut :**|**otection 2**<br>e mesurée pour la protection thermique.<br>NA|**Type de paramètre :**|Plage (-300 à 300)|
-|**Numéro de**<br>**paramètre :**|5201|**Unité :**|°C|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**5.2.3.1.3 Temp. pr**<br>ndique la températur<br>**Valeur par défaut :**|**otection 3**<br>e mesurée pour la protection thermique.<br>NA|**Type de paramètre :**|Plage (-300 à 300)|
-|**Numéro de**<br>**paramètre :**|5202|**Unité :**|°C|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**5.2.3.1.4 Temp. pr**<br>ndique la températur<br>**Valeur par défaut :**|**otection 4**<br>e mesurée pour la protection thermique.<br>NA|**Type de paramètre :**|Plage (-300 à 300)|
-|**Numéro de**<br>**paramètre :**|5203|**Unité :**|°C|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Numéro de**|5200|**Unité :**|°C|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.2.3.1.2 Temp. protection 2
 
 Indique la température mesurée pour la protection thermique.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
+|**Numéro de**|5201|**Unité :**|°C|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 ### P 5.2.3.1.3 Temp. protection 3
 
 Indique la température mesurée pour la protection thermique.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
+|**Numéro de**|5202|**Unité :**|°C|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 ### P 5.2.3.1.4 Temp. protection 4
 
 Indique la température mesurée pour la protection thermique.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-300 à 300)|
+|---|---|---|---|
+|**Numéro de**|5203|**Unité :**|°C|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.2.3.1.5 Temp. protection 5
 
@@ -955,16 +994,18 @@ Affiche la valeur de la référence de vitesse avant le générateur de rampe.
 
 <span id="page-268"></span>
 
-|**Type de données :**<br>**5.8.1.9 Référence**|REAL<br>**de vitesse après rampe**|**Type d’accès :**|Lecture seule|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 |---|---|---|---|
-|ffiche la valeur de la<br>**Valeur par défaut :**|référence de vitesse après le générate<br>NA|ur de rampe.<br>**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|6150|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.8.1.9 Référence de vitesse après rampe
 
 Affiche la valeur de la référence de vitesse après le générateur de rampe.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|6150|**Unité :**|Hz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.8.1.10 Référence de vitesse finale
 
@@ -1065,18 +1106,20 @@ Indique le couple actuel moteur en % du couple moteur nominal.
 
 <span id="page-270"></span>
 
-|**Numéro de**|1708|**Unité :**|%|
+|**Numéro de**|1708|**Unité :**|%|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.9.1.3 Moteur li**<br>ndique la limite de co|REAL<br>**mite de couple**<br>uple en mode moteur en % du|**Type d’accès :**<br>couple moteur nominal.|Lecture seule|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 500)|
-|**Numéro de**|1812|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.9.1.3 Moteur limite de couple
 
 Indique la limite de couple en mode moteur en % du couple moteur nominal.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 500)|
+|---|---|---|---|
+|**Numéro de**|1812|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.9.1.4 Limite de couple régénérateur
 
@@ -1168,19 +1211,21 @@ Indique la sortie du contrôleur de process en Hz. Il s’agit de la référence
 
 Affiche la valeur réelle de la consigne.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
 |---|---|---|---|
-|**Numéro de**|6092|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**<br>**5.10.1.4 Valeur de**|REAL<br>**retour**|**Type d’accès :**|Lecture seule|
-|ffiche la valeur réelle<br>**Valeur par défaut :**|du retour.<br>NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|6090|**Unité :**|UnitéDeProcessPersonnalisée|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Numéro de**|6092|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.4 Valeur de retour
 
 Affiche la valeur réelle du retour.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|6090|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.5 Valeur de l’anticipation avancée
 
@@ -1188,24 +1233,31 @@ Affiche la valeur réelle de l'anticipation avancée.
 
 <span id="page-272"></span>
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|6086|**Unité :**|–|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
-|**5.10.1.6 Valeur re**<br>ndique la valeur réell<br>**Valeur par défaut :**|**tour 1**<br>e du retour 1.<br>NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**<br>**paramètre :**|6080|**Unité :**|–|
-|**Type de données :**<br>**5.10.1.7 Valeur re**|REAL<br>**tour 2**|**Type d’accès :**|Lecture seule|
-|ndique la valeur réell<br>**Valeur par défaut :**|e du retour 2.<br>NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
-|**Numéro de**<br>**paramètre :**|6085|**Unité :**|UnitéDeProcessPersonnalisée|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**Numéro de**|6086|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.6 Valeur retour 1
 
 Indique la valeur réelle du retour 1.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6080|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+
 ### P 5.10.1.7 Valeur retour 2
 
 Indique la valeur réelle du retour 2.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-1000000 à 1000000)|
+|---|---|---|---|
+|**Numéro de**|6085|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.10.1.9 Référence de process du panneau de commande
 
@@ -1246,19 +1298,22 @@ Indique la référence de process Logique.
 
 <span id="page-273"></span>
 
-|**Numéro de**<br>**paramètre :**|21112|**Unité :**|UnitéDeProcessPersonnalisée|
+|**Numéro de**|21112|**Unité :**|UnitéDeProcessPersonnalisée|
 |---|---|---|---|
-|**Type de données :**<br>.7.2.12**État Com**|REAL<br>**mande frein mécanique (ind**|**Type d’accès :**<br>**ice de menu 5.12.1)**|Lecture/écriture|
-|**5.12.1.1 Mot d’éta**<br>ffiche le mot d’état d<br>**Valeur par défaut :**|**t frein mécanique**<br>u frein mécanique.<br>NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|3016|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|WORD|**Type d’accès :**|Lecture seule|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ## 6.7.2.12 État Commande frein mécanique (indice de menu 5.12.1)
 
 ### P 5.12.1.1 Mot d’état frein mécanique
 
 Affiche le mot d’état du frein mécanique.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|3016|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|WORD|**Type d’accès :**|Lecture seule|
 
 ### P 5.12.1.2 État du frein mécanique
 

@@ -116,16 +116,18 @@ Ce paramètre indique le nombre de télégrammes valides détectés sur le bus.
 
 <span id="page-258"></span>
 
-|**Type de données :**|uint32|**Type d’accès :**|Lecture|
+|**Type de données :**|uint32|**Type d’accès :**|Lecture|
 |---|---|---|---|
-|10.2.1 Compt.erre<br>e paramètre indique<br>**Valeur par défaut :**|ur bus<br>le nombre de télégrammes<br>0|avec erreurs (p. ex. erreur CRC) détectés sur le bus.<br>**Type de paramètre :**|Plage (0-4294967295)|
-|**Numéro de**|881|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|uint32|**Type d’accès :**|Lecture|
 
 #### P 10.2.1 Compt.erreur bus
 
 Ce paramètre indique le nombre de télégrammes avec erreurs (p. ex. erreur CRC) détectés sur le bus.
+
+|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0-4294967295)|
+|---|---|---|---|
+|**Numéro de**|881|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|uint32|**Type d’accès :**|Lecture|
 
 #### P 10.2.3 Compt.message suiveur
 
@@ -176,12 +178,16 @@ Réinitialiser ts compteurs diagnostics port FC.
 
 <span id="page-259"></span>
 
-|**Numéro de**<br>888|**Unité :**|–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**<br>enum<br>oici les sélections pour le paramètre.|**Type d’accès :**|Lecture/écriture|
-|**Numéro de sélection**|**Nom de la sélection**||
-|0|Pas de reset||
-|1|Reset compteur||
+|**Numéro de**|888|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+
+Voici les sélections pour le paramètre.
+
+|**Numéro de sélection**||**Nom de la sélection**||
+|---|---|---|---|
+|0||Pas de reset||
+|1||Reset compteur||
 
 <span id="page-260"></span>

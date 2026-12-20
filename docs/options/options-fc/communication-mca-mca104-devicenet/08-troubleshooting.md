@@ -168,7 +168,7 @@ If [0] Digital input is selected, the terminals control the setup and preset ref
 
 <span id="page-45"></span>
 
-|**Termin**|**al**|**Bit 00/**|**01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00/**|**01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |Msb|Lsb|Msb|Lsb|Preset reference, set-up<br>number|
 |0|0|0|0|1|
@@ -192,7 +192,7 @@ If [0] Digital input is selected, the terminals control the setup and preset ref
 
 If [1] Bus is selected, commands are activated only when given via the control word.
 
-|**Termin**|**al**|**Bit 00/**|**01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00/**|**01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |Msb|Lsb|Msb|Lsb|Preset reference, set-up<br>number|
 |0|0|0|0|1|
@@ -216,7 +216,7 @@ If [1] Bus is selected, commands are activated only when given via the control w
 
 If [2] Logic AND is selected, activate both signals to perform the function.
 
-|**Termin**|**al**|**Bit 00/**|**01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00/**|**01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, Set-up**<br>**number**|
 |0|0|0|0|1|
@@ -240,7 +240,7 @@ If [2] Logic AND is selected, activate both signals to perform the function.
 
 If [3] Logic OR is selected, activation of 1 signal activates the function.
 
-|**Termin**|**al**|**Bit 00**|**/01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00**|**/01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
 |0|0|0|0|1|
@@ -353,3 +353,9 @@ Alarm word, warning word, and DeviceNet warning word are shown on the frequency 
 <span id="page-49"></span>
 
 <span id="page-50"></span>
+
+![](_img/p0050-00.png){width=140px}
+
+Danfoss can accept no responsibility for possible errors in catalogues, brochures and other printed material. Danfoss reserves the right to alter its products without notice. This also applies to products already on order provided that such alterations can be made without subsequential changes being necessary in specifications already agreed. All trademarks in this material are property of the respective companies. Danfoss and the Danfoss logotype are trademarks of Danfoss A/S. All rights reserved. Danfoss A/S Ulsnaes 1 DK-6300 Graasten [vlt-drives.danfoss.com](http://vlt-drives.danfoss.com)
+
+130R0618 MG92F102 *MG92F102*

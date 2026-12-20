@@ -144,7 +144,7 @@ Select the active control place.
 
 Set the control place priority when using control place forcing inputs. The parameter is an array where the priority is specified in decreasing order of the array members (Index 0–2). Therefore, in case multiple control places are requested simultaneously, the selection made with Index 0 prevails on the selection made with Index 1, and so on. If a control place is not assigned any priority, its forcing signal is disabled.
 
-|**Index**|**Name**|**Descrip**|**tion**|
+|**Index**|**Name**|**Description**||
 |---|---|---|---|
 |0|Highest priority control place|Select th<br>following<br>•<br>•<br>•|e control place with the highest priority from the<br>list:<br>Local control<br>Fieldbus<br>I/O|
 |1|2ndhighest priority control place|Select th<br>the follo<br>•<br>•<br>•|e control place with the second-highest priority from<br>wing list:<br>Local control<br>Fieldbus<br>I/O|

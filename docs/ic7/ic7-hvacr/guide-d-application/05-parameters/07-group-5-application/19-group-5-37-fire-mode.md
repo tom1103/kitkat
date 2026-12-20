@@ -9,12 +9,14 @@ Shows whether fire mode is currently active.
 |**Default Value:**|NA|**Parameter Type:**|Selection|
 |---|---|---|---|
 |**Parameter Number:**|6810|**Unit:**|–|
-|**Data Type:**<br>he following are the s|BOOL<br>elections for the parameter.|**Access Type:**|Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Inactive|||
-|1|Active|||
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Inactive|||
+|1|Active|||
 
 ### P 5.37.1.2 Fire Mode Active Output
 
@@ -682,15 +684,17 @@ The following are the selections for the parameter.
 
 <span id="page-273"></span>
 
-|**Parameter Number:**|6872|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**|UINT|**Access Type:**<br>Read/Conditional Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|Feedback disabled||
-|1|Analog Feedback Terminal|Use feedback value from the analog input.|
-|2|Fieldbus Feedback|Use feedback value from the fieldbus.|
+|**Parameter Number:**|6872|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Feedback disabled|||
+|1|Analog Feedback Terminal|Use feedback value from the analog input.||
+|2|Fieldbus Feedback|Use feedback value from the fieldbus.||
 
 ### P 5.37.5.3 Feedback 1 Maximum Scaling
 
@@ -698,11 +702,13 @@ The following are the selections for the parameter.
 |---|---|---|---|
 |**Parameter Number:**|6873|**Unit:**|CustomProcessUnit|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
-|5.37.5.4 Feedback<br>**Default Value:**|1 Minimum Scaling<br>0|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**|6874|**Unit:**|CustomProcessUnit|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.5.4 Feedback 1 Minimum Scaling
+
+|**Default Value:**|0|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6874|**Unit:**|CustomProcessUnit|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.5.5 Analog Input Feedback 1
 
@@ -710,11 +716,13 @@ The following are the selections for the parameter.
 |---|---|---|---|
 |**Parameter Number:**|6875|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
-|5.37.5.6 Feedback<br>**Default Value:**|2 Type<br>0 (Feedback disabled)|**Parameter Type:**|Selection|
-|**Parameter Number:**|6876|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.5.6 Feedback 2 Type
+
+|**Default Value:**|0 (Feedback disabled)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6876|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 The following are the selections for the parameter.
 

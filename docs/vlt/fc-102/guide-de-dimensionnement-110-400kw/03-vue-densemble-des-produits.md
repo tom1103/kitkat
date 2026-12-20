@@ -34,7 +34,7 @@ Pour les tailles de boîtier et les dimensionnements puissance des variateurs, s
 |**Dii d**|Hauteur|901 (35,5)|1 060 (41,7)|909 (35,8)|1 122 (44,2)|1 004 (39,5)|1 268 (49,9)|
 |**mensons u**<br>**variateur**|Largeur|325 (12,8)|420 (16,5)|250 (9,8)|350 (13,8)|250 (9,8)|350 (13,8)|
 |**[mm (po)]**|Profond<br>eur|378 (14,9)|378 (14,9)|375 (14,7)|375 (14,7)|375 (14,7)|375 (14,8)|
-|Poids maximal [k|g (lb)]|98 (216)|164 (362)|98 (216)|164 (362)|108 (238)|179 (395)|
+|Poids maximal [kg (lb)]||98 (216)|164 (362)|98 (216)|164 (362)|108 (238)|179 (395)|
 
 **Tableau 3.1 Encombrement, tailles de boîtier D1h-D4h**
 

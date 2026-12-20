@@ -609,15 +609,17 @@ For every received valid message this counter increments by 1.
 
 <span id="page-349"></span>
 
-|**Data Type:**<br>UDINT<br>10.3.7.1.5 Invalid Received Messages<br>or every received invalid message this counter increments by 1.|**Access Type:**|Read/Write|
-|---|---|---|
-|**Default Value:**<br>0|**Parameter Type:**|Range (0 — 4294967295)|
-|**Parameter Number:**<br>6254|**Unit:**|–|
-|**Data Type:**<br>UDINT|**Access Type:**|Read/Write|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 #### P 10.3.7.1.5 Invalid Received Messages
 
 For every received invalid message this counter increments by 1.
+
+|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
+|---|---|---|---|
+|**Parameter Number:**|6254|**Unit:**|–|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
 
 ### Group 10.3.7.2 Configuration
 

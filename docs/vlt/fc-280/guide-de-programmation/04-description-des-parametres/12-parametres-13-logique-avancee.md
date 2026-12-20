@@ -6,7 +6,7 @@
 |[0]*<br>Off|Désactive le contrôleur logique avancé.|
 |[1]<br>On|Active le contrôleur logique avancé.|
 
-|**13-01  Sta**|**rt Event**|
+|**13-01  Start Event**||
 |---|---|
 |Sélectionner<br>logique ava<br>**Option:**|la condition (VRAI ou FAUX) qui active le contrôleur<br>ncé.<br>**Fonction:**|
 |[0]|False|
@@ -32,7 +32,7 @@
 |[28]|Logic rule 2|
 |[29]|Logic rule 3|
 
-|**13-01  Star**|**t Event**|
+|**13-01  Start Event**||
 |---|---|
 |Sélectionner|la condition (VRAI ou FAUX) qui active le contrôleur|
 |<br>logique avan|<br>cé.|
@@ -51,7 +51,7 @@
 |[83]|Broken Belt|
 |**13-02  Stop**|**Event**|
 |Sélectionner|la condition (vrai ou faux) qui désactive le|
-|contrôleur lo|gique avancé.|
+|contrôleur logique avancé.||
 |**Option:**|**Fonction:**|
 |[0]|False|
 |[1]|True|
@@ -101,11 +101,11 @@
 
 <span id="page-87"></span>
 
-|**13-**|**51  SL Contro**|**ller Eve**|**nt**|**13-5**|**2  SL Contro**|**ller Action**|
+|**13-**|**51  SL Controller Event**|||**13-5**|**2  SL Controller Action**||
 |---|---|---|---|---|---|---|
-|**Op**|**tion:**||**Fonction:**|**Opt**|**ion:**|**Fonction:**|
+|**Option:**|||**Fonction:**|**Option:**||**Fonction:**|
 |[20]|Alarm (trip)|||||provenant des entrées digitales ou d'un bus|
-|[21]|Alarm (trip lo|ck)||||de terrain.|
+|[21]|Alarm (trip lock)|||||de terrain.|
 |[22]|Comparator 0|||[5]|Select set-up|Passe le process actif (paramétre 0-10 Active|
 |[23]<br>|Comparator 1<br>||||4|Set-up) sur 4. Si l'on modifie le process, il<br>|
 |[24]|Comparator 2|||||fusionne avec d'autres ordres de process|
@@ -121,7 +121,7 @@
 |[34]<br>|Digital input<br>|DI19<br>||||fusionne avec d'autres ordres de référence|
 |[35]|Digital input|DI27||||prédéfinie provenant des entrées digitales ou|
 |[36]|Digital input|DI29||||i<br>d'un bus de terrain.|
-|[39]|Start comman|d||[12]|Select reset|Sélectionne la référence rédéfinie 2 Si l'on|
+|[39]|Start command|||[12]|Select reset|Sélectionne la référence rédéfinie 2 Si l'on|
 |[40]|Drive stopped||||p|pi .|
 |[42]|<br>Auto Reset Tri|<br>p|||ref 2|modifie la référence prédéfinie active, elle<br>fusionne avec d'autres ordres de référence|
 |[50]|Comparator 4|||||prédéfinie provenant des entrées digitales ou|
@@ -135,27 +135,27 @@
 |[74]|SL Time-out 7|||[14]|Select preset<br>|Sélectionne la référence prédéfinie 4. Si l'on<br>i   i|
 ||||||ref 4|modifie la référence prédéfinie active, elle|
 |[83]|Broken Belt|||||i   i<br>fusionne avec d'autres ordres de référence|
-|**13-**|**52  SL Contro**|**ller Act**|**ion**|||prédéfinie provenant des entrées digitales ou|
-|**Op**|**tion:**|**Fonct**|**ion:**|||d'un bus de terrain.|
-|[0]*|Disabled|Sélectio|nner l'action correspondant à|[15]|Select preset|Sélectionne la référence prédéfinie 5. Si l'on|
+|**13-**|**52  SL Controller Action**|||||prédéfinie provenant des entrées digitales ou|
+|**Option:**||**Fonction:**||||d'un bus de terrain.|
+|[0]*|Disabled|Sélectionner l'action correspondant à||[15]|Select preset|Sélectionne la référence prédéfinie 5. Si l'on|
 |||l'événe<br>lorsque   i<br>paramé<br>évalué|ment SLC. Les actions sont exécutées<br>l'événement correspondant (défini au<br>tre 13-51 SL Controller Event) est<br>comme étant vrai.||ref 5|modifie la référence prédéfinie active, elle<br>fusionne avec d'autres ordres de référence<br>prédéfinie provenant des entrées digitales ou<br>d'un bus de terrain.|
 |[1]|No action|||[16]|Select preset|Sélectionne la référence prédéfinie 6. Si l'on|
 |[2]|Select set-up|Passe le|process actif (paramétre 0-10 Active||ref 6|modifie la référence prédéfinie active, elle|
 ||1|Set-up)     i|sur 1. Si l'on modifie le process, il|||fusionne avec d'autres ordres de référence|
-|||fusionn|e avec d'autres ordres de process|||prédéfinie provenant des entrées digitales ou|
+|||fusionne avec d'autres ordres de process||||prédéfinie provenant des entrées digitales ou|
 |||<br>proven|<br>ant des entrées digitales ou d'un bus|||d'un bus de terrain.|
-|||de terra|in.|[17]|Select preset|Sélectionne la référence prédéfinie 7. Si l'on|
+|||de terrain.||[17]|Select preset|Sélectionne la référence prédéfinie 7. Si l'on|
 |[3]|Select set-up<br>2|Passe le<br>Set-up)     i<br>fusionn<br>proven|process actif (paramétre 0-10 Active<br>sur 2. Si l'on modifie le process, il<br>e avec d'autres ordres de process<br>ant des entrées digitales ou d'un bus||<br>ref 7|i<br>modifie la référence prédéfinie active, elle<br>fusionne avec d'autres ordres de référence<br>prédéfinie provenant des entrées digitales ou<br>d'un bus de terrain.|
-|||de terra|in.|[18]|Select ramp|Sélectionne la rampe 1.|
+|||de terrain.||[18]|Select ramp|Sélectionne la rampe 1.|
 |[4]|Select set-up|Passe le|process actif (paramétre 0-10 Active||1||
 ||3|Set-up)     i<br>fusionn|sur 3. Si l'on modifie le process, il<br>e avec d'autres ordres de process|[19]|Select ramp<br>2|Sélectionne la rampe 2.|
 
 <span id="page-88"></span>
 
-|**13-**|**52  SL Contro**|**ller Action**|**13-52  SL Co**|**ntroller Action**|
+|**13-**|**52  SL Controller Action**||**13-52  SL Controller Action**||
 |---|---|---|---|---|
-|**Opt**|**ion:**|**Fonction:**|**Option:**|**Fonction:**|
-|[22]|Run|Émet un ordre de démarrage à destination<br>du variateur de fréquence.|[74]<br>Start Time|r 7<br>Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|
+|**Option:**||**Fonction:**|**Option:**|**Fonction:**|
+|[22]|Run|Émet un ordre de démarrage à destination<br>du variateur de fréquence.|[74]<br>Start Timer 7<br>Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.||
 |[23]|Run reverse|Émet un ordre de démarrage inversé à<br>destination du variateur de fréquence.|||
 |[24]|Stop|Émet un ordre d'arrêt à destination du<br>variateur de fréquence.|||
 |[25]|Qstop|Émet un ordre d'arrêt rapide à destination du<br>variateur de fréquence.|||

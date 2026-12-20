@@ -140,23 +140,25 @@ All digital inputs can be programmed to these functions:
 
 <span id="page-146"></span>
 
-|**Option**||**Function**|
-|---|---|---|
-|[15]|Preset reference on|Shifts between external reference and preset reference. It is as-<br>sumed that[1] External/presethas been selected in parameter<br>3-04 Reference Function. Logic 0 = external reference active; logic<br>1 = 1 of the 8 preset references is active.|
-|[16]|Preset ref bit 0|Preset reference bit 0, 1, and 2 enable a choice between 1 of the 8<br>preset references according toTable<br>24<br>.|
-|[17]|Preset ref bit 1|Same as[16] Preset ref bit 0.|
-|[18]|Preset ref bit 2|Same as[16] Preset ref bit 0.|
-|**able 24: Preset Refe**<br>**Preset ref. bit**|**rence Bit**<br>**2**|**1**<br>**0**|
-|Preset ref. 0|0|0<br>0|
-|Preset ref. 1|0|0<br>1|
-|Preset ref. 2|0|1<br>0|
-|Preset ref. 3|0|1<br>1|
-|Preset ref. 4|1|0<br>0|
-|Preset ref. 5|1|0<br>1|
-|Preset ref. 6|1|1<br>0|
-|Preset ref. 7|1|1<br>1|
+|**Option**|||**Function**||
+|---|---|---|---|---|
+|[15]|Preset reference on||Shifts between external reference and preset reference. It is as-<br>sumed that [1] External/preset has been selected in parameter<br>3-04 Reference Function . Logic 0 = external reference active; logic<br>1 = 1 of the 8 preset references is active.||
+|[16]|Preset ref bit 0||Preset reference bit 0, 1, and 2 enable a choice between 1 of the 8<br>preset references according to Table 24 .||
+|[17]|Preset ref bit 1||Same as [16] Preset ref bit 0 .||
+|[18]|Preset ref bit 2||Same as [16] Preset ref bit 0 .||
 
 **Table 24: Preset Reference Bit**
+
+|**Preset ref. bit**||**2**|**1**|**0**|
+|---|---|---|---|---|
+|Preset ref. 0||0|0|0|
+|Preset ref. 1||0|0|1|
+|Preset ref. 2||0|1|0|
+|Preset ref. 3||0|1|1|
+|Preset ref. 4||1|0|0|
+|Preset ref. 5||1|0|1|
+|Preset ref. 6||1|1|0|
+|Preset ref. 7||1|1|1|
 
 <span id="page-147"></span>
 
@@ -716,12 +718,14 @@ Select the function from the available digital input range. All functions are de
 |---|---|---|---|
 |[194]|Emergency setup bit 1|||
 |[195]|Test emcy mode|||
-|[196]<br>**-21 Terminal X4**|Reset emcy mode<br>**6/3 Digital Input**|||
-|**Default value:**|–|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[196]|Reset emcy mode|||
 
 ## 5-21 Terminal X46/3 Digital Input
+
+|**Default value:**|–|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 The options for this parameter are the same as those listed for parameter 5-20 Terminal X46/1 Digital Input.
 

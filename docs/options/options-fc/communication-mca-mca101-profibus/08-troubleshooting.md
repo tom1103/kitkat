@@ -104,7 +104,7 @@ If [2] Logic AND is selected, activate both signals to perform the function.
 
 **Selecting control mode for parameter 8-55 Set-up Select and parameter 8-56 Preset Reference Select:** If [0] Digital input is selected, the terminals control the setup and preset reference functions.
 
-|**Termin**|**al**|**Bit 00**|**/01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00**|**/01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
 |0|0|0|0|1|
@@ -148,7 +148,7 @@ If [3] Logic OR is selected, activation of 1 signal activates the function.
 
 If [1] Serial communication is selected, activate commands only when given via serial communication.
 
-|**Termin**|**al**|**Bit 00**|**/01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00**|**/01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
 |0|0|0|0|1|
@@ -174,7 +174,7 @@ If [2] Logic AND is selected, activate both signals to perform the function.
 
 <span id="page-57"></span>
 
-|**Termin**|**al**|**Bit 00/**|**01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00/**|**01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
 |0|0|0|0|1|
@@ -198,7 +198,7 @@ If [2] Logic AND is selected, activate both signals to perform the function.
 
 If [3] Logic OR is selected, activation of 1 signal activates the function.
 
-|**Termin**|**al**|**Bit 00/**|**01, 13/14 **|**Function**|
+|**Terminal**||**Bit 00/**|**01, 13/14 **|**Function**|
 |---|---|---|---|---|
 |**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
 |0|0|0|0|1|
@@ -448,3 +448,9 @@ If an alarm or warning appears, the frequency converter sends a high-priority me
 <span id="page-63"></span>
 
 <span id="page-64"></span>
+
+![](_img/p0064-00.png){width=140px}
+
+Danfoss can accept no responsibility for possible errors in catalogues, brochures and other printed material. Danfoss reserves the right to alter its products without notice. This also applies to products already on order provided that such alterations can be made without subsequential changes being necessary in specifications already agreed. All trademarks in this material are property of the respective companies. Danfoss and the Danfoss logotype are trademarks of Danfoss A/S. All rights reserved. Danfoss A/S Ulsnaes 1 DK-6300 Graasten [vlt-drives.danfoss.com](http://vlt-drives.danfoss.com)
+
+130R0591 MG37G202 *MG37G202*

@@ -122,11 +122,13 @@ Initiate a guide to support acquiring the two speed points for a power curve.
 
 |**Data Type:**|BOOL|**Access Type:**|Read/Write|
 |---|---|---|---|
-|he following are the<br>**Selection Number**|selections for the parameter.<br>**Selection Name**|**Selection Description**||
-|0|Off|The feature is disabled.||
-|1|On|||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Off|The feature is disabled.||
+|1|On|||
 
 ### P 5.31.1.3.2 Correction Factor
 
@@ -351,15 +353,17 @@ Set the minimum time that the drive stays in Sleep Mode.
 
 <span id="page-222"></span>
 
-|**Data Type:**<br>UDINT<br>5.31.1.6.4 Wake up Margin<br>et the percent margin of the setpoint which is co|**Access Type:**<br>mpared to the feedback. Relevant in process|Read/Write<br>controller mode only.|
-|---|---|---|
-|**Default Value:**<br>0.1|**Parameter Type:**|Range (0 — 1)|
-|**Parameter Number:**<br>5043|**Unit:**|PercentageFromFraction|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.31.1.6.4 Wake up Margin
 
 Set the percent margin of the setpoint which is compared to the feedback. Relevant in process controller mode only.
+
+|**Default Value:**|0.1|**Parameter Type:**|Range (0 — 1)|
+|---|---|---|---|
+|**Parameter Number:**|5043|**Unit:**|PercentageFromFraction|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.31.1.6.5 Wake up Reference
 
@@ -641,15 +645,17 @@ Shows the number of times the fixed-speed pump 4 has started.
 
 <span id="page-227"></span>
 
-|**Data Type:**<br>UINT<br>5.31.2.1.17 Fixed-Speed Pump 5 Number of Starts<br>hows the number of times the fixed-speed pump 5 has started.|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>0|**Parameter Type:**|Range (0 — 65500)|
-|**Parameter Number:**<br>5361|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read Only|
+|**Data Type:**|UINT|**Access Type:**|Read Only|
+|---|---|---|---|
 
 ### P 5.31.2.1.17 Fixed-Speed Pump 5 Number of Starts
 
 Shows the number of times the fixed-speed pump 5 has started.
+
+|**Default Value:**|0|**Parameter Type:**|Range (0 — 65500)|
+|---|---|---|---|
+|**Parameter Number:**|5361|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read Only|
 
 ## Group 5.31.2.2 General Settings
 

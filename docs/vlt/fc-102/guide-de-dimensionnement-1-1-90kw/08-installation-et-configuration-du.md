@@ -580,8 +580,8 @@ Le registre de maintien 40001 est adressé comme registre 0000 dans le champ d'a
 
 |**Bobine**|**0**|**1**|**Numéro de**|**Description**|
 |---|---|---|---|---|
-|01|Référenceprédéfinie LS|B|**registre**||
-|02|Référenceprédéfinie MS|B|00001-00006|Réservé|
+|01|Référenceprédéfinie LSB||**registre**||
+|02|Référenceprédéfinie MSB||00001-00006|Réservé|
 |03|Freinage CC|Pas de freinage CC|00007|Dernier code d'erreur depuis une interface d'objet|
 |04|Arrêt en roue libre|Pas d'arrêt en roue libre||de données FC|
 |05|Arrêt rapide|Pas d'arrêt rapide|00008|Réservé|
@@ -618,13 +618,13 @@ Le registre de maintien 40001 est adressé comme registre 0000 dans le champ d'a
 |38|Non utilisé|Non utilisé||principale du variateur (MAV)|
 |39|Non utilisé|Non utilisé|||
 |40|Absence d'avertissement|Avertissement|**Tableau 8.17**|**Registres de stockage**|
-|41|Pas à référence|À référence|* Sert à spécifie|r le numéro d'indice à utiliser lors de l'accès à un|
-|42|Mode Hand|Mode automatique|paramètre inde|xé.|
+|41|Pas à référence|À référence|* Sert à spécifier le numéro d'indice à utiliser lors de l'accès à un||
+|42|Mode Hand|Mode automatique|paramètre indexé.||
 |43|Horsplage de fréq.|Dansplage de fréq.|||
-|44|Arrêté|Fonctionne|8.8.9 Com|ment contrôler le variateur de|
-|45|Non utilisé|Non utilisé|fréq|uence|
+|44|Arrêté|Fonctionne|8.8.9 Comment contrôler le variateur de||
+|45|Non utilisé|Non utilisé|fréquence||
 |46|Pas d'avertis. de tension|Avertissement de tension|||
-|47|Pas dans limite de courant|Limite de courant|Ce chapitre d|écrit les codes pouvant être utilisés dans les|
+|47|Pas dans limite de courant|Limite de courant|Ce chapitre décrit les codes pouvant être utilisés dans les||
 |48|Sans avertis. thermique|Avertis. thermiq.|champs de fo<br>Modbus RTU.|nction et de données d'un message du<br>|
 
 **Tableau 8.16 Mot d'état du variateur de fréquence (profil FC)**

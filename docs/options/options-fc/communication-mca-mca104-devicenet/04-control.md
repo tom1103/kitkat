@@ -185,7 +185,7 @@ Bit 6 = 1: The reference comes from the DeviceNet.
 |05|–|–|–|Control<br>from Net|
 |06|–|–|–|Reference<br>from Net|
 |07|–|–|–|At<br>reference|
-|08–15|–|–|State a|ttribute|
+|08–15|–|–|State attribute||
 
 **Table 4.3 Bits in Instances 70 and 71**
 

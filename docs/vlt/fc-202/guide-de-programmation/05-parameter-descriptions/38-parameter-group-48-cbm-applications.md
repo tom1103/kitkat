@@ -90,16 +90,20 @@ Set the discrete periodical control time of the cavitation control. The value mu
 
 |**Data type:**|Uint8|**Change during operation:**|True|
 |---|---|---|---|
-|elect if the cavitati<br>ctual speed refere<br>**Option**|on control should remain at the l<br>nce while continuously checking<br>**Name**|ast speed reference that avoided the cavitation,<br>that the cavitation has disappeared.<br>**Description**|or if it should gradually return to th|
-|[0]|No|With this selection, cavitation c<br>speed reference, but remains a<br>avoided the cavitation.|ontrol does not return to the actual<br>t the last speed reference that|
-|[1]*<br>**8-05 Minimum**|Yes<br>**Speed [RPM]**|This selection, the cavitation co<br>actual speed reference.|ntrol gradually returns to the|
-|**Default value:**|Size related|**Parameter type:**|Range, par. 4-11 - par. 4-13 RPM|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 Select if the cavitation control should remain at the last speed reference that avoided the cavitation, or if it should gradually return to the actual speed reference while continuously checking that the cavitation has disappeared.
 
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|No|With this selection, cavitation control does not return to the actual<br>speed reference, but remains at the last speed reference that<br>avoided the cavitation.||
+|[1]*|Yes|This selection, the cavitation control gradually returns to the<br>actual speed reference.||
+
 ### 48-05 Minimum Speed [RPM]
+
+|**Default value:**|Size related|**Parameter type:**|Range, par. 4-11 - par. 4-13 RPM|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|67|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Specify the minimum RPM limit for cavitation control to regulate the speed reference. This value must not be lower than any of the following:
 

@@ -150,14 +150,16 @@ This parameter shows the average of stator winding readings for the previous bas
 
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
-|**Data type:**<br>he parameter show<br>**7-15 Previous C**|Uint16<br>s the minimum value of motor<br>**ounter**|**Change during operation:**<br>stator windings for previous baseline.|True|
-|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 The parameter shows the minimum value of motor stator windings for previous baseline.
 
 ### 47-15 Previous Counter
+
+|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the previous minutes to capture monitoring values for speed points.
 
@@ -168,14 +170,16 @@ The parameter shows the previous minutes to capture monitoring values for speed 
 |**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>his parameter sho<br>**7-17 Actual Mea**|Uint16<br>ws the active stator resistance.<br>**n + 3 Std. Dev.**|**Change during operation:**|False|
-|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows the active stator resistance.
 
 ### 47-17 Actual Mean + 3 Std. Dev.
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows the mean and 3 standard deviations of stator resistance readings for the active baseline.
 
@@ -399,13 +403,15 @@ This parameter shows the mean and 3 standard deviations of load envelope reading
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|False|
-|his parameter sho<br>**7-41 Previous M**<br>**Default value:**|ws the average of load envelope re<br>**ean - 3 Std. Dev.**<br>0%|adings for the previous baseline.<br>**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows the average of load envelope readings for the previous baseline.
 
 #### 47-41 Previous Mean - 3 Std. Dev.
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows the mean minus 3 standard deviations of load envelope readings for the previous baseline.
 
@@ -512,14 +518,16 @@ This parameter shows the average of Sensor 1 readings for the previous baseline.
 
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
-|**Data type:**<br>he parameter show<br>**7-53 Previous C**|Uint16<br>s the minimum value of Sensor 1 for the<br>**ounter**|**Change during operation:**<br>previous baseline.|False|
-|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the minimum value of Sensor 1 for the previous baseline.
 
 #### 47-53 Previous Counter
+
+|**Default value:**|0|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the previous minutes to capture monitoring values for Sensor 1.
 
@@ -694,15 +702,17 @@ This parameter shows the mean and 3 standard deviations of Sensor 3 readings for
 
 <span id="page-107"></span>
 
-|**Data type:**<br>his parameter shows t<br>**7-72 Previous Min**|Uint16<br>he average of Sensor 3 readi|**Change during operation:**<br>ngs for the previous baseline.|False|
-|---|---|---|---|
-|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|False|
+|---|---|---|---|
 
 This parameter shows the average of Sensor 3 readings for the previous baseline.
 
 #### 47-72 Previous Min
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [20]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 The parameter shows the minimum value of Sensor 3 for the previous baseline.
 

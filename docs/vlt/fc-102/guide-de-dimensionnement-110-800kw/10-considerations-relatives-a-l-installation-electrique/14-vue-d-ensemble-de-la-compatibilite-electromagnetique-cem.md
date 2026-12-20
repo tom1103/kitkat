@@ -24,7 +24,7 @@ Les courants de fuite sont imputables aux courants capacitifs affectant le câbl
 
 Les résultats des essais suivants ont été obtenus avec un variateur (avec des options, le cas échéant), un câble de commande blindé, un boîtier de commande doté d’un potentiomètre, un moteur et un câble de moteur blindé.
 
-|**Filtre de type**<br>**RFI**||**Ém**|**ission transmi**|**se**|**Ém**|**ission par rayonn**|**ement**|
+|**Filtre de type**<br>**RFI**||**Émission transmise**|||**Émission par rayonnement**|||
 |---|---|---|---|---|---|---|---|
 |**Normes/**<br>**exigences**|**EN 55011**|**Classe B**<br>Habitat,<br>commerce et<br>industrie légère|**Classe A**<br>**groupe 1**<br>Environ-<br>nement<br>industriel|**Classe A**<br>**groupe 2**<br>Environnement<br>industriel|**Classe B**<br>Habitat,<br>commerce et<br>industrie légère|**Classe A**<br>**groupe 1**<br>Environnement<br>industriel|**Classe A groupe 2**<br>Environnement<br>industriel|
 ||**EN/IEC**<br>**61800-3**|**Catégorie C1**<br>Environnement<br>premier, habitat<br>et commerce|**Catégorie C2**<br>Environ-<br>nement<br>premier,<br>habitat et<br>commerce|**Catégorie C3**<br>Environnement<br>second,<br>industriel|**Catégorie C1**<br>Environnement<br>premier, habitat<br>et commerce|**Catégorie C2**<br>Environnement<br>premier, habitat<br>et commerce|**Catégorie C3**<br>Environnement<br>premier, habitat et<br>commerce|

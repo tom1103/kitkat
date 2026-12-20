@@ -252,28 +252,30 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour désactiver le contrôl
 
 <span id="page-300"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[231]|Comparator 9|Utiliser le résultat du comparateur 9 dans la règle logique.|
-|[232]|Logic Rule 6|Utiliser le résultat de la règle logique 6 dans la règle logique.|
-|[233]|Logic Rule 7|Utiliser le résultat de la règle logique 7 dans la règle logique.|
-|[234]|Logic Rule 8|Utiliser le résultat de la règle logique 8 dans la règle logique.|
-|[235]|Logic Rule 9|Utiliser le résultat de la règle logique 9 dans la règle logique.|
-|[236]|SL time-out 8|La temporisation 8 du contrôleur logique avancé est dépassée.|
-|[237]|SL time-out 9|La temporisation 9 du contrôleur logique avancé est dépassée.|
-|[238]|RS Flipflop 8|Voir le_groupe de paramètres 13-1* Comparateurs_.|
-|[239]|RS Flipflop 9|Voir le_groupe de paramètres 13-1* Comparateurs_.|
-|[240]|Sortie digitale A||
-|[241]|Sortie digitale B||
-|[242]|Sortie digitale contr. logique avancé C||
-|[243]|Sortie digitale contr. logique avancé D||
-|[244]|Sortie digitale contr. logique avancé E||
-|[245]<br>3-03 Reset SLC|Sortie digitale contr. logique avancé F||
-|Valeur par défaut :|[0] Pas de reset SLC|Type de paramètre :<br>Option|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Vrai|
-|**Option**|**Nom**|**Description**|
-|[0]*|Pas de reset SLC|Conserver les réglages du_groupe de paramètres 13-** Logique_<br>_avancée_.|
-|[1]|Reset SLC|Réinitialiser tous les paramètres du_groupe de paramètres 13-**_<br>_Logique avancée_.|
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[231]|Comparator 9|Utiliser le résultat du comparateur 9 dans la règle logique.||
+|[232]|Logic Rule 6|Utiliser le résultat de la règle logique 6 dans la règle logique.||
+|[233]|Logic Rule 7|Utiliser le résultat de la règle logique 7 dans la règle logique.||
+|[234]|Logic Rule 8|Utiliser le résultat de la règle logique 8 dans la règle logique.||
+|[235]|Logic Rule 9|Utiliser le résultat de la règle logique 9 dans la règle logique.||
+|[236]|SL time-out 8|La temporisation 8 du contrôleur logique avancé est dépassée.||
+|[237]|SL time-out 9|La temporisation 9 du contrôleur logique avancé est dépassée.||
+|[238]|RS Flipflop 8|Voir le groupe de paramètres 13-1* Comparateurs .||
+|[239]|RS Flipflop 9|Voir le groupe de paramètres 13-1* Comparateurs .||
+|[240]|Sortie digitale A|||
+|[241]|Sortie digitale B|||
+|[242]|Sortie digitale contr. logique avancé C|||
+|[243]|Sortie digitale contr. logique avancé D|||
+|[244]|Sortie digitale contr. logique avancé E|||
+|[245]|Sortie digitale contr. logique avancé F|||
 
 ### 13-03 Reset SLC
+
+|Valeur par défaut :|[0] Pas de reset SLC|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+|**Option**|**Nom**|**Description**||
+|[0]*|Pas de reset SLC|Conserver les réglages du groupe de paramètres 13-** Logique<br>avancée .||
+|[1]|Reset SLC|Réinitialiser tous les paramètres du groupe de paramètres 13-**<br>Logique avancée .||

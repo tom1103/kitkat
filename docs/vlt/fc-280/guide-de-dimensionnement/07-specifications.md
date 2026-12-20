@@ -318,7 +318,7 @@ Toutes les caractéristiques de contrôle sont basées sur un moteur asynchrone 
 
 Lors du serrage de tous les raccordements électriques, il est important de serrer avec le bon couple. Des couples trop faibles ou trop élevés peuvent provoquer des problèmes de raccordement électrique. Utiliser une clé dynamométrique pour garantir un couple correct. Il est recommandé d'utiliser un tournevis plat de type SZS 0,6 x 3,5 mm.
 
-|||||**Coup**|**le [Nm (po-lb**|**)]**|||
+|||||**Couple [Nm (po-lb**||**)]**|||
 |---|---|---|---|---|---|---|---|---|
 |**Type de**|**Puissance**|||**Raccor-**|||||
 |<br>**boîtier**|**[kW (HP)]**|**Secteur**|**Moteur**|**dement CC**|**Frein**|**Terre**|**Commande**|**Relais**|
@@ -666,7 +666,7 @@ En réponse à un niveau critique, le variateur de fréquence ajuste la fréquen
 |**[mm (po)]**|Hauteur A|||338,5 (1|3,3)||395 (15,6)|(15,6)|425 (16,7)|520 (20,5)|
 ||Largeur B|||100 (3|,9)||115 (4,5)|130 (5,1)|153 (6,0)|170 (6,7)|
 ||Profondeur C|||183 (7|,2)||183 (7,2)|183 (7,2)|260 (10,2)|260 (10,2)|
-|||**FC**|**280 avec**|**couver**|**cle d'en**|**trée de câble i**|**nférieur (sans couv**|**ercle supér**<br>357|**ieur)**||
+|||**FC**|**280 avec**|**couvercle d'en**||**trée de câble inférieur (sans couvercle supér<br>357**|||**ieur)**||
 ||Hauteur A|||294 (1|1,6)||356 (14)|(14,1)|391 (15,4)|486 (19,1)|
 ||Largeur B|||75 (3,|0)||90 (3,5)|115 (4,5)|133 (5,2)|150 (5,9)|
 ||Profondeur C|||168 (6|,6)||168 (6,6)|168 (6,6)|245 (9,6)|245 (9,6)|

@@ -62,23 +62,25 @@ It is recommended to specify at least _1 Week_ or more in the _Duration_ field.
 
 <span id="page-28"></span>
 
-|e30bi317.10|
-|---|
-|ome of the duration options and corresponding baseline run values are spec<br>**Online baseline**<br>**Baseline run**|
-|2 Hours<br>1 Minute|
-|4 Hours<br>2 Minutes|
-|8 Hours<br>4 Minutes|
-|1 Day<br>10 Minutes|
-|2 Days<br>30 Minutes|
-|5 Days<br>1 Hour|
-|1 Week<br>2 Hours|
-|2 Weeks|
-|1 Month|
-|2 Months|
-|4 Months|
-|6 Months|
+|||e30bi317.10|
+|---|---|---|
 
 Some of the duration options and corresponding baseline run values are specified in :
+
+|**Online baseline**|**Baseline run**||
+|---|---|---|
+|2 Hours|1 Minute||
+|4 Hours|2 Minutes||
+|8 Hours|4 Minutes||
+|1 Day|10 Minutes||
+|2 Days|30 Minutes||
+|5 Days|1 Hour||
+|1 Week|2 Hours||
+|2 Weeks|||
+|1 Month|||
+|2 Months|||
+|4 Months|||
+|6 Months|||
 
 **4.** Specify the speed band in the _Speed step band, %_ field.
 
@@ -312,7 +314,7 @@ The following are the recommendation configurations for vibration monitoring.
 
 **Table 10: Recommendation for Vibration Monitoring**
 
-|**Zone**|**Part 3 (Ind**|**ustrial Mach**|**ines >15 kW**|**)**|**Part 7 (Pum**|**ps)**|||**Part 1 (R**|**est)**|
+|**Zone**|**Part 3 (Industrial Machines >15 kW**|||**)**|**Part 7 (Pumps)**||||**Part 1 (Rest)**||
 |---|---|---|---|---|---|---|---|---|---|---|
 ||**Rigid**||**Flexible**||**Category 1**|**(critical)**|**Category 2**<br>**cal)**|**(less criti-**|**Small/**<br>**Rigid**|**Large/**<br>**Flexible**|
 ||**<300 kW**|**>300 kW**|**<300 kW**|**>300 kW**|**<200 kW**|**>200 kW**|**<200 kW**|**>200 kW**|||
@@ -324,7 +326,7 @@ The following are the recommendation configurations for vibration monitoring.
 
 **Table 10: Recommendation for Vibration Monitoring - (continued)**
 
-|**Zone**|**Part 3 (Ind**|**ustrial Mach**|**ines >15 kW**|**)**|**Part 7 (Pu**|**mps)**|||**Part 1 (R**|**est)**|
+|**Zone**|**Part 3 (Industrial Machines >15 kW**|||**)**|**Part 7 (Pumps)**||||**Part 1 (Rest)**||
 |---|---|---|---|---|---|---|---|---|---|---|
 ||**Rigid**||**Flexible**||**Category 1**|**(critical)**|**Category 2**<br>**cal)**|**(less criti-**|**Small/**<br>**Rigid**|**Large/**<br>**Flexible**|
 ||**<300 kW**|**>300 kW**|**<300 kW**|**>300 kW**|**<200 kW**|**>200 kW**|**<200 kW**|**>200 kW**|||

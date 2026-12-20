@@ -140,16 +140,18 @@ Set the time delay before external event 1 is raised.
 
 <span id="page-187"></span>
 
-|**Parameter Number:**<br>4592|**Unit:**|s|
-|---|---|---|
-|**Data Type:**<br>REAL<br>5.2.2.10 External Event 2 Delay<br>et the time delay before external event 2 is raised.|**Access Type:**|Read/Write|
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 600)|
-|**Parameter Number:**<br>4593|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Parameter Number:**|4592|**Unit:**|s|
+|---|---|---|---|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.2.2.10 External Event 2 Delay
 
 Set the time delay before external event 2 is raised.
+
+|**Default Value:**|–|**Parameter Type:**|Range (0 — 600)|
+|---|---|---|---|
+|**Parameter Number:**|4593|**Unit:**|s|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## 8.7.3.3 Group 5.2.3 Measured Temp. Protection
 
@@ -201,15 +203,17 @@ Shows the temperature measured for the temperature protection.
 
 <span id="page-188"></span>
 
-|**Data Type:**<br>5.2.3.1.6 Protection<br>hows the temperatur|REAL<br>6 Temp.<br>e measured for the temperature protection.|**Access Type:**|Read Only|
-|---|---|---|---|
-|**Default Value:**|NA|**Parameter Type:**|Range (-300 — 300)|
-|**Parameter Number:**|5205|**Unit:**|°C|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 ### P 5.2.3.1.6 Protection 6 Temp.
 
 Shows the temperature measured for the temperature protection.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (-300 — 300)|
+|---|---|---|---|
+|**Parameter Number:**|5205|**Unit:**|°C|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### 8.7.3.3.2 Group 5.2.3.2 Temp. 1 Protection
 
@@ -545,17 +549,19 @@ Set the insulation class of the motor. The insulation class determines the maxim
 
 <span id="page-194"></span>
 
-|**Parameter Number:**|1010|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**<br>Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|1|Class A|The fault level is set according to the requirements for insulation<br>class A, based on the configured ambient temperature.|
-|2|Class B|The fault level is set according to the requirements for insulation<br>class B, based on the configured ambient temperature.|
-|3|Class E|The fault level is set according to the requirements for insulation<br>class E, based on the configured ambient temperature.|
-|4|Class F|The fault level is set according to the requirements for insulation<br>class F, based on the configured ambient temperature.|
-|5|Class H|The fault level is set according to the requirements for insulation<br>class H, based on the configured ambient temperature.|
+|**Parameter Number:**|1010|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|1|Class A|The fault level is set according to the requirements for insulation<br>class A, based on the configured ambient temperature.||
+|2|Class B|The fault level is set according to the requirements for insulation<br>class B, based on the configured ambient temperature.||
+|3|Class E|The fault level is set according to the requirements for insulation<br>class E, based on the configured ambient temperature.||
+|4|Class F|The fault level is set according to the requirements for insulation<br>class F, based on the configured ambient temperature.||
+|5|Class H|The fault level is set according to the requirements for insulation<br>class H, based on the configured ambient temperature.||
 
 ### P 5.2.4.4 Motor Duty Factor
 
@@ -593,17 +599,19 @@ Set the drive response when the estimated motor temperature reaches the fault le
 
 <span id="page-195"></span>
 
-|**Parameter Number:**|1016|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**<br>Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|0|No response|The event is ignored.|
-|1|Info|The event is logged in the event log.|
-|3|Warning|The drive issues a warning.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+|**Parameter Number:**|1016|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|No response|The event is ignored.||
+|1|Info|The event is logged in the event log.||
+|3|Warning|The drive issues a warning.||
+|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.||
+|10|Fault|The drive issues a fault and coasts the motor.||
 
 ## 8.7.3.5 Group 5.2.6 Blocked Rotor Detection
 

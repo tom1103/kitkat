@@ -93,21 +93,25 @@ Choisir l’unité à utiliser pour les régl. et affich. à l’entrée de temp
 
 <span id="page-612"></span>
 
-|Type de données :<br>fficher le type de ca|Uint8<br>pteur de t° détecté à l’entrée X48/10.|Changement pendant<br>l’exploitation :|Vrai|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 |---|---|---|---|
+
+Afficher le type de capteur de t° détecté à l’entrée X48/10.
+
 |**Option**|**Nom**|**Description**||
+|---|---|---|---|
 |[0]*|Non connecté|||
 |[1]|PT100 2-fils|||
 |[3]|PT1000 2-fils|||
 |[5]|PT100 3-fils|||
 |[7]|PT1000 3-fils|||
-|5-06 Fonct° alarm<br>Valeur par défaut :|e capteur de t°<br>[5] Arrêt et alarme|Type de paramètre :|Option|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
-
-Afficher le type de capteur de t° détecté à l’entrée X48/10.
 
 35-06 Fonct° alarme capteur de t°
+
+|Valeur par défaut :|[5] Arrêt et alarme|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 Régler la fonction d’alarme.
 

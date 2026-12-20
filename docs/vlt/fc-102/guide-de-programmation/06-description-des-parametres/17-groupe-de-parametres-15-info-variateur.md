@@ -853,15 +853,17 @@ Afficher le numéro de série du variateur.
 
 <span id="page-403"></span>
 
-|Type de données :<br>fficher le numéro de|VisStr[19]<br>série de la carte de puissance.|Changement pendant<br>l’exploitation :|Faux|
+|Type de données :|VisStr[19]|Changement pendant<br>l’exploitation :|Faux|
 |---|---|---|---|
-|5-54 Config File N<br>Valeur par défaut :|ame<br>Dépend de la taille|Type de paramètre :|Plage, 0 à 16, tableau [8]|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[16]|Changement pendant<br>l’exploitation :|Faux|
 
 Afficher le numéro de série de la carte de puissance.
 
 ### 15-54 Config File Name
+
+|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 16, tableau [8]|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|0|
+|Type de données :|VisStr[16]|Changement pendant<br>l’exploitation :|Faux|
 
 Indique les noms des fichiers spéciaux de configuration.
 

@@ -15,7 +15,7 @@ Parameters for configuring the scaling and output functions of pulse outputs. Th
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
-|[0]*|No operation|Select the display output for te|rminal 27.|
+|[0]*|No operation|Select the display output for terminal 27.||
 |[45]|Bus ctrl.|||
 |[48]|Bus ctrl., timeout|||
 |[51]|MCO controlled|||

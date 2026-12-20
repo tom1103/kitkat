@@ -66,19 +66,23 @@ Voici les sélections pour le paramètre.
 
 Configurer le numéro de l’événement à simuler.
 
-|**Valeur par défaut :**|5260|**Type de paramètre :**|Plage (0 à 65535)|
+|**Valeur par défaut :**|5260|**Type de paramètre :**|Plage (0 à 65535)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|1402|**Unité :**|–|
-|**Type de données :**<br>.7.4.2**Reset auto**<br>**6.4.4.1 Reset auto**<br>ctiver le reset autom|UINT<br>**matique (indice de menu 6.4.4)**<br>**matique**<br>atique des défauts.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|Faux|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|1405|**Unité :**|–|
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|1402|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ## 6.7.4.2 Reset automatique (indice de menu 6.4.4)
 
 ### P 6.4.4.1 Reset automatique
 
 Activer le reset automatique des défauts.
+
+|**Valeur par défaut :**|Faux|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|1405|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
 
 <span id="page-276"></span>
 

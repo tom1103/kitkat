@@ -188,7 +188,7 @@ Select the reference input to be used for the 1st reference signal. Parameter 3-
 |[38]|Analog Input X49/3||
 |[39]|Analog Input X49/5||
 |[133]|Fieldbus REF 1||
-|**3-16 Reference R**|**esource 2**||
+|**3-16 Reference Resource 2**|||
 |**Default value**|[0] No function|**Parameter type:**<br>Option|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint8|**Change during operation:**<br>True|
@@ -226,12 +226,14 @@ Select the reference input to be used for the 2nd reference signal. Parameter 3-
 |---|---|---|---|
 |[38]|Analog Input X49/3|||
 |[39]|Analog Input X49/5|||
-|[133]<br>**-17 Reference R**|Fieldbus REF 1<br>**esource 3**|||
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[133]|Fieldbus REF 1|||
 
 ### 3-17 Reference Resource 3
+
+|**Default value:**|[0] No function|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the reference input to be used for the 3rd reference signal. Parameter 3-15 Resource Reference 1, parameter 3-16 Resource Reference 2, and parameter 3-17 Resource Reference 3 define up to 3 different reference signals. The sum of these reference signals defines the actual reference.
 
@@ -456,7 +458,7 @@ Enter the ramp time, that is the time for adjustment of the reference 0–100% o
 |[0]*|Off|Resets the digital potentiometer reference to 0% after power-up.|
 |[1]|On|Restores the most recent digital potentiometer reference at|
 |||power-up.|
-|**3-93 Maximum L**|**imit**||
+|**3-93 Maximum Limit**|||
 |**Default value:**|100%|**Parameter type:**<br>Range, -200 - 200%|
 |**Setup:**|All setups|**Conversion index:**<br>0|
 |**Data type:**|Int16|**Change during operation:**<br>True|

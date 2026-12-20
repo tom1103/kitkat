@@ -389,16 +389,18 @@ Active le défaut de diagnostic. Lorsque cette option est désactivée, l’appa
 
 <span id="page-335"></span>
 
-|**Numéro de**|7081|**Unité :**|–|
+|**Numéro de**|7081|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
-|oici les sélections po<br>**Numéro de**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
+|**paramètre :**||||
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+
+Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
 |**sélection**||||
 |0|Désactivé|Désactive la fonction.||
 |1|Activée|Active cette fonction.||
-
-Voici les sélections pour le paramètre.
 
 P 10.3.2.3.2 Diagnostic d'avertissement
 
@@ -428,15 +430,19 @@ P 10.3.3.2.1 Stockage non volatil
 
 Sélectionner si le stockage non volatil est actif pour les écritures Modbus.
 
-|**Valeur par défaut :**|0 (désactivé)|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|0 (désactivé)|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|7061|**Unité :**|–|
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
-|0|Désactivé|Les écritures Modbus ne sont p<br>non volatil.|as consignées dans le stockage|
-|1|Activée|Les écritures Modbus sont cons|ignées sur un stockage non volatil.|
+|**Numéro de**|7061|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Désactivé|Les écritures Modbus ne sont pas consignées dans le stockage<br>non volatil.||
+|1|Activée|Les écritures Modbus sont consignées sur un stockage non volatil.||
 
 P 10.3.3.2.3 Ordre des octets
 
@@ -444,22 +450,29 @@ Sélectionner l’ordre des octets.
 
 <span id="page-336"></span>
 
-|**Valeur par défaut :**|0 (Big Endian (gros-boutiste))|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|0 (Big Endian (gros-boutiste))|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|7062|**Unité :**|–|
-|**Type de données :**<br>oici les sélections po|USINT<br>ur le paramètre.|**Type d’accès :**|Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**||
-|0|Big Endian (gros-boutiste)|L’ordre des octets est défini co<br>significative à gauche.|mme big-endian– Valeur la plus|
-|1<br>10.3.3.2.4 Ordre d<br>électionner l’ordre de|Little Endian<br>es mots<br>s mots.|L’ordre des octets est défini co<br>La valeur la moins importante|mme little endian (petit-boutiste) –<br>à gauche.|
-|**Valeur par défaut :**|1 (Little Endian)|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|7063|**Unité :**|–|
-|**Type de données :**|USINT|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|7062|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|USINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Big Endian (gros-boutiste)|L’ordre des octets est défini comme big-endian– Valeur la plus<br>significative à gauche.||
+|1|Little Endian|L’ordre des octets est défini comme little endian (petit-boutiste) –<br>La valeur la moins importante à gauche.||
 
 P 10.3.3.2.4 Ordre des mots
 
 Sélectionner l’ordre des mots.
+
+|**Valeur par défaut :**|1 (Little Endian)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|7063|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|USINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 

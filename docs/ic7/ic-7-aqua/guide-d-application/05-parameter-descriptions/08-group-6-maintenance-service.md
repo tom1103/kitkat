@@ -188,22 +188,26 @@ Shows the total operating time for the power unit. The counter only increments i
 
 <span id="page-280"></span>
 
-|**Data Type:**<br>UDINT|**Access Type:**|Read Only|
-|---|---|---|
-|6.5.3 Energy Consumption<br>hows the energy consumed.<br>**Default Value:**<br>0|**Parameter Type:**|Range (0 — 4294967295)|
-|**Parameter Number:**<br>2002|**Unit:**|kWh|
-|**Data Type:**<br>UDINT<br>6.5.4 Ground Faults<br>hows the total number of ground faults.|**Access Type:**|Read Only|
-|**Default Value:**<br>0|**Parameter Type:**|Range (0 — 50000)|
-|**Parameter Number:**<br>2004|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read Only|
+|**Data Type:**|UDINT|**Access Type:**|Read Only|
+|---|---|---|---|
 
 #### P 6.5.3 Energy Consumption
 
 Shows the energy consumed.
 
+|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
+|---|---|---|---|
+|**Parameter Number:**|2002|**Unit:**|kWh|
+|**Data Type:**|UDINT|**Access Type:**|Read Only|
+
 #### P 6.5.4 Ground Faults
 
 Shows the total number of ground faults.
+
+|**Default Value:**|0|**Parameter Type:**|Range (0 — 50000)|
+|---|---|---|---|
+|**Parameter Number:**|2004|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read Only|
 
 #### P 6.5.5 Overvoltage Faults
 
@@ -576,19 +580,21 @@ Select an operation to perform on the baseline (edge-triggered).
 
 <span id="page-288"></span>
 
-|**Data Type:**|USINT|**Access Type:**<br>Read/Write|
-|---|---|---|
-|he following are the<br>**Selection Number**|selections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|No Operation|Operations are edge-triggered. When reading this parameter, the<br>value will always be 'No Operation'.|
-|1|Start|Starts the baseline operation.|
-|2|Start with Auto Stop|Starts the baseline operation with auto stop enabled, which<br>automatically stops the baseline and generates thresholds when<br>the configured duration has elapsed.|
-|11|Stop|Stops the baseline operation and saves the results to history.|
-|12|Stop and Calculate|Stops the baseline operation, saves the results to history, and<br>calculates thresholds based on the collected data.|
-|13|Cancel|Cancels the baseline operation and discards any collected data.|
-|21|Pause|Pauses the baseline operation.|
-|22|Resume|Resumes a paused baseline operation.|
+|**Data Type:**|USINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|No Operation|Operations are edge-triggered. When reading this parameter, the<br>value will always be 'No Operation'.||
+|1|Start|Starts the baseline operation.||
+|2|Start with Auto Stop|Starts the baseline operation with auto stop enabled, which<br>automatically stops the baseline and generates thresholds when<br>the configured duration has elapsed.||
+|11|Stop|Stops the baseline operation and saves the results to history.||
+|12|Stop and Calculate|Stops the baseline operation, saves the results to history, and<br>calculates thresholds based on the collected data.||
+|13|Cancel|Cancels the baseline operation and discards any collected data.||
+|21|Pause|Pauses the baseline operation.||
+|22|Resume|Resumes a paused baseline operation.||
 
 #### P 6.9.1.3.2 Baseline Status
 
@@ -624,10 +630,14 @@ Select the duration for which baseline data will be collected.
 
 <span id="page-289"></span>
 
-|**Data Type:**<br>he following are the|UDINT<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
 |---|---|---|---|
+
+The following are the selections for the parameter.
+
 |**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Manual Stop|The baseline aquisition must|be interrupted manually.|
+|---|---|---|---|
+|0|Manual Stop|The baseline aquisition must be interrupted manually.||
 |7200|2 Hours|||
 |14400|4 Hours|||
 |28800|8 Hours|||
@@ -637,8 +647,6 @@ Select the duration for which baseline data will be collected.
 |604800|1 Week|||
 |1209600|2 Weeks|||
 |2592000|1 Month|||
-
-The following are the selections for the parameter.
 
 #### P 6.9.1.3.4 Baseline Steady State Delay
 
@@ -744,12 +752,14 @@ Enable or disable the over info threshold.
 
 |**Parameter Number:**|29021|**Unit:**|–|
 |---|---|---|---|
-|**Data Type:**<br>he following are the s|USINT<br>elections for the parameter.|**Access Type:**|Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Disabled|Disable the current parameter.||
-|1|Enabled|Enable the current parameter.||
+|**Data Type:**|USINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Disable the current parameter.||
+|1|Enabled|Enable the current parameter.||
 
 ##### P 6.9.1.5.1.5 Enable Under Info
 
@@ -991,15 +1001,17 @@ Set the time period during which all login attempts are blocked after an excessi
 
 <span id="page-295"></span>
 
-|**Data Type:**<br>UDINT<br>6.10.2.3 Security Event Log IP<br>et the IP address of the server to which a security event is logged.|**Access Type:**|Read/Write|
-|---|---|---|
-|**Default Value:**<br>–|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**<br>5902|**Unit:**|–|
-|**Data Type:**<br>STRING|**Access Type:**|Read/Write|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 #### P 6.10.2.3 Security Event Log IP
 
 Set the IP address of the server to which a security event is logged.
+
+|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
+|---|---|---|---|
+|**Parameter Number:**|5902|**Unit:**|–|
+|**Data Type:**|STRING|**Access Type:**|Read/Write|
 
 #### P 6.10.2.4 Security Event Log Port
 

@@ -101,7 +101,7 @@ Pour commander des variateurs de fréquence avec un autre ensemble de langues, c
 
 ### 7.2.1 Options et accessoires
 
-|**Description**|**Ré**|**férence**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |**Matériel divers**|||
@@ -213,7 +213,7 @@ Pour commander des variateurs de fréquence avec un autre ensemble de langues, c
 |**Commande**|**Manuel de configuration**|
 |---|---|
 
-|**Description**|**Ré**|**férence**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |Kit de moniteur de courant de fuite VLT<sup>®</sup>,protection de type C4|130B5647||
@@ -225,7 +225,7 @@ Pour commander des variateurs de fréquence avec un autre ensemble de langues, c
 |Outil de contrôle du mouvement VLT<sup>®</sup>MCT 10, 50 licences|130B1004||
 |Outil de contrôle du mouvement VLT<sup>®</sup>MCT 10, 100 licences|130B1005||
 |Outil de contrôle du mouvement VLT<sup>®</sup>MCT 10, >100 licences|130B1006||
-|Il est possible de commander les options en tant qu'options incorporées en usi<br>chapitre 7.1 Système de configuration du variateur).|ne (voir les informations concernan|t les commandes au|
+|Il est possible de commander les options en tant qu'options incorporées en usi<br>chapitre 7.1 Système de configuration du variateur).|ne (voir les informations concernant les commandes au||
 
 **Tableau 7.4 Références des options et accessoires**
 
@@ -261,9 +261,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 **T2,Freinage horizontal,cycle d'utilisation 10 %**
 
-||**FC**|**301**||||**Cycle d'utilis**|**ation de 10**|**% du freina**|**ge horizontal**|||
+||**FC**|**301**||||**Cycle d'utilis**|**ation de 10**|**% du freinage horizontal**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**<br>|**s du vari**<br>|**ateur de f**<br>|**réquence**<br>||**Donn**<br>|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**||**Instal**<br>**Section**|**lation**<br>**Thermo**|
+|**Donnée**<br>|**s du vari**<br>|**ateur de f**<br>|**réquence**<br>||**Donn**<br>|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**||**Instal**<br>**Section**|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**Rrec**<br>**[**Ω**]**|**Pbr.cont.**<br>**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**Bolt**<br>**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T2|0,25|368|415,9|410|0,100|175u3004|-|-|-|1,5|0,5|
 |T2|0,37|248|280,7|300|0,100|175u3006|-|-|-|1,5|0,6|
@@ -285,9 +285,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 **Tableau 7.6 T2, Freinage horizontal, cycle d'utilisation 10 %**
 
-||**FC**|**301**||||**Freinag  **|**e vertical, cy**|**cle d'utilisati**|**on 40 %**|||
+||**FC**|**301**||||**Freinage vertical, cycle d'utilisati**|||**on 40 %**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Don**<br>**Pbrcont**|**nées de la ré**|**sistance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
+|**Données du variateur de fréquence**||||**Rrec**|**Don**<br>**Pbrcont**|**nées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**..**<br>**[kW]**|**Fil IP54**|**Borne à vis**<br>**IP21**|**Borne à vis**<br>**IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T2|0,25|368|415,9|410|0,100|175u3004|-|-|-|1,5|0,5|
 |T2|0,37|248|280,7|300|0,200|175u3096|-|-|-|1,5|0,8|
@@ -309,9 +309,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 <span id="page-98"></span>
 
-||**FC**|**301**||||**Cycle d'utilis**|**ation de 10**|**% du freina**|**ge horizontal**|||
+||**FC**|**301**||||**Cycle d'utilis**|**ation de 10**|**% du freinage horizontal**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T4|0,37|1000|1 121,4|1200|0,100|175u3000|-|-|-|1,5|0,3|
 |T4|0,55|620|749,8|850|0,100|175u3001|-|-|-|1,5|0,4|
@@ -335,9 +335,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 **Tableau 7.8 T4, Freinage horizontal, cycle d'utilisation 10 %**
 
-||**FC**|**301**||||**Freinag  **|**e vertical, cy**|**cle d'utilisati**|**on 40 %**|||
+||**FC**|**301**||||**Freinage vertical, cycle d'utilisati**|||**on 40 %**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Don**<br>**Pbr.cont.**|**nées de la ré**|**sistance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**<br>|
+|**Données du variateur de fréquence**||||**Rrec**|**Don**<br>**Pbr.cont.**|**nées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**<br>|
 |**Type**|**Pm**|**Rmin**|**Rbr.nom**|**[**Ω**]**|**[kW]**|**Fil IP54**|**Borne à vis**|**Borne à vis**|**ti**|**du câble**|**relais**|
 |**secteur**|**[kW]**|**[**Ω**]**|**[**Ω**]**||||**IP21**|**IP65**|**connecon**<br>**IP20**|**[mm**<sup>**2**</sup>**]**|**[A]**|
 |T4|0,37|1000|1 121,4|1200|0,200|175u3101|-|-|-|1,5|0,4|
@@ -364,9 +364,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 ### 7.2.5 Résistances de freinage pour FC 302
 
-||**FC**|**302**||||**Cycle d'utilis**|**ation de 10**|**% du freina**|**ge horizontal**|||
+||**FC**|**302**||||**Cycle d'utilis**|**ation de 10**|**% du freinage horizontal**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbrcont**|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>**de**|**lation**<br>**Thermo**|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbrcont**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>**de**|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**..**<br>**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T2|0,25|380|475,3|410|0,100|175u3004|-|-|-|1,5|0,5|
 |T2|0,37|275|320,8|300|0,100|175u3006|-|-|-|1,5|0,6|
@@ -388,9 +388,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 **Tableau 7.10 T2, Freinage horizontal, cycle d'utilisation 10 %**
 
-||**FC**|**302**||||**Freinage**|**vertical, cyc**|**le d'utilisati**|**on 40 %**|||
+||**FC**|**302**||||**Freinage**|**vertical, cycle d'utilisati**||**on 40 %**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbrcont**|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**|**lation**<br>**Thermo**|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbrcont**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**..**<br>**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T2|0,25|380|475,3|410|0,100|175u3004|-|-|-|1,5|0,5|
 |T2|0,37|275|320,8|300|0,200|175u3096|-|-|-|1,5|0,8|
@@ -412,9 +412,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 <span id="page-100"></span>
 
-||**FC**|**302**||||**Cycle d'utilis**|**ation de 10**|**% du freina**|**ge horizontal**|||
+||**FC**|**302**||||**Cycle d'utilis**|**ation de 10**|**% du freinage horizontal**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T5|0,37|1000|1 389,2|1200|0,100|175u3000|-|-|-|1,5|0,3|
 |T5|0,55|620|928,8|850|0,100|175u3001|-|-|-|1,5|0,4|
@@ -438,9 +438,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 **Tableau 7.12 T5, Freinage horizontal, cycle d'utilisation 10 %**
 
-||**FC**|**302**||||**Freinage**|**vertical, cyc**|**le d'utilisati**|**on 40 %**|||
+||**FC**|**302**||||**Freinage**|**vertical, cycle d'utilisati**||**on 40 %**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**<br>|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**<br>|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T5|0,37|1000|1 389,2|1200|0,200|175u3101|-|-|-|1,5|0,4|
 |T5|0,55|620|928,8|850|0,200|175u3308|-|-|-|1,5|0,5|
@@ -464,9 +464,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 <span id="page-101"></span>
 
-||**FC**|**302**||||**Cycle d'utilis**|**ation de 10**|**% du freina**|**ge horizontal**|||
+||**FC**|**302**||||**Cycle d'utilis**|**ation de 10**|**% du freinage horizontal**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbrcont**|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**|**lation**<br>**Thermo**|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbrcont**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**..**<br>**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T6|0,75|620|914,2|850|0,100|175u3001|-|-|-|1,5|0,4|
 |T6|1,1|550|611,3|570|0,100|175u3003|-|-|-|1,5|0,4|
@@ -488,9 +488,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 **Tableau 7.14 T6, Freinage horizontal, cycle d'utilisation 10 %**
 
-||**FC**|**302**||||**Freinage**|**vertical, cyc**|**le d'utilisati**|**on 40 %**|||
+||**FC**|**302**||||**Freinage**|**vertical, cycle d'utilisati**||**on 40 %**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbrcont**|**ées de la rés**|**istance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbrcont**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**..**<br>**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T6|0,75|620|914,2|850|0,280|175u3317|175u3104|175u3105|-|1,5|0,6|
 |T6|1,1|550|611,3|570|0,450|175u3318|175u3430|175u3429|-|1,5|0,9|
@@ -512,9 +512,9 @@ Consulter l'atelier VLT ou le système de configuration pour connaître les piè
 
 <span id="page-102"></span>
 
-||**FC**|**302**||||**Freinage**|**vertical, cyc**|**le d'utilisati**|**on 40 %**|||
+||**FC**|**302**||||**Freinage**|**vertical, cycle d'utilisati**||**on 40 %**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Donnée**|**s du vari**|**ateur de f**|**réquence**|**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la ré**|**sistance de f**<br>**Référenc**|**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**<br>|
+|**Données du variateur de fréquence**||||**Rrec**|**Donn**<br>**Pbr.cont.**|**ées de la résistance de f<br>Référenc**||**reinage**<br>**e Danfoss**|**Bolt**|**Instal**<br>**Section**<br>|**lation**<br>**Thermo**<br>|
 |**Type**<br>**secteur**|**Pm**<br>**[kW]**|**Rmin**<br>**[**Ω**]**|**Rbr.nom**<br>**[**Ω**]**|**[**Ω**]**|**[kW]**|**Fil IP54**|**Borne à**<br>**vis IP21**|**Borne à**<br>**vis IP65**|**connection**<br>**IP20**|**du câble**<br>**[mm**<sup>**2**</sup>**]**|**relais**<br>**[A]**|
 |T7|1,1|620|830|630|0,360|-|175u3108|175u3109|-|1,5|0,8|
 |T7|1,5|513|600|570|0,570|-|175u3110|175u3111|-|1,5|1|
@@ -593,7 +593,7 @@ IP21 et IP65 sont avec une borne à vis pour l'extrémité de câble. Montages h
 
 <span id="page-104"></span>
 
-|||||**Flatpack IP65**|**pour convoyeur**|**s horizontaux**|
+|||||**Flatpack IP65**|**pour convoyeurs horizontaux**||
 |---|---|---|---|---|---|---|
 |**FC 301**|**Pm**|**Rmin**|**Rfr,nom**|**Rrec par élément**|**Cycle**<br>**d'utilisation**|**Référence**|
 |**T4**|**[kW]**|**[**Ω**]**|**[**Ω**]**|**[**Ω**/W]**|**[%]**|**175Uxxxx**|
@@ -612,7 +612,7 @@ IP21 et IP65 sont avec une borne à vis pour l'extrémité de câble. Montages h
 
 **Tableau 7.19 Autres flatpacks pour variateurs de fréquences avec alimentation secteur FC 301 Secteur : 380-480 V (T4)**
 
-|||||**Flatpack IP65**|**pour convoyeur**|**s horizontaux**|
+|||||**Flatpack IP65**|**pour convoyeurs horizontaux**||
 |---|---|---|---|---|---|---|
 |**FC 302**|**Pm**|**Rmin**|**Rfr,nom**|**Rrec par élément**|**Cycle**<br>**d'utilisation**|**Référence**|
 |**T5**|**[kW]**|**[**Ω**]**|**[**Ω**]**|**[**Ω**/W]**|**[%]**|**175Uxxxx**|
@@ -647,7 +647,7 @@ Les filtres harmoniques sont utilisés pour réduire les harmoniques du secteur.
 
 IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un refroidissement forcé supplémentaire est requis. Veiller à garantir un débit d'air suffisant par le filtre pendant l'installation pour empêcher la surchauffe du filtre. Un débit d'air minimum de 2 m/s est nécessaire via le filtre.
 
-|**Caractéristi**<br>**in t**|**ques de**<br>**rnt**|**Moteur**<br>**ti**|**Courant nominal du**<br>**filtre**|**N° de comma**|**nde AHF 005**|**N° de comma**|**nde AHF 010**|
+|**Caractéristi**<br>**in t**|**ques de**<br>**rnt**|**Moteur**<br>**ti**|**Courant nominal du**<br>**filtre**|**N° de commande AHF 005**||**N° de commande AHF 010**||
 |---|---|---|---|---|---|---|---|
 |**pussace e**|**e coua**|**ypque**|**50 Hz**|||||
 |**[kW]**|**[A]**|**[kW]**|**[A]**|**IP00**|**IP20**|**IP00**|**IP20**|
@@ -665,7 +665,7 @@ IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un r
 
 **Tableau 7.21 Filtres harmoniques pour 380-415 V, 50 Hz**
 
-|**Caractéristi**<br>**in t**|**ques de**<br>**rnt**|**Moteur**<br>**ti**|**Courant nominal du**<br>**filtre**|**N° de comma**|**nde AHF 005**|**N° de comma**|**nde AHF 010**|
+|**Caractéristi**<br>**in t**|**ques de**<br>**rnt**|**Moteur**<br>**ti**|**Courant nominal du**<br>**filtre**|**N° de commande AHF 005**||**N° de commande AHF 010**||
 |---|---|---|---|---|---|---|---|
 |**pussace e**|**e coua**|**ypque**|**60 Hz**|||||
 |**[kW]**|**[A]**|**[kW]**|**[A]**|**IP00**|**IP20**|**IP00**|**IP20**|
@@ -687,7 +687,7 @@ IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un r
 
 ###### Manuel de configuration
 
-|**Caractérist**<br>**in t**|**iques de**<br>**d rnt**|**Moteur**<br>**ti**<br>**Co**|**urant nominal du**<br>**filtre**|**N° de comma**|**nde AHF 005**|**N° de comma**|**nde AHF 010**|
+|**Caractérist<br>in tiques de<br>d rnt**||**Moteur<br>ti<br>Courant nominal du<br>filtre**||**N° de commande AHF 005**||**N° de commande AHF 010**||
 |---|---|---|---|---|---|---|---|
 |**pussace e**|**e coua**|**ypque**|**60 Hz**|||||
 |**[kW]**|**[A]**|**[kW]**|**[A]**|**IP00**|**IP20**|**IP00**|**IP20**|
@@ -705,7 +705,7 @@ IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un r
 
 **Tableau 7.23 Filtres harmoniques pour 440-480 V, 60 Hz**
 
-|**Caractérist**<br>**uissance et**|**iques de**<br>**de courant**|**Moteur**<br>**tiue**|**Courant nominal du**<br>**filtre**|**N° de comma**|**nde AHF 005**|**N° de comma**|**nde AHF 010**|
+|**Caractérist**<br>**uissance et**|**iques de**<br>**de courant**|**Moteur**<br>**tiue**|**Courant nominal du**<br>**filtre**|**N° de commande AHF 005**||**N° de commande AHF 010**||
 |---|---|---|---|---|---|---|---|
 |**p**||**ypq**|**60 Hz**|||||
 |**[kW]**|**[A]**|**[kW]**|**[A]**|**IP00**|**IP20**|**IP00**|**IP20**|
@@ -776,35 +776,41 @@ IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un r
 
 ###### Manuel de configuration
 
-|**Caractér**|**istiques de**|**puissance et de coura**<br>**fréquence**|**nt des varia**|**teurs de**|**Courant**|**nominal**|**du filtre**|**Fréquence**<br>**de**<br>**commuta-**<br>**tion**|**Réfé**|**rence**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|**525-6**|**00 V**|**690 V**|**525-**|**550 V**|**50 Hz**|**60 Hz**|**100 Hz**||**IP00**|**IP20/23**<sup>**1)**</sup>|
-|**[kW]**|**[A]**|**[kW]**<br>**[A]**|**[kW]**|**[A]**|**[A]**|**[A]**|**[A]**|**kHz**|||
-|0,75|1,7|1,1<br>1,6|||||||||
-|1,1|2,4|1,5<br>2,2|||||||||
-|1,5|2,7|2,2<br>3,2|-|-|4,5|4|3|4|130B7335|130B7356|
-|2,2|3,9|3,0<br>4,5|||||||||
-|3|4,9|4,0<br>5,5|||||||||
-|4|6,1|5,5<br>7,5|-|-|10|9|7|4|130B7289|130B7324|
-|5,5|9|7,5<br>10|||||||||
-|7,5|11|11<br>13|7,5|14|13|12|9|3|130B3195|130B3196|
-|11|18|15<br>18|11|19|||||||
-|15|22|18,5<br>22|15|23|28|26|21|3|130B4112|130B4113|
-|18,5|27|22<br>27|18|28|||||||
-|22|34|30<br>34|22|36|||||||
-|30|41|37<br>41|30|48|45|42|33|3|130B4114|130B4115|
-|37|52|45<br>52|37|54||||||*|
-|45|62|55<br>62|45|65|76|72|57|3|130B4116|130B4117|
-|55|83|75<br>83|55|87||||||*|
-|75|100|90<br>100|75|105|115|109|86|3|130B4118|130B4119|
-|90|131|-<br>-|90|137|165|156|124|2|130B4121|130B4124*|
-|**Tableau 7**<br>)Les numér<br>**Paramètre**|**.27 Filtre sin**<br>os de comma|**us pour variateurs de**<br>nde signalés par un * s<br>**Réglage**|**fréquence**<br>ont IP23.|**avec 525-69**|**0 V**||||||
-|14-00 Type|modulation|[1] SFAVM|||||||||
-|14-01 Fréq.<br>14-55 Filtre|commut.<br>de sortie|Configurer con<br>filtres de sortie<br>spécifiéespar<br>[2] Filtre sinus|formément<br>. Les filtres<br>le filtre indiv<br>fixe|à chaque fi<br>sinus ne pe<br>iduel.|ltre. Ils son<br>rmettent p|t répertori<br>as de fréq|és sur l'éti<br>uence de|quette du filt<br>commutation|re et dans le<br>inférieure à|manuel des<br>celles|
-|14-56 Capa|cité filtre de|sortie<br>Configurer con<br>filtres de sortie|formément<br>(obligatoir|à chaque fi<br>e uniqueme|ltre. Ils son<br>ntpour l'ex|t répertori<br> ploitation|és sur l'éti<br>FLUX).|quette du filt|re et dans le|manuel des|
-|14-57 Induc<br>sortie|tance filtre|de<br>Configurer con<br>filtres de sortie|formément<br>(obligatoir|à chaque fi<br>e uniqueme|ltre. Ils son<br>ntpour l'ex|t répertori<br> ploitation|és sur l'éti<br>FLUX).|quette du filt|re et dans le|manuel des|
+||||||||||**Fréquence**||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Caractéristiques de puissance et de courant des variateurs de**||**fréquence**||||**Courant nominal du filtre**|||**commuta-**|**de**<br>**tion**|||**Référence**||
+|**525-600 V**||**690 V**||**525-550 V**||**50 Hz**|**60 Hz**|**100 Hz**||||**IP00**||**IP20/23 1)**|
+|**[kW]**|**[A]**|**[kW]**|**[A]**|**[kW]**|**[A]**|**[A]**|**[A]**|**[A]**||**kHz**|||||
+|0,75|1,7|1,1|1,6||||||||||||
+|1,1|2,4|1,5|2,2|-|-|4,5|4|3||4|130B7335|||130B7356|
+|1,5|2,7|2,2|3,2||||||||||||
+|2,2|3,9|3,0|4,5||||||||||||
+|3|4,9|4,0|5,5||||||||||||
+|4|6,1|5,5|7,5|-|-|10|9|7||4|130B7289|||130B7324|
+|5,5|9|7,5|10||||||||||||
+|7,5|11|11|13|7,5|14|13|12|9||3|130B3195|||130B3196|
+|11|18|15|18|11|19||||||||||
+|15|22|18,5|22|15|23|28|26|21||3|130B4112|||130B4113|
+|18,5|27|22|27|18|28||||||||||
+|22|34|30|34|22|36|45|42|33||3|130B4114|||130B4115|
+|30|41|37|41|30|48||||||||||
+|37|52|45|52|37|54|76|72|57||3|130B4116|||130B4117*|
+|45|62|55|62|45|65||||||||||
+|55|83|75|83|55|87|115|109|86||3|130B4118|||130B4119*|
+|75|100|90|100|75|105||||||||||
+|90|131|-|-|90|137|165|156|124||2|130B4121|||130B4124*|
+|**Tableau 7.27 Filtre sinus pour variateurs de fréquence avec 525-690 V**|||||||||||||||
 
 1) Les numéros de commande signalés par un * sont IP23.
+
+|**Paramètre**||**Réglage**|||||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|14-00 Type modulation||[1] SFAVM|||||||||||||
+|14-01 Fréq. commut.||Configurer conformément à chaque filtre. Ils sont répertoriés sur l'étiquette du filtre et dans le manuel des<br>filtres de sortie. Les filtres sinus ne permettent pas de fréquence de commutation inférieure à celles<br>spécifiées par le filtre individuel.|||||||||||||
+|14-55 Filtre de sortie||[2] Filtre sinus fixe|||||||||||||
+|14-56 Capacité filtre de sortie||Configurer conformément à chaque filtre. Ils sont répertoriés sur l'étiquette du filtre et dans le manuel des<br>filtres de sortie (obligatoire uniquement pour l'exploitation FLUX).|||||||||||||
+|14-57 Inductance filtre de||Configurer conformément à chaque filtre. Ils sont répertoriés sur l'étiquette du filtre et dans le manuel des|||||||||||||
+|sortie||filtres de sortie (obligatoire uniquement pour l'exploitation FLUX).|||||||||||||
 
 **Tableau 7.28 Réglage des paramètres pour l'exploitation avec un filtre sinus**
 

@@ -316,13 +316,15 @@ Select the Dry-Run Response.
 
 <span id="page-220"></span>
 
-|**Data Type:**<br>he following are the|UINT<br>selections for the parameter.|**Access Type:**<br>Read/Write|
-|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|3|Warning|The drive issues a warning.|
-|9|Fault, Ramp down to stop|Event will trigger fault state, motor ramped to stop and entry<br>added to event history log.|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|3|Warning|The drive issues a warning.||
+|9|Fault, Ramp down to stop|Event will trigger fault state, motor ramped to stop and entry<br>added to event history log.||
 
 ### P 5.31.1.5.3 Dry-Run Delay
 
@@ -664,14 +666,16 @@ Shows running hours of fixed-speed pump 4.
 
 |**Parameter Number:**|5353|**Unit:**|h|
 |---|---|---|---|
-|**Data Type:**<br>5.31.2.1.12 Fixed-S|UDINT<br>peed Pump 5 Running Hours|**Access Type:**|Read/Write|
-|hows running hours o<br>**Default Value:**|f fixed-speed pump 5.<br>0|**Parameter Type:**|Range (0 — 1000000)|
-|**Parameter Number:**|5354|**Unit:**|h|
 |**Data Type:**|UDINT|**Access Type:**|Read/Write|
 
 ### P 5.31.2.1.12 Fixed-Speed Pump 5 Running Hours
 
 Shows running hours of fixed-speed pump 5.
+
+|**Default Value:**|0|**Parameter Type:**|Range (0 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|5354|**Unit:**|h|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
 
 ### P 5.31.2.1.13 Fixed-Speed Pump 1 Number of Starts
 

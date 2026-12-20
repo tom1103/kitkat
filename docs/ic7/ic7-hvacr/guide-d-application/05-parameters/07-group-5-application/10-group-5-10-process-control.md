@@ -454,15 +454,17 @@ Select the digital input used as bit 0 addressing the preset reference.
 
 <span id="page-199"></span>
 
-|**Data Type:**<br>UINT<br>5.10.3.11 Preset Process Ref. Bit 1 Input<br>elect the digital input used as bit 1 addressing the preset reference.|**Access Type:**|Read/Write|
-|---|---|---|
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|**Parameter Number:**<br>6035|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.10.3.11 Preset Process Ref. Bit 1 Input
 
 Select the digital input used as bit 1 addressing the preset reference.
+
+|**Default Value:**|–|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6035|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 ### P 5.10.3.12 Preset Process Ref. Bit 2 Input
 
@@ -575,35 +577,41 @@ Set the fieldbus reference scale equal to 100% reference.
 
 <span id="page-201"></span>
 
-|**Data Type:**|REAL|**Access Type:**<br>Read/Write|
-|---|---|---|
-|Group 5.10.4 Feed<br>5.10.4.1 Feedback<br>elect the function to<br>**Default Value:**|back<br>Mode<br>combine feedback 1 and feedback 2.<br>0 (Feedback 1)|**Parameter Type:**<br>Selection|
-|**Parameter Number:**|6106|**Unit:**<br>–|
-|**Data Type:**|UINT|**Access Type:**<br>Read/Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|Feedback 1|Use value from feedback source 1 only.|
-|1|Feedback 2|Use value from feedback source 2 only.|
-|2|Feedback 3||
-|3|Sum (All Active Feedbacks)||
-|4|Difference (Feedback 1 - Feedback 2)||
-|5|Minimum (All active feedbacks)||
-|6|Maximum (All active feedbacks)||
-|7|Average (All active feedbacks)||
-|8|Multi Zone Minimum|In this mode the references in a multi zone configuration are<br>handled as minimum. If one feedback is below its reference, that<br>zone will be actively controlled.|
-|9<br>5.10.4.2 Feedback<br>elect the type of feed|Multi Zone Maximum<br>1 Type<br>back.|In this mode the references in a multi zone configuration are<br>handled as maximum. If one feedback is above its reference, that<br>zone will be actively controlled.|
-|**Default Value:**|1 (Analog Feedback Terminal)|**Parameter Type:**<br>Selection|
-|**Parameter Number:**|6021|**Unit:**<br>–|
-|**Data Type:**|UINT|**Access Type:**<br>Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ## Group 5.10.4 Feedback P 5.10.4.1 Feedback Mode
 
 Select the function to combine feedback 1 and feedback 2.
 
+|**Default Value:**|0 (Feedback 1)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6106|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Feedback 1|Use value from feedback source 1 only.||
+|1|Feedback 2|Use value from feedback source 2 only.||
+|2|Feedback 3|||
+|3|Sum (All Active Feedbacks)|||
+|4|Difference (Feedback 1 - Feedback 2)|||
+|5|Minimum (All active feedbacks)|||
+|6|Maximum (All active feedbacks)|||
+|7|Average (All active feedbacks)|||
+|8|Multi Zone Minimum|In this mode the references in a multi zone configuration are<br>handled as minimum. If one feedback is below its reference, that<br>zone will be actively controlled.||
+|9|Multi Zone Maximum|In this mode the references in a multi zone configuration are<br>handled as maximum. If one feedback is above its reference, that<br>zone will be actively controlled.||
 
 ### P 5.10.4.2 Feedback 1 Type
 
 Select the type of feedback.
+
+|**Default Value:**|1 (Analog Feedback Terminal)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6021|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 

@@ -49,7 +49,7 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 <span id="page-347"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action d**|**e**|
+|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
 |---|---|---|---|---|---|---|---|
 |**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**|**ment**|**l’ondule**<br>**hâcheu**<br>**nage**|**ur et du**<br>**r de frei-**|
 |||||**I**<br>**W**|**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
@@ -83,7 +83,7 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 <span id="page-349"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action d**|**e**|
+|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
 |---|---|---|---|---|---|---|---|
 |**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**<br>**I**<br>**W**|**ment**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheu**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**r de frei-**<br>**Frein**|
 |0x3221|4146|Tension bus CC faible|La tension du bus CC est inférieure à la<br>plage de fonctionnement normale. Essayer<br>d’activer la protection contre les sous-ten-<br>sions pour maintenir le variateur en fonction-<br>nement aussi longtemps que possible.|X|X|C|C|
@@ -144,7 +144,7 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 <span id="page-353"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action d**|**e**|
+|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
 |---|---|---|---|---|---|---|---|
 |**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**<br>**I**<br>**W**|**ment**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheur**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**de frei-**<br>**Frein**|
 |0x4320|4116|Température basse mo-<br>dule de puissance|La température de l’air interne du variateur<br>est inférieure à la plage de fonctionnement<br>normale. Le variateur fonctionne à une tem-<br>pérature ambiante trop basse. Envisager un<br>élément chauffant externe pour éviter cet<br>avertissement ou ce défaut.|X|X|C|C|
@@ -222,7 +222,7 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 <span id="page-357"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action d**|**e**|
+|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action de**||
 |---|---|---|---|---|---|---|
 |**de**|**(déci-**|||**d'événement**|**l’ondule**|**ur et du**|
 |**groupe**<br>**(Hex)**|**mal)**||||**hâcheu**<br>**nage**|**r de frei-**|
@@ -354,7 +354,7 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 <span id="page-365"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action d**|**e**|
+|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action de**||
 |---|---|---|---|---|---|---|
 |**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**<br>**I**<br>**W**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheur**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**de frei-**<br>**Frein**|
 |0x8100|4258|Configuration bus de ter-<br>rain non valide|Détection d’un problème dû à une configu-<br>ration non valide de la connexion au bus de<br>terrain. Fonctionnalités non prises en charge<br>par l’appareil, non concordance entre les<br>fonctionnalités configurées et celles réelle-<br>ment disponibles ou modules non dispo-<br>nibles sur cet appareil. Voir les détails supplé-<br>mentaires.|X<br>X|||
@@ -372,7 +372,7 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 <span id="page-366"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action d**|**e**|
+|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
 |---|---|---|---|---|---|---|---|
 |**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**<br>**I**<br>**W**<br>**F**|**PF**|**l’ondule**<br>**hâcheur**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**de frei-**<br>**Frein**|
 |0x81FD|4270|Aucune connexion Mod-<br>bus TCP|Aucune communication Modbus TCP n’est<br>actuellement établie. Cette erreur peut se<br>produire avant l’établissement de la première<br>connexion, ou en cas d’interruption de toutes<br>les connexions (de manière perturbatrice ou<br>non).|X||||
@@ -418,7 +418,7 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 <span id="page-369"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action d**|**e**|
+|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
 |---|---|---|---|---|---|---|---|
 |**de**|**(déci-**|||**d'événe**|**ment**|**l’ondule**|**ur et du**|
 |**groupe**<br>**(Hex)**|**mal)**|||||**hâcheur**<br>**nage**|**de frei-**|

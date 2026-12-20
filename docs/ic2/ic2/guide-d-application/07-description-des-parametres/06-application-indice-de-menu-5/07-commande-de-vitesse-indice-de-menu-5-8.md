@@ -47,15 +47,17 @@ Sélectionner si les limites directionnelles sont activées. Lorsque les limites
 
 <span id="page-172"></span>
 
-|**Numéro de**<br>490|**Unité :**|–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**<br>enum|**Type d’accès :**|Lecture/écriture|
-|oici les sélections pour le paramètre :<br>**Numéro de sélection**|**Nom de la sélection**||
-|0|Désactivé||
-|1|du frein||
+|**Numéro de**|490|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre :
+
+|**Numéro de sélection**||**Nom de la sélection**||
+|---|---|---|---|
+|0||Désactivé||
+|1||du frein||
 
 ### P 5.8.5 Vitesse limite positive [Hz]
 

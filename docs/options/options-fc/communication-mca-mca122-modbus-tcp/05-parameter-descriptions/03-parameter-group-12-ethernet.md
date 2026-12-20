@@ -262,43 +262,40 @@ IP addresses of currently active supervisors.
 
 VLT® Modbus TCP MCA 122 > Programming Guide > Parameter Descriptions
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[590]|Digital & relay bus control||
-|[593]|Pulse out #27 bus control||
-|[595]|Pulse out #29 bus control||
-|[597]|Pulse out #30/6 bus control||
-|[615]|Terminal 53 high ref./feedb. value||
-|[625]|Terminal 54 high ref./feedb. value||
-|[653]|Term 42 output bus ctrl||
-|[663]|Terminal X30/8 bus control||
-|[673]|Terminal X45/1 bus control||
-|[683]|Terminal X45/3 bus control||
-|[702]|Speed PID proportional gain||
-|||NOTE:This option is only available in FC 302.|
-|[703]|Speed PID integral time||
-|||NOTE:This option is only available in FC 302.|
-|[704]|Speed PID feed forward factor||
-|||NOTE:This option is only available in FC 302.|
-|[748]|PCD feed forward||
-|||NOTE:This option is only available in FC 302.|
-|[890]|Bus jog 1speed||
-|[891]|Bus jog 2 speed||
-|[894]|Bus feedback 1||
-|[895]|Bus feedback 2||
-|[896]|Bus feedback 3||
-|[1444]|d-axis reference gain||
-|[1680]|Fieldbus CTW 1||
-|[1682]|Fieldbus REF 1||
-|[1685]|FC port CTW 1||
-|[1686]|FC port REF 1||
-|[1728]|SSI status bits||
-|2-22 Process Dat|a Config Read|NOTE:This option is only available in FC 302.|
-|**Default value:**|–|**Parameter type:**<br>Option, Array [20]|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint16|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[590]|Digital & relay bus control||||
+|[593]|Pulse out #27 bus control||||
+|[595]|Pulse out #29 bus control||||
+|[597]|Pulse out #30/6 bus control||||
+|[615]|Terminal 53 high ref./feedb. value||||
+|[625]|Terminal 54 high ref./feedb. value||||
+|[653]|Term 42 output bus ctrl||||
+|[663]|Terminal X30/8 bus control||||
+|[673]|Terminal X45/1 bus control||||
+|[683]|Terminal X45/3 bus control||||
+|[702]|Speed PID proportional gain||NOTE: This option is only available in FC 302.||
+|[703]|Speed PID integral time||NOTE: This option is only available in FC 302.||
+|[704]|Speed PID feed forward factor||NOTE: This option is only available in FC 302.||
+|[748]|PCD feed forward||NOTE: This option is only available in FC 302.||
+|[890]|Bus jog 1speed||||
+|[891]|Bus jog 2 speed||||
+|[894]|Bus feedback 1||||
+|[895]|Bus feedback 2||||
+|[896]|Bus feedback 3||||
+|[1444]|d-axis reference gain||||
+|[1680]|Fieldbus CTW 1||||
+|[1682]|Fieldbus REF 1||||
+|[1685]|FC port CTW 1||||
+|[1686]|FC port REF 1||||
+|[1728]|SSI status bits||NOTE: This option is only available in FC 302.||
 
 ### 12-22 Process Data Config Read
+
+|**Default value:**|–|**Parameter type:**||Option, Array [20]|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||–|
+|**Data type:**|Uint16|**Change during operation:**||True|
 
 <span id="page-60"></span>
 
@@ -661,14 +658,16 @@ Enables/disables the built-in FTP server.
 
 <span id="page-68"></span>
 
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|---|---|---|
-|**Data type:**<br>nables/disables t|Uint8<br>he built-in HTTP (web) server.|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|Disabled|Disable the built-in HTTP (web) server.|
-|[1]|Enabled|Enable the built-in HTTP (web) server.|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|---|---|---|---|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Enables/disables the built-in HTTP (web) server.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Disabled|Disable the built-in HTTP (web) server.||
+|[1]|Enabled|Enable the built-in HTTP (web) server.||
 
 ### 12-82 SMTP Service
 

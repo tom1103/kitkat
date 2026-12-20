@@ -414,7 +414,7 @@ S'il est impossible d'exécuter l'ordre, l'esclave envoie la réponse « 0111 Or
 
 Les bits 12 à 15 sont utilisés pour le transfert d'ordres de paramètres du maître à l'esclave ainsi que pour la réponse traitée par l'esclave et renvoyée au maître.
 
-|**Num**|**éro bi**|**t**||**Ordre de paramètre**|
+|**Numéro bit**||||**Ordre de paramètre**|
 |---|---|---|---|---|
 |**15**|**14**|**13**|**12**||
 |0|0|0|0|Pas d'ordre.|
@@ -439,7 +439,7 @@ Seul l'octet de poids faible est utilisé comme un indice.
 
 ### 14.5.10 Valeur du paramètre (PWE)
 
-|**Num**|**éro bi**|**t**||**Réponse**|
+|**Numéro bit**||||**Réponse**|
 |---|---|---|---|---|
 |**15**|**14**|**13**|**12**||
 |0|0|0|0|Pas de réponse.|
@@ -832,14 +832,17 @@ Pour plus d'informations sur la structure d'une réponse d'exception, se reporte
 
 ### 14.10.2 Stockage des données
 
-|**Code**|**Nom**|**Signification**|14.10.2 Stockage des données|
+|**Code**|**Nom**|**Signiﬁcation**||
 |---|---|---|---|
-|1|Fonction non<br>autorisée|Le code de fonction reçu dans la requête<br>ne correspond pas une action autorisée<br>pour le serveur (ou esclave). Ce code peut<br>venir du fait que le code de fonction n'est<br>applicable qu'à des dispositifs plus récents<br>et n'a pas été implémenté dans l'unité<br>sélectionnée. Cela peut également<br>signifier que le serveur (ou esclave) est<br>dans un état incorrect pour traiter une<br>demande de ce type, par exemple parce<br>qu'il n'est pas configuré pour renvoyer les<br>valeurs du registre.|La bobine 65 décimal détermine si les données écrites sur<br>le variateur sont enregistrées sur l'EEPROM et sur la RAM<br>(bobine 65 = 1) ou uniquement sur la RAM<br>(bobine 65 = 0).<br>14.10.3 IND<br>L'indice de tableau est réglé sur le registre de maintien 9 et<br>utilisé lors de l'accès aux paramètres de tableau.<br>|
-|2|Adresse de<br>données<br>illégale|L'adresse de données reçue dans la<br>requête n'est pas une adresse autorisée<br>pour le serveur (ou esclave). Plus spécifi-<br>quement, la combinaison du numéro de<br>référence et de la longueur du transfert<br>n'est pas valide. Pour un contrôleur avec<br>100 registres, une requête avec offset de<br>96 et longueur de 4 peut réussir, une<br>requête avec offset de 96 et longueur de<br>5 génère l'exception 02.|14.10.4 Blocs de texte<br>On accède aux paramètres stockés sous forme de chaînes<br>de texte comme on le fait pour les autres paramètres. La<br>taille maximum d'un bloc de texte est de 20 caractères. Si<br>une demande de lecture d'un paramètre contient plus de<br>caractères que n'en contient le paramètre, la réponse est<br>tronquée. Si la demande de lecture d'un paramètre<br>contient moins de caractères que n'en contient le<br>paramètre, la réponse comporte des espaces.|
-|3|Valeur de<br>données<br>illégale|Une valeur contenue dans le champ de<br>données de la requête n'est pas autorisée<br>pour le serveur (esclave). Ce code signale<br>une erreur dans la structure du reste<br>d'une requête complexe, p. ex. la<br>longueur impliquée est incorrecte. Cela<br>NE signifie PAS spécifiquement qu'un<br>élément de données envoyé pour<br>stockage dans un registre présente une<br>valeur en dehors de l'attente du<br>programme d'application, puisque le<br>protocole Modbus n'a pas connaissance<br>de la signification d'une valeur particulière<br>dans un registre particulier.|14.10.5 Facteur de conversion<br>Une valeur de paramètre ne pouvant être transmise que<br>sous la forme d'un nombre entier, il faut utiliser un facteur<br>de conversion pour transmettre des chiffres à décimales.<br>Voir lechapitre 14.6 RS485 : Exemples de paramètres du<br>protocole FC.<br>14.10.6 Valeurs de paramètre<br>**Types de données standard**<br>Les types de données standard sont int16, int32, uint8,<br>uint16 et uint32 Ils sont stockés comme 4x registres|
-|4|Échec du<br>dispositif<br>esclave|Une erreur irréparable s'est produite alors<br>que le serveur (ou esclave) tentait<br>d'effectuer l'action demandée.|.<br>(40001-4FFFF). Les paramètres sont lus à l'aide de la<br>fonction 03 Hex Lecture registres de maintien. Ils sont<br>'      i|
+|1|Fonction non<br>autorisée|Le code de fonction reçu dans la requête<br>ne correspond pas une action autorisée<br>pour le serveur (ou esclave). Ce code peut<br>venir du fait que le code de fonction n'est<br>applicable qu'à des dispositifs plus récents<br>et n'a pas été implémenté dans l'unité<br>sélectionnée. Cela peut également<br>signiﬁer que le serveur (ou esclave) est<br>dans un état incorrect pour traiter une<br>demande de ce type, par exemple parce<br>qu'il n'est pas conﬁguré pour renvoyer les|La bobine 65 décimal détermine si les données écrites sur<br>le variateur sont enregistrées sur l'EEPROM et sur la RAM<br>(bobine 65 = 1) ou uniquement sur la RAM<br>(bobine 65 = 0).<br>14.10.3 IND<br>L'indice de tableau est réglé sur le registre de maintien 9 et<br>utilisé lors de l'accès aux paramètres de tableau.|
+|2|Adresse de<br>données<br>illégale|valeurs du registre.<br>L'adresse de données reçue dans la<br>requête n'est pas une adresse autorisée<br>pour le serveur (ou esclave). Plus spéciﬁ-<br>quement, la combinaison du numéro de<br>référence et de la longueur du transfert<br>n'est pas valide. Pour un contrôleur avec<br>100 registres, une requête avec oﬀset de<br>96 et longueur de 4 peut réussir, une<br>requête avec oﬀset de 96 et longueur de<br>5 génère l'exception 02.|14.10.4 Blocs de texte<br>On accède aux paramètres stockés sous forme de chaînes<br>de texte comme on le fait pour les autres paramètres. La<br>taille maximum d'un bloc de texte est de 20 caractères. Si<br>une demande de lecture d'un paramètre contient plus de<br>caractères que n'en contient le paramètre, la réponse est<br>tronquée. Si la demande de lecture d'un paramètre<br>contient moins de caractères que n'en contient le<br>paramètre, la réponse comporte des espaces.|
+|3|Valeur de<br>données<br>illégale|Une valeur contenue dans le champ de<br>données de la requête n'est pas autorisée<br>pour le serveur (esclave). Ce code signale<br>une erreur dans la structure du reste<br>d'une requête complexe, p. ex. la<br>longueur impliquée est incorrecte. Cela<br>NE signiﬁe PAS spéciﬁquement qu'un<br>élément de données envoyé pour<br>stockage dans un registre présente une<br>valeur en dehors de l'attente du<br>programme d'application, puisque le<br>protocole Modbus n'a pas connaissance<br>de la signiﬁcation d'une valeur particulière|14.10.5 Facteur de conversion<br>Une valeur de paramètre ne pouvant être transmise que<br>sous la forme d'un nombre entier, il faut utiliser un facteur<br>de conversion pour transmettre des chiﬀres à décimales.<br>Voir le chapitre 14.6 RS485 : Exemples de paramètres du<br>protocole FC .<br>14.10.6 Valeurs de paramètre<br>**Types de données standard**|
 
 Les types de données standard sont int16, int32, uint8, uint16 et uint32. Ils sont stockés comme 4x registres (40001-4FFFF). Les paramètres sont lus à l'aide de la fonction 03 Hex Lecture registres de maintien. Ils sont écrits à l'aide de la fonction 6 HEX Prédéfinir registre unique pour un registre (16 bits) et de la fonction 10 HEX Prédéfinir registres multiples pour deux registres (32 bits). Les tailles lisibles vont d'un registre (16 bits) à 10 registres (20 caractères).
+
+|||dans un registre particulier.||
+|---|---|---|---|
+|4|Échec du<br>dispositif<br>esclave|Une erreur irréparable s'est produite alors<br>que le serveur (ou esclave) tentait<br>d'eﬀectuer l'action demandée.||
 
 **Tableau 14.19 Codes d'exceptions Modbus**
 
@@ -2056,28 +2059,17 @@ Modulation automatique de la fréquence de commutation ...... 21
 
 ## U
 
-|UL|
-|---|
-|Marque d'homologation.................................................................. 9|
-|Protection nominale des boîtiers............................................... 10<br>V|
-|Variateur|
-|Commande...................................................................................... 213|
-|Dimensionnements puissance............................................. 12, 13|
-|Exigences de dégagement......................................................... 153|
-|Système de configuration.......................................................... 213|
-|Vue d'ensemble......................................................................... 12, 13|
-|Ventilateurs|
-|Alimentation externe................................................................... 163|
-|Débit d'air requis........................................................................... 153|
-|à température contrôlée............................................................... 21|
-|Versions logicielles............................................................................. 217|
-|Vitesse|
-|Configuration de câblage pour l’accélération/la décéléra-<br>tion...... 208|
-|Configuration de câblage pour la référence de vitesse... 208<br>Contrôle............................................................................................ 200|
-|Retour PID........................................................................................ 200|
-|Vue d'ensemble du protocole....................................................... 224|
+|UL|Marque d'homologation.................................................................. 9<br>Protection nominale des boîtiers............................................... 10||
+|---|---|---|
 
 ## V
+
+|Variateur|Commande...................................................................................... 213<br>Dimensionnements puissance............................................. 12, 13<br>Exigences de dégagement......................................................... 153<br>Système de conﬁguration.......................................................... 213<br>Vue d'ensemble......................................................................... 12, 13||
+|---|---|---|
+|Ventilateurs|Alimentation externe................................................................... 163<br>Débit d'air requis........................................................................... 153<br>à température contrôlée............................................................... 21||
+|Versions logicielles............................................................................. 217|||
+|Vitesse|Conﬁguration de câblage pour l’accélération/la décéléra-<br>Conﬁguration de câblage pour la référence de vitesse... 208<br>Contrôle............................................................................................ 200<br>Retour PID........................................................................................ 200|tion...... 208|
+|Vue d'ensemble du protocole....................................................... 224|||
 
 <span id="page-250"></span>
 

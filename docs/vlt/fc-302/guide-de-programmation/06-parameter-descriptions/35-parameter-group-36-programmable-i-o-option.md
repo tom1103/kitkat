@@ -55,21 +55,25 @@ Select the output mode of analog terminal X49/3.
 
 |**Setup:**|All setups|**Conversion index:**|–|
 |---|---|---|---|
-|**Data type:**<br>elect the output m|Uint8<br>ode of analog terminal X49/5.|**Change during operation:**|True|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
+Select the output mode of analog terminal X49/5.
+
 |**Option**|**Name**|**Description**||
+|---|---|---|---|
 |[0]|Current|||
 |[1]*|Voltage|||
 |[2]|PT1000 [°C]|||
 |[3]|PT1000 [°F]|||
 |[4]|Ni 1000 [°C]|||
-|[5]<br>6-03 Term. X49/|Ni 1000 [°F]<br>7 Mode|||
-|**Default value:**|[0] Voltage 0–10 V|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-
-Select the output mode of analog terminal X49/5.
+|[5]|Ni 1000 [°F]|||
 
 ### 36-03 Term. X49/7 Mode
+
+|**Default value:**|[0] Voltage 0–10 V|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the output mode of analog terminal X49/7.
 
@@ -81,13 +85,15 @@ Select the output mode of analog terminal X49/7.
 |[3]|Current 4–20mA||
 |[4]|Digital||
 
-|||NOTE:This option is only av|ailable in FC 302.|
-|---|---|---|---|
-|6-04 Term. X49/9<br>**Default value:**|Mode<br>[0] Voltage 0–10V|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+||||NOTE: This option is only available in FC 302.||
+|---|---|---|---|---|
 
 ### 36-04 Term. X49/9 Mode
+
+|**Default value:**|[0] Voltage 0–10V|**Parameter type:**||Option|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||True|
 
 Select the output mode of analog terminal X49/9.
 
@@ -376,36 +382,38 @@ Select the functionality of terminal X49/7.
 
 <span id="page-690"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[103]|Motor current|The value is taken from parameter16-37 Inv. Max. Current. The<br>inverter maximum current (160% current) is equal to 20 mA.<br>**Example:**Inverter normal current (11 kW) is 24 A. 160<br>%=38.4 A. Motor normal current is 22 A, the readout is<br>11.46 mA.<br>When the normal motor current is equal to 20 mA, the output<br>setting of parameter6-52 Terminal 42 Output Max Scale<br>is:|
-|[104]|Torque rel to limit|The torque setting is related to the setting in parameter4-16<br>Torque Limit Motor Mode.|
-|[105]|Torque relate to rated|The torque is related to the motor torque setting.|
-|[106]|Power|Taken from parameter1-20 Motor Power [kW].|
-|[107]|Speed|Taken from parameter3-03 Maximum Reference. 20 mA equals<br>the value in parameter3-03 Maximum Reference.|
-|[108]|Torque|Torque reference related to 160% torque.|
-|[109]|Max out freq|0 Hz = 0 mA, parameter4-19 Max Output Frequency= 20 mA.|
-|[113]|PID clamped output||
-|[117]|Shaft power||
-|[119]|Torque % lim||
-|[123]|Speed both dir||
-|[139]|Bus ctrl|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.|
-|[141]|Bus ctrl t.o.|Parameter4-54 Warning Reference Lowdefines the behavior of<br>the analog output in case of fieldbus timeout.|
-|[147]|Main act val||
-|[158]|Motor Volt.||
-|[254]|DC link||
-|6-41 Terminal X4<br>**Default value:**|9/7 Digital Output<br>[0] No operation|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|No operation||
-|[1]|Control ready||
-|[2]|Drive ready||
-|[3]|Drive rdy/rem ctrl||
-|[4]|Enable/no warning||
-|[5]|Running||
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[103]|Motor current|The value is taken from parameter 16-37 Inv. Max. Current . The<br>inverter maximum current (160% current) is equal to 20 mA.<br>**Example:** Inverter normal current (11 kW) is 24 A. 160<br>%=38.4 A. Motor normal current is 22 A, the readout is<br>11.46 mA.<br>When the normal motor current is equal to 20 mA, the output<br>setting of parameter 6-52 Terminal 42 Output Max Scale<br>is:||
+|[104]|Torque rel to limit|The torque setting is related to the setting in parameter 4-16<br>Torque Limit Motor Mode .||
+|[105]|Torque relate to rated|The torque is related to the motor torque setting.||
+|[106]|Power|Taken from parameter 1-20 Motor Power [kW] .||
+|[107]|Speed|Taken from parameter 3-03 Maximum Reference . 20 mA equals<br>the value in parameter 3-03 Maximum Reference .||
+|[108]|Torque|Torque reference related to 160% torque.||
+|[109]|Max out freq|0 Hz = 0 mA, parameter 4-19 Max Output Frequency = 20 mA.||
+|[113]|PID clamped output|||
+|[117]|Shaft power|||
+|[119]|Torque % lim|||
+|[123]|Speed both dir|||
+|[139]|Bus ctrl|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.||
+|[141]|Bus ctrl t.o.|Parameter 4-54 Warning Reference Low defines the behavior of<br>the analog output in case of fieldbus timeout.||
+|[147]|Main act val|||
+|[158]|Motor Volt.|||
+|[254]|DC link|||
 
 36-41 Terminal X49/7 Digital Output
+
+|**Default value:**|[0] No operation|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]*|No operation|||
+|[1]|Control ready|||
+|[2]|Drive ready|||
+|[3]|Drive rdy/rem ctrl|||
+|[4]|Enable/no warning|||
+|[5]|Running|||
 
 <span id="page-691"></span>
 

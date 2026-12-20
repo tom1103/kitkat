@@ -125,14 +125,16 @@ Select the output filter type.
 
 <span id="page-121"></span>
 
-|**Parameter Number:**|5501|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**|UINT|**Access Type:**<br>Read/Conditional Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|None|No output filter connected.|
-|1|Sine-wave Filter|When using a sine-wave filter, the maximum output current of the<br>drive might be reduced to protect the filter and drive. Check and<br>correct the values for filter capacitance and inductance.|
+|**Parameter Number:**|5501|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|None|No output filter connected.||
+|1|Sine-wave Filter|When using a sine-wave filter, the maximum output current of the<br>drive might be reduced to protect the filter and drive. Check and<br>correct the values for filter capacitance and inductance.||
 
 #### P 3.5.2 Filter Capacitance
 

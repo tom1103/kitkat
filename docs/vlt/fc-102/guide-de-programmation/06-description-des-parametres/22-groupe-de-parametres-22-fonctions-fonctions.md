@@ -217,21 +217,17 @@ Démarrage de la configuration automatique des données de puissance pour régle
 
 <span id="page-497"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0*]|Inactif||
-|[1]|Activé||
-|||REMARQUE :Effectuer la configuration auto lorsque le système a<br>atteint sa température de service normale.|
-|||REMARQUE :Il est important de régler leparamètre 4-13 Vit.mot.,<br>limite supér. [tr/min]ou leparamètre 4-14 Vitesse moteur limite haute<br>[Hz]sur la vitesse de fonctionnement maximale du moteur.|
-|||REMARQUE :Effectuer la configuration auto avant de configurer<br>le régulateur PI intégré car les réglages sont réinitialisés lors du passage<br>de boucle fermée à boucle ouverte auparamètre 1-00 Mode Config.|
-|||REMARQUE :Procéder à l’ajustement en utilisant les mêmes<br>réglages dans leparamètre 1-03 Caract.coupleque ceux pour<br>l’exploitation ultérieure.|
-|||Une séquence de configuration automatique est activée, réglant<br>automatiquement la vitesse à environ 50 % et 85 % de la vitesse<br>nominale du moteur (paramètre 4-13 Vit.mot., limite supér. [tr/<br>min]etparamètre 4-14 Vitesse moteur limite haute [Hz]). À ces 2<br>vitesses, la puissance consommée est automatiquement mesurée<br>et enregistrée.<br>Avant d’activer la configuration auto :<br>l<br>Fermer les vannes afin de créer une condition d’absence de<br>débit.<br>l<br>Régler le variateur en boucle ouverte (paramètre 1-00<br>Mode Config.). Il est également important de configurer le<br>paramètre 1-03 Caract.couple.|
-|2-21 Détect.puiss.<br>Valeur par défaut :|faible<br>[0] Désactivé|Type de paramètre :<br>Option|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>Vrai|
-|||l’exploitation :|
+|**Option**|**Nom**|**Description**|||
+|---|---|---|---|---|
+|[0*]|Inactif||||
+|[1]|Activé|atteint sa température de service normale.<br>limite supér. [tr/min] ou le paramètre 4-14 Vitesse moteur limite haute<br>[Hz] sur la vitesse de fonctionnement maximale du moteur.<br>le régulateur PI intégré car les réglages sont réinitialisés lors du passage<br>de boucle fermée à boucle ouverte au paramètre 1-00 Mode Config .<br>réglages dans le paramètre 1-03 Caract.couple que ceux pour<br>l’exploitation ultérieure.<br>Une séquence de configuration automatique est activée, réglant<br>automatiquement la vitesse à environ 50 % et 85 % de la vitesse<br>nominale du moteur ( paramètre 4-13 Vit.mot., limite supér. [tr/<br>min] et paramètre 4-14 Vitesse moteur limite haute [Hz] ). À ces 2<br>vitesses, la puissance consommée est automatiquement mesurée<br>et enregistrée.<br>Avant d’activer la configuration auto :<br>l<br>l|REMARQUE : Effectuer la configuration auto lorsque le système a<br>REMARQUE : Il est important de régler le paramètre 4-13 Vit.mot.,<br>REMARQUE : Effectuer la configuration auto avant de configurer<br>REMARQUE : Procéder à l’ajustement en utilisant les mêmes<br>Fermer les vannes afin de créer une condition d’absence de<br>débit.<br>Régler le variateur en boucle ouverte ( paramètre 1-00<br>Mode Config. ). Il est également important de configurer le<br>paramètre 1-03 Caract.couple .||
 
 #### 22-21 Détect.puiss.faible
+
+|Valeur par défaut :|[0] Désactivé|Type de paramètre :||Option|
+|---|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :||–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :||Vrai|
 
 Utiliser ce paramètre pour activer/désactiver la détection d’absence de débit sur la base de la puissance du moteur mesurée.
 
@@ -813,10 +809,10 @@ Règle la durée de fonctionnement minimum après une commande de démarrage nor
 
 **REMARQUE**
 
-|Ce paramètre fonc|tionne uniquement dans les systè|mes à contrôle PID inversé.||
+|Ce paramètre fonctionne uniquement dans les systèmes à contrôle PID inversé.||||
 |---|---|---|---|
 |**Option**|**Nom**|**Description**||
-|[0]*|Désactivé|Le retour n’annule pas le tem|ps de fonctionnement minimum.|
+|[0]*|Désactivé|Le retour n’annule pas le temps de fonctionnement minimum.||
 |[1]|Activé|Le retour annule le temps de|fonctionnement minimum.|
 |22-79 Valeur annul|. tps de fct min.|||
 |Valeur par défaut :|0 ProcessCtrlUnit|Type de paramètre :|Plage, -999999,999 à<br>999999,999 ProcessCtrlUnit|

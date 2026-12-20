@@ -434,14 +434,16 @@ Set the frequency representing 0% of the signal.
 
 |**Parameter Number:**|2045|**Unit:**|Hz|
 |---|---|---|---|
-|**Data Type:**<br>9.4.4.8 T15 Pulse M<br>et the frequency repr|REAL<br>ax. Frequency<br>esenting 100% of the signal.|**Access Type:**|Read/Write|
-|**Default Value:**|110000|**Parameter Type:**|Range (0 — 110000)|
-|**Parameter Number:**|2046|**Unit:**|Hz|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.4.4.8 T15 Pulse Max. Frequency
 
 Set the frequency representing 100% of the signal.
+
+|**Default Value:**|110000|**Parameter Type:**|Range (0 — 110000)|
+|---|---|---|---|
+|**Parameter Number:**|2046|**Unit:**|Hz|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 9.4.4.9 T15 Digital Output Logic
 
@@ -493,16 +495,18 @@ Select the mode for the terminal.
 
 <span id="page-330"></span>
 
-|**Data Type:**|UINT|**Access Type:**<br>Read/Write|
-|---|---|---|
-|he following are the<br>**Selection Number**|selections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|Inactive||
-|1|Digital Output|Configures the terminal as boolean output true/false.|
-|2|Pulse Output|Configures the terminal as analog output based on pulse<br>frequency.|
-|3|Digital input|The terminal is configured as boolean input (true/false).|
-|4|Pulse input|The terminal is configured as pulse input. The frequency<br>represents an analog value.|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Inactive|||
+|1|Digital Output|Configures the terminal as boolean output true/false.||
+|2|Pulse Output|Configures the terminal as analog output based on pulse<br>frequency.||
+|3|Digital input|The terminal is configured as boolean input (true/false).||
+|4|Pulse input|The terminal is configured as pulse input. The frequency<br>represents an analog value.||
 
 #### P 9.4.5.2 T16 Signal Inversion
 

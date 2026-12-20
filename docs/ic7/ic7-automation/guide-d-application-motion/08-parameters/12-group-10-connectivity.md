@@ -182,13 +182,15 @@ Enable or disable Ethernet port X0. Disabling Ethernet ports in a product is a b
 
 <span id="page-411"></span>
 
-|**Data Type:**<br>he following are the|DINT<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|DINT|**Access Type:**|Read/Write|
 |---|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|1|Enabled|Enables the function.||
-|2|Disabled|Disables the function.||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|1|Enabled|Enables the function.||
+|2|Disabled|Disables the function.||
 
 ### 8.12.2.5 Group 10.2.5 Ethernet port X1
 

@@ -29,7 +29,7 @@ Sur l'Illustration 10.28, un transformateur est connecté côté primaire à un 
 
 **Tableau 10.41 Abréviations associées aux harmoniques**
 
-||**Courant**<br>**fondamental**<br>**(I1)**|**Harmo**|**niques de co**|**urant (In)**|
+||**Courant**<br>**fondamental**<br>**(I1)**|**Harmoniques de courant (In)**|||
 |---|---|---|---|---|
 |Courant|I1|I5|I7|I11|
 |Fréquence|50 Hz|250 Hz|350 Hz|550 Hz|
@@ -45,7 +45,7 @@ Sur l'Illustration 10.28, un transformateur est connecté côté primaire à un 
 
 **Illustration 10.28 Petit réseau de distribution**
 
-|**Courant**|**Harm**|**oniques**|**de cou**|**rant**||
+|**Courant**|**Harmoniques**||**de courant**|||
 |---|---|---|---|---|---|
 ||IRMS|I1|I5|I7|I11-49|
 |Courant d'entrée|1,0|0,9|0,5|0,2|<0,1|

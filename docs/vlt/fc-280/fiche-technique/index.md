@@ -65,7 +65,7 @@ Set-up wizards simplify commissioning for common applications.
 |Graphical LCP supporting various languages,<br>including adapter (option)|– Easy set-up in one of seven main languages<br>– Fast troubleshooting|
 |Memory module (option)|–  Convenient transfer of parameter set-up<br>– Easy firmware updates<br>– Easy and fast commissioning|
 |Memory module reader (option)|–  Convenient transfer files to and from the<br>VLT® Memory Module MCM 102 via PC|
-|**Strategic design for applications, safety, and mo**|**tor control**<br>|
+|**Strategic design for applications, safety, and motor control<br>**||
 |Integrated Safe Torque Off (STO), dual channel|– Eliminates external components<br>– Enables reliable functional safety|
 |Control algorithm runs both<br>induction and PM motors|–  Freedom to choose the best<br>high-efficiency motor for the task|
 |Integrated brake chopper for 3-phase drives in all<br>power sizes up to 22 kW|– No cost for external braking chopper|

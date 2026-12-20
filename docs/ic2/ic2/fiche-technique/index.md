@@ -110,7 +110,7 @@ Accéder à ces outils **[suite.mydrive.danfoss.com](http://suite.mydrive.danfos
 
 ![](_img/p0002-18.png){width=19px}
 
-|**Taille du boîtier**<br>||**Puissanc**|**e [kW (hp)]**||**B**||
+|**Taille du boîtier**<br>||**Puissance [kW (hp)]**|||**B**||
 |---|---|---|---|---|---|---|
 |**de protection**|**1 x 200-240 V**|**3 x 380-480 V**|**3 x 200-240 V**|**1 x 100-120 V**|**b**||
 |**MA01c**|0,37-0,75 (0,5-1,0)|–|–|0,37 (0,5)|||

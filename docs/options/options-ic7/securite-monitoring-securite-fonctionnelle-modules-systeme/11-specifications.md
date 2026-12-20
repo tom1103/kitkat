@@ -88,7 +88,7 @@ PFH and PFD values vary based on drive type, the number of parallel power units,
 
 **Table 30: PHF and PFD Values for Air-cooled System Modules and Enclosed Drives**
 
-|**Data**|**Altitude**|**Software**|**Drive**|**Power uni**|**ts**|||||||
+|**Data**|**Altitude**|**Software**|**Drive**|**Power units**||||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |||**update**<br>**inter-**<br>**val/ROM**<br>**reset**<br>**(years)**|**reboot**<br>**inter-**<br>**val/RAM**<br>**reset**<br>**(months)**|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**8**|
 |PFD|Sea level|20<sup>(1)(1)</sup>|12|5.52E-05|8.92E-05|1.23E-04|1.57E-04|1.91E-04|2.25E-04|2.59E-04|2.93E-04|
@@ -112,7 +112,7 @@ PFH and PFD values vary based on drive type, the number of parallel power units,
 
 **Table 31: PHF and PFD Values for Liquid-cooled System Modules**
 
-|**Data**|**Altitude**|**Software**|**Drive**|**Power uni**|**ts**|||||||
+|**Data**|**Altitude**|**Software**|**Drive**|**Power units**||||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |||**update**<br>**inter-**<br>**val/ROM**<br>**reset**<br>**(years)**|**reboot**<br>**inter-**<br>**val/RAM**<br>**reset**<br>**(months)**|**1**|**2**|**3**|**4**|**5**|**6**|**7**|**8**|
 |PFD|Sea level|20<sup>(1)(1)</sup>|12|5.71E-05|1.00E-04|1.43E-04|1.86E-04|2.29E-04|2.72E-04|3.15E-04|3.58E-04|

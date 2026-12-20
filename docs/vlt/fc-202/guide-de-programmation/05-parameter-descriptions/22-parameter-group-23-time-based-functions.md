@@ -376,11 +376,13 @@ Array with 20 elements shown below the parameter number in the display. Press [O
 |[24]|Maintenance text 4|||
 |[25]|Maintenance text 5|||
 |[26]|Service log full|||
-|**3-11 Maintenan**<br>**Default value:**|**ce Action**<br>[1] Lubricate|**Parameter type:**|Option, Array [20]|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 23-11 Maintenance Action
+
+|**Default value:**|[1] Lubricate|**Parameter type:**|Option, Array [20]|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the action to be associated with the preventive maintenance event.
 
@@ -462,7 +464,7 @@ Set this parameter to [1] Do reset to reset the maintenance word in parameter 16
 |---|---|---|
 |[0]*|Do not reset||
 |[1]|Do reset||
-|**23-16 Mainte**|**nance Text**||
+|**23-16 Maintenance Text**|||
 
 |**Default value:**|0|**Parameter type:**|Array [6]|
 |---|---|---|---|

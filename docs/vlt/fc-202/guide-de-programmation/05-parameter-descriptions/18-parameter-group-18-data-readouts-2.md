@@ -558,12 +558,14 @@ View the mains frequency measurement.
 |**Index**||**Name**||
 |---|---|---|---|
 |[2]||Inrush3||
-|[3]<br>**8-78 Mains Imba**|**lance 2**|Inrush4||
-|**Default value:**|0%|**Parameter type:**|Readout, Array [4]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[3]||Inrush4||
 
 ### 18-78 Mains Imbalance 2
+
+|**Default value:**|0%|**Parameter type:**|Readout, Array [4]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 View the maximum measured imbalance for the 3 mains line-to-line measurements.
 

@@ -4,7 +4,7 @@
 
 |8-|01  Type contrôle||
 |---|---|---|
-|Op|tion:|Fonction:|
+|Option:||Fonction:|
 |||Le réglage de ce paramètre annule les<br>réglages des8-50 Sélect.roue libreà<br>8-56 Sélect. réf. par défaut.|
 |[0]|Digital. et mot<br>ctrl.|Contrôle utilisant à la fois entrée digitale<br>et mot de contrôle.|
 |[1]|Seulement digital|Contrôle utilisant des entrées digitales<br>uniquement.|
@@ -93,9 +93,9 @@ Sélectionner l'interprétation des mots de contrôle et d'état correspondant a
 
 <span id="page-42"></span>
 
-|8-13|Mot état confi|gurable|8-13|Mot état confi|gurable|
+|8-13|Mot état configurable||8-13|Mot état configurable||
 |---|---|---|---|---|---|
-|Opt|ion:|Fonction:|Opti|on:|Fonction:|
+|Option:||Fonction:|Option:||Fonction:|
 |||Ce paramètre permet la configuration<br>des bits 12 à 15 du mot d'état.|||évalué comme étant TRUE (VRAI), la<br>sortie augmente.Sinon, elle est basse.|
 |[0]|Pas de fonction||[63]|Comparateur 3|Voir groupe de paramètres13-1*|
 |[1]*|Profil par défaut|La fonction correspond au profil par<br>défaut sélectionné au par.8-10 Profil de<br>ctrl.|||Comparateurs.Si Comparateur 3 est<br>évalué comme étant TRUE (VRAI), la<br>sortie augmente. Sinon, elle est basse.|

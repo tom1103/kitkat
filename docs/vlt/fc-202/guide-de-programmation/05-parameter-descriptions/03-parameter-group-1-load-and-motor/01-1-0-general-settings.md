@@ -21,7 +21,7 @@ Select the application control principle to be used when a remote reference (tha
 |---|---|---|
 |[0]|Open loop|Motor speed is determined by applying a speed reference or by<br>setting the speed when in hand-on mode. Open loop is also used<br>if the drive is part of a closed-loop system based on an external<br>PID controller providing a speed reference signal as output.|
 |[3]|Closed loop|Motor speed is determined by a reference from the built-in PID<br>controller varying the motor speed as in a closed-loop control<br>process (for example, constant pressure or flow). Configure the PID<br>controller in parameter group_20-** Feedback_or via the Function<br>Set-ups accessed by pressing [_Quick Menu_].|
-|**1-01 Motor Cont**|**rol Principle**||
+|**1-01 Motor Control Principle**|||
 |**Default value:**|[1] VVC+|**Parameter type:**<br>Option|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint8|**Change during operation:**<br>False|
@@ -35,7 +35,7 @@ Select which motor control principle to employ.
 |[0]|U/f|Special motor mode for parallel-connected motors in special<br>motor applications. When U/f is selected, the characteristic<br>of the control principle can be edited in parameters1-55 U/f<br>Characteristic - Uand1-56 U/f Characteristic - F.|
 |[1]*|VVC+|Voltage vector control principle is suitable for most applications.<br>The main benefit of VVC+ operation is that it uses a robust motor<br>model.|
 |[2]|Flux sensorless|Flux vector control without encoder feedback, for simple<br>installation and robustness against sudden load changes.|
-|**1-03 Torque Char**|**acteristics**||
+|**1-03 Torque Characteristics**|||
 |**Default value:**|–|**Parameter type:**<br>Option|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint8|**Change during operation:**<br>True|
@@ -54,25 +54,27 @@ Select the torque characteristic required. VT and AEO are both energy-saving ope
 |[1]|Variable torque|For speed control of centrifugal pumps and fans. Also to be<br>used when controlling more than 1 motor from the same drive<br>(for example, multiple condenser fans or cooling tower fans).<br>Provides a voltage which is optimized for a squared torque load<br>characteristic of the motor.|
 |[2]|Auto energy optim. CT|For optimum energy-efficient speed control of screw and<br>scroll compressors. Provides a voltage which is optimized for a<br>constant torque load characteristic of the motor in the entire<br>range down to 15 Hz. In addition, the AEO feature adapts the<br>voltage exactly to the current load situation, thereby reducing<br>energy consumption and audible noise from the motor. To<br>obtain optimum performance, set the motor power factor<br>cos phi correctly. This value is set in parameter14-43 Motor<br>Cosphi. The parameter has a default value, which is automatically<br>adjusted when the motor data is programmed. These settings<br>ensure optimum motor voltage. If the motor power factor cos<br>phi requires tuning, an AMA function can be carried out using<br>parameter1-29 Automatic Motor Adaptation (AMA). It is rarely<br>necessary to adjust the motor power factor parameter manually.|
 |[3]|Auto energy optim. VT|For optimum energy-efficient speed control of centrifugal pumps<br>and fans. Provides a voltage optimized for a squared torque<br>load characteristic of the motor. In addition, the AEO feature<br>adapts the voltage exactly to the current load situation, thereby<br>reducing energy consumption and audible noise from the motor.<br>To obtain optimum performance, set the motor power factor<br>cos phi correctly. This value is set in parameter14-43 Motor<br>Cosphi. The parameter has a default value and is automatically<br>adjusted when the motor data is programmed. These settings<br>ensure optimum motor voltage. If the motor power factor cos<br>phi requires tuning, an AMA function can be carried out using<br>parameter1-29 Automatic Motor Adaptation (AMA). It is rarely<br>necessary to adjust the motor power factor parameter manually.|
-|**1-04 Overload M**|**ode**||
+|**1-04 Overload Mode**|||
 |**Default value:**|[1] Normal torque|**Parameter type:**<br>Option|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint8|**Change during operation:**<br>False|
-|**NOTE:**T|his parameter cannot be adjusted whil|e the motor is running.|
+|NOTE:This parameter cannot be adjusted while the motor is running.|||
 
 Use this parameter to configure the drive for either high or normal overload. When selecting the drive size, always review the technical data in the operating guide or the design guide to know the available output current.
 
 <span id="page-78"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|High torque|Allows up to 160% overtorque.|
-|[1]*|Normal torque|For oversized motor. Allows up to 110% overtorque.|
-|**-05 Local Mode**<br>**Default value:**|**Configuration**<br>[0] Open loop|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|High torque|Allows up to 160% overtorque.||
+|[1]*|Normal torque|For oversized motor. Allows up to 110% overtorque.||
 
 ## 1-05 Local Mode Configuration
+
+|**Default value:**|[0] Open loop|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select which application configuration mode (parameter 1-00 Configuration Mode), that is application control principle, to use when a local (LCP) reference is active. A local reference can be active only when parameter 3-13 Reference Site is set to [0] Linked to Hand/Auto or [2] Local. By default the local reference is active in hand-on mode only.
 

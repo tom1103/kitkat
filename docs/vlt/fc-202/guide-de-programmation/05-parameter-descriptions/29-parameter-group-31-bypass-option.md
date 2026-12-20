@@ -9,19 +9,26 @@ Parameter group for configuring the electronically controlled bypass option boar
 |**Default value:**|[0] Drive|**Parameter type:**|Option|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**<br>elect the bypass o<br>**Option**|Uint8<br>perating mode.<br>**Name**|**Change during operation:**<br>**Description**|True|
-|[0]*<br>[1]<br>**1-01 Bypass Sta**<br>**Default value:**|Drive<br>Bypass<br>**rt Time Delay**<br>30 s|The drive operates the motor.<br>The motor is operated at full sp<br>**Parameter type:**|eed during bypas<br>Range, 0 - 60 s|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the bypass operating mode.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Drive|The drive operates the motor.||
+|[1]|Bypass|The motor is operated at full speed during bypas||
+
+### 31-01 Bypass Start Time Delay
+
+|**Default value:**|30 s|**Parameter type:**|Range, 0 - 60 s|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 |**Option**|**Name**|**Description**|
 |---|---|---|
 |[0]*|Drive|The drive operates the motor.|
 |[1]|Bypass|The motor is operated at full speed during bypass mode.|
-
-### 31-01 Bypass Start Time Delay
 
 Setting the time delay to pass from the bypass receives a run command until it starts the motor at full speed. A countdown timer shows the remaining time.
 

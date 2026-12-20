@@ -113,7 +113,11 @@ Set the total cable length (in meters) to avoid that the absolute encoder (SSI) 
 |**Option**|**Name**|**Description**||
 |[0]|Off|||
 |[1]*|On|||
-|2-43 Enc.1 Control<br>**Default value:**|[0] No soft changing|**Parameter type:**|Option|
+
+### 32-43 Enc.1 Control
+
+|**Default value:**|[0] No soft changing|**Parameter type:**|Option|
+|---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
@@ -121,8 +125,6 @@ Set the total cable length (in meters) to avoid that the absolute encoder (SSI) 
 |[1]|Encoder soft changing enable|||
 |[2]|Soft zero setting enable|||
 |[3]|Encoder soft changing and soft zero enable|||
-
-### 32-43 Enc.1 Control
 
 ### 32-44 Enc.1 Node ID
 

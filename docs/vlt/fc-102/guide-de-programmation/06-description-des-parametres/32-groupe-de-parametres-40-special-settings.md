@@ -134,17 +134,19 @@ Afficher la tension du moteur lorsque l’événement enregistré s’est produi
 
 #### 40-44 Alarm Log: DC Link Voltage
 
-|Valeur par défaut :|0 V|Type de paramètre :|Plage, 0 à 10000 V, tableau [10]|
+|Valeur par défaut :|0 V|Type de paramètre :|Plage, 0 à 10000 V, tableau [10]|
 |---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :<br>fficher la tension du<br>0-45 Alarm Log: Co|Uint16<br>bus CC lorsque l’événement enre<br>ntrol Word|Changement pendant<br>l’exploitation :<br>gistré s’est produit.|Faux|
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535, tableau [10]|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|V2|Changement pendant<br>l’exploitation :|Faux|
+|Process :|Tous les process|Indice de conversion :|0|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
 
 Afficher la tension du bus CC lorsque l’événement enregistré s’est produit.
 
 #### 40-45 Alarm Log: Control Word
+
+|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535, tableau [10]|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|0|
+|Type de données :|V2|Changement pendant<br>l’exploitation :|Faux|
 
 Afficher le mot de contrôle envoyé par le variateur lorsque l’événement enregistré s’est produit.
 
@@ -403,10 +405,12 @@ Sélectionner le profil pour publier les données sur le protocole IoT sélectio
 |[0]*|Désactiver|||
 |[1]|Profile 1|||
 |[2]|Profile 2|||
-|[3]<br>0-81 IoT Connecti|Profile 3<br>on Info|||
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 64, tableau [8]|
+|[3]|Profile 3|||
 
 #### 40-81 IoT Connection Info
+
+|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 64, tableau [8]|
+|---|---|---|---|
 
 ![](../_img/p0656-17.png){width=701px}
 

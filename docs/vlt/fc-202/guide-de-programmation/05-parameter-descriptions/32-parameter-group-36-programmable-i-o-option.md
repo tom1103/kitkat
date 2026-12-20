@@ -1,6 +1,6 @@
 # 5.32 Parameter Group 36-** Programmable I/O Option
 
-|5.32**Param**|**eter Group 36-** Programmabl**|**e I/O Option**||
+|5.32Parameter Group 36- Programmable I/O Option||||
 
 ## 5.32.1 36-0* I/O Mode
 
@@ -940,43 +940,45 @@ Select the functionality of terminal X49/11.
 
 <span id="page-625"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[109]|Out frq 0–Fmax|0 Hz = 0 mA, parameter4-19 Max Output Frequency= 20 mA.|
-|[113]|Ext. closed lopp 1||
-|[114]|Ext. closed loop 2||
-|[115]|Ext. closed loop 3||
-|[117]|Shaft power||
-|[139]|Bus ctrl|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.|
-|[141]|Bus ctrl t.o.|Parameter4-54 Warning Reference Lowdefines the behavior of<br>the analog output in case of fieldbus timeout.|
-|[147]|Main act val||
-|[156]|Flow rate||
-|[254]|DC link||
-|**6-61 Terminal X**<br>**Default value:**|**49/11 Digital Output**<br>[0] No operation|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|No operation||
-|[1]|Control ready||
-|[2]|Drive ready||
-|[3]|Drive rdy/rem ctrl||
-|[4]|Stand-by/no warning||
-|[5]|Running||
-|[6]|Running/no warning||
-|[8]|Run on ref/no warn||
-|[9]|Alarm||
-|[10]|Alarm or warning||
-|[11]|At torque limit||
-|[12]|Out of current range||
-|[13]|Below current, low||
-|[14]|Above current, high||
-|[15]|Out of speed range||
-|[16]|Below speed, low||
-|[17]|Above speed, high||
-|[18]|Out of feedb. range||
-|[19]|Below feedback, low||
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[109]|Out frq 0–Fmax|0 Hz = 0 mA, parameter 4-19 Max Output Frequency = 20 mA.||
+|[113]|Ext. closed lopp 1|||
+|[114]|Ext. closed loop 2|||
+|[115]|Ext. closed loop 3|||
+|[117]|Shaft power|||
+|[139]|Bus ctrl|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.||
+|[141]|Bus ctrl t.o.|Parameter 4-54 Warning Reference Low defines the behavior of<br>the analog output in case of fieldbus timeout.||
+|[147]|Main act val|||
+|[156]|Flow rate|||
+|[254]|DC link|||
 
 ## 36-61 Terminal X49/11 Digital Output
+
+|**Default value:**|[0] No operation|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]*|No operation|||
+|[1]|Control ready|||
+|[2]|Drive ready|||
+|[3]|Drive rdy/rem ctrl|||
+|[4]|Stand-by/no warning|||
+|[5]|Running|||
+|[6]|Running/no warning|||
+|[8]|Run on ref/no warn|||
+|[9]|Alarm|||
+|[10]|Alarm or warning|||
+|[11]|At torque limit|||
+|[12]|Out of current range|||
+|[13]|Below current, low|||
+|[14]|Above current, high|||
+|[15]|Out of speed range|||
+|[16]|Below speed, low|||
+|[17]|Above speed, high|||
+|[18]|Out of feedb. range|||
+|[19]|Below feedback, low|||
 
 <span id="page-626"></span>
 

@@ -216,12 +216,14 @@ Shows the alarm word of a user-defined alarm in hex code.
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Uint32|**Change during operation:**|False|
-|hows the warning<br>**3-99 Alert Statu**<br>**Default value:**|word of a user-defined alarm in hex code.<br>**s Word**<br>0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
 
 Shows the warning word of a user-defined alarm in hex code.
 
 ### 13-99 Alert Status Word
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|False|
 
 Shows the status word of a user-defined alarm in hex code.

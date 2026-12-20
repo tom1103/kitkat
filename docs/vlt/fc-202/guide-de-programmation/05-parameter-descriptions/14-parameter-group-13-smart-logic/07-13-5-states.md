@@ -498,18 +498,22 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 |[40]|Drive stopped||
 |[41]|Reset trip||
 |[42]|Auto-reset trip||
-|[43]|OK key|[_OK_] is pressed. Only available on the graphical LCP|
-|[44]|Reset key|[_Reset_] is pressed. Only available on the graphical L|
-|[45]|Left key|[◄] is pressed. Only available on the graphical LCP.|
-|[46]|Right key|[►] is pressed. Only available on the graphical LCP.|
-|[47]|Up key|[▲] is pressed. Only available on the graphical LCP.|
-|[48]|Down key|[▼] is pressed. Only available on the graphical LCP.|
-|[50]|Comparator 4|Use the result of comparator 4.|
-|[51]|Comparator 5|Use the result of comparator 5.|
+|[43]|OK key||
 
 [ _OK_ ] is pressed. Only available on the graphical LCP.
 
+|[44]|Reset key||
+|---|---|---|
+
 - [ _Reset_ ] is pressed. Only available on the graphical LCP.
+
+|[45]|Left key|[ ◄ ] is pressed. Only available on the graphical LCP.|
+|---|---|---|
+|[46]|Right key|[ ► ] is pressed. Only available on the graphical LCP.|
+|[47]|Up key|[ ▲ ] is pressed. Only available on the graphical LCP.|
+|[48]|Down key|[ ▼ ] is pressed. Only available on the graphical LCP.|
+|[50]|Comparator 4|Use the result of comparator 4.|
+|[51]|Comparator 5|Use the result of comparator 5.|
 
 <span id="page-330"></span>
 

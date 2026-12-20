@@ -46,7 +46,7 @@ Enter the nominal motor power in hp according to the motor nameplate data. The d
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Uint16|**Change during operation:**|False|
 
-|**NO**|**TE:**Setting this parameter sets the following parameters to their default settings:|
+|**NOTE:Setting this parameter sets the following parameters to their default settings:**||
 |---|---|
 |l|Parameter1-15 Low Speed Filter Time Const.|
 |l|Parameter1-16 High Speed Filter Time Const.|

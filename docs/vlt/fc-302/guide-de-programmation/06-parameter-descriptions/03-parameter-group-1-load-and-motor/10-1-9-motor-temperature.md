@@ -44,25 +44,27 @@ For the North American market: The ETR functions provide class 20 motor overload
 
 <span id="page-120"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[4]|ETR trip 1|Calculates the load when set-up 1 is active and stops (trips) the<br>drive when the motor is overloaded. Program a warning signal<br>via 1 of the digital outputs. The signal appears in the event of a<br>warning and if the drive trips (thermal warning).|
-|[5]|ETR warning 2|Same as[3] ETR warning 1, but for setup 2.|
-|[6]|ETR trip 2|Same as[4] ETR trip 1, but for setup 2.|
-|[7]|ETR warning 3|Same as[3] ETR warning 1, but for setup 3.|
-|[8]|ETR trip 3|Same as[4] ETR trip 1, but for setup 3.|
-|[9]|ETR warning 4|Same as[3] ETR warning 1, but for setup 4.|
-|[10]|ETR trip 4|Same as[4] ETR trip 1, but for setup 4.|
-|[20]|ATEX ETR|Activates the thermal monitoring function for Ex-e motors for<br>ATEX. Enables parameter1-94 ATEX ETR cur.lim. speed reduction,<br>parameter1-98 ATEX ETR interpol. points freq., and parameter<br>1-99 ATEX ETR interpol points current.|
-|[21]|Advanced ETR||
-|-91 Motor Exter<br>**Default value:**|nal Fan<br>–|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|No|No external fan is required, that is the motor is derated at low<br>speed.|
-|[1]|Yes|Applies an external motor fan (external ventilation), so no<br>derating of the motor is required at low speed. The upper curve<br>in the illustration below (fout= 1 x fM,N) is followed if the motor<br>current is lower than nominal motor current (see parameter1-24<br>Motor Current). If the motor current exceeds nominal current, the<br>operation time still decreases as if no fan was installed.|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[4]|ETR trip 1|Calculates the load when set-up 1 is active and stops (trips) the<br>drive when the motor is overloaded. Program a warning signal<br>via 1 of the digital outputs. The signal appears in the event of a<br>warning and if the drive trips (thermal warning).||
+|[5]|ETR warning 2|Same as [3] ETR warning 1 , but for setup 2.||
+|[6]|ETR trip 2|Same as [4] ETR trip 1 , but for setup 2.||
+|[7]|ETR warning 3|Same as [3] ETR warning 1 , but for setup 3.||
+|[8]|ETR trip 3|Same as [4] ETR trip 1 , but for setup 3.||
+|[9]|ETR warning 4|Same as [3] ETR warning 1 , but for setup 4.||
+|[10]|ETR trip 4|Same as [4] ETR trip 1 , but for setup 4.||
+|[20]|ATEX ETR|Activates the thermal monitoring function for Ex-e motors for<br>ATEX. Enables parameter 1-94 ATEX ETR cur.lim. speed reduction ,<br>parameter 1-98 ATEX ETR interpol. points freq. , and parameter<br>1-99 ATEX ETR interpol points current .||
+|[21]|Advanced ETR|||
 
 ### 1-91 Motor External Fan
+
+|**Default value:**|–|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]|No|No external fan is required, that is the motor is derated at low<br>speed.||
+|[1]|Yes|Applies an external motor fan (external ventilation), so no<br>derating of the motor is required at low speed. The upper curve<br>in the illustration below (f out = 1 x f M,N ) is followed if the motor<br>current is lower than nominal motor current (see parameter 1-24<br>Motor Current ). If the motor current exceeds nominal current, the<br>operation time still decreases as if no fan was installed.||
 
 <span id="page-121"></span>
 

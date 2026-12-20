@@ -60,18 +60,20 @@ Configurer la constante de temps de filtrage de l’anticipation d’accélérat
 
 <span id="page-188"></span>
 
-|**Numéro de**|4039|**Unité :**|ms|
+|**Numéro de**|4039|**Unité :**|ms|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>5.8.2.1.7 Contrôle<br>onfigurer le gain pro|REAL<br>ur de vitesse VVC+ Kp<br>portionnel du contrôleur de vitesse.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|0.015|**Type de paramètre :**|Plage (0 à 1)|
-|**Numéro de**|4080|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.2.1.7 Contrôleur de vitesse VVC+ Kp
 
 Configurer le gain proportionnel du contrôleur de vitesse.
+
+|**Valeur par défaut :**|0.015|**Type de paramètre :**|Plage (0 à 1)|
+|---|---|---|---|
+|**Numéro de**|4080|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.2.1.8 Contrôleur de vitesse VVC+ Ti
 

@@ -51,9 +51,9 @@
 
 <span id="page-170"></span>
 
-|**Alimentation secteur**|**3 x 380-480 V CA - surcharge normale de**|**110 %pen**|**dant 1 mi**|**nute**|||||
+|**Alimentation secteur**|**3 x 380-480 V CA - surcharge normale de**|**110 %pendant 1 minute**|||||||
 |---|---|---|---|---|---|---|---|---|
-|**Variateur de fréquenc**|**e**|**P1K1**|**P1K5**|**P2K2**|**P3K0**|**P4K0**|**P5K5**|**P7K5**|
+|**Variateur de fréquence**||**P1K1**|**P1K5**|**P2K2**|**P3K0**|**P4K0**|**P5K5**|**P7K5**|
 |**Sortie d'arbre typique**|**[kW]**|**1.1**|**1.5**|**2.2**|**3**|**4**|**5.5**|**7.5**|
 |Sortie d'arbre typique|[HP] à 460 V|1,5|2,0|2,9|4,0|5,0|7,5|10|
 |IP20/Châssis|||||||||

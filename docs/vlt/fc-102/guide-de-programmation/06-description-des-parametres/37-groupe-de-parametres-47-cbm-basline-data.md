@@ -314,17 +314,19 @@ Ce paramètre indique l’écart moyen à trois écarts types des relevés de r�
 
 ### 47-30 Previous Mean
 
-|Valeur par défaut :|0 %|Type de paramètre :|Plage, 0 à 655,35 %, tableau [20]|
+|Valeur par défaut :|0 %|Type de paramètre :|Plage, 0 à 655,35 %, tableau [20]|
 |---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :<br>e paramètre indique l<br>7-31 Previous Min|Uint16<br>a moyenne des relevés de réson|Changement pendant<br>l’exploitation :<br>ance du stator pour la référence précédente.|Faux|
-|Valeur par défaut :|0 %|Type de paramètre :|Plage, 0 à 655,35 %, tableau [20]|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+|Process :|Tous les process|Indice de conversion :|-2|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
 
 Ce paramètre indique la moyenne des relevés de résonance du stator pour la référence précédente.
 
 ### 47-31 Previous Min
+
+|Valeur par défaut :|0 %|Type de paramètre :|Plage, 0 à 655,35 %, tableau [20]|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|-2|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
 
 Le paramètre indique la valeur minimale de la résonance du stator du moteur pour la référence précédente.
 
@@ -785,17 +787,19 @@ Ce paramètre indique la valeur minimale des enregistrements des capteurs de vib
 
 ##### 47-78 Actual Counter
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535, tableau [20]|
+|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535, tableau [20]|
 |---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
-|e paramètre indique l<br>7-79 Previous Max<br>Valeur par défaut :|es minutes actives de capture de<br>0 %|s valeurs surveillées pour le capteur 4.<br>Type de paramètre :|Plage, 0 à 100 %, tableau [20]|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+|Process :|Tous les process|Indice de conversion :|0|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
 
 Le paramètre indique les minutes actives de capture des valeurs surveillées pour le capteur 4.
 
 ##### 47-79 Previous Max
+
+|Valeur par défaut :|0 %|Type de paramètre :|Plage, 0 à 100 %, tableau [20]|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|-2|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
 
 Ce paramètre indique la valeur maximale des relevés du capteur 4 pour la référence précédente.
 

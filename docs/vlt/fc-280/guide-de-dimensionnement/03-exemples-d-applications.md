@@ -82,7 +82,7 @@ Les applications exigeant une commande de frein mécanique requièrent normaleme
 
 **Tableau 3.4 Référence de vitesse (à l'aide d'un potentiomètre manuel)**
 
-|||**Param**|**ètres**|
+|||**Paramètres**||
 |---|---|---|---|
 ||.10|**Fonction**|**Réglage**|
 |FC<br>+24 V<br>+24 V|12<br>13<br>30BF100|Paramétre 5-10<br>E.digit.born.18|*[8] Démarrage|
@@ -92,7 +92,7 @@ Les applications exigeant une commande de frein mécanique requièrent normaleme
 |D IN|29|E.digit.born.29|ration|
 |D IN|32|Paramétre 5-14|[22] Décélé-|
 |D IN|33|E.digit.born.32|ration|
-|||* = valeur par d|éfaut|
+|||* = valeur par défaut||
 |||**Remarques/com**|**mentaires :**|
 |+10 V|50|||
 |A IN|53|||
@@ -123,7 +123,7 @@ Les applications exigeant une commande de frein mécanique requièrent normaleme
 |A OUT|42|Réf.prédéfinie 0|25%|
 |||Réf.prédéfinie 1|50%|
 |||Réf.prédéfinie 2<br>Réf.prédéfinie 3|75%<br>100%|
-|||* = valeur par d|éfaut|
+|||* = valeur par défaut||
 |||**Remarques/com**|**mentaires :**|
 
 **Tableau 3.6 Démarrage/arrêt avec inversion et 4 vitesses prédéfinies**
@@ -136,50 +136,35 @@ Les applications exigeant une commande de frein mécanique requièrent normaleme
 
 ### 3.2.6 SLC
 
-||**Param**|**ètres**||||**Param**<br>|**ètres**<br>|
-|---|---|---|---|---|---|---|---|
-||**Fonction**|**Rélae**|||1|**Fonction**|**Réglage**|
-||10<br><br>|**gg**|FC|||.<br>||
-|FC|9.<br><br>||||11|Paramétre 4-30||
-|+24 V|F09<br>12<br>Paramétre 5-11<br>|[1] Reset|+24 V|12|BE2|Fonction perte|[1] Avertis-|
-|+24 V|30B<br>13<br>E.digit.born.19||+24 V|13|130|signal de retour|sement|
-|D IN|1<br><br>18<br>* = valeur par d|éfaut|D IN|18||moteur<br>||
-|D IN|19<br>**Remarques/com**|**mentaires :**|D IN|19||Paramétre 4-31<br>Erreur vitesse||
-|D IN|27||D IN|27||signal de retour|50|
-|D IN|29||D IN|29||<br>moteur||
-|D IN|32||D IN|32||Paramétre 4-32||
-|D IN|33||D IN|33||Fonction tempo.<br>signal de retour<br>moteur|5 s|
-|+10 V|50||+10 V|50||Paramétre 7-00<br>PID vit.source|[1] Codeur 24<br>V|
-|<br>A IN|||A IN|53||ret.||
-|<br>A IN|53<br>54||A IN|54||Paramétre 5-70<br>||
-|||||||Pts/tr codborn|1024*|
-|COM|55||COM<br>|55<br>||..<br>32 33||
-|A OUT|42||A OUT|42||Paramétre 13-00<br>Mode contr. log<br>|[1] Actif|
-|||||||avancé||
-|||||01||Paramétre 13-01<br>|[19] Avertis-|
-||||1|02||Événement de|<br>|
-||||R|||démarrage|sement|
-|**Tablea**<br>|**u 3.7 Réinitialisation d'alarme externe**<br>|||03||Paramétre 13-02<br>Événement<br>d'arrêt|[44] Touche<br>Reset|
-|.2.5|Thermistance moteur|||||Paramétre 13-10<br>Opérande|[21] N° avertiss.|
-|**VIS!**||||||comparateur<br>||
-|||||||Paramétre 13-11||
-|**our sa**|**tisfaire aux exigences d'isolation PE**|**LV, utiliser des**||||<br>Opérateur|*[1] ≈|
-|**hermis**|**tances à isolation renforcée ou dou**|**ble.**||||comparateur||
-|||||||Paramétre 13-12<br>Valeur|61|
-||**Param**|**ètres**||||<br>comparateur||
-||1<br>**Fonction**|**Réglage**||||Paramétre 13-51||
-|F|0.1<br>C<br>Pét 190|[2] Aêt||||Événement|[22]|
-|+24 V|BE21<br>12<br>aramre -<br>Protect|rr<br>thermistance||||contr. log<br>|Comparateur 0|
-|+24 V|30<br>13<br>.<br>|||||avancé||
-|D IN|1<br>18<br>thermique mot.|||||Paramétre 13-52|[32] Déf sort|
-|<br>|Paramétre 1-93|[1] Entrée ANA||||Action contr.|. .<br>|
-|D IN|19<br>S|<br>53||||logique avancé|dig. A bas|
+|||||||**Paramètres**|||||||||**Paramètres**|||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|+24 V<br>+24 V<br>D IN|FC|12<br>13<br>18|130BF099.10|Paramétre 5-11<br>E.digit.born.19<br>* = valeur par défaut|**Fonction**||[1] Reset|**Réglage**|+24 V<br>+24 V<br>D IN|FC|12<br>13<br>18|130BE211.11|Paramétre 4-30<br>Fonction perte<br>signal de retour<br>moteur|**Fonction**||[1] Avertis-<br>sement|**Réglage**|
+|D IN<br>D IN||19<br>27||**Remarques/commentaires :**|||||D IN<br>D IN||19<br>27||Paramétre 4-31<br>Erreur vitesse<br>signal de retour|||50||
+|D IN||29|||||||D IN||29||moteur|||||
+|D IN||32|||||||D IN||32||Paramétre 4-32|||||
+|D IN||33|||||||D IN||33||Fonction tempo.<br>signal de retour<br>moteur|||5 s||
+|+10 V||50|||||||+10 V<br>A IN||50<br>53||Paramétre 7-00<br>PID vit.source<br>ret.|||[1] Codeur 24<br>V||
+|A IN||53|||||||A IN||54||Paramétre 5-70|||||
+|A IN||54|||||||COM||55||Pts/tr cod.born.|||1024*||
+|COM||55|||||||||||32 33|||||
+|A OUT||42|||||||A OUT<br>R1||42<br>01<br>02<br>03||Paramétre 13-00<br>Mode contr. log<br>avancé<br>Paramétre 13-01<br>Événement de<br>démarrage|||[1] Actif<br>[19] Avertis-<br>sement||
+|**Tableau 3.7 Réinitialisation d'alarme externe**|||||||||||||Paramétre 13-02<br>Événement<br>d'arrêt|||[44] Touche<br>Reset||
 
 ### 3.2.5 Thermistance moteur
 
+||||||||||||||Paramétre 13-10<br>Opérande<br>comparateur|||[21] N° avertiss.||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
 **AVIS!**
 
+||||||||||||||Paramétre 13-11|||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
 **Pour satisfaire aux exigences d'isolation PELV, utiliser des thermistances à isolation renforcée ou double.**
+
+|||||||**Paramètres**|||||||Opérateur<br>comparateur<br>Paramétre 13-12<br>Valeur<br>comparateur|||*[1] ≈<br>61||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|+24 V<br>+24 V<br>D IN<br>D IN|FC|12<br>13<br>18<br>19|130BE210.11|Paramétre 1-90<br>Protect.<br>thermique mot.<br>Paramétre 1-93<br>Source|**Fonction**||[2] Arrêt<br>thermistance<br>[1] Entrée ANA<br>53|**Réglage**|||||Paramétre 13-51<br>Événement<br>contr. log<br>avancé<br>Paramétre 13-52<br>Action contr.<br>logique avancé|||[22]<br>Comparateur 0<br>[32] Déf. sort.<br>dig. A bas||
 
 ![](_img/p0054-09.png){width=313px}
 

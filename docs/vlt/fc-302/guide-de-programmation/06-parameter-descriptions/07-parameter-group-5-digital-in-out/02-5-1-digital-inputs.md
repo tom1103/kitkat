@@ -625,9 +625,9 @@ The options for this parameter are the same as those listed for parameter 5-10 T
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[233]|Power limit both|||
-|||NOTE:This option is only av|ailable in FC 302.|
+|||NOTE:This option is only available in FC 302.||
 |[234]|Light load + evacuation|||
-|||NOTE:This option is only av|ailable in FC 302.|
+|||NOTE:This option is only available in FC 302.||
 |5-13 Terminal 29|Digital Input|||
 |**Default value:**|Size related|**Parameter type:**|Option|
 |**Setup:**|All setups|**Conversion index:**|–|

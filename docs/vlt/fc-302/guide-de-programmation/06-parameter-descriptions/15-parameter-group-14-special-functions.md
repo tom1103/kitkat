@@ -85,15 +85,15 @@ NOTE: Overmodulation leads to increased torque ripple as harmonics increase.
 |---|---|---|
 |[2]|User defined|Modulation index refers to the relation between motor voltage<br>and DC-link voltage. High overmodulation increases the motor<br>voltage and optimizes the motor torque and efficiency by<br>reducing the motor current. A high modulation index increases<br>the risk of torque ripple on the motor shaft. In applications<br>where the torque ripple occur, it can be beneficial to disable the<br>overmodulation. It is possible to configure the setup in the range<br>defined in parameter40-55 Modulation Index.|
 |[3]|Limit output voltage|This option limits the motor voltage to the nominal motor voltage<br>in parameter1-22 Motor Voltage.|
-|14-04 Acousti|c Noise Reduction||
+|14-04 Acoustic Noise Reduction|||
 
 |**Default value:**|[0] Off|**Parameter type:**|Option|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
-|[0]*|Off|No change of the acoustic mot|or switching noise.|
-|[1]|On|Select to reduce the acoustic n|oise from the motor.|
+|[0]*|Off|No change of the acoustic motor switching noise.||
+|[1]|On|Select to reduce the acoustic noise from the motor.||
 
 #### 14-05 PWM Generation
 
@@ -117,7 +117,7 @@ Use this parameter in VVC+ and U/f mode only. When running with low ratio betwee
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
 |[0]|Off|No compensation.||
-|[1]*|On|Activates dead-time compensa|tion.|
+|[1]*|On|Activates dead-time compensation.||
 
 ![](../_img/p0493-09.png){width=720px}
 
@@ -797,17 +797,19 @@ The rectified AC-DC voltage in the DC link of the drive is associated with volta
 
 Select the minimum speed of the main fan.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Auto|Select[0] Autoto run fan only when internal temperature in the<br>drive is in the range from 35 °C (95 °F) to approximately 55 °C (131<br>°F). The fan runs at low speed below 35 °C (95 °F), and at full speed<br>at approximately 55 °C (131 °F).|
-|[1]|On 50%|The fan always runs at 50% speed or above. The fan runs at 50%<br>speed at 35 °C (95 °F), and at full speed at approximately 55 °C<br>(131 °F).|
-|[2]|On 75%|The fan always runs at 75% speed or above. The fan runs at 75%<br>speed at 35 °C (95 °F), and at full speed at approximately 55 °C<br>(131 °F).|
-|[3]|On 100%|The fan always runs at 100% speed.|
-|[4]<br>4-53 Fan Monitor|Auto (Low temp env.)|This option is the same as[0] Auto, but with special considerations<br>around and below 0 °C (32 °F). In option[0] Autothere is a risk that<br>the fan starts running around 0 °C as the drive detects a sensor<br>fault and thus protects the drive while reporting_warning 66, Heat_<br>_sink Temperature Low_. Option[4] Auto (Low temp env.)can be used<br>in very cold environments and prevents the negative effects of<br>this further cooling and avoids_warning 66, Heat sink Temperature_<br>_Low_.|
-|**Default value:**|–|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Auto|Select [0] Auto to run fan only when internal temperature in the<br>drive is in the range from 35 °C (95 °F) to approximately 55 °C (131<br>°F). The fan runs at low speed below 35 °C (95 °F), and at full speed<br>at approximately 55 °C (131 °F).||
+|[1]|On 50%|The fan always runs at 50% speed or above. The fan runs at 50%<br>speed at 35 °C (95 °F), and at full speed at approximately 55 °C<br>(131 °F).||
+|[2]|On 75%|The fan always runs at 75% speed or above. The fan runs at 75%<br>speed at 35 °C (95 °F), and at full speed at approximately 55 °C<br>(131 °F).||
+|[3]|On 100%|The fan always runs at 100% speed.||
+|[4]|Auto (Low temp env.)|This option is the same as [0] Auto , but with special considerations<br>around and below 0 °C (32 °F). In option [0] Auto there is a risk that<br>the fan starts running around 0 °C as the drive detects a sensor<br>fault and thus protects the drive while reporting warning 66, Heat<br>sink Temperature Low . Option [4] Auto (Low temp env.) can be used<br>in very cold environments and prevents the negative effects of<br>this further cooling and avoids warning 66, Heat sink Temperature<br>Low .||
 
 #### 14-53 Fan Monitor
+
+|**Default value:**|–|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
 
 ![](../_img/p0511-08.png){width=720px}
 
@@ -853,7 +855,7 @@ Use the setting for backward compatibility purposes. Set parameter 14-56 Capacit
 |[5]|All-mode Filter|**NOTICE**|
 |||ALL-MODE FILTERING<br>Enables all-mode filter operating condition and ensures<br>that the filter is operated within the safe range of switching<br>frequencies.<br>l Use this setting only for VLT® MCC 201 All-Mode Filters.|
 |||When setting the option for VLT® MCC 201 All-mode Filter, the<br>parameter enables all-mode filter operating conditions, which<br>include settings for a minimum allowed limit to the switching<br>frequency and ensure the filter is operated within the safe range<br>of switching frequencies.<br>The option supports all control principle operations of the filter.<br>Set parameter14-56 Capacitance Output Filterand parameter<br>14-57 Inductance Output Filter.<br>Setting the option allows the modulation pattern to be set to<br>stator flux asynchronous vector modulation (SFAVM), which<br>reduces the acoustic switching noise from the filter.|
-|14-56 Capacit|ance Output Filter||
+|14-56 Capacitance Output Filter|||
 
 |**Default value:**|Size related|**Parameter type:**|Range, 0.1 - 6500 uF|
 |---|---|---|---|

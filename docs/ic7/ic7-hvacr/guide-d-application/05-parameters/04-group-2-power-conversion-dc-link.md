@@ -44,15 +44,17 @@ Shows the actual DC-link voltage.
 
 <span id="page-105"></span>
 
-|**Data Type:**<br>REAL<br>2.1.10 U-phase RMS Current<br>hows the U-phase RMS current.|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**<br>9020|**Unit:**|A|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 #### P 2.1.10 U-phase RMS Current
 
 Shows the U-phase RMS current.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9020|**Unit:**|A|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 #### P 2.1.11 V-phase RMS Current
 
@@ -208,13 +210,15 @@ Select the supply mode.
 
 <span id="page-108"></span>
 
-|**Data Type:**<br>he following are the|UINT<br>selections for the parameter.|**Access Type:**<br>Read/Conditional Write|
-|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|0|AC|Drive is supplied from AC grid.|
-|1|DC|Drive is supplied from DC terminals.|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+|---|---|---|---|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|AC|Drive is supplied from AC grid.||
+|1|DC|Drive is supplied from DC terminals.||
 
 #### P 2.2.1.7 HF DC-link Filter Mode
 
@@ -379,12 +383,14 @@ Select the drive response to an internal fan fail.
 
 |**Parameter Number:**|2940|**Unit:**|–|
 |---|---|---|---|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**|Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|3|Warning|The drive issues a warning.||
-|10|Fault|The drive issues a fault and co|asts the motor.|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|3|Warning|The drive issues a warning.||
+|10|Fault|The drive issues a fault and coasts the motor.||
 
 ## Group 2.3 Protection
 
@@ -671,14 +677,16 @@ Select the action to take when supply voltage returns after a power loss.
 |**Default Value:**|0 (Ramp to reference)|**Parameter Type:**|Selection|
 |---|---|---|---|
 |**Parameter Number:**|1819|**Unit:**|–|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**|Read/Conditional Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Ramp to reference|Drive ramps to reference.||
-|1|Ramp fast to reference|Drive ramps as fast as possible t|o reference.|
-|2|Ramp to zero|Drive ramps down and coasts.||
-|3|Flystart and ramp to reference|Drive executes a flystart and ram<br>only active if Power Loss Respon|ps to reference. This setting is<br>se is set to coast.|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Ramp to reference|Drive ramps to reference.||
+|1|Ramp fast to reference|Drive ramps as fast as possible to reference.||
+|2|Ramp to zero|Drive ramps down and coasts.||
+|3|Flystart and ramp to reference|Drive executes a flystart and ramps to reference. This setting is<br>only active if Power Loss Response is set to coast.||
 
 Sets the reaction of the drive when the supply voltage (DC-link voltage) returns after a power loss event. The reaction occurs when the actual voltage returns and exceeds the undervoltage limit.
 

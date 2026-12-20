@@ -42,7 +42,7 @@ Le Tableau 2.8 suppose que tous les autres paramètres et commutateurs conserven
 
 |**Fonction**|**Numéro de paramètre**|**Réglage**|
 |---|---|---|
-|1) Veiller à ce que le moteur fonctionne correctement. Proc|éder comme suit :||
+|1) Veiller à ce que le moteur fonctionne correctement. Procéder comme suit :|||
 |Régler les paramètres du moteur conformément aux<br>données de la plaque signalétique.|Groupe de par.1-2*<br>Données moteur|Tel que spécifié par la plaque signalétique du<br>moteur.|
 |Effectuer une AMA.|Paramétre 1-29 Automatic<br>Motor Adaption (AMA)|[1] AMA activée compl.|
 |2) Vérifier que le moteur fonctionne et que le codeur est co|i          rrectement raccordé. Procéd|i            er comme suit :|
@@ -176,8 +176,8 @@ Il s'agit d'une commande inverse, ce qui signifie que lorsque la température mo
 |4) Régler les limites du variateur de fréquence :|||
 |Régler les temps de rampe sur une valeur<br>appropriée telle que 20 s.|Paramétre 3-41<br>Ramp 1 Ramp<br>Up Time<br>Paramétre 3-42<br>Ramp 1 Ramp<br>Down Time|20 s<br>20 s|
 |Régler les limites de vitesse min.<br>Régler la limite max. de la vitesse du moteur.<br>Régler la fréquence de sortie maximum.|Paramétre 4-12<br>Motor Speed<br>Low Limit [Hz]<br>Paramétre 4-14<br>Motor Speed<br>High Limit [Hz]<br>Paramétre 4-19<br>Max Output<br>Frequency|10 Hz<br>50 Hz<br>60 Hz|
-|Définir leparamétre 6-19 Terminal 53 modeet lepar|amétre 6-29 Term|inal 54 modesur le mode tension ou courant.|
-|5) Mettre à l'échelle les entrées analogiques utilisée|s pour la référen|ce et le signal de retour :|
+|Définir leparamétre 6-19 Terminal 53 modeet lepar|amétre 6-29 Terminal 54 modesur le mode tension ou courant.||
+|5) Mettre à l'échelle les entrées analogiques utilisées pour la référence et le signal de retour :|||
 
 <span id="page-37"></span>
 

@@ -151,7 +151,7 @@ Un déclenchement est l'action qui se produit lorsqu'une alarme apparaît. Il me
 
 **Tableau 9.35 Indication LED**
 
-|**Mot d'**|**alarme et mot d'ét**|**at élargi**||||
+|**Mot d'**|**alarme et mot d'état élargi**|||||
 |---|---|---|---|---|---|
 |**Bit**|**Hex**|**Déc**|**Mot d'alarme**|**Mot avertis.**|**Mot d'état élargi**|
 |0|00000001|1|Contrôle freinage|Contrôle freinage|Marche rampe|

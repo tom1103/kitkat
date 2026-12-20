@@ -60,10 +60,10 @@ Lorsque les normes d'émissions génériques (transmises) sont utilisées, les v
 
 Les résultats des essais suivants ont été obtenus sur un système regroupant un variateur de fréquence, un câble de commande blindé, un boîtier de commande doté d'un potentiomètre ainsi qu'un moteur et un câble moteur blindé à une fréquence de commutation nominale. Dans le Tableau 2.19, les longueurs maximum de câble pour obtenir la conformité sont indiquées.
 
-|**Filtre de**||**Émission tra**|**nsmise**||**Émission par r**|**ayonnement**||
+|**Filtre de**||**Émission transmise**|||**Émission par rayonnement**|||
 |---|---|---|---|---|---|---|---|
 |**type RFI**||||||||
-|||**Longueur de**|**câble [m]**||**Longueur de c**|**âble [m]**||
+|||**Longueur de**|**câble [m]**||**Longueur de câble [m]**|||
 |**Normes et**<br>**exigences**|**EN 55011**|**Classe B**<br>Habitat,<br>commerce<br>et industrie<br>légère|**Classe A**<br>**groupe 1**<br>Environ-<br>nement<br>industriel|**Classe A**<br>**groupe 2**<br>Environ-<br>nement<br>industriel|**Classe B**<br>Habitat,<br>commerce et<br>industrie<br>légère|**Classe A**<br>**groupe 1**<br>Environnement<br>industriel|**Classe A**<br>**groupe 2**<br>Environnement<br>industriel|
 ||**EN/CEI 61800-3**|**Catégorie**<br>**C1**<br>Environ-<br>nement<br>premier,<br>habitat et|**Catégorie**<br>**C2**<br>Environ-<br>nement<br>premier,<br>habitat et|**Catégorie**<br>**C3**<br>Environ-<br>nement<br>second,<br>industriel|**Catégorie C1**<br>Environ-<br>nement<br>premier,<br>habitat et<br>commerce|**Catégorie C2**<br>Environnement<br>premier, habitat<br>et commerce|**Catégorie C3**<br>Environnement<br>second, industriel|
 |||commerce|commerce|||||
@@ -157,14 +157,14 @@ La distorsion de la tension d'alimentation secteur dépend de la taille des harm
 
 Les puissances allant jusqu'à PK75 en T2 et T4 sont conformes à la norme CEI/EN 61000-3-2 Classe A. Les puissances de P1K1 à P18K en T2 et jusqu'à P90K en T4 sont conformes à la norme CEI/EN 61000-3-12, tableau 4. Les puissances P110 - P450 en T4 respectent également la norme CEI/EN 61000-3-12 même si cela n'est pas obligatoire car les courants sont supérieurs à 75 A.
 
-||**Harmoniques de c**|**ourant indiv**|**iduels In/I1 (%)**|
+||**Harmoniques de courant individuels In/I1 (%)**|||
 |---|---|---|---|
 ||**I5**<br>**I7**|**I11**|**I13**|
 |**Réel**<br>**(typique)**|40<br>20|10|8|
 |**Limite**||||
 |**pour**|40<br>25|15|10|
 |**Rsce≥120**||||
-||**Taux de distorsion d**|**es harmoni**<br>**(%)**|**ques de courant**|
+||**Taux de distorsion des harmoni<br>(%)**||**ques de courant**|
 ||**THD**||**PWHD**|
 |**Réel**<br>**(typique)**|46||45|
 |**Limite**||||

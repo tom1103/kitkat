@@ -135,7 +135,7 @@ Voir le chapitre 7.6 Entrée/sortie de commande et données de commande pour avo
 |32|Paramétre 5-14<br>E.digit.born.32|[0] Inactif|Entrée digitale,<br>codeur 24 V. La<br>borne 33 peut|
 |33|Paramétre 5-15<br>E.digit.born.33|[0] Inactif|également servir<br>d'entrée<br>impulsions.|
 |37, 38|–|STO|Entrées de sécurité<br>fll|
-||**Entrées/sort**|**ies analogique**|onctionnee.<br>**s**|
+||**Entrées/sorties analogique**||onctionnee.<br>**s**|
 |42|Paramétre 6-91<br>Sortie ANA<br>borne 42|[0] Inactif|Sortie analogique<br>programmable. Le<br>signal analogique<br>est de 0-20 mA ou<br>4-20 mA à un<br>maximum de 500<br>Ω. Peut aussi être<br>configuré comme<br>sorties digitales.|
 |50|–|+10 V CC|Tension d'alimen-<br>tation analogique<br>de 10 V CC. Un<br>maximum de<br>15 mA est généra-<br>lement utilisé pour<br>un potentiomètre<br>ou une<br>thermistance.|
 |53|Groupe de<br>paramètres 6-1*<br>Entrée ANA 53|–|Entrée analogique.<br>Seul le mode<br>tension est pris en<br>charge. Peut<br>également être<br>utilisé comme<br>entrée digitale.|

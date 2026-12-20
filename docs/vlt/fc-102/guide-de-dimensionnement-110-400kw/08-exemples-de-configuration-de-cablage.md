@@ -88,13 +88,13 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Les thermistances doivent présenter une isolation renforcée ou double pour satisfaire aux exigences d’isolation PELV.**
 
-|||**Param**|**ètres**|
+|||**Paramètres**||
 |---|---|---|---|
 |||**Fonction**|**Réglage**|
 |VLT<br>+24 V<br>+24 V<br>D IN|12<br>13<br>18|Paramétre 1-90<br>Protect.<br>thermique mot.|[2] Arrêt<br>thermistance|
 |D IN<br>COM|19<br>20|Paramétre 1-93<br>Source|[1] Entrée ANA<br>53|
 |D IN|27|Thermistance||
-|D IN|29|* = valeur par d|éfaut|
+|D IN|29|* = valeur par défaut||
 |D IN|32|||
 |D IN|33|**Remarques/com**|**mentaires :**|
 |+10 V<br>A IN<br>D IN|50<br>53<br>37|Si seul un averti<br>souhaité, régler<br>paramétre 1-90 P<br>thi t|ssement est<br>le<br>rotect.<br> [1] Ati|

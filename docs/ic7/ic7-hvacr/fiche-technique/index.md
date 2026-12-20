@@ -124,7 +124,7 @@ Prolongez la durée de vie des équipements électroniques et réduisez signific
 |Surcharges nominales|110 % (ventilateurs, pompes<br>et compresseurs),<br>150 % (compresseurs à couple<br>de démarrage élevé)|
 |Fréquence de sortie|0-590 Hz|
 |**Conditions environnementales**||
-|Indices de protection et versions d|e refroidissement|
+|Indices de protection et versions de refroidissement||
 |-  Châssis Fx02-Fx08<br>1,1-90 kW (alimentation 400 V)|IP20 (UL type ouvert), IP21 (UL type 1),<br>IP55 (UL type 12)|
 |-  Châssis Fx09-Fx12<br>110-710 kW (alimentation 400 V)|IP20 (UL type ouvert), IP21 (UL type 1),<br>IP54 (UL type 12), refroidissement<br>par canal arrière|
 |Température ambiante<br>de fonctionnement<sup>1]</sup>|-30 à 60 °C (-22 à 140 °F)<br>Se reporter au manuel de configuration<br>pour le déclassement|
@@ -186,7 +186,7 @@ Prolongez la durée de vie des équipements électroniques et réduisez signific
 |Relay Option OC7R0<br> <br> <br>|Carte d’extension d’E/S de relais,<br>avec 3 relais (2 NO/NF, 1 NO jusqu’à<br>250 V CA/2 A)|
 |Mesure de la température OC7T0<br> <br> <br> <br>|Carte d’extension pour la mesure<br>de la température avec 5 entrées<br>de capteur, Pt100, Pt1000, Ni1000<br>et KTY81|
 |Température et E/S analogique<br>OC7T2<br> <br> <br>|Mesure de la température et carte<br>optionnelle d’E/S analogiques<br>(3 x AI, 3 x AO, 3 entrées de capteur)|
-|**Options de bus de terrain (intégrée**|**s)**|
+|**Options de bus de terrain (intégrées)**||
 |Carte de commande Ethernet<br> <br>|Modbus TCP, BACnet IP, EtherNet/IP,<br>PROFINET RT|
 |Carte de commande série<br>|Modbus RTU, BACnet MSTP|
 |Autres protocoles<br>|MQTT|

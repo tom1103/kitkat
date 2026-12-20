@@ -384,11 +384,13 @@ Array with 20 elements shown below the parameter number in the display. Press [ 
 |[24]|Maintenance text 4|||
 |[25]|Maintenance text 5|||
 |[26]|Service log full|||
-|3-11 Maintenan<br>**Default value:**|ce Action<br>[1] Lubricate|**Parameter type:**|Option, Array [6]|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 23-11 Maintenance Action
+
+|**Default value:**|[1] Lubricate|**Parameter type:**|Option, Array [6]|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the action to be associated with the preventive maintenance event.
 

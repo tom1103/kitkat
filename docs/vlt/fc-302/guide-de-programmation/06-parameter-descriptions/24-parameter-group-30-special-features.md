@@ -319,13 +319,15 @@ Select how the heat sink fan responds to operating conditions. Use parameter 14-
 |---|---|---|---|
 |**Data type:**|Uint8|**Change during operation:**|True|
 |**Option**|**Name**|**Description**||
-|[0]*|Disabled|Disables the power-low monit|oring feature.|
-|[1]|Enabled|Enables the power-low monito|ring feature.|
-|0-71 PLM Detect<br>**Default value:**|ion Time<br>10 s|**Parameter type:**|Range, 4 - 100 s|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[0]*|Disabled|Disables the power-low monitoring feature.||
+|[1]|Enabled|Enables the power-low monitoring feature.||
 
 ### 30-71 PLM Detection Time
+
+|**Default value:**|10 s|**Parameter type:**|Range, 4 - 100 s|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Set the detection time window for power integration.
 

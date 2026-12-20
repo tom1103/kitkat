@@ -68,13 +68,15 @@ Sélectionner la vitesse de réponse de l’application si elle est connue. Le r
 
 |**Option**|**Nom**|**Description**||
 |---|---|---|---|
-|[3]|Température rapide|Nécessite 10 à 20 minutes.||
-|[4]|Température lente|Nécessite 30 à 60 minutes.||
-|0-71 Mode réglage<br>Valeur par défaut :|[0] Normal|Type de paramètre :|Option|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+|[3]|Température rapide|Nécessite 10 à 20 minutes.||
+|[4]|Température lente|Nécessite 30 à 60 minutes.||
 
 ### 20-71 Mode réglage
+
+|Valeur par défaut :|[0] Normal|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 Sélectionner la vitesse de réponse de l’application si elle est connue. Le réglage par défaut est suffisant pour la plupart des applications. Une valeur plus précise diminue le temps nécessaire pour effectuer l’adaptation PID. Le réglage n’a pas d’incidence sur la valeur des paramètres et n’affecte que la vitesse du réglage automatique.
 

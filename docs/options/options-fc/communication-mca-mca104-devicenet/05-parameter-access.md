@@ -9,9 +9,9 @@ The MAC ID is stored in the header of the message, which is split into 4 differe
 |10|9|8|7|6|5|4<br>3|2|1|0|Identifier bits|
 |---|---|---|---|---|---|---|---|---|---|---|
 |0||Group|1 ID|||Source|MAC ID|||Message group 1|
-|1|0|||MA|C ID||Gro|up 2 I|D|Message group 2|
-|1|1|Gr|oup 3 I|D||Source|MAC ID|||Message group 3|
-|1|1|1|1|1||Grou|p 4 ID|||Message group 4|
+|1|0|||MAC ID|||Group 2 ID|||Message group 2|
+|1|1|Group 3 ID||||Source|MAC ID|||Message group 3|
+|1|1|1|1|1||Group 4 ID||||Message group 4|
 |1|1|1|1|1|1|1<br>X|X|X|X|Invalid CAN identifiers|
 
 **Table 5.1 MAC ID**
@@ -221,7 +221,7 @@ Class ID 0F4 parameter object is an interface to the parameters of the frequency
 
 Class ID 10h parameter group object defines 14 parameter groups for all parameters of the frequency converters. One class instance exists for each parameter group. A readout of an instance contains the name of the current parameter group.
 
-|**Group**|**Instance**|**Name**|**(maxim**|**um 16**|**charac**|**ters)**||||||||||||
+|**Group**|**Instance**|**Name**|**(maximum 16**||**characters)**|||||||||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |0|1|O|P|E|R|A|T|I|O|N||D|I|S|P|L|.|
 |1|2|L|O|A|D|–|M|O|T|O|R|–|–|–|–|–|–|

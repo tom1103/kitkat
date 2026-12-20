@@ -134,13 +134,15 @@ This parameter is a command parameter that allows manual control of individual p
 
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
-|[4]|Offline - on|The drive turns on the pump and<br>cascading.|makes it unavailable for|
+|[4]|Offline - on|The drive turns on the pump and makes it unavailable for<br>cascading.||
 |[5]|Offline - spin|The drive initiates a pump spin.||
-|**7-03 Current Ru**<br>**Default value:**|**ntime Hours**<br>0 h|**Parameter type:**|Readout, Array [9]|
-|**Setup:**|All setups|**Conversion index:**|74|
-|**Data type:**|Uint32|**Change during operation:**|True|
 
 ### 27-03 Current Runtime Hours
+
+|**Default value:**|0 h|**Parameter type:**|Readout, Array [9]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|74|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 This parameter shows the total number of hours that each pump has run since the last reset. This value is used to balance the running hours between pumps. To reset the value to 0, use parameter 27-91 Cascade Reference.
 
@@ -236,16 +238,18 @@ Set the priority of each pump for balancing its running hours. Pumps with the sa
 
 <span id="page-555"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Balanced priority 1|Turned on first, turned off last.|
-|[1]|Balanced priority 2|Turned on if no priority 1 pumps are available. Turned off before<br>priority 1 pumps are turned off.|
-|[2]|Spare pump|Turned on last, turned off first.|
-|**7-17 Motor Star**<br>**Default value:**|**ters**<br>[0] Direct online|**Parameter type:**<br>Option|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>False|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Balanced priority 1|Turned on first, turned off last.||
+|[1]|Balanced priority 2|Turned on if no priority 1 pumps are available. Turned off before<br>priority 1 pumps are turned off.||
+|[2]|Spare pump|Turned on last, turned off first.||
 
 ### 27-17 Motor Starters
+
+|**Default value:**|[0] Direct online|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|False|
 
 Select the type of the mains starter for the fixed-speed pumps. All fixed-speed pumps must have the same starter type.
 
@@ -399,7 +403,7 @@ The parameters in this group are used for configuring the master/follower contro
 |---|---|---|
 |[0]|Disabled||
 |[1]*|Enabled|When this option is selected, the drive calculates and keeps<br>parameters27-31to27-34up to date. If any of these 4 parameters<br>are modified via fieldbus or LCP, the new values are used but are<br>continuously tuned automatically. The drive recalculates and<br>updates the parameters when staging occurs and optimizes<br>the settings to ensure high performance and low energy<br>consumption.|
-|**27-31 Stage On S**|**peed [RPM]**||
+|**27-31 Stage On Speed [RPM]**|||
 |**Default value:**|Size related|**Parameter type:**<br>Array [11]|
 |**Setup:**|All setups|**Conversion index:**<br>67|
 |**Data type:**|Uint16|**Change during operation:**<br>True|
@@ -599,15 +603,17 @@ When this parameter is enabled, the Cascade Controller selects the best time to 
 
 Select if alternation at destaging should be allowed.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|Alternation at destaging is not possible.|
-|[1]|At destage|Alternation at destaging is possible.|
-|**7-52 Alternatio**<br>**Default value:**|**n Time Interval**<br>0 min|**Parameter type:**<br>Range, 0=Disabled - 10080 min|
-|**Setup:**|All setups|**Conversion index:**<br>70|
-|**Data type:**|Uint16|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Off|Alternation at destaging is not possible.||
+|[1]|At destage|Alternation at destaging is possible.||
 
 ### 27-52 Alternation Time Interval
+
+|**Default value:**|0 min|**Parameter type:**|Range, 0=Disabled - 10080 min|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|70|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Enter the time between alternations. Disable the alternation by entering the value 0. Parameter 27-53 Alternation Timer Value shows the time remaining until the next alternation occurs.
 

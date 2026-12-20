@@ -67,58 +67,31 @@ Utiliser les structures suivantes pour envoyer un ordre de commande au démarreu
 
 ### 7.3.6 Octets 10–59 : Informations supplémentaires
 
-|**Bits**<br>0–3|**Détails**<br>La valeur décimale des bits 0–3 indique l'état du|**Octet **|**Description**|**Bits**|**Détails**|
-|---|---|---|---|---|---|
-||<br>démarreur progressif :|10–11|Version|0–5|Réservé.|
-||0 = Erreur de communication entre le dispositif et le|||6–8|Version de liste des paramètres|
-||démarreur progressif.||||de produit.|
-||1 = Prêt.<br>|||9–15|Code type de produit|
-||2 = Démarrage en cours.||||4 = MCD 200|
-||3 = Fonctionnement en cours.||||7 = MCD 500|
-||4 = Arrêt en cours.|12–13|Détails du|||
-||5 = Pas prêt (temporisation de redémarrage, vérification de||dispositif|||
-||température de redémarrage).|14–15|Réservé|||
-||6 = Arrêté.|16–17|Réservé|||
-||7 = Menu ouvert (démarrage impossible).|18–19|État du|0–4|0 =Réservé.|
-||8 = Jogging vers l'avant.<br>||démarreur||1 = Prêt.|
-||9 = Jogging inverse.||progressif||2 = Démarrage en cours|
-|4|0 = Séquence de phase négative.<br>1 = Séquence de phase positive.||||.<br>3 = Fonctionnement en cours.<br>4 = Arrêt en cours.|
-|5|1 = Courant supérieur à FLC.||||5 = Pas prêt (temporisation de|
-|6|0 = Non initialisé.||||redémarrage, vérification de|
-||1 = Initialisé.||||température de redémarrage).|
-|7|1 = Erreur de communication entre le dispositif et le||||6 = Arrêté.|
-||démarreur progressif.||||7 = Mode de programmation.|
-|8–15|Réservé.||||<br>8 = Jogging vers l'avant.<br>|
-|**Tabl**|**eau 7.3 Description des octets 2–3**||||9 = Jogging inverse.<br>|
-|||||5|1 = Avertissement.|
-|||||6|0 = Non initialisé.|
-|7.3.3|Octets 4–5 : Code d'arrêt||||1 = Initialisé.|
-|||||7|0 = Hand On.|
-|**Bits**|**Détails**||||1 = Auto On.|
-|0–15|Voir lechapitre 7.5 Code d'arrêt.|||8|Réservé.|
-|**Tabl**|**eau 7.4 Description des octets 4–5**|||9|0 = Séquence de phase<br>négative.|
-||||||1 = Séquence de phase|
-|7.3.4|Octets 6–7 : Courant moteur||||<br>positive.|
-|||||10–15|Voir lechapitre 7.5 Code d'arrêt.|
-|**Bits**|**Détails**|20–21|Courant|0–13|Courant moyen sur les 3|
-|0–15|Courant efficace moyen sur les 3 phases.||||<br>phases.|
-|||||14–15|Réservé.|
-|**Tabl**|**au 7.5 Courant moteur**|22–23|Courant|0–9|Courant (% de FLC).|
-|3|O 89  T°|||10–15|Réservé.|
-|..|ctets – :  moteur|24–25|Température du|0–7|Mode thermique de moteur 1|
-||||moteur||(%).|
-|**Bits**|**Détails**|||8–15|Mode thermique de moteur 2|
-|0–15|Modèle thermique de moteur 1 (%).||||<br>(%).|
-|**Tabl**|**eau 7.6 Description des octets 8–9**|26–27|Puissance<sup>1)</sup>|0–11<br>|Puissance.<br>É|
-|||||12–13 <br>14–15|chelle de puissance.<br> Réservé.|
-|||28–29|Facteur de|0–7|100 % = Facteur de puissance|
-||||puissance %||de 1.|
-|||||8–15|Réservé.|
-|||30–31|Réservé|||
-|||32–33|Courant|0–13|Courant de phase 1 (efficace).|
-|||||14–15|fi<br> Réservé.|
+|**Bits**|**Détails**||||||
+|---|---|---|---|---|---|---|
+|0–3|La valeur décimale des bits 0–3 indique l'état du<br>démarreur progressif :<br>0 = Erreur de communication entre le dispositif et le<br>démarreur progressif.<br>1 = Prêt.<br>2 = Démarrage en cours.<br>3 = Fonctionnement en cours.<br>4 = Arrêt en cours.<br>5 = Pas prêt (temporisation de redémarrage, vériﬁcation de<br>température de redémarrage).<br>6 = Arrêté.<br>7 = Menu ouvert (démarrage impossible).<br>8 = Jogging vers l'avant.<br>9 = Jogging inverse.||**Octet Description**<br>10–11 Version<br>12–13 Détails du<br>14–15 Réservé<br>16–17 Réservé<br>18–19 État du|dispositif<br>démarreur<br>progressif|**Bits**<br>0–5<br>6–8<br>9–15<br>0–4|**Détails**<br>Réservé .<br>Version de liste des paramètres<br>de produit.<br>Code type de produit<br>4 = MCD 200<br>7 = MCD 500<br>0 = Réservé .<br>1 = Prêt.<br>2 = Démarrage en cours.|
+|4|0 = Séquence de phase négative.<br>1 = Séquence de phase positive.|||||3 = Fonctionnement en cours.<br>4 = Arrêt en cours.|
+|5|1 = Courant supérieur à FLC.|||||5 = Pas prêt (temporisation de|
+|6|0 = Non initialisé.<br>1 = Initialisé.|||||redémarrage, vériﬁcation de<br>température de redémarrage).|
+|7|1 = Erreur de communication entre le dispositif et le<br>démarreur progressif.|||||6 = Arrêté.<br>7 = Mode de programmation.|
+|8–15 Réservé .||||||8 = Jogging vers l'avant.<br>9 = Jogging inverse.|
+|**Tableau 7.3 Description des octets 2–3**|||||5<br>6|1 = Avertissement.<br>0 = Non initialisé.|
 
 ### 7.3.3 Octets 4–5 : Code d'arrêt
+
+||||||7|1 = Initialisé.<br>0 = Hand On.|
+|---|---|---|---|---|---|---|
+|**Bits**||**Détails**||||1 = Auto On.|
+|0–15||Voir le chapitre 7.5 Code d'arrêt .|||8<br>9|Réservé .<br>0 = Séquence de phase|
+|**Tableau 7.4 Description des octets 4–5**||||||négative.<br>1 = Séquence de phase|
+|7.3.4 Octets 6–7 : Courant moteur|||||10–15 Voir le chapitre 7.5 Code d'arrêt .|positive.|
+|**Bits**||**Détails**|20–21 Courant||0–13|Courant moyen sur les 3|
+|0–15||Courant eﬃcace moyen sur les 3 phases.|||14–15 Réservé .|phases.|
+|**Tableau 7.5 Courant moteur**|||22–23 Courant||0–9|Courant (% de FLC).|
+|7.3.5 Octets 8–9 : T° moteur|||24–25 Température du|moteur|10–15 Réservé .<br>0–7|Mode thermique de moteur 1<br>(%).|
+|**Bits**||**Détails**|||8–15|Mode thermique de moteur 2|
+|0–15||Modèle thermique de moteur 1 (%).||||(%).|
+|**Tableau 7.6 Description des octets 8–9**|||26–27 Puissance 1)<br>28–29 Facteur de<br>30–31 Réservé<br>32–33 Courant|puissance %|0–11<br>12–13 Échelle de puissance.<br>14–15 Réservé .<br>0–7<br>8–15<br>0–13<br>14–15 Réservé .|Puissance.<br>100 % = Facteur de puissance<br>de 1.<br>Réservé .<br>Courant de phase 1 (eﬃcace).|
 
 ![](_img/p0017-07.png){width=232px}
 

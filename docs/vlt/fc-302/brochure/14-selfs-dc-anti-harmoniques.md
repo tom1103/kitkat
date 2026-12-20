@@ -661,7 +661,7 @@ Appareil de base sans extensions
 |Fréquence de sortie||0-590 Hz (0-300 Hz en mode Flux)||
 |Fréquence de sortie (OL)|0,2-590 Hz|0-590 Hz,<br>(600-1 000 Hz)*|0-590 Hz,<br>(600-1 000 Hz)*|
 |Commutation sur la sortie||Illimitée||
-|**Contrôle moteur et types de moteur pris en charg**|**e**|||
+|**Contrôle moteur et types de moteur pris en charge**||||
 |Temps de rampe||0,01-3600 s||
 |**CEM et longueur du câble moteur**||||
 |Longueur de câble max. - blindé/non blindé|25/50 m (A1 uniquement),<br>50/75 m|150/300 m|10/10 m|
@@ -675,11 +675,11 @@ Appareil de base sans extensions
 |Tension maximale sur l’entrée||28 V CC||
 |Résistance interne, Ri||Environ 4 kΩ||
 |Intervalle de balayage|5 ms|1 ms||
-|* Pour une fréquence > 590 Hz, veuillez contacter votre pa|rtenaire Danfoss local.|||
+|* Pour une fréquence > 590 Hz, veuillez contacter votre partenaire Danfoss local.||||
 |**Entrées analogiques**||||
 |Entrées analogiques||2||
 |Modes||Tension ou courant||
-|Niveau de tension|0 à +10 V (échelonnable)|-10 à +10 V (éch|elonnable)|
+|Niveau de tension|0 à +10 V (échelonnable)|-10 à +10 V (échelonnable)||
 |Niveau d’intensité||0/4 à 20 mA (échelonnable)||
 |Précision des entrées analogiques||Erreur max. : 0,5 % de l’échelle totale||
 |**Entrées impulsions/entrées codeur**||||
@@ -720,17 +720,17 @@ Appareil de base sans extensions
 |**Environnement/extérieur**||||
 |Classe de protection contre les infiltrations|IP :<br>Type UL|20/21/54/55/66<br>: Châssis/1/12/3R/4X|IP : 66<br>Type UL : 4X (intérieur)|
 |Essai de vibration||0,7 g|1,7 g|
-|Humidité relative max.|(s|5-95 % (CEI 721-3-3) ; classe 3K3<br>ans condensation) pendant le fonctionne|ment|
+|Humidité relative max.|(s|5-95 % (CEI 721-3-3) ; classe 3K3<br>ans condensation) pendant le fonctionnement||
 |Température ambiante|Max. 50 °C sans déclas<br>de fonctionnement e<br>sans déclassement|sement, - La plage de température<br>st comprise entre -25 °C et 50 °C<br>55 °C max. avec déclassement|Max. 40 °C sans déclassement|
-|Isolation galvanique de toutes les||Alimentations d’E/S selon la norme PEL|V|
+|Isolation galvanique de toutes les||Alimentations d’E/S selon la norme PELV||
 |Environnement agressif||Conçu pour 3C3 (CEI 60721-3-3)<br>A, B, C – en option||
 |**Communication par bus de terrain**||||
 |Intégré en standard :<br>Protocole FC<br>Modbus RTU|En option avec une carte<br>de communication bus<br>de terrain séparée :<br>PROFIBUS DP V1<br>DeviceNet<br>CANopen<br>PROFINET<br>EtherNet/IP<br>Modbus TCP<br>POWERLINK<br>EtherCAT|En option avec une carte<br>de communication bus<br>de terrain séparée :<br>PROFIBUS DP V1<br>DeviceNet<br>CANopen<br>PROFINET<br>EtherNet/IP<br>Modbus TCP<br>POWERLINK<br>EtherCAT<br>Convertisseur VLT® 3000 PROFIBUS<br>Convertisseur VLT® 5000 PROFIBUS<br>Convertisseur DeviceNet VLT® 5000|Option d’usine comme<br>variante de carte<br>de commande :<br>PROFIBUS DP V1<br>PROFINET<br>EtherNet/IP<br>POWERLINK<br>EtherCAT<br>Convertisseur VLT® FCD 300<br>PROFIBUS|
 |**Protection intégrée**||||
-|– Protection thermique électronique du moteur con|tre les surcharges|||
+|– Protection thermique électronique du moteur contre les surcharges||||
 |– Protection contre les surtempératures||||
 |– Le variateur de fréquence est protégé contre les c|ourts-circuits aux bornes U, V, W|du moteur||
-|– Le variateur de fréquence est protégé contre les d|éfauts de mise à la terre sur les b|ornes U, V, W du moteur||
+|– Le variateur de fréquence est protégé contre les défauts de mise à la terre sur les bornes U, V, W du moteur||||
 |– Protection contre les pertes de phase réseau||||
 
 Approbations d’agence
@@ -782,7 +782,7 @@ Approbations d’agence
 
 ## [T4] 3 x 380-480 V CA
 
-|||**S**|**urcharge**|**élevée (1**|**60 % 1 min/1**|**0 min)**|||**Taill**|**e du boîtier**|**deprote**|**ction**||
+|||**Surcharge**||**élevée (1**|**60 % 1 min/1**|**0 min)**|||**Taille du boîtier**||**deprote**|**ction**||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**Code de**<br>**type**|**Courant d**<br>**(3 x 200**|**e sortie**<br>**-240 V)**|**Puissa**<br>**sortie d**<br>**typi**|**nce de**<br>**’arbre**<br>**que**|**Courant**<br>**d’entrée**<br>**continu**|**Perte de**<br>**puissance**<br>**estimée**|**IP20**<br>**sans**<br>**option**<br>**C/D**|**IP20**|**IP21**|**IP55**<br>**sans**<br>**option**<br>**C/D**|**IP55**|**IP66**<br>**sans**<br>**option**<br>**C/D**|**IP66**|
 |**FC-301**|**Con. IN**|**Inter.**<br>**IMAX**<br>**(60 s)**|**kW**<br>**à**<br>**400 V**|**HP**<br>**à**<br>**460 V**|**[A]**|**[W]**|**Châssis**|**Châssis**|**Type**<br>**1**|**Type**<br>**12**|**Type**<br>**12**|**Type**<br>**4X**|**Type**<br>**4X**|
@@ -815,10 +815,10 @@ Approbations d’agence
 
 ## [T2] 3 x 200-240 V CA – surcharge élevée
 
-|||**Surcha**|**rge élevée (160**|**% 1 min/10 mi**|**n)**||**Tai**|**lle du boît**|**ier de protec**|**tion**|
+|||**Surcharge élevée (160**||**% 1 min/10 min)**|||**Taille du boîtier de protection**||||
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**|**Courant**|**de sortie**|**Puissance**|**de sortie**|**Courant d’entrée**|**Perte de**<br>**uissance**|**In**|**dice depro**|**tection [CEI**|**/UL]**|
-|**type**|**(3 x 20**|**0-240 V)**|**d’arbre t**|**ypique**|**continu**|**p**<br>**estimée**|**IP20/21**|**IP21**|**IP55**|**IP66**|
+|**Code de**|**Courant**|**de sortie**|**Puissance**|**de sortie**|**Courant d’entrée**|**Perte de**<br>**uissance**|**Indice depro**||**tection [CEI**|**/UL]**|
+|**type**|**(3 x 20**|**0-240 V)**|**d’arbre typique**||**continu**|**p**<br>**estimée**|**IP20/21**|**IP21**|**IP55**|**IP66**|
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 208 V**|**HP à 230 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
 |**PK25**|1,8|2,9|0,25|0,35|1,6|21|**A2**|**A2**|**A4/A5**|**A4/A5**|
 |**PK37**|2,4|3,8|0,37|0,5|2,2|29|**A2**|**A2**|**A4/A5**|**A4/A5**|
@@ -866,10 +866,10 @@ Approbations d’agence
 
 ## [T5] 3 x 380-500 V CA – surcharge élevée
 
-|||**S**|**urcharge**|**élevée (160**|**% 1 min/**|**10 min)**|||**Tail**|**le du boîtie**|**r de protect**|**ion**|
+|||**Surcharge**||**élevée (160**|**% 1 min/**|**10 min)**|||**Taille du boîtier de protection**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**<br>||**Courant d**|**e sortie**||**Puissan**<br>**sortie d**|**ce de**<br>**’arbre**|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Ind**|**ice deprot**|**ection [CEI/**|**UL]**|
-|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**typi**|**que**|**continu**|<br>**estimée**|**IP20/21**|**IP21**|**IP55**|**IP66**|
+|**Code de**<br>||**Courant de sortie**|||**Puissan**<br>**sortie d**|**ce de**<br>**’arbre**|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Indice deprot**||**ection [CEI/**|**UL]**|
+|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**typique**||**continu**|<br>**estimée**|**IP20/21**|**IP21**|**IP55**|**IP66**|
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**400 V**|**HP à**<br>**460 V**|**[A] à**<br>**400 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
 |**PK37**|1,3|2,1|1,2|1,9|0,37|0,5|1,2|35|**A2**|**A2**|**A4/A5**|**A4/A5**|
 |**PK55**|1,8|2,9|1,6|2,6|0,55|0,75|1,6|42|**A2**|**A2**|**A4/A5**|**A4/A5**|
@@ -893,11 +893,11 @@ Approbations d’agence
 
 ## [ T5] 3 x 380-500 V CA – surcharge normale
 
-|||**S**|**urcharge**|**normale (1**|**10 % 1 mi**|**n/10 min)**|||**Taill**|**e du boîtie**|**r de protect**|**ion**|
+|||**Surcharge**||**normale (1**|**10 % 1 min/10 min)**||||**Taille du boîtier de protection**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**||**Courant d**|**e sortie**||**Puissa**<br>**ti**|**nce de**<br>**’b**|**Courant**<br>**d’té**|**Perte de**<br>**i**|**Ind**|**ice deprot**|**ection [CEI/**|**UL]**|
+|**Code de**||**Courant de sortie**|||**Puissa**<br>**ti**|**nce de**<br>**’b**|**Courant**<br>**d’té**|**Perte de**<br>**i**|**Indice deprot**||**ection [CEI/**|**UL]**|
 ||||||**sore**|**arre**|**enre**|**pussance**|||||
-|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**typi**|**que**|**continu**|<br>**estimée**|**IP20/21**|**IP21**|**IP55**|**IP66**|
+|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**typique**||**continu**|<br>**estimée**|**IP20/21**|**IP21**|**IP55**|**IP66**|
 |**FC 302**|**Con. IN**|**Inter.MAX**<br>**(60 s)**|**Con. IN**|**Inter.MAX**<br>**(60 s)**|**kW à**<br>**400 V**|**HP à**<br>**460 V**|**[A] à**<br>**400 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
 |**PK37**|1,3|2,1|1,2|1,9|0,37|0,5|1,2|35|**A2**|**A2**|**A4/A5**|**A4/A5**|
 |**PK55**|1,8|2,9|1,6|2,6|0,55|0,75|1,6|42|**A2**|**A2**|**A4/A5**|**A4/A5**|
@@ -923,9 +923,9 @@ Approbations d’agence
 
 ## [T6] 3 x 525-600 V CA – surcharge élevée
 
-|||**Surcharg**|**e élevée (160 %**|**1 min/10 min)**|||**Tail**|**le du boîtie**|**r de protect**|**ion**|
+|||**Surcharge élevée (160 %**||**1 min/10 min)**|||**Taille du boîtier de protection**||||
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**|**Courant**|**de sortie**|**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Ind**|**ice deprot**|**ection [CEI/**|**UL]**|
+|**Code de**|**Courant**|**de sortie**|**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Indice deprot**||**ection [CEI/**|**UL]**|
 |**type**|**(3 x 52**|**5-600 V)**|**d’arbre**|**typique**|<br>**continu**|**p**<br>**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 575 V**|**HP à 575 V**|**[A] à 575 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
 |**PK75**|1,7|2,7|0,75|1|1,7|35|**A3**|**A3**|**A5**|**A5**|
@@ -948,9 +948,9 @@ Approbations d’agence
 
 ## [T6] 3 x 525-600 V CA – surcharge normale
 
-|||**Surcha**|**rge normale (1**|**10 % 1 min/10**|**min)**||**Tail**|**le du boîtie**|**r de protect**|**ion**|
+|||**Surcharge normale (1**||**10 % 1 min/10**|**min)**||**Taille du boîtier de protection**||||
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**|**Courant**|**de sortie**|**Puissance**<br>|**de sortie**<br>|**Courant d’entrée**|**Perte de**<br>**uissance**|**Ind**|**ice deprot**|**ection [CEI/**|**UL]**|
+|**Code de**|**Courant**|**de sortie**|**Puissance**<br>|**de sortie**<br>|**Courant d’entrée**|**Perte de**<br>**uissance**|**Indice deprot**||**ection [CEI/**|**UL]**|
 |**type**|**(3 x 52**|**5-600 V)**|**d’arbre**|**typique**|**continu**|**p**<br>**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 575 V**|**HP à 575 V**|**[A] à 575 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
 |**PK75**|1,7|2,7|0,75|1|1,7|35|**A3**|**A3**|**A5**|**A5**|
@@ -1001,11 +1001,11 @@ Approbations d’agence
 
 ## [T7] 3 x 525-690 V CA – surcharge normale
 
-||||**Surcharge**|**normale (11**|**0 % 1 min/**|**10 min)**|||**Taille du**|**boîtier de p**|**rotection**|
+||||**Surcharge**|**normale (11**|**0 % 1 min/**|**10 min)**|||**Taille du**|**boîtier de protection**||
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |**Code de**||**Intensité**|**de sortie**||**Puissance**|**de sortie**|**Courant**<br>**d’é**|**Perte de**<br>**i**|**Indice**|**deprotecti**|**on [CEI]**|
 ||||||**’**||**entre**|**ussance**||||
-|**type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre t**|**ypique**|<br>**continu**|<br>**estimée**|**IP20**|**IP21**|**IP55**|
+|**type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre typique**||<br>**continu**|<br>**estimée**|**IP20**|**IP21**|**IP55**|
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**690 V**|**HP à**<br>**575 V**|**[A] à 690 V**|**[W]**|*****|*****|*****|
 |**P1K1**|2,1|3,4|1,6|2,6|1,1|1,5|1,4|44|**A3**|**A3**|**A5**|
 |**P1K5**|2,7|4,3|2,2|3,5|1,5|2|2|60|**A3**|**A3**|**A5**|
@@ -1030,9 +1030,9 @@ Approbations d’agence
 
 ## Dimensions VLT® AutomationDrive, boîtiers de protection de tailles A, B et C
 
-|**Taille d**|**u boîtier de protection**|**A1**|**A**|**2**|**A**|**3**|**A4**|**VLT® A**<br>**A5**|**utomati**<br>**B1**|**onDrive**<br>**B2**|**B3**|**B4**|**C1**|**C2**|**C3**|**C4**|
+|**Taille du boîtier de protection**||**A1**|**A**|**2**|**A**|**3**|**A4**|**VLT® A**<br>**A5**|**utomati**<br>**B1**|**onDrive**<br>**B2**|**B3**|**B4**|**C1**|**C2**|**C3**|**C4**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Indice**|**de protection [CEI/UL]**|**Châssis**<br>**IP20**|**Châssis**<br>**IP20**|**IP21**<br>**Type 1**|**Châssis**<br>**IP20**|**IP21**<br>**Type 1**|**IP55 / T**<br>**IP66 / T**|**ype 12**<br>**ype 4X**|**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 /**|**Châssis**|**IP21 /**<br>**IP55 /**<br>**IP66 / T**|**Type 1**<br>**Type 12**<br>**ype 4X**|**IP20 / C**|**hâssis**|
+|**Indice**|**de protection [CEI/UL]**|**Châssis**<br>**IP20**|**Châssis**<br>**IP20**|**IP21**<br>**Type 1**|**Châssis**<br>**IP20**|**IP21**<br>**Type 1**|**IP55 / T<br>IP66 / Type 12<br>ype 4X**||**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 /**|**Châssis**|**IP21 /**<br>**IP55 /**<br>**IP66 / T**|**Type 1**<br>**Type 12**<br>**ype 4X**|**IP20 / Châssis**||
 ||**Hauteur**|200|268|375|268|375|390|420|480|650|399|520|680|770|550|660|
 ||**Hauteur avec plaque**<br>**de connexion à la terre**|316|374|–|374|–|–|–|–|–|420|595|–|–|630|800|
 ||**Largeur**|75|90|90|130|130|200|242|242|242|165|230|308|370|308|370|
@@ -1091,7 +1091,7 @@ C3 IP20
 |**[1] Ap**<br>301|**plication**(caractères 4-6)<br>VLT® AtomationDrive FC 301|**[5]  Filt**<br>**- E**|**re RFI, borne et options de surveillance**<br>**N/CEI 61800-3**(caractères 16-17)|
 |---|---|---|---|
 |302|u<br>VLT® AutomationDrive FC 302|H1<br>|Filtre RFI classe A1/B (C1)<br>|
-|**[2] Pu**|**issance**(caractère 7-10)|H2|Filtre RFI classe A2 (C3)|
+|**[2] Puissance(caractère 7-10)**||H2|Filtre RFI classe A2 (C3)|
 |<br>PK25|<br>0,25 kW / 0,33 Hp|H3|Filtre RFI classe A1/B<sup>**1)**</sup>|
 |PK37|0,37 kW / 0,50 Hp|H4|Filtre RFI classe A1 (C2)|
 |PK55|0,55 kW / 0,75 Hp|H5|Filtre RFI classe A2 (C3)<br>Renforcé - marine|
@@ -1101,38 +1101,38 @@ C3 IP20
 |P3K0|3,0 kW / 4,0 Hp|T|<br>Safe Torque Off sans IGBT de feinage|
 |P3K7|3,7 kW / 5,0 Hp||f<br>f|
 |||U|IGBT de freinage + Safe Torque Off|
-|P4K0<br>|4,0 kW / 5,5 Hp<br>|**[7] Écr**|**an LCP**(caractère 19)|
+|P4K0<br>|4,0 kW / 5,5 Hp<br>|**[7] Écran LCP(caractère 19)**||
 |P5K5<br>P7K5|5,5 kW / 7,5 Hp<br>75 kW / 10 Hp|X|Sans afficheur LCP|
 |P11K|,<br>11 kW / 15 Hp|N|VLT® Control Panel LCP 101(numérique)<br>|
 |||G|VLT® Control Panel LCP 102(graphique)|
 |P15K<br>|15 kW / 20 Hp<br>|W|VLT® Wireless Communication Panel LCP 103|
-|P18K<br>P22K|18,5 kW / 25 Hp<br>22 kW / 30 Hp|**[8] Tro**|**picalisation PCB -CEI 721-3-3**(caractère 20)|
+|P18K<br>P22K|18,5 kW / 25 Hp<br>22 kW / 30 Hp|**[8] Tropicalisation PCB -CEI 721-3-3(caractère 20)**||
 |P30K<br>|<br>30 kW / 40 Hp<br>|X<br>C|PCB tropicalisé standard de classe 3C2<br>PCB tropicalisée, classe 3C3|
-|P37K<br>|37 kW / 50 Hp<br>k|**[9] Ent**|**rée secteur**(caractère 21)|
+|P37K<br>|37 kW / 50 Hp<br>k|**[9] Entrée secteur(caractère 21)**||
 |P45K|45 W / 60 Hp|X|Pas d’otion secteur|
 |P55K|55 kW / 75 Hp||p<br>Sectionneur secteur|
 |P75K<br>|75 kW / 100 Hp<br>|1|<br>(uniquement boîtiers A4, A5, B1, B2, C1 et C2)|
 |P90K<br>**T**|90 kW / 125 Hp<br>**i**|8|Sectionneur secteur et répartition de la charge<br>(uniuement boîtiers B1 B2 C1 et C2)|
 |**[3] e**|**son secteur**(caractère 11-12)||q  , ,|
 |T2<br>T4|3 x 200-240 V CA<br>3 x 380-480 V CA(FC 301 uniquement)|D|Bornes de répartition de la charge<br>(uniquement protections B1, B2, B4, C1, C2)|
-|T5|<br>3 x 380-500 V CA|**[10]  O**|**ption matériel A**(caractère 22)|
+|T5|<br>3 x 380-500 V CA|**[10]  Option matériel A(caractère 22)**||
 |T6|3 x 525-600 V CA|X<br>|entrées de câble standard<br> i|
 |T7|3 x 525-690 V CA<sup>2)</sup>|O<br>|Entrée de câble métrique (enfilée)<br>|
 |**[4] IP/**|**UL protections nominales**(caractères 13-15|)<br>S|Entrée de câble impériale|
-|<br>**IP20 /**|<br>**Types de châssis**|**[11]  O**|**ption matériel B**(caractère 23)<br>|
-|Z20|IP20/Châssis(protection A1, FC 301 uniquem|ent)<br>X<br>|pas d’adaptation<br>|
+|<br>**IP20 /**|<br>**Types de châssis**|**[11]  Option matériel B(caractère 23)<br>**||
+|Z20|IP20/Châssis(protection A1, FC 301 uniquement)<br>X<br>||pas d’adaptation<br>|
 |E20|IP20/Châssis|**[12] Ve**<br>|**rsion spéciale**(caractère 24-27)<br>|
 |P20|IP20/Châssis + plaque arrière|SXXX|Dernière version du logiciel standard|
 |**IP21 /**|<br>**UL Boîtiers de type 1**|S067|Contrôle de mouvement intégré|
 |E21|IP21 / Type 1|LX1X|Surveillance de l’état|
-|P21|IP21/Type 1 + plaque arrière|**[13] La**|**ngue du LCP**(caractère 28)|
-|**IP55/U**|**L Boîtiers de type 12**||Ensemble de langues standard comprenant|
+|P21|IP21/Type 1 + plaque arrière|**[13] Langue du LCP(caractère 28)**||
+|**IP55/UL Boîtiers de type 12**|||Ensemble de langues standard comprenant|
 |<br>E55|<br>IP55/Type 12|X|l’anglais, l’allemand, le français, l’espagnol,<br>le danois, l’italien, le finlandais, etc.|
-|P55|IP55/Type 12 +plaque arrière|**Conta**|**ctez Danfoss pour les autres options**|
+|P55|IP55/Type 12 +plaque arrière|**Contactez Danfoss pour les autres options**||
 ||IP55/ Te 12 + laue arrière|<br>**de lan**|<br>**gues**|
 |Y55|yp   pq<br>bîi A4  d’i C|||
 |Z55|(oter , pas optons )<br>IP55/Type 12(boîtier A4, pas d’options C)|**[14] O**<br>AX|**ptions A : Bus de terrain**(caractères 29-30)<br>Pas d’option|
-|**Boîtie**|**rs UL type 3R**||®|
+|**Boîtiers UL type 3R**|||®|
 ||<br>|AL|VLT PROFINET MCA 120|
 |E3R|UL Type 3R(Amérique du Nord uniquement)|AN|VLT® EtherNet/IP MCA 121|
 |P3R|UL Type 3R + plaque arrière<br>(Amérique du Nord uniquement)|AQ<br>|<br>VLT® Modbus TCP MCA 122<br>|
@@ -1143,7 +1143,7 @@ C3 IP20
 ||,|AT|Convertisseur VLT® 3000 PROFIBUS MCA 113|
 |||AU<br>AV|Convertisseur PROFIBUS VLT® 5000 MCA 114<br>Convertisseur DeviceNet VLT® 5000 MCA 194|
 
-|**[15] Op**|**tions B**(caractères 31-32)|
+|**[15] Options B(caractères 31-32)**||
 |---|---|
 |BX|Pas d’option|
 |BK|VLT® General Purpose MCB 101|
@@ -1157,7 +1157,7 @@ C3 IP20
 |B6|VLT® SafetyOption MCB 150 TTL|
 |B7|VLT® SafetyOption MCB 151 HTL|
 |B8|VLT® Safety Option MCB 152 PROFIsafe STO|
-|**[16] Op**|**tion C0**(caractères 33-34)|
+|**[16] Option C0(caractères 33-34)**||
 
 CX Pas d’option
 
@@ -1196,7 +1196,7 @@ N’oubliez pas que toutes les combinaisons ne sont pas possibles. Vous obtiendr
 
 ## [T4] 3 x 380-480 V CA – surcharge élevée
 
-||||**Surcha**|**rge élevée (16**|**0 % 1 min/10 min**|**)**|||**Protection**|
+||||**Surcharge élevée (16**||**0 % 1 min/10 min**|**)**|||**Protection**|
 |---|---|---|---|---|---|---|---|---|---|
 |**Code de**<br>**type**|**(3 x 380**|**Courant d**<br>**-440 V)**|**e sortie**<br>**(3 x 44**|**1-500 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**Perte de**<br>**puissance**<br>**estimée**|**Protection**<br>**IP66**|
 |**FCD 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 400 V**|**HP à 460 V**|**[A] à 400 V**|**[W]**|**Type 4X**|
@@ -1253,7 +1253,7 @@ Les mesures sont indiquées en [mm]
 
 ## [T2] 3 x 200-240 V CA – surcharge élevée
 
-|||**Surcharge**|**élevée (150 %**|**1 min/10 min)**|||**Taille du**|**boîtier de pr**|**otection**|
+|||**Surcharge**|**élevée (150 %**|**1 min/10 min)**|||**Taille du**|**boîtier de protection**||
 |---|---|---|---|---|---|---|---|---|---|
 |**Code de**<br>**type**|**Couran**<br>**(3 x 2**|**t de sortie**<br>**00-240 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**Perte de**<br>**puissance**<br>**estimée**|**Indice d**<br>**IP20**|**e protection [**<br>**IP21**|**CEI/UL]**<br>**IP54**|
 |**FC 302**|**Con. IN**|**Inter. IMAX (60 s)**|**kW**|**HP**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
@@ -1266,7 +1266,7 @@ Les mesures sont indiquées en [mm]
 
 ## [T2] 3 x 200-240 V CA – surcharge normale
 
-|||**Surcharge n**|**ormale (110 %**|**1 min/10 min)**|||**Taille du**|**boîtier de pr**|**otection**|
+|||**Surcharge normale (110 %**||**1 min/10 min)**|||**Taille du**|**boîtier de protection**||
 |---|---|---|---|---|---|---|---|---|---|
 |**Code de**<br>**type**|**Couran**<br>**(3 x 2**|**t de sortie**<br>**00-240 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**Perte de**<br>**puissance**<br>**estimée**|**Indice d**<br>**IP20**|**e protection [**<br>**IP21**|**CEI/UL]**<br>**IP54**|
 |**FC 302**|**Con. IN**|**Inter. IMAX (60 s)**|**kW**|**HP**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
@@ -1305,7 +1305,7 @@ Les mesures sont indiquées en [mm]
 
 ## [T5] 3 x 380-500 V CA – surcharge normale
 
-|**Code de**||**Sur**<br>**Courant d**|**charge norma**<br>**e sortie**|**le (110 % 1 mi**|**n/10 min)**<br>**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Taille du**<br>**Indice de**|**boîtier de p**<br> **protectio**|**rotection**<br>**n [CEI/UL]**|
+|**Code de**||**Sur**<br>**Courant d**|**charge norma**<br>**e sortie**|**le (110 % 1 min/10 min)<br>Puissance<br>**||**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Taille du**<br>**Indice de**|**boîtier de p**<br> **protectio**|**rotection**<br>**n [CEI/UL]**|
 |---|---|---|---|---|---|---|---|---|---|---|---|
 ||||||**’**|**i**||**p**||||
 |**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**arre**|**ypque**|**continu**|**estimée**|**IP20**|**IP21**|**IP54**|
@@ -1360,7 +1360,7 @@ Les mesures sont indiquées en [mm]
 
 ## [T7] 3 x 525-690 V CA – surcharge normale
 
-|**Code de**<br>||**Sur**<br>**Courant**|**charge norma**<br>**de sortie**|**le (110 % 1 mi**|**n/10 min)**<br>**Puissance**<br>**’**|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Taille du**<br>**Indice d**|**boîtier de p**<br>**eprotectio**|**rotection**<br>**n [CEI/UL]**|
+|**Code de**<br>||**Sur**<br>**Courant**|**charge norma**<br>**de sortie**|**le (110 % 1 min/10 min)<br>Puissance<br>’**||**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Taille du**<br>**Indice d**|**boîtier de p**<br>**eprotectio**|**rotection**<br>**n [CEI/UL]**|
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |**type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre**|**ypique**|<br>**continu**|**estimée**|**IP20**|**IP21**|**IP54**|
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**690 V**|**HP à**<br>**575 V**|**[A] à**<br>**690 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
@@ -1390,10 +1390,10 @@ Les mesures sont indiquées en [mm]
 
 ## Dimensions, boîtier de taille D
 
-||||||**L**|**e VLT® Auto**|**mationDrive**|||||
+||||||**Le VLT® AutomationDrive**|||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |**Taille**|**du boîtier de protection**|**D1h**|**D2h**|**D3h**|**D3h**<sup>**(1)**</sup>|**D4h**|**D4h**<sup>**(1)**</sup>|**D5h**<sup>**(2)**</sup>|**D6h**<sup>**(3)**</sup>|**D7h**<sup>**(4)**</sup>|**D8h**<sup>**(5)**</sup>|
-|**Indice**|**de protection [CEI/UL]**|**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||**IP20 / C**|**hâssis**|||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||
+|**Indice**|**de protection [CEI/UL]**|**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||**IP20 / Châssis**||||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||
 ||**Hauteur**|901,0|1107,0|909,0|1027,0|1122,0|1294,0|1324,0|1663,0|1978,0|2284,0|
 |**[mm]**|**Largeur**|325,0|420,0|250,0|250,0|350,0|350,0|325,0|325,0|420,0|420,0|
 ||**Profondeur**|378,4|378,4|375,0|375,0|375,0|375,0|381,0|381,0|386,0|406,0|
@@ -1415,10 +1415,10 @@ Les mesures sont indiquées en [mm]
 
 ## Encombrement, boîtiers de tailles E et F
 
-||||||**Le VLT® Auto**|**mationDrive**||||
+||||||**Le VLT® AutomationDrive**|||||
 |---|---|---|---|---|---|---|---|---|---|
 |**Châssis**||**E1h**|**E2h**|**E3h**|**E4h**|**F1**|**F2**|**F3**|**F4**|
-|**Indice d**|**e protection [CEI/UL]**|**IP21 / T**<br>**IP54 / Ty**|**ype 1**<br>**pe 12**|**IP20/Ch**|**âssis ***||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||
+|**Indice d**|**e protection [CEI/UL]**|**IP21 / T**<br>**IP54 / Ty**|**ype 1**<br>**pe 12**|**IP20/Châssis ***|||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||
 ||**Hauteur**|2043,0|2043,0|1578,0|1578,0|2204,0|2204,0|2204,0|2204,0|
 |**[mm]**|**Largeur**|602,0|698,0|506,0|604,0|1400,0|1800,0|2000,0|2400,0|
 ||**Profondeur**|513,0|513,0|482,0|482,0|606,0|606,0|606,0|606,0|
@@ -1446,10 +1446,10 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 
 ## [T5] 6 x 380-500 V CA – surcharge élevée
 
-|||**S**|**urcharge é**|**levée (150 %**|**1 min/10**|**min)**|||**Taill**|**e du boîtie**|**r de protecti**|**on**|
+|||**Surcharge élevée (150 %**|||**1 min/10**|**min)**|||**Taille du boîtier de protection**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**||**Courant**|**de sortie**||**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Indi**|**ce deprot**|**ection [CEI/U**|**L]**|
-|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**d’arbre**|**typique**|<br>**continu**|**p**<br>**estimée**|**IP21/Ty**|**pe 1**|**IP54/Ty**|**pe 12**|
+|**Code de**||**Courant**|**de sortie**||**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Indice deprot**||**ection [CEI/U**|**L]**|
+|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**d’arbre**|**typique**|<br>**continu**|**p**<br>**estimée**|**IP21/Type 1**||**IP54/Type 12**||
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**400 V**|**HP à**<br>**460 V**|**[A] à**<br>**400 V**|**[W]**|**Variateur**<br>**de**<br>**fréquence**|**+**<br>**options**|**Variateur**<br>**de**<br>**fréquence**|**+**<br>**options**|
 |**P250**|480|720|443|665|250|350|472|5164|**F8**|**F9**|**F8**|**F9**|
 |**P315**|600|900|540|810|315|450|590|6960|**F8**|**F9**|**F8**|**F9**|
@@ -1464,10 +1464,10 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 
 ## [T5] 6 x 380-500 V CA – surcharge normale
 
-|||**Su**|**rcharge n**|**ormale (110**|**% 1 min/10**|**min)**|||**Taill**|**e du boîtie**|**r de protecti**|**on**|
+|||**Surcharge normale (110**|||**% 1 min/10**|**min)**|||**Taille du boîtier de protection**||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**||**Courant**|**de sortie**||**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Indi**|**ce deprot**|**ection [CEI/U**|**L]**|
-|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**d’arbre**|**typique**|<br>**continu**|**p**<br>**estimée**|**IP21/Ty**|**pe 1**|**IP54/Ty**|**pe 12**|
+|**Code de**||**Courant**|**de sortie**||**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**uissance**|**Indice deprot**||**ection [CEI/U**|**L]**|
+|**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-500 V)**|**d’arbre**|**typique**|<br>**continu**|**p**<br>**estimée**|**IP21/Type 1**||**IP54/Type 12**||
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**400 V**|**HP à**<br>**460 V**|**[A] à**<br>**400 V**|**[W]**|**Variateur**<br>**de**<br>**fréquence**|**+**<br>**options**|**Variateur**<br>**de**<br>**fréquence**|**+**<br>**options**|
 |**P250**|600|660|540|594|315|450|590|6790|**F8**|**F9**|**F8**|**F9**|
 |**P315**|658|724|590|649|355|500|647|7701|**F8**|**F9**|**F8**|**F9**|
@@ -1484,10 +1484,10 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 
 ## [T7] 6 x 525-690 V CA – surcharge élevée
 
-|||**S**|**urcharge é**|**levée (150 %**|**1 min/10**|**min)**|||**Taill**|**e du boîtier**|**de protecti**|**on**|
+|||**Surcharge élevée (150 %**|||**1 min/10**|**min)**|||**Taille du boîtier**||**de protection**||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**<br>||**Intensité**|**de sortie**||**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Ind**|**ice deprote**|**ction [CEI/U**|**L]**|
-|**type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**d’arbre**|**typique**|<br>**continu**|**estimée**|**IP21/T**|**ype 1**|**IP54/Ty**|**pe 12**|
+|**Code de**<br>||**Intensité**|**de sortie**||**Puissance**<br>|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Indice deprote**||**ction [CEI/U**|**L]**|
+|**type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**d’arbre**|**typique**|<br>**continu**|**estimée**|**IP21/Type 1**||**IP54/Type 12**||
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**690 V**|**HP à**<br>**575 V**|**[A] à**<br>**690 V**|**[W]**|**CA**<br>**variateur**|**+**<br>**options**|**CA**<br>**variateur**|**+**<br>**options**|
 |**P355**|395|593|380|570|355|400|366|4589|**F8**|**F9**|**F8**|**F9**|
 |**P450**|429|644|410|615|400|400|395|4970|**F8**|**F9**|**F8**|**F9**|
@@ -1502,10 +1502,10 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 
 ## [T7] 6 x 525-690 V CA – surcharge normale
 
-|||**Su**|**rcharge n**|**ormale (110**|**% 1 min/10**|**min)**|||**Taill**|**e du boîtier**|**de protecti**|**on**|
+|||**Surcharge normale (110**|||**% 1 min/10**|**min)**|||**Taille du boîtier**||**de protection**||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**<br>||**Intensité**|**de sortie**||**Puissance**<br>**’**|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Ind**|**ice deprote**|**ction [CEI/U**|**L]**|
-|**type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre**|**typique**|<br>**continu**|**estimée**|**IP21/T**|**ype 1**|**IP54/Ty**|**pe 12**|
+|**Code de**<br>||**Intensité**|**de sortie**||**Puissance**<br>**’**|**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Indice deprote**||**ction [CEI/U**|**L]**|
+|**type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre**|**typique**|<br>**continu**|**estimée**|**IP21/Type 1**||**IP54/Type 12**||
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**690 V**|**HP à**<br>**575 V**|**[A] à**<br>**690 V**|**[W]**|**CA**<br>**variateur**|**+**<br>**options**|**CA**<br>**variateur**|**+**<br>**options**|
 |**P355**|470|517|450|495|450|450|434|5529|**F8**|**F9**|**F8**|**F9**|
 |**P450**|523|575|500|550|500|500|482|6239|**F8**|**F9**|**F8**|**F9**|
@@ -1520,7 +1520,7 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 
 ## Dimensions, boîtier de taille F
 
-|||||**Le VLT® Auto**|**mationDrive**|||
+|||||**Le VLT® AutomationDrive**||||
 |---|---|---|---|---|---|---|---|
 |**Taille**|**du boîtier de protection**|**F8**|**F9**|**F10**|**F11**|**F12**|**F13**|
 |**Indice**|**de protection [CEI/UL]**|||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**|||
@@ -1545,7 +1545,7 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 
 |**[1] Ap**<br>302|**plication**(caractères 4-6)<br>VLT® AutomationDrive FC 302|**IP21 / U**<br>E21|**L Boîtiers de type 1**<br>IP21 / Type 1|
 |---|---|---|---|
-|**[2] Pui**|**ssance**(caractère 7-10)|E2M|<br>IP21 /  Type 1 + blindage secteur|
+|**[2] Puissance(caractère 7-10)**||E2M|<br>IP21 /  Type 1 + blindage secteur|
 |N55K|55 kW / 75 Hp|E2D|IP21 / Type 1(boîtiers D1h, D5h, D6h)|
 |N75K|75 kW / 100 Hp|H21|IP21 / Type 1 + appareil de chauffage|
 |N90K|90 kW / 125 Hp|C21|IP21/Type 1 – Canal de ventilation arrière<br>|
@@ -1571,7 +1571,7 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 |P900|900 kW / 1250 Hp||y|
 |P1M0|<br>1,0 MW / 1 350 Hp|C5M|IP54/Type 12 – Canal de ventilation arrière<br>en acier inoxydable + blindage secteur|
 |P1M2|1,2 MW / 1 600 Hp|C5H|IP54/Type 12 – Canal de ventilation arrière<br>f|
-|**[3] Ten**|**sion secteur CA**(caractères 11-12)||en acier inoxydable + appareil de chauffage|
+|**[3] Tension secteur CA(caractères 11-12)**|||en acier inoxydable + appareil de chauffage|
 |T5|3 x 380-500 V CA|L5A|IP54 / Type 12 + éclairage d’armoire<br>+ prise d’alimentation 115 V|
 |T7|3 x 525-690 V CA<br>690 V kW. Voir manuels pour 575 V Hp||<br>IP54 / Type 12 + éclairage d’armoire|
 |**[4] IP/**|<br>**UL protections nominales**(caractères 13-15)|L5X|<br>+ prise 230 V|
@@ -1587,7 +1587,7 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 |||HF|RCD pour secteur TN/TT et RFI classe A1<br>(boîtiers de tailles F1, F2, F3, F4)|
 |||HH|IRM pour secteur IT et RFI classe A1<br>(boîtiers de tailles F1, F2, F3, F4)|
 
-|**VLT® L**|**ow Harmonic Drive**|
+|**VLT® Low Harmonic Drive**||
 |---|---|
 |N2|VLT® Low Harmonic Drive, filtre actif basé<br>sur RFI classe A2|
 |N4|VLT® Low Harmonic Drive, filtre actif basé<br>sur RFI classe A1|
@@ -1598,7 +1598,7 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 |BF|12 impulsions avec RCD/RFI A1|
 |BG|12 impulsions avec IRM/RFI A2|
 |BH|12 impulsions avec IRM/RFI A1|
-|**[6] Fre**|**inage et sécurité**(caractère 18)|
+|**[6] Freinage et sécurité(caractère 18)**||
 
 |X|Sans IGBT de freinage|
 |---|---|
@@ -1610,7 +1610,7 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 |R|Bornes régénératrices(boîtiers de tailles D & F)|
 |S|Bornes régénératrices et hacheur de freinage|
 |U|IGBT de freinage + Safe Torque Off|
-|**Boîtie**|**rs de tailles F3, F4**<br>’ ’|
+|**Boîtiers de tailles F3, F4<br>’ ’**||
 |M|Bouton-poussoir darrêt durgence CEI<br>(inclut un relais Pilz)|
 |N|Bouton-poussoir d’arrêt d’urgence CEI<br>avec frein IGBT et bornes de freinage<br>(inclut un relais de sécurité Pilz)|
 |P|Bouton-poussoir d’arrêt d’urgence CEI<br>avec bornes régénératrices<br>(inclut un relais de sécurité Pilz)|
@@ -1630,7 +1630,7 @@ X Sans afficheur LCP N VLT® Control Panel LCP 101 (numérique) G VLT® Control 
 
 [19]
 
-|**[8] Tro**|**picalisation PCB –CEI 721-3-3**(caractère 20)|
+|**[8] Tropicalisation PCB –CEI 721-3-3(caractère 20)**||
 |---|---|
 |C|PCB tropicalisée, classe 3C3|
 |R|PCB tropicalisé classe 3C3 et renforcé|
@@ -1643,12 +1643,12 @@ X Sans afficheur LCP N VLT® Control Panel LCP 101 (numérique) G VLT® Control 
 |L|Deux démarreurs manuels 4-6,3 A|
 |M|Deux démarreurs manuels 6,3-10 A|
 |N|Deux démarreurs manuels 10-16 A|
-|**[11]  O**|**ption matériel B**(caractère 23)|
+|**[11]  Option matériel B(caractère 23)**||
 |X|Pas d’adaptation|
 |Q|Panneau d’accès au dissipateur de chaleur<br>(boîtier de tailles D et E uniquement)|
 |**Boîtie**<br>**F11, F**|**r de protection de tailles F1, F2, F3, F4, F10,**<br>**12, F13, F18**|
 
-|**[9] En**|**trée secteur**(caractère 21)||Bornes de uissance rotéées ar fusible|
+|**[9] Entrée secteur(caractère 21)**|||Bornes de uissance rotéées ar fusible|
 |---|---|---|---|
 |X|Pas d’option secteur|J|p pg p<br>30 A et démarreur manuel 10-16 A|
 |7|Fusibles|K|Deux démarreurs manuels 2,5-4 A|
@@ -1664,20 +1664,20 @@ X Sans afficheur LCP N VLT® Control Panel LCP 101 (numérique) G VLT® Control 
 |J|Disjoncteur + fusible<br>bîi d i d ill D E  F3 F4 F9|L|<br>+ bornes communes du moteur|
 ||(oters e protecton e taes ,  et , , ,<br>F11, F14, F18)|M|Surveillance de la température extérieure<br>+ bornes communes du moteur|
 |F|Disjoncteur secteur, contacteur et fusibles<br>(boîtiers de protection de tailles F3, F4, F9, F11,<br>F14, F18)|N|Alimentation 5 A 24 V + surveillance<br>de la température extérieure<br>+ bornes communes du moteur|
-||Sectionneur secteur, contacteur, bornes<br>|**[12] Ve**|**rsion spéciale**(caractère 24-27)|
+||Sectionneur secteur, contacteur, bornes<br>|**[12] Version spéciale(caractère 24-27)**||
 |G|de répartition de la charge et fusibles<br>(boîtiers de protection de tailles F3 F4 F9 F11|SXXX|Dernière version du logiciel standard|
 ||, , , ,<br>F14, F18)|S067|Contrôle de mouvement intégré|
 ||Disjoncteur secteur, contacteur, bornes<br>|LX1X|Surveillance de l’état|
-|H|de répartition de la charge et fusibles<br>(boîtiers de protection de tailles F3 F4 F9 F11|**[13] La**|**ngue du LCP**(caractère 28)|
+|H|de répartition de la charge et fusibles<br>(boîtiers de protection de tailles F3 F4 F9 F11|**[13] Langue du LCP(caractère 28)**||
 ||, , , ,<br>F14, F18)|X|Ensemble de langues standard comprenant<br>l’li l’lld l fi l’l|
 ||Disjoncteur secteur, bornes de répartition<br>de la chare et fusibles||angas, aeman, e ranças, espagno,<br>le danois, l’italien, le finlandais, etc.|
 |K|g<br>(boîtiers de protection de tailles F3, F4, F9, F11,<br>F14, F18)|**Conta**<br>**de lan**|**ctez Danfoss pour les autres options**<br>**gues**|
-||Armoire de raccordement du câble|**[14] O**|**ptions A : Bus de terrain**(caractères 29-30)|
+||Armoire de raccordement du câble|**[14] Options A : Bus de terrain(caractères 29-30)**||
 |T|(taille de boîtier de protection D5h/D7h<br>|AX|Pas d’option|
 ||uniquement)|AL|VLT® PROFINET MCA 120|
 ||Armoire de raccordement du câble et fusible<br>|AN|VLT® EtherNet/IP MCA 121|
 |W|(taille de boîtier de protection D5h/D7h<br>uniquement)|AQ|VLT® Modbus TCP MCA 122|
-|**[10]  O**|**ption matériel A**(caractère 22)|AY|VLT® POWERLINK MCA 123|
+|**[10]  Option matériel A(caractère 22)**||AY|VLT® POWERLINK MCA 123|
 |<br>X|<br>Entrées de câble standard|A8|VLT® EtherCAT MCA 124|
 |**Bîti**|**d tti d till F1 F2 F3 F4 F10**|A0|VLT® PROFIBUS DP V1 MCA 101|
 |**oe**<br>**F11, F**|**r e proecon e aes , , , , ,**<br>**12, F13, F18**|A4|VLT® DeviceNet MCA 104|
@@ -1686,7 +1686,7 @@ X Sans afficheur LCP N VLT® Control Panel LCP 101 (numérique) G VLT® Control 
 |F|Bornes de puissance protégées par fusible<br>|AU|Convertisseur PROFIBUS VLT® 5000 MCA 114|
 ||30 A et démarreur manuel 2,5-4 A|AV|Convertisseur DeviceNet VLT® 5000 MCA 194|
 
-|**[15] Op**|**tions**|**B**(caractères 31-32)|
+|**[15] Options**||**B**(caractères 31-32)|
 |---|---|---|
 |BX|Pas d|’option d’application|
 |BK|VLT®|General Purpose MCB 101|
@@ -1700,7 +1700,7 @@ X Sans afficheur LCP N VLT® Control Panel LCP 101 (numérique) G VLT® Control 
 |B6|VLT®|SafetyOption MCB 150 TTL|
 |B7|VLT®|SafetyOption MCB 151 HTL|
 |B8|VLT®|Safety Option MCB 152 PROFIsafe STO|
-|**[16] Op**|**tion**|**C0**(caractères 33-34)|
+|**[16] Option**||**C0**(caractères 33-34)|
 
 CX Pas d’option
 
@@ -1733,7 +1733,7 @@ Données électriques et dimensions du variateur en armoire VLT®
 
 ## [T5] 3 x 380-500 V CA – surcharge élevée
 
-||||**Surcharge**|**élevée (150 %**|**1 min/10 mi**|**n)**|||||
+||||**Surcharge**|**élevée (150 %**|**1 min/10 min)**||||||
 |---|---|---|---|---|---|---|---|---|---|---|
 |**Code de**<br>**type**||**Courant d**<br>|**e sortie**<br>||**Puissance**<br>**d’arbre t**|**de sortie**<br>**ypique**|**Courant**<br>**d’entrée**<br>**i**|**Perte de**<br>**puissance**<br>**ié**|**Indice de**<br>**[C**<br>|**protection**<br>**EI]**<br>|
 ||**(3 x 38**|**-440 V)**|**(3 x 44**|**1-500 V)**|||**contnu**|**estme**|**IP21**|**IP54**|
@@ -1816,7 +1816,7 @@ Données électriques et dimensions du variateur en armoire VLT®
 
 ## Dimensions du variateur en armoire VLT® AutomationDrive
 
-||**VLT® Autom**|**ationDrive**|||
+||**VLT® AutomationDrive**||||
 |---|---|---|---|---|
 ||**D9h**|**D10h**|**E5h**|**E6h**|
 |**Variateur en armoire**|||||
@@ -1863,7 +1863,7 @@ Données électriques et dimensions du variateur en armoire VLT®
 
 [1] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23] [24] [25] [26] [27] [28] **PLV-** – – – – – – – – – – – – – – – **CX** – – **XX** – – – – – – – – – –
 
-|**[1] Ap**|**plication**(caractères 4-6)|
+|**[1] Application(caractères 4-6)**||
 |---|---|
 |302|VLT® AutomationDrive FC 302|
 |**[2] Op  i**<br>T|**tion de filtre harmonique**(caractère 7)<br>Aucun|
@@ -1871,7 +1871,7 @@ Données électriques et dimensions du variateur en armoire VLT®
 |H|Filtrepassif, THDi=8 %, 50 Hz|
 |L|Filtrepassif, THDi=5 %, 60 Hz|
 |U|Filtre passif, THDi=8 %, 60 Hz|
-|**[3] Ten**|**sion secteur**(caractère 8)|
+|**[3] Tension secteur(caractère 8)**||
 |4|380-480 V|
 |5|380-500 V|
 |7|525-690 V (UL 525-600 V)|
@@ -1890,7 +1890,7 @@ Données électriques et dimensions du variateur en armoire VLT®
 |630|630 kW / 900 Hp|
 |710|710 kW / 1000 Hp|
 
-|**[6] Tro**|**picalisation PCB –CEI 721-3-3**(caractère 13)|
+|**[6] Tropicalisation PCB –CEI 721-3-3(caractère 13)**||
 |---|---|
 |C|PCB tropicalisée, classe 3C3|
 |R|PCB tropicalisé classe 3C3 et renforcé|
@@ -1898,7 +1898,7 @@ Données électriques et dimensions du variateur en armoire VLT®
 |1|100 mm de haut|
 |2|200 mm de haut|
 |3|400 mm de haut|
-|**[8] Fre**|**inage et sécurité**(caractère 15)|
+|**[8] Freinage et sécurité(caractère 15)**||
 |X|Sans IGBT de freinage|
 |B|IGBT de freinage|
 |T|Safe Torque Off|
@@ -1965,30 +1965,30 @@ AD Prise CA + éclairage d’armoire + contrôleur d’isolement
 |6|VLT® SafetyOption MCB 150 TTL|
 |7|VLT® SafetyOption MCB 151 HTL|
 |8|VLT® Safety Option MCB 152 PROFIsafe STO|
-|**[21] O**|**ption C0**(caractère 32)|
+|**[21] Option C0(caractère 32)**||
 |X|Pas d’option|
 |4|VLT® Motion Control MCO 305|
-|**[22] O**|**ption C1**(caractère 33)|
+|**[22] Option C1(caractère 33)**||
 |X|Pas d’option|
 |R|VLT® Extended RelayCard MCB 113|
 |7|VLT® Sensorless Safety MCB 159|
-|**[23] L**|**ogiciel option C**(caractère 34)<br>’|
+|**[23] Logiciel option C(caractère 34)<br>’**||
 |X|Pas doption logiciel<br>Remarque : Si l’option C4 [16] est sélectionnée<br>sans logiciel de contrôle du mouvement<br>(position [18]), une personne qualifiée<br>est nécessaire pour sa programmation|
 |0|VLT® Synchronizing Controller MCO 350<br>(sélectionner C4 en position [16])|
 |1|VLT® Position Controller MCO 351<br>|
 ||(sélectionner C4 en position [16])|
-|**[24] O**|**ption D**(caractère 35)|
+|**[24] Option D(caractère 35)**||
 |X|Pas d’option|
 |0|VLT® 24 V DC SupplyOption MCB 107|
 |1|VLT® Real-time Clock Option MCB 117|
-|**[25] F**|**iltre CEM**(caractère 36)|
+|**[25] Filtre CEM(caractère 36)**||
 |2|(H2) RFI classe A2 (C3)|
 |4|(H4) RFI classe A1 (C2)|
 |**[26] R**|<br>**éservé**(caractère 37)|
 |X|Aucun|
-|**[27] R**|**éservé**(caractères 38-39)|
+|**[27] Réservé(caractères 38-39)**||
 |XX|Aucun|
-|**[28] L**|**angue de la Documentation**(caractère 40)|
+|**[28] Langue de la Documentation(caractère 40)**||
 |X|Anglais uniquement|
 |G|Anglais + allemand|
 |F|Anglais + français|
@@ -2001,9 +2001,9 @@ Données électriques – VLT® AutomationDrive Low Harmonic Drive et VLT® Adva
 
 ## [T5] 3 x 380-480 V CA – VLT® Low Harmonic Drive
 
-||||**Surcharge**|**élevée (150 %**|**1 min/10 min**|**)**|||**Taille du boîtie**|**r de protection**|
+||||**Surcharge**|**élevée (150 %**|**1 min/10 min**|**)**|||**Taille du boîtier de protection**||
 |---|---|---|---|---|---|---|---|---|---|---|
-|**Code de**||**Courant d**|**e sortie**||**Puissance**|**de sortie**|**Courant**<br>**d’é**|**Perte de**<br>**i**|**Indice deprot**|**ection [CEI/UL]**|
+|**Code de**||**Courant de sortie**|||**Puissance**|**de sortie**|**Courant**<br>**d’é**|**Perte de**<br>**i**|**Indice deprot**|**ection [CEI/UL]**|
 ||||||||**nr**|**un**|||
 |**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**d’arbre**|**typique**|<br>**continu**|<br>**estimée**|**IP21**|**IP54**|
 |**FC 302**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 400 V**|**HP à 460 V**|**[A]**|**[W]**|**Type 1**|**Type 12**|
@@ -2021,7 +2021,7 @@ Données électriques – VLT® AutomationDrive Low Harmonic Drive et VLT® Adva
 
 ## [T5] 3 x 380-480 V CA – VLT® Low Harmonic Drive
 
-||||**Surcharge n**|**ormale (110**|**% 1 min/10 mi**|**n)**|||**Taille du boîtie**|**r de protection**|
+||||**Surcharge normale (110**||**% 1 min/10 min)**||||**Taille du boîtier de protection**||
 |---|---|---|---|---|---|---|---|---|---|---|
 |**Code de**<br>||**Courant d**<br>|**e sortie**<br>||**Puissance**<br>**d’b**|**de sortie**<br>**i**|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Indice deprot**<br>|**ection [CEI/UL]**<br>|
 |**type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**arre**|**typque**|**continu**|<br>**estimée**|**IP21**|**IP54**|
@@ -2054,7 +2054,7 @@ Données électriques – VLT® AutomationDrive Low Harmonic Drive et VLT® Adva
 
 ## Dimensions – VLT® Low Harmonic Drive et VLT® Advanced Active Filter
 
-||||**VLT® Low Ha**|**rmonic Drive**||**VLT® Advance**|**d Active Filter**|
+||||**VLT® Low Harmonic Drive**|||**VLT® Advanced Active Filter**||
 |---|---|---|---|---|---|---|---|
 |**Taille d f**|**e coffret**|**D1n**|**D2n**|**E9**|**F18**|**D14**|**E1**|
 |**Indice**|**de protection [CEI/UL]**||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**|

@@ -41,11 +41,13 @@ Sélectionner le mode de sortie de la borne analogique X49/3.
 |[3]|PT1000 [°F]|||
 |[4]|Ni 1000 [°C]|||
 |[5]|Ni 1000 [°F]|||
-|6-02 Mode borne<br>Valeur par défaut :|X49/5<br>[1] Tension|Type de paramètre :|Option|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 ## 36-02 Mode borne X49/5
+
+|Valeur par défaut :|[1] Tension|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 Sélectionner le mode de sortie de la borne analogique X49/5.
 

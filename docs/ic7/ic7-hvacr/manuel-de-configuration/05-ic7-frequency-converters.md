@@ -139,7 +139,7 @@ The control board with the RS-485 port (X4) and the control board with Ethernet 
 |Ethernet port (for ser-<br>vice)|X0|X0|X0|X0|
 |Communication protocol|Serial (RS-485)||Dual Ethernet||
 |Communication inter-<br>faces for fieldbus|X4||X1, X2||
-|Supported fieldbus pro-<br>tocols<sup>(1)</sup>|Modbus RTU, BACnet M|STP|Modbus TCP, PROFINET RT<br>BACnet/IP|, EtherNet/IP, EtherCAT,|
+|Supported fieldbus pro-<br>tocols<sup>(1)</sup>|Modbus RTU, BACnet MSTP||Modbus TCP, PROFINET RT<br>BACnet/IP|, EtherNet/IP, EtherCAT,|
 |24 V external supply|–|X|X|X|
 |I/O configuration|4 DI, 2 combined DI/DO,|2 AI, 1 AO, 2 x relay|||
 |Real-time clock with bat-<br>tery backup|X|X|–|X|

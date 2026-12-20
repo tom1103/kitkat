@@ -80,7 +80,7 @@ Avant l’essai de mise en service :
 
 **Tableau 34: Essai de mise en service de la fonction STO**
 
-|**Procédu**|**re d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |1|Mettre le variateur de fréquence sous tension.|☐|
 |2|S’assurer que les autres paramètres de la fonction STO sont correctement configurés.|☐|
@@ -94,7 +94,7 @@ Avant l’essai de mise en service :
 
 **Tableau 34: Essai de mise en service de la fonction STO -** (suite)
 
-|**Procédur**|**e d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |7|Si un retour STO est utilisé, vérifier l’état du retour STO pour vérifier que la fonction STO est activée. Voir Il-<br>lustration<br>12<br>.|☐|
 |8|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
@@ -109,7 +109,7 @@ Avant l’essai de mise en service :
 
 **Tableau 35: Essai de mise en service pour les applications STO utilisant l’arrêt de sécurité 1 temporisé (SS1-t)**
 
-|**Procédur**|**e d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |1|Mettre le variateur de fréquence sous tension.|☐|
 |2|S’assurer que les paramètres de la fonction SS1-t sont correctement configurés.|☐|
@@ -126,7 +126,7 @@ Avant l’essai de mise en service :
 
 **Tableau 35: Essai de mise en service pour les applications STO utilisant l’arrêt de sécurité 1 temporisé (SS1-t) -** (suite)
 
-|**Procédu**|**re d’essai**|**Approuvé**|
+|**Procédure d’essai**||**Approuvé**|
 |---|---|---|
 |10|**Si le variateur de fréquence est configuré pour un redémarrage direct**: En désactivant la demande de<br>fonction STO, s’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
 ||**Si l’acquittement automatique n’est pas utilisé**: Définir un acquittement (par exemple, avec un bouton<br>d’acquittement).||

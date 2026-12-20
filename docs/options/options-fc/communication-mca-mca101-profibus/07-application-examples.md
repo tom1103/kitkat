@@ -4,10 +4,10 @@
 
 This example shows how to work with PPO type 6, which consists of control word/status word and reference/main actual value. The PPO also has 2 extra words, which can be programmed to monitor process signals:
 
-|||**PC**|**V**||||||**P**|**CD**|||||
+|||**PCV**|||||||**PCD**||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ||||||**1**|**2**|**3**|**4**|**5**|**6**|**7**|**8**|**9**|**10**|
-||**PCA**|**IND**|**PV**|**A**|**CTW**|**MRV**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|
+||**PCA**|**IND**|**PVA**||**CTW**|**MRV**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|**PCD**|
 ||||||**STW**|**MAV**|||||||||
 |Bit|1<br>2|3<br>4|5<br>6|7<br>8|9<br>10|11<br>12|13<br>14|15<br>16|17<br>18|19<br>20|21<br>22|23<br>24|25<br>26|27<br>28|
 |number|||||||||||||||
@@ -66,13 +66,13 @@ The PLC sends the control word telegram to the frequency converter. In the examp
 
 Table 7.3 indicates the bits contained within the control word, and how they are presented as process data in PPO type 3 for this example.
 
-|||||**P**|**CV**|||||||||**PC**|**D**||||
+|||||**PCV**||||||||||**PCD**|||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ||||||||||||**1**||**2**||**3**|**4**|**5**|**6**|
-||**P**|**CA**||**IND**||**PV**|**A**|||**C**|**TW**|**M**|**RV**|**P**|**CD**|**PCD**|**PCD**|**PCD**|
+||**PCA**|||**IND**||**PVA**||||**CTW**||**MRV**||**PCD**||**PCD**|**PCD**|**PCD**|
 |||||||||||04|7C|20|00||||||
 |PQW|256||258||260||2|62||264||266||268||270|272|274|
-|||||maste|r slave|||||CTW||MRV|||||||
+|||||master slave||||||CTW||MRV|||||||
 |Bit|15|14|13|12|11|10|9||8|7|6|5|4|3|2|1<br>0|||
 |number|||||||||||||||||||
 ||0|0|0|0|0|1|0||0|0|1|1|1|1|1|0<br>0|||
@@ -102,7 +102,7 @@ Table 7.4 indicates the bit functions and corresponding bit values which are act
 |13||Parameter set-up|Selection lsb|0|
 |14||Parameter set-up|Selection msb|**0**<br>0|
 |15||No function|Reversing|0|
-|Function acti|ve||||
+|Function active|||||
 |Function inac|tiv|e|||
 
 **Table 7.4 Active Bit Functions for Control Word Telegram using PPO Type**
@@ -115,13 +115,13 @@ The PLC sends the control word telegram to the frequency converter. In the examp
 
 Table 7.5 indicates the bits contained within the status word, and how they are presented as process data in PPO type 3 for this example.
 
-|||||**P**|**CV**||||||||**PC**|**D**||||
+|||||**PCV**|||||||||**PCD**|||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |||||||||||**1**||**2**||**3**|**4**|**5**|**6**|
-||**P**|**CA**||**IND**||**PV**|**A**||**C**|**TW**|**M**|**RV**|**P**|**CD**|**PCD**|**PCD**|**PCD**|
+||**PCA**|||**IND**||**PVA**|||**CTW**||**MRV**||**PCD**||**PCD**|**PCD**|**PCD**|
 ||||||||||0F|07|20|00||||||
 |PIW|256||258||260||262||264||266||268||270|272|274|
-|||||maste|r slave||||STW||MAV|||||||
+|||||master slave|||||STW||MAV|||||||
 |Bit|15|14|13|12|11|10|9|8|7|6|5|4|3|2|1<br>0|||
 |number||||||||||||||||||
 ||0|0|0|0|0|1|0|0|0|1|1|1|1|1|0<br>0|||
@@ -151,7 +151,7 @@ Table 7.6 indicates the bit functions and the corresponding bit values which are
 |13|Voltage OK|Voltage exceeded|0|
 |14|Torque OK|Torque exceeded|**0**<br>0|
 |15|Timers OK|Timers exceeded|0|
-|Function ac|tive|||
+|Function active||||
 |Function in|active|||
 
 **Table 7.6 Active Bit Functions for Status Word Telegram using PPO Type**

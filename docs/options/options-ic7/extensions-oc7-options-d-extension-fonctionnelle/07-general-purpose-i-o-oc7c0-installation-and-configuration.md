@@ -257,15 +257,17 @@ When using digital input with NPN configuration, DGND is connected to pin 9 (24 
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:**0 [Inactive]|**Parameter Type:**Selection|**Parameter Number:**4915|
+|**Default Value:** 0 [Inactive]|**Parameter Type:** Selection|**Parameter Number:** 4915|
 |---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
-|he following are the selections for th<br>**Selection number**|e parameter<br>**Selection name**||
+|**Unit:** -|**Data Type:** UINT|**Access Type:** Read/Write|
+
+The following are the selections for the parameter
+
+|**Selection number**|**Selection name**||
+|---|---|---|
 |0|Inactive||
 |6|Analog Input||
 |7|Temperature input||
-
-The following are the selections for the parameter
 
 ##### P 9.4.1.2 T2 Terminal Type
 
@@ -286,21 +288,25 @@ The following are the selections for the parameter
 
 **Description:** Set the voltage or current representing 0% of the signal.
 
-|**Default Value:**0|**Parameter Type:**Range (-20 — 20)|**Parameter Number:**4917|
+|**Default Value:** 0|**Parameter Type:** Range (-20 — 20)|**Parameter Number:** 4917|
 |---|---|---|
-|**Unit:**-|**Data Type:**REAL|**Access Type:**Read/Write|
-|9.4.1.4 T2 Maximum Value<br>**escription:**Set the voltage or current<br>**Default Value:**10|representing 100% of the signal.<br>**Parameter Type:**Range (-20 — 20)|**Parameter Number:**4918|
-|**Unit:**-<br>9.4.1.5 T2 Filter Time<br>**escription:**Set the filter time for the t|**Data Type:**REAL<br>erminal.|**Access Type:**Read/Write|
-|**Default Value:**0|**Parameter Type:**Range (0 — 60000.00)|**Parameter Number:**4919|
-|**Unit:**ms|**Data Type:**REAL|**Access Type:**Read/Write|
+|**Unit:** -|**Data Type:** REAL|**Access Type:** Read/Write|
 
 ##### P 9.4.1.4 T2 Maximum Value
 
 **Description:** Set the voltage or current representing 100% of the signal.
 
+|**Default Value:** 10|**Parameter Type:** Range (-20 — 20)|**Parameter Number:** 4918|
+|---|---|---|
+|**Unit:** -|**Data Type:** REAL|**Access Type:** Read/Write|
+
 ##### P 9.4.1.5 T2 Filter Time
 
 **Description:** Set the filter time for the terminal.
+
+|**Default Value:** 0|**Parameter Type:** Range (0 — 60000.00)|**Parameter Number:** 4919|
+|---|---|---|
+|**Unit:** ms|**Data Type:** REAL|**Access Type:** Read/Write|
 
 <span id="page-80"></span>
 
@@ -696,15 +702,17 @@ The following are the selections for the parameter
 
 ##### P 9.5.4.5 T12 Pulse Min. Frequency
 
-|**Default Value:**0<br>**Parameter Type:**Range (0 — 100000)|**Parameter Number:**4958|
-|---|---|
-|**Unit:**Hz<br>**Data Type:**REAL|**Access Type:**Read/Write|
-|9.5.4.6 T12 Pulse Max. Frequency<br>**escription:**Set the frequency representing 100% of the signal.<br>**Default Value:**100000<br>**Parameter Type:**Range (0 — 100000)|**Parameter Number:**4959|
-|**Unit:**Hz<br>**Data Type:**REAL|**Access Type:**Read/Write|
+|**Default Value:** 0|**Parameter Type:** Range (0 — 100000)|**Parameter Number:** 4958|
+|---|---|---|
+|**Unit:** Hz|**Data Type:** REAL|**Access Type:** Read/Write|
 
 P 9.5.4.6 T12 Pulse Max. Frequency
 
 **Description:** Set the frequency representing 100% of the signal.
+
+|**Default Value:** 100000|**Parameter Type:** Range (0 — 100000)|**Parameter Number:** 4959|
+|---|---|---|
+|**Unit:** Hz|**Data Type:** REAL|**Access Type:** Read/Write|
 
 7.5.9 Input T13 (Menu Index 9.5.5) P 9.5.5.1 T13 Terminal Mode
 
@@ -755,11 +763,11 @@ The following are the selections for the parameter
 |---|---|---|
 |**Unit:**ms|**Data Type:**REAL|**Access Type:**Read/Write|
 |P 9.5.5.5 T13 Pulse Min. Frequency|||
-|**Description:**Set the frequency representin|g 0% of the signal.||
+|Description:Set the frequency representing 0% of the signal.|||
 |**Default Value:**0|**Parameter Type:**Range (0 — 100000)|**Parameter Number:**2027|
 |**Unit:**Hz|**Data Type:**REAL|**Access Type:**Read/Write|
 |P 9.5.5.6 T13 Pulse Max. Frequency|||
-|**Description:**Set the frequency representin|g 100% of the signal.||
+|Description:Set the frequency representing 100% of the signal.|||
 |**Default Value:**100000|**Parameter Type:**Range (0 — 100000)|**Parameter Number:**2028|
 |**Unit:**Hz|**Data Type:**REAL|**Access Type:**Read/Write|
 

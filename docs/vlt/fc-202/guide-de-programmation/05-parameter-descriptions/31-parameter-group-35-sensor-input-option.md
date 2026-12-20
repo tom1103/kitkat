@@ -42,17 +42,21 @@ View the temperature sensor type detected at input X48/4.
 |**Default value:**|[60] °C|**Parameter type:**|Option|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**<br>elect the unit to be|Uint8<br>used with temperature input X48/7|**Change during operation:**<br>settings and readouts.|True|
-|**Option**|**Name**|**Description**||
-|[60]*|°C|||
-|[160]|°F|||
-|**5-03 Term. X48/**<br>**Default value:**|**7 Input Type**<br>[0] Not connected|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the unit to be used with temperature input X48/7 settings and readouts.
 
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[60]*|°C|||
+|[160]|°F|||
+
 ### 35-03 Term. X48/7 Input Type
+
+|**Default value:**|[0] Not connected|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 View the temperature sensor type detected at input X48/7.
 

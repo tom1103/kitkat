@@ -556,33 +556,35 @@ Parameter for configuring the scaling and output function for analog output term
 
 Set the function of terminal X42/11 as an analog current output.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No operation||
-|[52]|MCO||
-|[100]|Output freq. 0–100|0–100 Hz, (0–10 V)|
-|[101]|Reference Min-Max|Minimum reference–maximum reference, (0–10 V).|
-|[102]|Feedback +-200%|-200%...+200% of parameter3-03 Maximum Reference(0–10 V)|
-|[103]|Motor cur. 0–Imax|0–inverter maximum current (parameter16-37 Inv. Max. Current),<br>(0–10 V).|
-|[104]|Torque 0–Tlim|0–torque limit (parameter4-16 Torque Limit Motor Mode), (0–10<br>V).|
-|[105]|Torque 0–Tnom|0–motor rated torque, (0–10 V).|
-|[106]|Power 0–Pnom|0–motor rated power, (0–10 V).|
-|[107]|Speed 0–HighLim|0–speed high limit (parameter4-13 Motor Speed High Limit [RPM]<br>and parameterMotor Speed High Limit [Hz]), (0–10 V).|
-|[108]|Torque +-160%||
-|[109]|Out frq 0-Fmax||
-|[113]|Ext. closed loop 1|0–100%, (0–10 V).|
-|[114]|Ext. closed loop 2|0–100%, (0–10 V).|
-|[115]|Ext. closed loop 3|0–100%, (0–10 V).|
-|[117]|Shaft power||
-|[139]|Bus ctrl|0–100%, (0–10 V).|
-|[141]|Bus ctrl t.o.|0–100%, (0–10 V).|
-|[147]|Main act val||
-|[156]|Flow rate||
-|[254]|DC link||
-|**6-61 Terminal X**<br>**Default value:**|**42/11 Min. Scale**<br>0%|**Parameter type:**<br>Range, 0 - 200%|
-|**Setup:**|All setups|**Conversion index:**<br>-2|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|No operation|||
+|[52]|MCO|||
+|[100]|Output freq. 0–100|0–100 Hz, (0–10 V)||
+|[101]|Reference Min-Max|Minimum reference–maximum reference, (0–10 V).||
+|[102]|Feedback +-200%|-200%...+200% of parameter 3-03 Maximum Reference (0–10 V)||
+|[103]|Motor cur. 0–Imax|0–inverter maximum current (parameter 16-37 Inv. Max. Current ),<br>(0–10 V).||
+|[104]|Torque 0–Tlim|0–torque limit (parameter 4-16 Torque Limit Motor Mode ), (0–10<br>V).||
+|[105]|Torque 0–Tnom|0–motor rated torque, (0–10 V).||
+|[106]|Power 0–Pnom|0–motor rated power, (0–10 V).||
+|[107]|Speed 0–HighLim|0–speed high limit (parameter 4-13 Motor Speed High Limit [RPM]<br>and parameter Motor Speed High Limit [Hz] ), (0–10 V).||
+|[108]|Torque +-160%|||
+|[109]|Out frq 0-Fmax|||
+|[113]|Ext. closed loop 1|0–100%, (0–10 V).||
+|[114]|Ext. closed loop 2|0–100%, (0–10 V).||
+|[115]|Ext. closed loop 3|0–100%, (0–10 V).||
+|[117]|Shaft power|||
+|[139]|Bus ctrl|0–100%, (0–10 V).||
+|[141]|Bus ctrl t.o.|0–100%, (0–10 V).||
+|[147]|Main act val|||
+|[156]|Flow rate|||
+|[254]|DC link|||
 
 ### 26-61 Terminal X42/11 Min. Scale
+
+|**Default value:**|0%|**Parameter type:**|Range, 0 - 200%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
 
 <span id="page-548"></span>
 

@@ -88,7 +88,7 @@ Illustration 2.3 Aperçu de l'option
 |Type de câble|Spécifications|
 |---|---|
 |Norme Ethernet|Norme Ethernet (conforme à la norme<br>IEEE 802.3), 100Base-TX (FastEthernet)|
-|Type de câble|S/FTP (paire torsadée blindée et<br>écrantée, ISO (CEI 11801 ou EN 50173)),<br>CAT 5e|
+|Type de câbleS/FTP (paire torsadée blindée et<br>écrantée, ISO (CEI 11801 ou EN 50173)),<br>CAT 5e||
 |Amortissement|23,2 dB (à 100 MHz et 100 m chacun)|
 |Amortissement<br>diaphonique|24 dB (à 100 MHz et 100 m chacun)|
 |Affaiblissement de<br>réflexion|10 dB (100 m chacun)|

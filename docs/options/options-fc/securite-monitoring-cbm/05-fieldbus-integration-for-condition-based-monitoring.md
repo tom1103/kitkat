@@ -123,16 +123,20 @@ This section describes the parameters relevant for configuring the different fie
 
 **Table 13: Fieldbus Option using Parameter** 8-43 PCD Read Configuration
 
-|**Parameter 8-43 PCD Read Con-**<br>**figuration**|**Parameter 8-43.0 PCD Read**<br>**Configuration**|**Parameter 8-43.2 PCD Read**<br>**Configuration**|**Parameter 8-43.3 PCD Read**<br>**Configuration**|
+|**Parameter 8-43 PCD Read Con-**|**Parameter 8-43.0 PCD Read**|**Parameter 8-43.2 PCD Read**|**Parameter 8-43.3 PCD Read**|
 |---|---|---|---|
+|**figuration**|**Configuration**|**Configuration**|**Configuration**|
 |FC|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
 |Modbus RTU||||
-|Metasys N2<br>**able 14: Fieldbus Option using Para**|**meter**9-16 PCD Read Configuration|||
-|**Parameter 9-16 PCD Read Con-**<br>**figuration**|**Parameter 9-16.0 PCD Read**<br>**Configuration**|**Parameter 9-16.2 PCD Read**<br>**Configuration**|**Parameter 9-16.3 PCD Read**<br>**Configuration**|
-|VLT PROFIBUS DP MCA 101|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
-|VLT PROFINET MCA 120||||
+|Metasys N2||||
 
 **Table 14: Fieldbus Option using Parameter** 9-16 PCD Read Configuration
+
+|**Parameter 9-16 PCD Read Con-**|**Parameter 9-16.0 PCD Read**|**Parameter 9-16.2 PCD Read**|**Parameter 9-16.3 PCD Read**|
+|---|---|---|---|
+|**figuration**|**Configuration**|**Configuration**|**Configuration**|
+|VLT PROFIBUS DP MCA 101|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
+|VLT PROFINET MCA 120||||
 
 **Table 15: Fieldbus Option using Parameter** 10-12 Process Data Config Read
 

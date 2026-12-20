@@ -12,14 +12,16 @@ Utiliser ce groupe de paramètres pour activer la surveillance conditionnelle, d
 
 <span id="page-665"></span>
 
-|Type de données :<br>éfinir le type de nive|Uint8<br>au de notification et activer la sur|Changement pendant<br>l’exploitation :<br>Faux<br>veillance du variateur.|
-|---|---|---|
-|**Option**|**Nom**|**Description**|
-|[0]|Inactif|La notification est désactivée.|
-|[1]|Avertissement|Des notifications d’avertissement sont déclenchées.|
-|[2]|Alarm & warning|Les notifications d’alarme et d’avertissement sont déclenchées.|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+|---|---|---|---|
 
 Définir le type de niveau de notification et activer la surveillance du variateur.
+
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[0]|Inactif|La notification est désactivée.||
+|[1]|Avertissement|Des notifications d’avertissement sont déclenchées.||
+|[2]|Alarm & warning|Les notifications d’alarme et d’avertissement sont déclenchées.||
 
 **Tableau 56: Indice de paramètre**
 
@@ -810,13 +812,15 @@ Utiliser ce paramètre pour activer le contrôle du déséquilibre de l’alimen
 
 <span id="page-681"></span>
 
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
 |---|---|---|---|
-|5-63 Imbalance Li<br>Valeur par défaut :|mit<br>0,50 %|Type de paramètre :|Plage, 0,05 à 10 %|
-|Process :|2 process|Indice de conversion :|-2|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
 
 ### 45-63 Imbalance Limit
+
+|Valeur par défaut :|0,50 %|Type de paramètre :|Plage, 0,05 à 10 %|
+|---|---|---|---|
+|Process :|2 process|Indice de conversion :|-2|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
 
 ### 45-64 Imbalance Value
 

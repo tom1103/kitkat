@@ -91,14 +91,16 @@ Shows the current at the point of common coupling in % of grid nominal current. 
 
 |**Parameter Number:**|9061|**Unit:**|%|
 |---|---|---|---|
-|**Data Type:**<br>1.1.10 Grid Active<br>hows the active curre|REAL<br>Current %<br>nt in % of grid nominal current.|**Access Type:**|Read Only|
-|**Default Value:**|NA|**Parameter Type:**|Range (-1000 — 1000)|
-|**Parameter Number:**|9062|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
 #### P 1.1.10 Grid Active Current %
 
 Shows the active current in % of grid nominal current.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (-1000 — 1000)|
+|---|---|---|---|
+|**Parameter Number:**|9062|**Unit:**|%|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 #### P 1.1.11 Grid Reactive Current %
 

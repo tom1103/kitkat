@@ -58,55 +58,36 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 ### 7.2.6 SLC
 
-||**Param**|**ètres**||**Param**<br>|**ètres**<br>|
-|---|---|---|---|---|---|
-||0<br>**Fonction**|**Réglage**||11<br>**Fonction**|**Réglage**|
-|FC|9.1<br><br>||FC|11.<br>Paramétre 4-30||
-|+24 V|F09<br>12<br>Paramétre 5-11|[1] Réinitiali-|+24 V<br>12|BE2<br>Fonction perte|[1] Avertis-|
-|+24 V|30B<br>13<br>E.digit.born.19|sation alarme|13<br>+24 V|130<br>signal de retour|sement|
-|D IN<br>|1<br><br>18<br>* = valeur par d|éfaut|D IN<br>18|moteur<br>||
-|D IN|19<br>**Remarques/com**|**mentaires :**|D IN<br>19|Paramétre 4-31<br>Erreur vitesse||
-||||D IN<br>27||50|
-|D IN|27||<br>|signal de retour||
-|D IN|29||D IN<br>29|<br>moteur||
-|D IN|32||D IN<br>32|Paramétre 4-32||
-|D IN|33||D IN<br>33|Fonction tempo.<br>signal de retour<br>moteur|5 s|
-|+10 V|50||+10 V<br>50|Paramétre 7-00<br>PID vit.source|[1] Codeur 24<br>V|
-|<br>A IN|53||A IN<br>53|ret.||
-|<br>|||A IN<br>54|Paramétre 5-70||
-|A IN|54|||Pt/t db|1024*|
-|COM|55||COM<br> <br>55|sr co.orn.<br>32 33||
-|A OUT|42||A OUT<br>42|Paramétre 13-00<br>Mode contr. log<br>|[1] Actif|
-|||||avancé||
-||||01|Paramétre 13-01<br>|[19] Avertis-|
-||||1<br>|Événement de||
-||||R<br>02<br>|<br>démarrage|sement|
-|**Tableau**<br>|**7.7 Réinitialisation d’alarme externe**<br>||03|Paramétre 13-02<br>Événement<br>d'arrêt|[44] Touche<br>Reset|
-|.2.5|hermistance du moteur|||Paramétre 13-10<br>Opérande|[21] N°<br>avertiss|
-|**VIS!**||||comparateur|.|
-|||||Paramétre 13-11||
-|**our sat**|**isfaire aux exigences d'isolation PE**|**LV, utiliser des**||Opérateur|*[1] ≈|
-|**hermist**|**ances à isolation renforcée ou dou**|**ble.**||comparateur<br>||
-|||||Paramétre 13-12<br>||
-|||||Valeur|61|
-||**Param**|**ètres**||comparateur||
-||1<br>**Fonction**|**Réglage**||Paramétre 13-51<br>||
-|FC|10.1<br>Paramétre 1-90|[2] Arrêt||Événement|[22]|
-|+24 V|BE2<br>12<br> <br>P|<br>hi||contr. log|Comparateur 0|
-|+24 V|30<br>13<br>rotect.<br>|termstance||avancé||
-||1<br><br>thermique mot.|||Paramétre 13-52||
-|D IN|18<br>||||[32] Déf sort|
-|<br>|Paramétre 1-93|[1] Entrée||Action contr.|. .<br>di A bas|
-|D IN|19<br>Source|ANA 53||logique avancé|g.|
-|D IN|27<br><br>|||Paramétre 5-40|[80] Sortie|
-|D IN|29<br>Thermistance|||Fonction relais|digitale A|
-|D IN|32<br>Paramétre 6-19|||* = valeurpar d|éfaut|
+|||||||**Paramètres**|||||||||**Paramètres**|||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|+24 V<br>+24 V<br>D IN|FC|12<br>13<br>18|130BF099.10|Paramétre 5-11<br>E.digit.born.19<br>* = valeur par défaut|**Fonction**||[1] Réinitiali-<br>sation alarme|**Réglage**|+24 V<br>+24 V<br>D IN|FC|12<br>13<br>18|130BE211.11|Paramétre 4-30<br>Fonction perte<br>signal de retour<br>moteur|**Fonction**||[1] Avertis-<br>sement|**Réglage**|
+|D IN<br>D IN||19<br>27||**Remarques/commentaires :**|||||D IN<br>D IN||19<br>27||Paramétre 4-31<br>Erreur vitesse<br>signal de retour|||50||
+|D IN||29|||||||D IN||29||moteur|||||
+|D IN||32|||||||D IN||32||Paramétre 4-32|||||
+|D IN||33|||||||D IN||33||Fonction tempo.<br>signal de retour<br>moteur|||5 s||
+|+10 V||50|||||||+10 V<br>A IN||50<br>53||Paramétre 7-00<br>PID vit.source<br>ret.|||[1] Codeur 24<br>V||
+|A IN||53|||||||A IN||54||Paramétre 5-70|||||
+|A IN||54|||||||COM||55||Pts/tr cod.born.|||1024*||
+|COM||55|||||||||||32 33|||||
+|A OUT||42|||||||A OUT<br>R1||42<br>01<br>02<br>03||Paramétre 13-00<br>Mode contr. log<br>avancé<br>Paramétre 13-01<br>Événement de<br>démarrage|||[1] Actif<br>[19] Avertis-<br>sement||
+|**Tableau 7.7 Réinitialisation d’alarme externe**|||||||||||||Paramétre 13-02<br>Événement<br>d'arrêt|||[44] Touche<br>Reset||
 
 ### 7.2.5 Thermistance du moteur
 
+||||||||||||||Paramétre 13-10<br>Opérande<br>comparateur|||[21] N°<br>avertiss.||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
 **AVIS!**
 
+||||||||||||||Paramétre 13-11|||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
 **Pour satisfaire aux exigences d'isolation PELV, utiliser des thermistances à isolation renforcée ou double.**
+
+|||||||**Paramètres**|||||||Opérateur<br>comparateur<br>Paramétre 13-12<br>Valeur<br>comparateur|||*[1] ≈<br>61||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|+24 V<br>+24 V<br>D IN<br>D IN<br>D IN<br>D IN|FC|12<br>13<br>18<br>19<br>27<br>29|130BE210.11|Paramétre 1-90<br>Protect.<br>thermique mot.<br>Paramétre 1-93<br>Source<br>Thermistance|**Fonction**||[2] Arrêt<br>thermistance<br>[1] Entrée<br>ANA 53|**Réglage**|||||Paramétre 13-51<br>Événement<br>contr. log<br>avancé<br>Paramétre 13-52<br>Action contr.<br>logique avancé<br>Paramétre 5-40<br>Fonction relais|||[22]<br>Comparateur 0<br>[32] Déf. sort.<br>dig. A bas<br>[80] Sortie<br>digitale A||
+|D IN||32||Paramétre 6-19|||||||||* = valeur par défaut|||||
 
 ![](_img/p0053-09.png){width=313px}
 

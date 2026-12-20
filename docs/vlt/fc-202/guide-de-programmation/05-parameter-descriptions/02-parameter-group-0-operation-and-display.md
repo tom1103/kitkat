@@ -707,33 +707,37 @@ Enable, disable, and password protect individual keys on the LCP.
 
 ## 0-40 [Hand On] Key on LCP
 
-|**Default value:**|[1] Enabled|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|Disabled|No effect when [_Hand On_] is pressed. Select[0] Disabledto avoid<br>accidental start of the drive in hand-on mode.|
-|[1]*|Enabled|The LCP switches to hand-on mode directly when [Hand On] is<br>pressed.|
-|[2]|Password|After pressing [_Hand On_], a password is required. If parameter0-40<br>[Hand on] Key on LCPis included in_My Personal Menu_, define the<br>password in parameter0-65 Personal Menu Password. Otherwise<br>define the password in parameter0-60 Main Menu Password.|
-|[3]|Enabled without OFF||
-|[4]|Password without OFF||
-|[5]|Enabled with OFF||
-|[6]|Password with OFF||
-|[9]|Enabled, ref=0|When switching to [_Hand On_], the reference is set to 0.|
-|**-41 [Off] Key on**<br>**Default value:**|**LCP**<br>[1] Enabled|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|Disabled|Avoids accidental stop of the drive.|
-|[1]*|Enabled||
-|[2]|Password|Avoids unauthorized stop. If parameter0-41 [Off] Key on LCPis<br>included in the Quick Menu, define the password in parameter<br>0-65 Personal Menu Password.|
-|**-42 [Auto On] K**<br>**Default value:**|**ey on LCP**<br>[1] Enabled|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Default value:**|[1] Enabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]|Disabled|No effect when [ Hand On ] is pressed. Select [0] Disabled to avoid<br>accidental start of the drive in hand-on mode.||
+|[1]*|Enabled|The LCP switches to hand-on mode directly when [Hand On] is<br>pressed.||
+|[2]|Password|After pressing [ Hand On ], a password is required. If parameter 0-40<br>[Hand on] Key on LCP is included in My Personal Menu , define the<br>password in parameter 0-65 Personal Menu Password . Otherwise<br>define the password in parameter 0-60 Main Menu Password .||
+|[3]|Enabled without OFF|||
+|[4]|Password without OFF|||
+|[5]|Enabled with OFF|||
+|[6]|Password with OFF|||
+|[9]|Enabled, ref=0|When switching to [ Hand On ], the reference is set to 0.||
 
 ## 0-41 [Off] Key on LCP
 
+|**Default value:**|[1] Enabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]|Disabled|Avoids accidental stop of the drive.||
+|[1]*|Enabled|||
+|[2]|Password|Avoids unauthorized stop. If parameter 0-41 [Off] Key on LCP is<br>included in the Quick Menu, define the password in parameter<br>0-65 Personal Menu Password .||
+
 ## 0-42 [Auto On] Key on LCP
+
+|**Default value:**|[1] Enabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 <span id="page-66"></span>
 
@@ -766,14 +770,16 @@ Enable, disable, and password protect individual keys on the LCP.
 
 Enable or disable the [ _Off/Reset_ ] key.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled|No effect when [_Reset_] is pressed. Avoids accidental alarm reset.|
-|[1]*|Enabled||
-|[2]|Password|Avoids unauthorized start in auto-on mode. If parameter0-43<br>[Reset] Key on LCPis included in the Quick Menu, define the<br>password in parameter0-65 Personal Menu Password.|
-|**-45 [Drive Bypa**<br>**Default value:**|**ss] Key on LCP**<br>[1] Enabled|**Parameter type:**<br>Option|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Disabled|No effect when [ Reset ] is pressed. Avoids accidental alarm reset.||
+|[1]*|Enabled|||
+|[2]|Password|Avoids unauthorized start in auto-on mode. If parameter 0-43<br>[Reset] Key on LCP is included in the Quick Menu, define the<br>password in parameter 0-65 Personal Menu Password .||
 
 ## 0-45 [Drive Bypass] Key on LCP
+
+|**Default value:**|[1] Enabled|**Parameter type:**|Option|
+|---|---|---|---|
 
 <span id="page-67"></span>
 
@@ -861,15 +867,17 @@ Define the password for access to the Main Menu via the [ _Main Menu_ ] key. If 
 
 <span id="page-69"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[5]|All: Read only|Read-only function for parameters on LCP, fieldbus, or FC standard<br>bus.|
-|[6]|All: No access|No access from LCP, fieldbus, or FC standard bus is allowed.|
-|**-65 Personal Me**<br>**Default value:**|**nu Password**<br>200|**Parameter type:**<br>Range, -9999 - 9999|
-|**Setup:**|1 setup|**Conversion index:**<br>0|
-|**Data type:**|Int16|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[5]|All: Read only|Read-only function for parameters on LCP, fieldbus, or FC standard<br>bus.||
+|[6]|All: No access|No access from LCP, fieldbus, or FC standard bus is allowed.||
 
 ## 0-65 Personal Menu Password
+
+|**Default value:**|200|**Parameter type:**|Range, -9999 - 9999|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|Int16|**Change during operation:**|True|
 
 Define the password for access to the Quick Menu via the [ _Quick Menu_ ] key. If parameter 0-66 Access to Personal Menu w/o Password is set to [0] Full access, this parameter is ignored.
 
@@ -1089,25 +1097,29 @@ Shows the time for fieldbus.
 
 <span id="page-73"></span>
 
-|**Parameter type:**<br>hows the summer t<br>**-86 Summer Tim**|Uint32<br>ime start for fieldbus.<br>**e End for Fieldbus**|**Change during operation:**|True|
+|**Parameter type:**|Uint32|**Change during operation:**|True|
 |---|---|---|---|
-|**Default value:**|0|**Parameter type:**|Array [2]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
-|hows the summer t<br>**-88 Clock Restor**<br>**Default value:**|ime end for fieldbus.<br>**e at Powerup**<br>[0] Disabled|**Parameter type:**|Option|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Disabled|Restoring the time at power-up|is disabled.|
-|[1]|Enabled|Restoring the time at power-up<br>be stored at power down. Whe<br>previous time is used. As the pr<br>_98, Clock Fault_is issued and sta<br>again.|is enabled. Date and time will<br>n the drive is powered up, the<br>evious time is incorrect,_warning_<br>ys active until date and time are set|
 
 Shows the summer time start for fieldbus.
 
 ## 0-86 Summer Time End for Fieldbus
 
+|**Default value:**|0|**Parameter type:**|Array [2]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|True|
+
 Shows the summer time end for fieldbus.
 
 ## 0-88 Clock Restore at Powerup
+
+|**Default value:**|[0] Disabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]*|Disabled|Restoring the time at power-up is disabled.||
+|[1]|Enabled|Restoring the time at power-up is enabled. Date and time will<br>be stored at power down. When the drive is powered up, the<br>previous time is used. As the previous time is incorrect, warning<br>98, Clock Fault is issued and stays active until date and time are set<br>again.||
 
 ## 0-89 Date and Time Readout
 

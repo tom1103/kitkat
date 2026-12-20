@@ -29,20 +29,24 @@ Shows the average line-to-line voltage (RMS).
 
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 |---|---|---|---|
-|1.1.3 L1-L2 Line Vo<br>hows the L1-L2 line v<br>**Default Value:**|ltage (RMS)<br>oltage (RMS).<br>NA|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**|9048|**Unit:**|V|
-|**Data Type:**<br>1.1.4 L2-L3 Line Vo<br>hows the L2-L3 line v|REAL<br>ltage (RMS)<br>oltage (RMS).|**Access Type:**|Read Only|
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**|9049|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 #### P 1.1.3 L1-L2 Line Voltage (RMS)
 
 Shows the L1-L2 line voltage (RMS).
 
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9048|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+
 #### P 1.1.4 L2-L3 Line Voltage (RMS)
 
 Shows the L2-L3 line voltage (RMS).
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9049|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 #### P 1.1.5 L3-L1 Line Voltage (RMS)
 
@@ -145,16 +149,18 @@ Shows the grid reactive power in % of grid nominal power.
 
 <span id="page-101"></span>
 
-|**Parameter Number:**<br>9052|**Unit:**|%|
-|---|---|---|
-|**Data Type:**<br>REAL<br>1.1.16 Grid Power Factor<br>hows the grid power factor.|**Access Type:**|Read Only|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (-1 — 1)|
-|**Parameter Number:**<br>9053|**Unit:**|–|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Parameter Number:**|9052|**Unit:**|%|
+|---|---|---|---|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 P 1.1.16 Grid Power Factor
 
 Shows the grid power factor.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (-1 — 1)|
+|---|---|---|---|
+|**Parameter Number:**|9053|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 1.1.25 Phase 1 grid current (RMS)
 

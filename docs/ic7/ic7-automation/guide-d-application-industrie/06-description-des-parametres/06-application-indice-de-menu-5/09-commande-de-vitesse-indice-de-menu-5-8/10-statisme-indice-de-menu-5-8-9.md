@@ -48,18 +48,20 @@ Configurer la constante de temps de filtrage passe-haut du statisme. Active uniq
 
 <span id="page-211"></span>
 
-|**Numéro de**|673|**Unité :**|ms|
+|**Numéro de**|673|**Unité :**|ms|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.8.9.5 Mode de s**<br>électionner le mode|REAL<br>**uppression du statisme**<br>de suppression du statisme.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|0 (Statisme constant)|**Type de paramètre :**|Sélection|
-|**Numéro de**|4581|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ## P 5.8.9.5 Mode de suppression du statisme
 
 Sélectionner le mode de suppression du statisme.
+
+|**Valeur par défaut :**|0 (Statisme constant)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|4581|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 

@@ -224,7 +224,7 @@ Options [1] Reference % to [31] Counter B are variables, which are compared base
 |[247]|Actual vol in billions||
 |[248]|Actual vol in trillions||
 |[249]|Therm. sensor temp.||
-|**13-11 Comparat**|**or Operator**||
+|**13-11 Comparator Operator**|||
 |**Default value:**|–|**Parameter type:**<br>Option, Array [10]|
 |**Setup:**|2 setups|**Conversion index:**<br>–|
 |**Data type:**|Uint8|**Change during operation:**<br>True|

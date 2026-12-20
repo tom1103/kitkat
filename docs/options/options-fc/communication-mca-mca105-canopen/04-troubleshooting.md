@@ -67,3 +67,9 @@ When there is no communication with the frequency converter, proceed with the fo
 <span id="page-15"></span>
 
 <span id="page-16"></span>
+
+![](_img/p0016-00.png){width=140px}
+
+Danfoss can accept no responsibility for possible errors in catalogues, brochures and other printed material. Danfoss reserves the right to alter its products without notice. This also applies to products already on order provided that such alterations can be made without subsequential changes being necessary in specifications already agreed. All trademarks in this material are property of the respective companies. Danfoss and the Danfoss logotype are trademarks of Danfoss A/S. All rights reserved. Danfoss A/S Ulsnaes 1 DK-6300 Graasten [vlt-drives.danfoss.com](http://vlt-drives.danfoss.com)
+
+130R0067 MG33J402 *MG33J402*

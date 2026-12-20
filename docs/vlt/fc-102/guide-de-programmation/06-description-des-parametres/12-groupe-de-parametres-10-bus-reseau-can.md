@@ -12,12 +12,14 @@
 
 <span id="page-261"></span>
 
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
 |---|---|---|---|
-|fficher le protocole a<br>**Option**|ctif CAN.<br>**Nom**|**Description**||
-|[1]*|DeviceNet|||
 
 Afficher le protocole actif CAN.
+
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[1]*|DeviceNet|||
 
 #### 10-01 Sélection de la vitesse de transmission
 

@@ -4,20 +4,24 @@ Use the SLC settings to activate, deactivate, and reset the smart logic control 
 
 ## 13-00 SL Controller Mode
 
-|**Default value:**|–|**Parameter type:**<br>Option, Array [4]|
-|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|n array with 4 eleme<br>**Option**|nts [0]–[3] is shown in the display.<br>**Name**|**Description**|
-|[0]|Off|Disables the smart logic controller.|
-|[1]|On|Enables the smart logic controller.|
-|**3-01 Start Event**<br>**Default value:**|–|**Parameter type:**<br>Option, Array [4]|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Default value:**|–|**Parameter type:**|Option, Array [4]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 An array with 4 elements [0]–[3] is shown in the display.
 
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Off|Disables the smart logic controller.||
+|[1]|On|Enables the smart logic controller.||
+
 ## 13-01 Start Event
+
+|**Default value:**|–|**Parameter type:**|Option, Array [4]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the boolean (true or false) input to activate smart logic control.
 
@@ -108,24 +112,26 @@ Select the boolean (true or false) input to activate smart logic control.
 
 <span id="page-285"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[131]|Digital input X46/13||
-|[228]|Comparator 6|Use the result of comparator 6.|
-|[229]|Comparator 7|Use the result of comparator 7.|
-|[230]|Comparator 8|Use the result of comparator 8.|
-|[231]|Comparator 9|Use the result of comparator 9.|
-|[232]|Logic rule 6|Use the result of logic rule 6.|
-|[233]|Logic rule 7|Use the result of logic rule 7.|
-|[234]|Logic rule 8|Use the result of logic rule 8.|
-|[235]|Logic rule 9|Use the result of logic rule 9.|
-|[238]|RS flipflop 8|See parameter group13-1* Comparators.|
-|[239]|RS flipflop 9|See parameter group13-1* Comparators.|
-|**3-02 Stop Event**<br>**Default value:**|–|**Parameter type:**<br>Option, Array [4]|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[131]|Digital input X46/13|||
+|[228]|Comparator 6|Use the result of comparator 6.||
+|[229]|Comparator 7|Use the result of comparator 7.||
+|[230]|Comparator 8|Use the result of comparator 8.||
+|[231]|Comparator 9|Use the result of comparator 9.||
+|[232]|Logic rule 6|Use the result of logic rule 6.||
+|[233]|Logic rule 7|Use the result of logic rule 7.||
+|[234]|Logic rule 8|Use the result of logic rule 8.||
+|[235]|Logic rule 9|Use the result of logic rule 9.||
+|[238]|RS flipflop 8|See parameter group 13-1* Comparators .||
+|[239]|RS flipflop 9|See parameter group 13-1* Comparators .||
 
 ## 13-02 Stop Event
+
+|**Default value:**|–|**Parameter type:**|Option, Array [4]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the boolean (true or false) input to deactivate smart logic control.
 

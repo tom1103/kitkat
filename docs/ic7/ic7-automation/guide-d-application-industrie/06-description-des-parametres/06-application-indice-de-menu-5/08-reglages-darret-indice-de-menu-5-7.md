@@ -173,24 +173,30 @@ Autoriser l’arrêt rapide dans toutes les sources de commande, y compris la co
 
 <span id="page-181"></span>
 
-|**Numéro de**|213|**Unité :**|–|
+|**Numéro de**|213|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
-|oici les sélections pou<br>**Numéro de**<br>**sélection**|r le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
-|0|Désactivé|Désactive la fonction.||
-|1|Activée|Active cette fonction.||
-|.6.8.5**Freinage C**<br>**5.7.4.1 Freinage C**<br>ctive le freinage CA.<br>**Valeur par défaut :**|**A (indice de menu 5.7.4)**<br>**A**<br>Faux|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|4026|**Unité :**|–|
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Désactivé|Désactive la fonction.||
+|1|Activée|Active cette fonction.||
 
 ## 6.6.8.5 Freinage CA (indice de menu 5.7.4)
 
 ### P 5.7.4.1 Freinage CA
 
 Active le freinage CA.
+
+|**Valeur par défaut :**|Faux|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|4026|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
 
 ![](../../_img/p0181-07.png){width=362px}
 

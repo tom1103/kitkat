@@ -65,7 +65,7 @@ _1) Voltage range is selected in parameter_ 2.2.1.1 Unit Voltage Class _, and sh
 
 **Table 9: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V)**
 
-|**Product**<br>|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
 |3N04-03A0|2.6|3|3.3|1.1|2.0|2.4|3.6|0.75|FA02, FK03, FB03|
@@ -98,7 +98,7 @@ _1) Voltage range is selected in parameter_ 2.2.1.1 Unit Voltage Class _, and sh
 
 **Table 9: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V) -** (continued)
 
-|**Product**<br>|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>||||||||||
 ||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
@@ -119,7 +119,7 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 10: Current and Power Rating 415–440 V AC – Voltage Class: Medium (Ptyp in kW at 415 V)**
 
-|**Product**<br>|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
 |3N04-03A0|2.4|2.7|3|1.1|2.0|2.1|3.2|0.75|FA02, FK03, FB03|
@@ -147,7 +147,7 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 10: Current and Power Rating 415–440 V AC – Voltage Class: Medium (Ptyp in kW at 415 V) -** (continued)
 
-|**Product**<br>|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>||||||||||
 ||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
@@ -171,7 +171,7 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 11: Current and Power Rating 441–480 V AC – Voltage Class: High (Ptyp in HP at 460 V)**
 
-|**Product**|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [HP]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [HP]**||
 |3N04-03A0|2.2|2.7|3.0|1.5|1.9|2.1|3.2|1|FA02, FK03, FB03|
@@ -196,7 +196,7 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 11: Current and Power Rating 441–480 V AC – Voltage Class: High (Ptyp in HP at 460 V) -** (continued)
 
-|**Product**|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>||||||||||
 ||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [HP]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [HP]**||
@@ -225,7 +225,7 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 12: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V)**
 
-|**Product**<br>|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>||||||||||
 ||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
@@ -246,7 +246,7 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 13: Current and Power Rating 415–440 V AC – Voltage Class: Medium (Ptyp in kW at 415 V)**
 
-|**Product**<br>|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>||||||||||
 ||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
@@ -267,7 +267,7 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 14: Current and Power Rating 441–480 V AC – Voltage Class: High (Ptyp in HP at 460 V)**
 
-|**Product**<br>|**Low overl**|**oad**|||**High overl**|**oad**|||**Frame**|
+|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
 |---|---|---|---|---|---|---|---|---|---|
 |**code**<sup>(1)</sup>||||||||||
 ||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [HP]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [HP]**||

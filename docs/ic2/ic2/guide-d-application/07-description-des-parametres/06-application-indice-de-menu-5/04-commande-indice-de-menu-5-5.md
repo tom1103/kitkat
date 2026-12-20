@@ -91,16 +91,20 @@ Voici les sélections pour le paramètre.
 
 Sélectionner le mode d’exploitation pour le redémarrage à la reconnexion du variateur au secteur après une mise hors tension. La fonction n’est active qu’en mode Local.
 
-|**Valeur par défaut :**|1 [Arr.forcé, réf.mémor]|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|4|**Unité :**<br>–|
-|**Type de données :**<br>oici les sélections po|enum<br>ur le paramètre.|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|Redém auto|Redémarrer le variateur de fréquence en conservant les réglages<br>de démarrage ou d’arrêt à l’aide des boutons_START_ou_STOP_,<br>sélectionnés avant la mise hors tension du variateur de fréquence.|
-|1|Arrêt forcé, réf.=mémor|Redémarrer le variateur de fréquence avec une référence locale<br>mémorisée, après réapparition de la tension réseau et après avoir<br>appuyé sur_START_.|
-|2|Arrêt forcé, réf.=0|Remet la référence locale à 0 lors du redémarrage du variateur de<br>fréquence.|
+|**Valeur par défaut :**|1 [Arr.forcé, réf.mémor]|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|4|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Redém auto|Redémarrer le variateur de fréquence en conservant les réglages<br>de démarrage ou d’arrêt à l’aide des boutons START ou STOP ,<br>sélectionnés avant la mise hors tension du variateur de fréquence.||
+|1|Arrêt forcé, réf.=mémor|Redémarrer le variateur de fréquence avec une référence locale<br>mémorisée, après réapparition de la tension réseau et après avoir<br>appuyé sur START .||
+|2|Arrêt forcé, réf.=0|Remet la référence locale à 0 lors du redémarrage du variateur de<br>fréquence.||
 
 ### P 5.5.1.15 Bouton [REM/LOC]
 
@@ -145,7 +149,7 @@ Utiliser ce paramètre pour choisir si la fonction roue libre doit être command
 
 **REMARQUE**
 
-|Ce paramètre n’est|actif que lorsque leP 5.5.1.1 Sélec|tion source de commandeest réglé sur[0|] Digital. et mot ctrl.|
+|Ce paramètre n’est|actif que lorsque leP 5.5.1.1 Sélection source de commandeest réglé sur[0||] Digital. et mot ctrl.|
 |---|---|---|---|
 |**Valeur par défaut :**|3 [Digital ou bus]|**Type de paramètre :**|Sélection|
 |**Numéro de**|850|**Unité :**|–|

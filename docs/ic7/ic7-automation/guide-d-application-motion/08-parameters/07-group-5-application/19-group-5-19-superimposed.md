@@ -144,14 +144,18 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the starting point for the superimposed distance.
 
-|**Default Value:**|1 (Additive to Covered Distance)|**Parameter Type:**<br>Selection|
-|---|---|---|
-|**Parameter Number:**|825|**Unit:**<br>–|
-|**Data Type:**|UINT|**Access Type:**<br>Read/Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|Additive to Previous Target|Distance is added to the previous superimposed target even if the<br>target is not yet reached.|
-|1|Additive to Covered Distance|Distance is added to the actual position, meaning that the target<br>of an ongoing superimposed movement is replaced by the new<br>target.|
-|2|Absolute|Distance is used as the absolute target, relative to the starting<br>point of the first superimposed movement since the underlying<br>movement was started.|
+|**Default Value:**|1 (Additive to Covered Distance)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|825|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Additive to Previous Target|Distance is added to the previous superimposed target even if the<br>target is not yet reached.||
+|1|Additive to Covered Distance|Distance is added to the actual position, meaning that the target<br>of an ongoing superimposed movement is replaced by the new<br>target.||
+|2|Absolute|Distance is used as the absolute target, relative to the starting<br>point of the first superimposed movement since the underlying<br>movement was started.||
 
 P 5.19.2.4 Superimposed Speed Difference
 

@@ -66,7 +66,7 @@ Les variateurs VLT<sup>®</sup> décrits dans ce manuel sont disponibles sous fo
 
 |**Taille de boîtier**|**D1h**|**D2h**|**D3h**|**D4h**|**D5h**|**D6h**|**D7h**|**D8h**|
 |---|---|---|---|---|---|---|---|---|
-|**Dimensionnement puiss**|**ance**<sup>1)</sup>||||||||
+|**Dimensionnement puissance<sup>1)</sup>**|||||||||
 |Sortie à 400 V (kW)|90–132|160–250|90–132|160–250|90–132|90–132|160–250|160–250|
 |Sortie à 460 V (HP)|125–200|250–350|125–200|250–350|125–200|125–200|250–350|250–350|
 |**Protection nominale**|||||||||
@@ -157,7 +157,7 @@ Les variateurs VLT<sup>®</sup> décrits dans ce manuel sont disponibles sous fo
 
 |**Taille de boîtier**|**D1h**|**D2h**|**D3h**|**D4h**|**D5h**|**D6h**|**D7h**|**D8h**|
 |---|---|---|---|---|---|---|---|---|
-|**Dimensionnement puiss**|**ance**<sup>1)</sup>||||||||
+|**Dimensionnement puissance<sup>1)</sup>**|||||||||
 |Sortie à 690 V (kW)|55–132|160–315|55–132|160–315|55–132|55–132|160–315|160–315|
 |Sortie à 575 V (HP)|60–150|200–350|60–150|200–350|60–150|60–150|200–350|200–350|
 |**Protection nominale**|||||||||

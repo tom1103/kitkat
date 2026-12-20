@@ -124,11 +124,11 @@ Exemple
 
 - 4] 2 des entrées peuvent être reconfigurées en sorties
 
-|**Catégorie CEM**<br>|**Châssis**||**Cl**|**asse de conform**|**ité EN/CEI 61800**|**-3**||
+|**Catégorie CEM**<br>|**Châssis**||**Classe de conformité EN/CEI 61800**|||**-3**||
 |---|---|---|---|---|---|---|---|
-|**(code du modèle)**||**É**|**mission transmi**|**se**|**Émiss**|**ionpar rayonne**|**ment**|
+|**(code du modèle)**||**Émission transmise**|||**Émiss**|**ionpar rayonnement**||
 |||**C1**|**C2**|**C3**|**C1**|**C2**|**C3**|
-|||**Lon**|**gueur de câble**|**[m]**||||
+|||**Longueur de câble**||**[m]**||||
 |F1 – Filtre combiné C1 et C2|**Fx02-Fx08**|50|150|150|Non|Oui|Oui|
 |F2  Filt C2|**Fx02-Fx08**|–|150|150|Non|Oui|Oui|
 |– re|**Fx09-Fx12**|–|150|150|Non|Oui|Oui|
@@ -167,7 +167,7 @@ Châssis FA02b à FA05b : Ajoutez 26 mm (1 po) à la profondeur. Les dimensions 
 ||Hauteur|35|39,3|56|43,1|48,4|77,8|62,1|80,4|62,1|80,4|
 ||Profondeur|14,6|14,9|14,9|14,6|14,9|14,9|19|20,1|19|20,1|
 |[lb]|Poids|179|196|236|280|306|384|496|538|654|721|
-|Le poids|est le poids max|imum.||||||||||
+|Le poids|est le poids maximum.|||||||||||
 
 <span id="page-4"></span>
 

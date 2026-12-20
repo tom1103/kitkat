@@ -91,7 +91,7 @@ When using the iC7 series Active Front End application, the fieldbus profile is 
 
 2. Configure fieldbus protection settings.
 
-|**Table 22: Fieldbus Protection**|**Setting Parame**|**ters for the Active Front End Application**<br>||
+|**Table 22: Fieldbus Protection**|**Setting Parameters for the Active Front End Application<br>**|||
 |---|---|---|---|
 |**Parameter**|**Parameter**<br>**number**|**Value**|**Description**|
 |Fieldbus Fault Response|1304|l<br>No response<br>l<br>Info<br>l<br>Warning<br>l<br>Fault (default)<br>l<br>Fault, open MCB<br>SeeTable<br>23<br>for descriptions of the<br>events.|Select the behavior when a fieldbus<br>fault, for example, loss of I/O connec-<br>tion occurs.|
@@ -103,19 +103,23 @@ When using the iC7 series Active Front End application, the fieldbus profile is 
 
 **Table 22: Fieldbus Protection Setting Parameters for the Active Front End Application -** (continued)
 
-|**Parameter**|**Parameter**<br>**number**|**Value**|**Description**|
-|---|---|---|---|
-|Fieldbus Watchdog<br>Response|5244|l<br>No response<br>l<br>Info<br>l<br>Warning (default)<br>l<br>Fault<br>l<br>Fault, open MCB<br>SeeTable<br>23<br>for descriptions of the<br>events.|Select the converter response for the<br>fieldbus watchdog event.|
-|Fieldbus Watchdog Delay|5245|0.0–3000.0 s<br>(Default value: 5.00 s)|Set a delay for activating the fieldbus<br>watchdog event.|
-|Fieldbus Watchdog Start<br>Delay|5246|0.0–3000.0 s<br>(Default value: 30.00 s)|Set a startup delay time for activat-<br>ing the fieldbus watchdog event. The<br>counter starts when the converter<br>wakes up.|
-|**able 23: Event Descriptions**<br>**Value**|**Descript**|**ion**||
-|No response|–|||
-|Info|The even|t is logged in the event log.||
-|Warning|The drive|or power converter issues a warning.||
-|Fault|The drive|or power converter issues a fault and st|ops modulation.|
-|Fault, open MCB|The drive<br>breaker.|or power converter issues a fault, stops|modulation, and opens the main circuit|
+|**Parameter**|**Parameter**<br>**number**||**Value**||**Description**|
+|---|---|---|---|---|---|
+|Fieldbus Watchdog|5244||l|No response|Select the converter response for the|
+|Response|||l<br>l<br>l<br>l<br>See Table 23 for descriptions of the<br>events.|Info<br>Warning (default)<br>Fault<br>Fault, open MCB|fieldbus watchdog event.|
+|Fieldbus Watchdog Delay|5245||0.0–3000.0 s<br>(Default value: 5.00 s)||Set a delay for activating the fieldbus<br>watchdog event.|
+|Fieldbus Watchdog Start|5246||0.0–3000.0 s||Set a startup delay time for activat-|
+|Delay|||(Default value: 30.00 s)||ing the fieldbus watchdog event. The<br>counter starts when the converter<br>wakes up.|
 
 **Table 23: Event Descriptions**
+
+|**Value**||**Description**||||
+|---|---|---|---|---|---|
+|No response||–||||
+|Info||The event is logged in the event log.||||
+|Warning||The drive or power converter issues a warning.||||
+|Fault||The drive or power converter issues a fault and stops modulation.||||
+|Fault, open MCB||The drive or power converter issues a fault, stops modulation, and opens the main circuit<br>breaker.||||
 
 ## 4.5 EtherCAT Subdevice Information File
 

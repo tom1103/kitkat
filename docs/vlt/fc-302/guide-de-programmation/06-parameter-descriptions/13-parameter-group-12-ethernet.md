@@ -177,12 +177,14 @@ Forces the duplex for each port to full or half duplex. If parameter 12-12 Auto 
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[0]|Half duplex|||
-|[1]<br>2-18 Supervisor|Full duplex<br>MAC|||
-|**Default value:**|0|**Parameter type:**|Array [2]|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|OctStr[6]|**Change during operation:**|True|
+|[1]|Full duplex|||
 
 ### 12-18 Supervisor MAC
+
+|**Default value:**|0|**Parameter type:**|Array [2]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|0|
+|**Data type:**|OctStr[6]|**Change during operation:**|True|
 
 MAC addresses of currently active supervisors.
 
@@ -527,11 +529,13 @@ This parameter activates a function that stores all parameter values in the non-
 |[0]*|Off|||
 |[1]|Store all setups|||
 |[2]|Store all setups|||
-|2-29 Store Always<br>**Default value:**|[0] Off|**Parameter type:**|Option|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 12-29 Store Always
+
+|**Default value:**|[0] Off|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Activates a function that always stores received parameter data in the non-volatile memory (EEPROM).
 
@@ -584,12 +588,14 @@ This parameter is read-only. It shows the EtherNet/IP-specific 16-bit status wor
 |**Default value:**|[0] Off|**Parameter type:**|Option|
 |---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**<br>hows the referenc|Uint8<br>e source in instance 21/71.|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Off|||
-|[1]|On|||
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Shows the reference source in instance 21/71.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|||
+|[1]|On|||
 
 ### 12-32 Net Control
 
@@ -597,11 +603,13 @@ Shows the reference source in instance 21/71.
 |---|---|---|---|
 |**Setup:**|2 setups|**Conversion index:**|–|
 |**Data type:**|Uin8|**Change during operation:**|True|
-|hows the control s<br>**Option**|ource in instance 21/71.<br>**Name**|**Description**||
-|[0]*|Off|||
-|[1]|On|||
 
 Shows the control source in instance 21/71.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|||
+|[1]|On|||
 
 ### 12-33 CIP Revision
 
@@ -888,22 +896,28 @@ Enables/disables the built-in FTP server.
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[0]*|Disabled|||
-|[1]<br>2-81 HTTP Server|Enabled|||
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**<br>nables/disables the b|Uint8<br>uilt-in HTTP (web) server.|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Disabled|Disable the built-in HTTP (web|) server.|
-|[1]<br>2-82 SMTP Service|Enabled|Enable the built-in HTTP (web)|server.|
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[1]|Enabled|||
 
 ### 12-81 HTTP Server
 
+|**Default value:**|[0] Disabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
 Enables/disables the built-in HTTP (web) server.
 
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Disabled|Disable the built-in HTTP (web) server.||
+|[1]|Enabled|Enable the built-in HTTP (web) server.||
+
 ### 12-82 SMTP Service
+
+|**Default value:**|[0] Disabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Enables/disables the built-in SMTP (e-mail) service on the option.
 

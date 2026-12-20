@@ -25,15 +25,17 @@ Select the interpretation of the control and status words corresponding to the i
 
 <span id="page-52"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[23]|Advanced MCO STW|NOTE:Only available in FC 302 with VLT® Motion Controller Option<br>MCO 302.|
-|[24]|VIK-NAMUR|NOTE:Only available in FC 202 and FC 302.|
-|-13 Configurable<br>**Default value:**|Status Word STW<br>–<sup>(1)(1)</sup>|**Parameter type:**<br>Option, Array [16]|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[23]|Advanced MCO STW|MCO 302.|NOTE: Only available in FC 302 with VLT® Motion Controller Option||
+|[24]|VIK-NAMUR||NOTE: Only available in FC 202 and FC 302.||
 
 ## 8-13 Configurable Status Word STW
+
+|**Default value:**|– (1) (1)|**Parameter type:**||Option, Array [16]|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||True|
 
 _1) For VLT® HVAC Drive FC 102 and VLT® AQUA Drive FC 202, the default value is [1] Profile default._
 
@@ -302,20 +304,18 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0�
 
 <span id="page-61"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[233]|Power limit both||
-|||NOTE:This option is only available in FC 302.|
-|||See parameter group4-8* Power Limit. Use this option in both the<br>motor and the generating modes.|
-|[234]|Light load+evacuation||
-|||NOTE:This option is only available in FC 302.|
-|||Use this option to ensure that the drive runs in the direction which<br>requires least energy (UPS capacity), during an emergency and to<br>operate the drive at reduced DC-voltage for evacuating people in<br>case of power failure.|
-|[235]|Setup bit 0||
-|[236]|Setup bit 1||
-|-19 Product Code<br>**Default value:**|Size related|**Parameter type:**<br>Array [2]|
-|**Setup:**|1 setup|**Conversion index:**<br>0|
-|**Data type:**|Uint32|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[233]|Power limit both|See parameter group 4-8* Power Limit . Use this option in both the<br>motor and the generating modes.|NOTE: This option is only available in FC 302.||
+|[234]|Light load+evacuation|Use this option to ensure that the drive runs in the direction which<br>requires least energy (UPS capacity), during an emergency and to<br>operate the drive at reduced DC-voltage for evacuating people in<br>case of power failure.|NOTE: This option is only available in FC 302.||
+|[235]|Setup bit 0||||
+|[236]|Setup bit 1||||
 
 ## 8-19 Product Code
+
+|**Default value:**|Size related|**Parameter type:**||Array [2]|
+|---|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**||0|
+|**Data type:**|Uint32|**Change during operation:**||True|
 
 Select 0 to read out the actual fieldbus product code according to the mounted fieldbus option. Select 1 to read out the actual vendor ID.

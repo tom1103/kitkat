@@ -128,7 +128,7 @@ When using the iC7 series Active Front End application, the fieldbus profile is 
 
 2. Configure fieldbus protection settings.
 
-|**Table 22: Fieldbus Protection**|**Setting Parame**|**ters for the Active Front End Application**<br>||
+|**Table 22: Fieldbus Protection**|**Setting Parameters for the Active Front End Application<br>**|||
 |---|---|---|---|
 |**Parameter**|**Parameter**<br>**number**|**Value**|**Description**|
 |Fieldbus Fault Response|1304|l<br>No response<br>l<br>Info<br>l<br>Warning<br>l<br>Fault (default)<br>l<br>Fault, open MCB<br>SeeTable<br>23<br>for descriptions of the<br>events.|Select the behavior when a fieldbus<br>fault, for example, loss of I/O connec-<br>tion occurs.|

@@ -448,7 +448,7 @@ Ce paramètre active une fonction qui enregistre toutes les valeurs de paramètr
 |[0]*|Inactif||
 |[1]|Stock.tous les proc.||
 |[2]|Stock.tous les proc.||
-|12-29 Toujour|s stocker||
+|12-29 Toujours stocker|||
 
 |Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
 |---|---|---|---|
@@ -858,11 +858,13 @@ Activer ou désactiver la fonction de duplication de port. La fonction est utili
 |[11]|Port 2 désactivé|||
 |[254]|Dupliquer port int. > 1|||
 |[255]|Dupliquer port int. > 2|||
-|2-97 QoS Priority<br>Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 63, tableau [7]|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Int8|Changement pendant<br>l’exploitation :|Vrai|
 
 #### 12-97 QoS Priority
+
+|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 63, tableau [7]|
+|---|---|---|---|
+|Process :|2 process|Indice de conversion :|0|
+|Type de données :|Int8|Changement pendant<br>l’exploitation :|Vrai|
 
 Chaque indice définit la valeur DSCP de différents types de messages prioritaires QoS.
 

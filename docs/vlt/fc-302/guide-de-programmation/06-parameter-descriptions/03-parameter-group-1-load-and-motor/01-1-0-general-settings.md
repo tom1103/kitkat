@@ -30,47 +30,42 @@ Select the application control principle to be used when a remote reference (tha
 
 <span id="page-77"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[5]|Wobble|Enables the wobble functionality in parameter30-00 Wobble<br>Modeto parameter30-19 Wobble Delta Freq. Scaled.|
-|[6]|Surface winder|Enables the surface winder control-specific parameters in<br>parameter groups7-2* Process Ctrl. Feedb.and7-3* Process PID<br>Ctrl.|
-|[7]|Extended PID speed OL|Specific parameters in parameter groups7-2* Process Ctrl. Feedb.<br>to7-5* Ext. Process PID Ctrl.|
-|[8]|Extended PID speed CL|Specific parameters in parameter groups7-2* Process Ctrl. Feedb.<br>to7-5* Ext. Process PID Ctrl.|
-|[9]|Positioning|NOTE:This option is only available in FC 302 with IMC software<br>version 48.0X or newer.|
-|||Activates positioning mode.|
-|[10]|Synchronization|NOTE:This option is only available in FC 302 with IMC software<br>version 48.0X or newer.|
-|||Activates synchronization mode.|
-|[11]|Cyclic sync. position||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.8X or newer.|
-|||Activates cyclic synchronous position mode.|
-|[12]|Cyclic sync. velocity|NOTE:This option is only available in FC 302 with IMC software<br>version 48.8X or newer.|
-|||Activates cyclic synchronous velocity mode.|
-|[15]|Mode of operation DS402||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.8X or newer.|
-|-01 Motor Contr|ol Principle|DS 402 operation modes are selected by parameter1-09 Mode<br>of Operation. With this selection, parameter8-10 Control Word<br>Profileis automatically set to[7] CANopen DSP 402and the<br>control word bits are used according to the DS 402 profile based<br>on the selection in parameter1-09 Mode of Operation.|
-|**Defualt value:**|–|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>False|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[5]|Wobble|Enables the wobble functionality in parameter 30-00 Wobble<br>Mode to parameter 30-19 Wobble Delta Freq. Scaled .|||
+|[6]|Surface winder|Enables the surface winder control-specific parameters in<br>parameter groups 7-2* Process Ctrl. Feedb. and 7-3* Process PID<br>Ctrl .|||
+|[7]|Extended PID speed OL|Specific parameters in parameter groups 7-2* Process Ctrl. Feedb.<br>to 7-5* Ext. Process PID Ctrl .|||
+|[8]|Extended PID speed CL|Specific parameters in parameter groups 7-2* Process Ctrl. Feedb.<br>to 7-5* Ext. Process PID Ctrl .|||
+|[9]|Positioning|version 48.0X or newer.<br>Activates positioning mode.|NOTE: This option is only available in FC 302 with IMC software||
+|[10]|Synchronization|version 48.0X or newer.<br>Activates synchronization mode.|NOTE: This option is only available in FC 302 with IMC software||
+|[11]|Cyclic sync. position|version 48.8X or newer.<br>Activates cyclic synchronous position mode.|NOTE: This option is only available in FC 302 with IMC software||
+|[12]|Cyclic sync. velocity|version 48.8X or newer.<br>Activates cyclic synchronous velocity mode.|NOTE: This option is only available in FC 302 with IMC software||
+|[15]|Mode of operation DS402|version 48.8X or newer.<br>DS 402 operation modes are selected by parameter 1-09 Mode<br>of Operation . With this selection, parameter 8-10 Control Word<br>Profile is automatically set to [7] CANopen DSP 402 and the<br>control word bits are used according to the DS 402 profile based<br>on the selection in parameter 1-09 Mode of Operation .|NOTE: This option is only available in FC 302 with IMC software||
 
 ### 1-01 Motor Control Principle
+
+|**Defualt value:**|–|**Parameter type:**||Option|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||False|
 
 Select which motor control principle to employ. The best shaft performance is achieved by using either flux vector control modes [2] Flux sensorless or [3] Flux w/motor feedb.
 
 <span id="page-78"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|U/f|Special motor mode, for parallel-connected motors in special<br>motor applications. When U/f is selected, the characteristic<br>of the control principle can be edited in parameter1-55 U/f<br>Characteristic - Uand parameter1-56 U/f Characteristic - F.|
-|[1]|VVC+|Voltage vector control principle is suitable for most applications.<br>The main benefit of VVC+ operation is that it uses a robust motor<br>model.|
-|[2]|Flux sensorless|NOTE:This option is only available in FC 302.|
-|||Flux vector control without encoder feedback, for simple<br>installation and robustness against sudden load changes.|
-|[3]|Flux w/motor feedb|NOTE:This option is only available in FC 302.|
-|||High accuracy speed and torque control, suitable for the most<br>demanding applications.|
-|-02 Flux Motor F<br>**Default value:**|eedback Source<br>[1] 24V encoder 32/33|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>False|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0]|U/f|Special motor mode, for parallel-connected motors in special<br>motor applications. When U/f is selected, the characteristic<br>of the control principle can be edited in parameter 1-55 U/f<br>Characteristic - U and parameter 1-56 U/f Characteristic - F .|||
+|[1]|VVC+|Voltage vector control principle is suitable for most applications.<br>The main benefit of VVC+ operation is that it uses a robust motor<br>model.|||
+|[2]|Flux sensorless|Flux vector control without encoder feedback, for simple<br>installation and robustness against sudden load changes.|NOTE: This option is only available in FC 302.||
+|[3]|Flux w/motor feedb|High accuracy speed and torque control, suitable for the most<br>demanding applications.|NOTE: This option is only available in FC 302.||
 
 1-02 Flux Motor Feedback Source
+
+|**Default value:**|[1] 24V encoder 32/33|**Parameter type:**||Option|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||False|
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
@@ -86,23 +81,25 @@ Select the source of the feedback for flux closed-loop motor control. Set parame
 
 <span id="page-79"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[4]|MCO Encoder 1 X56|The MCO encoder 1 X56 is only available with motion control<br>options MCO 305, MCO 350 and MCO 351. Configure the encoder<br>interface in parameter group32-3* Encoder 1.|
-|[5]|MCO Encoder 2 X55|The MCO encoder 1 X56 is only available with motion control<br>options MCO 305, MCO 350 and MCO 351. Configure the encoder<br>interface in parameter group32-0* Encoder 2.|
-|[6]|Analog input 53||
-|[7]|Analog input 54||
-|[8]|Frequency input 29||
-|[9]|Frequency input 33||
-|[11]|MCB 15X||
-|[12]|MCB 102 Absolute|The option is only available for VLT® Encoder Option MCB 102<br>with version 4.00 and higher and when parameter17-00 Encoders<br>Connectedis set to[1] Two Encoders.|
-|[13]|24V encoder 27/29|Single-signal HTL encoder connected to digital inputs 27 and 29.<br>24 V encoder is configured in parameter group5.7* 24V Encoder<br>Input. Program terminals 27/29 to[0] No operation.|
-|[20]<br>-03 Torque Char|None<br>acteristics||
-|**Default value:**|[0] Constant torque|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[4]|MCO Encoder 1 X56|The MCO encoder 1 X56 is only available with motion control<br>options MCO 305, MCO 350 and MCO 351. Configure the encoder<br>interface in parameter group 32-3* Encoder 1 .||
+|[5]|MCO Encoder 2 X55|The MCO encoder 1 X56 is only available with motion control<br>options MCO 305, MCO 350 and MCO 351. Configure the encoder<br>interface in parameter group 32-0* Encoder 2 .||
+|[6]|Analog input 53|||
+|[7]|Analog input 54|||
+|[8]|Frequency input 29|||
+|[9]|Frequency input 33|||
+|[11]|MCB 15X|||
+|[12]|MCB 102 Absolute|The option is only available for VLT® Encoder Option MCB 102<br>with version 4.00 and higher and when parameter 17-00 Encoders<br>Connected is set to [1] Two Encoders .||
+|[13]|24V encoder 27/29|Single-signal HTL encoder connected to digital inputs 27 and 29.<br>24 V encoder is configured in parameter group 5.7* 24V Encoder<br>Input . Program terminals 27/29 to [0] No operation .||
+|[20]|None|||
 
 ### 1-03 Torque Characteristics
+
+|**Default value:**|[0] Constant torque|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
@@ -124,7 +121,7 @@ Select the torque characteristic required. VT and AEO are both energy-saving ope
 |**Default value:**<br>–|**Parameter type:**<br>Option|
 |**Setup:**<br>All setups|**Conversion index:**<br>–|
 |**Data type:**<br>Uint8|**Change during operation:**<br>False|
-|NOTE: This parameter cannot be adjusted whi|le the motor is running.|
+|NOTE: This parameter cannot be adjusted while the motor is running.||
 
 Use this parameter to configure the drive for either high or normal overload. When selecting the drive size, always review the technical data in the operating guide or the design guide to know the available output current.
 
@@ -194,7 +191,7 @@ NOTE: This parameter is only valid in the combination of a PM motor with feedbac
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
-|NOTE: Th|is parameter is only available with sof|tware version 48.8X and newer.||
+|NOTE: This parameter is only available with software version 48.8X and newer.||||
 
 Select mode of operation according to CANopen DS402. This parameter is only active when parameter 1-00 Configuration Mode is set to [15] Mode of operation.
 

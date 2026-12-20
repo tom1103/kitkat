@@ -233,15 +233,17 @@ Un PCD est composé d’un bloc de données de 4 octets (2 mots) et comprend :
 
 Un bloc de paramètres est utilisé pour le transfert de paramètres entre le maître et le suiveur. Le bloc de données est composé de 12 octets (6 mots) et contient également le bloc de process.
 
-|STX<br>LGE<br>ADR<br>PKE<br>IND<br>PWEhaut<br>**ration 58: Bloc de paramètres**|PWE<br>bas|PCD1|PCD2|BCC|e30ba271.10|
-|---|---|---|---|---|---|
-|**de texte**<br>loc de texte est utilisé pour lire ou écrire des textes via le bl<br>STX<br>LGE<br>ADR<br>PKE<br>IND<br>Ch1<br>Ch2|oc de données.<br>Chn|PCD1|PCD2|BCC|e30ba270.10|
+||STX||LGE||ADR||PKE||IND||PWEhaut||PWE|bas||PCD1||PCD2||BCC||e30ba271.10||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 **Illustration 58: Bloc de paramètres**
 
 ### Bloc de texte
 
 Un bloc de texte est utilisé pour lire ou écrire des textes via le bloc de données.
+
+|STX||LGE||ADR||PKE||IND||Ch1||Ch2|||Chn||PCD1||PCD2||BCC||e30ba270.10|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 **Illustration 59: Bloc de texte**
 
@@ -263,9 +265,9 @@ Les bits 12 à 15 sont utilisés pour le transfert d’ordres de paramètres du 
 
 **Tableau 24: Ordres de paramètres**
 
-|**Ordres**|**de paramè**|**tres maît**|**re->suiveu**|**r**|
+|**Ordres**|**de paramètres maître->suiveur**||||
 |---|---|---|---|---|
-|**Numér**|**o de bit**|||**Ordre de paramètre**|
+|**Numéro de bit**||||**Ordre de paramètre**|
 |15|14|13|12||
 |0|0|0|0|Pas d’ordre.|
 |0|0|0|1|Lire la valeur du paramètre.|
@@ -277,9 +279,9 @@ Les bits 12 à 15 sont utilisés pour le transfert d’ordres de paramètres du 
 
 **Tableau 25: Réponse**
 
-|**Répon**|**se suiveur-**|**>maître**|||
+|**Réponse suiveur-**||**>maître**|||
 |---|---|---|---|---|
-|**Numé**|**ro de bit**|||**Réponse**|
+|**Numéro de bit**||||**Réponse**|
 |15|14|13|12||
 |0|0|0|0|Pas de réponse.|
 |0|0|0|1|Valeur du paramètre transmise (mot).|

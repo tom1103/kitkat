@@ -44,18 +44,23 @@ The X1 and X2 interfaces are internally connected with an Ethernet switch and sh
 
 **Table 19: Fieldbus Protection Setting Parameters for the Industry Application**
 
-|**Parameter**|**Parameter number**|**Value**|**Description**|
-|---|---|---|---|
-|Fieldbus Fault Response|1303|l<br>Info (default)<br>l<br>Warning<br>l<br>Fault, ramp to coast<br>l<br>Fault<br>SeeTable<br>20<br> for descriptions<br>of the events.|Select the behavior when a<br>fieldbus fault, for example<br>loss of I/O connection oc-<br>curs.|
-|No Fieldbus Connection<br>Response|1327|l<br>Info (default)<br>l<br>Warning<br>l<br>Fault, ramp to coast<br>l<br>Fault<br>SeeTable<br>20<br> for descriptions<br>of the events.|Select the response in case<br>there is no fieldbus connec-<br>tion.|
-|Process Data Timeout Time|1340|0.05–18000 s<br>(Default value: 1.00 s)|Set the timeout time. If<br>process data is not re-<br>ceived within the time set, a<br>process data timeout is trig-<br>gered.|
-|Process Data Timeout<br>Response|1341|l<br>Info (default)<br>l<br>Warning<br>l<br>Warning - Change<br>Control Place<br>l<br>Warning - Change<br>Control Place - Persistent<br>l<br>Fault, Ramp to Coast<br>l<br>Fault, coast<br>SeeTable<br>20<br> for descriptions<br>of the events.|Select the response to a<br>process data timeout.|
-|Process Data Timeout<br>Control Place<br>**able 20: Event Descriptions for t**|112<br>**he Industry Application**|l<br>Local control<br>l<br>Fieldbus control<br>l<br>I/O control<br>l<br>Advanced control|Select the alternative con-<br>trol place to be used in case<br>of fieldbus timeout. This is<br>only valid if there is a time-<br>out warning or info.|
-|**Value**|**Description**|||
-|Info|The event is logged in the|event log.||
-|Warning|The drive issues a warnin<br>mance.|g. The motor can still be controlled,|but with limited perfor-|
+|**Parameter**|**Parameter number**|**Value**||**Description**|
+|---|---|---|---|---|
+|Fieldbus Fault Response|1303|l<br>l<br>l<br>l<br>See Table 20 for descriptions<br>of the events.|Info (default)<br>Warning<br>Fault, ramp to coast<br>Fault|Select the behavior when a<br>fieldbus fault, for example<br>loss of I/O connection oc-<br>curs.|
+|No Fieldbus Connection|1327|l|Info (default)|Select the response in case|
+|Response||l<br>l<br>l<br>See Table 20 for descriptions<br>of the events.|Warning<br>Fault, ramp to coast<br>Fault|there is no fieldbus connec-<br>tion.|
+|Process Data Timeout Time|1340|0.05–18000 s<br>(Default value: 1.00 s)||Set the timeout time. If<br>process data is not re-<br>ceived within the time set, a<br>process data timeout is trig-<br>gered.|
+|Process Data Timeout|1341|l|Info (default)|Select the response to a|
+|Response||l<br>l<br>l<br>l<br>l<br>See Table 20 for descriptions<br>of the events.|Warning<br>Warning - Change<br>Control Place<br>Warning - Change<br>Control Place - Persistent<br>Fault, Ramp to Coast<br>Fault, coast|process data timeout.|
+|Process Data Timeout|112|l|Local control|Select the alternative con-|
+|Control Place||l<br>l<br>l|Fieldbus control<br>I/O control<br>Advanced control|trol place to be used in case<br>of fieldbus timeout. This is<br>only valid if there is a time-<br>out warning or info.|
 
 **Table 20: Event Descriptions for the Industry Application**
+
+|**Value**|**Description**||||
+|---|---|---|---|---|
+|Info|The event is logged in the event log.||||
+|Warning|The drive issues a warning. The motor can still be controlled, but with limited perfor-<br>mance.||||
 
 <span id="page-35"></span>
 

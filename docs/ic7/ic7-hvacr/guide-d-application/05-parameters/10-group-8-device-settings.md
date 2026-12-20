@@ -453,39 +453,43 @@ Select the parameter for status value 1.3.
 
 <span id="page-302"></span>
 
-|**Parameter Number:**|302|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**<br>he following are the s|UDINT<br>elections for the parameter.|**Access Type:**<br>Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|0|None|Nothing selected.|
-|9011|Motor Electrical Speed|Shows the motor shaft speed in electrical domain.|
-|9000|Motor Current|Shows the actual motor current.|
-|9010|Motor Shaft Speed|Shows the shaft speed in RPM.|
-|9009|Motor Torque|Shows the actual motor torque.|
-|1708|Relative Motor Torque|Shows the motor torque in % of the nominal motor torque.|
-|9005|Motor Voltage|Shows the actual motor voltage.|
-|9008|Motor Shaft Power|Shows the actual power at the motor shaft.|
-|9042|Motor Shaft Power Filtered|Shows the filtered power at the motor shaft with a filter time of 1<br>second.|
-|6075|Process Controller Output|Shows the output speed of the process controller, used as the<br>speed reference for the speed controller.|
-|6090|Process Controller Feedback|Shows the process controller feedback.|
-|1718|Speed Reference|Shows the speed reference.|
-|6092|Process Controller Setpoint|Readout of the process controller setpoint.|
-|6151|Final Speed Reference|Shows the value of the speed reference before feeding it to the<br>speed controller.|
-|6153|Control Panel Speed Reference|Shows the value of the speed reference given from the control<br>panel.|
-|9044|DC-link Voltage|Shows the actual DC-link voltage.|
-|9041|Grid Frequency|Shows the actual grid frequency.|
-|9040|Line-To-Line Voltage (RMS)|Shows the average line-to-line voltage (RMS).|
-|9048|L1-L2 Line Voltage (RMS)|Shows the L1-L2 line voltage (RMS).|
-|9049|L2-L3 Line Voltage (RMS)|Shows the L2-L3 line voltage (RMS).|
-|9050|L3-L1 Line Voltage (RMS)|Shows the L3-L1 line voltage (RMS).|
-|9047|Grid Voltage Imbalance|Shows the grid voltage imbalance in %. A value greater than 3%<br>may indicate grid problems.|
-|6179|Auxiliary PID Feedback|Shows the auxiliary PID feedback.|
-|6180|Auxiliary PID Reference|Shows the auxiliary PID reference.|
-|6700|Signal Converter 1||
-|6701|Signal Converter 2||
-|6702|Signal Converter 3||
-|21091|Logic Running Mode|Select the running mode for Logic.|
-|21094|Logic State|Shows the current active state in Logic.|
+|**Parameter Number:**|302|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|None|Nothing selected.||
+|9011|Motor Electrical Speed|Shows the motor shaft speed in electrical domain.||
+|9000|Motor Current|Shows the actual motor current.||
+|9010|Motor Shaft Speed|Shows the shaft speed in RPM.||
+|9009|Motor Torque|Shows the actual motor torque.||
+|1708|Relative Motor Torque|Shows the motor torque in % of the nominal motor torque.||
+|9005|Motor Voltage|Shows the actual motor voltage.||
+|9008|Motor Shaft Power|Shows the actual power at the motor shaft.||
+|9042|Motor Shaft Power Filtered|Shows the filtered power at the motor shaft with a filter time of 1<br>second.||
+|6075|Process Controller Output|Shows the output speed of the process controller, used as the<br>speed reference for the speed controller.||
+|6090|Process Controller Feedback|Shows the process controller feedback.||
+|1718|Speed Reference|Shows the speed reference.||
+|6092|Process Controller Setpoint|Readout of the process controller setpoint.||
+|6151|Final Speed Reference|Shows the value of the speed reference before feeding it to the<br>speed controller.||
+|6153|Control Panel Speed Reference|Shows the value of the speed reference given from the control<br>panel.||
+|9044|DC-link Voltage|Shows the actual DC-link voltage.||
+|9041|Grid Frequency|Shows the actual grid frequency.||
+|9040|Line-To-Line Voltage (RMS)|Shows the average line-to-line voltage (RMS).||
+|9048|L1-L2 Line Voltage (RMS)|Shows the L1-L2 line voltage (RMS).||
+|9049|L2-L3 Line Voltage (RMS)|Shows the L2-L3 line voltage (RMS).||
+|9050|L3-L1 Line Voltage (RMS)|Shows the L3-L1 line voltage (RMS).||
+|9047|Grid Voltage Imbalance|Shows the grid voltage imbalance in %. A value greater than 3%<br>may indicate grid problems.||
+|6179|Auxiliary PID Feedback|Shows the auxiliary PID feedback.||
+|6180|Auxiliary PID Reference|Shows the auxiliary PID reference.||
+|6700|Signal Converter 1|||
+|6701|Signal Converter 2|||
+|6702|Signal Converter 3|||
+|21091|Logic Running Mode|Select the running mode for Logic.||
+|21094|Logic State|Shows the current active state in Logic.||
 
 ![](../_img/p0302-03.png){width=701px}
 
@@ -1058,13 +1062,15 @@ Disable the battery flat/low warning when the battery is not present. This monit
 
 <span id="page-316"></span>
 
-|**Data Type:**<br>he following are the|BOOL<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 |---|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Disabled|||
-|1|Enabled|Enables the function.||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|||
+|1|Enabled|Enables the function.||
 
 ## Group 8.7 Asset Management
 

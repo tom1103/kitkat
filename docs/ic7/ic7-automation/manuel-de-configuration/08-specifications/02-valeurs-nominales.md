@@ -69,7 +69,7 @@ Les valeurs nominales des variateurs de fréquence pour une alimentation 380-500
 
 **Tableau 11: Courant nominal et dimensionnement puissance 380-440 V CA – Classe de tension : Basse (Ptyp en kW à 400 V)**
 
-|**Code**<br>**produit**<sup>(1)(1)</sup>|**Surchar**|**ge faible**|||**Surchar**|**ge élevée**|||**Surchar**|**ge élevée**|**, usage in**|**tensif**|**Châssis**|
+|**Code**<br>**produit**<sup>(1)(1)</sup>|**Surcharge faible**||||**Surcharge élevée**||||**Surcharge élevée**||**, usage intensif**||**Châssis**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ||**IL-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp**<br>**[kW]**|**IHO1-in**<br>**[A]**|**IHO1 [A]**|**IHO1-OL**<br>**[A]**|**Ptyp**<br>**[kW]**|**IHO2-in**<br>**[A]**|**IHO2 [A]**|**IHO2-OL**<br>**[A]**|**Ptyp**<br>**[kW]**||
 |05-01A3|1,1|1,3|1,4|0,37|1,1|1,3|2,1|0,37|0,8|0,9|1,4|0,25|Fx02|
@@ -93,7 +93,7 @@ Les valeurs nominales des variateurs de fréquence pour une alimentation 380-500
 
 **Tableau 11: Courant nominal et dimensionnement puissance 380-440 V CA – Classe de tension : Basse (Ptyp en kW à 400 V) - (suite)**
 
-|**Code**<br>**produit**<sup>(1)(1)</sup>|**Surchar**|**ge faible**|||**Surchar**|**ge élevée**|||**Surchar**|**ge élevée**|**, usage in**|**tensif**|**Châssis**|
+|**Code**<br>**produit**<sup>(1)(1)</sup>|**Surcharge faible**||||**Surcharge élevée**||||**Surcharge élevée**||**, usage intensif**||**Châssis**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ||**IL-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp**<br>**[kW]**|**IHO1-in**<br>**[A]**|**IHO1 [A]**|**IHO1-OL**<br>**[A]**|**Ptyp**<br>**[kW]**|**IHO2-in**<br>**[A]**|**IHO2 [A]**|**IHO2-OL**<br>**[A]**|**Ptyp**<br>**[kW]**||
 |05-61A0|57|61|67|30|57|61|92|30|43|46|69|22|Fx06|
@@ -123,7 +123,7 @@ _1) Le code produit se compose du code de tension réseau et du code de courant 
 
 **Tableau 12: Courant nominal et dimensionnement puissance 441-480 V CA – Classe de tension : Moyenne (Ptyp en HP à 460 V)**
 
-|**Code**|**Surchar**|**ge faible**|||**Surchar**|**ge élevée**|||**Surchar**|**ge élevée**|**, usage in**|**tensif**|**Châssis**|
+|**Code**|**Surcharge faible**||||**Surcharge élevée**||||**Surcharge élevée**||**, usage intensif**||**Châssis**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**produit**<sup>(1)(1)</sup>|**IL-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp**|**IHO1-in**|**IHO1 [A]**|**IHO1-OL**|**Ptyp**|**IHO2-in**|**IHO2 [A]**|**IHO2-OL**|**Ptyp**||
 |||||**[HP]**|**[A]**||**[A]**|**[HP]**|**[A]**||**[A]**|**[HP]**||
@@ -141,7 +141,7 @@ _1) Le code produit se compose du code de tension réseau et du code de courant 
 
 **Tableau 12: Courant nominal et dimensionnement puissance 441-480 V CA – Classe de tension : Moyenne (Ptyp en HP à 460 V) - (suite)**
 
-|**Code**<br>|**Surchar**|**ge faible**|||**Surcha**|**rge élevée**|||**Surcha**|**rge élevée**|**, usage i**|**ntensif**|**Châssis**|
+|**Code**<br>|**Surcharge faible**||||**Surcharge élevée**||||**Surcharge élevée**||**, usage intensif**||**Châssis**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**produit**<sup>(1)(1)</sup>|**IL-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp**<br>**[HP]**|**IHO1-in**<br>**[A]**|**IHO1 [A]**|**IHO1-OL**<br>**[A]**|**Ptyp**<br>**[HP]**|**IHO2-in**<br>**[A]**|**IHO2 [A]**|**IHO2-OL**<br>**[A]**|**Ptyp**<br>**[HP]**||
 |05-09A2|7,4|8,2|9,0|5|7,4|8,2|13,1|5|5,7|6,3|10,1|4|Fx02|
@@ -178,7 +178,7 @@ _1) Le code produit se compose du code de tension réseau et du code de courant 
 
 **Tableau 13: Courant nominal et dimensionnement puissance 481-500 V CA – Classe de tension : Élevée (Ptyp en kW à 500 V)**
 
-|**Code**<br>|**Surchar**|**ge faible**|||**Surcha**|**rge élevée**|||**Surcha**|**rge élevée**|**, usage i**|**ntensif**|**Châssis**|
+|**Code**<br>|**Surcharge faible**||||**Surcharge élevée**||||**Surcharge élevée**||**, usage intensif**||**Châssis**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**produit**<sup>(1)(1)</sup>|**IL-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp**<br>**[kW]**|**IHO1-in**<br>**[A]**|**IHO1 [A]**|**IHO1-OL**<br>**[A]**|**Ptyp**<br>**[kW]**|**IHO2-in**<br>**[A]**|**IHO2 [A]**|**IHO2-OL**<br>**[A]**|**Ptyp**<br>**[kW]**||
 |05-01A3|0,9|1,2|1,3|0,37|0,9|1,2|1,9|0,37|0,5|0,8|1,3|0,25|Fx02|
@@ -218,7 +218,7 @@ _1) Le code produit se compose du code de tension réseau et du code de courant 
 
 **Tableau 13: Courant nominal et dimensionnement puissance 481-500 V CA – Classe de tension : Élevée (Ptyp en kW à 500 V) - (suite)**
 
-|**Code**|**Surchar**|**ge faible**|||**Surchar**|**ge élevée**|||**Surchar**|**ge élevée**|**, usage in**|**tensif**|**Châssis**|
+|**Code**|**Surcharge faible**||||**Surcharge élevée**||||**Surcharge élevée**||**, usage intensif**||**Châssis**|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**produit**<sup>(1)(1)</sup>|**IL-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp**|**IHO1-in**|**IHO1 [A]**|**IHO1-OL**|**Ptyp**|**IHO2-in**|**IHO2 [A]**|**IHO2-OL**|**Ptyp**||
 |||||**[kW]**|**[A]**||**[A]**|**[kW]**|**[A]**||**[A]**|**[kW]**||
@@ -233,7 +233,7 @@ Les valeurs nominales du frein spécifiées au Tableau 14 se rapportent aux capa
 
 **Tableau 14: Valeurs nominales du frein à 380-500 V CA**
 
-|**Code**<br>|**Surcharge**|**faible**<sup>(2)(2)</sup>||**Surcharge**|**élevée**||**Surcharge**|**élevée, usa**|**ge intensif**|**Châssis**|
+|**Code**<br>|**Surcharge**|**faible**<sup>(2)(2)</sup>||**Surcharge**|**élevée**||**Surcharge**|**élevée, usage intensif**||**Châssis**|
 |---|---|---|---|---|---|---|---|---|---|---|
 |**produit**<sup>(1)(1)</sup>|**Ptyp [kW]**|**Freinage**<br>**continu**|**Freinage**<br>**cyclique**|**Ptyp [kW]**|**Freinage**<br>**continu**|**Freinage**<br>**cyclique**|**Ptyp [kW]**|**Freinage**<br>**continu**|**Freinage**<br>**cyclique**||
 |05-01A3|0,37|100 %|110 %|0,37|100 %|160 %|0,25|100 %|160 %|Fx02|

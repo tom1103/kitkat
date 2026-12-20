@@ -251,17 +251,19 @@ Set the time constant of the reference filter. Setting it to 0 disables the filt
 
 <span id="page-238"></span>
 
-|**Data Type:**<br>REAL<br>Group 5.34.1.4 Feedback<br>5.34.1.4.1 Feedback Type|**Access Type:**|Read/Write|
-|---|---|---|
-|elect the type of feedback.<br>**Default Value:**<br>0 (Analog Feedback Terminal)|**Parameter Type:**|Selection|
-|**Parameter Number:**<br>6174|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ## Group 5.34.1.4 Feedback
 
 ### P 5.34.1.4.1 Feedback Type
 
 Select the type of feedback.
+
+|**Default Value:**|0 (Analog Feedback Terminal)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6174|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 
@@ -368,16 +370,18 @@ Shows the actual output of the auxiliary PID controller.
 
 <span id="page-240"></span>
 
-|**Parameter Number:**<br>6270|**Unit:**|%|
-|---|---|---|
-|**Data Type:**<br>REAL<br>5.34.2.1.2 Auxiliary PID Reference<br>hows the auxiliary PID reference.|**Access Type:**|Read Only|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**<br>6268|**Unit:**|–|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Parameter Number:**|6270|**Unit:**|%|
+|---|---|---|---|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 5.34.2.1.2 Auxiliary PID Reference
 
 Shows the auxiliary PID reference.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6268|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 5.34.2.1.3 Auxiliary PID Feedback
 
@@ -651,15 +655,17 @@ Set the minimum scaling value of the feedback.
 
 <span id="page-245"></span>
 
-|**Data Type:**<br>5.34.2.4.5 Feedbac<br>et the time constant o|REAL<br>k Filter Tc<br>f the feedback filter. Relevan|**Access Type:**<br>t if the feedback signal is fluctuates or is noisy.|Read/Write|
-|---|---|---|---|
-|**Default Value:**|100.00|**Parameter Type:**|Range (0.00 — 30000.00)|
-|**Parameter Number:**|6266|**Unit:**|ms|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.34.2.4.5 Feedback Filter Tc
 
 Set the time constant of the feedback filter. Relevant if the feedback signal is fluctuates or is noisy.
+
+|**Default Value:**|100.00|**Parameter Type:**|Range (0.00 — 30000.00)|
+|---|---|---|---|
+|**Parameter Number:**|6266|**Unit:**|ms|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## Group 5.34.2.5 PID
 
@@ -775,13 +781,15 @@ Enable the auxiliary PID controller.
 
 <span id="page-247"></span>
 
-|**Data Type:**<br>he following are the|BOOL<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 |---|---|---|---|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Disabled|Disables the function.||
-|1|Enabled|Enables the function.||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Disables the function.||
+|1|Enabled|Enables the function.||
 
 ### P 5.34.3.2.2 On Reference Tolerance
 
@@ -994,15 +1002,17 @@ Set the maximum scaling value of the feedback.
 
 <span id="page-251"></span>
 
-|**Data Type:**<br>5.34.3.4.4 Analog I<br>et the minimum scali|REAL<br>nput Feedback Min.<br>ng value of the feedback.|**Access Type:**|Read/Write|
-|---|---|---|---|
-|**Default Value:**|–|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**|6295|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.34.3.4.4 Analog Input Feedback Min.
 
 Set the minimum scaling value of the feedback.
+
+|**Default Value:**|–|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6295|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.34.3.4.5 Feedback Filter Tc
 
@@ -1054,15 +1064,17 @@ Set a limit for the differentiator gain. If there is no limit, the differentiato
 
 <span id="page-252"></span>
 
-|**Data Type:**<br>REAL<br>5.34.3.5.5 PID Inverted<br>nverts the output of the PID controller.|**Access Type:**|Read/Write|
-|---|---|---|
-|**Default Value:**<br>False|**Parameter Type:**|Range (False — True)|
-|**Parameter Number:**<br>6309|**Unit:**|–|
-|**Data Type:**<br>BOOL|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.34.3.5.5 PID Inverted
 
 Inverts the output of the PID controller.
+
+|**Default Value:**|False|**Parameter Type:**|Range (False — True)|
+|---|---|---|---|
+|**Parameter Number:**|6309|**Unit:**|–|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
 
 ## Group 5.34.4 Auto Tuning
 

@@ -101,7 +101,7 @@ Pour commander un variateur avec un autre ensemble de langues, contacter le bure
 
 ### 13.2.1 Références pour les options A : bus de terrain
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>Profibus DP MCA 101|130B1100|130B1200|
@@ -121,7 +121,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.2 Références pour les options B : extensions fonctionnelles
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>General Purpose I/O MCB 101|130B1125|130B1212|
@@ -134,7 +134,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.3 Références pour les options C : contrôle de mouvement et carte relais
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>Extended Relay Card MCB 113|130B1164|130B1264|
@@ -143,7 +143,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.4 Références pour l’option D : alimentation de secours 24 V
 
-|**Description**|**Référe**|**nce**|
+|**Description**|**Référence**||
 |---|---|---|
 ||**Non tropicalisé**|**Tropicalisé**|
 |VLT<sup>®</sup>24 V DC Supply MCB 107|130B1108|130B1208|
@@ -189,14 +189,14 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 <span id="page-217"></span>
 
-|**Type**|**Description**|**Référ**|**ence**|
+|**Type**|**Description**|**Référence**||
 |---|---|---|---|
 |Entrée supérieure des câbles de<br>bus de terrain, D1h–D8h|Permet d’installer des câbles de bus de terrain par le haut du<br>variateur. Le kit est IP20/châssis une fois installé, mais un autre<br>connecteur homologue peut être utilisé pour augmenter la protection<br>nominale.|176F|3594|
-|USB dans la porte, D1h–D8h<br>(IP20/châssis)|Kit de rallonge USB permettant d’accéder aux contrôles d’entraî-<br>nement via un ordinateur portable sans ouvrir le variateur.|Contacte|r l'usine|
-|USB dans la porte, D1h–D8h<br>(IP21/Type 1 et IP54/Type 12)|Kit de rallonge USB permettant d’accéder aux contrôles d’entraî-<br>nement via un ordinateur portable sans ouvrir le variateur.|Contacte|r l'usine|
-|Option de plaque d’entrée,<br>D1h–D8h|Permet d’ajouter des options de fusibles, sectionneurs/fusibles, RFI,<br>FRI/fusibles et RFI/sectionneur/fusibles.|Contacte|r l'usine|
+|USB dans la porte, D1h–D8h<br>(IP20/châssis)|Kit de rallonge USB permettant d’accéder aux contrôles d’entraî-<br>nement via un ordinateur portable sans ouvrir le variateur.|Contacter l'usine||
+|USB dans la porte, D1h–D8h<br>(IP21/Type 1 et IP54/Type 12)|Kit de rallonge USB permettant d’accéder aux contrôles d’entraî-<br>nement via un ordinateur portable sans ouvrir le variateur.|Contacter l'usine||
+|Option de plaque d’entrée,<br>D1h–D8h|Permet d’ajouter des options de fusibles, sectionneurs/fusibles, RFI,<br>FRI/fusibles et RFI/sectionneur/fusibles.|Contacter l'usine||
 |Blocs de raccordement|Blocs de raccordement à vis pour remplacer les bornes à ressort.<br>(1 sac de connecteurs à 10 broches, 1 sac de connecteurs à 6 broches<br>et 1 sac de connecteurs à 3 broches)|130B|1116|
-|**Kits de refroidissement par le ca**|**nal de ventilation arrière**|**Standard**|**Acier**<br>**inoxydable**|
+|**Kits de refroidissement par le canal de ventilation arrière**||**Standard**|**Acier**<br>**inoxydable**|
 |Entrée arrière/sortie arrière<br>(boîtiers non Rittal), D3h|Permet de faire entrer et sortir l’air de refroidissement depuis l’arrière<br>du variateur. N’inclut pas de plaques de montage dans le boîtier. Ce<br>kit est seulement utilisé pour le boîtier D3h.|176F3519|176F3520|
 |Entrée arrière/sortie arrière<br>(boîtiers non Rittal), D4h|Permet de faire entrer et sortir l’air de refroidissement depuis l’arrière<br>du variateur. N’inclut pas de plaques de montage dans le boîtier. Ce<br>kit est seulement utilisé pour le boîtier D4h.|176F3524|176F3525|
 |Entrée basse/sortie arrière,<br>D1h/D3h|Permet de faire entrer l’air de refroidissement dans la position basse<br>et de le faire sortir par l’arrière du variateur. Ce kit est seulement<br>utilisé pour les boîtiers D1h/D3h.|176F3522|176F3523|
@@ -224,7 +224,7 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.7 Références pour les kits E1h–E4h
 
-|**Type**<br>**Matériel divers**|**Description**|**Référ**|**ence**|
+|**Type**<br>**Matériel divers**|**Description**|**Référence**||
 |---|---|---|---|
 |Entrée supérieure Profibus, E1h–<br>E4h|Arrivée par le haut pour protection nominale IP54.|176F|1742|
 |USB dans la porte, E1h–E4h|Kit de rallonge USB permettant d’accéder aux contrôles d’entraî-<br>nement via un ordinateur portable sans ouvrir le variateur.|130B|1156|

@@ -5,7 +5,7 @@
 |Boîtier D1h/D2h/D5h/D6h/D7h/D8h||IP21/type 1, IP54/type 12|
 |Boîtier D3h/D4h||IP20/Châssis|
 |Essai de vibration (standard/renforcé)||0,7g/1,0g|
-|Humidité relative<br>5-95 % (CEI 721-3-3 ; classe 3K3 (s|ans condensation)|pendant le fonctionnement)|
+|Humidité relative<br>5-95 % (CEI 721-3-3 ; classe 3K3 (sans condensation)||pendant le fonctionnement)|
 |Environnement agressif (CEI 60068-2-43) test H2S||Classe Kd|
 |Gaz agressifs (CEI 60721-3-3)||Classe 3C3|
 |Méthode d’essai conforme à CEI 60068-2-43||H2S (10jours)|

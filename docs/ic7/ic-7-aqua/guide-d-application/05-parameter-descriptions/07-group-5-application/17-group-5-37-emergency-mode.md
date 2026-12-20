@@ -57,11 +57,13 @@ Enable or disable all Emergency Mode activation logic.
 |**Parameter Number:**|6811|**Unit:**|–|
 |---|---|---|---|
 |**Data Type:**|BOOL|**Access Type:**|Read/Conditional Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**||
-|0|Disabled|Disables the function.||
-|1|Enabled|Enables the function.||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Disables the function.||
+|1|Enabled|Enables the function.||
 
 ### P 5.37.2.2 Fault Suppression
 
@@ -347,16 +349,18 @@ Set the value of the preset reference.
 
 <span id="page-259"></span>
 
-|**Parameter Number:**<br>6834|**Unit:**|Hz|
-|---|---|---|
-|**Data Type:**<br>REAL<br>5.37.3.10 Preset Speed 2<br>et the value of the preset reference.|**Access Type:**|Read/Conditional Write|
-|**Default Value:**<br>0|**Parameter Type:**|Range (-1000 — 1000)|
-|**Parameter Number:**<br>6835|**Unit:**|Hz|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Conditional Write|
+|**Parameter Number:**|6834|**Unit:**|Hz|
+|---|---|---|---|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.3.10 Preset Speed 2
 
 Set the value of the preset reference.
+
+|**Default Value:**|0|**Parameter Type:**|Range (-1000 — 1000)|
+|---|---|---|---|
+|**Parameter Number:**|6835|**Unit:**|Hz|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.3.11 Preset Speed 3
 
@@ -624,14 +628,16 @@ Set the value of the preset reference.
 |**Default Value:**|0|**Parameter Type:**|Range (-1000000 — 1000000)|
 |---|---|---|---|
 |**Parameter Number:**|6825|**Unit:**|–|
-|**Data Type:**<br>5.37.4.18 Preset Pr<br>et the value of the pre|REAL<br>ocess Ref. 8<br>set reference.|**Access Type:**|Read/Conditional Write|
-|**Default Value:**|0|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**|6826|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.4.18 Preset Process Ref. 8
 
 Set the value of the preset reference.
+
+|**Default Value:**|0|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6826|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.4.19 Preset Process Ref. Bit 0 Input
 
@@ -645,15 +651,17 @@ Select the digital input used as bit 0 addressing the preset reference.
 
 <span id="page-264"></span>
 
-|**Data Type:**<br>UINT<br>5.37.4.20 Preset Process Ref. Bit 1 Input<br>elect the digital input used as bit 1 addressing the preset reference.|**Access Type:**|Read/Conditional Write|
-|---|---|---|
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|**Parameter Number:**<br>6854|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Conditional Write|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+|---|---|---|---|
 
 ### P 5.37.4.20 Preset Process Ref. Bit 1 Input
 
 Select the digital input used as bit 1 addressing the preset reference.
+
+|**Default Value:**|–|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6854|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.4.21 Preset Process Ref. Bit 2 Input
 
@@ -720,11 +728,13 @@ P 5.37.5.4 Feedback 1 Minimum Scaling
 |---|---|---|---|
 |**Parameter Number:**|6875|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
-|5.37.5.6 Feedback<br>**Default Value:**|2 Type<br>0 (Feedback disabled)|**Parameter Type:**|Selection|
-|**Parameter Number:**|6876|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 ### P 5.37.5.6 Feedback 2 Type
+
+|**Default Value:**|0 (Feedback disabled)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6876|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
 The following are the selections for the parameter.
 
@@ -739,28 +749,34 @@ P 5.37.5.7 Feedback 2 Maximum Scaling
 |**Default Value:**|10|**Parameter Type:**|Range (-1000000 — 1000000)|
 |---|---|---|---|
 |**Parameter Number:**|6877|**Unit:**|CustomProcessUnit|
-|**Data Type:**<br>5.37.5.8 Feedback|REAL<br>2 Minimum Scaling|**Access Type:**|Read/Conditional Write|
-|**Default Value:**|0|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**|6878|**Unit:**|CustomProcessUnit|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 P 5.37.5.8 Feedback 2 Minimum Scaling
+
+|**Default Value:**|0|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6878|**Unit:**|CustomProcessUnit|
 
 ![](../../_img/p0265-14.png){width=720px}
 
 <span id="page-266"></span>
 
-|**Data Type:**<br>5.37.5.9 Analog Inp|REAL<br>ut Feedback 2|**Access Type:**|Read/Conditional Write|
-|---|---|---|---|
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|**Parameter Number:**|6879|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
-|5.37.5.10 Feedback<br>**Default Value:**|Filter Tc<br>100.00|**Parameter Type:**|Range (0.00 — 30000.00)|
-|**Parameter Number:**|6884|**Unit:**|ms|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+|---|---|---|---|
 
 ### P 5.37.5.9 Analog Input Feedback 2
 
+|**Default Value:**|–|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6879|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+
 P 5.37.5.10 Feedback Filter Tc
+
+|**Default Value:**|100.00|**Parameter Type:**|Range (0.00 — 30000.00)|
+|---|---|---|---|
+|**Parameter Number:**|6884|**Unit:**|ms|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 ## Group 5.37.6 Test Mode
 

@@ -122,11 +122,13 @@ Set the maximum frequency for terminal 27 corresponding to the output variable s
 |[108]|Torque|||
 |[109]|Max out freq|||
 |[119]|Torque % lim|||
-|-65 Pulse Outpu<br>**Default value**|t Max Freq #29<br>Size related|**Parameter type:**|Range, 0 - 32000 Hz (0 - 110000<br>Hz in IMC software)|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
 
 5-65 Pulse Output Max Freq #29
+
+|**Default value**|Size related|**Parameter type:**|Range, 0 - 32000 Hz (0 - 110000<br>Hz in IMC software)|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 Set the maximum frequency for terminal 29 corresponding to the output variable selected in parameter 5-63 Terminal 29 Pulse Output Variable.
 

@@ -131,36 +131,38 @@ Select the event that triggers the user-defined action and message.
 
 <span id="page-489"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[72]|SL time-out 5||
-|[73]|SL time-out 6||
-|[74]|SL time-out 7||
-|[94]|RS flipflop 0||
-|[95]|RS flipflop 1||
-|[96]|RS flipflop 2||
-|[97]|RS flipflop 3||
-|[98]|RS flipflop 4||
-|[99]|RS flipflop 5||
-|[100]|RS flipflop 6||
-|[101]|RS flipflop 7||
-|[228]|Comparator 6||
-|[229]|Comparator 7||
-|[230]|Comparator 8||
-|[231]|Comparator 9||
-|[232]|Logic rule 6||
-|[233]|Logic rule 7||
-|[234]|Logic rule 8||
-|[235]|Logic rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
-|[238]|RS flipflop 8||
-|[239]|RS flipflop 9||
-|3-91 Alert Action<br>**Default value:**|[0] Info|**Parameter type:**<br>Option, Array [10]|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[72]|SL time-out 5|||
+|[73]|SL time-out 6|||
+|[74]|SL time-out 7|||
+|[94]|RS flipflop 0|||
+|[95]|RS flipflop 1|||
+|[96]|RS flipflop 2|||
+|[97]|RS flipflop 3|||
+|[98]|RS flipflop 4|||
+|[99]|RS flipflop 5|||
+|[100]|RS flipflop 6|||
+|[101]|RS flipflop 7|||
+|[228]|Comparator 6|||
+|[229]|Comparator 7|||
+|[230]|Comparator 8|||
+|[231]|Comparator 9|||
+|[232]|Logic rule 6|||
+|[233]|Logic rule 7|||
+|[234]|Logic rule 8|||
+|[235]|Logic rule 9|||
+|[236]|SL time-out 8|||
+|[237]|SL time-out 9|||
+|[238]|RS flipflop 8|||
+|[239]|RS flipflop 9|||
 
 ### 13-91 Alert Action
+
+|**Default value:**|[0] Info|**Parameter type:**|Option, Array [10]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 NOTE: For safety reasons, this parameter cannot be changed when there is an active alarm.
 

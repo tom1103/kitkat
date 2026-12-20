@@ -171,7 +171,7 @@ Danfoss propose une gamme complète de différentes résistances spécialement c
 
 ## 6.4 Références : Filtres sinus
 
-|**Caractéri**<br>**[kW**|**stiques d**|**e puissance**<br>**de fréq**<br>**[kW**|**et de co**<br>**uence**|**urant des va**<br>**[kW**|**riateurs**|**Couran   i**|**t nominal d i**|**u filtre**|**Fréquence**<br>**de**<br>**commutati**<br>**on**<sup>**1)**</sup>|**Référ**|**ence**|
+|**Caractéri**<br>**[kW**|**stiques de puissance<br>de fréq<br>[kW**||**et de co**<br>**uence**|**urant des va**<br>**[kW**|**riateurs**|**Couran   i**|**t nominal d i**|**u filtre**|**Fréquence**<br>**de**<br>**commutati**<br>**on**<sup>**1)**</sup>|**Référence**||
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |**(HP)]**|**[A]**|**(HP)]**|**[A]**|**(HP)]**|**[A]**|**[A]**|**[A]**|**[A]**|**[kHz]**|**–**|**–**|
 |200-2|40 V|200-2|40 V|200-2|40 V|50 Hz|60 Hz|100 Hz|–|IP00|IP20|
@@ -196,7 +196,7 @@ Danfoss propose une gamme complète de différentes résistances spécialement c
 
 ||||||||||**Fréquence**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|**Caractéri**|**stiques d**|**e puissance**<br>**de fréq**|**et de co**<br>**uence**|**urant des va**|**riateurs**|**Couran   i**|**t nominal d i**|**u filtre**|**de**<br>**commutati**<br>**on**<sup>**1)**</sup>|**Réfé**|**rence**|
+|**Caractéristiques de puissance<br>de fréq**|||**et de co**<br>**uence**|**urant des variateurs**||**Couran   i**|**t nominal d i**|**u filtre**|**de**<br>**commutati**<br>**on**<sup>**1)**</sup>|**Référence**||
 |**[kW**<br>**(HP)]**|**[A]**|**[kW**<br>**(HP)]**|**[A]**|**[kW**<br>**(HP)]**|**[A]**|**[A]**|**[A]**|**[A]**|**[kHz]**|**–**|**–**|
 |–|–|22 (30)|42,5|22 (30)|40|48|45,5|36|5|130B2281|130B2307|
 
@@ -212,7 +212,7 @@ Les paramètres suggérés pour l'exploitation avec un filtre sinus sont réglé
 
 ## 6.5 Références : Filtres dU/dt
 
-|**Caractérist**|**iques de pu**<br>**variateurs**|**issance et de co**<br>**de fréquence**|**urant des**|**Courant nom  i**|**inal du filtre**||**Référence**||
+|**Caractéristiques de pu<br>variateurs**||**issance et de co**<br>**de fréquence**|**urant des**|**Courant nom  i**|**inal du filtre**||**Référence**||
 |---|---|---|---|---|---|---|---|---|
 |**380-**|**440 V**|**441-48**|**0 V**|**380 @ 60 Hz**<br>**200-400/440**<br>**@ 50 Hz**|**460/480 @**<br>**60 Hz**<br>**500/525 @**<br>**50 Hz**|**IP00**|**IP20**|**IP54**|
 |**[kW (HP)]**|**[A]**|**[kW (HP)]**|**[A]**|**[A]**|**[A]**|**–**|**–**|**–**|

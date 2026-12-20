@@ -26,7 +26,7 @@ Pour les tailles de boîtier et les dimensionnements puissance des variateurs, s
 
 |**Taille de boîtier**||**D1h**|**D2h**|**D3h**|**D4h**|**D3h**|**D4h**|
 |---|---|---|---|---|---|---|---|
-|**Puissance nomi**|**nale [kW]**|**55-75 kW**<br>**(200-240 V)**<br>**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**90-160 kW**<br>**(200-240 V)**<br>**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**55-75 kW**<br>**(200-240 V)**<br>**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**90-160 kW**<br>**(200-240 V)**<br>**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**Bornes régén**<br>**répartition d**|**ératrices et de**<br>**e la charge**<sup>**1)**</sup>|
+|**Puissance nominale [kW]**||**55-75 kW**<br>**(200-240 V)**<br>**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**90-160 kW**<br>**(200-240 V)**<br>**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**55-75 kW**<br>**(200-240 V)**<br>**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**90-160 kW**<br>**(200-240 V)**<br>**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**Bornes régén**<br>**répartition d**|**ératrices et de**<br>**e la charge**<sup>**1)**</sup>|
 |**IP**<br>**NEMA**||21/54<br>Type 1/12|21/54<br>Type 1/12|20<br>Châssis|20<br>Châssis|20<br>Châssis|20<br>Châssis|
 |**Dimensions lors**|Hauteur|587 (23)|587 (23)|587 (23)|587 (23)|587 (23)|587 (23)|
 |**de l'expédition**|Largeur|997 (39)|1170 (46)|997 (39)|1170 (46)|1230 (48)|1430 (56)|
@@ -34,7 +34,7 @@ Pour les tailles de boîtier et les dimensionnements puissance des variateurs, s
 |**Dii d**|Hauteur|893 (35)|1099 (43)|909 (36)|1122 (44)|1004 (40)|1268 (50)|
 |**mensons u**<br>**variateur**|Largeur|325 (13)|420 (17)|250 (10)|350 (14)|250 (10)|350 (14)|
 |**[mm (po)]**|Profondeu<br>r|378 (15)|378 (15)|375 (15)|375 (15)|375 (15)|375 (15)|
-|**Poids maximal [k**|**g (lb)]**|98 (216)|164 (362)|98 (216)|164 (362)|108 (238)|179 (395)|
+|**Poids maximal [kg (lb)]**||98 (216)|164 (362)|98 (216)|164 (362)|108 (238)|179 (395)|
 
 **Tableau 3.1 Dimensionnements puissance, poids et dimensions, tailles de boîtier D1h-D4h**
 
@@ -46,7 +46,7 @@ Pour les tailles de boîtier et les dimensionnements puissance des variateurs, s
 
 |**Taille de boîtier**||**D5h**|**D6h**|**D7h**|**D8h**|
 |---|---|---|---|---|---|
-|**Puissance nomin**|**ale [kW]**|**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|
+|**Puissance nominale [kW]**||**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|
 |**IP**<br>**NEMA**||21/54<br>Type 1/12|21/54<br>Type 1/12|21/54<br>Type 1/12|21/54<br>Type 1/12|
 |**Dimensions lors de**|Hauteur|1805 (71)|1805 (71)|2490 (98)|2490 (98)|
 |**l'expédition [mm (po)]**|Largeur|510 (20)|510 (20)|585 (23)|585 (23)|

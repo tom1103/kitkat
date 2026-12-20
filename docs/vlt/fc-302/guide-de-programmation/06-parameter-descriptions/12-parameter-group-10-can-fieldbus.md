@@ -200,7 +200,7 @@ NOTE: A change to this parameter is executed immediately.
 |||NOTE:This option is only available in FC 302 with IMC software<br>version 48.4X or newer.|
 |[1788]|Master home position|NOTE:This option is only available in FC 302 with IMC software<br>version 48.4X or newer.|
 |[1797]|Number of CAM cycles|NOTE:This option is only available in FC 302 with IMC software<br>version 48.96 or newer.|
-|10-12 Process Da|ta Config Read||
+|10-12 Process Data Config Read|||
 |**Default value:**|Size related|**Parameter type:**<br>Option, Array [4]|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint16|**Chagne during operation:**<br>True|
@@ -497,12 +497,14 @@ Select the reference source in instances 21/71 and 20/70.
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[0]*|Off|||
-|[1]<br>0-15 Net Control|On|||
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[1]|On|||
 
 ### 10-15 Net Control
+
+|**Default value:**|[0] Off|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the control source in instances 21/71 and 20/70.
 
@@ -734,7 +736,7 @@ Only elements [2] and [3] of this array can be selected. [0] and [1] are fixed.
 |[1788]|Master home position|NOTE:This option is only available in FC 302 with IMC software<br>version 48.4X or newer.|
 |[1797]|Number of CAM cycles||
 |||NOTE:This option is only available in FC 302 with IMC software<br>version 48.96 or newer.|
-|10-51 Process Da|ta Config Read||
+|10-51 Process Data Config Read|||
 |**Default value:**|–|**Parameter type:**<br>Option, Array [8]|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint16|**Change during operation:**<br>True|

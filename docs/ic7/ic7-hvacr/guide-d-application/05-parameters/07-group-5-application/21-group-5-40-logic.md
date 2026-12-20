@@ -103,15 +103,17 @@ User parameter providing user configurability for Logic. The value is retained a
 
 <span id="page-278"></span>
 
-|**Data Type:**<br>5.40.2.4 Logic User<br>ser parameter provid|REAL<br>**Access Type:**<br>Parameter 4<br>ing user configurability for Logic. The value is retained across power cycles.|Read/Write|
-|---|---|---|
-|**Default Value:**|0<br>**Parameter Type:**|Range (-30000000 — 30000000)|
-|**Parameter Number:**|383<br>**Unit:**|–|
-|**Data Type:**|REAL<br>**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.40.2.4 Logic User Parameter 4
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
+
+|**Default Value:**|0|**Parameter Type:**|Range (-30000000 — 30000000)|
+|---|---|---|---|
+|**Parameter Number:**|383|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.40.2.5 Logic User Parameter 5
 

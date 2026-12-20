@@ -965,31 +965,33 @@ The following table details the display of the maintenance word.
 
 **Table 55: Maintenance Word**
 
-|**Position 4**⇒|**Valve**|**Fan bearings**|**Pump bearings**|**Motor bearings**|
+|**Position 4** ⇒|**Valve**|**Fan bearings**|**Pump bearings**|**Motor bearings**|
 |---|---|---|---|---|
-|**Position 3**⇒|**Pump seals**|**Temperature transmit-**<br>**ter**|**Flow transmitter**|**Pressure transmitter**|
-|**Position 2**⇒|**Drive system health**<br>**check**|**Drive cooling fan**|**Filter**|**Fan belt**|
-|**Position 1**⇒|**–**|**–**|**–**|**Warranty**|
-|0hex|–|–|–|–|
-|1hex|–|–|–|+|
-|2hex|–|–|+|–|
-|3hex|–|–|+|+|
-|4hex|–|+|–|–|
-|5hex|–|+|–|+|
-|6hex|–|+|+|–|
-|7hex|–|+|+|+|
-|8hex|+|–|–|–|
-|9hex|+|–|–|+|
-|Ahex|+|–|+|–|
-|Bhex|+|–|+|+|
-|Chex|+|+|–|–|
-|Dhex|+|+|–|+|
-|Ehex|+|+|+|–|
-|Fhex|+|+|+|+|
-|**xample:**The preven<br>Position|tive maintenace word shows 04<br>1|0Ahex:<br>2|3|4|
-|Hex value|0|4|0|A|
+|**Position 3** ⇒|**Pump seals**|**Temperature transmit-**<br>**ter**|**Flow transmitter**|**Pressure transmitter**|
+|**Position 2** ⇒|**Drive system health**<br>**check**|**Drive cooling fan**|**Filter**|**Fan belt**|
+|**Position 1** ⇒|**–**|**–**|**–**|**Warranty**|
+|0 hex|–|–|–|–|
+|1 hex|–|–|–|+|
+|2 hex|–|–|+|–|
+|3 hex|–|–|+|+|
+|4 hex|–|+|–|–|
+|5 hex|–|+|–|+|
+|6 hex|–|+|+|–|
+|7 hex|–|+|+|+|
+|8 hex|+|–|–|–|
+|9 hex|+|–|–|+|
+|A hex|+|–|+|–|
+|B hex|+|–|+|+|
+|C hex|+|+|–|–|
+|D hex|+|+|–|+|
+|E hex|+|+|+|–|
+|F hex|+|+|+|+|
 
 **Example:** The preventive maintenace word shows 040Ahex:
+
+|Position|1|2|3|4|
+|---|---|---|---|---|
+|Hex value|0|4|0|A|
 
 - The 1st digit 0 indicates that no items from the 4th row require maintenance.
 

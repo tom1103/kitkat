@@ -335,10 +335,14 @@ Select the preset reference. The preset reference can be selected as a fixed val
 
 <span id="page-199"></span>
 
-|**Data Type:**<br>he following are the|UINT<br>selections for the parameter.|**Access Type:**|Read/Write|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
+
+The following are the selections for the parameter.
+
 |**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Bit Selection|Use digital inputs to select t|he preset reference number.|
+|---|---|---|---|
+|0|Bit Selection|Use digital inputs to select the preset reference number.||
 |1|Preset 1|Use preset 1.||
 |2|Preset 2|Use preset 2.||
 |3|Preset 3|Use preset 3.||
@@ -347,8 +351,6 @@ Select the preset reference. The preset reference can be selected as a fixed val
 |6|Preset 6|Use preset 6.||
 |7|Preset 7|Use preset 7.||
 |8|Preset 8|Use preset 8.||
-
-The following are the selections for the parameter.
 
 ### P 5.10.3.10 Preset Process Ref. Bit 0 Input
 
@@ -452,22 +454,26 @@ Set the value of the preset reference.
 
 <span id="page-201"></span>
 
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
-|---|---|---|
-|5.10.3.23 Process Ref. Lowpass Filter Tc<br>et the time constant of the reference filter. Setting it to 0<br>**Default Value:**<br>–|disables the filter.<br>**Parameter Type:**|Range (0.00 — 30000.00)|
-|**Parameter Number:**<br>6083|**Unit:**|ms|
-|**Data Type:**<br>REAL<br>5.10.3.24 Process Controller Start Speed<br>et the start speed of the process controller.|**Access Type:**|Read/Write|
-|**Default Value:**<br>–|**Parameter Type:**|Range (-1000 — 1000)|
-|**Parameter Number:**<br>6056|**Unit:**|Hz|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.10.3.23 Process Ref. Lowpass Filter Tc
 
 Set the time constant of the reference filter. Setting it to 0 disables the filter.
 
+|**Default Value:**|–|**Parameter Type:**|Range (0.00 — 30000.00)|
+|---|---|---|---|
+|**Parameter Number:**|6083|**Unit:**|ms|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+
 ### P 5.10.3.24 Process Controller Start Speed
 
 Set the start speed of the process controller.
+
+|**Default Value:**|–|**Parameter Type:**|Range (-1000 — 1000)|
+|---|---|---|---|
+|**Parameter Number:**|6056|**Unit:**|Hz|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.10.3.26 Fieldbus Process Reference Scale
 
@@ -511,13 +517,15 @@ Select the type of feedback.
 |**Default Value:**|1 (Analog Feedback Terminal)|**Parameter Type:**|Selection|
 |---|---|---|---|
 |**Parameter Number:**|6021|**Unit:**|–|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**|Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Feedback disabled|||
-|1|Analog Feedback Terminal|Use feedback value from the|analog input.|
-|2|Fieldbus Feedback|Use feedback value from the|fieldbus.|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Feedback disabled|||
+|1|Analog Feedback Terminal|Use feedback value from the analog input.||
+|2|Fieldbus Feedback|Use feedback value from the fieldbus.||
 
 ### P 5.10.4.3 Feedback 1 Maximum Scaling
 
@@ -619,22 +627,26 @@ Set the maximum scaling value of the feedback.
 
 <span id="page-204"></span>
 
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
-|---|---|---|
-|5.10.4.14 Feedback 3 Minimum Scaling<br>et the minimum scaling value of the feedback.<br>**Default Value:**<br>–|**Parameter Type:**|Range (-1000000 — 1000000)|
-|**Parameter Number:**<br>6103|**Unit:**|CustomProcessUnit|
-|**Data Type:**<br>REAL<br>5.10.4.15 Analog Input Feedback 3<br>et the input for the feedback.|**Access Type:**|Read/Write|
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|**Parameter Number:**<br>6100|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.10.4.14 Feedback 3 Minimum Scaling
 
 Set the minimum scaling value of the feedback.
 
+|**Default Value:**|–|**Parameter Type:**|Range (-1000000 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|6103|**Unit:**|CustomProcessUnit|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+
 ### P 5.10.4.15 Analog Input Feedback 3
 
 Set the input for the feedback.
+
+|**Default Value:**|–|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|6100|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 ### P 5.10.4.17 Feedback Filter Tc
 

@@ -63,8 +63,8 @@ Voir le chapitre 2 Sécurité pour les consignes de sécurité générales.
 |e|ø5|ø5,5|ø5,5|ø5,5|ø5,5|ø6,5|ø6,5|ø9|ø9|6,8|8,5|
 |f|5|9|9|6,5|6,5|6|9|9|9|7,9|15|
 |**Poids max.[kg]**|2,7|4,9|5,3|6,6|7,0|9,7|13.5/14.2|23|27|12|23,5|
-|**Couple de serrage du c**|**ouvercle**|**avant[Nm**|**]**|||||||||
-|Couvercle en plastique<br>(IP bas)|Encliqu-<br>etage|Encliq|uetage|Encliq|uetage|-|-|Encliqu-<br>etage|Encliqu-<br>etage|Encliqu-<br>etage|Encliqu-<br>etage|
+|**Couple de serrage du couvercle**||**avant[Nm**|**]**|||||||||
+|Couvercle en plastique<br>(IP bas)|Encliqu-<br>etage|Encliquetage||Encliquetage||-|-|Encliqu-<br>etage|Encliqu-<br>etage|Encliqu-<br>etage|Encliqu-<br>etage|
 |Couvercle en métal<br>IP|-||-||-|1,5|1,5|2,2|2,2|-|-|
 |(55/66)||||||||||||
 |C|B||b|e|0BA648.12||||e|30BA715.12||

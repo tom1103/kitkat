@@ -113,15 +113,17 @@ Sélectionner l’action après réception d’un mot de contrôle valide suite 
 
 - _[10] Setup 4_
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Maintien proc.|Conserve le process sélectionné auparamètre 8-04 Contrôle<br>Fonct.dépas.tpset affiche un avertissement jusqu’à ce que le<br>paramètre 8-06 Reset dépas. tempsbascule. Le variateur reprend<br>ensuite son process initial.|
-|[1]*|Reprise proc.|Revient au process actif avant la temporisation.|
-|-06 Reset dépas. te<br>Valeur par défaut :|mps<br>[0] Pas de reset|Type de paramètre :<br>Option|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Vrai|
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[0]|Maintien proc.|Conserve le process sélectionné au paramètre 8-04 Contrôle<br>Fonct.dépas.tps et affiche un avertissement jusqu’à ce que le<br>paramètre 8-06 Reset dépas. temps bascule. Le variateur reprend<br>ensuite son process initial.||
+|[1]*|Reprise proc.|Revient au process actif avant la temporisation.||
 
 #### 8-06 Reset dépas. temps
+
+|Valeur par défaut :|[0] Pas de reset|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 Ce paramètre est uniquement actif lorsque [0] Maintien proc. a été sélectionné au paramètre 8-05 Fonction fin dépass.tps.
 
@@ -299,11 +301,13 @@ Sélectionner l’interprétation des mots de contrôle et d’état corresponda
 |---|---|---|---|
 |[234]|Fire M. OPR unexpected|||
 |[254]|Test du mode incendie|||
-|-14 Mot contrôle c<br>Valeur par défaut :|onfigurable<br>[1] Profil par défaut|Type de paramètre :|Option, tableau [16]|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 #### 8-14 Mot contrôle configurable
+
+|Valeur par défaut :|[1] Profil par défaut|Type de paramètre :|Option, tableau [16]|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 
 Il s’agit d’un paramètre de tableau pourvu de 16 éléments, 1 élément pour chaque bit dans la plage 0 à 15. Chacun des bits peut être réglé sur l’une des options suivantes.
 
@@ -401,7 +405,7 @@ Saisir l’adresse du port variateur (standard). Plage, valide : Dépend du prot
 |Process :|1 process|Indice de conversion :|–|
 |Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
 |**Option**|**Nom**|**Description**||
-|[0]|2400 bauds|Sélection de la vitesse de tra|nsmission du port FC (standard).|
+|[0]|2400 bauds|Sélection de la vitesse de transmission du port FC (standard).||
 |[1]|4800 bauds|||
 |[2]|9600 bauds|||
 |[3]|19200 bauds|||
@@ -637,7 +641,7 @@ Sélectionner la commande du frein CC à l’aide des bornes (entrées digitales
 
 |||**REMARQUE**|
 |---|---|---|
-|Si leparamè|tre 1-10 Construction moteurest r|églé sur[1] PM, SPM non saillant, seule l’option[0] Entrée dig.est disponible.|
+|Si leparamè|tre 1-10 Construction moteurest réglé sur[1] PM, SPM non saillant, seule l’option[0] Entrée dig.est disponible.||
 |**Option**|**Nom**|**Description**|
 |[0]|Entrée dig.|Activer une commande de démarrage via une entrée digitale.|
 |[1]|Bus|Activer une commande de démarrage via un port de<br>communication série ou une option bus de terrain.|

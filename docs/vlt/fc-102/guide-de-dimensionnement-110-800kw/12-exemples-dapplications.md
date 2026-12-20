@@ -22,11 +22,11 @@ Les exemples de cette partie servent de référence rapide pour les applications
 |D IN|27||Paramétre 5-12|[2]* Lâchage|
 |D IN|29||Terminal 27||
 |D IN|32||Digital Input||
-|D IN<br>D IN|33<br>37||* = valeur par d|éfaut|
+|D IN<br>D IN|33<br>37||* = valeur par défaut||
 ||||**Remarques/com**|**mentaires :**|
 |+10 V|50||régler le groupe|de paramètres|
 |A IN|53||1-2* Données m|oteuren|
-|A IN|54||fonction de la p|laque|
+|A IN|54||fonction de la plaque||
 |COM|55||signalétique du|moteur.|
 |A OUT|42||||
 |COM|39||||
@@ -44,11 +44,11 @@ Les exemples de cette partie servent de référence rapide pour les applications
 |D IN|27||Paramétre 5-12|[0] Inactif|
 |D IN|29||Terminal 27||
 |D IN<br>|32<br>||Digital Input||
-|D IN<br>D IN|33<br>37||* = valeur par d|éfaut|
+|D IN<br>D IN|33<br>37||* = valeur par défaut||
 ||||**Remarques/com**|**mentaires :**|
 |+10 V|50||régler le groupe<br>|de paramètres<br>|
 |A IN|53||1-2* Données mo|teuren|
-|A IN|54||fonction de la p|laque|
+|A IN|54||fonction de la plaque||
 |COM|55||signalétique du|moteur.|
 |A OUT|42||||
 |COM|39||||
@@ -68,7 +68,7 @@ Les exemples de cette partie servent de référence rapide pour les applications
 |COM<br>U - I|39||Low Ref./Feedb.<br>Value||
 ||||Paramétre 6-15<br>Terminal 53|1 500 tr/min|
 |A53|||High Ref./Feedb.<br>Value||
-||||* = valeur par d|éfaut|
+||||* = valeur par défaut||
 ||||**Remarques/com**|**mentaires :**|
 
 **12 12**
@@ -146,7 +146,7 @@ Les exemples de cette partie servent de référence rapide pour les applications
 |D IN|19|Paramétre 1-93|[1] Entrée ANA|
 |COM|20|Thermistor|53|
 |D IN|27|Source||
-|D IN|29|* = valeur par d|éfaut|
+|D IN|29|* = valeur par défaut||
 |D IN|32|||
 |D IN|33|**Remarques/com**|**mentaires :**|
 |D IN|37|Si seul un averti<br>souhaité, régler|ssement est<br>le|
@@ -205,7 +205,7 @@ L'Illustration 12.4 montre un exemple avec le contrôleur de cascade de base int
 ||Paramétre 13-52<br>SL Controller<br>Action|[32] Déf. sort.<br>dig. A bas|
 ||Paramétre 5-40 F|[80] Sortie|
 ||unction Relay|digitale A|
-||* = valeur par dé|faut|
+||* = valeur par défaut||
 
 ##### Remarques/commentaires :
 

@@ -152,12 +152,14 @@ Select an analog input for scaling the settings in parameter 4-16 Torque Limit M
 |[10]|Analog in X30-11|||
 |[12]|Analog in X30-11 inv|||
 |[14]|Analog in X30-12|||
-|[16]<br>-21 Speed Limit F|Analog in X30-12 inv<br>actor Source|||
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Parameter type:**|Uint8|**Change during operation:**|True|
+|[16]|Analog in X30-12 inv|||
 
 ### 4-21 Speed Limit Factor Source
+
+|**Default value:**|[0] No function|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Parameter type:**|Uint8|**Change during operation:**|True|
 
 Select an analog input for scaling the settings in parameter 4-19 Max Output Frequency 0–100% (or the other way around). The signal levels corresponding to 0% and 100% are defined in the analog input scaling, for example parameter group 6-1* Analog Input 1. This parameter is only active when parameter 1-00 Configuration Mode is in [4] Torque Open Loop.
 
@@ -248,11 +250,13 @@ Select the input that scales the value in parameter 4-83 Power Limit Generator M
 |[12]|Analog in X30-11 inv|||
 |[14]|Analog in X30-12|||
 |[16]|Analog in X30-12 inv|||
-|-29 Speed Low L<br>**Default value:**|imit Factor Source<br>[0] No function|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 4-29 Speed Low Limit Factor Source
+
+|**Default value:**|[0] No function|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the input that scales the limit set in parameter 4-11 Motor Speed Low Limit [RPM] or parameter 4-12 Motor Speed Low Limit [Hz] from 0% to 100%.
 
@@ -620,7 +624,7 @@ The following table details the detection of missing motor phase function for di
 |**Option**|**Missing motor**<br>**phase function**|**U/f**<br>**VVC+**|**Flux open loop**|**Flux closed loop**|
 |---|---|---|---|---|
 |[3]|Trip 100 ms 3 phase<br>limit|N/A<sup>(1)</sup>|||
-|[5]|Motor check (service<br>switch)|Coasts if the motor is disconnected o|r auto started when the mot|or is reconnected.|
+|[5]|Motor check (service<br>switch)|Coasts if the motor is disconnected or auto started when the motor is reconnected.|||
 
 _1) When parameter 4-59 Motor Check at Start is set to [1] On, 3-phase detection is enabled for U/f and VVC+ motor control._
 

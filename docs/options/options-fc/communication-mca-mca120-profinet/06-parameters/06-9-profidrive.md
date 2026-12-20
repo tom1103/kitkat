@@ -36,12 +36,14 @@ Select a standard PROFIBUS telegram configuration for the drive as an alternativ
 |[100]*|None|||
 |[121]|FC telegram|||
 |[122]|FC motion telegram|||
-|[123]<br>-23 Parameters f|MCO telegram<br>or Signals|||
-|**Default value:**|[0] None|**Parameter type:**|Readout, Array [1000]|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[123]|MCO telegram|||
 
 ## 9-23 Parameters for Signals
+
+|**Default value:**|[0] None|**Parameter type:**|Readout, Array [1000]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 This parameter contains a list of signals available for selection in parameter 9-15 PCD Write Configuration and parameter 9-16 PCD Read Configuration.
 
@@ -705,21 +707,25 @@ Select the setup to be programmed during operation.
 
 <span id="page-84"></span>
 
-|**Data type:**<br>arameter values ch<br>hat stores paramet|Uint8<br>anged via RS-485 are not automatica<br>er values in the EEPROM non-volatile|**Change during operation:**<br>lly stored in a non-volatile memory. Use thi<br>memory, so changed parameter values are|True<br>s paramete<br>retained at|
+|**Data type:**|Uint8|**Change during operation:**|True|
 |---|---|---|---|
-|**Option**|**Name**|**Description**||
-|[0]*|Off|||
-|[1]|Store all setups<sup>(1)(1)</sup>|||
-|[2]<br>_) In VLT® AQUA Drive FC 2_<br>-72 PROFIBUSDr|Store all setups<br>_02, this is called Store edit setup._<br>iveReset|||
-|**Default value:**|[0] No action|**Parameter type:**|Option|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
 
 Parameter values changed via RS-485 are not automatically stored in a non-volatile memory. Use this parameter to activate a function that stores parameter values in the EEPROM non-volatile memory, so changed parameter values are retained at power-down.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|||
+|[1]|Store all setups (1) (1)|||
+|[2]|Store all setups|||
 
 _1) In VLT® AQUA Drive FC 202, this is called Store edit setup._
 
 #### 9-72 PROFIBUSDriveReset
+
+|**Default value:**|[0] No action|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|False|
 
 NOTE: Resets the VLT® PROFIBUS DP-V1 MCA 101 option only.
 

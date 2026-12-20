@@ -527,7 +527,7 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 
 |**Bit**|**Hex**|**Dec**|**Ext. status word**<br>**Parameter**16-94 Ext.<br>Status Word|**Ext. status word 2**<br>**Parameter**16-95 Ext.<br>Status Word 2|**Ext. status word 3**<br>**Parameter**16-99 Ext.<br>Status Word 3|
 |---|---|---|---|---|---|
-|**Exten**|**ded Status Word**|||||
+|**Extended Status Word**||||||
 |0|00000001|1|Ramping|Off|High pressure stop|
 |1|00000002|2|AMA running|Hand/auto|Low pressure stop|
 |2|00000004|4|Start CW/CCW<br>start_possible is active,<br>when the DI selections<br>[12] OR [13] are active<br>and the requested direc-<br>tion matches the refer-<br>ence sign|PROFIBUS OFF1 active|Defrost|

@@ -350,7 +350,7 @@ Le tableau ci-dessous indique si les types de moteur et les fonctions associées
 
 **Tableau 2: Fonctions de contrôle moteur et types de moteur**
 
-|**Type de moteu**|**r/fonction**|**Moteurs à i**|**nduction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
+|**Type de moteur/fonction**||**Moteurs à induction**||**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
 |---|---|---|---|---|---|---|---|
 |||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
 |Type de mo-<br>teur|Moteur à in-<br>duction (IM)|X|X|-|-|-|-|
@@ -360,7 +360,7 @@ Le tableau ci-dessous indique si les types de moteur et les fonctions associées
 
 <span id="page-24"></span>
 
-|**Type de moteu**|**r/fonction**|**Moteurs à**|**induction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
+|**Type de moteur/fonction**||**Moteurs à**|**induction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
 |---|---|---|---|---|---|---|---|
 |||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
 |Retour vitesse|Boucle ouverte|X|X|X|X|X|-|
@@ -380,7 +380,7 @@ Le tableau ci-dessous indique si les types de moteur et les fonctions associées
 
 <span id="page-25"></span>
 
-|**Type de moteu**|**r/fonction**|**Moteurs à i**|**nduction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
+|**Type de moteur/fonction**||**Moteurs à induction**||**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
 |---|---|---|---|---|---|---|---|
 |||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
 |Fonctions<br>auxiliaires|Démarrage à la<br>volée|X|X|X|X|-|-|
@@ -401,7 +401,7 @@ Le tableau ci-dessous indique si les types de moteur et les fonctions associées
 
 <span id="page-26"></span>
 
-|**Type de moteu**|**r/fonction**|**Moteurs à**|**induction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
+|**Type de moteur/fonction**||**Moteurs à**|**induction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
 |---|---|---|---|---|---|---|---|
 |||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
 |Fonctionnalité|Commande|X|-|X|-|X|-|

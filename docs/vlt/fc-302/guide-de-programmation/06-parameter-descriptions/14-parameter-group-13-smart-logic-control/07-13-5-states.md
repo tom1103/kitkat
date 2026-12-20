@@ -537,33 +537,25 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 
 <span id="page-470"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[125]|Absolute position||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>Selects the absolute position mode instead of the relative position<br>mode.|
-|[126]|Activate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the touch probe positioning mode.|
-|[127]|Deactivate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the touch probe positioning mode.|
-|[128]|Target inverse||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Changes the sign of the active target position value.|
-|[129]|Target||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||The active target position is not changed.|
-|[130]|Act. speed mode||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>Activates the speed mode when option[9] Positioningor option<br>[10] Synchronizationis selected in parameter1-00 Configuration<br>Mode.|
-|[131]|Deact. speed mode||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>Deactivates the speed mode and activates the option selected in<br>parameter1-00 Configuration Mode.|
-|3-55 SL Controll<br>**Default value:**|er 3 Event<br>–|**Parameter type:**<br>Option, Array [20]|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]<br>[1]|False<br>True|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter13-01 Start Event(options[0]<br>False–[61] Logic rule 5) and parameter13-02 Stop Event(options<br>[70] SL Time-out 3–[74] SL Time-out 7) for more information.|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[125]|Absolute position|and newer.<br>Selects the absolute position mode instead of the relative position<br>mode.|NOTE: This option is available only with software version 48.20||
+|[126]|Activate touch|and newer.<br>Activates the touch probe positioning mode.|NOTE: This option is available only with software version 48.20||
+|[127]|Deactivate touch|and newer.<br>Deactivates the touch probe positioning mode.|NOTE: This option is available only with software version 48.20||
+|[128]|Target inverse|and newer.<br>Changes the sign of the active target position value.|NOTE: This option is available only with software version 48.20||
+|[129]|Target|and newer.<br>The active target position is not changed.|NOTE: This option is available only with software version 48.20||
+|[130]|Act. speed mode|and newer.<br>Activates the speed mode when option [9] Positioning or option<br>[10] Synchronization is selected in parameter 1-00 Configuration<br>Mode .|NOTE: This option is available only with software version 48.20||
+|[131]|Deact. speed mode|and newer.<br>Deactivates the speed mode and activates the option selected in<br>parameter 1-00 Configuration Mode .|NOTE: This option is available only with software version 48.20||
 
 ## 13-55 SL Controller 3 Event
+
+|**Default value:**|–|**Parameter type:**||Option, Array [20]|
+|---|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||True|
+|**Option**|**Name**|**Description**|||
+|[0]|False|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter 13-01 Start Event (options [0]<br>False – [61] Logic rule 5 ) and parameter 13-02 Stop Event (options<br>[70] SL Time-out 3 – [74] SL Time-out 7 ) for more information.|||
+|[1]|True||||
 
 ![](../../_img/p0470-03.png){width=701px}
 
@@ -812,36 +804,32 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 
 <span id="page-478"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[128]|Target inverse||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Changes the sign of the active target position value.|
-|[129]|Target||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>The active target position is not changed.|
-|[130]|Act. speed mode||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>Activates the speed mode when option[9] Positioningor option<br>[10] Synchronizationis selected in parameter1-00 Configuration<br>Mode.|
-|[131]|Deact. speed mode||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|3-57 SL Controll|er 4 Event|Deactivates the speed mode and activates the option selected in<br>parameter1-00 Configuration Mode.|
-|**Default value:**|–|**Parameter type:**<br>Option, Array [20]|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|False|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter13-01 Start Event(options[0]<br>False–[61] Logic rule 5) and parameter13-02 Stop Event(options<br>[70] SL Time-out 3–[74] SL Time-out 7) for more information.|
-|[1]|True||
-|[2]|Running||
-|[3]|In range||
-|[4]|On reference||
-|[5]|Torque limit||
-|[6]|Current limit||
-|[7]|Out of current range||
-|[8]|Below I low||
-|[9]|Above I high||
-|[10]|Out of speed range||
-|[11]|Below speed low||
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[128]|Target inverse|and newer.<br>Changes the sign of the active target position value.|NOTE: This option is available only with software version 48.20||
+|[129]|Target|and newer.<br>The active target position is not changed.|NOTE: This option is available only with software version 48.20||
+|[130]|Act. speed mode|and newer.<br>Activates the speed mode when option [9] Positioning or option<br>[10] Synchronization is selected in parameter 1-00 Configuration<br>Mode .|NOTE: This option is available only with software version 48.20||
+|[131]|Deact. speed mode|and newer.<br>Deactivates the speed mode and activates the option selected in<br>parameter 1-00 Configuration Mode .|NOTE: This option is available only with software version 48.20||
 
 #### 13-57 SL Controller 4 Event
+
+|**Default value:**|–|**Parameter type:**||Option, Array [20]|
+|---|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||True|
+|**Option**|**Name**|**Description**|||
+|[0]|False|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter 13-01 Start Event (options [0]<br>False – [61] Logic rule 5 ) and parameter 13-02 Stop Event (options<br>[70] SL Time-out 3 – [74] SL Time-out 7 ) for more information.|||
+|[1]|True||||
+|[2]|Running||||
+|[3]|In range||||
+|[4]|On reference||||
+|[5]|Torque limit||||
+|[6]|Current limit||||
+|[7]|Out of current range||||
+|[8]|Below I low||||
+|[9]|Above I high||||
+|[10]|Out of speed range||||
+|[11]|Below speed low||||
 
 ![](../../_img/p0478-03.png){width=701px}
 
@@ -891,7 +879,7 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 
 |**Option**|**Name**|**Description**|
 |---|---|---|
-|[48]|Down key|[▼] is pressed. Only available on the graphical LCP.|
+|[48]|Down key|[ ▼ ] is pressed. Only available on the graphical LCP.|
 |[50]|Comparator 4|Use the result of comparator 4.|
 |[51]|Comparator 5|Use the result of comparator 5.|
 |[60]|Logic rule 4|Use the result of logic rule 4.|
@@ -912,11 +900,13 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 |[83]|Digital input X46/9||
 |[84]|Digital input X46/11||
 |[85]|Digital input X46/13||
-|[90]|ATEX ETR cur. warning|Available if parameter1-90 Motor Thermal Protecti<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 164,_<br>_cur.lim.alarm_is active, the output is 1.|
-|[91]|ATEX ETR cur. alarm|Available if parameter1-90 Motor Thermal Protecti<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 166,_<br>_freq.lim.alarm_is active, the output is 1.|
-|[92]|ATEX ETR freq. warning|Available if parameter1-90 Motor Thermal Protecti|
+|[90]|ATEX ETR cur. warning||
 
 Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If _alarm 164, ATEX ETR cur.lim.alarm_ is active, the output is 1.
+
+|[91]|ATEX ETR cur. alarm|Available if parameter 1-90 Motor Thermal Protectio<br>to [20] ATEX ETR or [21] Advanced ETR . If alarm 166,<br>freq.lim.alarm is active, the output is 1.|
+|---|---|---|
+|[92]|ATEX ETR freq. warning|Available if parameter 1-90 Motor Thermal Protectio|
 
 [91] ATEX ETR cur. alarm Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If _alarm 166, ATEX ETR freq.lim.alarm_ is active, the output is 1. [92] ATEX ETR freq. warning Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If _alarm 163, ATEX ETR cur.lim.warning_ is active, the output is 1. [93] ATEX ETR freq. alarm Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If _warning 165, ATEX ETR freq.lim.warning_ is active, the output is 1. [94] RS Flipflop 0 See parameter group 13-1* Comparators. [95] RS Flipflop 1 See parameter group 13-1* Comparators. [96] RS Flipflop 2 See parameter group 13-1* Comparators. [97] RS Flipflop 3 See parameter group 13-1* Comparators. [98] RS Flipflop 4 See parameter group 13-1* Comparators. [99] RS Flipflop 5 See parameter group 13-1* Comparators.
 

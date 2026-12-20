@@ -815,7 +815,7 @@ Il est impossible de réinitialiser le compteur d’économies d’énergie, mai
 
 **Tableau 51: Vue d’ensemble des paramètres**
 
-|**Paramètres de définition des ré**|**glages**|**Paramètres d’affichage**||
+|**Paramètres de définition des réglages**||**Paramètres d’affichage**||
 |---|---|---|---|
 |Puissance nominale du moteur|Paramètre 1-20 Puissance<br>moteur [kW]/1-21 Puissance<br>moteur [CV]|Économies d’énergie|Paramètre 23-83 Éco. d’énergie|
 |Facteur de puissance de réfé-<br>rence en %|Paramètre 23-80 Facteur réf. de<br>puiss.|Puissance réelle|Paramètre 16-10 Puissance<br>moteur [kW]/paramètre 16-11<br>Puissance moteur [CV]|

@@ -25,15 +25,17 @@ Shows the actual motor current in % of the nominal motor current.
 
 <span id="page-118"></span>
 
-|**Data Type:**<br>REAL<br>4.1.3 U-phase RMS Current<br>hows the U-phase RMS current.|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**<br>9020|**Unit:**|A|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 #### P 4.1.3 U-phase RMS Current
 
 Shows the U-phase RMS current.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9020|**Unit:**|A|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 #### P 4.1.4 V-phase RMS Current
 
@@ -535,14 +537,16 @@ Set the stator nominal induced voltage (back-EMF voltage) when running at 1000 R
 
 |**Parameter Number:**|415|**Unit:**|V|
 |---|---|---|---|
-|**Data Type:**<br>4.2.4.2 Stator Resis<br>et the motor stator re|REAL<br>tance Rs<br>sistance. Overwritten by AMA.|**Access Type:**|Read/Conditional Write|
-|**Default Value:**|1.21|**Parameter Type:**|Range (0 — 1000000)|
-|**Parameter Number:**|408|**Unit:**|Ω|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 #### P 4.2.4.2 Stator Resistance Rs
 
 Set the motor stator resistance. Overwritten by AMA.
+
+|**Default Value:**|1.21|**Parameter Type:**|Range (0 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|408|**Unit:**|Ω|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
 #### P 4.2.4.3 d-axis Inductance Ld
 
@@ -657,12 +661,14 @@ Motor voltage limitation mode selection. The limitation is performed based on th
 |**Default Value:**|0 (Average DC-link voltage)|**Parameter Type:**|Selection|
 |---|---|---|---|
 |**Parameter Number:**|4620|**Unit:**|–|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**|Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Average DC-link voltage|Motor voltage is limited bas|ed on the average DC-link voltage.|
-|1|Minimum DC-link voltage|Motor voltage is limited bas|ed on the minimum DC-link voltage.|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Average DC-link voltage|Motor voltage is limited based on the average DC-link voltage.||
+|1|Minimum DC-link voltage|Motor voltage is limited based on the minimum DC-link voltage.||
 
 ### Group 4.3.2 U/f Settings
 
@@ -701,14 +707,16 @@ Set the U/f curve voltage point 2.
 
 |**Parameter Number:**|2602|**Unit:**|V|
 |---|---|---|---|
-|**Data Type:**<br>4.3.2.4 Voltage Poi|REAL<br>nt 3|**Access Type:**|Read/Write|
-|et the U/f curve volta<br>**Default Value:**|ge point 3.<br>240|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**|2603|**Unit:**|V|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 4.3.2.4 Voltage Point 3
 
 Set the U/f curve voltage point 3.
+
+|**Default Value:**|240|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|2603|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 4.3.2.5 Voltage Point 4
 
@@ -1048,11 +1056,13 @@ Specific monitor to check for disconnections when a start command is received. T
 |**Parameter Number:**|6070|**Unit:**|–|
 |---|---|---|---|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**||
-|0|Disabled|Disables the function.||
-|1|Enabled|Enables the function.||
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Disables the function.||
+|1|Enabled|Enables the function.||
 
 #### P 4.6.1.2 Missing Motor Phase Response
 

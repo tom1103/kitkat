@@ -22,7 +22,7 @@ For manual testing and immediate, on-demand measurements (bypassing the default 
 |[0]|Off|||
 |[1]|Warning|||
 |[2]|Alarm & warning|||
-|**49-01 Autonomo**|**us Status**|||
+|**49-01 Autonomous Status**||||
 |**Default value:**|[0] Disabled|**Parameter type:**|Readout|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|False|
@@ -157,27 +157,29 @@ This parameter shows the status of the baseline monitoring function.
 
 <span id="page-120"></span>
 
-|**Index**|**Name**|**Description**|
-|---|---|---|
-|[26]|BL fail - Drive OFF state|The drive is in OFF state which does not allow the baseline to<br>proceed. Start the drive in hand-on or auto-on mode within the<br>specified speed range and restart the baseline.|
-|[27]|BL fail - voltage limit|The drive output voltage reached the maximum voltage during<br>the measurements. The baseline repeats the measurement 3 times<br>and stops if conditions are still not met. Set the load profile to fit<br>the given interval and repeat the baseline.|
-|[28]|BL fail - high dynamic|The drive current changed rapidly during measurement. Set the<br>load profile to fit the given interval and repeat the baseline.|
-|[29]|BL fail - AMA running|The drive is running AMA. Disconnect SWF and run the drive to<br>finish the AMA. When the AMA is complete, restart the baseline by<br>connecting the SWF.|
-|[30]|BL fail - k.backup|The drive is in kinetic backup mode. Allow the drive to finish the<br>kinetic backup and restart the baseline.|
-|[31]|BL fail - mains failure|Mains supply does not meet the conditions for drive operation.<br>Restore the power supply to fulfill the normal operating<br>conditions of the drive and restart the baseline.|
-|[32]|BL fail - coast mode|The drive is in coast mode. Allow the drive to get out of coast<br>mode and restart the baseline.|
-|[33]|BL fail - stall protection|The drive is in stall mode. Allow the drive to finish stall mode and<br>restart the baseline.|
-|[34]|BL fail - active power derate|The drive is in active power derate mode. Allow the drive to finish<br>the active power mode and restart the baseline.|
-|[35]|BL fail - manual interrupt local|The baseline was interrupted manually via LCP or MCT 10. Restart<br>the baseline to get capacitance data.|
-|[36]|BL fail - state 1 comm fail|This is an internal drive error regarding communication between<br>processors. Check for correct settings of the drive and try to start a<br>new baseline.|
-|[37]|BL fail - SWF not selected|The sine-wave filter option is not selected. If the drive starts<br>with parameter14-22 Operation Modeset to[2] Initialization<br>after baseline completion, the baseline capacitance value shows<br>incorrect data. Set parameter14-55 Output Filterto either[1] Sine-<br>wave filteror[2] Sine-wave filter fixed. Then set parameters14-56<br>Capacitance Output Filterand14-57 Inductance Output Filterto<br>appropriate values before restarting the drive.|
-|[38]|BL fail - motor type incorrect|The selected motor type is not supported. Set parameter1-10<br>Motor Constructionto[0] Asynchron.|
-|[39]<br>**9-12 Baseline H**|BL fail - ctrl. principle incorrect<br>**istory**|The selected motor control principle is not supported. Set<br>parameter1-01 Motor Control Principleto[1] VVC+.|
-|**Default value:**|Size related|**Parameter type:**<br>Readout|
-|**Setup:**|All setups|**Conversion index:**<br>0|
-|**Data type:**|TimeOfDay|**Change during operation:**<br>False|
+|**Index**|**Name**|**Description**||
+|---|---|---|---|
+|[26]|BL fail - Drive OFF state|The drive is in OFF state which does not allow the baseline to<br>proceed. Start the drive in hand-on or auto-on mode within the<br>specified speed range and restart the baseline.||
+|[27]|BL fail - voltage limit|The drive output voltage reached the maximum voltage during<br>the measurements. The baseline repeats the measurement 3 times<br>and stops if conditions are still not met. Set the load profile to fit<br>the given interval and repeat the baseline.||
+|[28]|BL fail - high dynamic|The drive current changed rapidly during measurement. Set the<br>load profile to fit the given interval and repeat the baseline.||
+|[29]|BL fail - AMA running|The drive is running AMA. Disconnect SWF and run the drive to<br>finish the AMA. When the AMA is complete, restart the baseline by<br>connecting the SWF.||
+|[30]|BL fail - k.backup|The drive is in kinetic backup mode. Allow the drive to finish the<br>kinetic backup and restart the baseline.||
+|[31]|BL fail - mains failure|Mains supply does not meet the conditions for drive operation.<br>Restore the power supply to fulfill the normal operating<br>conditions of the drive and restart the baseline.||
+|[32]|BL fail - coast mode|The drive is in coast mode. Allow the drive to get out of coast<br>mode and restart the baseline.||
+|[33]|BL fail - stall protection|The drive is in stall mode. Allow the drive to finish stall mode and<br>restart the baseline.||
+|[34]|BL fail - active power derate|The drive is in active power derate mode. Allow the drive to finish<br>the active power mode and restart the baseline.||
+|[35]|BL fail - manual interrupt local|The baseline was interrupted manually via LCP or MCT 10. Restart<br>the baseline to get capacitance data.||
+|[36]|BL fail - state 1 comm fail|This is an internal drive error regarding communication between<br>processors. Check for correct settings of the drive and try to start a<br>new baseline.||
+|[37]|BL fail - SWF not selected|The sine-wave filter option is not selected. If the drive starts<br>with parameter 14-22 Operation Mode set to [2] Initialization<br>after baseline completion, the baseline capacitance value shows<br>incorrect data. Set parameter 14-55 Output Filter to either [1] Sine-<br>wave filter or [2] Sine-wave filter fixed . Then set parameters 14-56<br>Capacitance Output Filter and 14-57 Inductance Output Filter to<br>appropriate values before restarting the drive.||
+|[38]|BL fail - motor type incorrect|The selected motor type is not supported. Set parameter 1-10<br>Motor Construction to [0] Asynchron .||
+|[39]|BL fail - ctrl. principle incorrect|The selected motor control principle is not supported. Set<br>parameter 1-01 Motor Control Principle to [1] VVC+ .||
 
 ### 49-12 Baseline History
+
+|**Default value:**|Size related|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|TimeOfDay|**Change during operation:**|False|
 
 <span id="page-121"></span>
 
@@ -319,12 +321,14 @@ Select which readout configuration to use for updating the relative readouts in 
 
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
-|[0]*|Actual|This setting represents the rela<br>the baseline value.|tive actual capacitance in respect to|
-|**9-31 Capacitanc**<br>**Default value:**|**e of Phase U**<br>0%|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|False|
+|[0]*|Actual|This setting represents the relative actual capacitance in respect to<br>the baseline value.||
 
 ### 49-31 Capacitance of Phase U
+
+|**Default value:**|0%|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows the capacitance of the U phase measured during monitoring.
 

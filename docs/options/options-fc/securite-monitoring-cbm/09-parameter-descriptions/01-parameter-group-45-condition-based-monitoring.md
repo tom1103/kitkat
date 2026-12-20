@@ -139,7 +139,11 @@ This parameter shows at which date and time the monitoring function was stopped.
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|–|
 |**Data type:**|Uint8|**Change during operation:**|True|
-|et the readout sett<br>**Option**|ing.<br>**Name**|**Description**||
+
+Set the readout setting.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
 |[0]*|Actual|||
 |[1]|Actual rel. To S1 High|||
 |[2]|Actual rel. To S2 High|||
@@ -149,8 +153,6 @@ This parameter shows at which date and time the monitoring function was stopped.
 |[6]|Actual rel. To Alarm Low (Only For Load)|||
 |[7]|Actual rel. to Act.B.Mean|||
 |[8]|Actual rel. to Prev.B.Mean|||
-
-Set the readout setting.
 
 **Table 29: Parameter Index**
 
@@ -573,15 +575,17 @@ The values can be specified in parameter 45-33 Alarm High and parameter 45-38 Al
 
 <span id="page-76"></span>
 
-|**Parameter ID**||**Description**||
-|---|---|---|---|
-|45-32.5||Threshold configuration of sensor 4 vibration||
-|45-32.6<br>**5-33 Alarm High**||Threshold configuration of cavitation||
-|**Default value:**|Size related|**Parameter type:**|Array [7]|
-|**Setup:**|All setup|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|**Parameter ID**||**Description**|||
+|---|---|---|---|---|
+|45-32.5||Threshold configuration of sensor 4 vibration|||
+|45-32.6||Threshold configuration of cavitation|||
 
 ## 45-33 Alarm High
+
+|**Default value:**|Size related||**Parameter type:**|Array [7]|
+|---|---|---|---|---|
+|**Setup:**|All setup||**Conversion index:**|-2|
+|**Data type:**|Uint16||**Change during operation:**|True|
 
 Type the threshold value for high alarm notification. Based on the type of alarm mode selected by the user, a high alarm threshold is calculated.
 
@@ -819,26 +823,30 @@ Select an analog input source for receiving sensor signals. Scaling of analog in
 
 <span id="page-81"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[6]|Analog Input X42/3|||
-|[7]|Analog Input X42/5|||
-|[8]|Analog Input X48/2|||
-|[9]|Analog Input X49/1|||
-|[10]|Analog Input X49/3|||
-|[11]<br>**able 48: Parameter I**|Analog Input X49/5<br>**ndex**|||
-|**Parameter ID**||**Description**||
-|45-50.0||Sensor 1 vibration configuration||
-|45-50.1||Sensor 2 vibration configuration||
-|45-50.2||Sensor 3 vibration configuration||
-|45-50.3||Sensor 4 vibration configuration||
-|**5-51 Sensor 1 U**<br>**Default value:**|**nit**<br>[0] None|**Parameter type:**|Option, Array [4]|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**||**Description**||
+|---|---|---|---|---|
+|[6]|Analog Input X42/3||||
+|[7]|Analog Input X42/5||||
+|[8]|Analog Input X48/2||||
+|[9]|Analog Input X49/1||||
+|[10]|Analog Input X49/3||||
+|[11]|Analog Input X49/5||||
 
 **Table 48: Parameter Index**
 
+|**Parameter ID**||**Description**|||
+|---|---|---|---|---|
+|45-50.0||Sensor 1 vibration configuration|||
+|45-50.1||Sensor 2 vibration configuration|||
+|45-50.2||Sensor 3 vibration configuration|||
+|45-50.3||Sensor 4 vibration configuration|||
+
 ## 45-51 Sensor 1 Unit
+
+|**Default value:**|[0] None||**Parameter type:**|Option, Array [4]|
+|---|---|---|---|---|
+|**Setup:**|All setups||**Conversion index:**|–|
+|**Data type:**|Uint8||**Change during operation:**|True|
 
 Use the parameter to set unit of monitoring signals from the sensor. The unit is specified on the vibration sensor.
 
@@ -897,15 +905,19 @@ Use this parameter to activate the resonance region supply imbalance control. En
 |**Default value:**|Size related|**Parameter type:**|Range, 0 - 200%|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>**5-63 Imbalance**|Uint16<br>**Limit**|**Change during operation:**|True|
-|**Default value:**|0.50%|**Parameter type:**|Range, 0.05 - 10%|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>**5-64 Imbalance**|Uint16<br>**Value**|**Change during operation:**|True|
-|**Default value:**|0%|**Parameter type:**|Readout|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 ## 45-63 Imbalance Limit
 
+|**Default value:**|0.50%|**Parameter type:**|Range, 0.05 - 10%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|True|
+
 ## 45-64 Imbalance Value
+
+|**Default value:**|0%|**Parameter type:**|Readout|
+|---|---|---|---|
 
 ![](../_img/p0082-13.png){width=701px}
 
@@ -914,13 +926,15 @@ Use this parameter to activate the resonance region supply imbalance control. En
 |**Setup:**|All setups|**Conversion index:**|-2|
 |---|---|---|---|
 |**Data type:**|Uint16|**Change during operation:**|True|
-|his parameter sho<br>**5-65 DC-link Rip**<br>**Default value:**|ws the actual value of the supply imbalance.<br>**ple Limit**<br>0.35%|**Parameter type:**|0.05 - 10%|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 This parameter shows the actual value of the supply imbalance.
 
 ## 45-65 DC-link Ripple Limit
+
+|**Default value:**|0.35%|**Parameter type:**|0.05 - 10%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 When the motor output frequency matches the frequency of the DC-link voltage ripple, the threshold offset value activates.
 

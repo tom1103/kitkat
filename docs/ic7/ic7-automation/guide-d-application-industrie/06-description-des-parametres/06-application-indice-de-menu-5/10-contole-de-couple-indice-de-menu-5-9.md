@@ -62,18 +62,20 @@ Indique le couple actuel moteur.
 
 <span id="page-216"></span>
 
-|**Numéro de**|9009|**Unité :**|Nm|
+|**Numéro de**|9009|**Unité :**|Nm|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.9.1.2 Couple rel**<br>ndique le couple actu|REAL<br>**atif moteur**<br>el moteur en % du couple moteur nominal.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|1708|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.9.1.2 Couple relatif moteur
 
 Indique le couple actuel moteur en % du couple moteur nominal.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|1708|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.9.1.3 Moteur limite de couple
 
@@ -124,18 +126,20 @@ Indique la valeur de la référence de couple final donnée au contrôleur du mo
 
 <span id="page-217"></span>
 
-|**Numéro de**|6154|**Unité :**|%|
+|**Numéro de**|6154|**Unité :**|%|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.9.1.8 Référence**<br>ffiche la référence de|REAL<br>**de couple logique**<br>couple logique.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|21111|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ### P 5.9.1.8 Référence de couple logique
 
 Affiche la référence de couple logique.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|21111|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ## 6.6.10.3 Limites (indice de menu 5.9.2)
 
@@ -419,16 +423,18 @@ Configurer la valeur de référence minimale du couple en % du couple moteur nom
 
 <span id="page-222"></span>
 
-|**Type de données :**<br>**5.9.3.7 Sélecteur**|REAL<br>**référence de couple prédéfinie**|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 |---|---|---|---|
-|électionner le numér<br>**Valeur par défaut :**|o de référence du couple prédéfinie.<br>1 (Préréglage 1)|**Type de paramètre :**|Sélection|
-|**Numéro de**|724|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.9.3.7 Sélecteur référence de couple prédéfinie
 
 Sélectionner le numéro de référence du couple prédéfinie.
+
+|**Valeur par défaut :**|1 (Préréglage 1)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|724|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 
@@ -477,17 +483,21 @@ Configurer la valeur prédéfinie du couple moteur en % du couple moteur nominal
 
 <span id="page-223"></span>
 
-|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (-300 à 300)|
+|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (-300 à 300)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|728|**Unité :**|%|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|**5.9.3.12 Entrée co**<br>électionner l’entrée d<br>**Valeur par défaut :**|**uple référence prédéfinie bit 0**<br>igitale utilisée comme bit 0 pour l’adressa<br>–|ge de la référence prédéfinie.<br>**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|721|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|728|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.9.3.12 Entrée couple référence prédéfinie bit 0
 
 Sélectionner l’entrée digitale utilisée comme bit 0 pour l’adressage de la référence prédéfinie.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|721|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.9.3.13 Entrée couple référence prédéfinie bit 1
 

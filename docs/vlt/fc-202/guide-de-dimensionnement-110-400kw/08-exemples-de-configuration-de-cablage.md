@@ -22,10 +22,10 @@ Les exemples de cette partie servent de référence rapide pour les applications
 |COM|20||Paramétre 5-12 T|[2]* Lâchage|
 |D IN|27||erminal 27||
 |D IN|29||Digital Input||
-|D IN<br>|32<br>||* = valeur par dé|faut|
+|D IN<br>|32<br>||* = valeur par défaut||
 |D IN<br>D IN|33<br>37||**Remarques/com**<br>régler legroupe d|**mentaires :**<br>e paramètres|
 |+10 V<br>A IN|50<br>53||1-2* Données mot<br>fonction de la pla|euren<br>que|
-|A IN|54||signalétique du m|oteur.|
+|A IN|54||signalétique du moteur.||
 |COM|55||||
 |A OUT|42||||
 |COM|39||||
@@ -102,10 +102,10 @@ Les exemples de cette partie servent de référence rapide pour les applications
 |D IN|19||Address||
 |COM|20||Paramétre 8-32|9600*|
 |D IN|27||Baud Rate||
-|D IN|29||* = valeur par d|éfaut|
+|D IN|29||* = valeur par défaut||
 |D IN|32||||
 |D IN<br>D IN|33<br>37||**Remarques/com**<br>Sélectionner le<br>l'adresse et la vi|**mentaires :**<br>protocole,<br>tesse de|
-|+10 V|50||transmission da|ns les|
+|+10 V|50||transmission dans les||
 |A IN|53||paramètres.||
 |A IN|54||||
 |COM|55||||
@@ -127,13 +127,13 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Les thermistances doivent présenter une isolation renforcée ou double pour satisfaire aux exigences d’isolation PELV.**
 
-|||**Param**|**ètres**|
+|||**Paramètres**||
 |---|---|---|---|
 |||**Fonction**|**Réglage**|
 |VLT<br>+24 V<br>+24 V<br>D IN|12<br>13<br>18|Paramétre 1-90<br>Motor Thermal<br>Protection|[2] Arrêt<br>thermistance|
 |D IN<br>COM|19<br>20|Paramétre 1-93<br>Thermistor|[1] Entrée ANA<br>53|
 |D IN|27|Source||
-|D IN|29|* = valeur par d|éfaut|
+|D IN|29|* = valeur par défaut||
 |D IN|32|||
 |D IN|33|**Remarques/com**|**mentaires :**|
 |+10 V<br>A IN<br>D IN|50<br>53<br>37|Si seul un averti<br>souhaité, régler<br>paramétre 1-90<br>Prttinr[1|ssement est<br>le<br>Motor Thermal<br>] Arti|
@@ -147,7 +147,7 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 ## 8.9 Configuration de câblage pour une configuration de relais avec contrôleur logique avancé
 
-||**Param**|**ètres**|
+||**Paramètres**||
 |---|---|---|
 |FC|9.10<br>**Fonction**|**Réglage**|
 |+24 V|12<br>B83<br>Paramétre 4-30|[1] Avertis-|
@@ -177,7 +177,7 @@ Les exemples de cette partie servent de référence rapide pour les applications
 ||Paramétre 13-52<br>SL Controller<br>Action|[32] Déf. sort.<br>dig. A bas|
 ||Paramétre 5-40 F|[80] Sortie|
 ||unction Relay|digitale A|
-||* = valeur par dé|faut|
+||* = valeur par défaut||
 
 ##### Remarques/commentaires :
 

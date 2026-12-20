@@ -293,13 +293,15 @@ The following are the selections for the parameter.
 |16|KTY81/82-221|KTY81/82-221 temperature sensor<br>connected.|
 |17|KTY81/82-222|KTY81/82-222 temperature sensor<br>connected.|
 |18|KTY81/82-251|KTY81/82-251 temperature sensor<br>connected.|
-|19<br>9.4.2.4 T8 Offset|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
-|**escription:**Set the offset of the<br>**Default Value:**0|temperature measured.<br>**Parameter Type:**Range (-50 — 50)|**Parameter Number:**4052|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read/Write|
+|19|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
 
 ##### P 9.4.2.4 T8 Offset
 
 **Description:** Set the offset of the temperature measured.
+
+|**Default Value:** 0|**Parameter Type:** Range (-50 — 50)|**Parameter Number:** 4052|
+|---|---|---|
+|**Unit:** °C|**Data Type:** REAL|**Access Type:** Read/Write|
 
 <span id="page-96"></span>
 
@@ -309,14 +311,16 @@ The following are the selections for the parameter.
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:**0 [Inactive]|**Parameter Type:**Selection|**Parameter Number:**4053|
+|**Default Value:** 0 [Inactive]|**Parameter Type:** Selection|**Parameter Number:** 4053|
 |---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
-|he following are the selections for th<br>**Selection Number**|e parameter.<br>**Selection Name**|**Selection Description**|
-|0|Inactive||
-|7|Temperature input|Configures the terminal as temperature<br>sensor input.|
+|**Unit:** -|**Data Type:** UINT|**Access Type:** Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|Inactive||
+|7|Temperature input|Configures the terminal as temperature<br>sensor input.|
 
 ##### P 9.4.3.2 T12 Connection Type
 
@@ -470,20 +474,24 @@ The following are the selections for the parameter.
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:**0 [Inactive]|**Parameter Type:**Selection|**Parameter Number:**4017|
+|**Default Value:** 0 [Inactive]|**Parameter Type:** Selection|**Parameter Number:** 4017|
 |---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
-|he following are the selections for the<br>**Selection Number**|parameter.<br>**Selection Name**|**Selection Description**|
-|0|Inactive||
-|7<br>9.4.5.2 T20 Connection Type<br>**escription:**Select the connection type|Temperature input<br>for the sensor.|Configures the terminal as temperature<br>sensor input.|
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4062|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+|**Unit:** -|**Data Type:** UINT|**Access Type:** Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|Inactive||
+|7|Temperature input|Configures the terminal as temperature<br>sensor input.|
 
 ##### P 9.4.5.2 T20 Connection Type
 
 **Description:** Select the connection type for the sensor.
+
+|**Default Value:** 0 [No sensor]|**Parameter Type:** Selection|**Parameter Number:** 4062|
+|---|---|---|
+|**Unit:** -|**Data Type:** UINT|**Access Type:** Read/Write|
 
 <span id="page-100"></span>
 
@@ -534,12 +542,14 @@ Functional Extension Options > Operating Guide > Temperature Measurement OC7T0 I
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
 |18|KTY81/82-251|KTY81/82-251 temperature sensor<br>connected.|
-|19<br>9.4.5.4 T20 Offset|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
-|**escription:**Set the offset of the t<br>**Default Value:**0|emperature measured.<br>**Parameter Type:**Range (-50 — 50)|**Parameter Number:**4064|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read/Write|
+|19|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
 
 ##### P 9.4.5.4 T20 Offset
 
 **Description:** Set the offset of the temperature measured.
+
+|**Default Value:** 0|**Parameter Type:** Range (-50 — 50)|**Parameter Number:** 4064|
+|---|---|---|
+|**Unit:** °C|**Data Type:** REAL|**Access Type:** Read/Write|
 
 <span id="page-102"></span>

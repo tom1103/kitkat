@@ -165,14 +165,16 @@ Shows the temperature measured for the temperature protection.
 
 |**Parameter Number:**|5204|**Unit:**|°C|
 |---|---|---|---|
-|**Data Type:**<br>5.2.3.1.6 Protection|REAL<br>6 Temp.|**Access Type:**|Read Only|
-|hows the temperatur<br>**Default Value:**|e measured for the temperature protection.<br>NA|**Parameter Type:**|Range (-300 — 300)|
-|**Parameter Number:**|5205|**Unit:**|°C|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 5.2.3.1.6 Protection 6 Temp.
 
 Shows the temperature measured for the temperature protection.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (-300 — 300)|
+|---|---|---|---|
+|**Parameter Number:**|5205|**Unit:**|°C|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ## Group 5.2.3.2 Temp. 1 Protection
 
@@ -349,14 +351,16 @@ Set the temperature level for issuing a protection response.
 
 |**Parameter Number:**|5220|**Unit:**|°C|
 |---|---|---|---|
-|**Data Type:**<br>5.2.3.5.4 Temp. 4 Li<br>elect the response for|REAL<br>mit 2 Response<br>exceeding the limit.|**Access Type:**|Read/Write|
-|**Default Value:**|9 (Fault, ramp to coast)|**Parameter Type:**|Selection|
-|**Parameter Number:**|5221|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.2.3.5.4 Temp. 4 Limit 2 Response
 
 Select the response for exceeding the limit.
+
+|**Default Value:**|9 (Fault, ramp to coast)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|5221|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 
@@ -632,15 +636,17 @@ Set the torque limit in regenerative mode (quadrants 2 and 4) in % of nominal mo
 
 <span id="page-153"></span>
 
-|**Data Type:**<br>5.2.14.3 Motoring<br>elect the response for|REAL<br>Torque Limit Response<br>running in motoring torque limit af|**Access Type:**<br>ter the time delay defined.|Read/Conditional Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 |---|---|---|---|
-|**Default Value:**|0 (No response)|**Parameter Type:**|Selection|
-|**Parameter Number:**|2361|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 ## P 5.2.14.3 Motoring Torque Limit Response
 
 Select the response for running in motoring torque limit after the time delay defined.
+
+|**Default Value:**|0 (No response)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|2361|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 

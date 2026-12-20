@@ -64,7 +64,7 @@ Set the filter external voltage measurement configuration. Informs whether filte
 |1|X52|Channel X52 on the voltage measurement option is used for feedback.|
 |2|X53|Channel X53 on the voltage measurement option is used for feedback.|
 |||**NOTICE**|
-||This function require|s that a voltage measurement option board (OC7V0) is installed in the converter.|
+||This function requires that a voltage measurement option board (OC7V0) is installed in the converter.||
 
 ### P2.1.6 Unit Voltage Class No. 2832
 

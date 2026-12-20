@@ -31,7 +31,7 @@ _1) La valeur est mesurée à 100 % du courant nominal de production de couple e
 
 **Tableau 15: Alimentation réseau 1x200-240 V CA**
 
-|**Surcharge normale 150 % pendant 1 m**|**inute**||||
+|**Surcharge normale 150 % pendant 1 minute**|||||
 |---|---|---|---|---|
 |Variateur de fréquence|02A2|04A2|06A8|09A6|
 |Sortie d’arbre typique [kW]|0,37|0,75|1,5|2,2|
@@ -86,7 +86,7 @@ _1) La valeur est mesurée à 100 % du courant nominal de production de couple e
 
 **Tableau 17: Alimentation réseau 3x380-480 V CA, MA01a-MA02a**
 
-|**Surcharge normale 150 % pendan**|**t 1 minute**||||||
+|**Surcharge normale 150 % pendant 1 minute**|||||||
 |---|---|---|---|---|---|---|
 |Variateur de fréquence|01A2|02A2|03A7|05A3|07A2|09A0|
 |Sortie d’arbre typique [kW]|0,37|0,75|1,5|2,2|3,0|4,0|
@@ -118,7 +118,7 @@ _1) La valeur est mesurée à 100 % du courant nominal de production de couple e
 
 **Tableau 18: Alimentation réseau 3x380-480 V CA, MA03a-MA05a**
 
-|**Surcharge normale 150 % pendan**|**t 1 minute**||||||
+|**Surcharge normale 150 % pendant 1 minute**|||||||
 |---|---|---|---|---|---|---|
 |Variateur de fréquence|12A0|15A5|23A0|31A0|37A0|43A0|
 |Sortie d’arbre typique [kW]|5,5|7,5|11|15|18,5|22|
@@ -445,9 +445,9 @@ Les recommandations relatives aux fusibles et aux disjoncteurs doivent être sui
 
 **Tableau 32: Fusibles et disjoncteurs**
 
-|**iC2-Micro**|**Hors a**|**rmoire**|||**Armoire**||||
+|**iC2-Micro**|**Hors armoire**||||**Armoire**||||
 |---|---|---|---|---|---|---|---|---|
-||**Fusibl**|**es UL**||**Fu-**<br>**sibles**<br>**CE**|**Disjoncteur**<br>**UL**|**Disjoncteur**<br>**CE**|**Taille de l’armoire de**<br>**test**<br>**[hauteur x largeur x**|**Volume**<br>**mini-**<br>**mum de**|
+||**Fusibles UL**|||**Fu-**<br>**sibles**<br>**CE**|**Disjoncteur**<br>**UL**|**Disjoncteur**<br>**CE**|**Taille de l’armoire de**<br>**test**<br>**[hauteur x largeur x**|**Volume**<br>**mini-**<br>**mum de**|
 |**kW (HP)**|**RK1**|**T**<br>**J**|**CC**|**gG**|**ABB MS165**<br>**Seuil de dé-**<br>**clenchement**<br>**maximal**|**Eaton Ni-**<br>**veau de dé-**<br>**clenchement**<br>**maximum**|**profondeur]**<br>**[mm (po)]**|**l’armoire**<br>**[L]**|
 |Courant de défaut stan-<br>dard SCCR|5 kA|5 kA||5 kA|5 kA|5 kA|||
 |Courant de défaut élevé|–|100 kA||–|65 kA<sup>(1)</sup>|–|||
@@ -650,8 +650,8 @@ Les exigences d’immunité doivent respecter la norme produit CEI 61800-3. Voir
 |Câble du panneau de commande|–|–|Longueur > 2 m<br>(6,6 pi)<br>1 kV CCC|–|10 VRMS|
 |Protection|4 kV CD<br>8 kV AD|<br> <br>10 V/m|–|–|–|
 |**Définitions**||||||
-|CD : Décharge de contact||DM : Mode dif|férentiel|CN : Injection directe pa|r couplage réseau|
-|AD : Rejet d’air||CM : Mode co|mmun|CCC : Injection par bride|de couplage capacitif|
+|CD : Décharge de contact||DM : Mode différentiel||CN : Injection directe par couplage réseau||
+|AD : Rejet d’air||CM : Mode commun||CCC : Injection par bride|de couplage capacitif|
 
 ## 4.7 Compatibilité CEM et longueur du câble moteur
 

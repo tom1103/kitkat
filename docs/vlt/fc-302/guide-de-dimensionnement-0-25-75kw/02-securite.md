@@ -65,7 +65,7 @@ Par définition, le personnel qualifié est un personnel formé, autorisé à in
 |380-500|0,25-7,5 kW||11-75 kW|
 |525-600|0,75-7,5 kW||11-75 kW|
 |525-690||1,5-7,5 kW|11-75 kW|
-|Une haute ten<br>d'avertisseme|sion peut être pr<br>nt sont éteints.|ésente même lors|que les voyants|
+|Une haute ten<br>d'avertisseme|sion peut être pr<br>nt sont éteints.|ésente même lorsque les voyants||
 
 **Tableau 2.1 Temps de décharge**
 

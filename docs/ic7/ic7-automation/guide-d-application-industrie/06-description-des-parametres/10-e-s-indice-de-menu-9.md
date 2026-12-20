@@ -161,30 +161,38 @@ Sélectionner le délai de réponse du filtre anti-rebond.
 
 <span id="page-309"></span>
 
-|**Numéro de**<br>**paramètre :**|2025|**Unité :**<br>–|
-|---|---|---|
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|Temps de réaction standard (1 ms)|Utiliser l’entrée digitale de la même manière que les autres<br>entrées.|
-|1|Temps de réaction rapide (0,5 µs)|Permet un temps de réaction rapide pour certains événements via<br>une entrée digitale.|
+|**Numéro de**|2025|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Temps de réaction standard (1 ms)|Utiliser l’entrée digitale de la même manière que les autres<br>entrées.||
+|1|Temps de réaction rapide (0,5 µs)|Permet un temps de réaction rapide pour certains événements via<br>une entrée digitale.||
 
 ##### P 9.4.2.6 Mode de déclenchement T13
 
 Sélectionner le mode de déclenchement de l’entrée digitale.
 
-|**Valeur par défaut :**|0 (Aucun)|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|2026|**Unité :**<br>–|
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|Aucun|Aucun déclencheur d’événement.|
-|1|Front montant|Déclenchement d’un événement au niveau du front montant.|
-|2|Front descendant|Déclenchement d’un événement au niveau du front descendant.|
-|3|Deux fronts|Déclenchement d’un événement au niveau des fronts montant et<br>descendant.|
+|**Valeur par défaut :**|0 (Aucun)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|2026|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Aucun|Aucun déclencheur d’événement.||
+|1|Front montant|Déclenchement d’un événement au niveau du front montant.||
+|2|Front descendant|Déclenchement d’un événement au niveau du front descendant.||
+|3|Deux fronts|Déclenchement d’un événement au niveau des fronts montant et<br>descendant.||
 
 P 9.4.2.7 Fréquence impulsions minimum T13
 
@@ -267,22 +275,29 @@ Configurer le temps de filtrage anti-rebond standard de la borne.
 
 <span id="page-311"></span>
 
-|**Valeur par défaut :**|5.00|**Type de paramètre :**|Plage (0.00 à 127.00)|
+|**Valeur par défaut :**|5.00|**Type de paramètre :**|Plage (0.00 à 127.00)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2029|**Unité :**|ms|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|9.4.3.5 Temps de r<br>électionner le délai d<br>**Valeur par défaut :**|éaction T14<br>e réponse du filtre anti-rebond.<br>0 (Temps de réaction standard (1 ms))|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|2030|**Unité :**|–|
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**|Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**||
-|0|Temps de réaction standard (1 ms)|Utiliser l’entrée digitale de la m<br>entrées.|ême manière que les autres|
-|1|Temps de réaction rapide (0,5 µs)|Permet un temps de réaction ra<br>une entrée digitale.|pide pour certains événements via|
+|**Numéro de**|2029|**Unité :**|ms|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 9.4.3.5 Temps de réaction T14
 
 Sélectionner le délai de réponse du filtre anti-rebond.
 
+|**Valeur par défaut :**|0 (Temps de réaction standard (1 ms))|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|2030|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Temps de réaction standard (1 ms)|Utiliser l’entrée digitale de la même manière que les autres<br>entrées.||
+|1|Temps de réaction rapide (0,5 µs)|Permet un temps de réaction rapide pour certains événements via<br>une entrée digitale.||
 
 P 9.4.3.6 Mode de déclenchement T14
 
@@ -451,17 +466,21 @@ Configurer la fréquence représentant 100 % du signal.
 
 Sélectionner la logique de fonctionnement de la sortie digitale.
 
-|**Valeur par défaut :**|0 (Trois états)|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|0 (Trois états)|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2047|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
-|0|Trois états|Désactiver la sortie (impédanc|e élevée).|
-|1|NPN|NPN.||
-|2|PNP|PNP.||
-|3|Push pull|La borne peut être à la fois une|charge et une source.|
+|**Numéro de**|2047|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Trois états|Désactiver la sortie (impédance élevée).||
+|1|NPN|NPN.||
+|2|PNP|PNP.||
+|3|Push pull|La borne peut être à la fois une charge et une source.||
 
 P 9.4.4.10 Fréquence impulsions minimum sortie T15
 
@@ -476,16 +495,18 @@ Configurer la fréquence représentant 0 % du signal.
 
 <span id="page-315"></span>
 
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 |---|---|---|---|
-|9.4.4.11 Fréquenc<br>onfigurer la fréquenc<br>**Valeur par défaut :**|e impulsions maximum sortie T15<br>e représentant 100 % du signal.<br>100000|**Type de paramètre :**|Plage (0 à 100000)|
-|**Numéro de**|2049|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 9.4.4.11 Fréquence impulsions maximum sortie T15
 
 Configurer la fréquence représentant 100 % du signal.
+
+|**Valeur par défaut :**|100000|**Type de paramètre :**|Plage (0 à 100000)|
+|---|---|---|---|
+|**Numéro de**|2049|**Unité :**|Hz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### 6.10.2.2.6 Entrée/Sortie T16 (indice de menu 9.4.5)
 
@@ -612,17 +633,21 @@ P 9.4.5.9 Type de sortie digitale T16
 
 Sélectionner la logique de fonctionnement de la sortie digitale.
 
-|**Valeur par défaut :**|0 (Trois états)|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|0 (Trois états)|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2056|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
-|0|Trois états|Désactiver la sortie (impédance|élevée).|
-|1|NPN|NPN.||
-|2|PNP|PNP.||
-|3|Push pull|La borne peut être à la fois une|charge et une source.|
+|**Numéro de**|2056|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Trois états|Désactiver la sortie (impédance élevée).||
+|1|NPN|NPN.||
+|2|PNP|PNP.||
+|3|Push pull|La borne peut être à la fois une charge et une source.||
 
 P 9.4.5.10 Fréquence impulsions minimum sortie T16
 
@@ -637,16 +662,18 @@ Configurer la fréquence représentant 0 % du signal.
 
 <span id="page-318"></span>
 
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 |---|---|---|---|
-|9.4.5.11 Fréquenc<br>onfigurer la fréquenc<br>**Valeur par défaut :**|e impulsions maximum sortie T16<br>e représentant 100 % du signal.<br>100000|**Type de paramètre :**|Plage (0 à 100000)|
-|**Numéro de**|2050|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 9.4.5.11 Fréquence impulsions maximum sortie T16
 
 Configurer la fréquence représentant 100 % du signal.
+
+|**Valeur par défaut :**|100000|**Type de paramètre :**|Plage (0 à 100000)|
+|---|---|---|---|
+|**Numéro de**|2050|**Unité :**|Hz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### 6.10.2.2.7 Entrée T17 (indice de menu 9.4.6)
 
@@ -848,15 +875,19 @@ P 9.4.7.5 Temps de réaction T18
 
 Sélectionner le délai de réponse du filtre anti-rebond.
 
-|**Valeur par défaut :**|0 (Temps de réaction standard (1 ms))|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|0 (Temps de réaction standard (1 ms))|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2040|**Unité :**|–|
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**|Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**||
-|0|Temps de réaction standard (1 ms)|Utiliser l’entrée digitale de la m<br>entrées.|ême manière que les autres|
-|1|Temps de réaction rapide (0,5 µs)|Permet un temps de réaction r<br>une entrée digitale.|apide pour certains événements via|
+|**Numéro de**|2040|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Temps de réaction standard (1 ms)|Utiliser l’entrée digitale de la même manière que les autres<br>entrées.||
+|1|Temps de réaction rapide (0,5 µs)|Permet un temps de réaction rapide pour certains événements via<br>une entrée digitale.||
 
 P 9.4.7.6 Mode de déclenchement T18
 
@@ -925,14 +956,16 @@ Le sens de rotation du codeur peut être inversé pour correspondre au sens de r
 
 <span id="page-323"></span>
 
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
 |---|---|---|---|
-|oici les sélections po<br>**Numéro de**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**||
+
+Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
 |**sélection**||||
 |0|Désactivé|Désactive la fonction.||
 |1|Activée|Active cette fonction.||
-
-Voici les sélections pour le paramètre.
 
 6.10.2.3 **Entrées/sorties analogiques (indice de menu 9.5)** 6.10.2.3.1 **Sortie T31 (indice de menu 9.5.1)**
 
@@ -986,18 +1019,20 @@ Configurer la tension ou le courant représentant 0 % du signal.
 
 <span id="page-324"></span>
 
-|**Numéro de**|2283|**Unité :**|–|
+|**Numéro de**|2283|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>9.5.1.4 Valeur ma<br>onfigurer la tension|REAL<br>ximale T31<br>ou le courant représentant 100 % du signal.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (0 à 20)|
-|**Numéro de**|2282|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ##### P 9.5.1.4 Valeur maximale T31
 
 Configurer la tension ou le courant représentant 100 % du signal.
+
+|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (0 à 20)|
+|---|---|---|---|
+|**Numéro de**|2282|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### 6.10.2.3.2 Entrée T33 (indice de menu 9.5.2)
 
@@ -1048,18 +1083,20 @@ Configurer la tension ou le courant représentant 0 % du signal.
 
 <span id="page-325"></span>
 
-|**Numéro de**|2272|**Unité :**|–|
+|**Numéro de**|2272|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>9.5.2.4 Valeur ma<br>onfigurer la tension|REAL<br>ximale T33<br>ou le courant représentant 100 % du signal.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (-20 à 20)|
-|**Numéro de**|2271|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 9.5.2.4 Valeur maximale T33
 
 Configurer la tension ou le courant représentant 100 % du signal.
+
+|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (-20 à 20)|
+|---|---|---|---|
+|**Numéro de**|2271|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 9.5.2.5 Temps de filtrage T33
 
@@ -1146,17 +1183,21 @@ Configurer la tension ou le courant représentant 0 % du signal.
 
 Configurer la tension ou le courant représentant 100 % du signal.
 
-|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (-20 à 20)|
+|**Valeur par défaut :**|10|**Type de paramètre :**|Plage (-20 à 20)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|2277|**Unité :**|–|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|9.5.3.5 Temps de f<br>onfigurer le temps d<br>**Valeur par défaut :**|iltrage T34<br>e filtrage de la borne.<br>–|**Type de paramètre :**|Plage (0.00 à 60000.00)|
-|**Numéro de**<br>**paramètre :**|2276|**Unité :**|ms|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|2277|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ###### P 9.5.3.5 Temps de filtrage T34
 
 Configurer le temps de filtrage de la borne.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0.00 à 60000.00)|
+|---|---|---|---|
+|**Numéro de**|2276|**Unité :**|ms|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 9.5.3.6 Valeur seuil zéro signal T34
 

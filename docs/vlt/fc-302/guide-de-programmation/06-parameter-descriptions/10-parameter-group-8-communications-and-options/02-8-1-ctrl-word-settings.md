@@ -9,22 +9,23 @@
 
 Select the interpretation of the control and status words corresponding to the installed fieldbus. Only the selections valid for the fieldbus installed in slot A are visible in the LCP display. For guidelines in selection of [0] FC profile and [1] PROFIdrive profile, refer to the productspecific design guide. For more guidelines in the selection of [1] PROFIdrive profile, refer to the Installation Guide for the installed fieldbus.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|FC profile||
-|[1]|PROFIdrive profile||
-|[3]|FC motion profile|NOTE:This option is only available with software version 48.0X.|
-|||Assigns motion-specific functions to various control and status<br>word bits. This option is available when[9] Positioningor[10]<br>Synchronizationis selected in parameter1-00 Configuration<br>Mode.|
-|[5]|ODVA||
-|[7]|CANopen DSP 402||
-|[8]|MCO||
-|[22]|PROFIdrive v4_2 profile||
-|[24]|VIK-NAMUR||
-|-13 Configurable<br>**Default value:**|Status Word STW<br>–|**Parameter type:**<br>Option, Array [16]|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0]|FC profile||||
+|[1]|PROFIdrive profile||||
+|[3]|FC motion profile|Assigns motion-specific functions to various control and status<br>word bits. This option is available when [9] Positioning or [10]<br>Synchronization is selected in parameter 1-00 Configuration<br>Mode .|NOTE: This option is only available with software version 48.0X.||
+|[5]|ODVA||||
+|[7]|CANopen DSP 402||||
+|[8]|MCO||||
+|[22]|PROFIdrive v4_2 profile||||
+|[24]|VIK-NAMUR||||
 
 ## 8-13 Configurable Status Word STW
+
+|**Default value:**|–|**Parameter type:**||Option, Array [16]|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||True|
 
 ![](../../_img/p0315-08.png){width=720px}
 

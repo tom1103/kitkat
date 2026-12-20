@@ -110,7 +110,7 @@ Lors de la commande d’un variateur, une sélection doit être effectuée pour 
 |Catégorie de pro-<br>duits|FA|Variateur de fré-<br>quence, refroidi par<br>air|X|X|X|
 |Type de produit|3N|3~ (triphasé)|X|X|X|
 |Tension réseau<sup>(1)(1)</sup>|05|380-500 V CA|X|X|X|
-|Courant nominal<sup>(1)</sup>|01A3-1260|Puissance nominale|Voir8.2.2<br>Valeurs|nominales pour les variat|eurs de fréquence avec|
+|Courant nominal<sup>(1)</sup>|01A3-1260|Puissance nominale|Voir8.2.2<br>Valeurs|nominales pour les variateurs de fréquence avec||
 |||du variateur en am-<br>pères.|une tension d’ali|mentation de 380-500 V<br>.||
 |Classe de protection|E20|IP20/UL type ouvert|X|X|X|
 |Catégorie CEM<sup>(2)(2)</sup>|F1|Catégories C1 et C2|X|X|–|
@@ -293,7 +293,7 @@ Le code final de la sélection dépend de l’emplacement où l’option est ins
 
 **Tableau 95: Codes du modèle d’extension fonctionnelle**
 
-|**Code du modèl**|**e**||||**Fonction**|
+|**Code du modèle**|||||**Fonction**|
 |---|---|---|---|---|---|
 |**Emplacement**|**Emplacement**|**Emplacement**|**Emplacement**|**Emplacement**||
 |**A**|**B**|**C**|**D**|**E**||
@@ -369,7 +369,7 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 **Tableau 99: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 380-415 V, réseau 50 Hz**
 
-|**Variateur de**|**fréquence**|||**Advanced H**|**armonic Filter O**|**F7P2**|||
+|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
 |---|---|---|---|---|---|---|---|---|
 |**Code pro-**<br>**duit**|**Surcharge**<br>**nominale**|**Courant d’en**<br>**380–440 V**|**trée nominal**|**Courant**<br>**nominal**|**IP20/UL type**|**ouvert**|||
 |||**RMS [A]**|**Fondamen-**<br>**tal [A]**|**380-415 V**<br>**50 Hz [A]**|**THDi : 5 %**<br>**Châssis**|**Nº de code**|**THDi : 10 %**<br>**Châssis**|**Nº de code**|
@@ -385,7 +385,7 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 **Tableau 99: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 380-415 V, réseau 50 Hz - (suite)**
 
-|**Variateur de**|**fréquence**|||**Advanced H**|**armonic Filter**|**OF7P2**|||
+|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter**||**OF7P2**|||
 |---|---|---|---|---|---|---|---|---|
 |**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
 |**duit**|**nominale**|**380–440 V**||**nominal**<br>|||||
@@ -425,7 +425,7 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 **Tableau 99: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 380-415 V, réseau 50 Hz - (suite)**
 
-|**Variateur de**|**fréquence**|||**Advanced H**|**armonic Filter O**|**F7P2**|||
+|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
 |---|---|---|---|---|---|---|---|---|
 |**Code pro-**<br>**duit**|**Surcharge**<br>**nominale**|**Courant d’en**<br>**380–440 V**|**trée nominal**|**Courant**<br>**nominal**<br>|**IP20/UL type**|**ouvert**|||
 |||**RMS [A]**|**Fondamen-**<br>**tal [A]**|**380-415 V**<br>**50 Hz [A]**|**THDi : 5 %**<br>**Châssis**|**Nº de code**|**THDi : 10 %**<br>**Châssis**|**Nº de code**|
@@ -523,7 +523,7 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 <span id="page-188"></span>
 
-|**Variateur de**|**fréquence**||||**Advanced H**|**armonic Filter O**|**F7P2**||
+|**Variateur de**|**fréquence**||||**Advanced Harmonic Filter O**||**F7P2**||
 |---|---|---|---|---|---|---|---|---|
 |**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
 |**duit**|**nominale**|**380-440 V**||**nominal**|||||
@@ -546,7 +546,7 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 **Tableau 103: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 440-480 V, alimentation 60 Hz**
 
-|**Variateur de**|**fréquence**|||**Advanced H**|**armonic Filter O**|**F7P2**|||
+|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
 |---|---|---|---|---|---|---|---|---|
 |**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
 |**duit**|**nominale**|**441-500 V**||**nominal**|||||
@@ -564,7 +564,7 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 <span id="page-189"></span>
 
-|**Variateur de**|**fréquence**|||**Advanced H**|**armonic Filter**|**OF7P2**|||
+|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter**||**OF7P2**|||
 |---|---|---|---|---|---|---|---|---|
 |**Code pro-**<br>**duit**|**Surcharge**<br>**nominale**|**Courant d’en**<br>**441-500 V**|**trée nominal**|**Courant**<br>**nominal**|**IP20/UL type**|**ouvert**|||
 |||**RMS [A]**|**Fondamen-**|**440-480 V**<br>**60 H [A]**|**THDi : 5 %**||**THDi : 10 %**||
@@ -601,7 +601,7 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 <span id="page-190"></span>
 
-|**Variateur de**|**fréquence**|||**Advanced H**|**armonic Filter O**|**F7P2**|||
+|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
 |---|---|---|---|---|---|---|---|---|
 |**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
 |**duit**|**nominale**|**441-500 V**||**nominal**|||||
@@ -680,7 +680,7 @@ Pour plus d’informations sur l’installation des filtres, voir le _Guide d’
 
 **Tableau 107: Tableau de sélection pour le Sine-wave Filter OF7S1**
 
-|**Variateur d**<br>**Code pro-**|**e fréquence**<br>**Surcharge**|**Courant no**|**minal de sor-**|**Sine-wave F**<br>**Courant no**|**ilter**<br>**minal**|**IP00/UL typ**|**e ouvert**|**IP20/UL typ**|**e ouvert**<sup>(1)</sup>|
+|**Variateur d**<br>**Code pro-**|**e fréquence**<br>**Surcharge**|**Courant nominal de sor-**||**Sine-wave F**<br>**Courant no**|**ilter**<br>**minal**|**IP00/UL type ouvert**||**IP20/UL type ouvert<sup>(1)</sup>**||
 |---|---|---|---|---|---|---|---|---|---|
 |**duit**|**nominale**|**tie**||||||||
 |||**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**N° de code**|**Châssis**|**N° de code**|**Châssis**|
@@ -713,7 +713,7 @@ Pour plus d’informations sur l’installation des filtres, voir le _Guide d’
 
 **Tableau 107: Tableau de sélection pour le Sine-wave Filter OF7S1 - (suite)**
 
-|**Variateur d**<br>**Code pro-**|**e fréquence**<br>**Surcharge**|**Courant no**|**minal de sor-**|**Sine-wave F**<br>**Courant no**|**ilter**<br>**minal**|**IP00/UL typ**|**e ouvert**|**IP20/UL typ**|**e ouvert**<sup>(1)</sup>|
+|**Variateur d**<br>**Code pro-**|**e fréquence**<br>**Surcharge**|**Courant nominal de sor-**||**Sine-wave F**<br>**Courant no**|**ilter**<br>**minal**|**IP00/UL type ouvert**||**IP20/UL type ouvert<sup>(1)</sup>**||
 |---|---|---|---|---|---|---|---|---|---|
 |**duit**|**nominale**|**tie**<br>**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**N° de code**|**Châssis**|<br>**N° de code**|<br>**Châssis**|
 |05-12A5|LO|12,5|11|12,5|11|132H5063|S1C02|132H5073|S1A02|
@@ -754,9 +754,9 @@ Pour plus d’informations sur l’installation des filtres, voir le _Guide d’
 
 **Tableau 107: Tableau de sélection pour le Sine-wave Filter OF7S1 - (suite)**
 
-|**Variateur d**|**e fréquence**|||**Sine-wave F**|**ilter**|||||
+|**Variateur de fréquence**||||**Sine-wave Filter**||||||
 |---|---|---|---|---|---|---|---|---|---|
-|**Code pro-**|**Surcharge**|**Courant no**|**minal de sor-**|**Courant no**|**minal**|**IP00/UL typ**|**e ouvert**|**IP20/UL typ**|**e ouvert**<sup>(1)</sup>|
+|**Code pro-**|**Surcharge**|**Courant nominal de sor-**||**Courant nominal**||**IP00/UL type ouvert**||**IP20/UL type ouvert<sup>(1)</sup>**||
 |**duit**|**nominale**|**tie**||||||||
 |||**380-440 V**|**441-500 V**|**380-440 V**|**441-500 V**|**N° de code**|**Châssis**|**N° de code**|**Châssis**|
 |||**[A]**|**[A]**|**[A]**|**[A]**|||||
@@ -829,7 +829,7 @@ Pour plus d’informations sur l’installation des filtres HF CM, se reporter a
 
 **Tableau 110: Tableau de sélection des filtres de noyau HF-CM**
 
-|**Variateur**||**N° de code de filtre**|**Nombre de n**<br>**de câble**|**oyaux en foncti**|**on de la longueur**|
+|**Variateur**||**N° de code de filtre**|**Nombre de n**<br>**de câble**|**oyaux en fonction de la longueur**||
 |---|---|---|---|---|---|
 |**Châssis**|**Valeur nominale**||**≤50 m**<br>**(≤164 pi)**|**≤100 m**<br>**(≤328 pi)**|**≤150 m**<br>**(≤492 pi)**|
 |Fx02|05-01A3 à 05-12A5|130B3257|2|4|6|
@@ -846,7 +846,7 @@ Pour plus d’informations sur l’installation des filtres HF CM, se reporter a
 
 **Tableau 110: Tableau de sélection des filtres de noyau HF-CM - (suite)**
 
-|**Variateur**||**N° de code de filtre**|**Nombre de n**|**oyaux en foncti**|**on de la longueur**|
+|**Variateur**||**N° de code de filtre**|**Nombre de noyaux en fonction de la longueur**|||
 |---|---|---|---|---|---|
 ||||**de câble**|||
 |**Châssis**|**Valeur nominale**||**≤50 m**|**≤100 m**|**≤150 m**|

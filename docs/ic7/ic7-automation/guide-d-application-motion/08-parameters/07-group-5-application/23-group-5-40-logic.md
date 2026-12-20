@@ -162,15 +162,17 @@ User parameter providing user configurability for Logic. The value is retained a
 
 <span id="page-327"></span>
 
-|**Data Type:**<br>5.40.2.10 Logic Pro<br>ser parameter provid|REAL<br>**Access Type:**<br>cess Input 1<br>ing input to Logic from Fieldbus. The value is not retained across power cycles.|Read/Write|
-|---|---|---|
-|**Default Value:**|NA<br>**Parameter Type:**|Range (-30000000 — 30000000)|
-|**Parameter Number:**|360<br>**Unit:**|–|
-|**Data Type:**|REAL<br>**Access Type:**|Read/Write|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 #### P 5.40.2.10 Logic Process Input 1
 
 User parameter providing input to Logic from Fieldbus. The value is not retained across power cycles.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (-30000000 — 30000000)|
+|---|---|---|---|
+|**Parameter Number:**|360|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 #### P 5.40.2.11 Logic Process Input 2
 

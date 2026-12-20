@@ -462,7 +462,7 @@ N° de code version standard : 130B1172. N° de code version tropicalisée : 130
 
 **Illustration 3.16 Kit LCP comprenant LCP graphique, fixations, câble de 3 m et joint Numéros de code 130B1113**
 
-|**Bo**|**rne**|**Nom**|**Fonction**|
+|**Borne**||**Nom**|**Fonction**|
 |---|---|---|---|
 |1||VDD|Alimentation 24 V CC<br>du capteur 4-20 mA|
 |2||I in|Entrée 4-20 mA|
@@ -523,14 +523,20 @@ La protection IP41 top peut s'appliquer à toutes les variantes VLT<sup>®</sup>
 
 * Si l'option A/B est utilisée, la profondeur augmente (voir section chapitre 5.1.2 Encombrement pour plus de détails).
 
-|E<br>C<br>D<br>**Illustration 3.20 Protection de type A3**<br>A<br>Couvercle supérieur|C<br>B<br>A<br>130BT620.12|
-|---|---|
-|B<br>Bord||
-|C<br>Base||
-|D<br>Couvercle inférieur||
-|E<br>Vis<br>**Tableau 3.12 Légende de l'Illustration 3.19 et de l'Illustration 3.20**<br>Placer le couvercle supérieur comme illustré. Si une option<br>A ou B est utilisée, le bord doit recouvrir l'entrée<br>upérieure. Placer la base C au bas du variateur de<br>réquence et utiliser les brides présentes dans le sac<br>'  h  l bl|E<br>F<br>D|
+||E|D|C|B||A|||130BT620.12|
+|---|---|---|---|---|---|---|---|---|---|
+|**Illustration 3.20 Protection de type A3**|||||||C|||
+|A|Couvercle supérieur|||||||||
+|B|Bord|||||||||
+|C|Base|||||||||
+|D|Couvercle inférieur|||||||||
+|E|Vis|||D||||||
+|**Tableau 3.12 Légende de l' Illustration 3.19 et de l' Illustration 3.20**||||||||F||
 
 Placer le couvercle supérieur comme illustré. Si une option A ou B est utilisée, le bord doit recouvrir l'entrée supérieure. Placer la base C au bas du variateur de fréquence et utiliser les brides présentes dans le sac d'accessoires pour attacher correctement les câbles. Orifices pour presse-étoupe : Taille A2 : 2 x M25 et 3 x M32 Taille A3 : 3 x M25 et 3 x M32
+
+||||||E|||||
+|---|---|---|---|---|---|---|---|---|---|
 
 ![](_img/p0073-09.png){width=183px}
 

@@ -257,13 +257,15 @@ View the motor current measured when the logged event occurred.
 
 |**Data type:**|Uint16|**Change during operation:**|False|
 |---|---|---|---|
-|iew the motor volt<br>0-44 Fault Log: D<br>**Default value:**|age when the logged event occurred.<br>C Link Voltage<br>0 V|**Parameter type:**|Readout, Array [10]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
 
 View the motor voltage when the logged event occurred.
 
 #### 40-44 Fault Log: DC Link Voltage
+
+|**Default value:**|0 V|**Parameter type:**|Readout, Array [10]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 View the DC-link voltage when the logged event occurred.
 
@@ -451,5 +453,5 @@ Activate this parameter by setting parameter 14-03 Overmodulation to [2] User De
 |[5]|Option C0|||
 |[6]|Option C1|||
 |[30]|External Can|||
-|[35]|Option A fast|NOTE:This option is only av|ailable in FC 302.|
-|[37]|Option C0 fast|NOTE:This option is only av|ailable in FC 302.|
+|[35]|Option A fast|NOTE:This option is only available in FC 302.||
+|[37]|Option C0 fast|NOTE:This option is only available in FC 302.||

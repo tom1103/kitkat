@@ -25,17 +25,19 @@ Select the drive function after a stop command or after the speed is ramped down
 
 <span id="page-107"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Coast|Leaves motor in free mode. The motor is disconnected from the<br>drive.|
-|[1]|DC hold/motor preheat|Energizes the motor with a DC hold current (see parameter2-00<br>DC Hold Current).|
-|[2]|Motor check, warning|The drive issues a warning if 1 or more motor phases are missing.|
-|[6]<br>**-81 Min Speed f**|Motor check, alarm<br>**or Function at Stop [RPM]**|The drive issues an alarm if 1 or more motor phases are missing.|
-|**Default value:**|Size related|**Parameter type:**<br>Range, 0 - 600 RPM|
-|**Setup:**|All setups|**Conversion index:**<br>67|
-|**Data type:**|Uint16|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Coast|Leaves motor in free mode. The motor is disconnected from the<br>drive.||
+|[1]|DC hold/motor preheat|Energizes the motor with a DC hold current (see parameter 2-00<br>DC Hold Current ).||
+|[2]|Motor check, warning|The drive issues a warning if 1 or more motor phases are missing.||
+|[6]|Motor check, alarm|The drive issues an alarm if 1 or more motor phases are missing.||
 
 ### 1-81 Min Speed for Function at Stop [RPM]
+
+|**Default value:**|Size related|**Parameter type:**|Range, 0 - 600 RPM|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|67|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Set the speed at which to activate parameter 1-80 Function at Stop.
 

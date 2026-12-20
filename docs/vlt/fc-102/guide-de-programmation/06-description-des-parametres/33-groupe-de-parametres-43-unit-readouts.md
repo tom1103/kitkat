@@ -195,17 +195,19 @@ Indique la vitesse du ventilateur D de la carte de puissance.
 
 #### 43-24 FPC Fan E Speed
 
-|Valeur par défaut :|0 tr/min|Type de paramètre :|Plage, 0 à 65535, tableau [4]|
+|Valeur par défaut :|0 tr/min|Type de paramètre :|Plage, 0 à 65535, tableau [4]|
 |---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :<br>ndique la vitesse du|Uint16<br>ventilateur E de la carte de puissance.|Changement pendant<br>l’exploitation :|Vrai|
-|3-25 FPC Fan F Sp<br>Valeur par défaut :|eed<br>0 tr/min|Type de paramètre :|Plage, 0 à 65535, tableau [4]|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+|Process :|Tous les process|Indice de conversion :|67|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
 
 Indique la vitesse du ventilateur E de la carte de puissance.
 
 #### 43-25 FPC Fan F Speed
+
+|Valeur par défaut :|0 tr/min|Type de paramètre :|Plage, 0 à 65535, tableau [4]|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|67|
+|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
 
 Indique la vitesse du ventilateur F de la carte de puissance.
 

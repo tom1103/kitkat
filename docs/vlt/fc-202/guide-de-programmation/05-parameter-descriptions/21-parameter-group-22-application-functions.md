@@ -152,7 +152,7 @@ Use this parameter for enabling/disabling no-flow detection based on operation a
 |[4]|Enabled multidrive boost|For applications with multiple drives. This option is available when<br>[3] Closed loopis selected in parameter1-00 Configuration Mode.<br>Enable this option to improve low-speed detection for<br>applications with at least 1 of the following characteristics:<br>l<br>Varying inlet pressure.<br>l<br>A pressure drop at the outlet caused by closing a non-return<br>valve.<br>In such applications, the drive potentially does not reduce the<br>speed to the minimum as required for the normal low-speed<br>detection. When this option is selected, the drive created a<br>pressure pulse (boost of the pressure) when the feedback is within<br>the range defined in parameter7-39 On Reference Bandwidthfor<br>a period defined in parameter22-40 Minimum Run Timeor longer.<br>Parameter22-45 Setpoint Boostadjusts the height of the pulses.<br>Parameter22-46 Maximum Boost Timedefines the maximum<br>length of the pulse.|
 |||**NOTE:**If selecting this option, ensure that the system can<br>withstand the boost pressure.|
 |||Refer to the Cascade Controller Options MCO 101/102 Operating<br>Instructions for more information about the cascade controller.|
-|**22-23 No-flow De**|**tection**||
+|**22-23 No-flow Detection**|||
 |**Default value:**|[0] Off|**Parameter type:**<br>Option|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint8|**Change during operation:**<br>True|
@@ -161,19 +161,19 @@ Common actions for low-power detection and low-speed detection (individual selec
 
 <span id="page-468"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0*]|Off||
-|||**NOTE:**Do not set parameter14-20 Reset Modeto[13] Infinite<br>auto resetwhen parameter22-23 No-flow Functionis set to[3] Alarm.<br>Doing so causes the drive to continuously cycle between running and<br>stopping when a no-flow condition is detected.|
-|||**NOTE:**Disable the automatic bypass function of the bypass if<br>l<br>the drive has a constant-speed bypass with an automatic<br>bypass function starting the bypass if a persistent alarm<br>condition occurs, AND<br>l<br>[3] Alarmis selected as the no-flow function.|
-|[1]|Sleep mode|The drive enters sleep mode and stops when a no-flow<br>condition is detected. See parameter group22-4* Sleep Modefor<br>programming options for sleep mode.|
-|[2]|Warning|The drive continues to run but activates a no-flow warning<br>(_warning 92, NoFlow_). A digital output or a serial communication<br>bus can communicate a warning to other equipment.|
-|[3]|Alarm|The drive stops running and activates a no-flow alarm (_alarm 92,_<br>_NoFlow_). A drive digital output or a serial communication bus can<br>communicate an alarm to other equipment.|
-|**2-24 No-flow De**<br>**Default value:**|**lay**<br>10 s|**Parameter type:**<br>Range, 1 - 600 s|
-|**Setup:**|All setups|**Conversion index:**<br>0|
-|**Data type:**|Uint16|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0*]|Off|auto reset when parameter 22-23 No-flow Function is set to [3] Alarm .<br>Doing so causes the drive to continuously cycle between running and<br>stopping when a no-flow condition is detected.<br>l<br>l|**NOTE:** Do not set parameter 14-20 Reset Mode to [13] Infinite<br>**NOTE:** Disable the automatic bypass function of the bypass if<br>the drive has a constant-speed bypass with an automatic<br>bypass function starting the bypass if a persistent alarm<br>condition occurs, AND<br>[3] Alarm is selected as the no-flow function.||
+|[1]|Sleep mode|The drive enters sleep mode and stops when a no-flow<br>condition is detected. See parameter group 22-4* Sleep Mode for<br>programming options for sleep mode.|||
+|[2]|Warning|The drive continues to run but activates a no-flow warning<br>( warning 92, NoFlow ). A digital output or a serial communication<br>bus can communicate a warning to other equipment.|||
+|[3]|Alarm|The drive stops running and activates a no-flow alarm ( alarm 92,<br>NoFlow ). A drive digital output or a serial communication bus can<br>communicate an alarm to other equipment.|||
 
 ### 22-24 No-flow Delay
+
+|**Default value:**|10 s|**Parameter type:**||Range, 1 - 600 s|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||0|
+|**Data type:**|Uint16|**Change during operation:**||True|
 
 Set the time that low power/low speed must stay detected to activate a signal for actions. If detection disappears before the time runs out, the timer is reset.
 
@@ -646,7 +646,7 @@ Sets the minimum run time after a normal start command (start/jog/freeze). Any n
 |---|---|---|
 |[0]*|Disabled|Feedback does not override the minimum run time.|
 |[1]|Enabled|Feedback overrides the minimum run time.|
-|**22-79 Minim**|**um Run Time Override Value**||
+|**22-79 Minimum Run Time Override Value**|||
 
 |**Default value:**|0 ProcessCtrlUnit|**Parameter type:**|Range, -999999.999 -|
 |---|---|---|---|
@@ -692,7 +692,7 @@ There are 2 methods which can be employed, depending on whether or not the speed
 |Parameter22-89 Flow at Design<br>Point|–|+|–|
 |Parameter22-90 Flow at Rated<br>Speed|–|+|–|
 |**22-80 Flow Compensation**||||
-|**Default value:**<br>[0] Disable|d|**Parameter type:**|Option|
+|Default value:<br>[0] Disabled||**Parameter type:**|Option|
 |**Setup:**<br>All setups||**Conversion index:**|–|
 |**Data type:**<br>Uint8||**Change during operation:**|True|
 
@@ -702,7 +702,7 @@ There are 2 methods which can be employed, depending on whether or not the speed
 |---|---|---|
 |[0*]|Disabled|Setpoint compensation is not active.|
 |[1]|Enabled|Setpoint compensation is active and allows flow-compensated<br>setpoint operation.|
-|**22-81 Square-Lin**|**ear Curve Approximation**||
+|**22-81 Square-Linear Curve Approximation**|||
 |**Default value:**|100%|**Parameter type:**<br>Range, 0 - 100%|
 |**Setup:**|All setups|**Conversion index:**<br>0|
 |**Data type:**|Uint8|**Change during operation:**<br>True|

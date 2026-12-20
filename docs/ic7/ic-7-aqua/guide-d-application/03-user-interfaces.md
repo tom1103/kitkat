@@ -242,7 +242,7 @@ The main menu has 4 selections
 
 |**Selection**|**Function**||
 |---|---|---|
-|Setup & Service|Access parameters, backup and restore, and t|he guided setup.|
+|Setup & Service|Access parameters, backup and restore, and the guided setup.||
 ||Setup and Service Screen||
 ||iC7_Application<br>REM|10.10|
 ||0.00 A<br>0.0 rpm<br>0.0 rpm|0bn4|
@@ -272,8 +272,8 @@ The main menu has 4 selections
 ||Status Line||Configure the 3 status values on the status<br>line.|
 ||Status Screen 1||Configure status screen 1 with up to 5 sta-<br>tus values.|
 ||Status Screen 2||Configure status screen 2 with up to 5 sta-<br>tus values.|
-||IMPORTANT: These settings are a|lso accessible|through parameter group8.3 Control Panel.|
-|About this Device|View the device information, incl|uding the co|ntrol panel software version.|
+||IMPORTANT: These settings are also accessible||through parameter group8.3 Control Panel.|
+|About this Device|View the device information, including the control panel software version.|||
 
 ### Changing the Selections of a Parameter
 

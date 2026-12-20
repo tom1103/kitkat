@@ -142,7 +142,7 @@ Set the SSI clock rate. With long encoder cables, the clock rate must be reduced
 |**Data type:**|Uint8|**Change during operation:**|False|
 |**Option**|**Name**|**Description**||
 |[0]*|Gray code|||
-|[1]|Binary code|Set the data format of the SSI d|ata.|
+|[1]|Binary code|Set the data format of the SSI data.||
 
 ### 17-28 SSI Status Bits
 
@@ -519,17 +519,18 @@ Select the axis type for position counting.
 
 <span id="page-572"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Linear axis|The motion is within a position range defined by parameter3-06<br>Minimum Positionand parameter3-07 Maximum Position.|
-|[1]|Rotary 0 - Max|Continuous motion, where the position changes between 0 and<br>parameter3-07 Maximum Position. When passing the maximum<br>position, the reading restarts from 0.|
-|[2]|Rotary min - max|NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Continuous motion, where the position changes between<br>parameter3-06 Minimum Positionand parameter3-07 Maximum<br>Position. When passing the maximum position, the reading<br>restarts from the minimum position.|
-|7-77 Position Fe<br>**Default value:**|edback Mode<br>[0] Relative|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>False|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0]*|Linear axis|The motion is within a position range defined by parameter 3-06<br>Minimum Position and parameter 3-07 Maximum Position .|||
+|[1]|Rotary 0 - Max|Continuous motion, where the position changes between 0 and<br>parameter 3-07 Maximum Position . When passing the maximum<br>position, the reading restarts from 0.|||
+|[2]|Rotary min - max|and newer.<br>Continuous motion, where the position changes between<br>parameter 3-06 Minimum Position and parameter 3-07 Maximum<br>Position . When passing the maximum position, the reading<br>restarts from the minimum position.|NOTE: This option is available only with software version 48.20||
 
 ### 17-77 Position Feedback Mode
+
+|**Default value:**|[0] Relative|**Parameter type:**||Option|
+|---|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**||–|
+|**Data type:**|Uint8|**Change during operation:**||False|
 
 NOTE: This parameter is only available with software version 48.20.
 
@@ -559,21 +560,25 @@ The drive has 4 individual position counters. Only the selected counter is updat
 |[0]*|Counter 0|||
 |[1]|Counter 1|||
 |[2]|Counter 2|||
-|[3]<br>7-79 Fieldbus Po|Counter 3<br>s. Vel. Accel. Ref. Type|||
-|**Default value:**|[0] DINT|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
+|[3]|Counter 3|||
 
 ### 17-79 Fieldbus Pos. Vel. Accel. Ref. Type
 
+|**Default value:**|[0] DINT|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+
 <span id="page-574"></span>
 
-|**Data type:**|Uint8<br>**Change during operation:**<br>False|
-|---|---|
-|When parameter <br>tandard 32-bit si<br>**Option**|8-02 Control Word Sourceis set to[35] Option A fast, the fieldbus position, velocity, and acc<br>gned integer, DINT, or a IEEE 754-2008 32-bit floating point, REAL.<br>**Name**<br>**Description**|
-|[0]*|DINT<br>Standard 32-bit signed integer.|
-|[1]|REAL<br>IEEE 754-2008 32-bit floating point.|
+|**Data type:**|Uint8|**Change during operation:**|False|
+|---|---|---|---|
 
 When parameter 8-02 Control Word Source is set to [35] Option A fast, the fieldbus position, velocity, and acceleration can be sent as a standard 32-bit signed integer, DINT, or a IEEE 754-2008 32-bit floating point, REAL.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|DINT|Standard 32-bit signed integer.||
+|[1]|REAL|IEEE 754-2008 32-bit floating point.||
 
 ## 6.18.8 17-8* Position Homing
 
@@ -752,16 +757,17 @@ Activation manner of drive homing and master homing. Master homing can be activa
 
 <span id="page-580"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Manual and master|Activates homing function selected in parameter17-80 Homing<br>Functionand sets the actual master position as defined in<br>parameter17-88 Master Home Position, using_Start Homing_signal.|
-|[3]<br>7-88 Master Ho|Auto and master<br>me Position|Homing function selected in parameter17-80 Homing Function<br>is activated automatically when the_Homing OK_signal is low and<br>start signal is applied. The actual master position is set as defined<br>in parameter17-88 Master Home Position.|
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**<br>Range, -2147483648<br>- 2147483647|
-|||AbsolutePositionUnit|
-|**Setup:**|All setups|**Conversion index:**<br>0|
-|**Data type:**|Int32|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[2]|Manual and master|Activates homing function selected in parameter 17-80 Homing<br>Function and sets the actual master position as defined in<br>parameter 17-88 Master Home Position , using Start Homing signal.||
+|[3]|Auto and master|Homing function selected in parameter 17-80 Homing Function<br>is activated automatically when the Homing OK signal is low and<br>start signal is applied. The actual master position is set as defined<br>in parameter 17-88 Master Home Position .||
 
 ### 17-88 Master Home Position
+
+|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Range, -2147483648<br>- 2147483647<br>AbsolutePositionUnit|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Int32|**Change during operation:**|True|
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.4X.
 
@@ -818,16 +824,18 @@ This parameter allows to select the position control mode without using a digita
 
 <span id="page-582"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No operation|Use a digital input signal or a fieldbus bit to activate the enable-<br>reference mode and the relative position mode.|
-|[1]|Relative position|This option selects the relative position mode permanently. All<br>positioning commands are considered to be relative. Toggling<br>option[113] Enable Referenceon a digital input or the enable<br>reference fieldbus bit triggers relative positioning.|
-|[2]|Enable reference|This option selects the enable-reference mode permanently. Any<br>new position reference triggers an absolute positioning command<br>with the selected position reference as target. This option cannot<br>be used with relative positioning.|
-|7-93 Master Offs<br>**Default value:**|et Selection<br>[0] Absolute enabled|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>False|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|No operation|Use a digital input signal or a fieldbus bit to activate the enable-<br>reference mode and the relative position mode.||
+|[1]|Relative position|This option selects the relative position mode permanently. All<br>positioning commands are considered to be relative. Toggling<br>option [113] Enable Reference on a digital input or the enable<br>reference fieldbus bit triggers relative positioning.||
+|[2]|Enable reference|This option selects the enable-reference mode permanently. Any<br>new position reference triggers an absolute positioning command<br>with the selected position reference as target. This option cannot<br>be used with relative positioning.||
 
 ### 17-93 Master Offset Selection
+
+|**Default value:**|[0] Absolute enabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|False|
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.1X.
 

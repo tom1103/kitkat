@@ -169,7 +169,7 @@ La vitesse requise du moteur est réglée via un potentiomètre raccordé à la 
 ||04||13-52 Action|[32] Déf. sort.|
 |R2|05<br>06||contr. logique<br>avancé|dig. A bas|
 ||||5-40 Fonction<br>relais|[80] Sortie<br>digitale A|
-||||* = valeurpar déf|aut|
+||||* = valeurpar défaut||
 ||||**Remarques/comm**<br>L'avertissement 9<br>lorsque le signal d<br>l'encodeur ne cor<br>la référence. Le SL<br>l'avertissement 90<br>sement 90 devien<br>le relais 1 est déc<br>L'équipement ext<br>alors indiquer qu'i<br>procéder à l'entre|**entaires :**<br>0 est émis<br>e retour de<br>respond pas à<br>C surveille<br>et si l'avertis-<br>t TRUE (VRAI),<br>lenché.<br>erne peut<br>l faut<br>tien.|
 
 **Tableau 10.15 Utilisation du SLC pour régler un relais**

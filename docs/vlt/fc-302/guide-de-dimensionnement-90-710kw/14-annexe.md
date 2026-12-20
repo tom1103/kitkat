@@ -533,7 +533,7 @@ Caractéristiques de couple variable pour les pompes et les ventilateurs.
 
 |À utiliser avec des connexions de l'alimentation...............|148|
 |---|---|
-|Avertissement relatif à la protection contre les surcour|ants|
+|Avertissement relatif à la protection contre les surcourants||
 |......|146|
 |Spécifications..................................................................................|i 153|
 

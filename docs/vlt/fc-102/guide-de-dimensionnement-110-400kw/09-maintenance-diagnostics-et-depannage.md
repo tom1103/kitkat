@@ -80,29 +80,29 @@ Lorsque le variateur est en mode État, les messages d’état apparaissent auto
 
 ![](_img/p0089-12.png){width=198px}
 
-|799RPM                     7.83A                              36.4kW<br>B03|Frein CA|Frein CA a été sélectionné au|
-|---|---|---|
-|0.000<br>53.2%<br>130B||paramétre 2-10 Brake Function. Le freinage CA<br>surmagnétise le moteur pour obtenir une<br>décélération contrôlée.|
-|<br>|Fin AMA OK|L’adaptation automatique au moteur (AMA) a<br>été menée avec succès.|
-|Auto<br>Manuel<br>Itif<br>A distance<br>Local<br>Rampe<br>Arret<br>Mh|AMA prêt|L’AMA est prête à commencer. Pour|
-|nac<br>arce<br>Marche ra...<br>||commencer, appuyer sur [Hand On].|
-|.<br>.<br>.|AMA active|Le processus d’AMA est en cours.|
-|Stand by<br>1<br>2<br>3|Freinage|Le hacheur de freinage est en fonctionnement.<br>La résistance de freinage absorbe l’énergie<br>génératrice.|
-|1<br>Origine de l’ordre de marche/arrêt. Se reporter au<br>Tableau 9.1.|Freinage max.|Le hacheur de freinage est en fonctionnement.<br>La limite de puissance pour la résistance de<br>i|
-|2<br>Origine de la commande de vitesse. Se reporter au<br>Tableau 9.2.||freinage définie auparamétre 2-12 Brake Power<br>Limit (kW)est atteinte.|
-|3<br>Indique l’état du variateur. Se reporter auTableau 9.3.<br>**Illustration 9.2 Écran d’état**|Roue libre|**•** <sup>[2] Lâchage a été sélectionné comme</sup><br>fonction d’une entrée digitale (groupe de<br>paramètres 5-1* Entrées digitales). La borne<br>correspondante n’est pas raccordée.<br>**•** <sup>Roue libre activée via la communication</sup>|
-|**AVIS!**||série.|
-|**En mode auto/distant, le variateur nécessite des ordres**<br>**externes pour réaliser les fonctions.**|Décélération<br>ctrlée|[1] Décélération ctrléea été sélectionné au<br>paramétre 14-10 Mains Failure.|
-|||**•**<br>La tension secteur est inférieure à la|
-|es tableaux duTableau 9.1auTableau 9.3donnent la<br>ignification des messages d’état affichés.||valeur réglée au<br>paramétre 14-11 Mains Voltage at<br>Mains Faulten cas de panne du|
-|Off<br>Le variateur ne réagit à aucun signal de<br>commande jusqu’à ce que l’on appuie sur<br>[Auto On] ou [Hand On].||secteur.<br>**•**<br>Le variateur fait décélérer le moteur<br>à l’aide d’une décélération contrôlée.|
-|Auto<br>Les ordres de démarrage/arrêt sont envoyés<br>via les bornes de commande et/ou la<br>communication série.|Courant haut|Le courant de sortie du variateur de fréquence<br>est au-dessus de la limite réglée au<br>paramétre 4-51 Warning Current High.|
+||||799RPM                     7.83A                              36.4kW<br>Auto<br>Manuel<br>Inactif<br>1|A distance<br>Local|2|0.000<br>53.2%|Rampe<br>Arret<br>Marche<br>Marche ra...<br>.<br>.<br>.<br>Stand by|3|( )|130BB03|Frein CA<br>Fin AMA OK<br>AMA prêt<br>AMA active<br>Freinage|paramétre 2-10 Brake Function . Le freinage CA<br>Frein CA a été sélectionné au<br>surmagnétise le moteur pour obtenir une<br>décélération contrôlée.<br>L’adaptation automatique au moteur (AMA) a<br>été menée avec succès.<br>L’AMA est prête à commencer. Pour<br>commencer, appuyer sur [Hand On].<br>Le processus d’AMA est en cours.<br>Le hacheur de freinage est en fonctionnement.<br>La résistance de freinage absorbe l’énergie<br>génératrice.|||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|Origine de l’ordre de marche/arrêt. Se reporter au<br>Tableau 9.1 .||||||||||Freinage max.|Le hacheur de freinage est en fonctionnement.<br>La limite de puissance pour la résistance de|||
+|2|Origine de la commande de vitesse. Se reporter au<br>Tableau 9.2 .|||||||||||freinage déﬁnie au paramétre 2-12 Brake Power<br>Limit (kW) est atteinte.|||
+|3|Indique l’état du variateur. Se reporter au Tableau 9.3 .||||||||||Roue libre|**•** [2] Lâchage a été sélectionné comme|fonction d’une entrée digitale ( groupe de||
+|**Illustration 9.2 Écran d’état**||||||||||||**•** Roue libre activée via la communication|paramètres 5-1* Entrées digitales ). La borne<br>correspondante n’est pas raccordée.<br>série.||
 
 **AVIS!**
 
+||||||||||||Décélération|[1] Décélération ctrlée a été sélectionné au|||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
 **En mode auto/distant, le variateur nécessite des ordres externes pour réaliser les fonctions.**
 
+||||||||||||ctrlée|paramétre 14-10 Mains Failure .|**•**|La tension secteur est inférieure à la<br>valeur réglée au|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
 Les tableaux du Tableau 9.1 au Tableau 9.3 donnent la signification des messages d’état affichés.
+
+|||||||||||||||paramétre 14-11 Mains Voltage at<br>Mains Fault en cas de panne du|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Oﬀ||Le variateur ne réagit à aucun signal de<br>commande jusqu’à ce que l’on appuie sur<br>[Auto On] ou [Hand On].|||||||||||**•**|secteur.<br>Le variateur fait décélérer le moteur<br>à l’aide d’une décélération contrôlée.|
+|Auto||Les ordres de démarrage/arrêt sont envoyés<br>via les bornes de commande et/ou la<br>communication série.|||||||||Courant haut|Le courant de sortie du variateur de fréquence<br>est au-dessus de la limite réglée au<br>paramétre 4-51 Warning Current High .|||
 
 <span id="page-90"></span>
 
@@ -136,7 +136,7 @@ Les tableaux du Tableau 9.1 au Tableau 9.3 donnent la signification des messages
 |En fonction.|Le variateur entraîne le moteur.||**•** <sup>en appuyant sur [Reset].</sup>|
 |Mode veille|La fonction d’économie d’énergie est activée.<br>Cela signifie que le moteur est arrêté, mais<br>qu’il redémarrera automatiquement lorsque||**•** <sup>à distance par les bornes de commande.</sup><br>**•** <sup>via la communication série.</sup>|
 ||nécessaire.||**’**|
-|Vit. haute|La vitesse du moteur est supérieure à la valeur<br>|**Tableau 9.3 Éta**|**t dexploitation**|
+|Vit. haute|La vitesse du moteur est supérieure à la valeur<br>|**Tableau 9.3 État dexploitation**||
 ||réglée auparamétre 4-53 Warning Speed High.||’  ’|
 |Vit. basse|<br>La vitesse du moteur est inférieure à la valeur<br>réglée auparamétre 4-52 Warning Speed Low.|9.4 Types d<br>Le logiciel du v|avertissement et dalarme<br>ariateur émet des avertissements et des|
 |En attente|En mode Auto On, le variateur démarre le<br>moteur avec un signal de démarrage via une<br>entrée digitale ou la communication série.|<br>alarmes pour p<br>numéro d’avert   fi|<br>ermettre de diagnostiquer les problèmes. Le<br>issement ou d’alarme s’affiche sur le LCP.|

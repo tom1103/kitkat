@@ -660,32 +660,33 @@ Voici les sélections pour le paramètre.
 
 <span id="page-242"></span>
 
-|**Numéro de**||**Nom de la sélection**||**Description de la sélection**|
-|---|---|---|---|---|
-|**sélection**|||||
-|160||Pas de défaut||La sortie est haute en l’absence de défaut.|
-|161||Fonct. inversé||La sortie est haute dès lors que le variateur de fréquence<br>fonctionne dans le sens antihoraire (produit logique des bits d’état<br>fonct. ET inversé).|
-|165||Référence locale act.||La sortie est haute dès lors que la référence locale est activée.|
-|166||Réf.dist.active||La sortie est haute dès lors que la référence distante est activée.|
-|167||Ordre dém. actif||La sortie est haute dès lors qu’il existe un ordre de démarrage actif<br>et qu’aucun ordre d’arrêt n’est actif.|
-|168||Variateur en mode local||La sortie est haute dès lors que le variateur de fréquence est en<br>mode local.|
-|169||Variateur en mode distant||La sortie est haute dès lors que le variateur de fréquence est en<br>mode distant.|
-|193||Mode veille||Le variateur de fréquence/système est passé en mode veille.|
-|194<br>P 9.4.3.2 Rela<br>Saisir le délai|is, reta<br>d’activat|Fonction perte de charge<br>rd ON<br>ion des relais.||Une perte de charge est détectée.|
-|**Valeur par d**|**éfaut :**|0,01||**Type de paramètre :**<br>Plage (0,00-600,00)|
-|**Numéro de**||541||**Unité :**<br>s|
-|**paramètre :**|||||
-|**Type de don**|**nées :**|uint16||**Type d’accès :**<br>Lecture/écriture|
-|Événement<br>sélectionné|||0bk137.10||
-|Sortie relais|||e3||
-||P 9.4.3.2<br>retard|Relais<br>ON<br>P 9.4.3.3 Relais<br>retard OFF|||
-|Événement<br>sélectionné|||||
-|Sortie relais|||||
-||P 9.4.3.2<br>retard|Relais<br>ON|||
+|**Numéro de**||**Nom de la sélection**|||**Description de la sélection**||
+|---|---|---|---|---|---|---|
+|**sélection**|||||||
+|160||Pas de défaut|||La sortie est haute en l’absence de défaut.||
+|161||Fonct. inversé|||La sortie est haute dès lors que le variateur de fréquence<br>fonctionne dans le sens antihoraire (produit logique des bits d’état<br>fonct. ET inversé).||
+|165||Référence locale act.|||La sortie est haute dès lors que la référence locale est activée.||
+|166||Réf.dist.active|||La sortie est haute dès lors que la référence distante est activée.||
+|167||Ordre dém. actif|||La sortie est haute dès lors qu’il existe un ordre de démarrage actif<br>et qu’aucun ordre d’arrêt n’est actif.||
+|168||Variateur en mode local|||La sortie est haute dès lors que le variateur de fréquence est en<br>mode local.||
+|169||Variateur en mode distant|||La sortie est haute dès lors que le variateur de fréquence est en<br>mode distant.||
+|193||Mode veille|||Le variateur de fréquence/système est passé en mode veille.||
+|194||Fonction perte de charge|||Une perte de charge est détectée.||
 
 ## P 9.4.3.2 Relais, retard ON
 
 Saisir le délai d’activation des relais.
+
+|**Valeur par défaut :**||0,01|||**Type de paramètre :**|Plage (0,00-600,00)|
+|---|---|---|---|---|---|---|
+|**Numéro de**||541|||**Unité :**|s|
+|**paramètre :**|||||||
+|**Type de données :**||uint16|||**Type d’accès :**|Lecture/écriture|
+|Événement<br>sélectionné||||e30bk137.10|||
+|Sortie relais|P 9.4.3.2 Relais<br>retard ON||P 9.4.3.3 Relais<br>retard OFF||||
+|Événement|||||||
+|sélectionné|||||||
+|Sortie relais|P 9.4.3.2 Relais<br>retard ON||||||
 
 **Illustration 86: Relais, retard ON**
 

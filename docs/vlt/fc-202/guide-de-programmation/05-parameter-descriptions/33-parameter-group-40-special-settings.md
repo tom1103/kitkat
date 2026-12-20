@@ -178,13 +178,15 @@ View the control word sent from the drive when the logged event occurred.
 |**Setup:**|All setups|**Conversion index:**|0|
 |---|---|---|---|
 |**Data type:**|V2|**Change during operation:**|False|
-|iew the status wor<br>**0-47 Alarm Log:**<br>**Default value:**|d sent from the drive when the l<br>**Torque**<br>0 Nm|ogged event occurred.<br>**Parameter type:**|Readout, Array [10]|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Int32|**Change during operation:**|False|
 
 View the status word sent from the drive when the logged event occurred.
 
 ### 40-47 Alarm Log: Torque
+
+|**Default value:**|0 Nm|**Parameter type:**|Readout, Array [10]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-1|
+|**Data type:**|Int32|**Change during operation:**|False|
 
 View the actual motor torque when the logged event occurred.
 
@@ -217,15 +219,17 @@ View the CBM threshold for this alarm.
 
 Use this parameter to enable or disable the shifting between flux model 1 and flux model 2 at low speed. See also parameter 1-66 Min. Current at Low Speed.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|Shifting between flux models 1 and 2 is disabled.|
-|[1]|On|Shifting between flux models 1 and 2 is enabled.|
-|**0-51 Flux Senso**<br>**Default value:**|**rless Corr. Gain**<br>Size related|**Parameter type:**<br>Range, 0.1 - 200.0|
-|**Setup:**|All setups|**Conversion index:**<br>-1|
-|**Data type:**|Uint32|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Off|Shifting between flux models 1 and 2 is disabled.||
+|[1]|On|Shifting between flux models 1 and 2 is enabled.||
 
 ### 40-51 Flux Sensorless Corr. Gain
+
+|**Default value:**|Size related|**Parameter type:**|Range, 0.1 - 200.0|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-1|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 Adjust the flux correction gain used at low speed.
 
@@ -332,11 +336,13 @@ Select the method for assigning the IP address. If selecting [0] Manual, the IP 
 |[1]|Auto configuration|||
 |[2]|DHCPv6|||
 |[3]*|Disable|||
-|**0-61 IPv6 Address**<br>**Default value:**|Size related|**Parameter type:**|Array [4]|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[39]|**Change during operation:**|True|
 
 ### 40-61 IPv6 Address
+
+|**Default value:**|Size related|**Parameter type:**|Array [4]|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|VisStr[39]|**Change during operation:**|True|
 
 Use this parameter for configuring the IP address of the option in IPv6 format.
 

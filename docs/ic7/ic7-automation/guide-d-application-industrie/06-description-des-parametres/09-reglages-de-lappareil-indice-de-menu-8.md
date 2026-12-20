@@ -338,7 +338,7 @@ Sélectionner le paramètre pour la valeur d’état 1.2.
 |---|---|---|
 |**paramètre :**|||
 |**Type de données :**|UDINT|**Type d’accès :**<br>Lecture/écriture|
-|Voici les sélections po|ur le paramètre.||
+|Voici les sélections pour le paramètre.|||
 |**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
 |0|Aucun|Aucun élément sélectionné.|
 |9011|Vitesse du moteur|Indique la vitesse du moteur réelle.|
@@ -755,16 +755,18 @@ Sélectionner le paramètre pour la valeur d’état 2.4.
 |**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
 |---|---|---|---|
 |**sélection**||||
-|2009|Heures de fonctionnement actif|Indique le nombre total d’heure<br>moteur.|s de fonctionnement actif du|
+|2009|Heures de fonctionnement actif|Indique le nombre total d’heures de fonctionnement actif du<br>moteur.||
 |2002|Consommation d’énergie|Indique l’énergie consommée.||
-|**8.3.4.5 Valeur d’é**<br>électionner le param<br>**Valeur par défaut :**|**tat 2.5**<br>ètre pour la valeur d’état 2.5.<br>0 (Aucun)|**Type de paramètre :**|Sélection|
-|**Numéro de**|314|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UDINT|**Type d’accès :**|Lecture/écriture|
 
 #### P 8.3.4.5 Valeur d’état 2.5
 
 Sélectionner le paramètre pour la valeur d’état 2.5.
+
+|**Valeur par défaut :**|0 (Aucun)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|314|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UDINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 
@@ -835,33 +837,37 @@ Voici les sélections pour le paramètre.
 
 Configurer l’heure et la date réelles. Le format est AAAA-MM-JJ et HH:MM:SS.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|
-|**Numéro de**<br>2800|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>DATE_AND_TIME<br>**8.4.3 Serveur NTP 1**<br>onfigurer l’adresse IPv4 du serveur NTP 1 demandé.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Plage (\* à \*)|
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|2800|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|DATE_AND_TIME|**Type d’accès :**|Lecture/écriture|
 
 #### P 8.4.3 Serveur NTP 1
 
 Configurer l’adresse IPv4 du serveur NTP 1 demandé.
 
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+
 ![](../_img/p0303-15.png){width=701px}
 
 <span id="page-304"></span>
 
-|**Numéro de**|6233|**Unité :**|–|
+|**Numéro de**|6233|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|STRING|**Type d’accès :**|Lecture/écriture|
-|**8.4.4 Serveur NTP**<br>onfigurer l’adresse IP<br>**Valeur par défaut :**|**2**<br>v4 du serveur NTP 2 demandé.<br>–|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**|6234|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|STRING|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|STRING|**Type d’accès :**|Lecture/écriture|
 
 #### P 8.4.4 Serveur NTP 2
 
 Configurer l’adresse IPv4 du serveur NTP 2 demandé.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|6234|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|STRING|**Type d’accès :**|Lecture/écriture|
 
 ## 6.9.6 Logique (indice de menu 8.5)
 
@@ -871,31 +877,41 @@ Configurer l’adresse IPv4 du serveur NTP 2 demandé.
 
 Indique la référence de vitesse logique.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|21110|**Unité :**|Hz|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|**8.5.1.2 Référence**<br>ffiche la référence de<br>**Valeur par défaut :**|**de couple logique**<br>couple logique.<br>NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**<br>**paramètre :**|21111|**Unité :**|%|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|**8.5.1.3 Référence**<br>ndique la référence d<br>**Valeur par défaut :**|**de process Logique**<br>e process Logique.<br>NA|**Type de paramètre :**|Plage (\* à \*)|
-|**Numéro de**<br>**paramètre :**|21112|**Unité :**|UnitéDeProcessPersonnalisée|
-|**Type de données :**<br>**8.5.1.10 État logi**<br>ndique l’état actif act|REAL<br>**que**<br>uel dans la logique.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Sélection|
-|**Numéro de**<br>**paramètre :**|21094|**Unité :**|–|
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|21110|**Unité :**|Hz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 #### P 8.5.1.2 Référence de couple logique
 
 Affiche la référence de couple logique.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|21111|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+
 #### P 8.5.1.3 Référence de process Logique
 
 Indique la référence de process Logique.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|---|---|---|---|
+|**Numéro de**|21112|**Unité :**|UnitéDeProcessPersonnalisée|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+
 #### P 8.5.1.10 État logique
 
 Indique l’état actif actuel dans la logique.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|21094|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 <span id="page-305"></span>
 

@@ -296,7 +296,7 @@ Le tableau suivant détaille la détection de la fonction d’absence de phase m
 |[1]|Alarme 100 ms|Détecte 1 phase<br>manquante|Détecte 1 phase<br>manquante|Détecte 1-3 phases|Détecte 1-3 phases|
 |[2]|Alarme 1000 ms|Détecte 1 phase<br>manquante|Détecte 1 phase<br>manquante|Détecte 1 phase<br>manquante|N/A|
 |[3]|Trip 100 ms 3-phase<br>limit|N/A<sup>(1)</sup>|||Détecte 1-3 phases|
-|[5]|Motor check (service<br>switch)|Roue libre si le mote<br>reconnecté.|ur est déconnecté ou|démarrage automatique l|orsque le moteur est|
+|[5]|Motor check (service<br>switch)|Roue libre si le mote<br>reconnecté.|ur est déconnecté ou|démarrage automatique lorsque le moteur est||
 
 _1) Lorsque le paramètre 4-59 Motor Check at Start est réglé sur_ [1] Actif _, la détection triphasée est activée pour le contrôle moteur U/f et VVC+._
 

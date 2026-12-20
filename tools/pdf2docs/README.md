@@ -19,6 +19,18 @@ recherches, sans rien télécharger.
 | Numéros de page d'origine | ancre `#page-N` dans chaque page du site |
 | PDF officiel | lien en tête de chaque document (il reste la référence) |
 
+Deux corrections automatiques des tableaux (`tablefix.py`) :
+
+- **Tableaux fusionnés** : quand deux tableaux sans traits verticaux se suivent, séparés
+  par une phrase et un titre (fiches de paramètres des guides de programmation VLT), le
+  modèle de mise en page les détecte comme un seul tableau. La zone est redécoupée à
+  partir de la position des mots dans le PDF, et la phrase et le titre sont remis entre
+  les deux tableaux (~500 tableaux concernés).
+- **Cellules sur plusieurs colonnes** : un en-tête comme « Sortie nominale 400 V » placé
+  au-dessus de deux colonnes est coupé à l'extraction (« Sortie no | minale 400 V »).
+  Le Markdown ne permet pas de fusionner des cellules : le texte est recollé dans la
+  première cellule, et les suivantes restent vides.
+
 Sont retirés car remplacés par le site : les en-têtes et pieds de page répétés, le
 sommaire imprimé (remplacé par le menu) et l'index alphabétique final (remplacé par la
 recherche).
@@ -85,8 +97,9 @@ La conversion est automatique (PyMuPDF + modèle de mise en page de `pymupdf4llm
 
 - les mises en page en colonnes très chargées (brochures commerciales) peuvent mélanger
   l'ordre de certains paragraphes ;
-- les tableaux très complexes (cellules fusionnées sur plusieurs niveaux) peuvent être
-  simplifiés ;
+- une cellule qui couvre plusieurs **lignes** (ex. châssis « FK03 » commun à plusieurs
+  références) n'apparaît que sur une ligne du tableau ; ses valeurs sur deux lignes
+  (« 9,0 » / « (19,8) ») peuvent tomber sur deux rangées différentes ;
 - le texte écrit *dans* un schéma fait partie de l'image (il n'est pas recherchable).
 
 Pour toute valeur critique, le lien vers le PDF officiel est en tête de chaque document.

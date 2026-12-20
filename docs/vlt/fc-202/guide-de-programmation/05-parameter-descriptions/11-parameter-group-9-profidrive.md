@@ -217,12 +217,14 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
 |[4902]|Autonomous capacitance value|||
-|[4911]<br>**-18 Node Address**|Baseline status|||
-|**Default value:**|126|**Parameter type:**|Range, 1 - 126|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[4911]|Baseline status|||
 
 ### 9-18 Node Address
+
+|**Default value:**|126|**Parameter type:**|Range, 1 - 126|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Enter the station address in this parameter or, alternatively, in the hardware switch. To adjust the station address in this parameter, set the hardware switch to 126 or 127 (that is all switches set to ON). Otherwise, this parameter shows the actual setting of the switch.
 
@@ -275,12 +277,14 @@ Select a standard PROFIBUS telegram configuration for the drive as an alternativ
 |[106]|PPO 6|||
 |[107]|PPO 7|||
 |[108]|PPO 8|||
-|[109]<br>**-23 Parameters**|PPO 9<br>**for Signals**|||
-|**Default value:**|[0] None|**Parameter type:**|Readout, Array [1000]|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[109]|PPO 9|||
 
 ### 9-23 Parameters for Signals
+
+|**Default value:**|[0] None|**Parameter type:**|Readout, Array [1000]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 This parameter contains a list of signals available for selection in parameter 9-15 PCD Write Configuration and parameter 9-16 PCD Read Configuration.
 
@@ -543,11 +547,13 @@ Parameters can be edited via:
 |---|---|---|---|
 |[0]|Disabled|||
 |[1]*|Enabled|||
-|**-28 Process Con**<br>**Default value:**|**trol**<br>[1] Enable cyclic master|**Parameter type:**|Option|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
 
 ### 9-28 Process Control
+
+|**Default value:**|[1] Enable cyclic master|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|False|
 
 Process control (setting of control word, speed reference, and process data) is possible via either PROFIBUS or standard fieldbus, but not both simultaneously. Local control is always possible via the LCP. Control via process control is possible via either terminals or fieldbus depending on the settings in parameter 8-50 Coasting Select to parameter 8-56 Preset Reference Select.
 
@@ -555,11 +561,13 @@ Process control (setting of control word, speed reference, and process data) is 
 |---|---|---|---|
 |[0]|Disable|||
 |[1]*|Enable cyclic master|||
-|**-31 Safe Address**<br>**Default value:**|0|**Parameter type:**|Range, 0 - 65535|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 9-31 Safe Address
+
+|**Default value:**|0|**Parameter type:**|Range, 0 - 65535|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Enter the safe address in this parameter.
 
@@ -816,20 +824,24 @@ This parameter shows a list of all the defined drive parameters available for PR
 
 |**Data type:**|Uint16|**Change during operation:**|False|
 |---|---|---|---|
-|his parameter sho<br>**-84 Defined Par**<br>**Default value:**|ws a list of all the defined drive p<br>**ameters (5)**<br>0|arameters available for PROFIBUS.<br>**Parameter type:**|Readout, Array [116]|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>his parameter sho<br>**-85 Defined Par**|Uint16<br>ws a list of all the defined drive p<br>**ameters (6)**|**Change during operation:**<br>arameters available for PROFIBUS.|False|
-|**Default value:**|0|**Parameter type:**|Readout, Array [116]|
-|**Setup:**|All setup|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows a list of all the defined drive parameters available for PROFIBUS.
 
 ### 9-84 Defined Parameters (5)
 
+|**Default value:**|0|**Parameter type:**|Readout, Array [116]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|False|
+
 This parameter shows a list of all the defined drive parameters available for PROFIBUS.
 
 ### 9-85 Defined Parameters (6)
+
+|**Default value:**|0|**Parameter type:**|Readout, Array [116]|
+|---|---|---|---|
+|**Setup:**|All setup|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 This parameter shows a list of all the defined drive parameters available for PROFIBUS.
 

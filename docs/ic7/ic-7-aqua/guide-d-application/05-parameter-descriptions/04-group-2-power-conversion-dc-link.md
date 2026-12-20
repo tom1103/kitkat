@@ -44,15 +44,17 @@ Shows the actual DC-link power.
 
 <span id="page-100"></span>
 
-|**Data Type:**<br>REAL<br>2.1.10 U-phase RMS Current<br>hows the U-phase RMS current.|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**<br>9020|**Unit:**|A|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 #### P 2.1.10 U-phase RMS Current
 
 Shows the U-phase RMS current.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9020|**Unit:**|A|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 #### P 2.1.11 V-phase RMS Current
 
@@ -352,18 +354,20 @@ Set the delay before the selected response is triggered after the drive has reac
 
 <span id="page-106"></span>
 
-|**Parameter Number:**<br>2365|**Unit:**|s|
-|---|---|---|
-|**Data Type:**<br>REAL<br>Group 2.2.2 Cooling Fan Control|**Access Type:**|Read/Write|
-|2.2.2.1 Main Fan Minimum Speed<br>et the minimum speed of the main cooling fan.<br>**Default Value:**<br>–|**Parameter Type:**|Range (0 — 100)|
-|**Parameter Number:**<br>2932|**Unit:**|%|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+|**Parameter Number:**|2365|**Unit:**|s|
+|---|---|---|---|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ## Group 2.2.2 Cooling Fan Control
 
 ### P 2.2.2.1 Main Fan Minimum Speed
 
 Set the minimum speed of the main cooling fan.
+
+|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
+|---|---|---|---|
+|**Parameter Number:**|2932|**Unit:**|%|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 2.2.2.2 Internal Fan Minimum Speed
 
@@ -471,11 +475,13 @@ Select the mode of excessive DC-link voltage ripple protection.
 |---|---|---|---|
 |**Parameter Number:**|2929|**Unit:**|–|
 |**Data Type:**|UDINT|**Access Type:**|Read/Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**||
-|0|Disabled|Disables the protection.||
-|1|Fault|The drive issues a fault if exce<br>detected.|ssive DC-link voltage ripple is|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Disables the protection.||
+|1|Fault|The drive issues a fault if excessive DC-link voltage ripple is<br>detected.||
 
 This parameter selects a response for excessive DC-link voltage ripple protection. Excessive voltage ripples are detected when the peakto-peak amplitude of the DC voltage exceeds the internal limit of the drive for a long period. Both the limit and time depend on the power unit type and rating. Following are the selection descriptions for the parameter:
 

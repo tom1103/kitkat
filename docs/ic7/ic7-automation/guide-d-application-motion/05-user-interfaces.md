@@ -281,7 +281,7 @@ The main menu has 4 selections
 ||Active Events||View active events and reset them.|
 ||All Events||View all events, including the history of<br>events.|
 ||Auto Reset||Configure the automatic reset behavior<br>(see parameter group6.4.4 Auto Reset).|
-|Setup & Service|Access parameters, backup and re|store, and t|he motor setup wizard.|
+|Setup & Service|Access parameters, backup and restore, and the motor setup wizard.|||
 ||Setup and Service Screen|||
 ||iC7_Application|REM|38.11|
 ||0.0 rpm<br>0.0 rpm|0.00 A|0bl7|
@@ -313,8 +313,8 @@ The main menu has 4 selections
 ||Status Line||Configure the 3 status values on the status<br>line.|
 ||Status Screen 1||Configure status screen 1 with up to 5 sta-<br>tus values.|
 ||Status Screen 2||Configure status screen 2 with up to 5 sta-<br>tus values.|
-||NOTE:These settings are also a|ccessible thro|ugh parameter group8.3 Control Panel.|
-|About this Device|View the device information, incl|uding the co|ntrol panel software version.|
+||NOTE:These settings are also accessible through parameter group8.3 Control Panel.|||
+|About this Device|View the device information, including the control panel software version.|||
 
 ### 5.2.10 Changing the Selections of a Parameter
 

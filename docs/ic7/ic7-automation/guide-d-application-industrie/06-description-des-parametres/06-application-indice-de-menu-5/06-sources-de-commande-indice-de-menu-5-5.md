@@ -94,18 +94,20 @@ Sélectionner une borne de sortie indiquant que le variateur est en contrôle lo
 
 <span id="page-153"></span>
 
-|**Numéro de**|5178|**Unité :**|–|
+|**Numéro de**|5178|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.5.1.3 Sortie acti**<br>électionner une born|UINT<br>**ve contrôle par bus de terrain**<br>e de sortie indiquant que le variateur est|**Type d’accès :**<br>sous contrôle du bus de terrain.|Lecture/écriture|
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|**Numéro de**|5197|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.5.1.3 Sortie active contrôle par bus de terrain
 
 Sélectionner une borne de sortie indiquant que le variateur est sous contrôle du bus de terrain.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|5197|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 ### P 5.5.1.4 Sortie active commande E/S
 
@@ -133,15 +135,21 @@ Sélectionner une borne de sortie indiquant que le variateur est en contrôle av
 
 Sélectionner la source de commande active.
 
-|**Valeur par défaut :**|4 (Contrôle avancé)|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|114|**Unité :**<br>–|
-|**Type de données :**|UINT|**Type d’accès :**<br>Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|1|Commande locale|Le variateur est contrôlé par un panneau de commande connecté.|
-|2|Contrôle par bus de terrain|Le variateur est contrôlé via un bus de terrain.|
-|3|Contrôle E/S|Le variateur est contrôlé par les E/S.|
-|4|Contrôle avancé|Le variateur est contrôlé par une combinaison d’E/S et de bus de<br>terrain.|
+|**Valeur par défaut :**|4 (Contrôle avancé)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|114|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+
+Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|1|Commande locale|Le variateur est contrôlé par un panneau de commande connecté.||
+|2|Contrôle par bus de terrain|Le variateur est contrôlé via un bus de terrain.||
+|3|Contrôle E/S|Le variateur est contrôlé par les E/S.||
+|4|Contrôle avancé|Le variateur est contrôlé par une combinaison d’E/S et de bus de<br>terrain.||
 
 ![](../../_img/p0153-16.png){width=702px}
 
@@ -474,19 +482,22 @@ Sélectionner les sources de référence du contrôle de process lorsque le vari
 
 <span id="page-160"></span>
 
-|**Numéro de**|6052|**Unité :**<br>–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**<br>oici les sélections po|UINT<br>ur le paramètre.|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|Aucun|Aucun élément sélectionné.|
-|2|Référence du bus de terrain|Utiliser la référence du bus de terrain.|
-|3|Entrée référence 1|Utiliser la référence de la référence 1 E/S.|
-|4|Entrée référence 2|Utiliser la référence de la référence E/S 2.|
-|5|Référence prédéfinie|Utiliser la référence de la référence prédéfinie.|
-|9|Référence logique|Utiliser la référence de Logique.|
+|**Numéro de**|6052|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Aucun|Aucun élément sélectionné.||
+|2|Référence du bus de terrain|Utiliser la référence du bus de terrain.||
+|3|Entrée référence 1|Utiliser la référence de la référence 1 E/S.||
+|4|Entrée référence 2|Utiliser la référence de la référence E/S 2.||
+|5|Référence prédéfinie|Utiliser la référence de la référence prédéfinie.||
+|9|Référence logique|Utiliser la référence de Logique.||
 
 P 5.5.4.1.7 Logique de référence de process du bus de terrain
 
@@ -524,18 +535,20 @@ Sélectionner l’entrée digitale pour la commande de démarrage.
 
 <span id="page-161"></span>
 
-|**Numéro de**|200|**Unité :**|–|
+|**Numéro de**|200|**Unité :**|–|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>5.5.5.1.2 Entrée d<br>électionner l’entrée d|UINT<br>émarrage avec inversion<br>igitale pour la commande de démarr|**Type d’accès :**<br>age en marche arrière.|Lecture/écriture|
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|**Numéro de**|210|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 P 5.5.5.1.2 Entrée démarrage avec inversion
 
 Sélectionner l’entrée digitale pour la commande de démarrage en marche arrière.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|210|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 P 5.5.5.1.3 Entrée arrêt inversé
 
@@ -586,15 +599,19 @@ Sélectionner le mode du signal de démarrage.
 
 <span id="page-162"></span>
 
-|**Numéro de**<br>**paramètre :**|211|**Unité :**<br>–|
-|---|---|---|
-|**Type de données :**|UINT|**Type d’accès :**<br>Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|0|Démarrage sur niveau haut|La commande de démarrage demeure tant que l’entrée est Vrai.|
-|1|Démarrage sur front montant|La commande de démarrage est définie lorsque l’entrée devient<br>Vrai et reste verrouillée jusqu’à ce qu’une commande d’arrêt soit<br>donnée.|
-|2|Impulsion de démarrage élevée|La commande de démarrage est définie lorsque l’entrée devient<br>Vrai et reste verrouillée jusqu’à ce que la commande d’arrêt soit<br>donnée.|
+|**Numéro de**|211|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Démarrage sur niveau haut|La commande de démarrage demeure tant que l’entrée est Vrai.||
+|1|Démarrage sur front montant|La commande de démarrage est définie lorsque l’entrée devient<br>Vrai et reste verrouillée jusqu’à ce qu’une commande d’arrêt soit<br>donnée.||
+|2|Impulsion de démarrage élevée|La commande de démarrage est définie lorsque l’entrée devient<br>Vrai et reste verrouillée jusqu’à ce que la commande d’arrêt soit<br>donnée.||
 
 ### 6.6.6.6.2 Références (indice de menu 5.5.5.2)
 
@@ -690,21 +707,24 @@ Sélectionner le mode de création de la référence de couple à partir des 2 s
 
 <span id="page-164"></span>
 
-|**Numéro de**|1917|**Unité :**<br>–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**|UINT|**Type d’accès :**<br>Lecture/écriture|
-|oici les sélections po<br>**Numéro de**<br>**sélection**|ur le paramètre.<br>**Nom de la sélection**|**Description de la sélection**|
-|0|Source 1|Utiliser uniquement la valeur de la source 1.|
-|1|Source 2|Utiliser uniquement la valeur de la source 2.|
-|2|Somme|Ajouter des références des sources 1 et 2 ensemble.|
-|3|Soustraire|Soustraire la source 2 de la source 1.|
-|4|Diviser|Diviser la source 1 par la source 2.|
-|5|Multiplier|Multiplier la source 1 par la source 2.|
-|6|Maximum|Utiliser la valeur la plus élevée des sources 1 et 2.|
-|7|Minimum|Utiliser la valeur la plus basse des sources 1 et 2.|
+|**Numéro de**|1917|**Unité :**|–|
+|---|---|---|---|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
+
+|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
+|---|---|---|---|
+|**sélection**||||
+|0|Source 1|Utiliser uniquement la valeur de la source 1.||
+|1|Source 2|Utiliser uniquement la valeur de la source 2.||
+|2|Somme|Ajouter des références des sources 1 et 2 ensemble.||
+|3|Soustraire|Soustraire la source 2 de la source 1.||
+|4|Diviser|Diviser la source 1 par la source 2.||
+|5|Multiplier|Multiplier la source 1 par la source 2.||
+|6|Maximum|Utiliser la valeur la plus élevée des sources 1 et 2.||
+|7|Minimum|Utiliser la valeur la plus basse des sources 1 et 2.||
 
 P 5.5.5.2.6 Source de référence de process E/S
 

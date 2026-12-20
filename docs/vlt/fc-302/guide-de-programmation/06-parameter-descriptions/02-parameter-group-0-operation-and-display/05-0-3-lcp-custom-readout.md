@@ -152,12 +152,14 @@ Enter the source of the user-defined readout.
 |---|---|---|---|
 |[105]|Torque related to rated|||
 |[143]|PID Clamped Output 4–20mA|||
-|[240]*<br>-34 System Use|Default Source<br>Notification Text|||
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 250|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[240]|**Change during operation:**|True|
+|[240]*|Default Source|||
 
 ## 0-34 System Use Notification Text
+
+|**Default value:**|Size related|**Parameter type:**|Range, 0 - 250|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|VisStr[240]|**Change during operation:**|True|
 
 Enter a text notifying users about the need for authorization to operate the device and informing about the liability of actions taken.
 

@@ -757,31 +757,32 @@ Select the function of terminal X45/3 as an analog current output.
 
 <span id="page-290"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[133]|Motor cur. 4–20mA|The value is taken from parameter16-37 Inv. Max. Current. The<br>inverter maximum current (160% current) is equal to 20 mA.<br>Example: Inverter normal current (11 kW) is 24 A. 160% = 38.4 A.<br>Motor normal current is 22 A, the readout is 11.46 mA.|
-|||If the normal motor current is equal to 20 mA, the output setting<br>of parameter6-52 Terminal 42 Output Max Scaleis:|
-|[134]|Torq.% lim 4–20mA|The torque setting is related to the setting in parameter4-16<br>Torque Limit Motor Mode.|
-|[135]|Torq.% nom 4–20mA|The torque setting is related to the motor torque setting.|
-|[136]|Power 4–20mA|Taken from parameter1-20 Motor Power [kW].|
-|[137]|Speed 4–20mA|Taken from parameter3-03 Maximum Reference. 20 mA = value in<br>parameter3-03 Maximum Reference.|
-|[138]|Torque 4–20mA|Torque reference related to 160% torque.|
-|[139]|Bus ctrl.|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.|
-|[140]|Bus ctrl. 4–20mA|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.|
-|[141]|Bus ctrl t.o.|Parameter4-54 Warning Reference Lowdefines the behavior of<br>the analog output in case of fieldbus timeout.|
-|[142]|Bus ctrl 4-20mA t.o.|Parameter4-54 Warning Reference Lowdefines the behavior of<br>the analog output in case of fieldbus timeout.|
-|[147]|Main act val||
-|[148]|Main act val 4-20mA||
-|[149]|Torque % lim 4-20mA|Analog output at 0 torque is 12 mA. Motoring torque increases the<br>output current to maximum torque limit 20 mA (set in parameter<br>4-16 Torque Limit Motor Mode). Generating torque decreases<br>the output to torque limit in generator mode (set in parameter<br>4-17 Torque Limit Generator Mode) Example: Parameter4-16<br>Torque Limit Motor Mode= 200% and parameter4-17 Torque<br>Limit Generator Mode= 200%. 20 mA = 200% motoring and 4 mA<br>= 200% generating.|
-|[150]|Max Out Fr 4-20mA|0 Hz = 0 mA, parameter4-19 Max Output Frequency= 20 mA.|
-|[158]|Motor Volt.||
-|[159]|Motor Volt. 4-20mA||
-|[254]|DC link||
-|[255]|DC link 4–20mA||
-|-81 Terminal X4<br>**Default value:**|5/3 Min. Scale<br>0%|**Parameter type:**<br>Range, 0 - 200%|
-|**Setup:**|All setups|**Conversion index:**<br>-2|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[133]|Motor cur. 4–20mA|The value is taken from parameter 16-37 Inv. Max. Current . The<br>inverter maximum current (160% current) is equal to 20 mA.<br>Example: Inverter normal current (11 kW) is 24 A. 160% = 38.4 A.<br>Motor normal current is 22 A, the readout is 11.46 mA.<br>If the normal motor current is equal to 20 mA, the output setting<br>of parameter 6-52 Terminal 42 Output Max Scale is:||
+|[134]|Torq.% lim 4–20mA|The torque setting is related to the setting in parameter 4-16<br>Torque Limit Motor Mode .||
+|[135]|Torq.% nom 4–20mA|The torque setting is related to the motor torque setting.||
+|[136]|Power 4–20mA|Taken from parameter 1-20 Motor Power [kW] .||
+|[137]|Speed 4–20mA|Taken from parameter 3-03 Maximum Reference . 20 mA = value in<br>parameter 3-03 Maximum Reference .||
+|[138]|Torque 4–20mA|Torque reference related to 160% torque.||
+|[139]|Bus ctrl.|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.||
+|[140]|Bus ctrl. 4–20mA|An output value set from fieldbus process data. The output works<br>independently of internal functions in the drive.||
+|[141]|Bus ctrl t.o.|Parameter 4-54 Warning Reference Low defines the behavior of<br>the analog output in case of fieldbus timeout.||
+|[142]|Bus ctrl 4-20mA t.o.|Parameter 4-54 Warning Reference Low defines the behavior of<br>the analog output in case of fieldbus timeout.||
+|[147]|Main act val|||
+|[148]|Main act val 4-20mA|||
+|[149]|Torque % lim 4-20mA|Analog output at 0 torque is 12 mA. Motoring torque increases the<br>output current to maximum torque limit 20 mA (set in parameter<br>4-16 Torque Limit Motor Mode ). Generating torque decreases<br>the output to torque limit in generator mode (set in parameter<br>4-17 Torque Limit Generator Mode ) Example: Parameter 4-16<br>Torque Limit Motor Mode = 200% and parameter 4-17 Torque<br>Limit Generator Mode = 200%. 20 mA = 200% motoring and 4 mA<br>= 200% generating.||
+|[150]|Max Out Fr 4-20mA|0 Hz = 0 mA, parameter 4-19 Max Output Frequency = 20 mA.||
+|[158]|Motor Volt.|||
+|[159]|Motor Volt. 4-20mA|||
+|[254]|DC link|||
+|[255]|DC link 4–20mA|||
 
 6-81 Terminal X45/3 Min. Scale
+
+|**Default value:**|0%|**Parameter type:**|Range, 0 - 200%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
 
 ![](../_img/p0290-03.png){width=701px}
 

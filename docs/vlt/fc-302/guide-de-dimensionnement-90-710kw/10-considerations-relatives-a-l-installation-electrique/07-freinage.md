@@ -38,7 +38,7 @@ tb est le temps de freinage en secondes (du temps de cycle)
 
 <span id="page-160"></span>
 
-||||**M**|**odèle**|||
+||||**Modèle**||||
 |---|---|---|---|---|---|---|
 ||**N90K**|**N110**|**N132**|**N160**|**N200**|**N250**|
 |Temps de cycle (s)|600|600|600|600|600|600|
@@ -78,7 +78,7 @@ tb est le temps de freinage en secondes (du temps de cycle)
 
 <span id="page-161"></span>
 
-|||||**Mod**|**èle**|||
+|||||**Modèle**||||
 |---|---|---|---|---|---|---|---|
 |||**N355**|**N400**|**N500**|**N560**|**N630**|**N710**|
 |Freinage nominal|Temps de cycle (s)|600|600|600|600|600|600|

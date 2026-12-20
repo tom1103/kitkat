@@ -4,15 +4,17 @@
 
 Set the ramp time for jog.
 
-|**Default Value:**<br>10|**Parameter Type:**|Range (0.01 — 3600)|
-|---|---|---|
-|**Parameter Number:**<br>1083|**Unit:**|s|
-|**Data Type:**<br>REAL<br>5.11.4 Jog Reference 1<br>et speed reference 1 for jog.|**Access Type:**|Read/Write|
-|**Default Value:**<br>15|**Parameter Type:**|Range (-1000 — 1000)|
+|**Default Value:**|10|**Parameter Type:**|Range (0.01 — 3600)|
+|---|---|---|---|
+|**Parameter Number:**|1083|**Unit:**|s|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
 
 ### P 5.11.4 Jog Reference 1
 
 Set speed reference 1 for jog.
+
+|**Default Value:**|15|**Parameter Type:**|Range (-1000 — 1000)|
+|---|---|---|---|
 
 ![](../../_img/p0263-19.png){width=720px}
 

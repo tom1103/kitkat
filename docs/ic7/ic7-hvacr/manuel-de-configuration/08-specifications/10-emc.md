@@ -41,7 +41,7 @@ The drives are designed to comply with 1 of the following 4 categories, defined 
 
 |**EMC category (model**|**Frame**|**EN/IEC 61800**|**-3 compliance class**|||||
 |---|---|---|---|---|---|---|---|
-|**code)**||**Conducted e**|**mission**||**Radiat**|**ed emissi**|**on**|
+|**code)**||**Conducted emission**|||**Radiated emission**|||
 |||**C1**|**C2**|**C3**|**C1**|**C2**|**C3**|
 |||**Cable length**|**[m (ft)]**|||||
 |F1 – Combined C1 and C2<br>filter|Fx02–Fx08|50 (164)|150 (492)|150 (492)|No|Yes|Yes|

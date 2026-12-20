@@ -43,7 +43,7 @@ L’Illustration 5.35 présente les connecteurs de variateur amovibles. Les fonc
 
 **Tableau 5.1 Descriptions des bornes de communication série**
 
-||**Bornes d’en**|**trée/sortie di**|**gitale**|
+||**Bornes d’entrée/sortie digitale**|||
 |---|---|---|---|
 |**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
 |12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|

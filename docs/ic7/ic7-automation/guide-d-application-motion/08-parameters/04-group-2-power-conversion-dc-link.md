@@ -45,15 +45,17 @@ Shows the actual DC-link power.
 
 <span id="page-129"></span>
 
-|**Data Type:**<br>2.1.14 Actual Relat<br>hows the actual outp|REAL<br>ive Output Current Limit<br>ut current limit relative to the nomina|**Access Type:**<br>l motor current.|Read Only|
-|---|---|---|---|
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 300)|
-|**Parameter Number:**|2700|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 #### P 2.1.14 Actual Relative Output Current Limit
 
 Shows the actual output current limit relative to the nominal motor current.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — 300)|
+|---|---|---|---|
+|**Parameter Number:**|2700|**Unit:**|%|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 

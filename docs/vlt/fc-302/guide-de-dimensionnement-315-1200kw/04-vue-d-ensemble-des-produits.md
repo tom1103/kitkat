@@ -34,7 +34,7 @@ Le variateur VLT<sup>®</sup> 12-pulse est un variateur de fréquence à haute e
 
 - 4.2 Taille de boîtier en fonction de la puissance
 
-|||**Boîtiers d**|**isponibles**|
+|||**Boîtiers disponibles**||
 |---|---|---|---|
 |**kW**<sup>**1)**</sup>|**HP**<sup>**1)**</sup>|**6 impulsions**|**12 impulsions**|
 |250|350|–|F8-F9|
@@ -52,7 +52,7 @@ Le variateur VLT<sup>®</sup> 12-pulse est un variateur de fréquence à haute e
 
 1) Tous les dimensionnements puissance sont pris à surcharge élevée. La sortie est mesurée à 400 V (kW) et 460 V (HP).
 
-|||**Boîtiers d**|**isponibles**|
+|||**Boîtiers disponibles**||
 |---|---|---|---|
 |**kW**<sup>**1)**</sup>|**HP**<sup>**1)**</sup>|**6 impulsions**|**12 impulsions**|
 |355|400|E1-E2|F8-F9|

@@ -203,14 +203,16 @@ l Le commutateur de terminaison RS485 doit être réglé sur ON si le variateur 
 
 l Ne pas actionner le commutateur de terminaison RS485 lorsque le variateur est sous tension.
 
-|e30bv088.10<br>1 2 3 4 5 6 7 8||
-|---|---|
-|**lustration 7: Définition des broches du RJ45**<br>**1**<br>Alimentation 5 V|**2**<br>Alimentation 5 V|
-|**3**<br>GND|**4**<br>RS485_P|
-|**5**<br>RS485_N|**6**<br>GND|
-|**7**<br>Réservé|**8**<br>Réservé|
+||1 2 3 4 5 6 7 8||e30bv088.10|||
+|---|---|---|---|---|---|
 
 **Illustration 7: Définition des broches du RJ45**
+
+|**1**||Alimentation 5 V||**2**|Alimentation 5 V|
+|---|---|---|---|---|---|
+|**3**||GND||**4**|RS485_P|
+|**5**||RS485_N||**6**|GND|
+|**7**||Réservé||**8**|Réservé|
 
 ### 3.5.3 Panneau de commande et panneau de commande 2.0 OP2
 
@@ -248,14 +250,14 @@ Voici une vue d’ensemble plus détaillée du panneau de commande 2.0 OP2 :
 |**11**<br>**13**<br>**15**<br>**Tableau**<br>**Nom**|Distant/local<br>**12**<br>OK<br>Potentiomètre<br>**14**<br>Indicateurs de statut<br>Écran principal<br>**6: Boutons de fonctionnement et potentiomètre**<br>**Fonction**|
 |Home|/Menu<br>Bascule entre l’affichage d’état et le menu principal.<br>Appuyer longuement pour accéder au menu de raccourcis permettant de lire et de modifier rapidement les para-<br>mètres.|
 |Haut/|bas<br>Commute l’état/le groupe de paramètres/les numéros de paramètres et règle les valeurs des paramètres.|
-|Gauc|he<br>Déplace le curseur d’un bit vers la gauche.|
-|Retou|r<br>Permet de revenir à l’étape précédente de la structure du menu ou d’annuler le réglage pendant l’ajustement des<br>valeurs des paramètres.|
+|Gauche<br>Déplace le curseur d’un bit vers la gauche.||
+|Retour<br>Permet de revenir à l’étape précédente de la structure du menu ou d’annuler le réglage pendant l’ajustement des<br>valeurs des paramètres.||
 |OK|Confirme l’opération.|
-|Distan|t/local<br>Bascule entre le mode distant et le mode local.|
-|Déma|rrage<br>Démarre le variateur en mode local.|
+|Distant/local<br>Bascule entre le mode distant et le mode local.||
+|Démarrage<br>Démarre le variateur en mode local.||
 |Arrêt/|Arrête le variateur en mode local.<br>Reset|
 ||Réinitialise le variateur pour effacer un défaut.|
-|Poten|tiomètre<br>Modifie la valeur de référence lorsque celle-ci est sélectionnée comme potentiomètre.|
+|Potentiomètre<br>Modifie la valeur de référence lorsque celle-ci est sélectionnée comme potentiomètre.||
 
 <span id="page-23"></span>
 
@@ -285,13 +287,13 @@ Voici une vue d’ensemble plus détaillée du panneau de commande 2.0 OP2 :
 
 |**Nom**|**Fonction**|||||
 |---|---|---|---|---|---|
-|RUN|Actif : Le var|iateur est en fonctionn|ement normal.|||
-||Inactif : Le v|ariateur s’est arrêté.||||
-|**Tableau 10: Voyant**|Clignoteme<br>quence en s<br>**de configuration**|nt : Pendant le processu<br>ortie.<br>**multiple**|s d’arrêt du moteu|r ; ou le variateur a reç|u un ordre_RUN_, mais aucune fré-|
+|RUN|Actif : Le variateur est en fonctionnement normal.|||||
+||Inactif : Le variateur s’est arrêté.|||||
+|**Tableau 10: Voyant**|Clignoteme<br>quence en s<br>**de configuration**|nt : Pendant le processu<br>ortie.<br>**multiple**|s d’arrêt du moteur ; ou le variateur a reçu un ordre_RUN_, mais aucune fré-|||
 |**ST2**||**Inactif**|**Actif**|**Clignotement**|**Clignotement rapide**|
 |Process actif<sup>(1)</sup>||Proc. 1|Proc. 2|Proc. 1|Proc. 2|
 |Programmation|process<sup>(2)</sup>|Proc. 1|Proc. 2|Proc. 2|Proc. 1|
-|_1) Sélectionner le proce_|_ss actif au_paramètr|e P 6.6.1 Process actif_._||||
+|_1) Sélectionner le proce_|_ss actif au_paramètre P 6.6.1 Process actif_._|||||
 
 _2) Sélectionner la programmation process au paramètre_ P 6.6.2 Process actif _._
 

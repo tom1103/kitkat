@@ -68,19 +68,21 @@ P 5.8.6.1.3 Entrée sélection de rampe bit 1
 
 Sélectionner l’entrée digitale utilisée comme bit 1 pour l’adressage de la rampe de vitesse.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**|1131|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
-|5.8.6.1.7 Activer l’<br>ctive la fonctionnalit<br>**Valeur par défaut :**|anti-ballant<br>é anti-ballant.<br>0 (désactivé)|**Type de paramètre :**|Sélection|
-|**Numéro de**|1144|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|1131|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.6.1.7 Activer l’anti-ballant
 
 Active la fonctionnalité anti-ballant.
+
+|**Valeur par défaut :**|0 (désactivé)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|1144|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
 
 <span id="page-201"></span>
 
@@ -210,17 +212,21 @@ Configurer le temps de décélération, de la vitesse nominale du moteur à 0.
 
 <span id="page-203"></span>
 
-|**Valeur par défaut :**|5|**Type de paramètre :**|Plage (0 à 10000)|
+|**Valeur par défaut :**|5|**Type de paramètre :**|Plage (0 à 10000)|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|1102|**Unité :**|s|
-|**Type de données :**<br>5.8.6.3.4 Temps d’|REAL<br>augmentation accél. rampe S 2|**Type d’accès :**|Lecture/écriture|
-|onfigurer le temps d’<br>**Valeur par défaut :**|accélération pour la rampe S.<br>1|**Type de paramètre :**|Plage (0 à 10000)|
-|**Numéro de**<br>**paramètre :**|1110|**Unité :**|s|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|1102|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.6.3.4 Temps d’augmentation accél. rampe S 2
 
 Configurer le temps d’accélération pour la rampe S.
+
+|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0 à 10000)|
+|---|---|---|---|
+|**Numéro de**|1110|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.6.3.5 Temps de réduction accél. rampe S 2
 
@@ -326,21 +332,23 @@ Configurer le temps de décélération pour la rampe S.
 
 <span id="page-205"></span>
 
-|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0 à 10000)|
+|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0 à 10000)|
 |---|---|---|---|
-|**Numéro de**|1123|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**<br>.6.9.7.6**Rampe 4**|REAL<br>**(indice de menu 5.8.6.5)**|**Type d’accès :**|Lecture/écriture|
-|5.8.6.5.1 Type ram<br>électionner le type d<br>**Valeur par défaut :**|pe 4<br>e rampe.<br>0 (Rampe linéaire)|**Type de paramètre :**|Sélection|
-|**Numéro de**|1128|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|1123|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ## 6.6.9.7.6 Rampe 4 (indice de menu 5.8.6.5)
 
 P 5.8.6.5.1 Type rampe 4
 
 Sélectionner le type de rampe.
+
+|**Valeur par défaut :**|0 (Rampe linéaire)|**Type de paramètre :**|Sélection|
+|---|---|---|---|
+|**Numéro de**|1128|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 Voici les sélections pour le paramètre.
 
@@ -364,19 +372,21 @@ P 5.8.6.5.3 Temps de décél. rampe 4
 
 Configurer le temps de décélération, de la vitesse nominale du moteur à 0.
 
-|**Valeur par défaut :**|5|**Type de paramètre :**|Plage (0 à 10000)|
+|**Valeur par défaut :**|5|**Type de paramètre :**|Plage (0 à 10000)|
 |---|---|---|---|
-|**Numéro de**|1108|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
-|5.8.6.5.4 Temps d’<br>onfigurer le temps d’<br>**Valeur par défaut :**|augmentation accél. rampe S 4<br>accélération pour la rampe S.<br>1|**Type de paramètre :**|Plage (0 à 10000)|
-|**Numéro de**|1112|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|1108|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.6.5.4 Temps d’augmentation accél. rampe S 4
 
 Configurer le temps d’accélération pour la rampe S.
+
+|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0 à 10000)|
+|---|---|---|---|
+|**Numéro de**|1112|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.6.5.5 Temps de réduction accél. rampe S 4
 
@@ -416,24 +426,31 @@ Configurer le temps de décélération pour la rampe S.
 
 Sélectionner l’entrée ou une valeur fixe pour ajuster le temps d’accélération de la rampe variable.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
+|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
 |---|---|---|---|
-|**Numéro de**<br>**paramètre :**|1132|**Unité :**|–|
-|**Type de données :**<br>5.8.6.6.2 Temps d’<br>onfigurer le temps d’|UINT<br>accélération maximal rampe variable<br>accélération max. pour la rampe variable.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|120|**Type de paramètre :**|Plage (0 à 10000)|
-|**Numéro de**<br>**paramètre :**|1134|**Unité :**|s|
-|**Type de données :**<br>5.8.6.6.3 Temps d’<br>onfigurer le temps d’|REAL<br>accélération minimal rampe variable<br>accélération minimal pour la rampe variable.|**Type d’accès :**|Lecture/écriture|
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 10000)|
-|**Numéro de**<br>**paramètre :**|1135|**Unité :**|s|
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+|**Numéro de**|1132|**Unité :**|–|
+|**paramètre :**||||
+|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.6.6.2 Temps d’accélération maximal rampe variable
 
 Configurer le temps d’accélération max. pour la rampe variable.
 
+|**Valeur par défaut :**|120|**Type de paramètre :**|Plage (0 à 10000)|
+|---|---|---|---|
+|**Numéro de**|1134|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+
 P 5.8.6.6.3 Temps d’accélération minimal rampe variable
 
 Configurer le temps d’accélération minimal pour la rampe variable.
+
+|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 10000)|
+|---|---|---|---|
+|**Numéro de**|1135|**Unité :**|s|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 P 5.8.6.6.4 Entrée temps de décélération rampe variable
 

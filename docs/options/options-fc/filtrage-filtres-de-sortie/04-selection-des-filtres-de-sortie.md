@@ -10,7 +10,7 @@ Pour un aperçu clair, le Tableau 4.1 Sélection du filtre indique quel filtre s
 
 |||Alimentation|secteur 3 x 240|à 500 V||||
 |---|---|---|---|---|---|---|---|
-|Courant filtre|Fréquence de<br>|Fréquence de sortie max.|Numéro de<br>d|Numéro de<br>d|Taille du|Variateur de f|réquence|
+|Courant filtre|Fréquence de<br>|Fréquence de sortie max.|Numéro de<br>d|Numéro de<br>d|Taille du|Variateur de fréquence||
 |nominal à 50 Hz|commutation<br>minimale [kHz]|[Hz] avec déclassement|coe<br>IP20|coe<br>IP00|200-240V|380-440V|441-500V|
 |2,5|5|120|130B2439|130B2404|PK25-PK37|PK37-PK75|PK37-PK75|
 |4,5|5|120|130B2441|130B2406|PK55|P1K1-P1K5|P1K1-P1K5|
@@ -38,7 +38,7 @@ Tableau 4.1 Sélection du filtre
 
 <span id="page-19"></span>
 
-|Alimentation secte|ur 3 x 525 à 600/69|0 V|||||
+|Alimentation secteur 3 x 525 à 600/69||0 V|||||
 |---|---|---|---|---|---|---|
 |Courant filtre<br>|Fréquence de<br>commutation|Fréquence de sortie max.<br>|Numéro de code<br>|Numéro de code<br>|Taille du Variate<br>fréquence|ur de|
 |nominal à 50 Hz|minimale [kHz]|[Hz] avec déclassement|IP20|IP00|525-600V|525-690V|
@@ -81,7 +81,7 @@ Dans des conditions de fonctionnement normales, la température est inférieure 
 
 #ATTENTION
 
-|Longu<br>eur de|Châssi<br>|s A et<br>B|Châs|sis C|Châs|sis D|Châssi|s E et F|
+|Longu<br>eur de|Châssi<br>|s A et<br>B|Châssis C||Châssis D||Châssis E et F||
 |---|---|---|---|---|---|---|---|---|
 |câble<br>[m]|T5|T7|T5|T7|T5|T7|T5|T7|
 |50|2|4|2|2|2|4|2|2|
@@ -103,7 +103,7 @@ Lorsque des câbles parallèles sont utilisés, la longueur totale du câble doi
 
 Les numéros de code des kits de noyaux (2 noyaux/ conditionnement) sont indiqués dans le tableau suivant.
 
-|Taille<br>de<br>châssis|N° de<br>code<br>Danfoss|Dim<br>[mm|ensio<br>]|ns du|noy|au|Poids|Dimensions<br>de<br>l'emballage|
+|Taille<br>de<br>châssis|N° de<br>code<br>Danfoss|Dim<br>[mm|ensio<br>]|ns du|noyau||Poids|Dimensions<br>de<br>l'emballage|
 |---|---|---|---|---|---|---|---|---|
 |du VLT||W|w|H|h|d|[kg]|[mm]|
 |A et B|130B3257|60|43|40|25|22|0,25|130 x 100 x<br>70|
@@ -183,7 +183,7 @@ Les numéros de code des kits de noyaux (2 noyaux/ conditionnement) sont indiqu�
 |nce et de|0-440 V|A|315<br>395|480|600<br>658|745|800<br>880|990<br>1120|1260<br>1460|1700||
 |de puissa|à 38|kW|160<br>200|250|315<br>355|400|450<br>500|560<br>630|710<br>800|1000||
 |Caractéristiques|à 200-240 V|kW<br>A||||||||||
-|Fréquence<br>d|e<br>commutatio|n<br>kHz|3|3|3|2|2|2|2|2<br>oile|0/IP20/IP23|
+|Fréquence<br>de<br>commutatio||n<br>kHz|3|3|3|2|2|2|2|2<br>oile|0/IP20/IP23|
 |du filtre|à 100 Hz|A|308|360|495|562|720|990|1080|1485<br>nexion ét<br>u sol|-500 V IP0|
 |nominal|à 60 Hz|A|390|456|627|712|912|1254|1368|1881<br>de la con<br>ontage a|s 3 x 380|
 |Courant|à 50 Hz|A|410|510|660|800|1020|1320|1530|1980<br>a valeur<br>tres à m|ltre sinu|
@@ -322,7 +322,7 @@ Plaque de protection par mise à la terre (PE) pour les filtres à montage mural
 
 Accessoires – Forme en L
 
-|Tension<br>Co|urant|IP|N° de code<br>Danfoss|Forme en<br>L|
+|Tension<br>Courant||IP|N° de code<br>Danfoss|Forme en<br>L|
 |---|---|---|---|---|
 ||115|00|130B3179|---|
 ||115|23|130B3181|---|

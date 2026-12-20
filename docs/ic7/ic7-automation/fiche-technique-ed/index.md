@@ -122,7 +122,7 @@ Les variateurs en armoire iC7-Automation sont disponibles en tailles d’armoire
 
 ## Dimensions
 
-|||**Variateurs**<br>**à 6 imp**|**en armoire**<br>**ulsions**|**Variate**|**urs en armoire à f**|**aible taux d’harm**|**oniques et régé**|**nératifs**|
+|||**Variateurs**<br>**à 6 imp**|**en armoire**<br>**ulsions**|**Variateurs en armoire à faible taux d’harm**|||**oniques et régénératifs**||
 |---|---|---|---|---|---|---|---|---|
 |**Châssis**||**FE09**|**FE10**|**AE10 + IE10**|**AE11 + IE11**|**2 x AE10**<br>**+ 2 x IE10**|**2 x AE11**<br>**+ 2 x IE11**|**3 x AE11**<br>**+ 3 x IE11**|
 ||Largeur|400|600|800|1 200|2 200|2 400|3 200|
@@ -147,7 +147,7 @@ Les variateurs en armoire iC7-Automation sont disponibles en tailles d’armoire
 ||+GACO|Contacteur secteur et interrupteur|
 ||+GAMS|Interrupteur d’alimentation|
 ||+GACB|Disjoncteur d’air fixe|
-|Alimentation du dispositif de mise à la ter|re<br>+GCXX|Aucun|
+|Alimentation du dispositif de mise à la terre<br>+GCXX||Aucun|
 ||+GCEP|Alimentation disp. mise terre|
 ||+GCES|Interrupteur mise à la terre|
 |Commande réchauffage moteur|+IAXX|Aucun|

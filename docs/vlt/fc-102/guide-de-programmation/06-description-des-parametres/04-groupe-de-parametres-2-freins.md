@@ -180,7 +180,7 @@ Ce paramètre est uniquement actif dans les variateurs équipés d’un frein. C
 |[13]|Warning 600s|Active l’affichage d’un avertissement lorsque la puissance<br>transmise pendant le temps de fonctionnement dépasse 100 %<br>de la limite de surveillance (paramètre 2-12 P. kW Frein Res.).<br>L’avertissement disparaît lorsque la puissance transmise tombe en<br>dessous de 80 % de la limite de surveillance.|
 |[14]|Trip 600s|Arrête le variateur et affiche une alarme lorsque la puissance<br>calculée dépasse 100 % de la limite de surveillance.|
 |[15]|Warning & trip 600s|Active les deux éléments précédents, y compris avertissement et<br>alarme.|
-|2-15 Contrôle frein|age||
+|2-15 Contrôle freinage|||
 |Valeur par défaut :|[0] Inactif|Type de paramètre :<br>Option|
 |Process :|Tous les process|Indice de conversion :<br>–|
 |Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Vrai|

@@ -395,7 +395,7 @@ L'exemple suivant est calculé sur la base des caractéristiques d'une pompe tir
 
 **Illustration 2.13 Exemple avec un débit variable**
 
-|**m**<sup>**3**</sup>**/h**|**Rép**|**artition**|**Régul**|**ation par vanne**|**Contrôle par v**|**ariateur de fréquence**|
+|**m**<sup>**3**</sup>**/h**|**Répartition**||**Régulation par vanne**||**Contrôle par variateur de fréquence**||
 |---|---|---|---|---|---|---|
 ||**%**|**Heures**|**Puissance**|**Consommation**|**Puissance**|**Consommation**|
 ||||**A1-B1**|**kWh**|**A1-C1**|**kWh**|
@@ -445,7 +445,7 @@ L'exemple présenté à la page suivante révèle que bon nombre d'équipements 
 
 ## 2.7.10 Sans variateur de fréquence
 
-|D.D.C.|=|Contrôle digital direct|E.M.S.|=|Système degestion de l'énergie|
+|D.D.C.|=|Contrôle digital directE.M.S.||=|Système degestion de l'énergie|
 |---|---|---|---|---|---|
 |V.A.V.|=|Volume d'air variable||||
 |Capteur P|=|Pression|Capteur T|=|Température|

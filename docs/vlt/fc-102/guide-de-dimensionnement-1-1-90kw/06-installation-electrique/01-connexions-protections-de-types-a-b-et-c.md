@@ -406,17 +406,19 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 **Illustration 6.30 B2 - IP21**
 
-|**Nombre**|**Dimensi**|**ons**<sup>**1)**</sup>||**Nombre d'orifices et utilisation**<br>**recommandée**<br>|**Mesure métrique**<br>**laplusproche**<br>|
-|---|---|---|---|---|---|
-|**'**|||**Mesure**|1) Secteur|M40|
-|**dorifices et**<br>**ilii**|**UL [pouce]**|**[mm]**|**métrique la**|2) Moteur|M40|
-|**utsaton**<br>**recommandée**|||**plus proche**|3) Frein/répartition de la charge|M32|
-|1) Secteur|1 1/4|44,2|M40|4) Câble de commande|M25|
-|2) Moteur|1 1/4|44,2|M40|5) Câble de commande|M20|
-|3) Frein/<br>répartition de|1|34,7|M32|**Tableau 6.14 Légende de l'Illustration 6.32**|0|
-|la charge|||||58.1|
-|4) Câble de<br>commande|3/4|28,4|M25||[3]<br>[2]<br>130BB6|
-|5) Câble de<br>commande<br>**Tbl 2 L**|1/2<br>**d d l'Ill**|22,5<br>**i**|M20||[4]<br>[1]<br>[5]<br>[6]|
+||||||**Nombre d'orifices et utilisation**<br>**recommandée**|**Mesure métrique**<br>**la plus proche**|||
+|---|---|---|---|---|---|---|---|---|
+|**Nombre**||**Dimensions 1)**||**Mesure**|1) Secteur|M40|||
+|**d'orifices et**|**UL [pouce]**||**[mm]**|**métrique la**|2) Moteur|M40|||
+|**utilisation**|||||||||
+|**recommandée**||||**plus proche**|3) Frein/répartition de la charge|M32|||
+|1) Secteur||1 1/4|44,2|M40|4) Câble de commande|M25|||
+|2) Moteur||1 1/4|44,2|M40|5) Câble de commande|M20|||
+|3) Frein/||1|34,7|M32|**Tableau 6.14 Légende de l' Illustration 6.32**||||
+|répartition de|||||||||
+|la charge<br>4) Câble de<br>commande||3/4|28,4|M25|||[3]<br>[2]|130BB658.10|
+|5) Câble de||1/2|22,5|M20|||[4]<br>[1]||
+|commande|||||||[5]<br>[6]||
 
 **Tableau 6.12 Légende de l'Illustration 6.30**
 

@@ -21,18 +21,20 @@ Ce paramètre indique la valeur de sortie brute du régulateur PID Process.
 
 <span id="page-177"></span>
 
-|**Numéro de**|1891|**Unité :**|%|
+|**Numéro de**|1891|**Unité :**|%|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>5.12.1.3 PID proc./|int16<br>Sortie lim. verr.|**Type d’accès :**|Lecture|
-|e paramètre indique<br>**Valeur par défaut :**|la valeur de sortie du régulateur<br>0,0|PID Process après avoir atteint une limite d<br>**Type de paramètre :**|e bride.<br>Plage (-200,0-200,0)|
-|**Numéro de**|1892|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|int16|**Type d’accès :**|Lecture|
+|**paramètre :**||||
+|**Type de données :**|int16|**Type d’accès :**|Lecture|
 
 ### P 5.12.1.3 PID proc./Sortie lim. verr.
 
 Ce paramètre indique la valeur de sortie du régulateur PID Process après avoir atteint une limite de bride.
+
+|**Valeur par défaut :**|0,0|**Type de paramètre :**|Plage (-200,0-200,0)|
+|---|---|---|---|
+|**Numéro de**|1892|**Unité :**|%|
+|**paramètre :**||||
+|**Type de données :**|int16|**Type d’accès :**|Lecture|
 
 ### P 5.12.1.4 PID proc./Sortie à l’éch. gain
 

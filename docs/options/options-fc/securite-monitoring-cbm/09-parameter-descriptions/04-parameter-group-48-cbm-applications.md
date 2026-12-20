@@ -95,13 +95,15 @@ Select if the cavitation control should remain at the last speed reference that 
 
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
-|[0]|No|With this selection, cavitation<br>speed reference, but remains a<br>avoided the cavitation.|control does not return to the actual<br>t the last speed reference that|
-|[1]*<br>**8-05 Minimum**|Yes<br>**Speed [RPM]**|This selection, the cavitation c<br>actual speed reference.|ontrol gradually returns to the|
-|**Default value:**|Size related|**Parameter type:**|Range, par. 4-11 - par. 4-13 RPM|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[0]|No|With this selection, cavitation control does not return to the actual<br>speed reference, but remains at the last speed reference that<br>avoided the cavitation.||
+|[1]*|Yes|This selection, the cavitation control gradually returns to the<br>actual speed reference.||
 
 ### 48-05 Minimum Speed [RPM]
+
+|**Default value:**|Size related|**Parameter type:**|Range, par. 4-11 - par. 4-13 RPM|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|67|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 Specify the minimum RPM limit for cavitation control to regulate the speed reference. This value must not be lower than any of the following:
 

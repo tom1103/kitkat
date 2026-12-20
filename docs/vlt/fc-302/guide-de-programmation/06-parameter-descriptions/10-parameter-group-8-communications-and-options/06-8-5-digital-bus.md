@@ -21,13 +21,15 @@ Select the trigger for the coasting function.
 
 |**Option**|**Name**|**Description**||
 |---|---|---|---|
-|[2]|Logic AND|The fieldbus/serial communica<br>the coasting function.|tion port and a digital input trigger|
-|[3]*|Logic OR|The fieldbus/serial communica<br>the coasting function.|tion port or a digital input triggers|
-|-51 Quick Stop S<br>**Default value:**|elect<br>[3] Logic OR|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the coasting function.||
+|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the coasting function.||
 
 ## 8-51 Quick Stop Select
+
+|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the trigger for the quick stop function.
 
@@ -63,16 +65,18 @@ NOTE: When parameter 1-10 Motor Construction is set to [1] PM non-salient SPM, o
 
 <span id="page-344"></span>
 
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|---|---|---|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|elect the trigger<br>**Option**|for the start function.<br>**Name**|**Description**|
-|[0]|Digital input|A digital input triggers the start function.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the start<br>function.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the start function.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the start function.|
+|**Setup:**|All setups|**Conversion index:**|–|
+|---|---|---|---|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select the trigger for the start function.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Digital input|A digital input triggers the start function.||
+|[1]|Bus|A serial communication port or the fieldbus triggers the start<br>function.||
+|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the start function.||
+|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the start function.||
 
 ## 8-54 Reversing Select
 

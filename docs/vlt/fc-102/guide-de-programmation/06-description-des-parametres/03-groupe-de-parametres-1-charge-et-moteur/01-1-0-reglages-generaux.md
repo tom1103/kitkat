@@ -85,12 +85,14 @@ Sélectionner le mode de configuration de l’application (paramètre 1-00 Mode 
 |**Option**|**Nom**|**Description**||
 |---|---|---|---|
 |[0]*|Boucle ouverte|||
-|[2]<br>-06 Sens horaire|= mode par. 1-00|||
-|Valeur par défaut :|[0] Normal|Type de paramètre :|Option|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+|[2]|= mode par. 1-00|||
 
 ### 1-06 Sens horaire
+
+|Valeur par défaut :|[0] Normal|Type de paramètre :|Option|
+|---|---|---|---|
+|Process :|Tous les process|Indice de conversion :|–|
+|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
 
 **REMARQUE**
 

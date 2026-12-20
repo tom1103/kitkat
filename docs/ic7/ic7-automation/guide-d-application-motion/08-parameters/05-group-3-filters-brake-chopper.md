@@ -167,14 +167,16 @@ Select which function is activated if the thermal input indicates too high a tem
 
 <span id="page-148"></span>
 
-|**Parameter Number:**|3413|**Unit:**<br>–|
-|---|---|---|
-|**Data Type:**|UINT|**Access Type:**<br>Read/Write|
-|he following are the s<br>**Selection Number**|elections for the parameter.<br>**Selection Name**|**Selection Description**|
-|1|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|2|Derate|The drive issues a fault, continues operation, and derates to<br>protect the filter.|
+|**Parameter Number:**|3413|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|1|Fault, ramp to coast|Issues a fault, ramps down, and coast.||
+|2|Derate|The drive issues a fault, continues operation, and derates to<br>protect the filter.||
 
 #### P 3.4.4 Thermal Switch Input
 

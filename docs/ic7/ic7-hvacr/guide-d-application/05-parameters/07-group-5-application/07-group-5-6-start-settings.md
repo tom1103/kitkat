@@ -79,15 +79,17 @@ Select an input enabling the drive to run.
 
 <span id="page-169"></span>
 
-|**Data Type:**<br>5.6.1.11 Flying Star<br>elect whether the sea|UINT<br>t Search Direction<br>rch direction for flying start can be li|**Access Type:**<br>mited by speed limits.|Read/Write|
-|---|---|---|---|
-|**Default Value:**|0 (Based on speed limits)|**Parameter Type:**|Selection|
-|**Parameter Number:**|4622|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 ### P 5.6.1.11 Flying Start Search Direction
 
 Select whether the search direction for flying start can be limited by speed limits.
+
+|**Default Value:**|0 (Based on speed limits)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|4622|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
 
@@ -137,14 +139,16 @@ Set the synchronous motor initial postion handling.
 
 <span id="page-170"></span>
 
-|**Data Type:**|UINT|**Access Type:**<br>Read/Write|
-|---|---|---|
-|he following are the<br>**Selection Number**|selections for the parameter.<br>**Selection Name**|**Selection Description**|
-|0|Disabled|Drive will not try to obtain motor angle.|
-|1|Rotor angle detection|The drive will force the motor to be at the angle set as motor<br>parking angle.|
-|2|Rotor angle parking|The drive will force the motor to be at the angle set as motor<br>parking angle.|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Disabled|Drive will not try to obtain motor angle.||
+|1|Rotor angle detection|The drive will force the motor to be at the angle set as motor<br>parking angle.||
+|2|Rotor angle parking|The drive will force the motor to be at the angle set as motor<br>parking angle.||
 
 ### P 5.6.3.2 Sync. Motor Detection Current
 

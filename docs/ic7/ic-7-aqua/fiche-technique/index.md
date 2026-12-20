@@ -124,7 +124,7 @@ La mise en service guidée à l’aide du panneau opérateur est simplifiée gr�
 |Humidité relative|3K22, 95 % maximum sans condensation|
 |Substances<br>chimiquement actives<br>(CEI 60721-3-3:2019)|–  C3 (P1) - Corrosivité moyenne<br>– Non tropicalisé<br>–  C4 (P2) - Corrosivité élevée<br>– Tropicalisé|
 |Chocs et vibrations<br>(CEI 60721-3-3:2019)|3M12|
-|**Atténuation des harmoniques e**|**t THDi**|
+|**Atténuation des harmoniques et THDi**||
 |iC7-Aqua|Self DC intégrée,<br>THDi < 40 % (pleine charge)|
 |iC7-Aqua ULH|Active front-end intégré,<br>THDi < 3 % (pleine charge),<br>THDi < 5 % (50-90 % de charge)|
 

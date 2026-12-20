@@ -295,12 +295,14 @@ This parameter defines which input on the drive should be treated as the source 
 |[37]|Analog input X49/1|||
 |[38]|Analog input X49/3|||
 |[39]|Analog input X49/5|||
-|[133]<br>**1-14 Ext. 1 Feed**|Fieldbus REF 1<br>**back Source**|||
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[133]|Fieldbus REF 1|||
 
 ### 21-14 Ext. 1 Feedback Source
+
+|**Default value:**|[0] No function|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 This parameter defines which input on the drive should be treated as the source of the feedback signal for the closed-loop 1 controller. Analog input X30/11 and analog input X30/12 refer to inputs on the VLT® General Purpose I/O Card MCB 101.
 
@@ -389,13 +391,15 @@ Readout of the output value for the closed-loop 1 controller.
 |**Data type:**|Uint8|**Change during operation:**|True|
 |---|---|---|---|
 |**Option**|**Name**|**Description**||
-|[0*]|Normal|Reduces the output when feed|back is higher than the reference.|
-|[1]<br>**1-21 Ext. 1 Prop**|Inverse<br>**ortional Gain**|Increases the output when fee|dback is higher than the reference.|
-|**Default value:**|0.50|**Parameter type:**|Range, 0=Off - 10|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|[0*]|Normal|Reduces the output when feedback is higher than the reference.||
+|[1]|Inverse|Increases the output when feedback is higher than the reference.||
 
 ### 21-21 Ext. 1 Proportional Gain
+
+|**Default value:**|0.50|**Parameter type:**|Range, 0=Off - 10|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 The proportional gain indicates the number of times the error between the setpoint and the feedback signal is to be applied.
 
@@ -576,12 +580,14 @@ This parameter defines which input on the drive should be treated as the source 
 |[37]|Analog input X49/1|||
 |[38]|Analog input X49/3|||
 |[39]|Analog input X49/5|||
-|[133]<br>**1-34 Ext. 2 Feed**|Fieldbus REF 1<br>**back Source**|||
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[133]|Fieldbus REF 1|||
 
 ### 21-34 Ext. 2 Feedback Source
+
+|**Default value:**|[0] No function|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 This parameter defines which input on the drive should be treated as the source of the feedback signal for the closed-loop 3 controller. Analog input X30/11 and analog input X30/12 refer to inputs on the VLT® General Purpose I/O Card MCB 101.
 

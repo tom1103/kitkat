@@ -24,15 +24,17 @@ Shows the average line-to-line voltage (RMS).
 
 Shows the L1-L2 line voltage (RMS).
 
-|**Default Value:**<br>NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|
-|**Parameter Number:**<br>9048|**Unit:**|V|
-|**Data Type:**<br>REAL<br>1.1.4 L2-L3 Line Voltage (RMS)<br>hows the L2-L3 line voltage (RMS).|**Access Type:**|Read Only|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (0 — \*)|
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9048|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 P 1.1.4 L2-L3 Line Voltage (RMS)
 
 Shows the L2-L3 line voltage (RMS).
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
 
 ![](../../_img/p0328-22.png){width=701px}
 
@@ -40,14 +42,16 @@ Shows the L2-L3 line voltage (RMS).
 
 |**Parameter Number:**|9049|**Unit:**|V|
 |---|---|---|---|
-|**Data Type:**<br>1.1.5 L3-L1 Line Vo|REAL<br>ltage (RMS)|**Access Type:**|Read Only|
-|hows the L3-L1 line v<br>**Default Value:**|oltage (RMS).<br>NA|**Parameter Type:**|Range (0 — \*)|
-|**Parameter Number:**|9050|**Unit:**|V|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 1.1.5 L3-L1 Line Voltage (RMS)
 
 Shows the L3-L1 line voltage (RMS).
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9050|**Unit:**|V|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 1.1.6 Grid Voltage Imbalance
 
@@ -220,14 +224,16 @@ Shows the average power dissipated in the brake resistor, calculated over 120 s.
 
 |**Parameter Number:**|2934|**Unit:**|kW|
 |---|---|---|---|
-|**Data Type:**<br>3.1.3 AHF Capacito<br>hows if the advanced|REAL<br>r Connected<br>harmonic filter (AHF) capacitor is connected.|**Access Type:**|Read Only|
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|**Parameter Number:**|5410|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 3.1.3 AHF Capacitor Connected
 
 Shows if the advanced harmonic filter (AHF) capacitor is connected.
+
+|**Default Value:**|NA|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|5410|**Unit:**|–|
+|**Data Type:**|BOOL|**Access Type:**|Read Only|
 
 The following are the selections for the parameter.
 
@@ -342,15 +348,17 @@ Shows the actual motor shaft power in % of the nominal motor shaft power.
 
 <span id="page-334"></span>
 
-|**Data Type:**<br>REAL<br>4.1.15 Motor Electrical Power<br>hows the actual motor power.|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**<br>9043|**Unit:**|kW|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 ### P 4.1.15 Motor Electrical Power
 
 Shows the actual motor power.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
+|---|---|---|---|
+|**Parameter Number:**|9043|**Unit:**|kW|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ### P 4.1.16 Motor Thermal Load (ETR)
 

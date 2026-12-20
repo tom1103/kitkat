@@ -757,7 +757,7 @@ L'alimentation 24 V CC est isolée galvaniquement de la tension d'alimentation (
 |Charge maximale sur les bornes (CC-1)<sup>1)</sup>sur 4-6 (NF) (charge résistive)|50 V CC, 2 A|
 |Charge max. sur les bornes (CC-13)<sup>1)</sup>sur 4-6 (NF) (charge inductive)|24 V CC, 0,1 A|
 |Charge minimale sur les bornes sur 1-3 (NF), 1-2 (NO), 4-6 (NF), 4-5 (NO)|24 V CC, 10 mA, 24 V CA, 20 mA|
-|Environnement conforme à la norme EN 60664-1<br>Catégori|e de surtension III/degré de pollution 2|
+|Environnement conforme à la norme EN 60664-1<br>Catégorie de surtension III/degré de pollution 2||
 
 1) CEI 60947 parties 4 et 5.
 
@@ -923,7 +923,7 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 ### 8.8.2 Conformité UL
 
-||||||**Taill**|**e de fusi**|**ble max.**|**recomm**|**andée**|||||
+||||||**Taille de fusible max.**|||**recommandée**||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**Puissa**<br>**nce**<br>**[kW**|**Taille**<br>**max**<br>**de**|**Buss-**<br>**mann**<br>**JFHR2**|**Buss-**<br>**mann**<br>**RK1**|**Buss-**<br>**mann**<br>**J**|**Buss-**<br>**mann**<br>**T**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**SIBA**<br>**RK1**|**LittelFu**<br>**se**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**CC**|**Ferraz-**<br>**Shawmut**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**J**|
 |**(HP)]**|**fusible**<br>**d'entré**<br>**e**<br>**[A]**|||||||||||||
@@ -945,7 +945,7 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 2) Siba autorisé jusqu'à 63 A.
 
-||||||**Taill**|**e de fusi**|**ble max.**|**recomm**|**andée**|||||
+||||||**Taille de fusible max.**|||**recommandée**||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**Puissa**<br>**nce**<br>**[kW**|**Taille**<br>**de**<br>**fusibl**|**Buss-**<br>**mann**<br>**JFHR2**|**Buss-**<br>**mann**<br>**RK1**|**Buss-**<br>**mann**<br>**J**|**Buss-**<br>**mann**<br>**T**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**SIBA**<br>**RK1**|**LittelFus**<br>**e**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**CC**|**Ferraz-**<br>**Shawmut**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**J**|
 |**(HP)]**|**e**<br>**d'entr**<br>**ée**<br>**max.**<br>**[A]**|||||||||||||
@@ -1018,7 +1018,7 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 <span id="page-79"></span>
 
-||||**Taille de fusible m**|**ax. recommandée**|||
+||||**Taille de fusible max. recommandée**||||
 |---|---|---|---|---|---|---|
 |**Puissance**<br>**[kW (HP)]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
 |–|KTS-R-6|JKS-6|JJS-6|FNQ-R-6|KTK-R-6|LP-CC-6|
@@ -1064,7 +1064,7 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 <span id="page-80"></span>
 
-|||||**Tail**|**le de fusible**|**max. recom**|**mandée**||||
+|||||**Taille de fusible**||**max. recommandée**|||||
 |---|---|---|---|---|---|---|---|---|---|---|
 |**Puissan**<br>**ce [kW**<br>**(HP)]**|**Bussmann**<br>**Type RK1**|**Bussman**<br>**n**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussman**<br>**n**<br>**Type CC**|**Bussman**<br>**n**<br>**Type CC**|**SIBA**<br>**Type RK1**|**LittelFuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**J**|
 |0,75–<br>1,1<br>(1–1,5)|KTS-R-5|JKS-5|JJS-6|FNQ-R-5|KTK-R-5|LP-CC-5|5017906-005|KLS-R-005|A6K-5-R|HSJ-6|
@@ -1085,7 +1085,7 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 **Tableau 8.29 3 x 525-600 V, tailles de boîtier A, B et C**
 
-|||||**Taille de f**|**usible max. recom**|**mandée**|||
+|||||**Taille de fusible max. recommandée**|||||
 |---|---|---|---|---|---|---|---|---|
 |**Puissan**<br>**ce [kW**<br>**(HP)]**|**Fusible**<br>**d'entrée**<br>**max. [A]**|**Bussmann**<br>**E52273**<br>**RK1/JDDZ**|**Bussmann**<br>**E4273**<br>**J/JDDZ**|**Bussmann**<br>**E4273**<br>**T/JDDZ**|**SIBA**<br>**E180276**<br>**RK1/JDDZ**|**LittelFuse**<br>**E81895**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E163267/E2137**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E2137**<br>**J/HSJ**|
 |11–15|30|KTS-R-30|JKS-30|JJS-30|5017906-030|KLS-R-030|A6K-30-R|HST-30|

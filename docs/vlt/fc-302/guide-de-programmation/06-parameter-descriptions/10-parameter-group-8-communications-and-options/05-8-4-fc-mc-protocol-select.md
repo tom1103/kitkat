@@ -443,7 +443,7 @@ NOTE: This parameter cannot be adjusted while the motor is running.
 |[7]|Write to setup 4|NOTE:This option is only available with software version 9.XX and<br>newer.|
 |[8]|Cancel BTM transaction|NOTE:This option is only available with software version 9.XX and<br>newer.|
 |||Abort any BTM activity. Parameters are not committed.|
-|8-46 BTM Transac|tion Status||
+|8-46 BTM Transaction Status|||
 |**Default value:**|[0] Off|**Parameter type:**<br>Readout|
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint8|**Change during operation:**<br>True|
@@ -463,12 +463,14 @@ NOTE: This parameter cannot be adjusted while the motor is running.
 |[5]|Err. par. out of range|||
 |[6]|Transaction failed|||
 |[7]|SO config check|||
-|[8]<br>-47 BTM Timeout|SO config check done|||
-|**Default value:**|60 s|**Parameter type:**|Range, 1 - 360 s|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+|[8]|SO config check done|||
 
 ## 8-47 BTM Timeout
+
+|**Default value:**|60 s|**Parameter type:**|Range, 1 - 360 s|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|False|
 
 Select the BTM timeout after a BTM transaction has been started. Timeout is between each acyclic write of parameters.
 

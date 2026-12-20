@@ -70,25 +70,27 @@ To change the setup after a timeout, configure as follows:
 
 **2.** Select the relevant link in parameter 0-12 This Set-up Linked to.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|Resumes control via fieldbus (fieldbus or standard), using the<br>most recent control word.|
-|[1]|Freeze output|Freezes output frequency until communication resumes.|
-|[2]|Stop|Stops with auto restart when communication resumes.|
-|[3]|Jogging|Runs the motor at jog frequency until communication resumes.|
-|[4]|Max. speed|Runs the motor at maximum frequency until communication<br>resumes.|
-|[5]|Stop and trip|Stops the motor, then resets the drive to restart:<br>l<br>Via the fieldbus.<br>l<br>Via [_Reset_].<br>l<br>Via a digital input.|
-|[7]|Select setup 1|Changes the setup after a control word timeout. If communication<br>resumes after a timeout, parameter8-05 End-of-Timeout Function<br>either resumes the setup used before the timeout, or retains the<br>setup endorsed by the timeout function.|
-|[8]|Select setup 2|See[7] Select set-up 1.|
-|[9]|Select setup 3|See[7] Select set-up 1.|
-|[10]|Select setup 4|See[7] Select set-up 1.|
-|[20]|N2 Override release||
-|[27]|Forced stop and trip||
-|[30]|Warning only||
-|**-05 End-of-Time**<br>**Default value:**|**out Function**<br>[1] Resume set-up|**Parameter type:**<br>Option|
-|**Setup:**|1 setup|**Conversion index:**<br>–|
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0]*|Off|Resumes control via fieldbus (fieldbus or standard), using the<br>most recent control word.|||
+|[1]|Freeze output|Freezes output frequency until communication resumes.|||
+|[2]|Stop|Stops with auto restart when communication resumes.|||
+|[3]|Jogging|Runs the motor at jog frequency until communication resumes.|||
+|[4]|Max. speed|Runs the motor at maximum frequency until communication<br>resumes.|||
+|[5]|Stop and trip|Stops the motor, then resets the drive to restart:<br>l<br>l<br>l|Via the fieldbus.<br>Via [ Reset ].<br>Via a digital input.||
+|[7]|Select setup 1|Changes the setup after a control word timeout. If communication<br>resumes after a timeout, parameter 8-05 End-of-Timeout Function<br>either resumes the setup used before the timeout, or retains the<br>setup endorsed by the timeout function.|||
+|[8]|Select setup 2|See [7] Select set-up 1 .|||
+|[9]|Select setup 3|See [7] Select set-up 1 .|||
+|[10]|Select setup 4|See [7] Select set-up 1 .|||
+|[20]|N2 Override release||||
+|[27]|Forced stop and trip||||
+|[30]|Warning only||||
 
 ### 8-05 End-of-Timeout Function
+
+|**Default value:**|[1] Resume set-up|**Parameter type:**||Option|
+|---|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**||–|
 
 <span id="page-214"></span>
 
@@ -102,15 +104,17 @@ Select the action after receiving a valid control word following a timeout. This
 
 - [10] Setup 4
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Hold set-up|Retains the setup selected in parameter8-04 Control Word<br>Timeout Functionand shows a warning until parameter8-06 Reset<br>Control Word Timeouttoggles. Then the drive resumes its original<br>setup.|
-|[1]*<br>**-06 Reset Contr**|Resume setup<br>**ol Word Timeout**|Resumes the setup that was active before the timeout.|
-|**Default value:**|[0] Do not reset|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Hold set-up|Retains the setup selected in parameter 8-04 Control Word<br>Timeout Function and shows a warning until parameter 8-06 Reset<br>Control Word Timeout toggles. Then the drive resumes its original<br>setup.||
+|[1]*|Resume setup|Resumes the setup that was active before the timeout.||
 
 ### 8-06 Reset Control Word Timeout
+
+|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 This parameter is active only when [0] Hold set-up has been selected in parameter 8-05 End-of-Timeout Function.
 
@@ -145,16 +149,15 @@ This parameter has no function for DeviceNet.
 
 <span id="page-215"></span>
 
-|**Data type:**<br>se this function i<br>power cycle is re|Uint8<br>f the speed feedback value readouts on th<br>quired for changes to take effect.|**Change during operation:**<br>True<br>e fieldbus fluctuate. Select[1] Motor Data LP-Filterif the functio|
-|---|---|---|
-|**Option**|**Name**|**Description**|
-|[0]|Motor data Std-Filt.|Normal fieldbus readouts.|
-|[1]|Motor data LP-Filter|Filtered fieldbus readouts of the following parameters:<br>l<br>Parameter16-10 Power [kW]<br>l<br>Parameter16-11 Power [hp]<br>l<br>Parameter16-12 Motor Voltage|
-|||l<br>Parameter16-14 Motor current|
-|||l<br>Parameter16-16 Torque [Nm]<br>l<br>Parameter16-17 Speed [RPM]<br>l<br>Parameter16-22 Torque [%]|
-|||l<br>Parameter16-25 Torque [Nm] High|
+|**Data type:**|Uint8|**Change during operation:**||True|
+|---|---|---|---|---|
 
 Use this function if the speed feedback value readouts on the fieldbus fluctuate. Select [1] Motor Data LP-Filter if the function is required. A power cycle is required for changes to take effect.
+
+|**Option**|**Name**|**Description**|||
+|---|---|---|---|---|
+|[0]|Motor data Std-Filt.|Normal fieldbus readouts.|||
+|[1]|Motor data LP-Filter|Filtered fieldbus readouts of the following parameters:<br>l<br>l<br>l<br>l<br>l<br>l<br>l<br>l|Parameter 16-10 Power [kW]<br>Parameter 16-11 Power [hp]<br>Parameter 16-12 Motor Voltage<br>Parameter 16-14 Motor current<br>Parameter 16-16 Torque [Nm]<br>Parameter 16-17 Speed [RPM]<br>Parameter 16-22 Torque [%]<br>Parameter 16-25 Torque [Nm] High||
 
 ### 8-09 Communication Charset
 
@@ -300,11 +303,13 @@ Select the interpretation of the control and status words corresponding to the i
 |[200]|User defined alerts|||
 |[234]|Emcy M. OPR unexpected|||
 |[254]|Testing emcy mode|||
-|**-14 Configurabl**<br>**Default value:**|**e Control Word CTW**<br>[1] Profile default|**Parameter type:**|Option, Array [16]|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 8-14 Configurable Control Word CTW
+
+|**Default value:**|[1] Profile default|**Parameter type:**|Option, Array [16]|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 This is an array parameter with 16 elements, 1 element for each bit in range 0–15. Each of the bits can be configured to any of the following options.
 
@@ -332,20 +337,22 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0�
 
 <span id="page-220"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[191]|Emcy mode ref bit 1|Enables a choice between 1 of the 8 preset references.|
-|[192]|Emcy mode ref bit 2|Enables a choice between 1 of the 8 preset references.|
-|[193]|Emergency setup bit 0||
-|[194]|Emergency setup bit 1||
-|[195]|Test emcy mode|Emergency mode is activated in a special test mode where the<br>drive stops on all alarms.|
-|[235]|Setup bit 0||
-|[236]<br>**-17 Configurabl**|Setup bit 1<br>**e Alarm and Warning Word**||
-|**Default value:**|–|**Parameter type:**<br>Option, Array [16]|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint16|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[191]|Emcy mode ref bit 1|Enables a choice between 1 of the 8 preset references.||
+|[192]|Emcy mode ref bit 2|Enables a choice between 1 of the 8 preset references.||
+|[193]|Emergency setup bit 0|||
+|[194]|Emergency setup bit 1|||
+|[195]|Test emcy mode|Emergency mode is activated in a special test mode where the<br>drive stops on all alarms.||
+|[235]|Setup bit 0|||
+|[236]|Setup bit 1|||
 
 ### 8-17 Configurable Alarm and Warning Word
+
+|**Default value:**|–|**Parameter type:**|Option, Array [16]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 This is an array parameter with 16 elements, 1 element for each bit in range 0–15. Each of the bits can be configured to any of the following options.
 
@@ -686,30 +693,32 @@ Select the parameters to be assigned to the PCDs of the telegrams. The number of
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off||
-|[1]|Write to active setup||
-|[2]|Commit transaction|Commit all parameters that have been sent during BTM mode.|
-|[3]|Clear error|When parameter8-46 BTM Transaction Statusshows an error (3–<br>8), the parameter must be cleared by setting this value.|
-|[4]|Write to setup 1||
-|[5]|Write to setup 2||
-|[6]|Write to setup 3||
-|[7]|Write to setup 4||
-|[8]|Cancel BTM transaction|Abort any BTM activity. Parameters are not committed.|
-|**-46 BTM Transa**<br>**Default value:**|**ction Status**<br>[0] Off|**Parameter type:**<br>Readout|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|Off||
-|[1]|Transaction started||
-|[2]|Transaction committing||
-|[3]|Transaction timeout||
-|[4]|Err. non-existing par.||
-|[5]|Err. par. out of range||
-|[6]|Transaction failed||
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|||
+|[1]|Write to active setup|||
+|[2]|Commit transaction|Commit all parameters that have been sent during BTM mode.||
+|[3]|Clear error|When parameter 8-46 BTM Transaction Status shows an error (3–<br>8), the parameter must be cleared by setting this value.||
+|[4]|Write to setup 1|||
+|[5]|Write to setup 2|||
+|[6]|Write to setup 3|||
+|[7]|Write to setup 4|||
+|[8]|Cancel BTM transaction|Abort any BTM activity. Parameters are not committed.||
 
 ### 8-46 BTM Transaction Status
+
+|**Default value:**|[0] Off|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]*|Off|||
+|[1]|Transaction started|||
+|[2]|Transaction committing|||
+|[3]|Transaction timeout|||
+|[4]|Err. non-existing par.|||
+|[5]|Err. par. out of range|||
+|[6]|Transaction failed|||
 
 ### 8-47 BTM Timeout
 
@@ -781,12 +790,14 @@ Select the control of the quick stop function via the terminals and/or via the b
 |[1]|Bus|||
 |[2]|Logic AND|||
 |[3]|Logic OR|||
-|[4]<br>**-52 DC Brake Se**|Disabled<br>**lect**|The quick stop function is disa|bled.|
-|**Default value:**|–|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+|[4]|Disabled|The quick stop function is disabled.||
 
 ### 8-52 DC Brake Select
+
+|**Default value:**|–|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select control of the DC brake via the terminals (digital input) and/or via the fieldbus.
 
@@ -823,48 +834,58 @@ Select the trigger for the start function.
 
 Select the trigger for the reversing function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the reversing function.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the reversing<br>function.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the reversing function.|
-|[3]|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the reversing function.|
-|**-55 Set-up Selec**<br>**Default value:**|**t**<br>[3] Logic OR|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|elect the trigger fo<br>**Option**|r the setup selection.<br>**Name**|**Description**|
-|[0]|Digital input|A digital input triggers the setup selection.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the setup<br>selection.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the setup selection.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the setup selection.|
-|**-56 Preset Refer**<br>**Default value:**|**ence Select**<br>[3] Logic OR|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|elect the trigger fo<br>**Option**|r the preset reference selection.<br>**Name**|**Description**|
-|[0]|Digital input|A digital input triggers the preset reference selection.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the preset<br>reference selection.|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Digital input|A digital input triggers the reversing function.||
+|[1]|Bus|A serial communication port or the fieldbus triggers the reversing<br>function.||
+|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the reversing function.||
+|[3]|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the reversing function.||
 
 ### 8-55 Set-up Select
 
+|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
 Select the trigger for the setup selection.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Digital input|A digital input triggers the setup selection.||
+|[1]|Bus|A serial communication port or the fieldbus triggers the setup<br>selection.||
+|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the setup selection.||
+|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the setup selection.||
 
 ### 8-56 Preset Reference Select
 
+|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
 Select the trigger for the preset reference selection.
+
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Digital input|A digital input triggers the preset reference selection.||
+|[1]|Bus|A serial communication port or the fieldbus triggers the preset<br>reference selection.||
 
 <span id="page-231"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the preset reference selection.|
-|[3]*<br>.10.7**8-7* BA**<br>**-70 BACnet Dev**|Logic OR<br>**Cnet**<br>**ice Instance**|The fieldbus/serial communication port or a digital input triggers<br>the preset reference selection.|
-|**Default value:**|1|**Parameter type:**<br>Range, 0 - 4194302|
-|**Setup:**|1 setup|**Conversion index:**<br>0|
-|**Data type:**|Uint32|**Change during operation:**<br>True|
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the preset reference selection.||
+|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the preset reference selection.||
 
 ## 5.10.7 8-7* BACnet
 
 ### 8-70 BACnet Device Instance
+
+|**Default value:**|1|**Parameter type:**|Range, 0 - 4194302|
+|---|---|---|---|
+|**Setup:**|1 setup|**Conversion index:**|0|
+|**Data type:**|Uint32|**Change during operation:**|True|
 
 **NOTE:** This parameter is active only when parameter 8-30 Protocol is set to [5] BACnet or [9] FC Option.
 

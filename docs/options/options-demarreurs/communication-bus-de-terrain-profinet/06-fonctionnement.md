@@ -24,7 +24,7 @@ Si le maître utilise des icônes d'affichage, 2 fichiers graphiques bitmap sont
 |||S é|Inactif|Pas d'erreur|
 |||tatus (tat)|Clignote|Service de signal DCP lancé par l'intermédiaire du bus.|
 |||Lik|Inactif|Pas de connexion réseau|
-|E||n x|Allumé|Connecté à un réseau|
+|En x|||Allumé|Connecté à un réseau|
 |rror||TX/RX x|Clignote|Contrôleur non valide.|
 |1<br>2<br>TX/RX 2<br>TX/RX 1<br>Link 2<br>Link 1<br>Status|||Allumé|Transmission ou réception de données en cours|
 

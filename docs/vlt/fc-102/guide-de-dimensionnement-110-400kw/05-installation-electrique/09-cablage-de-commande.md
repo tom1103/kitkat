@@ -36,18 +36,18 @@ L’Illustration 5.35 présente les connecteurs de variateur amovibles. Les fonc
 
 <span id="page-70"></span>
 
-|**Borne**|**Paramètre**|**Réglage**|**Description**||**Bornes d’en**|**trée/sortie di**|**gitale**|
+|**Borne**|**Paramètre**|**Réglage**|**Description**||**Bornes d’entrée/sortie digitale**|||
 |---|---|---|---|---|---|---|---|
 |||**par défaut**||**Borne**|**Paramètre**|**Réglage**|**Description**|
 |61|–|–|Filtre RC intégré pour|||**par défaut**||
 ||||le blindage des<br>câbles. UNIQUEMENT<br>pour la connexion du<br>blindage en vue de<br>résoudre des<br>problèmes de CEM.|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>n’est pas utilisée, un<br>cavalier est nécessaire<br>entre la borne<br>12 (ou 13) et la borne|
 |68 (+)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|Interface RS485. Un<br>commutateur (BUS<br>TER.) est prévu sur la||||37. Cela permet au<br>variateur de<br>fonctionner avec les|
 |69 (-)|Groupe de<br>paramètres 8-3*|–|carte de commande<br>pour la résistance de||||valeurs de program-<br>mation par défaut.|
-||Réglage Port FC||terminaison du bus.<br>Voir l'Illustration 5.40.|**Tableau 5.2**|**Descriptions d**|**es bornes d’en**|**trée/sortie digitale**|
+||Réglage Port FC||terminaison du bus.<br>Voir l'Illustration 5.40.|**Tableau 5.2**|**Descriptions des bornes d’entrée/sortie digitale**|||
 
 **Tableau 5.1 Descriptions des bornes de communication série**
 
-||**Bornes d’en**|**trée/sortie di**|**gitale**|
+||**Bornes d’entrée/sortie digitale**|||
 |---|---|---|---|
 |**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
 |12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|

@@ -391,7 +391,7 @@ La réponse du suiveur au maître est :
 
 |119E<br>PKE|H<br>IND<br>0000                    H|PWEhigh<br> 0000                    H|PWElow<br> 03E8                    H|130BA093.10|
 |---|---|---|---|---|
-|**Illustration**|**12.13 Réponse d**|**u suiveur**|||
+|**Illustration**|**12.13 Réponse du suiveur**||||
 
 ### 12.8.2 Lecture d'une valeur de paramètre
 
@@ -570,8 +570,8 @@ Le champ de données est construit en utilisant des ensembles de deux chiffres h
 
 |**Bobine**|**0**|**1**|
 |---|---|---|
-|01|Référenceprédéfinie LS|B|
-|02|Référenceprédéfinie M|SB|
+|01|Référenceprédéfinie LSB||
+|02|Référenceprédéfinie MSB||
 |03|Freinage CC|Pas de freinage CC|
 |04|Arrêt en roue libre|Pas d'arrêt en roue libre|
 |05|Arrêt rapide|Pas d'arrêt rapide|

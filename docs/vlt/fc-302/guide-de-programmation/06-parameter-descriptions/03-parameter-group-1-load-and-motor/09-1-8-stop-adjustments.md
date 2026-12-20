@@ -21,8 +21,8 @@ Select the drive function after a stop command or after the speed is ramped down
 |Flux OL|Speed OL|[0],[1],[2],[3],[5],[6]|[0],[1],[5]|[0],[1],[5]|–|
 |Flux CL|Speed CL|All options|[0],[1],[5],[8]|[0],[1],[5],[8]|–|
 |**Option**|**Name**||**Description**|||
-|[0]*|Coast||Leaves the motor in<br>the drive.|free mode. The mot|or is disconnected from|
-|[1]|DC hold||Energizes the motor<br>DC Hold Current).|with a DC hold curr|ent (see parameter2-00|
+|[0]*|Coast||Leaves the motor in<br>the drive.|free mode. The motor is disconnected from||
+|[1]|DC hold||Energizes the motor<br>DC Hold Current).|with a DC hold current (see parameter2-00||
 |[2]|Motor check||Checks if a motor ha<br>the motor can be de<br>Interval.|s been connected. T<br>fined in parameter4|he interval for checking<br>-49 Motor Check Time|
 
 <span id="page-116"></span>

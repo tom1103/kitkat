@@ -89,11 +89,11 @@ Utiliser la structure dans le Tableau 7.3 pour envoyer un ordre de commande au d
 |---|---|---|
 |**Ordre**|**: démarrer un démarreur**|**progressif**|
 |0|**•** <sup>0b11000000 (0XC0)</sup><br>ou<br>**•** <sup>0b01000000 (0X40)</sup>|0bX1000000, où X représente 0 ou 1 dans le champ Reset|
-|**Ordre**|**: sélectionner les réglage**|**s primaires ou secondaires du moteur**|
+|**Ordre**|**: sélectionner les réglages primaires ou secondaires du moteur**||
 |1|**•** <sup>0b00000000 (0X0)</sup><br>ou<br>**•** <sup>0b00100000 (0X20)</sup>|Sélectionner les réglages primaires du moteur.<br>Sélectionner les réglages secondaires du moteur.|
-|**Ordre**|**: réinitialiser un démarre**|**ur progressif**|
+|**Ordre**|**: réinitialiser un démarreur progressif**||
 |0|**•** <sup>0b11000000 (0XC0)</sup><br>ou<br>**•** <sup>0b10000000 (0X80)</sup>|La réinitialisation n'a lieu que lorsque le bit de reset précédent est 0, sinon la valeur 1 est ignorée.|
-|**Ordre**|**: arrêter un démarreur p**|**rogressif**|
+|**Ordre**|**: arrêter un démarreur progressif**||
 |0|0bX0000000||
 
 **Tableau 7.4 Ordres de commande**
@@ -123,7 +123,7 @@ Le module Ethernet/IP utilise l'instance d'assemblage d'entrée 154d dans la cla
 
 Utiliser la structure du Tableau 7.6 pour demander l'état du démarreur progressif.
 
-|**B**|**it Fonction**|**Détails**|**MCD 201 MCD 202 MCD 500**|
+|**Bit Fonction**||**Détails**|**MCD 201 MCD 202 MCD 500**|
 |---|---|---|---|
 |0|Prêt|0= ordre de démarrage ou d'arrêt non acceptable<br>1= ordre de démarrage ou d'arrêt acceptable|✓<br>✓<br>✓|
 |1|Contrôle par réseau|0 = mode programme<br>1 = contrôle par réseau|✓|
@@ -202,28 +202,22 @@ Le module Ethernet/IP prend en charge les objets de classe spécifiques au fourn
 
 ### 7.3.1 Classe 0x01 Objet Identité
 
-||||**Nom de l'objet**|**Classe **|**Instance **|**Attribut**|
+||||**Nom de l'objet**|**Classe Instance Attribut**|||
 |---|---|---|---|---|---|---|
-|e mod<br>|ule Ethernet/IP pren<br>'|d en charge les attributs des<br>|Courant de pleine charge du moteur|100|101|100|
-|ompos|ants dassemblage r|épertoriés dans leTableau 7.8.|Temps de rotor bloqué|100|102|100|
-||||Mode de démarrage|100|103|100|
-|**Attribut **|**Fonction**|**Description**|Limite de courant|100|104|100|
+
+Le module Ethernet/IP prend en charge les attributs des composants d'assemblage répertoriés dans le Tableau 7.8.
+
+||||Courant de pleine charge du moteur<br>Temps de rotor bloqué<br>Mode de démarrage|100<br>100<br>100|101<br>102<br>103|100<br>100<br>100|
+|---|---|---|---|---|---|---|
+|**Attribut Fonction**||**Description**|Limite de courant|100|104|100|
 |1|Fournisseur|Pris en charge|Courant initial|100|105|100|
 |2|Type de dispositif|La valeur de l'attribut est 12d|Temps de rampe de démarrage|100|106|100|
 |3|Code produit|Pris en charge|Niveau de démarrage|100|107|100|
-|4|Révision : majeure,<br>|Valeur de révision définie dans le<br>i|Temps de démarrage|100|108|100|
-||mineure<br>|fichier EDS<br>|Temps de démarrage excessif|100|109|100|
+|4|Révision : majeure,<br>mineure|Valeur de révision déﬁnie dans le<br>ﬁchier EDS|Temps de démarrage<br>Temps de démarrage excessif|100<br>100|108<br>109|100<br>100|
 |5|État|État du module netIC|Mode d'arrêt|100|110|100|
-|6|Numéro de série|Numéro de série du module<br>|Temps d'arrêt|100|111|100|
-|||netIC<br>|Gain de régulation adaptative|100|112|100|
-|7|Nom du produit|Pris en charge|Profil de démarrage adaptatif|100|113|100|
-|**Tableau**|**7.8 Attributs de l'ob**|**jet Identité**|Profil d'arrêt adaptatif|100|114|100|
-||||Couple de freinage|100|115|100|
-||||Temps de freinage|100|116|100|
-||||Séquence de phase|100|117|100|
-||||Déséquilibre du courant|100|118|100|
-
-Le module Ethernet/IP prend en charge les attributs des composants d'assemblage répertoriés dans le Tableau 7.8.
+|6|Numéro de série|Numéro de série du module<br>netIC|Temps d'arrêt<br>Gain de régulation adaptative|100<br>100|111<br>112|100<br>100|
+|7|Nom du produit|Pris en charge|Proﬁl de démarrage adaptatif|100|113|100|
+|**Tableau 7.8 Attributs de l'objet Identité**|||Proﬁl d'arrêt adaptatif<br>Couple de freinage<br>Temps de freinage<br>Séquence de phase<br>Déséquilibre du courant|100<br>100<br>100<br>100<br>100|114<br>115<br>116<br>117<br>118|100<br>100<br>100<br>100<br>100|
 
 <span id="page-19"></span>
 

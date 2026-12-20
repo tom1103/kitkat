@@ -905,17 +905,19 @@ Use this parameter to activate the resonance region supply imbalance control. En
 |[0]*|Absolute|Absolute value specified in parameter45-33 Alarm Highis<br>considered as notification threshold.|
 |[1]|Offset|Notification threshold is a sum of the computed baseline data and<br>the offset values specified in parameter45-33 Alarm Highthrough<br>parameter45-38 Alarm Low.|
 |[2]|Factor|Threshold limits is calculated as baseline data * factor value<br>specified in parameter45-33 Alarm Highthrough parameter<br>45-38 Alarm Low.|
-|45-62 Load Thres|hold||
+|45-62 Load Threshold|||
 
 |**Default value:**|Size related|**Parameter type:**|Range, 0 - 200%|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**<br>5-63 Imbalance|Uint16<br>Limit|**Change during operation:**|True|
-|**Default value:**|0.50%|**Parameter type:**|Range, 0.05 - 10%|
-|**Setup:**|All setups|**Conversion index:**|-2|
 |**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 45-63 Imbalance Limit
+
+|**Default value:**|0.50%|**Parameter type:**|Range, 0.05 - 10%|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|-2|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 45-64 Imbalance Value
 

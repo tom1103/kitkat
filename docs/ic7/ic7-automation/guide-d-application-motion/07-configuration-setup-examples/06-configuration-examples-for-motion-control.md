@@ -628,7 +628,7 @@ Basic configuration (common for I/O and fieldbus control)
 |---|---|---|
 |9.4.3 Interface Configuration for<br>Device 1|[1] 2 Track Incremental A, B|For the master signal coming from the drive hosting the virtual<br>master, configure device 1 on the Encoder/Resolver option as an|
 |9.5.1 Resolution for Device 1|1024|incremental input with 1024 pulses per revolution.|
-|**Only the drive hosting the virtua**|**l master:**||
+|**Only the drive hosting the virtual master:**|||
 |5.16.2.1 Master Source Selection|[4] Virtual Master|Select Virtual Master as the master source.|
 |9.4.6 Interface Configuration for<br>Device 2|[6] Virtual Out|For sharing the virtual master position with the followers, config-<br>ure device 2 on the Encoder/Resolver option as an incremental|
 |9.5.3 Resolution for Device 2|1024|output with 1024 pulses per revolution.|
@@ -644,7 +644,7 @@ Additional configuration for preset references and I/O control
 |5.5.5.1 Start Input|[10113] Basic I/O T13 Digital In-<br>put|Use input terminal 13 as start. The signal magnetizes the motor<br>and locks on to the master ifStart Synchronizingis true.|
 |5.15.1.3 Synchronizing In Sync<br>Output|[10102] Basic I/O Relay T2|Use relay 1 to indicate that the follower is in sync with the master:<br>synchronizing error < theIn Syncwindow.|
 |5.15.2.1 Start Synchronizing In-<br>put|[10114] Basic I/O T14 Digital In-<br>put|Use digital input 14 to lock the follower position to the master po-<br>sition ifStartis true.|
-|**Only the drive hosting the virtua**|**l master:**||
+|**Only the drive hosting the virtual master:**|||
 |5.16.2.5 Virtual Master Start In-<br>put|[10115] Basic I/O T15 Digital In-<br>put|Use digital input 15 to start the virtual master.|
 |5.8.4.1 Speed Reference 1 Input|[10133] Basic I/O T33 Analog In-<br>put|Analog input 33 as speed reference for the virtual master.|
 |5.16.2.6 Virtual Master Speed<br>Reference Source|[3] Reference 1 input||
@@ -662,7 +662,7 @@ Additional configuration for preset references and I/O control
 |**Parameter**|**Setting**|**Description**|
 |---|---|---|
 |5.5.2.1 Control Place Selection|[2] Fieldbus Control|Control commands and references via fieldbus.|
-|**Only the drive hosting the virtu**|**al master:**||
+|**Only the drive hosting the virtual master:**|||
 |5.16.2.5 Virtual Master Start In-|[6412] CTW1 bit 12|Use bit 12 of the control word to start the virtual master.|
 |put|||
 |5.16.2.6 Virtual Master Speed|[2] Fieldbus reference|Use the fieldbus speed reference as reference for the virtual mas-|

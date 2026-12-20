@@ -648,7 +648,7 @@ L1/L L2 L3/N 3 200–240 V AC   / 3 380–480 V AC L1/L L2 L3/N
 
 |**Borne**|**Paramètre**|**Réglage par défaut**|**Description**|
 |---|---|---|---|
-|**E/S digit**|**ales, E/S impulsions**|||
+|**E/S digitales, E/S impulsions**||||
 |12|–|+24 V CC|Tension d’alimentation 24 V CC. Le courant maximum de<br>sortie est 100 mA.|
 |13|Paramètre P 9.4.1.2 E.digit.born.13|[8] Démarrage|Entrée digitale.|
 |14|Paramètre P 9.4.1.3 E.digit.born.14|[10] Inversion|Entrée digitale.|
@@ -671,7 +671,7 @@ L1/L L2 L3/N 3 200–240 V AC   / 3 380–480 V AC L1/L L2 L3/N
 |33|Paramètre P 9.5.2.1 Mode borne 33|[1] Mode tension|Entrée analogique. Sélection possible entre mode tension<br>ou courant.|
 |34|Paramètre P 9.5.3.1 Mode borne 34|[1] Mode tension|Entrée analogique. Sélection possible entre mode tension<br>ou courant.|
 |35|–|–|Commune aux entrées digitales et analogiques.|
-|**Communic**|**ation série**|||
+|**Communication série**||||
 |61|–|–|Commune pour l’interface RS485.|
 |68 (+)|Groupe de paramètres G10.1<br>Réglages port FC|–|Interface RS485. Un commutateur est fourni pour la résis-<br>tance de la terminaison.|
 |69 (-)|Groupe de paramètres G10.1<br>Réglages port FC|–||

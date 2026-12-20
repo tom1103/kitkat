@@ -44,31 +44,35 @@ Indique l’angle du capteur de retour dans le domaine électrique. Sa valeur es
 
 Affiche la différence entre la référence de vitesse après la rampe et la vitesse du moteur.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
 |---|---|---|---|
-|**Numéro de**|4023|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**<br>**5.8.1.7 Référence**<br>ndique la référence d|REAL<br>**de vitesse**<br>e vitesse.|**Type d’accès :**|Lecture seule|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-2000 à 2000)|
+|**Numéro de**|4023|**Unité :**|Hz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ## P 5.8.1.7 Référence de vitesse
 
 Indique la référence de vitesse.
 
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-2000 à 2000)|
+|---|---|---|---|
+
 <span id="page-185"></span>
 
-|**Numéro de**|1718|**Unité :**|Hz|
+|**Numéro de**|1718|**Unité :**|Hz|
 |---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**<br>**5.8.1.8 Référence**<br>ffiche la valeur de la|REAL<br>**de vitesse avant rampe**<br>référence de vitesse avant le générate|**Type d’accès :**<br>ur de rampe.|Lecture/écriture|
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-2000 à 2000)|
-|**Numéro de**|6049|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
 
 ## P 5.8.1.8 Référence de vitesse avant rampe
 
 Affiche la valeur de la référence de vitesse avant le générateur de rampe.
+
+|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-2000 à 2000)|
+|---|---|---|---|
+|**Numéro de**|6049|**Unité :**|Hz|
+|**paramètre :**||||
+|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
 
 ## P 5.8.1.9 Référence de vitesse après rampe
 

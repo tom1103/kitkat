@@ -352,9 +352,8 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 
 **Table 88: Description of Alarm Word - (continued)**
 
-|**Bit**|**Hex**|**Dec**|**Alarm word**|**Alarm word 2**|**Alarm word 3**|
+|**Bit**|**Hex**|**Dec**|**Alarm word**<br>**Parameter** 16-90<br>Alarm Word|**Alarm word 2**<br>**Parameter** 16-91<br>Alarm Word 2|**Alarm word 3**<br>**Parameter** 16-97<br>Alarm Word 3|
 |---|---|---|---|---|---|
-||||**Parameter**16-90<br>Alarm Word|**Parameter**16-91<br>Alarm Word 2|**Parameter**16-97<br>Alarm Word 3|
 |17|00020000|131072|Internal fault (A38)|KTY error|–|
 |18|00040000|262144|Brake overload (A26)|Fans error|–|
 |19|00080000|524288|U phase loss (A30)|ECB error|–|
@@ -369,9 +368,12 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 |28|10000000|268435456|Option change (A67)|Reserved|Sensor 2|
 |29|20000000|536870912|Drive initialized<br>(A80)|Feedback fault (A61,<br>A90)|Sensor 1|
 |30|40000000|1073741824|Safe stop (A68)|PTC 1 Safe Stop<br>(A71)|Load|
-|31<br>**able 89: Descri**|80000000<br>**ption of Warning Word**|2147483648|Mech. brake low<br>(A63|Dangerous failure<br>(A72)|Stator|
-|**Bit**|**Hex**|**Dec**|**Warning word**|**Warning word 2**|**Warning word 3**|
-||||**Parameter**16-92<br>Warning Word|**Parameter**16-93<br>Warning Word 2|**Parameter**16-98<br>Warning Word 3|
+|31|80000000|2147483648|Mech. brake low<br>(A63|Dangerous failure<br>(A72)|Stator|
+
+**Table 89: Description of Warning Word**
+
+|**Bit**|**Hex**|**Dec**|**Warning word**<br>**Parameter** 16-92<br>Warning Word|**Warning word 2**<br>**Parameter** 16-93<br>Warning Word 2|**Warning word 3**<br>**Parameter** 16-98<br>Warning Word 3|
+|---|---|---|---|---|---|
 |0|00000001|1|Brake check (W28)|Start delayed|Temp. input error|
 |1|00000002|2|Pwr.card temp (A69)|Stop delayed|–|
 |2|00000004|4|Earth fault (W14)|Reserved|Internal fan warning|
@@ -382,8 +384,6 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 |7|00000080|128|Motor th over (W11)|Reserved|EmcymodeActive|
 |8|00000100|256|Motor ETR over<br>(W10)|Reserved|EmcymodeHasBeen-<br>Active|
 |9|00000200|512|Inverter Overld (W9)|Discharge high|EmcymodeLimits ac-<br>tive|
-
-**Table 89: Description of Warning Word**
 
 <span id="page-724"></span>
 
@@ -420,7 +420,7 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 
 |**Bit**|**Hex**|**Dec**|**Ext. status word**<br>**Parameter**16-94<br>Ext. Status Word|**Ext. status word 2**<br>**Parameter**16-95<br>Ext. Status Word 2|**Ext. status word 3**<br>**Parameter**16-99<br>Ext. Status Word 3|
 |---|---|---|---|---|---|
-|**Extended St**|**atus Word**|||||
+|**Extended Status Word**||||||
 |0|00000001|1|Ramping|Off|High pressure stop|
 |1|00000002|2|AMA running|Hand/auto|Low pressure stop|
 |2|00000004|4|Start CW/CCW<br>start_possible is ac-<br>tive, when the DI se-<br>lections [12] OR [13]<br>are active and the<br>requested direction<br>matches the refer-<br>ence sign|–|Defrost|

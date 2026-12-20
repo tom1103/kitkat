@@ -28,17 +28,17 @@ La fonction sert si les affichages de valeur du signal de retour de la vitesse s
 
 <span id="page-34"></span>
 
-|8-08|Filtrage afficha|ge|
+|8-08|Filtrage affichage||
 |---|---|---|
 |La fo<br>la vi<br>si la<br>est r<br>Opt|nction sert si les a<br>tesse sur le bus de<br>fonction est néces<br>equis pour que les<br>ion:|ffichages de valeur du signal de retour de<br>terrain sont fluctuants. Sélectionner filtré<br>saire. Un cycle de mise hors/sous tension<br>modifications soient prises en compte.<br>Fonction:|
 |||16-22 Couple [%]<br>16-25 Couple [Nm] élevé|
-|8-10|Profil mot con|trôle|
+|8-10|Profil mot contrôle||
 |Séle<br>corre<br>vala<br>visib<br>le va<br>pass<br>est p|ctionner l'interprét<br>spondant au bus<br>bles pour le bus d<br>les sur l'affichage<br>riateur de fréquen<br>e en état d'erreur<br>erdu.|ation des mots de contrôle et d'état<br>de terrain installé. Seules les sélections<br>e terrain installé à l'emplacement A sont<br>LCP. Si le paramètre est modifié alors que<br>ce fonctionne, le variateur de fréquence<br>et le contrôle du variateur de fréquence|
-|Opti|on:|Fonction:|
+|Option:||Fonction:|
 |[0]*|Profil|FC|
-|[7]|CANo|pen DSP 402|
-|8-13|Mot état confi|gurable|
-|Opti|on:|Fonction:|
+|[7]|CANopen DSP 402||
+|8-13|Mot état configurable||
+|Option:||Fonction:|
 |||Ce paramètre permet la configuration des<br>bits 12 à 15 du mot d'état.|
 |[0]|Pas de fonction||
 |[1]*|Profil par défaut|La fonction correspond au profil par<br>défaut sélectionné au par.8-10 Profil de<br>ctrl.|
@@ -52,9 +52,9 @@ La fonction sert si les affichages de valeur du signal de retour de la vitesse s
 |[15]|État IN33|Le bit indique l'état de la borne 33.<br>"0" indique que la borne est basse<br>"1" indiqueque la borne est élevée|
 |[16]|État T37 DI|Le bit indique l'état de la borne 37.<br>"0" indique que T37 est bas (arrêt de<br>sécurité)<br>"1" indiqueque T37 est élevé (normal)|
 
-|8-1|3  Mot état conf|igurable|
+|8-1|3  Mot état configurable||
 |---|---|---|
-|Opt|ion:|Fonction:|
+|Option:||Fonction:|
 |[21]|Avertis.<br>thermiq.|L'avertissement thermique s'allume<br>lorsque la limite de température est<br>dépassée dans le moteur, le variateur de<br>fréquence, la résistance de freinage ou la<br>thermistance.|
 |[30]|Défaut frein.<br>(IGBT)|La sortie est de niveau logique 1 en cas<br>de court-circuit de l'IGBT frein. Cette<br>fonction sert à protéger le variateur de<br>fréquence en cas de panne des modules<br>de freinage. Utiliser la sortie/le relais pour<br>couper la tension secteur du variateur de<br>fréquence.|
 |[40]|Horsplage réf.||
@@ -71,9 +71,9 @@ La fonction sert si les affichages de valeur du signal de retour de la vitesse s
 
 <span id="page-35"></span>
 
-|8-13|Mot état confi|gurable|8-14|Mot contr|ôle configurable|
+|8-13|Mot état configurable||8-14|Mot contrôle configurable||
 |---|---|---|---|---|---|
-|Opti|on:|Fonction:|Opti|on:|Fonction:|
+|Option:||Fonction:|Option:||Fonction:|
 |[74]|Règle logique 4|Voir groupe de paramètres 13-4*. Si Règle<br>logique 4 est évaluée comme étant TRUE<br>(VRAI), la sortie augmente. Sinon, elle est|[2]|CTW OK<br>actif état<br>bas||
 |||basse.|[3]|Safe Option||
 |[75]|Règle logique 5|Voir groupe de paramètres 13-4*. Si Règle||Reset||
@@ -88,8 +88,8 @@ La fonction sert si les affichages de valeur du signal de retour de la vitesse s
 |[82]|Sortie digitale C|Voir le par.13-52 Action contr. logique|||uniquement si Mode Config. est réglé sur|
 |||<br>avancé. L'entrée augmente dès lors que|||Boucl.ouv. vit. PID ét. ou Boucl.ferm.vit.PID ét.|
 |||l'action de logique avancée[40] Déf. sort.||||
-|||dig. C hautest exécutée. L'entrée diminue|8-50|Sélect.rou|e libre|
-|||dès lors que l'action de logique avancée|Opti|on:|Fonction:|
+|||dig. C hautest exécutée. L'entrée diminue|8-50|Sélect.roue libre||
+|||dès lors que l'action de logique avancée|Option:||Fonction:|
 |||[34] Déf. sort. dig. C basest exécutée.|||Sélectionner la commande de la fonction roue|
 |[83]|Sortie digitale D|Voir le par.13-52 Action contr. logique<br>avancé. L'entrée augmente dès lors que|||libre via les bornes (entrées digitales) et/ou via<br>le bus de terrain.|
 |||l'action de logique avancée[41] Déf. sort.<br>dig. D hautest exécutée. L'entrée diminue<br>dès lors que l'action de logique avancée|[0]|Entrée dig.|Active l'ordre de démarrage via une entrée<br>digitale.|
@@ -101,14 +101,14 @@ La fonction sert si les affichages de valeur du signal de retour de la vitesse s
 |[85]|Sortie digitale F|Voir le par.13-52 Action contr. logique||bus|de terrain/port de communication série OU via<br>'|
 |||'|||lune des entrées digitales.|
 |||avancé. Lentrée augmente dès lors que||||
-|||l'action de logique avancée[43] Déf. sort.|8-51|Sélect. arr|êt rapide|
+|||l'action de logique avancée[43] Déf. sort.|8-51|Sélect. arrêt rapide||
 |||dig. F hautest exécutée. L'entrée diminue<br>dès lors que l'action de logique avancée|<br>Sélec|<br>tionner la co|<br>mmande de la fonction d'arrêt rapide via les|
-|||<br>|born|es (entrées d|igitales) et/ou le bus de terrain.|
+|||<br>|bornes (entrées digitales) et/ou le bus de terrain.|||
 |||[37] Déf. sort. dig. F basest exécutée.|<br>Oti|<br>on:|<br>Fonction:|
 |8-14|Mot contrôle|configurable|p<br>[0]||Entrée di|
-|Opti|on:<br>F|onction:|[1]||g.<br>Bus|
+|Option:<br>Fonction:|||[1]||g.<br>Bus|
 ||Sé<br>|lection du mot de contrôle bit 10 s'il est<br>|[2]||Digital et bus|
-||ac|tif à l'état bas ou haut.|[3]*||Digital ou bus|
+||actif à l'état bas ou haut.||[3]*||Digital ou bus|
 |[0]|Aucun|||||
 |[1]*|Profil par<br>défaut|||||
 

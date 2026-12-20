@@ -782,7 +782,7 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 |**Index**|**Name**|**Num**|**Min**|**Max**|**Default**|**Unit**|**Reso**|**Handling**<br>**Type **|**Data**<br>**Type **|
 |---|---|---|---|---|---|---|---|---|---|
 |2.9.8.1|HMI Connection Loss|5420|0|11|10||1|Config|UINT|
-|**6.3.9.9**|**Cooling Fa**|**n Supe **|**rvision**|||||||
+|**6.3.9.9**|**Cooling Fan Supervision**|||||||||
 |**Index**|**Name**|**Num**|**Min**|**Max**|**Default**|**Unit**|**Reso**|**Handling**<br>**Type **|**Data**<br>**Type **|
 |2.9.9.1|Main Fan Fail Response|2939|0|11|3||1|Config|UINT|
 |2.9.9.2|Internal Fan Fail Response|2940|0|11|3||1|Config|UINT|

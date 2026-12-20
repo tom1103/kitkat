@@ -225,9 +225,11 @@ View the actual position in user unit.
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Int32|**Change during operation:**|True|
-|4-52 Actual Mast<br>**Default value:**|er Position<br>0|**Parameter type:**|Readout|
 
 ### 34-52 Actual Master Position
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
 
 ![](../_img/p0674-19.png){width=701px}
 
@@ -240,11 +242,11 @@ View the actual position in user unit.
 |**Default value:**|0|**Parameter type:**|Readout|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Int32|**Change during operation:**|True|
-|34-54 Master Inde|x Position|||
+|34-54 Master Index Position||||
 |**Default value:**|0|**Parameter type:**|Readout|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Int32|**Change during operation:**|True|
-|34-55 Curve Positi|on|||
+|34-55 Curve Position||||
 |**Default value:**|0|**Parameter type:**|Readout|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Int32|**Change during operation:**|True|
@@ -270,7 +272,7 @@ Readout of the error between the calculated command position and the actual posi
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
 |**Data type:**|Int32|**Change during operation:**|True|
-|34-59 Actual Mast|er Velocity|||
+|34-59 Actual Master Velocity||||
 
 |**Default value:**|0|**Parameter type:**|Readout|
 |---|---|---|---|
@@ -284,22 +286,28 @@ Readout of the error between the calculated command position and the actual posi
 |**Default value:**|0|**Parameter type:**|Readout|
 |---|---|---|---|
 |**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>4-61 Axis Status|Int32|**Change during operation:**|True|
-|**Default value:**|0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>4-62 Program Stat|Int32<br>us|**Change during operation:**|True|
-|**Default value:**|0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**<br>4-64 MCO 302 Sta|Int32<br>tus|**Change during operation:**|True|
-|**Default value:**|0|**Parameter type:**|Readout|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+|**Data type:**|Int32|**Change during operation:**|True|
 
 ### 34-61 Axis Status
 
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Int32|**Change during operation:**|True|
+
 ### 34-62 Program Status
 
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Int32|**Change during operation:**|True|
+
 ### 34-64 MCO 302 Status
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
 
 ### 34-65 MCO 302 Control
 

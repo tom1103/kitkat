@@ -115,7 +115,7 @@ The Temperature & Analog I/O option measures the resistance between the input te
 
 **Table 67: Cable Diameter and Measurement Accuracy**
 
-|**Sensor type**|**Measurement**|**Cable diamete**|**r**||||
+|**Sensor type**|**Measurement**|**Cable diameter**|||||
 |---|---|---|---|---|---|---|
 ||**range [°C (°F)]**|**0.25 mm**<sup>**2**</sup>|**0.50 mm**<sup>**2**</sup>|**0.75 mm**<sup>**2**</sup>|**1.00 mm**<sup>**2**</sup>|**1.50 mm**<sup>**2**</sup>|
 |||**(24 AWG)**|**(22 AWG)**|**(20 AWG)**|**(18 AWG)**|**(16 AWG)**|
@@ -171,15 +171,17 @@ Shows the actual value of the terminal.
 
 <span id="page-106"></span>
 
-|**Data Type:**<br>REAL<br>9.3.4 T14 Analog Output Value<br>erminal 14 physical measurement.|**Access Type:**|Read Only|
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (0 — 20)|
-|**Parameter Number:**<br>8067|**Unit:**|–|
-|**Data Type:**<br>REAL|**Access Type:**|Read Only|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+|---|---|---|---|
 
 ##### P 9.3.4 T14 Analog Output Value
 
 Terminal 14 physical measurement.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0 — 20)|
+|---|---|---|---|
+|**Parameter Number:**|8067|**Unit:**|–|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
 
 ##### P 9.3.5 T16 Analog Output Value
 
@@ -657,12 +659,14 @@ Select the mode for the terminal.
 
 |**Parameter Number:**|4049|**Unit:**|–|
 |---|---|---|---|
-|**Data Type:**<br>he following are the s|UINT<br>elections for the parameter.|**Access Type:**|Read/Write|
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|0|Inactive|The terminal is not used.||
-|7|Temperature input|Configures the terminal as te|mperature sensor input.|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Inactive|The terminal is not used.||
+|7|Temperature input|Configures the terminal as temperature sensor input.||
 
 ##### P 9.6.1.2 T8 Temperature Sensor Type
 

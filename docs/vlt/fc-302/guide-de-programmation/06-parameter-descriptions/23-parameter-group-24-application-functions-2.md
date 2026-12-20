@@ -257,22 +257,22 @@ In emergency mode closed-loop operation, feedback is requested for the internal 
 
 <span id="page-619"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[4]|Frequency input 33||
-|[7]|Analog input X30/11||
-|[8]|Analog input X30/12||
-|[16]|Analog input X49/1||
-|[17]|Analog input X49/3||
-|[18]|Analog input X49/5||
-|[99]|Normal feedback||
-|4-09 Emergency<br>**Default value:**|Mode Alarm Handling<br>[0] Trip+reset, critical alarms|**Parameter type:**<br>Option|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>False|
-|NOTE: Wa<br>occur wh|rranty-affecting alarms. Certain alarms ca<br>ile in emergency mode, the alarms are lo|n affect the lifetime of the drive. Should 1 of these ignored alarms<br>gged and stored in the emergency-mode log.|
-|NOTE: Th<br>Emergen|e setting in parameter14-20 Reset Modei<br>cy Mode).|s disregarded if emergency mode is active (see parameter group24-0*|
+|**Option**||**Name**|**Description**||
+|---|---|---|---|---|
+|[4]||Frequency input 33|||
+|[7]||Analog input X30/11|||
+|[8]||Analog input X30/12|||
+|[16]||Analog input X49/1|||
+|[17]||Analog input X49/3|||
+|[18]||Analog input X49/5|||
+|[99]||Normal feedback|||
 
 ### 24-09 Emergency Mode Alarm Handling
+
+|**Default value:**||[0] Trip+reset, critical alarms|**Parameter type:**|Option|
+|---|---|---|---|---|
+|**Setup:**||2 setups|**Conversion index:**|–|
+|**Data type:**|NOTE: Warranty-affecting alarms. Certain alarms can affect the lifetime of the drive. Should 1 of these ignored alarms<br>occur while in emergency mode, the alarms are logged and stored in the emergency-mode log.<br>NOTE: The setting in parameter 14-20 Reset Mode is disregarded if emergency mode is active (see parameter group 24-0*<br>Emergency Mode ).|Uint8|**Change during operation:**|False|
 
 Select an option to define the response to alarms when emergency mode is active and an alarm is issued.
 
@@ -497,11 +497,13 @@ Select the position source for activation of the digital CAM switch B. Digital C
 |[1]|Commanded position|||
 |[2]|Master position|||
 |[3]|Vir. master position|||
-|4-61 Axis Directi<br>**Default value:**|on B<br>[2] Both directions|**Parameter type:**|Option, Array [2]|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
 
 ### 24-61 Axis Direction B
+
+|**Default value:**|[2] Both directions|**Parameter type:**|Option, Array [2]|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
 
 Select for which speed directions digital CAM switch B is to be active.
 

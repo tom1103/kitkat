@@ -487,7 +487,7 @@ Lorsque [23] Mode commande à 3 fils est sélectionné, les paramètres suivants
 ||5.9.1||Tps rampe Jog.|3 s|380|
 |Limites de réf.|5.5.3.3||Référence maximale|50. Si[1] Amérique<br>Nordest sélec-<br>tionné pour leP 1.2.1<br>Réglages régionaux, la<br>valeur par défaut est<br>60.|303|
 ||5.5.3.4||Référence minimale|0|302|
-|D11<br>|Démarrer front m|ontant|Ordre ignoré|Démarrer front<br>montant<br>03.10||
+|D11<br>|Démarrer front montant||Ordre ignoré|Démarrer front<br>montant<br>03.10||
 |Démarrage||||Arrêter front<br>0bk1||
 |D14||||<br>descendant<br>e3||
 |Arrêt||Sens arrière|Sens|arrière||
@@ -647,10 +647,10 @@ Les valeurs limites P1 et P2 sont définies dans le Tableau 20 en fonction de l�
 
 |**Entrée**|**Mode tension AI 33**|**Mode tension AI 34**|**Mode courant AI 34**|**Entrée impulsions 18**|
 |---|---|---|---|---|
-|P1 = (valeur d’entrée mini|male, valeur de référence|minimale)|||
+|P1 = (valeur d’entrée minimale, valeur de référence||minimale)|||
 |Valeur de référence mini-<br>male|P 9.5.2.7 Val.ret./<br>réf.bas.born. 33|P 9.5.3.7 Val.ret./<br>réf.bas.born. 34|P 9.5.3.7 Val.ret./<br>réf.bas.born. 34|P 9.4.4.4 Val.ret./<br>réf.bas.born. 18|
 |Valeur d’entrée minimale|P 9.5.2.3 Ech.min.U/<br>born.33|P 9.5.3.3 Ech.min.U/<br>born.34|P 9.5.3.5 Ech.min.I/<br>born.34|P 9.4.4.2 F.bas born.18|
-|P2 = (valeur d’entrée maxi|male, valeur de référence|maximale)|||
+|P2 = (valeur d’entrée maximale, valeur de référence||maximale)|||
 |Valeur de référence maxi-<br>male|P 9.5.2.6 Val.ret./<br>réf.haut.born. 33|P 9.5.3.6 Val.ret./<br>réf.haut.born. 34|P 9.5.3.6 Val.ret./<br>réf.haut.born. 34|P 9.4.4.3 Val.ret./<br>réf.haut.born. 18|
 |Valeur d’entrée maximale|P 9.5.2.2 Ech.max.U/<br>born.33|P 9.5.3.2 Ech.max.U/<br>born.34|P 9.5.3.4 Ech.max.I/<br>born.34|P 9.4.4.1 F.haut. born.18|
 
