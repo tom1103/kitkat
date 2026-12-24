@@ -35,4 +35,4 @@ The following are the selections for the parameter.
 |0|Both Directions|Allow the motor to spin both clockwise and counterclockwise.|
 |1|Positive Direction||
 
-<span id="page-154"></span>
+<span id="page-153"></span>

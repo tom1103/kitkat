@@ -54,7 +54,7 @@ Indicates if an end-of-curve situation has occurred.
 |**Parameter Number:**|6639|**Unit:**|–|
 |**Data Type:**|BOOL|**Access Type:**|Read Only|
 
-<span id="page-217"></span>
+<span id="page-216"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -116,19 +116,19 @@ Initiate a guide to support acquiring the two speed points for a power curve.
 |---|---|---|
 |**Parameter Number:**<br>6077|**Unit:**|–|
 
-![](../../_img/p0217-21.png){width=720px}
+![](../../_img/p0216-21.png){width=701px}
 
-<span id="page-218"></span>
+<span id="page-217"></span>
 
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
-|---|---|---|---|
+|**Data Type:**<br>BOOL<br>**Access Type:**|Read/Write|
+|---|---|
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Off|The feature is disabled.||
-|1|On|||
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|Off|The feature is disabled.|
+|1|On||
 
 ### P 5.31.1.3.2 Correction Factor
 
@@ -179,7 +179,7 @@ Set the high speed value that defines the Power Curve.
 
 P 5.31.1.4.1 No-Flow Detection Mode
 
-<span id="page-219"></span>
+<span id="page-218"></span>
 
 Choose the method to detect a no-flow situation.
 
@@ -234,7 +234,7 @@ Set the on reference duration before setpoint is boosted.
 
 ### P 5.31.1.4.5 No-Flow Delay
 
-<span id="page-220"></span>
+<span id="page-219"></span>
 
 Set the time delay before No-Flow is activated after going below the No-Flow Speed Limit.
 
@@ -288,7 +288,7 @@ Enable the Dry-Run monitor.
 |**Parameter Number:**|6625|**Unit:**|–|
 |**Data Type:**|BOOL|**Access Type:**|Read/Write|
 
-<span id="page-221"></span>
+<span id="page-220"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -349,9 +349,9 @@ Set the minimum time that the drive stays in Sleep Mode.
 |---|---|---|
 |**Parameter Number:**<br>5042|**Unit:**|s|
 
-![](../../_img/p0221-20.png){width=720px}
+![](../../_img/p0220-20.png){width=701px}
 
-<span id="page-222"></span>
+<span id="page-221"></span>
 
 |**Data Type:**|UDINT|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -413,7 +413,7 @@ The following are the selections for the parameter.
 
 Set the time delay before the End of Curve function is activated after reaching the end of the curve.
 
-<span id="page-223"></span>
+<span id="page-222"></span>
 
 |**Default Value:**|10|**Parameter Type:**|Range (0 — 600)|
 |---|---|---|---|
@@ -470,7 +470,7 @@ Shows the status of fixed-speed pump 1. Running, Locked, Not Configured (termina
 |**Default Value:**<br>NA|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-224"></span>
+<span id="page-223"></span>
 
 |**Parameter Number:**|5340|**Unit:**|–|
 |---|---|---|---|
@@ -478,12 +478,12 @@ Shows the status of fixed-speed pump 1. Running, Locked, Not Configured (termina
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Off||
-|1|Running||
-|2|Locked||
-|3|Not Configured||
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|Off|||
+|1|Running|||
+|2|Locked|||
+|3|Not Configured|||
 
 ### P 5.31.2.1.4 Fixed-Speed Pump 2 Status
 
@@ -523,7 +523,7 @@ The following are the selections for the parameter.
 
 ### P 5.31.2.1.6 Fixed-Speed Pump 4 Status
 
-<span id="page-225"></span>
+<span id="page-224"></span>
 
 Shows the status of fixed-speed pump 4. Running, Locked, Not Configured (terminal is not configured), Off (terminal is configured but the pump is not running).
 
@@ -579,7 +579,7 @@ Shows running hours of fixed-speed pump 2.
 
 P 5.31.2.1.10 Fixed-Speed Pump 3 Running Hours
 
-<span id="page-226"></span>
+<span id="page-225"></span>
 
 Shows running hours of fixed-speed pump 3.
 
@@ -641,9 +641,9 @@ Shows the number of times the fixed-speed pump 4 has started.
 |---|---|---|
 |**Parameter Number:**<br>5360|**Unit:**|–|
 
-![](../../_img/p0226-21.png){width=701px}
+![](../../_img/p0225-21.png){width=720px}
 
-<span id="page-227"></span>
+<span id="page-226"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read Only|
 |---|---|---|---|
@@ -701,7 +701,7 @@ The following are the selections for the parameter.
 |0|Direct on Line|Select this for motors that are connected directly to the grid.|
 |1|Softstarter|Select this if the pumps are connected to a softstarter.|
 
-<span id="page-228"></span>
+<span id="page-227"></span>
 
 ## Group 5.31.2.3 Pump Configuration
 
@@ -763,7 +763,7 @@ Select the input to lock or unlock fixed-speed pump 1.
 
 Select the input to lock or unlock fixed-speed pump 2.
 
-<span id="page-229"></span>
+<span id="page-228"></span>
 
 |**Default Value:**|–|**Parameter Type:**|Selection|
 |---|---|---|---|
@@ -817,7 +817,7 @@ The following are the selections for the parameter.
 
 ### P 5.31.2.4.2 Staging Bandwidth
 
-<span id="page-230"></span>
+<span id="page-229"></span>
 
 Set the bandwidth within which the pressure is allowed to operate before staging or destaging the fixed-speed pumps.
 
@@ -878,7 +878,7 @@ Set the bandwidth within which the pressure is allowed to operate before an imme
 |**Default Value:**<br>10<br>**Parameter Type:**|Range (0 — 10000)|
 |---|---|
 
-<span id="page-231"></span>
+<span id="page-230"></span>
 
 |**Parameter Number:**<br>5329|**Unit:**|CustomProcessUnit|
 |---|---|---|

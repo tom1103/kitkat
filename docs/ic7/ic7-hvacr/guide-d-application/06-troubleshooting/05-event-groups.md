@@ -2,7 +2,7 @@
 
 The event group numbers are based on the standardized codes as stated in IEC 61800-7-201 with some additions. The groups cover the following categories:
 
-**Table 49: Event Groups**
+**Table 47: Event Groups**
 
 |**Group number**|**Category**|
 |---|---|
@@ -25,9 +25,9 @@ The event group numbers are based on the standardized codes as stated in IEC 618
 |4210h, 4220h|Temperature - Brake chopper|
 |4280h, 4281h, 42FFh|Temperature - External component|
 
-<span id="page-358"></span>
+<span id="page-367"></span>
 
-**Table 49: Event Groups -** (continued)
+**Table 47: Event Groups -** (continued)
 
 |**Group number**|**Category**|
 |---|---|
@@ -68,9 +68,9 @@ The event group numbers are based on the standardized codes as stated in IEC 618
 |8100h|Fieldbus communication|
 |81FDh|Missing fieldbus connection|
 
-<span id="page-359"></span>
+<span id="page-368"></span>
 
-**Table 49: Event Groups -** (continued)
+**Table 47: Event Groups -** (continued)
 
 |**Group number**|**Category**|
 |---|---|

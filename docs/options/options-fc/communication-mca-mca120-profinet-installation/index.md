@@ -1,0 +1,43 @@
+# MCA120 Profinet (installation)
+
+```{admonition} Document d'origine
+:class: note
+
+- **Gamme** : Options FC
+- **Type** : Manuel
+- **Langue** : Anglais
+- **Pages** : 28
+- **PDF officiel Danfoss** : <https://assets.danfoss.com/documents/latest/616400/document.pdf>
+```
+
+## Couverture et informations
+
+<span id="page-1"></span>
+
+![](_img/p0001-01.png){width=139px}
+
+### VLT® PROFINET MCA 120
+
+VLT® FC Series FC 102, FC 103, FC 202, FC 301/FC 302, VLT® Decentral Drive FCD 302
+
+![](_img/p0001-04.png){width=99px}
+
+<span id="page-2"></span>
+
+<span id="page-3"></span>
+
+<span id="page-4"></span>
+
+<span id="page-5"></span>
+
+## Sommaire
+
+```{toctree}
+:maxdepth: 2
+
+01-introduction
+02-safety
+03-installation
+04-troubleshooting
+05-appendix
+```

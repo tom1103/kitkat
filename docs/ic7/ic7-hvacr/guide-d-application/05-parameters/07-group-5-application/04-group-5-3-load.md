@@ -48,9 +48,9 @@ Set the speed above which Automatic Energy Optimization (AEO) is active.
 |**Parameter Number:**|2810|**Unit:**|Hz|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.3.3.3 AEO Minimum Magnetization
+P 5.3.3.3 AEO Minimum Magnetization
 
-<span id="page-153"></span>
+<span id="page-152"></span>
 
 Set the minimum magnetization current used by Automatic Energy Optimization (AEO).
 

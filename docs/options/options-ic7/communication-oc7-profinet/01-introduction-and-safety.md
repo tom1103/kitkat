@@ -26,6 +26,8 @@ Additional resources are available to help understand the features, and safely i
 
 - [Other supplemental publications, drawings, and guides are available at www.danfoss.com.](https://www.danfoss.com)
 
+- For applicable standards and editions, refer to the product compliance documentation available at <u>[https://www.danfoss.com/en/](https://www.danfoss.com/en/service-and-support/documentation/) [service-and-support/documentation/](https://www.danfoss.com/en/service-and-support/documentation/) → _Certificates & declarations_ .
+
 [Latest versions of Danfoss product guides are available for download at https://www.danfoss.com/en/service-and-support/](https://www.danfoss.com/en/service-and-support/documentation/) <u>[documentation/.](https://www.danfoss.com/en/service-and-support/documentation/)</u>
 
 ## 1.3 Safety Symbols
@@ -50,7 +52,7 @@ Indicates information considered important, but not hazard-related (for example,
 
 <span id="page-6"></span>
 
-ISO warning symbol for general warnings ISO warning symbol for hot surfaces and burn hazard ISO warning symbol for high voltage and electric shock Symbol for indicating the required discharge time of the capacitors in the product. ISO action symbol for referring to the instructions
+ISO warning symbol for general warnings ISO warning symbol for hot surfaces and burn hazard ISO warning symbol for high voltage and electric shock Symbol for indicating the required discharge time of the capacitors in the product ISO action symbol for referring to the instructions
 
 ## 1.4 Qualified Personnel
 
@@ -195,8 +197,9 @@ The original language of this guide is English.
 
 |**Version**|**Remarks**|
 |---|---|
-|AQ408626183394, version 0201|Updated to include the Active Front End application, S2 redundancy, and parameter ac-|
-||cess handling.|
+|AQ408626183394,version 0301|Added information related to software release 26B and expanded the descriptions of the|
+||PROFIdrive-specific parameters in5.4<br>PROFIdrive Parameter Numbers<br>.|
+|AQ408626183394, version 0201|Updated to include the Active Front End application, S2 redundancy, and parameter ac-<br>cess handling.|
 ||Editorial changes.|
 |AQ408626183394, version 0101|The information in this version applies to PROFINET RT OS7PR (+BAPR).|
 

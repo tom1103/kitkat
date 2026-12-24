@@ -2,9 +2,9 @@
 
 The control panel supports the monitoring of the status and performance of the application in multiple ways. The visibility of values depends on the screen shown.
 
-This section focuses on the configurable elements. For more information about the control panel and its usage, see chapter _3.2 Control Panel_ .
+<span id="page-83"></span>
 
-<span id="page-82"></span>
+This section focuses on the configurable elements. For more information about the control panel and its usage, see chapter _3.2 Control Panel_ .
 
 The _Home_ screen and the navigation screens show a status line in the upper screen area with up to 3 status values.
 
@@ -21,7 +21,7 @@ The _Home_ screen and the navigation screens show a status line in the upper scr
 
 Configure the status line with parameter group 8.3.2 Status Line.
 
-**Table 17: Example configuration**
+**Table 16: Example configuration**
 
 |**Index**|**Name**|**Value/Setting**|
 |---|---|---|
@@ -31,11 +31,11 @@ Configure the status line with parameter group 8.3.2 Status Line.
 
 The control panel supports 2 status screens. Each of them can display up to 5 status values. The layout of the status screens depends on the number of status values. If only the 1st status value is configured, it is shown as a donut. Otherwise, the values are shown as a list.
 
-![](../../_img/p0082-08.png){width=682px}
+![](../../_img/p0083-09.png){width=682px}
 
 **Figure 67: Donut View Example**
 
-**Table 18: Donut View Example Settings**
+**Table 17: Donut View Example Settings**
 
 |**Index**|**Name**|**Value/Setting**|
 |---|---|---|
@@ -45,7 +45,7 @@ The control panel supports 2 status screens. Each of them can display up to 5 st
 |8.3.3.4|Status Value 1.4|None|
 |8.3.3.5|Status Value 1.5|None|
 
-<span id="page-83"></span>
+<span id="page-84"></span>
 
 |iC7_Application<br>Running at Reference|REM<br>14.3 Hz|bm508.10|
 |---|---|---|
@@ -56,7 +56,7 @@ The control panel supports 2 status screens. Each of them can display up to 5 st
 
 **Figure 68: List View Example**
 
-**Table 19: List View Example Settings**
+**Table 18: List View Example Settings**
 
 |**Index**|**Name**|**Value/Setting**|
 |---|---|---|

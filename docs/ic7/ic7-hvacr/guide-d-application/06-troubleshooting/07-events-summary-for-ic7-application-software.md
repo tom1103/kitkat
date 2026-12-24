@@ -26,7 +26,7 @@ The type of event: I - Info, W - Warning, F - Fault, PF - Protected Fault
 
 The reaction of the inverter (drive output) and the brake chopper: C - Coasts the motor, RC - Ramps down and coasts the motor
 
-**Table 50: Summary Table**
+**Table 48: Summary Table**
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter a**<br>**Chopper**|**nd Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x0000|5159|Valve<br>Fault De-<br>tected|A valve fault has been detected. The setpoint and<br>feedback signals indicate the valve is not responding<br>correctly.||||||
 |0x20FF|4372|Short<br>term<br>current<br>injection|Short Term Current Injection has started. The Grid<br>Converter might trip if the time limit is exceeded.|X|X||C||
 
-<span id="page-361"></span>
+<span id="page-370"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x2311|4369|Output<br>Current<br>High 1|The output current of the drive has exceeded its nor-<br>mal range. Shock load or too fast acceleration with<br>high-inertia loads can cause this fault. Check that the<br>motor size matches the drive and the motor data is<br>correct. Check that the motor shaft can be turned.|X|X||C||
 |0x2311|4375|Exces-<br>sive Cur-<br>rent<br>Limiting|The output current of the drive has exceeded the<br>current limit multiple times. Check that the motor<br>size matches the drive and the motor data is correct.<br>Check that the motor shaft can be turned.|X|X||C||
 
-<span id="page-362"></span>
+<span id="page-371"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -71,7 +71,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x23FF|4175|Motor<br>Discon-<br>nected|The motor is disconnected.|X|X||C||
 |0x23FF|4176|Missing<br>Motor<br>Phase|A missing motor phase is detected. Check motor,<br>motor cables, and connections.|X|X||C||
 
-<span id="page-363"></span>
+<span id="page-372"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter a**<br>**Chopper**|**nd Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x3211|4144|DC-link<br>Voltage<br>High 2|The voltage of the DC link is above the normal oper-<br>ating range and has reached a critical level. Can be<br>caused by too fast motor braking or grid transients.<br>Increase deceleration time, enable the overvoltage<br>controller, use AC brake, or use a brake resistor while<br>braking.|X|X||C|C|
 |0x3211|4710|DC-link<br>Voltage<br>High<br>AFE|The voltage of the DC link, measured by the AFE, is<br>above the normal operating range and has reached<br>a critical level.|X|X||C|C|
 
-<span id="page-364"></span>
+<span id="page-373"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -105,7 +105,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x4220|4106|Brake<br>Chopper<br>Temp.<br>Low|The temperature of the brake chopper heat sink is<br>too low. Check the ambient temperature. Increase<br>the ambient temperature or consider an external<br>heater to increase the temperature around the drive.|X|X||C|C|
 |0x4280|5132|Temp.<br>Protec-<br>tion 1|Temperature protection 1 is triggered. The tempera-<br>ture has exceeded the configured value.|X|X||RC||
 
-<span id="page-365"></span>
+<span id="page-374"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -123,7 +123,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x42FF|4202|Power<br>Option<br>Temp.<br>Low|The temperature of a power option component is to<br>low. Check the ambient temperature. Increase the<br>ambient temperature or consider an external heater<br>to increase the temperature around the power op-<br>tion.|X|X||RC|C|
 |0x42FF|4203|Power<br>Option<br>Temp.<br>Limit|The temperature of a power option component is<br>at the upper limit of the normal temperature. Check<br>the cooling conditions. Reduce the load or the ambi-<br>ent temperature.|X|||||
 
-<span id="page-366"></span>
+<span id="page-375"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -139,7 +139,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x4310|4114|Rectifier<br>Temp.<br>High 1|The temperature of the rectifier heat sink has ex-<br>ceeded the normal temperature range. Check cool-<br>ing and heat sink conditions. Reduce the output<br>power (torque, speed) or the ambient temperature.|X|X||C|C|
 |0x4310|4115|Rectifier<br>Temp.<br>High 2|The temperature of the rectifier heat sink has<br>reached a critical level. Check cooling and heat<br>sink conditions. Reduce the output power (torque,<br>speed) or the ambient temperature.|X|X||C|C|
 
-<span id="page-367"></span>
+<span id="page-376"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -155,7 +155,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x43FE|4120|Control<br>Board<br>Temp.<br>Low|The temperature of the control board is below the<br>normal temperature range. The drive is operated at<br>a too low ambient temperature. Check the ambient<br>temperature. Increase the ambient temperature or<br>consider an external heater to increase the tempera-<br>ture at the drive.|X|X||C|C|
 |0x43FE|4121|Control<br>Board<br>Temp.<br>Limit|The temperature of the control board is at the upper<br>limit of the normal temperature range. Check cool-<br>ing conditions and load of the control board. Reduce<br>the load on the control board or the ambient tem-<br>perature.|X|||||
 
-<span id="page-368"></span>
+<span id="page-377"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -169,7 +169,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x43FF|4132|IGBT<br>temper-<br>ature<br>delta|There is a temperature imbalance between 1 or<br>more IGBTs.|X|X||C|C|
 |0x43FF|4840|Rectifier<br>Temp.<br>Maxi-<br>mum<br>Imbal-<br>ance|There is an imbalance between one or more of the<br>rectifier power module temperatures.|X|X||C|C|
 
-<span id="page-369"></span>
+<span id="page-378"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -188,7 +188,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x51FF|4645|Power<br>Board<br>Supply<br>Fault|A power supply fault on the power board is de-<br>tected.|||X|C|C|
 |0x51FF|4646|Power<br>Supply<br>Voltage|A power supply voltage is outside its normal operat-<br>ing range.|||X|C|C|
 
-<span id="page-370"></span>
+<span id="page-379"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -207,7 +207,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x5530|4790|Control<br>Data Er-<br>ror|A data error is detected in the control data database<br>EEPROM.|X|||||
 |0x5530|4791|Invalid<br>PUD|A data error is detected in the power unit database<br>EEPROM.||X||C||
 
-<span id="page-371"></span>
+<span id="page-380"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -227,7 +227,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x6100|4834|Node<br>Missing|A previously commissioned node is no longer avail-<br>able. The drive is waiting for the node to be avail-<br>able. If the node has been removed, recommission<br>the drive.|X|||||
 |0x6100|4851|Restart<br>Re-<br>quired|A configuration change requires a soft-cycle or<br>power-cycle to take effect. Modulation is inhibited.|X|||C|C|
 
-<span id="page-372"></span>
+<span id="page-381"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -244,7 +244,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x6181|4981|Invalid<br>Digital<br>Output<br>Selec-<br>tion|The selected slot and/or terminal is not valid.|X|||||
 |0x6181|4982|Invalid<br>Analog<br>Input<br>Selec-<br>tion|The selected slot and/or terminal is not valid.|X|||||
 
-<span id="page-373"></span>
+<span id="page-382"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -261,7 +261,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x6181|4992|Analog<br>Input<br>Stopped|The slot and terminal selected by the input are valid<br>and the value for the terminal has previously been<br>received, but the terminal value is no longer being<br>reported. The value is frozen at the last known mea-<br>surement.|X|||||
 |0x6181|4993|Analog<br>Output<br>Stopped|The slot and terminal selected by the output are<br>valid, and the terminal was previously functioning,<br>but control has been lost.|X|||||
 
-<span id="page-374"></span>
+<span id="page-383"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -277,7 +277,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x61FB|4602|Option<br>Commu-<br>nication<br>Fault|A fault in the communication with an option is de-<br>tected. Cycle power, check that the option is prop-<br>erly installed, contact the Danfoss supplier or the<br>service department if the fault persists. Note the<br>event number for further troubleshooting directions.||X||C|C|
 |0x61FB|4607|Internal<br>Commu-<br>nication<br>Fault|An internal communication fault is detected. Cy-<br>cle power, check the wiring if applicable, contact<br>the Danfoss supplier or the service department if<br>the fault persists. Note the event number for further<br>troubleshooting directions.||X||C|C|
 
-<span id="page-375"></span>
+<span id="page-384"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -292,7 +292,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x61FC|4858|Internal<br>Fault|An internal fault is detected. The power system has<br>not received the required reference for modulation.<br>Cycle power, check the wiring if applicable, contact<br>the Danfoss supplier or the service department if<br>the fault persists. Note the event number for further<br>troubleshooting directions.|X|X||C||
 |0x61FC|4859|Internal<br>Fault|An internal fault (connection from power system)<br>is detected. Cycle power, check the internal wiring,<br>contact the service provider if the fault persists. Note<br>the event number for further troubleshooting direc-<br>tions.|X|X||C||
 
-<span id="page-376"></span>
+<span id="page-385"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -309,7 +309,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x6320|5301|Invalid<br>Control<br>Config.|An invalid control configuration is preventing opera-<br>tion.|X|X||C||
 |0x6320|5302|Start<br>Blocked|Start of the motor is blocked. Check the Motor Ctrl.<br>Ready Status Word for the cause.|X|X||C||
 
-<span id="page-377"></span>
+<span id="page-386"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter a**<br>**Chopper**|**nd Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -326,7 +326,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x7110|5206|Brake<br>Resistor<br>Test Suc-<br>cessful|The test of the brake resistor is performed success-<br>fully.|X|||||
 |0x7111|4403|Brake<br>Ch.<br>Switch<br>Shorted|A short circuit of the brake chopper switch is de-<br>tected, which can be dangerous. Disconnect power.<br>Service is required.|X|X||C||
 
-<span id="page-378"></span>
+<span id="page-387"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -343,9 +343,9 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x7120|4184|Estimat-<br>edMo-<br>torTem-<br>perature|Estimated Motor Temperature|X|X||C||
 |0x7120|4382|Blocked<br>Rotor|The rotor is blocked.|X|X||C||
 
-![](../_img/p0378-03.png){width=701px}
+![](../_img/p0387-03.png){width=720px}
 
-<span id="page-379"></span>
+<span id="page-388"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of E**<br>**I**<br>**W**|**vent**<br>**F**|**PF**|**Inverter a**<br>**Chopper**<br>**Inverter**|**nd Brake**<br>**Action**<br>**Brake**|
 |---|---|---|---|---|---|---|---|---|
@@ -362,7 +362,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x7580|5141|Control<br>Panel<br>Connec-<br>tion Lost|The connection to the control panel is lost. Control<br>via control panel is released.||||||
 |0x7580|5142|PC Con-<br>nection<br>Lost|The connection to the PC tool is lost. PC control is re-<br>leased.||||||
 
-<span id="page-380"></span>
+<span id="page-389"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -379,7 +379,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x8100|4265|Ethernet<br>Redun-<br>dancy<br>Error|Primary or backup physical path is missing.|X|||||
 |0x8100|4266|X1 Cable<br>Redun-<br>dancy|Indicates that physical path from X1 interface to the<br>controller is missing or wrongly configured.|X|||||
 
-<span id="page-381"></span>
+<span id="page-390"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type**|**of Event**||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -395,7 +395,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x81FD|4272|No Eth-<br>erNet/IP<br>Connec-<br>tion|No EtherNet/IP communication is currently estab-<br>lished. This happens before the first connection is es-<br>tablished, or if all connections have stopped (grace-<br>fully or disruptively).|X|||||
 |0x81FD|4273|No<br>Ether-<br>CAT<br>Connec-<br>tion|No EtherCAT communication is currently estab-<br>lished. This happens during start-up before the first<br>connection is established, or if all connections has<br>stopped (gracefully or disruptively).|X|||||
 
-<span id="page-382"></span>
+<span id="page-391"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of E**<br>**I**<br>**W**|**vent**<br>**F**|**PF**|**Inverter**<br>**Chopper**<br>**Inverter**|**and Brake**<br>**Action**<br>**Brake**|
 |---|---|---|---|---|---|---|---|---|
@@ -409,7 +409,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x81FE|4285|BAC-<br>net Con-<br>nection<br>Timeout|There has been no read/write requests within the<br>specified BACnet connection timeout.|X|||||
 |0x81FF|4278|Primary<br>Process<br>Data<br>Timeout|The fieldbus I/O data has not been updating any of<br>the process data monitored by the primary process<br>data monitor (Watchdog1). This can happen when<br>the fieldbus has lost control or the current trans-<br>ferred I/O data is not valid.||X||C|C|
 
-<span id="page-383"></span>
+<span id="page-392"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -428,7 +428,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0x8612|4195|Positive<br>Hard-<br>ware<br>End<br>Limit|The positioning controller detected that the drive is<br>exceeding the positive hardware end limits.|X|X||C|C|
 |0x8612|4196|Negative<br>Position<br>Limit|Motor position is outside the allowed negative<br>range (PositionMin).|X|X||C|C|
 
-<span id="page-384"></span>
+<span id="page-393"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -445,7 +445,7 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0xFF02|5701|Pre-<br>ventive<br>Mainte-<br>nance 1|Preventive Maintenance Service Request 1.|X|||||
 |0xFF02|5702|Pre-<br>ventive<br>Mainte-<br>nance 2|Preventive Maintenance Service Request 2.|X|||||
 
-<span id="page-385"></span>
+<span id="page-394"></span>
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**||**Inverter**<br>**Chopper**|**and Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|
@@ -461,7 +461,9 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0xFF06|5901|Logic In-<br>put Error|Configured input function reports an error.|X||||
 |0xFF06|5902|Logic<br>Output<br>Error|Configured output function reports an error.|X||||
 
-<span id="page-386"></span>
+<span id="page-395"></span>
+
+iC7 Series HVACR > Application Guide > Troubleshooting
 
 |**Group Num-**<br>**ber (Hex)**|**Number**<br>**(Deci-**<br>**mal)**|**Display**<br>**Name**|**Description**|**Type of Event**|||**Inverter a**<br>**Chopper**|**nd Brake**<br>**Action**|
 |---|---|---|---|---|---|---|---|---|
@@ -469,4 +471,4 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 |0xFF06|5903|Logic<br>Block<br>Config-<br>uration<br>Error|Logic block configuration is incorrect.|X|||||
 |0xFF06|5904|Logic<br>State Er-<br>ror|Logic state handling reports an error.|X|||||
 
-<span id="page-387"></span>
+<span id="page-396"></span>

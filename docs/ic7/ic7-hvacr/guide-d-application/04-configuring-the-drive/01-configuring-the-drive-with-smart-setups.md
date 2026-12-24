@@ -26,13 +26,9 @@ Three key applications are covered:
 
 (see also the configuration example <u>Speed Control 2: Basic Speed Control with 4 Preset References)</u>
 
-- Process Control
+<span id="page-45"></span>
 
-(see also the configuration example <u>Pressure Control (PID))</u>
-
-<span id="page-44"></span>
-
-![](../_img/p0044-01.png){width=682px}
+![](../_img/p0045-01.png){width=682px}
 
 * The configuration flow can be interrupted, and the settings can also be restored during the configuration flow.
 

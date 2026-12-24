@@ -7,7 +7,7 @@
 - **Type** : Guide / manuel
 - **Langue** : Anglais
 - **Pages** : 396
-- **PDF officiel Danfoss** : <https://assets.danfoss.com/documents/latest/611848/document.pdf>
+- **PDF officiel Danfoss** : <https://assets.danfoss.com/documents/latest/619369/document.pdf>
 ```
 
 ## Couverture et informations

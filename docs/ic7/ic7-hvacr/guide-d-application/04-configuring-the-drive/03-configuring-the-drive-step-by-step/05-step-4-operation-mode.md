@@ -2,15 +2,13 @@
 
 The iC7-HVACR application supports 2 different operation modes: speed control and process control.
 
-![](../../_img/p0052-14.png){width=682px}
+![](../../_img/p0053-08.png){width=682px}
 
 **Figure 49: Speed Control vs. Process Control**
 
 ### Speed control (open loop)
 
 A built-in speed controller provides accurate control of the rotational speed of the motor without requiring a feedback signal. Motor speed is determined by applying a speed reference or by setting the speed when in local mode. Open loop is also used if the frequency converter is part of a closed-loop control system based on an external PID controller providing a speed reference signal for the drive.
-
-<span id="page-53"></span>
 
 The operation mode Speed Control is used in applications when the drive is used for controlling the speed of the motor according to a given reference. The operation mode Speed Control is also used if the frequency converter is part of a closed-loop control system based on an external controller providing the speed reference signal as output.
 
@@ -28,7 +26,9 @@ Configuration steps 1 through 3 have been performed.
 
 The basic configuration for speed control in open loop is shown here. See _Configuration Examples_ for more configurations.
 
-![](../../_img/p0053-09.png){width=682px}
+<span id="page-54"></span>
+
+![](../../_img/p0054-01.png){width=682px}
 
 **Figure 50: Wiring Diagram Example - Speed Control with Integrated I/O**
 
@@ -41,8 +41,6 @@ The basic configuration for speed control in open loop is shown here. See _Confi
 
 2. Configure speed limit settings.
 
-<span id="page-54"></span>
-
 |**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
 |---|---|---|---|
 ||||**ber**|
@@ -53,11 +51,15 @@ The basic configuration for speed control in open loop is shown here. See _Confi
 
 This example assumes that advanced control place is selected in parameter 5.5.2.1 Control Place Selection (see also configuration step 2: <u>Step 2: Control Place Settings).</u>
 
+|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
+|---|---|---|---|
+||||**ber**|
+|5.5.6.20|Cmb. Speed Reference Source|Fieldbus reference, Reference 1 input|1915|
+
+<span id="page-55"></span>
+
 |**Index**|**Parameter name**|**Example setting**|**Parameter num-**<br>**ber**|
 |---|---|---|---|
-|5.5.6.2.1|Adv. Speed Reference|Fieldbus reference, Reference 1 input|1915|
-|5.5.6.2.2|Adv. Speed Reference Logic|Sum|1916|
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**<br>**ber**|
 |5.8.4.1|Speed Reference 1 Input|Integrated I/O T33|501|
 |5.8.4.3|Speed Reference 1 Maximum|50.0 Hz|1724|
 |5.8.4.4|Speed Reference 1 Minimum|0.0 Hz|1725|
@@ -69,12 +71,15 @@ This example assumes that advanced control place is selected in parameter 5.5.2.
 
 4. Configure digital inputs for commands Coast and Start.
 
-This example assumes that advanced control place is selected in parameter 5.5.2.1 Control Place Selection (see also configuration step 2: <u>Step 2: Control Place Settings).</u>
+This example assumes that combined control place is selected in parameter 5.5.2.1 Control Place Selection (see also configuration step 2: <u>Step 2: Control Place Settings).</u>
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**<br>**ber**|
+|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
 |---|---|---|---|
-|5.5.6.1.1|Advanced Start Input|Fieldbus start, Integrated I/O T13 digital<br>input|4722|
-|5.5.6.1.7|Advanced Coast Inverse Input|Fieldbus coast, Integrated I/O T16 digital<br>input|4724|
+||||**ber**|
+|5.5.6.1|Combined Start Input A|Fieldbus start|4722|
+|5.5.6.2|Combined Start Input B|Integrated I/O T13 digital input|4742|
+|5.5.6.9|Combined Coast Inverse Input A|Fieldbus coast|4724|
+|5.5.6.10|Combined Coast Inverse Input B|Integrated I/O T16 digital input|4744|
 
 5. Configure the ramp settings (acceleration and deceleration)
 
@@ -85,8 +90,6 @@ This example assumes that advanced control place is selected in parameter 5.5.2.
 6. Perform a rotation check.
 
 It is recommended to perform a rotation check to verify the direction of motor rotation and to change it when needed.
-
-<span id="page-55"></span>
 
 |**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
 |---|---|---|---|
@@ -101,7 +104,9 @@ The ramp acceleration and deceleration times can be programmed separately. All r
 
 This diagram illustrates the basic normal ramp behavior:
 
-![](../../_img/p0055-06.png){width=682px}
+<span id="page-56"></span>
+
+![](../../_img/p0056-01.png){width=682px}
 
 **Figure 51: Acceleration and Deceleration Ramps**
 
@@ -128,8 +133,6 @@ Example:
 
 2. It is possible to configure up to 4 different sets of acceleration and deceleration ramps. This can be useful if the application needs to have different acceleration and deceleration times depending on conditions.
 
-<span id="page-56"></span>
-
 The active ramp can be set directly or be set through a 2 bit pattern in the form of digital inputs or CTW bits (fieldbus). Configure the logic that decides how to select between ramps 1, 2, 3, and 4.
 
 |**Index**|**Name**|**Number**|**Impact**|
@@ -137,6 +140,8 @@ The active ramp can be set directly or be set through a 2 bit pattern in the for
 |5.8.6.1.1|Ramp Selector|1100|Select which ramp to use (1, 2, 3, or 4) or selectBit<br>Selectionto use a 2-bit pattern.|
 |5.8.6.1.2|Ramp Selection Bit 0 Input|1130|Only relevant if parameter5.8.6.1.1 Ramp Selectoris<br>set toBit Selection. Select the source that represents<br>bit 0 in the 2-bit pattern.|
 |5.8.6.1.3|Ramp Selection Bit 1 Input|1131|Only relevant if parameter5.8.6.1.1 Ramp Selectoris<br>set toBit Selection. Select the source that represents<br>bit 1 in the 2-bit pattern.|
+
+<span id="page-57"></span>
 
 Specify additional ramp times (2, 3, and 4) as per application needs.
 
@@ -147,9 +152,9 @@ Specify additional ramp times (2, 3, and 4) as per application needs.
 
 ## Initial, Final, and Check Valve Ramps
 
-Beside normal ramps, the drive supports special ramps that can be useful in pump or compressor applications, for example. These ramps are all optional. They can be illustrated as per the following image
+Beside normal ramps, the drive supports special ramps that can be useful in pump or compressor applications, for example. These ramps are all optional, and are available in parameter group 5.8 Pump Ramps. Their function is illustrated in the following image
 
-![](../../_img/p0056-07.png){width=682px}
+![](../../_img/p0057-05.png){width=682px}
 
 **Figure 52: Special Ramps**
 
@@ -163,17 +168,17 @@ Beside normal ramps, the drive supports special ramps that can be useful in pump
 
 Normal ramps have been configured.
 
-<span id="page-57"></span>
-
-#### Special ramp configuring steps:
+Special ramp configuring steps:
 
 1. Configure the following parameters to enable the ramps desired.
+
+<span id="page-58"></span>
 
 |**Index**|**Name**|**Number**|**Impact**|
 |---|---|---|---|
 |5.8.6.7.1|Initial Ramp Time|1460|Specifies the ramp time from 0 to the minimum<br>speed limit, configured with parameter5.8.3.3<br>Minimum Speed Limit. 0 means that the initial ramp<br>is disabled.|
 |5.8.6.7.2|Final Ramp Time|1461|Specifies the ramp time from the check valve speed<br>limit, configured with parameter5.8.6.7.4 Check<br>Valve Speed Limit, to 0.|
-||||NOTE: If a check valve ramp is not configured, the<br>final ramp defines the ramp time from the minimum<br>speed limit, configured with5.8.3.3 Minimum Speed<br>Limit, to 0.|
+||||IMPORTANT: If a check valve ramp is not configured,<br>the final ramp defines the ramp time from the minimum<br>speed limit, configured with5.8.3.3 Minimum Speed<br>Limit, to 0.|
 |5.8.3.3|Minimum Speed Limit|1722|Defines the minimum speed limit of the application.<br>The application must not run slower than this limit<br>under normal circumstances.|
 |5.8.6.7.3|Check Valve Ramp Time|1462|Specifies the ramp time from the minimum speed<br>limit, configured with parameter5.8.3.3 Minimum<br>Speed Limit, to a specific check valve speed,<br>configured with parameter5.8.6.7.4 Check Valve<br>Speed Limit. 0 means that the final ramp is disabled.|
 |5.8.6.7.4|Check Valve Speed Limit|1463|The speed limit at which the check valve ramp is de-<br>activated.|
@@ -188,9 +193,9 @@ The example in this section describes the extra configurations required to set u
 
 NOTE: The HVACR software supports up to 3 independent feedback signals for calculating 1 resulting feedback value to be used for the process control, or as individual feedback signals for multi-zone control. The required parameters are in parameter group 5.10.4 Feedback and parameter group 5.10.8 Multi Zone.
 
-<span id="page-58"></span>
+<span id="page-59"></span>
 
-![](../../_img/p0058-01.png){width=682px}
+![](../../_img/p0059-01.png){width=682px}
 
 **Figure 53: Process Controller**
 
@@ -200,7 +205,7 @@ This configuration setup contains the following features:
 
 - A potentiometer to adjust the setpoint, and a switch for the start signal which is connected to digital input 1 (terminal 13) on the Integrated I/O. See the following wiring drawing example.
 
-![](../../_img/p0058-06.png){width=682px}
+![](../../_img/p0059-06.png){width=682px}
 
 **Figure 54: Wiring Diagram Example - Process Control with Integrated I/O**
 
@@ -212,7 +217,7 @@ To set up the drive for process control according to the preceding illustration,
 
 3. Set the operation mode to process control and select the process unit.
 
-<span id="page-59"></span>
+<span id="page-60"></span>
 
 |**Index**|**Parameter name**|**Recommended settings**|**Parameter num-**|
 |---|---|---|---|
@@ -225,15 +230,14 @@ To set up the drive for process control according to the preceding illustration,
 |**Index**|**Parameter name**|**Recommended settings**|**Parameter num-**|
 |---|---|---|---|
 ||||**ber**|
-|5.5.6.2.6|Adv. Process Reference|Fieldbus reference/Reference 1 input|6054|
-|5.5.6.2.7|Adv. Process Reference Logic|Source 2|6045|
+|5.5.6.20|Cmb. Process Reference Source|Fieldbus reference/Reference 1 input|6054|
 
 5. Adjust settings for the process reference and for the feedback according to the application. In this example, the operating range is 0–4 bar.
 
 |**Index**|**Parameter name**|**Example setting**|**Parameter num-**<br>**ber**|
 |---|---|---|---|
-|5.10.3.1|Process Reference Max Limit.|4 bar|6013|
-|5.10.3.2|Process Reference Min Limit.|0 bar|6014|
+|5.10.2.4|Process Input Max Limit.|4 bar|6013|
+|5.10.2.5|Process Input Min Limit.|0 bar|6014|
 |5.10.3.3|Process Reference 1 Input|Integrated I/O T33 Analog Input|6025|
 |5.10.4.1|Feedback Mode|Feedback 1|6008|
 |5.10.4.2|Feedback 1 Type|Analog Feedback Terminal|6021|
@@ -243,7 +247,7 @@ To set up the drive for process control according to the preceding illustration,
 
 6. Configure the electrical characteristics of the analog input terminals 33 and 34 for reference and feedback.
 
-**Table 13: Terminal 33 Settings**
+**Table 12: Terminal 33 Settings**
 
 |**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
 |---|---|---|---|
@@ -252,7 +256,7 @@ To set up the drive for process control according to the preceding illustration,
 |9.5.2.3|T33 Minimum Value|0 V|2272|
 |9.5.2.4|T33 Maximum Value|10 V|2271|
 
-**Table 14: Terminal 34 Settings**
+**Table 13: Terminal 34 Settings**
 
 |**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
 |---|---|---|---|
@@ -263,21 +267,23 @@ To set up the drive for process control according to the preceding illustration,
 
 7. To ensure optimum control performance for the system, perform auto-tuning of the process controller. The optimization of the settings is for the reference or a typical reference of the system.
 
-<span id="page-60"></span>
+<span id="page-61"></span>
+
+iC7 Series HVACR > Application Guide > Configuring the Drive
 
 |**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
 |---|---|---|---|
 ||||**ber**|
+|5.10.7.1|Process Controller Auto Tuning|Enabled|6901|
 |5.10.7.2|Auto Tuning Reference|2.3 bar|6902|
-||Process Controller Auto Tuning|Enabled|6901|
 
-NOTE: Default settings do not require modification before performing auto tuning.
+IMPORTANT: Default settings do not require modification before performing auto tuning.
 
-NOTE: Parameter 5.10.7.1 Process Controller Auto Tuning is disabled automatically after auto tuning is completed.
+IMPORTANT: Parameter 5.10.7.1 Process Controller Auto Tuning is disabled automatically after auto tuning is completed.
 
 8. To start auto-tuning, apply a start signal to terminal 13 of the Integrated I/O.
 
-NOTE: If the start signal has been removed after completing auto-tuning, a new start signal is required to start the application.
+IMPORTANT: If the start signal has been removed after completing auto-tuning, a new start signal is required to start the application.
 
 9. In applications like pressure control with centrifugal fans or pumps, additional energy savings can be achieved by using the Automatic Energy Optimization (AEO) function. To use this feature, configure the following parameters:
 

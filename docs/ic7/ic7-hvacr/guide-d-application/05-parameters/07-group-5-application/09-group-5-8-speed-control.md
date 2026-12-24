@@ -59,9 +59,9 @@ Shows the value of speed reference before the ramp generator.
 |---|---|---|
 |**Parameter Number:**<br>6049|**Unit:**|Hz|
 
-![](../../_img/p0175-23.png){width=720px}
+![](../../_img/p0174-23.png){width=701px}
 
-<span id="page-176"></span>
+<span id="page-175"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 |---|---|---|---|
@@ -115,7 +115,7 @@ Select an output terminal for the absolute speed reference, scaled between 0 and
 
 NOTE: Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Integrated I/O is called Integrated I/O T13 in the selection list of this parameter.
 
-<span id="page-177"></span>
+<span id="page-176"></span>
 
 ### P 5.8.1.14 Output Frequency Output
 
@@ -174,9 +174,9 @@ Set the speed value which activates the high speed fault after a delay.
 |---|---|---|
 |**Parameter Number:**<br>1201|**Unit:**|Hz|
 
-![](../../_img/p0177-21.png){width=720px}
+![](../../_img/p0176-21.png){width=701px}
 
-<span id="page-178"></span>
+<span id="page-177"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -226,15 +226,15 @@ Set the delay after which a fault is issued if speed drops below the level set f
 |**Parameter Number:**|1206|**Unit:**|s|
 |**Data Type:**|UDINT|**Access Type:**|Read/Write|
 
+<span id="page-178"></span>
+
+Group 5.8.4 Speed Reference
+
+![](../../_img/p0178-02.png){width=682px}
+
+**Figure 85: Reference Handling for Speed Control**
+
 <span id="page-179"></span>
-
-## Group 5.8.4 Speed Reference
-
-![](../../_img/p0179-02.png){width=682px}
-
-**Figure 86: Reference Handling for Speed Control**
-
-<span id="page-180"></span>
 
 ### P 5.8.4.1 Speed Reference 1 Input
 
@@ -297,7 +297,7 @@ Select the preset reference. The preset reference can be selected as a fixed val
 |**Default Value:**<br>1 (Preset 1)|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-181"></span>
+<span id="page-180"></span>
 
 |**Parameter Number:**|702|**Unit:**|–|
 |---|---|---|---|
@@ -353,7 +353,7 @@ Set the value of the preset reference.
 |**Parameter Number:**|706|**Unit:**|Hz|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-182"></span>
+<span id="page-181"></span>
 
 ### P 5.8.4.12 Preset Speed 5
 
@@ -411,10 +411,9 @@ Select the digital input used as bit 1 for addressing the preset reference.
 
 Select the digital input used as bit 2 for addressing the preset reference.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
+**Default Value:** – **Parameter Type:** Selection
 
-<span id="page-183"></span>
+<span id="page-182"></span>
 
 |**Parameter Number:**<br>713|**Unit:**|–|
 |---|---|---|
@@ -455,13 +454,15 @@ When enabling the freeze reference feature, the reference is frozen to the actua
 
 When reaching the upper or lower speed limits of the drive, the freeze reference is not further increased or decreased in the limited direction. If the drive is configured for both rotation directions and a minimum speed has been defined, the reference bypasses the area between the positive and the negative minimum speed while Freeze Up or Freeze Down are used.
 
-<span id="page-184"></span>
+<span id="page-183"></span>
 
-![](../../_img/p0184-01.png){width=682px}
+![](../../_img/p0183-01.png){width=682px}
 
-**Figure 87: Reference Freeze Example**
+**Figure 86: Reference Freeze Example**
 
-![](../../_img/p0184-03.png){width=696px}
+|1<br>Freeze Up/Down Ramp Time|2<br>Freeze Up/Down Ramp Delay|
+|---|---|
+|3<br>Freeze Up/Down Step Delta||
 
 ### P 5.8.5.1 Freeze Input
 
@@ -498,7 +499,7 @@ Set the ramp time for increasing/decreasing the reference while reference freeze
 |---|---|---|
 |**Parameter Number:**<br>1003|**Unit:**|s|
 
-<span id="page-185"></span>
+<span id="page-184"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -554,7 +555,7 @@ The following are the selections for the parameter.
 |1|Ramp|Ramp increment.|
 |2|Step|Step increment.|
 
-<span id="page-186"></span>
+<span id="page-185"></span>
 
 ## Group 5.8.6 Speed Ramps
 
@@ -566,9 +567,9 @@ Ramps 1–4 can be configured as linear ramps. A linear ramp provides the motor 
 
 The following diagram illustrates how the ramp parameters are used for adjusting the ramp profiles.
 
-![](../../_img/p0186-06.png){width=696px}
+![](../../_img/p0185-06.png){width=696px}
 
-*Figure 88: Speed Ramps*
+*Figure 87: Speed Ramps*
 
 ## Group 5.8.6.1 Speed Ramp Settings
 
@@ -600,9 +601,9 @@ Select the digital input used as bit 0 addressing the speed ramp.
 |**Parameter Number:**<br>1130|**Unit:**|–|
 |**Data Type:**<br>UINT|**Access Type:**|Read/Write|
 
-![](../../_img/p0186-16.png){width=701px}
+![](../../_img/p0185-16.png){width=720px}
 
-<span id="page-187"></span>
+<span id="page-186"></span>
 
 ### P 5.8.6.1.3 Ramp Selection Bit 1 Input
 
@@ -664,7 +665,7 @@ Set the acceleration time from 0 to nominal motor speed.
 |**Parameter Number:**|1103|**Unit:**|s|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-188"></span>
+<span id="page-187"></span>
 
 ### P 5.8.6.4.3 Ramp 3 Decel. Time
 
@@ -726,7 +727,7 @@ While stopping, the check valve ramp is active from the minimum speed limit unti
 
 ### P 5.8.6.7.4 Check Valve Speed Limit
 
-<span id="page-189"></span>
+<span id="page-188"></span>
 
 The speed at which the check valve ramp is deactivated and final ramp is activated.
 
@@ -788,7 +789,7 @@ Set the bypass hysteresis speed band, low limit.
 
 P 5.8.8.6 Band 3, High Limit
 
-<span id="page-190"></span>
+<span id="page-189"></span>
 
 Set the bypass hysteresis speed band, high limit.
 

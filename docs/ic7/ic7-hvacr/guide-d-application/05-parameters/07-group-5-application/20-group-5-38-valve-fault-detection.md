@@ -9,7 +9,7 @@ Enable or disable the valve fault detection monitor.
 |**Parameter Number:**|6640|**Unit:**|–|
 |**Data Type:**|BOOL|**Access Type:**|Read/Write|
 
-<span id="page-275"></span>
+<span id="page-274"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -69,16 +69,16 @@ Indicates if a valve fault has been detected.
 |**Parameter Number:**|6645|**Unit:**|–|
 |**Data Type:**|BOOL|**Access Type:**|Read Only|
 
-![](../../_img/p0275-19.png){width=720px}
+![](../../_img/p0274-19.png){width=701px}
 
-<span id="page-276"></span>
+<span id="page-275"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
 |0|Not Detected|The situation is not detected.|
 |1|Detected|The situation is detected.|
 
-#### P 5.38.7 Valve Fault Output
+### P 5.38.7 Valve Fault Output
 
 Select an output for indicating that a valve fault is detected.
 

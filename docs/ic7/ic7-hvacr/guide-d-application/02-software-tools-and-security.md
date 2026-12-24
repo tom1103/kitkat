@@ -46,10 +46,6 @@ MyDrive® Insight is a software tool for commissioning, engineering, and monitor
 
 <span id="page-16"></span>
 
-##### Logic
-
-The Logic feature in MyDrive® Insight enables the customization and control of drives through a graphical user interface without the need for a separate programming tool. It allows for conditional controls, fault detection and diagnostics, and the creation of sequencing and interlocking logic. Programmable function blocks with inputs and outputs can be connected to control the digital or analog outputs of the drive. For more information, see _MyDrive® Insight Logic Feature Application Guide_ .
-
 ## Security
 
 The iC7 series offers a secure and tamper-proof operational environment. It is designed for hardware-based security, which underpins every security feature of the iC7 series:

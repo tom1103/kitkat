@@ -95,6 +95,12 @@ Read the Docs) : une gamme = une section, un document = un sommaire, un chapitre
 page, avec schémas, plans, tableaux, illustrations et légendes. La recherche couvre
 toutes les documentations de toutes les gammes à la même adresse, sans téléchargement.
 
+Adresse directe, publiée avec le portail par GitHub Pages à chaque fusion dans `main` :
+<https://docs.mediamesures.fr/documentation/>
+
+Pour savoir si des liens du catalogue sont périmés : `python tools/check_updates.py`
+(`--apply` remplace les anciens liens par les nouveaux).
+
 Le site est généré à partir de `data/catalog.yaml` par les scripts de
 `tools/pdf2docs/` (voir [tools/pdf2docs/README.md](tools/pdf2docs/README.md)) ;
 la configuration Read the Docs est dans `.readthedocs.yaml`.

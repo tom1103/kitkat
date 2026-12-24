@@ -4,7 +4,7 @@
 
 Shows the current active unit of the bypass panel.
 
-<span id="page-260"></span>
+<span id="page-259"></span>
 
 |**Default Value:**|NA|**Parameter Type:**|Selection|
 |---|---|---|---|
@@ -61,16 +61,16 @@ Set the output phase sequence of the panel unit. This function virtually swaps t
 |---|---|---|
 |**Parameter Number:**<br>6803|**Unit:**|–|
 
-![](../../_img/p0260-17.png){width=701px}
+![](../../_img/p0259-17.png){width=720px}
 
-<span id="page-261"></span>
+<span id="page-260"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 |---|---|---|---|
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|UVW|Select the normal phase sequence.|
-|1|WVU|Select the reverse phase sequence.|
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|0|UVW|Select the normal phase sequence.||
+|1|WVU|Select the reverse phase sequence.||

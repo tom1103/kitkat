@@ -32,17 +32,14 @@ Shows the actual DC-link voltage.
 |---|---|---|---|
 |**Parameter Number:**|9044|**Unit:**|V|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
+|P 2.1.7 DC-link Power||||
+|Shows the actual DC-link power.||||
+|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
+|**Parameter Number:**|5117|**Unit:**|kW|
 
-#### P 2.1.7 DC-link Power
+![](../_img/p0103-19.png){width=720px}
 
-|Shows the actual DC-link power.|||
-|---|---|---|
-|**Default Value:**<br>NA|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**<br>5117|**Unit:**|kW|
-
-![](../_img/p0104-21.png){width=701px}
-
-<span id="page-105"></span>
+<span id="page-104"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 |---|---|---|---|
@@ -101,7 +98,7 @@ Shows the speed of the main cooling fan.
 |**Parameter Number:**|2931|**Unit:**|rpm|
 |**Data Type:**|INT|**Access Type:**|Read Only|
 
-<span id="page-106"></span>
+<span id="page-105"></span>
 
 #### P 2.1.17 Internal Fan Speed
 
@@ -160,11 +157,11 @@ The following are the selections for the parameter.
 |2|Mid-voltage range|Class 2 - Mid-voltage range.|
 |3|High-voltage range|Class 3 - High-voltage range.|
 
-<span id="page-107"></span>
+<span id="page-106"></span>
 
 This parameter specifies a focused voltage range within the input voltage rating of the power unit, for optimized drive control. Each power unit is rated for a wide input voltage range within which the drive can operate. This parameter is used to specify a narrower range within the wide range of input voltage to determine optimized values for the nominal voltage and current of the power unit. The following table describes the selections available for the parameter.
 
-**Table 28: Selection Descriptions**
+**Table 26: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -206,9 +203,9 @@ Select the supply mode.
 |---|---|---|
 |**Parameter Number:**<br>1328|**Unit:**|–|
 
-![](../_img/p0107-15.png){width=720px}
+![](../_img/p0106-15.png){width=701px}
 
-<span id="page-108"></span>
+<span id="page-107"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 |---|---|---|---|
@@ -264,7 +261,7 @@ Select the response for running at the current limit after the time delay set.
 |**Parameter Number:**|2359|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-109"></span>
+<span id="page-108"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -318,7 +315,7 @@ Select the response for running at the power limit after the time delay set.
 |**Parameter Number:**|2367|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-110"></span>
+<span id="page-109"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -379,7 +376,7 @@ Select the drive response to an internal fan fail.
 |**Default Value:**<br>3 (Warning)|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-111"></span>
+<span id="page-110"></span>
 
 |**Parameter Number:**|2940|**Unit:**|–|
 |---|---|---|---|
@@ -436,11 +433,11 @@ The following are the selections for the parameter.
 |0|Maximum derating|Drive derates as much as possible.|
 |1|Minimum derating|Drive derates as little as possible.|
 
-<span id="page-112"></span>
+<span id="page-111"></span>
 
 This parameter selects a level for the derating of the switching frequency whenever it is needed. The drive features multiple protection functions that can derate the switching frequency of the drive to avoid operating conditions that are harmful for the drive. This parameter can be used to influence the degree of derating. Following are the descriptions of the selections for this parameter:
 
-**Table 29: Selection Descriptions**
+**Table 27: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -465,7 +462,7 @@ The following are the selections for the parameter.
 
 This parameter selects a response for excessive DC-link voltage ripple protection. Excessive voltage ripples are detected when the peakto-peak amplitude of the DC voltage exceeds the internal limit of the drive for a long period. Both the limit and time depend on the power unit type and rating. Following are the selection descriptions for the parameter:
 
-**Table 30: Selection Descriptions**
+**Table 28: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -489,9 +486,9 @@ The following are the selections for the parameter.
 |3|Warning|The drive issues a warning.|
 |10|Fault|The drive issues a fault and coasts the motor.|
 
-![](../_img/p0112-17.png){width=701px}
+![](../_img/p0111-17.png){width=720px}
 
-<span id="page-113"></span>
+<span id="page-112"></span>
 
 #### P 2.3.1.5 Rectifier Thermal Overload Response
 
@@ -511,7 +508,7 @@ The following are the selections for the parameter.
 
 This parameter selects a response to the reaction of the drive for rectifier thermal overload protection. Rectifier thermal overload is detected when the drive operates for a long period at a specified rectifier current level. Specific current levels and trip times depend on the power unit type and rating. Following are the descriptions for the selections available for the parameter:
 
-**Table 31: Selection Descriptions**
+**Table 29: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -537,7 +534,7 @@ The following are the selections for the parameter.
 
 This parameter selects a response to the reaction of the drive for Inverter Thermal Overload protection. Inverter thermal overload is detected when the drive operates for a long period at a specified output current level. Specific current levels and trip times depend on the power unit type and rating. Following are the descriptions for the selections available for the parameter:
 
-**Table 32: Selection Descriptions**
+**Table 30: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -547,7 +544,7 @@ This parameter selects a response to the reaction of the drive for Inverter Ther
 
 #### P 2.3.1.7 Ground Fault 0 Response
 
-<span id="page-114"></span>
+<span id="page-113"></span>
 
 Select a response if a high-impedance ground fault occurs.
 
@@ -581,7 +578,7 @@ The following are the selections for the parameter.
 |0|Disabled|Disables the function.|
 |1|Enabled|Enables the function.|
 
-**Table 33: Selection Descriptions**
+**Table 31: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -603,7 +600,7 @@ Set the scaling of the overvoltage control proportional gain.
 
 Set the scaling of the overvoltage control integral time.
 
-<span id="page-115"></span>
+<span id="page-114"></span>
 
 |**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
 |---|---|---|---|
@@ -652,7 +649,7 @@ The following are the selections for the parameter.
 
 This parameter sets the reaction of the drive when the drive has insufficient supply voltage (DC-link voltage). Insufficient voltage is detected when the actual voltage falls below the undervoltage limit.
 
-**Table 34: Selection Descriptions**
+**Table 32: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -660,9 +657,9 @@ This parameter sets the reaction of the drive when the drive has insufficient su
 |Undervoltage control|l<br>When the voltage falls below the undervoltage level, the undervoltage controller is activated.<br>l<br>The controller decelerates the motor speed to regenerate energy to DC-link.|
 ||l<br>Use this selection for system module drives.|
 
-<span id="page-116"></span>
+<span id="page-115"></span>
 
-**Table 34: Selection Descriptions -** (continued)
+**Table 32: Selection Descriptions -** (continued)
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -681,16 +678,16 @@ Select the action to take when supply voltage returns after a power loss.
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Ramp to reference|Drive ramps to reference.||
-|1|Ramp fast to reference|Drive ramps as fast as possible to reference.||
-|2|Ramp to zero|Drive ramps down and coasts.||
-|3|Flystart and ramp to reference|Drive executes a flystart and ramps to reference. This setting is<br>only active if Power Loss Response is set to coast.||
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|Ramp to reference|Drive ramps to reference.|
+|1|Ramp fast to reference|Drive ramps as fast as possible to reference.|
+|2|Ramp to zero|Drive ramps down and coasts.|
+|3|Flystart and ramp to reference|Drive executes a flystart and ramps to reference. This setting is<br>only active if Power Loss Response is set to coast.|
 
 Sets the reaction of the drive when the supply voltage (DC-link voltage) returns after a power loss event. The reaction occurs when the actual voltage returns and exceeds the undervoltage limit.
 
-**Table 35: Selection Descriptions**
+**Table 33: Selection Descriptions**
 
 |**Selection name**|**Selection description**|
 |---|---|
@@ -716,7 +713,7 @@ Set the scaling of the undervoltage control integral time.
 |**Parameter Number:**|1807|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-117"></span>
+<span id="page-116"></span>
 
 #### P 2.3.3.7 Undervoltage Control Td
 
@@ -774,7 +771,7 @@ Set the switching frequency.
 |**Parameter Number:**|2920|**Unit:**|kHz|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-118"></span>
+<span id="page-117"></span>
 
 #### P 2.4.4 Control Frequency Request
 

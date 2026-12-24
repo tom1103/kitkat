@@ -8,7 +8,7 @@ The original language of this guide is English.
 
 |**Version**|**Remarks**|**Software Version**|
 |---|---|---|
-|AB493837940842, version 03|Release 26B|3.1.0|
+|AB493837940842, version 04|Release 26B, stator monitoring parameters<br>added.|4.1.0|
 
 ## Purpose of this Application Guide
 
@@ -38,6 +38,8 @@ Additional resources are available to help understand the features, and safely i
 
 - [Other supplemental publications, drawings, and guides are available at www.danfoss.com.](https://www.danfoss.com)
 
+- For applicable standards and editions, refer to the product compliance documentation available at <u>[https://www.danfoss.com/en/](https://www.danfoss.com/en/service-and-support/documentation/) [service-and-support/documentation/](https://www.danfoss.com/en/service-and-support/documentation/) → _Certificates & declarations_ .
+
 [Latest versions of Danfoss product guides are available for download at https://www.danfoss.com/en/service-and-support/](https://www.danfoss.com/en/service-and-support/documentation/) <u>[documentation/.](https://www.danfoss.com/en/service-and-support/documentation/)</u>
 
 ## Safety Symbols
@@ -48,11 +50,11 @@ The following symbols are used in Danfoss documentation and products.
 
 Indicates a hazardous situation which, if not avoided, will result in death or serious injury.
 
+<span id="page-14"></span>
+
 **WARNING**
 
 Indicates a hazardous situation which, if not avoided, could result in death or serious injury.
-
-<span id="page-14"></span>
 
 **CAUTION**
 
@@ -64,7 +66,7 @@ Indicates a hazardous situation which, if not avoided, could result in minor or 
 |ISO warning symbol for general warnings|
 |ISO warning symbol for hot surfaces and burn hazard|
 |ISO warning symbol for high voltage and electric shock|
-|Symbol for indicating the required discharge time of the capacitors in the product.|
+|Symbol for indicating the required discharge time of the capacitors in the product|
 |ISO action symbol for referring to the instructions|
 
 <span id="page-15"></span>

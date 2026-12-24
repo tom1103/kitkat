@@ -26,7 +26,7 @@ Shows the fieldbus speed reference.
 
 Shows the profile specific fieldbus status word.
 
-<span id="page-215"></span>
+<span id="page-214"></span>
 
 |**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
 |---|---|---|---|
@@ -84,4 +84,4 @@ Shows the fieldbus process reference used in the process controller.
 |**Parameter Number:**|6046|**Unit:**|–|
 |**Data Type:**|INT|**Access Type:**|Read/Write|
 
-<span id="page-216"></span>
+<span id="page-215"></span>

@@ -4,7 +4,7 @@
 
 This parameter group contains parameters for configuring the motor, motor control, and motor protection.
 
-<span id="page-122"></span>
+<span id="page-121"></span>
 
 ## Group 4.1 Motor Status
 
@@ -66,7 +66,7 @@ Shows the actual motor voltage.
 
 Shows the actual motor voltage in % of the nominal motor voltage.
 
-<span id="page-123"></span>
+<span id="page-122"></span>
 
 |**Default Value:**|NA|**Parameter Type:**|Range (0 — 200)|
 |---|---|---|---|
@@ -127,9 +127,9 @@ Shows the estimated thermal load of the motor calculated by the ETR function.
 |**Parameter Number:**|2951|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-![](../_img/p0123-20.png){width=720px}
+![](../_img/p0122-20.png){width=701px}
 
-<span id="page-124"></span>
+<span id="page-123"></span>
 
 #### P 4.1.17 Motor Current Output
 
@@ -189,10 +189,9 @@ Select an output for the motor speed signal. The scale of the signal is -200...2
 
 Select an output for the motor power signal. The scale of the signal is 0–100% of the nominal power.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
+**Default Value:** – **Parameter Type:** Selection
 
-<span id="page-125"></span>
+<span id="page-124"></span>
 
 |**Parameter Number:**|2305|**Unit:**|–|
 |---|---|---|---|
@@ -254,20 +253,20 @@ Set the number of pole pairs. For example, a 4-pole motor is set as 2 pole pairs
 |---|---|---|
 |**Parameter Number:**<br>406|**Unit:**|–|
 
-<span id="page-126"></span>
+<span id="page-125"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 |---|---|---|---|
 
 The synchronous speed of a motor can be calculated when the supply frequency and number of pole pairs are known. The formula to calculate the synchronous speed of the motor (ns) with supply frequency (f) and number of pole pairs (p) is as follows:
 
-![](../_img/p0126-03.png){width=682px}
+![](../_img/p0125-03.png){width=682px}
 
-**Figure 77: Two Inductors in 1 Phase Connected in Series to A) 2 Poles B) 4 Poles**
+**Figure 76: Two Inductors in 1 Phase Connected in Series to A) 2 Poles B) 4 Poles**
 
-While the frequency is determined by the grid or the AC drive, the number of poles is determined by the way the stator inductors are connected. Pole pairs (p) or pole number and synchronous motor speed lists the number of poles corresponding to synchronous speed (n0) at 50 Hz and 60 Hz supply.
+While the frequency is determined by the grid or the drive, the number of poles is determined by the way the stator inductors are connected. Pole pairs (p) or pole number and synchronous motor speed lists the number of poles corresponding to synchronous speed (n0) at 50 Hz and 60 Hz supply.
 
-**Table 36: Number of Pole Pairs (p) and Nominal Speed (~nn) for Motors @ 50 Hz and 60 Hz**
+**Table 34: Number of Pole Pairs (p) and Nominal Speed (~nn) for Motors @ 50 Hz and 60 Hz**
 
 |**Number of pole pairs (p)**|**~nn @ 50 Hz**|**~nn @ 60 Hz**|
 |---|---|---|
@@ -275,7 +274,7 @@ While the frequency is determined by the grid or the AC drive, the number of pol
 |2|1350–1450|1625–1730|
 |3|700–960|840–1153|
 
-**Table 37: Pole Pairs (p) or Pole Number and Synchronous Motor Speed**
+**Table 35: Pole Pairs (p) or Pole Number and Synchronous Motor Speed**
 
 |**Number of pole pairs (p)**|**1**|**2**|**3**|**4**|**6**|
 |---|---|---|---|---|---|
@@ -298,9 +297,9 @@ Select the Automatic Motor Adaptation (AMA) mode. If motor type was set to induc
 |**Parameter Number:**|420|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
-![](../_img/p0126-16.png){width=701px}
+![](../_img/p0125-16.png){width=720px}
 
-<span id="page-127"></span>
+<span id="page-126"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -310,7 +309,7 @@ Select the Automatic Motor Adaptation (AMA) mode. If motor type was set to induc
 |||stator resistance - Rs. This method also works if a sine-wave filter is|
 |||connected between the motor and drive.|
 
-Automatic Motor Adaptation (AMA) is an automated test procedure providing an optimization of the motor parameters for improved shaft performance. The measurement is performed based on the motor product label data in parameter group 4.2.2 Motor Nameplate Data. The motor-type-specific parameters in parameter group 4.2.3 Induction Motor or parameter group 4.2.4 Permanent Magnet Motor are recalculated and used to fine-tune the motor control algorithm. Running the AMA procedure also maximizes the automatic energy optimization (AEO) feature of the drive. AMA also allows the automatic detection of the motor type based on the product label data.
+Automatic Motor Adaptation (AMA) is an automated test procedure providing an optimization of the motor parameters for improved shaft performance. The measurement is performed based on the motor product label data in parameter group 4.2.2 Motor Nameplate Data. The motor-type-specific parameters in parameter group 4.2.3 Induction Motor or parameter group 4.2.4 Synchronous Motor are recalculated and used to fine-tune the motor control algorithm. Running the AMA procedure also maximizes the automatic energy optimization (AEO) feature of the drive. AMA also allows the automatic detection of the motor type based on the product label data.
 
 - The AMA must be run on a cold motor. Running the AMA multiple times also increases the motor temperature.
 
@@ -324,7 +323,7 @@ Automatic Motor Adaptation (AMA) is an automated test procedure providing an opt
 
 - The duration of the AMA depends on the power rating of the motor.
 
-- Changing the product label data in parameter group 4.2.2 Motor Nameplate Data also modifies the data in the parameter group 4.2.3 Induction Motor or 4.2.4 Permanent Magnet Motor.
+- Changing the product label data in parameter group 4.2.2 Motor Nameplate Data also modifies the data in the parameter group 4.2.3 Induction Motor or 4.2.4 Synchronous Motor.
 
 NOTE: The parameter automatically switches back to Off after the AMA has been performed.
 
@@ -337,7 +336,7 @@ Set the motor cable length.
 |**Parameter Number:**|425|**Unit:**|m|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
-In some products, depending on the EMC configuration, this parameter may adjust the allowable switching frequency automatically to achieve optimum performance of the drive system.
+In some products, depending on the EMC configuration, this parameter can adjust the allowable switching frequency automatically to achieve optimum performance of the drive system.
 
 Depending on whether metric or imperial units are in use, give the value for the parameter in either meters (m) or feet (ft). The value range is different with the different units.
 
@@ -350,7 +349,7 @@ Set the output phase sequence. This function virtually swaps the output phases, 
 |**Parameter Number:**|431|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
-<span id="page-128"></span>
+<span id="page-127"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -409,7 +408,7 @@ Set the nominal motor current.
 |**Parameter Number:**|400|**Unit:**|A|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
-<span id="page-129"></span>
+<span id="page-128"></span>
 
 #### P 4.2.2.3 Nominal Speed
 
@@ -473,9 +472,9 @@ Use any of the following methods for setting Rr:
 
 - Enter the Rr value manually. Obtain the value from the motor supplier.
 
-<span id="page-130"></span>
+<span id="page-129"></span>
 
-l Use the Rr default setting. The drive establishes the setting based on the motor nameplate data.
+- Use the Rr default setting. The drive establishes the setting based on the motor nameplate data.
 
 #### P 4.2.3.3 Iron Loss Resistance Rfe
 
@@ -540,7 +539,7 @@ Set the stator nominal induced voltage (back-EMF voltage) when running at 1000 R
 |**Default Value:**<br>190|**Parameter Type:**|Range (0 — 10000)|
 |---|---|---|
 
-<span id="page-131"></span>
+<span id="page-130"></span>
 
 |**Parameter Number:**|415|**Unit:**|V|
 |---|---|---|---|
@@ -600,9 +599,9 @@ Set the motor saturated q-axis inductance. Overwritten by AMA.
 |**Parameter Number:**|422|**Unit:**|mH|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
-![](../_img/p0131-19.png){width=720px}
+![](../_img/p0130-19.png){width=701px}
 
-<span id="page-132"></span>
+<span id="page-131"></span>
 
 #### P 4.2.4.8 Lq Saturation Point
 
@@ -659,7 +658,7 @@ Set the maximum output voltage applied to the motor. This can be used to avoid a
 |**Parameter Number:**|5433|**Unit:**|V|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-133"></span>
+<span id="page-132"></span>
 
 #### P 4.3.1.10 Motor Voltage Limitation Mode
 
@@ -681,9 +680,9 @@ The following are the selections for the parameter.
 
 The parameters are used to set the U/f motor control curve manually. Make sure that the parameter Motor Control Principle is set to U/f.
 
-![](../_img/p0133-07.png){width=682px}
+![](../_img/p0132-07.png){width=682px}
 
-**Figure 78: U/f Settings**
+**Figure 77: U/f Settings**
 
 #### P 4.3.2.1 Voltage Point 0
 
@@ -710,7 +709,7 @@ Set the U/f curve voltage point 2.
 |**Default Value:**<br>160|**Parameter Type:**<br>Range (0 — \*)|
 |---|---|
 
-<span id="page-134"></span>
+<span id="page-133"></span>
 
 |**Parameter Number:**|2602|**Unit:**|V|
 |---|---|---|---|
@@ -772,7 +771,7 @@ Set the U/f curve frequency point 2.
 
 P 4.3.2.10 Frequency Point 3
 
-<span id="page-135"></span>
+<span id="page-134"></span>
 
 Set the U/f curve frequency point 3.
 
@@ -830,11 +829,11 @@ Set the high-speed load compensation in % of the motor voltage drop.
 
 The parameters 4.3.4.3 High-speed Load Comp. and 4.3.4.4 Low Speed Load Comp. are used to set the % value to compensate voltage in relation to load when the motor is running at high/low speed, and obtain the optimum U/f characteristics. The motor size determines the frequency range within which the parameters are active, as shown in the illustration.
 
-<span id="page-136"></span>
+<span id="page-135"></span>
 
-![](../_img/p0136-01.png){width=682px}
+![](../_img/p0135-01.png){width=682px}
 
-**Figure 79: Changeover from Low Speed Load Compensation to High Speed Load Compensation**
+**Figure 78: Changeover from Low Speed Load Compensation to High Speed Load Compensation**
 
 #### P 4.3.4.4 Low-speed Load Comp.
 
@@ -880,7 +879,7 @@ Set time constant of resonance damping for VVC+ control of synchronous motors (S
 |---|---|---|
 |**Parameter Number:**<br>2819|**Unit:**|s|
 
-<span id="page-137"></span>
+<span id="page-136"></span>
 
 |**Data Type:**<br>REAL<br>**Access Type:**|Read/Write|
 |---|---|
@@ -939,7 +938,7 @@ Set the integration time of the current limit controller. The value is scaled to
 |**Parameter Number:**|3194|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-138"></span>
+<span id="page-137"></span>
 
 ## Group 4.5 Protection
 
@@ -997,9 +996,9 @@ Select the input for the motor temperature sensor.
 |**Parameter Number:**|2847|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-![](../_img/p0138-18.png){width=701px}
+![](../_img/p0137-18.png){width=720px}
 
-<span id="page-139"></span>
+<span id="page-138"></span>
 
 #### P 4.5.8 Motor Temperature Warning Level
 
@@ -1058,7 +1057,7 @@ Specific monitor to check for disconnections when a start command is received. T
 |**Default Value:**<br>0 (Disabled)|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-140"></span>
+<span id="page-139"></span>
 
 |**Parameter Number:**|6070|**Unit:**|–|
 |---|---|---|---|
@@ -1110,10 +1109,11 @@ The following are the selections for the parameter.
 
 Set the time for the motor check retry. Used in combination with Motor Check as Disconnected Motor response. If the retry check fails, a Disconnected Motor event is given. When set to zero, it keeps checking for a connected motor at regular time intervals.
 
-|**Default Value:**<br>–|**Parameter Type:**<br>Range (0 — 5)|
-|---|---|
+**Default Value:** –
 
-<span id="page-141"></span>
+**Parameter Type:** Range (0 — 5)
+
+<span id="page-140"></span>
 
 |**Parameter Number:**|2350|**Unit:**|s|
 |---|---|---|---|

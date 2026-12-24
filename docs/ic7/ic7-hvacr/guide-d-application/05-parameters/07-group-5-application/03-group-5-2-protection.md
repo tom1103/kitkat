@@ -1,8 +1,6 @@
 # Group 5.2 Protection
 
-## Group 5.2.1 Cooling Monitor
-
-### P 5.2.1.1 Cooling Monitor Input
+Group 5.2.1 Cooling Monitor P 5.2.1.1 Cooling Monitor Input
 
 Select the input for the negated cooling monitor signal.
 
@@ -24,7 +22,7 @@ Set a delay before the cooling monitor issues a fault. Only valid if fault is se
 
 Select the response to a missing cooling monitor signal. The response is selected for both stopped and running states.
 
-<span id="page-146"></span>
+<span id="page-145"></span>
 
 |**Default Value:**|2 (Warning, Fault after Timeout while<br>running)|**Parameter Type:**|Selection|
 |---|---|---|---|
@@ -77,9 +75,9 @@ Select an input for external event 2.
 |---|---|---|
 |**Parameter Number:**<br>4561|**Unit:**|–|
 
-![](../../_img/p0146-17.png){width=701px}
+![](../../_img/p0145-17.png){width=720px}
 
-<span id="page-147"></span>
+<span id="page-146"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -133,7 +131,7 @@ Select how the drive responds when detecting a blocked rotor.
 |**Parameter Number:**|2370|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-148"></span>
+<span id="page-147"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -191,7 +189,7 @@ Set the minimum allowed torque level in % of nominal motor torque. The lost-load
 
 P 5.2.7.3 Lost-load Detection Delay
 
-<span id="page-149"></span>
+<span id="page-148"></span>
 
 Set the minimum duration that the torque has to be below the detection limit before activating the lost-load exception.
 
@@ -248,9 +246,9 @@ The following are the selections for the parameter.
 |0|Disabled|Disables the function.|
 |1|Enabled|Enables the function.|
 
-![](../../_img/p0149-18.png){width=720px}
+![](../../_img/p0148-18.png){width=701px}
 
-<span id="page-150"></span>
+<span id="page-149"></span>
 
 ### P 5.2.11.2 Run Permissive Input
 
@@ -310,7 +308,7 @@ The following are the selections for the parameter.
 
 ### P 5.2.14.4 Motoring Torque Limit Delay
 
-<span id="page-151"></span>
+<span id="page-150"></span>
 
 Set the delay the drive is allowed to be in motoring torque limit before a response is issued.
 
@@ -319,7 +317,7 @@ Set the delay the drive is allowed to be in motoring torque limit before a respo
 |**Parameter Number:**<br>2358|**Unit:**|s|
 |**Data Type:**<br>REAL|**Access Type:**|Read/Write|
 
-## P 5.2.14.5 Regenerative Torque Limit Response
+### P 5.2.14.5 Regenerative Torque Limit Response
 
 Select the response for running in regenerative torque limit after the time delay defined.
 
@@ -337,7 +335,7 @@ The following are the selections for the parameter.
 |3|Warning|Event will raise a warning and be added to event history log.|
 |10|Fault|The drive issues a fault and coasts the motor.|
 
-## P 5.2.14.6 Regenerative Torque Limit Delay
+### P 5.2.14.6 Regenerative Torque Limit Delay
 
 Set the delay the drive is allowed to be in regenerative torque limit before a response is issued.
 
@@ -348,7 +346,7 @@ Set the delay the drive is allowed to be in regenerative torque limit before a r
 
 ## Group 5.2.15 Live Zero
 
-## P 5.2.15.2 Live Zero Response
+### P 5.2.15.2 Live Zero Response
 
 Select the drive response to a missing input signal (live zero).
 
@@ -366,4 +364,4 @@ The following are the selections for the parameter.
 |3|Warning|The drive issues a warning.|
 |10|Fault|The drive issues a fault.|
 
-<span id="page-152"></span>
+<span id="page-151"></span>

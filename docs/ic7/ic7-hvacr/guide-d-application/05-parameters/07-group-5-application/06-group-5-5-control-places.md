@@ -18,11 +18,11 @@ Drive commands and references can come from different sources, selected in 5 dif
 
 The active control place is selected with parameter 5.5.2.1 Control Place Selection. An alternative control place, selected with parameter 5.5.2.9 Alternative Control Place Selection, can be activated by digital input or a fieldbus control word bit. The following illustration shows how control places function in the iC7 drive:
 
-![](../../_img/p0154-11.png){width=682px}
+![](../../_img/p0153-11.png){width=682px}
 
 (The gray background of a parameter denotes a read-only parameter.)
 
-**Figure 80: Control Places**
+**Figure 79: Control Places**
 
 It is always possible to take control in the control panel (with the _REM/LOC_ button) and MyDrive® Insight (by clicking _PC control_ ) regardless of the control place selection, and they both have same priority: the one activated last has the control. When local or PC control is released, control switches to the control place selected in parameter 5.5.2.1 Control Place Selection.
 
@@ -39,9 +39,9 @@ Shows the control place that is currently controlling the drive.
 |**Parameter Number:**|113|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read Only|
 
-![](../../_img/p0154-20.png){width=701px}
+![](../../_img/p0153-20.png){width=720px}
 
-<span id="page-155"></span>
+<span id="page-154"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -98,7 +98,7 @@ Select the control place. The control places allow multiple definitions of basic
 |**Parameter Number:**|114|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-156"></span>
+<span id="page-155"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -154,7 +154,7 @@ Select the digital input terminal for activating the alternative control place.
 
 P 5.5.3.1 Allow Control Panel Force Stop
 
-<span id="page-157"></span>
+<span id="page-156"></span>
 
 Select whether the control panel stop button always stops the drive, regardless of the selected control place. Pressing the stop button also puts the control panel in control of the drive.
 
@@ -212,9 +212,9 @@ Select the action of the stop button in the control panel. Selecting 'Stop, Hold
 |**Parameter Number:**|110|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-![](../../_img/p0157-18.png){width=720px}
+![](../../_img/p0156-18.png){width=701px}
 
-<span id="page-158"></span>
+<span id="page-157"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -265,7 +265,7 @@ Select the process control reference sources for when the drive is in local cont
 |**Default Value:**<br>2 (Fieldbus Reference)|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-159"></span>
+<span id="page-158"></span>
 
 |**Parameter Number:**|6051|**Unit:**|–|
 |---|---|---|---|
@@ -273,15 +273,15 @@ Select the process control reference sources for when the drive is in local cont
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|1|Control Panel Reference|Use the reference from the control panel.||
-|2|Fieldbus Reference|Use reference from the fieldbus.||
-|3|Reference 1 Input|Use the reference from I/O reference 1.||
-|4|Reference 2 Input|Use the reference from I/O reference 2.||
-|5|Preset Reference|Use reference from the preset reference.||
-|6|Wet Bulb Temperature Setpoint|Use the reference from the Wet Bulb Temperature and approach<br>calculation.||
-|9|Logic Reference|Use reference from Logic.||
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|1|Control Panel Reference|Use the reference from the control panel.|
+|2|Fieldbus Reference|Use reference from the fieldbus.|
+|3|Reference 1 Input|Use the reference from I/O reference 1.|
+|4|Reference 2 Input|Use the reference from I/O reference 2.|
+|5|Preset Reference|Use reference from the preset reference.|
+|6|Wet Bulb Temperature Setpoint|Use the reference from the Wet Bulb Temperature and approach<br>calculation.|
+|9|Logic Reference|Use reference from Logic.|
 
 ## Group 5.5.4 Fieldbus Control
 
@@ -320,9 +320,9 @@ The following are the selections for the parameter.
 |3|Reference 1 Input|Use the reference from I/O reference 1.|
 |4|Reference 2 Input|Use the reference from I/O reference 2.|
 
-![](../../_img/p0159-15.png){width=720px}
+![](../../_img/p0158-16.png){width=701px}
 
-<span id="page-160"></span>
+<span id="page-159"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -379,9 +379,9 @@ Select the digital input for the inverted stop command. The command is inverted 
 |**Parameter Number:**|201|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-![](../../_img/p0160-17.png){width=701px}
+![](../../_img/p0159-17.png){width=720px}
 
-<span id="page-161"></span>
+<span id="page-160"></span>
 
 ### P 5.5.5.4 Coast Inverse Input
 
@@ -436,22 +436,22 @@ Select the speed reference sources for when the drive operates in I/O control. S
 |---|---|---|---|
 |**Parameter Number:**|1913|**Unit:**|–|
 
-![](../../_img/p0161-18.png){width=720px}
+![](../../_img/p0160-18.png){width=701px}
 
-<span id="page-162"></span>
+<span id="page-161"></span>
 
-|**Data Type:**<br>WORD<br>**Access Type:**|Read/Write|
-|---|---|
+|**Data Type:**|WORD|**Access Type:**|Read/Write|
+|---|---|---|---|
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus Reference|Use reference from the fieldbus.|
-|3|Reference 1 Input|Use the reference from I/O reference 1.|
-|4|Reference 2 Input|Use the reference from I/O reference 2.|
-|5|Preset Reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+|**Selection Number**|**Selection Name**|**Selection Description**||
+|---|---|---|---|
+|2|Fieldbus Reference|Use reference from the fieldbus.||
+|3|Reference 1 Input|Use the reference from I/O reference 1.||
+|4|Reference 2 Input|Use the reference from I/O reference 2.||
+|5|Preset Reference|Use reference from the preset reference.||
+|9|Logic Reference|Use reference from Logic.||
 
 ### P 5.5.5.12 I/O Process Reference Source
 
@@ -493,9 +493,9 @@ Select the inputs for starting in the forward direction when operating in combin
 |**Parameter Number:**<br>4742|**Unit:**|–|
 |**Data Type:**<br>UINT|**Access Type:**|Read/Write|
 
-![](../../_img/p0162-16.png){width=701px}
+![](../../_img/p0161-15.png){width=720px}
 
-<span id="page-163"></span>
+<span id="page-162"></span>
 
 ### P 5.5.6.3 Combined Start Logic
 
@@ -555,9 +555,9 @@ Select the inputs for stopping when operating in combined control. False means t
 |---|---|---|
 |**Parameter Number:**<br>4723|**Unit:**|–|
 
-![](../../_img/p0163-20.png){width=720px}
+![](../../_img/p0162-20.png){width=701px}
 
-<span id="page-164"></span>
+<span id="page-163"></span>
 
 |**Data Type:**<br>UINT|**Access Type:**|Read/Write|
 |---|---|---|
@@ -614,7 +614,7 @@ Select the inputs for resetting faults when operating in combined control.
 |**Default Value:**<br>–|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-165"></span>
+<span id="page-164"></span>
 
 |**Parameter Number:**|4731|**Unit:**|–|
 |---|---|---|---|
@@ -665,7 +665,7 @@ The following are the selections for the parameter.
 
 ### P 5.5.6.20 Cmb. Speed Reference Source
 
-<span id="page-166"></span>
+<span id="page-165"></span>
 
 Select the speed reference sources for when the drive operates in combined control. Select multiple sources to summarize them into 1 reference value.
 

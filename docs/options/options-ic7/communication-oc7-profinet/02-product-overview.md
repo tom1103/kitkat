@@ -27,8 +27,8 @@ PROFINET is the Ethernet-based automation standard of PROFIBUS and PROFINET Inte
 ||Netload Class III, Advanced robustness against net load|
 ||IPv4|
 ||Addressing mode: DCP, STATIC, DHCP/BOOTP|
-||Number of communication application relations (AR): 2|
-|System integration|GSDML files for iC7-Automation application software are available on www.danfoss.com/<br>en/products/dds/low-voltage-drives/ic7-drives/ic7-automation/#tab-software<br>.<br>For information regarding the integration into 3rd party PROFINET-IO controller systems,<br>see the application guides onhttps://www.danfoss.com<br>.|
+||Number of communication application relations (AR): 3|
+|System integration|GSDML files for iC7-Automation application software are available at www.danfoss.com/<br>en/products/dds/low-voltage-drives/ic7-drives/ic7-automation/#tab-software<br>.<br>For information regarding the integration into 3rd party PROFINET-IO controller systems,<br>see the application guides onhttps://www.danfoss.com<br>.|
 |PROFIenergy|Version 1.3|
 
 ## 2.2 Communication Profiles and Objects
@@ -215,8 +215,9 @@ N2 is a linear normalized value. 0% corresponds to 0 (0x0), 100% corresponds to 
 
 **Table 11: Range of N2 values**
 
-|**Coding**<br>113|**Data type**<br>N2|**Range of values**<br>-200% ≤ I ≤ (200-2<sup>-14</sup>)%|**Resolution**<br>2<sup>-14</sup>= 0.006 1%|**Length**<br>2 Octet|
+|**Coding**|**Data type**|**Range of values**|**Resolution**|**Length**|
 |---|---|---|---|---|
+|113|N2|-200% ≤ I ≤ (200-2<sup>-14</sup>)%|2<sup>-14</sup>= 0.006 1%|2 Octet|
 
 Coding:
 
@@ -244,7 +245,7 @@ The iC Active Front End profile is used in the iC7 series with the Active Front 
 
 |**Bit number**|**Name**|**Description**|
 |---|---|---|
-|0|Switch On Enabled|0: DC-link pre-charging, MCB closure, and running are prevented/inter-<br>rupted. MCB is opened if closed.<br>1: DC-link pre-charging, MCB closure, and running are not prevented/in-<br>terrupted. MCB is not opened if closed<br>.|
+|0|Switch On Enabled|0: DC-link pre-charging, MCB closure, and running are prevented/inter-<br>rupted. MCB is opened if closed.<br>1: DC-link pre-charging, MCB closure, and running are not prevented/in-<br>terrupted. MCB is not opened if closed.|
 |1|MCB Close Enabled|0: If pre-charging is completed, the MCB is not allowed to close. Running<br>is also prevented or interrupted. MCB is opened if closed.<br>1: If pre-charging is completed, the MCB is allowed to close.|
 |2|Quick Stop Inverse|0: Initiate quick stop.<br>1: Do not initiate quick stop.|
 |3|Start|0: Stop the unit if it is running, or stop the pre-charging sequence if it is<br>not completed.<br>1: Start running if already precharged. Otherwise initiate pre-charging and<br>then start running.<br>Use the parameterFieldbus Start Mode(5114) to configure whether a new<br>start command is required after the unit has been stopped, or whether<br>the unit starts running immediately after all stopping conditions (quick<br>stop, faults, and so on) are cleared.|
@@ -258,8 +259,7 @@ The iC Active Front End profile is used in the iC7 series with the Active Front 
 |11|Watchdog|Incoming fieldbus watchdog bit. used for monitoring the fieldbus connec-<br>tion.|
 |12|User-defined|These bits are reserved for application-specific advanced control. Select|
 |13|User-defined|the valueCTW bit xfor any input parameter to use this signal for the acti-<br>vation of a selected function. For more information, refer to the_Parameter_|
-|14|User-defined|<br>_Descriptions_chapter in the application guide.|
-|15|User-defined||
+|14<br>15|User-defined<br>User-defined|_Descriptions_chapter in the application guide.|
 
 <span id="page-18"></span>
 
@@ -428,6 +428,8 @@ Slot 1 contains the application and the subsequent slots contain the installed o
 
 <span id="page-23"></span>
 
+iC7-Automation PROFINET > Operating Guide > Product Overview
+
 ![](_img/p0023-01.png){width=682px}
 
 **Figure 2: Example of a PROFINET Device Model with Functional Extension Options Installed in an iC7-Automation Drive**
@@ -468,7 +470,7 @@ l Set the update time as shown in the table. The numbers given are typical value
 
 <span id="page-24"></span>
 
-NOTE: Using tools such as MyDrive® Insight may influence system performance in a line topology.
+IMPORTANT: Using tools such as MyDrive® Insight may influence system performance in a line topology.
 
 ![](_img/p0024-02.png){width=682px}
 

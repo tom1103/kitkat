@@ -27,5 +27,6 @@ ic2/index
 vlt/index
 demarreurs/index
 options/index
+outils/index
 ```
 

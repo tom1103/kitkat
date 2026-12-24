@@ -9,7 +9,7 @@ Shows whether fire mode is currently active.
 |**Default Value:**|NA|**Parameter Type:**|Selection|
 |---|---|---|---|
 |**Parameter Number:**|6810|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+|**Data Type:**|BOOL|**Access Type:**|Read Only|
 
 The following are the selections for the parameter.
 
@@ -45,9 +45,9 @@ The following are the selections for the parameter.
 
 ## Group 5.37.2 General Settings
 
-P 5.37.2.1 Enable Fire Mode
+### P 5.37.2.1 Enable Fire Mode
 
-<span id="page-262"></span>
+<span id="page-261"></span>
 
 Enable or disable all Fire Mode activation logic.
 
@@ -99,7 +99,7 @@ The following are the selections for the parameter.
 
 Select the input used to activate fire mode.
 
-<span id="page-263"></span>
+<span id="page-262"></span>
 
 |**Default Value:**|–|**Parameter Type:**|Selection|
 |---|---|---|---|
@@ -159,7 +159,7 @@ Set the maximum speed in both positive and negative directions.
 
 ### P 5.37.2.9 Minimum Speed Limit
 
-<span id="page-264"></span>
+<span id="page-263"></span>
 
 Set the minimum speed for positive and negative direction.
 
@@ -211,7 +211,7 @@ Select the response for reference loss during Fire Mode. The response will be ac
 |**Parameter Number:**|5125|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
 
-<span id="page-265"></span>
+<span id="page-264"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -269,7 +269,7 @@ Set the maximum value of the reference. It defines the upper point for the scali
 
 ### P 5.37.3.4 Speed Reference 1 Min.
 
-<span id="page-266"></span>
+<span id="page-265"></span>
 
 Set the minimum value of the reference. It defines the lower point for the scaling of the reference input.
 
@@ -326,7 +326,7 @@ The following are the selections for the parameter.
 |5|Preset 5|Use preset 5.|
 |6|Preset 6|Use preset 6.|
 
-<span id="page-267"></span>
+<span id="page-266"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -387,9 +387,9 @@ Set the value of the preset reference.
 |**Parameter Number:**|6839|**Unit:**|Hz|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
-![](../../_img/p0267-20.png){width=720px}
+![](../../_img/p0266-20.png){width=701px}
 
-<span id="page-268"></span>
+<span id="page-267"></span>
 
 ### P 5.37.3.15 Preset Speed 7
 
@@ -445,7 +445,7 @@ Select the process control reference sources for when the drive operates in fire
 |**Parameter Number:**|6827|**Unit:**|–|
 |**Data Type:**|WORD|**Access Type:**|Read/Conditional Write|
 
-<span id="page-269"></span>
+<span id="page-268"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -504,7 +504,7 @@ Set the maximum process reference for the input.
 
 Set the minimum process reference for the input.
 
-<span id="page-270"></span>
+<span id="page-269"></span>
 
 |**Default Value:**|0|**Parameter Type:**|Range (-1000000 — 1000000)|
 |---|---|---|---|
@@ -561,9 +561,9 @@ Set the value of the preset reference.
 |**Parameter Number:**|6819|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
-![](../../_img/p0270-16.png){width=701px}
+![](../../_img/p0269-16.png){width=720px}
 
-<span id="page-271"></span>
+<span id="page-270"></span>
 
 ### P 5.37.4.12 Preset Process Ref. 2
 
@@ -624,7 +624,7 @@ Set the value of the preset reference.
 |**Default Value:**<br>0|**Parameter Type:**|Range (-1000000 — 1000000)|
 |---|---|---|
 
-<span id="page-272"></span>
+<span id="page-271"></span>
 
 |**Parameter Number:**|6826|**Unit:**|–|
 |---|---|---|---|
@@ -682,7 +682,7 @@ The following are the selections for the parameter.
 
 **Default Value:** 1 (Analog Feedback Terminal) **Parameter Type:** Selection
 
-<span id="page-273"></span>
+<span id="page-272"></span>
 
 |**Parameter Number:**|6872|**Unit:**|–|
 |---|---|---|---|
@@ -739,9 +739,9 @@ The following are the selections for the parameter.
 |**Parameter Number:**|6877|**Unit:**|CustomProcessUnit|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
-![](../../_img/p0273-13.png){width=720px}
+![](../../_img/p0272-11.png){width=701px}
 
-<span id="page-274"></span>
+<span id="page-273"></span>
 
 ### P 5.37.5.8 Feedback 2 Minimum Scaling
 
@@ -750,7 +750,7 @@ The following are the selections for the parameter.
 |**Parameter Number:**|6878|**Unit:**|CustomProcessUnit|
 |**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
 
-P 5.37.5.9 Analog Input Feedback 2
+### P 5.37.5.9 Analog Input Feedback 2
 
 |**Default Value:**|–|**Parameter Type:**|Selection|
 |---|---|---|---|

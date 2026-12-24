@@ -6,8 +6,8 @@
 - **Gamme** : iC7-HVACR
 - **Type** : Guide / manuel
 - **Langue** : Anglais
-- **Pages** : 392
-- **PDF officiel Danfoss** : <https://assets.danfoss.com/documents/latest/611847/document.pdf>
+- **Pages** : 400
+- **PDF officiel Danfoss** : <https://assets.danfoss.com/documents/latest/619791/document.pdf>
 ```
 
 ## Couverture et informations

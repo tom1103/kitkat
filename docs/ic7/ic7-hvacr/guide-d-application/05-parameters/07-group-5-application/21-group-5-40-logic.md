@@ -37,14 +37,14 @@ The following are the selections for the parameter.
 |2|State 2|State 2 active.|
 |3|State 3|State 3 active.|
 
-<span id="page-277"></span>
+<span id="page-276"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
 |4|State 4|State 4 active.|
 |5|State 5|State 5 active.|
 
-### P 5.40.1.3 Logic Time In Current State
+#### P 5.40.1.3 Logic Time In Current State
 
 Shows the time that the current state in Logic has been active.
 
@@ -53,7 +53,7 @@ Shows the time that the current state in Logic has been active.
 |**Parameter Number:**|21095|**Unit:**|s|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.1.10 Logic Speed Reference
+#### P 5.40.1.10 Logic Speed Reference
 
 Shows Logic speed reference.
 
@@ -62,7 +62,7 @@ Shows Logic speed reference.
 |**Parameter Number:**|21110|**Unit:**|Hz|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.1.12 Logic Process Reference
+#### P 5.40.1.12 Logic Process Reference
 
 Shows Logic process reference.
 
@@ -71,9 +71,9 @@ Shows Logic process reference.
 |**Parameter Number:**|21112|**Unit:**|CustomProcessUnit|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-## Group 5.40.2 User Parameters
+### Group 5.40.2 User Parameters
 
-### P 5.40.2.1 Logic User Parameter 1
+#### P 5.40.2.1 Logic User Parameter 1
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -82,7 +82,7 @@ User parameter providing user configurability for Logic. The value is retained a
 |**Parameter Number:**|380|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.2 Logic User Parameter 2
+#### P 5.40.2.2 Logic User Parameter 2
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -91,7 +91,7 @@ User parameter providing user configurability for Logic. The value is retained a
 |**Parameter Number:**|381|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.3 Logic User Parameter 3
+#### P 5.40.2.3 Logic User Parameter 3
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -99,14 +99,14 @@ User parameter providing user configurability for Logic. The value is retained a
 |---|---|---|
 |**Parameter Number:**<br>382|**Unit:**|–|
 
-![](../../_img/p0277-21.png){width=720px}
+![](../../_img/p0276-21.png){width=701px}
 
-<span id="page-278"></span>
+<span id="page-277"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 |---|---|---|---|
 
-### P 5.40.2.4 Logic User Parameter 4
+#### P 5.40.2.4 Logic User Parameter 4
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -115,7 +115,7 @@ User parameter providing user configurability for Logic. The value is retained a
 |**Parameter Number:**|383|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.5 Logic User Parameter 5
+#### P 5.40.2.5 Logic User Parameter 5
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -124,7 +124,7 @@ User parameter providing user configurability for Logic. The value is retained a
 |**Parameter Number:**|384|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.6 Logic User Parameter 6
+#### P 5.40.2.6 Logic User Parameter 6
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -133,7 +133,7 @@ User parameter providing user configurability for Logic. The value is retained a
 |**Parameter Number:**|385|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.7 Logic User Parameter 7
+#### P 5.40.2.7 Logic User Parameter 7
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -142,7 +142,7 @@ User parameter providing user configurability for Logic. The value is retained a
 |**Parameter Number:**|386|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.8 Logic User Parameter 8
+#### P 5.40.2.8 Logic User Parameter 8
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
 
@@ -151,7 +151,7 @@ User parameter providing user configurability for Logic. The value is retained a
 |**Parameter Number:**|387|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.10 Logic Process Input 1
+#### P 5.40.2.10 Logic Process Input 1
 
 User parameter providing input to Logic from Fieldbus. The value is not retained across power cycles.
 
@@ -160,9 +160,9 @@ User parameter providing input to Logic from Fieldbus. The value is not retained
 |**Parameter Number:**|360|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.11 Logic Process Input 2
+#### P 5.40.2.11 Logic Process Input 2
 
-<span id="page-279"></span>
+<span id="page-278"></span>
 
 User parameter providing input to Logic from Fieldbus. The value is not retained across power cycles.
 
@@ -171,7 +171,7 @@ User parameter providing input to Logic from Fieldbus. The value is not retained
 |**Parameter Number:**|361|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.12 Logic Process Input 3
+#### P 5.40.2.12 Logic Process Input 3
 
 User parameter providing input to Logic from Fieldbus. The value is not retained across power cycles.
 
@@ -180,7 +180,7 @@ User parameter providing input to Logic from Fieldbus. The value is not retained
 |**Parameter Number:**|362|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.13 Logic Process Input 4
+#### P 5.40.2.13 Logic Process Input 4
 
 User parameter providing input to Logic from Fieldbus. The value is not retained across power cycles.
 
@@ -189,7 +189,7 @@ User parameter providing input to Logic from Fieldbus. The value is not retained
 |**Parameter Number:**|363|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.20 Logic Process Output 1
+#### P 5.40.2.20 Logic Process Output 1
 
 User parameter providing output from Logic to Fieldbus. The value is not retained across power cycles.
 
@@ -198,7 +198,7 @@ User parameter providing output from Logic to Fieldbus. The value is not retaine
 |**Parameter Number:**|370|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.21 Logic Process Output 2
+#### P 5.40.2.21 Logic Process Output 2
 
 User parameter providing output from Logic to Fieldbus. The value is not retained across power cycles.
 
@@ -207,7 +207,7 @@ User parameter providing output from Logic to Fieldbus. The value is not retaine
 |**Parameter Number:**|371|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.22 Logic Process Output 3
+#### P 5.40.2.22 Logic Process Output 3
 
 User parameter providing output from Logic to Fieldbus. The value is not retained across power cycles.
 
@@ -216,7 +216,7 @@ User parameter providing output from Logic to Fieldbus. The value is not retaine
 |**Parameter Number:**|372|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### P 5.40.2.23 Logic Process Output 4
+#### P 5.40.2.23 Logic Process Output 4
 
 User parameter providing output from Logic to Fieldbus. The value is not retained across power cycles.
 
@@ -224,9 +224,8 @@ User parameter providing output from Logic to Fieldbus. The value is not retaine
 |---|---|---|
 |**Parameter Number:**<br>373|**Unit:**|–|
 
-![](../../_img/p0279-21.png){width=720px}
+![](../../_img/p0278-21.png){width=701px}
 
-<span id="page-280"></span>
+<span id="page-279"></span>
 
-|**Data Type:**<br>REAL<br>**Access Type:**|Read/Write|
-|---|---|
+**Data Type:** REAL **Access Type:** Read/Write

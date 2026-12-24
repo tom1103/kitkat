@@ -2,13 +2,9 @@
 
 |Group 5.26 Additional Status Outputs|||
 |Group 5.26.1 General Digital Outputs|||
-
-### P 5.26.1.1 Ready Output
-
-Select an output to indicate that the unit is in ready mode.
-
+|P 5.26.1.1 Ready Output|||
+|Select an output to indicate that the unit is in ready mode.|||
 |**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
 |**Parameter Number:**<br>205|**Unit:**|–|
 |**Data Type:**<br>UINT|**Access Type:**|Read/Write|
 
@@ -57,7 +53,7 @@ Select an output to indicate that the motor is disconnected. Motor check must be
 |**Parameter Number:**<br>216|**Unit:**|–|
 |**Data Type:**<br>UINT|**Access Type:**|Read/Write|
 
-<span id="page-210"></span>
+<span id="page-209"></span>
 
 ## Group 5.26.5 Scalable Analog Output
 
@@ -114,9 +110,9 @@ Set the maximum value used for the scaling of analog signal 1.
 |**Parameter Number:**|2383|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-![](../../_img/p0210-17.png){width=701px}
+![](../../_img/p0209-17.png){width=720px}
 
-<span id="page-211"></span>
+<span id="page-210"></span>
 
 ### P 5.26.5.1.5 Analog Signal 1 Filter time
 
@@ -173,7 +169,7 @@ Set the minimum value used for the scaling of analog signal 2.
 
 P 5.26.5.2.4 Analog Signal 2 Scale Maximum
 
-<span id="page-212"></span>
+<span id="page-211"></span>
 
 Set the maximum value used for the scaling of analog signal 2.
 
@@ -230,7 +226,7 @@ Select an output for analog signal 3.
 
 Set the minimum value used for the scaling of analog signal 3.
 
-<span id="page-213"></span>
+<span id="page-212"></span>
 
 |**Default Value:**|0|**Parameter Type:**|Range (-30000 — 30000)|
 |---|---|---|---|
@@ -288,7 +284,7 @@ Select an output for analog signal 4.
 |**Default Value:**<br>–|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-214"></span>
+<span id="page-213"></span>
 
 |**Parameter Number:**|2396|**Unit:**|–|
 |---|---|---|---|

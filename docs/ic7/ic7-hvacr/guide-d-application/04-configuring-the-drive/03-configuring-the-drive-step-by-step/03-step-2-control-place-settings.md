@@ -18,9 +18,9 @@ The control place is selected using parameter group 5.5.2 Control Place Settings
 
 l The control place settings are overwritten when the drive is controlled via the virtual control panel in MyDrive Insight.
 
-<span id="page-48"></span>
+<span id="page-49"></span>
 
-![](../../_img/p0048-01.png){width=682px}
+![](../../_img/p0049-01.png){width=682px}
 
 **Figure 44: Control Place Overview**
 
@@ -34,7 +34,7 @@ l The control place settings are overwritten when the drive is controlled via th
 
 - Additionally, the specific behavior of control panel can be configured. For example, the drive can switch automatically to speed control when controlled by control panel.
 
-![](../../_img/p0048-08.png){width=682px}
+![](../../_img/p0049-08.png){width=682px}
 
 **Figure 45: Local Control**
 
@@ -46,7 +46,7 @@ l The control place settings are overwritten when the drive is controlled via th
 
 - Fieldbus reference is enabled by default. Reference sources can be added and removed.
 
-![](../../_img/p0048-14.png){width=682px}
+![](../../_img/p0049-14.png){width=682px}
 
 **Figure 46: Fieldbus Control**
 
@@ -60,9 +60,9 @@ Depending on the hardware configuration of the drive, digital and analog inputs 
 
 - Reference 1 input is enabled by default. Reference sources can be added and removed.
 
-<span id="page-49"></span>
+<span id="page-50"></span>
 
-![](../../_img/p0049-01.png){width=682px}
+![](../../_img/p0050-01.png){width=682px}
 
 **Figure 47: I/O Control**
 
@@ -74,6 +74,6 @@ Depending on the hardware configuration of the drive, digital and analog inputs 
 
 - By default, most reference sources are included to achieve highest flexibility. Reference sources can be added and removed.
 
-![](../../_img/p0049-07.png){width=682px}
+![](../../_img/p0050-07.png){width=682px}
 
 **Figure 48: Advanced Control**

@@ -4,9 +4,9 @@
 
 The application guide includes parameter overview tables. The following descriptions explain how to read the parameters.
 
-![](../_img/p0097-04.png){width=682px}
+![](../_img/p0096-04.png){width=682px}
 
-**Figure 76: Reading the Parameter Table**
+**Figure 75: Reading the Parameter Table**
 
 - 1 The parameter index and name. Parameter indices start 2 The parameter help text which is visible in the control with a P. Screen indices start with an S. panel and MyDrive® Insight.
 
@@ -20,7 +20,7 @@ The application guide includes parameter overview tables. The following descript
 
 The following table is an overview of the data types used in the iC7 application software.
 
-**Table 25: Overview of data types**
+**Table 23: Overview of data types**
 
 |**Data type**|**Description**|**Size (Bits)**|**Range**|
 |---|---|---|---|
@@ -32,17 +32,18 @@ The following table is an overview of the data types used in the iC7 application
 |UDINT|Unsigned double integer|32|0–4 294 967 295|
 |REAL|Real numbers|32|-3.402823466 E+38 (approximately 7 digits) …<br>-1.175494351 E-38 (approximately 7 digits) and<br>+1.175494351 E-38 (approximately 7 digits) …<br>+3.402823466 E+38 (approximately 7 digits)|
 |WORD|Bit string of length 16|16|0–65 535 (16#00–16#FFFF)|
+|DWORD|Bit string of length 32|32|0–4 294 967 295 (32#00000000-32#FFFFFFFF)|
 |STRING|Sequence of characters|N/A|1 byte per character|
 |ULINT|Unsigned long integer|64|0–18 446 744 073 709 551 615|
 |DATE_AND_TIME|Date and time information|64|N/A|
 
-<span id="page-98"></span>
+<span id="page-97"></span>
 
 ## Understanding Parameter Types
 
 The following table lists the different types of parameters.
 
-**Table 26: Parameter Types and Descriptions**
+**Table 24: Parameter Types and Descriptions**
 
 |**Parameter Type**|**Description**|
 |---|---|
@@ -57,7 +58,7 @@ The following table lists the different types of parameters.
 
 The following table lists the different parameter access types.
 
-**Table 27: Parameter Types and Descriptions**
+**Table 25: Parameter Types and Descriptions**
 
 |**Access Type**|**Description**|
 |---|---|

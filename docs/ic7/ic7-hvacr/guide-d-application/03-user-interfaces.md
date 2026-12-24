@@ -77,7 +77,7 @@ The following table describes the control panel elements:
 |6|Run button|Starts the operation of the converter.|
 |7|RUN LED|The indicator has the following states:<br>l<br>**On**: Start command is applied and the converter is modulating.<br>l<br>**Off**: The converter has stopped and the start command is not applied.|
 |8|OFF LED|The indicator has the following states:<br>l<br>**Steadily on**: The indicator is in this state because of either of the following 2 reasons:<br><br>The converter is not modulating and is coasted.<br><br>The stop signal is applied, output is active, and the converter is ramping down until coast<br>or restart. Ramp times, protections, and stopping functions prolong this state.<br>l<br>**Flashes for 3 s**: The start command is initiated, but the converter is not able to start.<br>l<br>**Off**: The converter is in operation, a start signal is applied, and the output is active. This also<br>includes ramping, running on reference, and AMA.|
-|||NOTE: When a fault has occurred in the converter, the LED is on though the start command is available.<br>If there is a fault event, and the start command is disabled and reinitiated again, the Off LED blinks.|
+|||IMPORTANT: When a fault has occurred in the converter, the LED is on though the start command is<br>available. If there is a fault event, and the start command is disabled and reinitiated again, the Off LED<br>blinks.|
 |9|Stop button|Stops the operation of the converter.|
 |10|Info button|Provides more detailed information about an event that has occurred in the converter. Pressing<br>[_Info_] also shows a context sensitive help for parameters.|
 |11|Arrow buttons and OK<br>button|l<br>**Arrow buttons**: Used to navigate within the different screens and menus.<br>l<br>[_OK_]: Primarily used to confirm selections and data in the control panel display.|
@@ -97,7 +97,7 @@ The basic configurations of the control panel include:
 
 While the drive is powering up until it is ready to operate, the display of the control panel shows the iC7 logo.
 
-NOTE: When the drive is started, it takes 25–30 s. for the drive to be in ready state and for the control panel display to change to the Status screen (default).
+IMPORTANT: When the drive is started, it takes 25–30 s. for the drive to be in ready state and for the control panel display to change to the Status screen (default).
 
 ### Understanding Status Screens
 
@@ -244,7 +244,7 @@ The main menu has 4 selections
 
 |**Selection**|**Function**||
 |---|---|---|
-|Setup & Service|Access parameters, backup and restore, and the motor setup wizard.||
+|Setup & Service|Access parameters, backup and restore, and the guided setup.||
 ||Setup and Service Screen||
 ||iC7_Application<br>REM|10.10|
 ||0.00 A<br>0.0 rpm<br>0.0 rpm|0bn4|
@@ -274,7 +274,7 @@ The main menu has 4 selections
 ||Status Line||Configure the 3 status values on the status<br>line.|
 ||Status Screen 1||Configure status screen 1 with up to 5 sta-<br>tus values.|
 ||Status Screen 2||Configure status screen 2 with up to 5 sta-<br>tus values.|
-||NOTE: These settings are also accessible through parameter group8.3 Control Panel.|||
+||IMPORTANT: These settings are also accessible||through parameter group8.3 Control Panel.|
 |About this Device|View the device information, including the control panel software version.|||
 
 ### Changing the Selections of a Parameter
@@ -389,13 +389,15 @@ The available backup destinations depend on the hardware configuration.
 
 **Figure 14: Select Backup Destination**
 
-NOTE: The selections depend on the hardware configuration.
+IMPORTANT: The selections depend on the hardware configuration.
 
-NOTE: Storing a backup in RAM is intended for temporary use only.
+IMPORTANT: Backups stored in the control panel can be restored to another drive by connecting the control panel to that drive.
+
+IMPORTANT: Storing a backup in RAM is intended for temporary use only.
 
 6. Press the right arrow button and wait until the operation is completed.
 
-![](_img/p0028-07.png){width=638px}
+![](_img/p0028-08.png){width=638px}
 
 **Figure 15: Backup Completed**
 
@@ -405,21 +407,23 @@ NOTE: Storing a backup in RAM is intended for temporary use only.
 
 Restore the system configuration from a backup file or to default factory settings using the control panel
 
+IMPORTANT: Backups stored in the control panel can be restored to another drive by connecting the control panel to that drive.
+
 1. Press the [ _Home/Menu_ ] button to enter the main menu.
 
 2. Navigate to _Setup & Service_ > _Backup & Restore_ .
 
 3. Select _Restore_ .
 
-![](_img/p0028-15.png){width=638px}
+<span id="page-29"></span>
+
+![](_img/p0029-01.png){width=638px}
 
 **Figure 16: Backup and Restore Menu**
 
 The backup wizard starts.
 
-<span id="page-29"></span>
-
-![](_img/p0029-01.png){width=638px}
+![](_img/p0029-04.png){width=638px}
 
 **Figure 17: Start Restore**
 
@@ -427,19 +431,21 @@ The backup wizard starts.
 
 5. Select whether to restore the system configuration from a backup file or to return the system to default factory settings.
 
-![](_img/p0029-05.png){width=638px}
+![](_img/p0029-08.png){width=638px}
 
 **Figure 18: Select Restore Type**
 
 6. If _Restore from backup_ is selected, select the backup file to restore.
 
-![](_img/p0029-08.png){width=638px}
+![](_img/p0029-11.png){width=638px}
 
 **Figure 19: Select File**
 
 7. If _Restore from backup_ is selected, select the content to restore, and the details of the parameter settings to restore.
 
-![](_img/p0029-11.png){width=638px}
+<span id="page-30"></span>
+
+![](_img/p0030-01.png){width=638px}
 
 **Figure 20: Select Content and Parameter Details to Restore**
 
@@ -449,9 +455,9 @@ The _Parameter Settings_ menu contains the following selections:
 
 - ¢ Required Parameters (cannot be deselected)
 
-- ¢ Port X0 Interface
+- ¢ Logic
 
-<span id="page-30"></span>
+- ¢ Port X0 Interface
 
 - ¢ Port X1/X2 Interface
 
@@ -461,11 +467,9 @@ For a full list of all the parameters contained in the selections, see <u>Parame
 
 8. Press [ _OK_ ] to acknowledge that the current settings will be overridden, and wait until the operation is completed.
 
-![](_img/p0030-05.png){width=638px}
+![](_img/p0030-12.png){width=638px}
 
-**Figure 21: Confirm the Restore Operation**
-
-![](_img/p0030-07.png){width=638px}
+*Figure 21: Confirm the Restore Operation*
 
 **Figure 22: Backup Completed**
 
@@ -481,23 +485,23 @@ In the _Existing Backups_ view, a backup that exists on the drive can be deleted
 
 3. Select _Existing Backups_ .
 
-![](_img/p0030-15.png){width=638px}
+<span id="page-31"></span>
+
+![](_img/p0031-01.png){width=638px}
 
 **Figure 23: Backup and Restore Menu**
 
 4. Select a backup from the list.
 
-<span id="page-31"></span>
-
-![](_img/p0031-01.png){width=638px}
+![](_img/p0031-04.png){width=638px}
 
 **Figure 24: Existing Backups List**
 
-5. Select to either _Delete_ the backup or _Restore_ it.
+5. Select _Delete_ to delete the backup, or _Restore_ to restore it to the drive.
 
 This view also shows details about the selected backup.
 
-![](_img/p0031-05.png){width=638px}
+![](_img/p0031-08.png){width=638px}
 
 **Figure 25: Backup Details**
 
@@ -523,9 +527,11 @@ MyDrive® Insight is a software tool that supports the commissioning, engineerin
 
 - Backing up and restoring parameter settings
 
+<span id="page-32"></span>
+
 - Data logging and analyzing for troubleshooting
 
-NOTE: The section MyDrive® Insight in the application guide covers basic information for getting started with MyDrive® Insight. For more comprehensive user instructions, see _MyDrive® Insight Application Guide_ .
+IMPORTANT: The section MyDrive® Insight in the application guide covers basic information for getting started with MyDrive® Insight. For more comprehensive user instructions, see _MyDrive® Insight Application Guide_ .
 
 ## Getting Started with MyDrive® Insight
 
@@ -533,11 +539,11 @@ As a prerequisite, ensure that MyDrive® Insight is installed on the device (PC 
 
 1. To establish a point-to-point connection between the drive and the device, use the communication interface X0 and the RJ45 Ethernet port on the device by using a standard Ethernet cable.
 
-<span id="page-32"></span>
+If the device does not have an RJ45 Ethernet port or it is already in use, then a conventional adapter from USB to RJ45 can be
 
-If the device does not have an RJ45 Ethernet port or it is already in use, then a conventional adapter from USB to RJ45 can be used. To connect several drives at the same time, use an Ethernet switch between the PC and the control unit.
+used. To connect several drives at the same time, use an Ethernet switch between the PC and the control unit.
 
-![](_img/p0032-02.png){width=638px}
+![](_img/p0032-08.png){width=638px}
 
 **Figure 26: Connection to the PC**
 
@@ -547,19 +553,21 @@ If the device does not have an RJ45 Ethernet port or it is already in use, then 
 
 3. To establish the connection, select the drive from the list of live devices.
 
-![](_img/p0032-07.png){width=638px}
+![](_img/p0032-13.png){width=638px}
 
 **Figure 27: Establish Connection**
 
-![](_img/p0032-09.png){width=638px}
-
-*Figure 28: Connection Established*
+- Once the connection is established, the drive is marked with a green connection dot in MyDrive® Insight.
 
 <span id="page-33"></span>
 
+![](_img/p0033-01.png){width=638px}
+
+*Figure 28: Connection Established*
+
 4. To interact with the drive, navigate to the required screen in MyDrive® Insight. The example picture shows the _About this device_ screen.
 
-![](_img/p0033-02.png){width=638px}
+![](_img/p0033-03.png){width=638px}
 
 **Figure 29: Device Info**
 
@@ -575,25 +583,25 @@ The Backup feature in MyDrive® Insight allows storing the parameter settings of
 
 2. Click the _Create Backup_ icon shown in the following figure.
 
-![](_img/p0033-10.png){width=638px}
+![](_img/p0033-11.png){width=638px}
 
 **Figure 30: Create Backup icon**
 
-   -  A screen to select the backup destination opens. The destinations for creting a backup file are:
-
-      - ¢ **Project:** Back up into an existing project or a new project.
-
-      - ¢ **Device file system:** Create a backup to 1 of the available memory devices of the drive.
-
-3. Click _Next_ .
-
-4. This step depends on the backup destination selection:
-
-   - a. If _Project_ was selected, give the backup file a name and description.
-
 <span id="page-34"></span>
 
-- b. If _Device file system_ was selected, select where to save the backup. The selections are control panel, flash, RAM, or an (optional) microSD card. It is possible to specify a name for the backup file as well.
+-  A screen to select the backup destination opens. The destinations for creting a backup file are:
+
+         - ¢ **Project:** Back up into an existing project or a new project.
+
+         - ¢ **Device file system:** Create a backup to 1 of the available memory devices of the drive.
+
+   3. Click _Next_ .
+
+   4. This step depends on the backup destination selection:
+
+      - a. If _Project_ was selected, give the backup file a name and description.
+
+      - b. If _Device file system_ was selected, select where to save the backup. The selections are control panel, flash, RAM, or an (optional) microSD card. It is possible to specify a name for the backup file as well.
 
    5. Click _Backup_ .
 
@@ -605,21 +613,21 @@ The Backup feature in MyDrive® Insight allows storing the parameter settings of
 
 2. Click the _Restore_ icon shown in the following image.
 
-![](_img/p0034-07.png){width=638px}
+![](_img/p0034-13.png){width=625px}
 
 **Figure 31: Restore Data Icon**
 
 3. Select the source of the backup which is to be restored to the drive.
 
-![](_img/p0034-10.png){width=320px}
+<span id="page-35"></span>
+
+![](_img/p0035-01.png){width=638px}
 
 **Figure 32: Source of Backup to Restore**
 
 4. If _Project_ is the restore source, select the backup source device and view the available backup files.
 
-<span id="page-35"></span>
-
-![](_img/p0035-01.png){width=701px}
+![](_img/p0035-04.png){width=638px}
 
 **Figure 33: Select the Backup**
 
@@ -627,7 +635,9 @@ The Backup feature in MyDrive® Insight allows storing the parameter settings of
 
 6. The system shows a summary of the project to be restored and the device it will be restored to. Click _Compare_ to compare contents of the backup to the current data on the target device.
 
-![](_img/p0035-05.png){width=291px}
+<span id="page-36"></span>
+
+![](_img/p0036-01.png){width=638px}
 
 **Figure 34: Restore summary**
 
@@ -635,11 +645,9 @@ Click _Next_ to proceed.
 
 7. Restoring drive settings from a back up can be complete or partial. Select the files for restoring data into the drive, as shown in the following image, and click _Next_ .
 
-NOTE: To restore functional safety related values, log in as a Safety Admin user.
+IMPORTANT: To restore functional safety related values, log in as a Safety Admin user.
 
-<span id="page-36"></span>
-
-![](_img/p0036-01.png){width=638px}
+![](_img/p0036-06.png){width=292px}
 
 **Figure 35: Restore Data**
 
@@ -647,17 +655,21 @@ It is possible to restore customizations, such as Modbus interface mappings and 
 
 8. To confirm the restore action, click _Restore_ .
 
-![](_img/p0036-05.png){width=638px}
+<span id="page-37"></span>
+
+iC7 Series HVACR > Application Guide > User Interfaces
+
+![](_img/p0037-01.png){width=295px}
 
 **Figure 36: Confirm the Restore**
 
 -  After the data restore is successful, the system shows a summary of the results. The restore operation can be successful even if all the data was not restored.
 
-<span id="page-37"></span>
+<span id="page-38"></span>
 
-![](_img/p0037-01.png){width=643px}
+![](_img/p0038-01.png){width=643px}
 
-![](_img/p0037-02.png){width=147px}
+![](_img/p0038-02.png){width=147px}
 
 *Figure 37: Data Restore Results*
 
@@ -671,7 +683,7 @@ Cannot be deselected. This selection covers all writable parameters not mentione
 
 #### Drive Identity
 
-#### 10.2.1.1 Fully Qualified Domain Name
+10.2.1.1 Fully Qualified Domain Name
 
 **Table 5: Drive Identity Parameter**
 
@@ -681,36 +693,37 @@ Cannot be deselected. This selection covers all writable parameters not mentione
 
 Port X0 Interface
 
-<span id="page-38"></span>
+<span id="page-39"></span>
 
 **Table 6: Port X0 Interface Parameters**
 
-|**Parame-**|**Parameter name**|**Parameter number**|**Parame-**|**Parameter name**|**Parameter number**|
-|---|---|---|---|---|---|
-|**ter index**|||**ter index**|||
-|10.2.4.2.5|Link Configuration X0|7047|10.2.4.2.6|Enable Ethernet Port X0|7053|
+|**Parameter index**|**Parameter name**|**Parameter number**|
+|---|---|---|
+|10.2.4.2.5|Link Configuration X0|7047|
+|10.2.4.2.6|Enable Ethernet Port X0|7053|
 
 All X0 IPv4 Settings except the MAC address:
 
-![](_img/p0038-04.png){width=682px}
+![](_img/p0039-04.png){width=567px}
 
 **Figure 38: X0 IPv4 Settings**
 
-#### Port X1/X2 Interface
+Port X1/X2 Interface
 
 **Table 7: Port X1/X2 Interface Parameters**
 
-|**Parame-**|**Parameter name**|**Parameter number**|**Parame-**|**Parameter name**|**Parameter number**|
-|---|---|---|---|---|---|
-|**ter index**|||**ter index**|||
-|10.2.5.2.5|Link Configuration X1|7048|10.2.5.2.6|Enable Ethernet Port X1|7054|
-|10.2.6.2.5|Link ConfigurationX2|7049|10.2.6.2.6|Enable Ethernet Port X2|7055|
+|**Parameter index**|**Parameter name**|**Parameter number**|
+|---|---|---|
+|10.2.5.2.5|Link Configuration X1|7048|
+|10.2.6.2.5|Link ConfigurationX2|7049|
+|10.2.5.2.6|Enable Ethernet Port X1|7054|
+|10.2.6.2.6|Enable Ethernet Port X2|7055|
 
 All X1/X2 IPv4 Settings except the MAC address:
 
-<span id="page-39"></span>
+<span id="page-40"></span>
 
-![](_img/p0039-01.png){width=682px}
+![](_img/p0040-01.png){width=682px}
 
 **Figure 39: X1/X2 IPv4 Settings**
 
@@ -729,7 +742,7 @@ Power and Motor Dependent Parameters
 |G5.3.2|Inertia|668, 669, 667|5.7.2.3|DC-brake Speed|2268|
 |G5.8.2|Speed Controller|5005, 4020, 4021, 4022,<br>4039, 4080, 4081, 4549,<br>4079, 5434, 5020, 4070,<br>4071, 4072, 4073, 4074,<br>4075, 4077, 4078|5.8.1.11|Control Panel Speed Refer-<br>ence|6153|
 
-<span id="page-40"></span>
+<span id="page-41"></span>
 
 **Table 8: Power and Motor Dependent Parameters -** (continued)
 
@@ -764,7 +777,7 @@ Logic in MyDrive® Insight extends the features of the drive and provides increa
 
 Each function block has 3 inputs and 1 output, the functionality of these blocks can be selected from a comprehensive list. These function blocks are executed sequentially on every application cycle.
 
-<span id="page-41"></span>
+<span id="page-42"></span>
 
 Any monitoring value or parameter can be connected to the block inputs. The output signal of each programmable function block can be used as an input to another function block or to control the digital or analog outputs of the drive. Moreover, the value of most parameters can be freely set with Logic. The drive can be directly controlled by the function block outputs through setting references and control signals.
 
@@ -790,7 +803,7 @@ Logic can be configured inside MyDrive Insight. However, the feature is only acc
 
 #### Running mode
 
-##### NOTE:
+##### IMPORTANT:
 
 Before using Logic, it is important to evaluate whether the installation is in a suitable state for making changes to parameters, digital outputs, and analog outputs. Logic can be in the following modes:
 
@@ -804,12 +817,14 @@ To configure Logic, click the _Logic settings_ button and from the _Logic Runnin
 
 Internal data resets to defaults on mode changes and is not retained across power cycles.
 
-<span id="page-42"></span>
+<span id="page-43"></span>
 
-![](_img/p0042-01.png){width=702px}
+![](_img/p0043-01.png){width=702px}
 
-**Figure 40: Running Mode Selection in MyDrive® Insight**
+![](_img/p0043-02.png){width=257px}
+
+*Figure 40: Running Mode Selection in MyDrive® Insight*
 
 For more information, see _MyDrive® Insight Logic Feature Application Guide_ .
 
-<span id="page-43"></span>
+<span id="page-44"></span>

@@ -18,9 +18,9 @@ The following settings can be configured:
 
 The following illustration shows a DC-braking scenario.
 
-![](../../_img/p0171-11.png){width=682px}
+![](../../_img/p0170-11.png){width=682px}
 
-**Figure 84: DC Braking and DC Stop**
+**Figure 83: DC Braking and DC Stop**
 
 ### DC stop and stop delay
 
@@ -30,17 +30,17 @@ purposes. DC stop is configured with parameters 5.7.2.5 DC Stop Current % and 5.
 
 DC stop is always applied at zero speed and as the last activity before the drive begins to coast.
 
-![](../../_img/p0171-17.png){width=682px}
+![](../../_img/p0170-17.png){width=682px}
 
-**Figure 85: DC Stop and Stop Delay**
+**Figure 84: DC Stop and Stop Delay**
 
-<span id="page-172"></span>
+<span id="page-171"></span>
 
 When both parameters 5.7.1.1 Stop Zero Speed Time and 5.7.2.4 DC Stop Timeare set to -1, parameter 5.7.1.1 Stop Zero Speed Time has priority.
 
 To introduce stop delay, use parameter 5.7.1.1 Stop Zero Speed Time. By default, stop delay is disabled, and parameter 5.7.1.1 Stop Zero Speed Time is set to 0. The parameter defines the duration from reaching 0 speed to the time when the drive stops modulating or continues with DC stop. During the stop delay duration, the drive remains in run mode, modulates, and reacts to load changes.
 
-NOTE: When the drive is configured for DC braking, parameter 5.7.1.1 Stop Zero Speed Time has no effect.
+IMPORTANT: When the drive is configured for DC braking, parameter 5.7.1.1 Stop Zero Speed Timehas no effect.
 
 ## Group 5.7.1 Settings
 
@@ -91,7 +91,7 @@ Set the duration for a DC braking current injection.
 |**Parameter Number:**|2267|**Unit:**|s|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-173"></span>
+<span id="page-172"></span>
 
 ### P 5.7.2.2 DC-brake Current
 
@@ -153,7 +153,7 @@ Set the deceleration time for the quick stop ramp.
 
 Allow quick stop in all control places, including local control.
 
-<span id="page-174"></span>
+<span id="page-173"></span>
 
 |**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
 |---|---|---|---|
@@ -212,4 +212,4 @@ Set the maximum allowed motor current in % of nominal motor current when AC brak
 |**Parameter Number:**|4057|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-<span id="page-175"></span>
+<span id="page-174"></span>

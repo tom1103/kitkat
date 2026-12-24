@@ -22,7 +22,7 @@ Shows the auxiliary PID reference.
 |**Parameter Number:**|6180|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-P 5.34.1.1.3 Auxiliary PID Feedback
+### P 5.34.1.1.3 Auxiliary PID Feedback
 
 Shows the auxiliary PID feedback.
 
@@ -59,9 +59,9 @@ Enable the auxiliary PID controller.
 |---|---|---|
 |**Parameter Number:**<br>6172|**Unit:**|–|
 
-![](../../_img/p0232-23.png){width=701px}
+![](../../_img/p0231-23.png){width=720px}
 
-<span id="page-233"></span>
+<span id="page-232"></span>
 
 |**Data Type:**|BOOL|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -118,7 +118,7 @@ Select the unit of the auxiliary PID controller references and feedbacks (no aut
 |**Parameter Number:**|6186|**Unit:**|–|
 |**Data Type:**|USINT|**Access Type:**|Read/Write|
 
-<span id="page-234"></span>
+<span id="page-233"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -159,7 +159,7 @@ Select the unit of the auxiliary PID controller references and feedbacks (no aut
 |34|in Hg|Inches of mercury.|
 |35|ft WG|Feet of water.|
 
-<span id="page-235"></span>
+<span id="page-234"></span>
 
 ### P 5.34.1.2.7 Auxiliary PID Controller Type
 
@@ -216,9 +216,9 @@ Select the input or a predefined fixed value for the setpoint.
 |**Parameter Number:**|6165|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-P 5.34.1.3.4 Analog Input Reference Max.
+### P 5.34.1.3.4 Analog Input Reference Max.
 
-<span id="page-236"></span>
+<span id="page-235"></span>
 
 Set the maximum reference for the analog input.
 
@@ -280,9 +280,9 @@ Set the maximum scaling value of the feedback.
 |---|---|---|
 |**Parameter Number:**<br>6175|**Unit:**|–|
 
-![](../../_img/p0236-21.png){width=701px}
+![](../../_img/p0235-21.png){width=720px}
 
-<span id="page-237"></span>
+<span id="page-236"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -342,9 +342,9 @@ Set a limit for the differentiator gain. If there is no limit, the differentiato
 |---|---|---|
 |**Parameter Number:**<br>6189|**Unit:**|–|
 
-![](../../_img/p0237-20.png){width=720px}
+![](../../_img/p0236-20.png){width=701px}
 
-<span id="page-238"></span>
+<span id="page-237"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -407,9 +407,9 @@ Select an output for indicating if the auxiliary process is operating on the cur
 |**Parameter Number:**|6282|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-![](../../_img/p0238-21.png){width=701px}
+![](../../_img/p0237-20.png){width=720px}
 
-<span id="page-239"></span>
+<span id="page-238"></span>
 
 ## Group 5.34.2.2 General Settings
 
@@ -469,7 +469,7 @@ Sets the minimum value used for normalization of Reference and Feedback.
 
 Select the unit of the auxiliary PID controller references and feedbacks (no automatic conversion is done when changing the value of this parameter).
 
-<span id="page-240"></span>
+<span id="page-239"></span>
 
 |**Default Value:**|31 (Not Selected)|**Parameter Type:**|Selection|
 |---|---|---|---|
@@ -513,9 +513,9 @@ The following are the selections for the parameter.
 |29|m/min|Meters per minute.|
 |30|m/h|Meters per hour.|
 
-![](../../_img/p0240-04.png){width=701px}
+![](../../_img/p0239-04.png){width=720px}
 
-<span id="page-241"></span>
+<span id="page-240"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -572,7 +572,7 @@ Set the value of the preset reference.
 
 P 5.34.2.3.3 Analog Input Reference
 
-<span id="page-242"></span>
+<span id="page-241"></span>
 
 Select the input or a predefined fixed value for the setpoint.
 
@@ -634,9 +634,9 @@ Select the input or a predefined fixed value for the feedback.
 |---|---|---|
 |**Parameter Number:**<br>6262|**Unit:**|–|
 
-![](../../_img/p0242-21.png){width=701px}
+![](../../_img/p0241-21.png){width=720px}
 
-<span id="page-243"></span>
+<span id="page-242"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -696,7 +696,7 @@ Set the derivative time of the PID controller. The differentiator does not react
 |---|---|---|
 |**Parameter Number:**<br>6276|**Unit:**|s|
 
-<span id="page-244"></span>
+<span id="page-243"></span>
 
 |**Data Type:**<br>REAL<br>**Access Type:**|Read/Write|
 |---|---|
@@ -758,9 +758,9 @@ Indicates if the controlled process is operating on the current reference.
 |---|---|---|
 |**Parameter Number:**<br>6305|**Unit:**|–|
 
-![](../../_img/p0244-21.png){width=701px}
+![](../../_img/p0243-22.png){width=720px}
 
-<span id="page-245"></span>
+<span id="page-244"></span>
 
 |**Data Type:**|BOOL|**Access Type:**|Read Only|
 |---|---|---|---|
@@ -821,7 +821,7 @@ Sets the maximum value used for normalization of Reference and Feedback.
 
 ### P 5.34.3.2.5 Controller Input Min.
 
-<span id="page-246"></span>
+<span id="page-245"></span>
 
 Sets the minimum value used for normalization of Reference and Feedback.
 
@@ -868,9 +868,9 @@ The following are the selections for the parameter.
 |21|°C|Degrees Celcius.|
 |22|°F|Degrees Fahrenheit.|
 
-![](../../_img/p0246-08.png){width=701px}
+![](../../_img/p0245-08.png){width=720px}
 
-<span id="page-247"></span>
+<span id="page-246"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -924,7 +924,7 @@ The following are the selections for the parameter.
 |1|Preset Reference|Set a preset as the reference.|
 |2|Fieldbus Reference|Use reference from the fieldbus.|
 
-<span id="page-248"></span>
+<span id="page-247"></span>
 
 ### P 5.34.3.3.2 Preset Reference
 
@@ -980,7 +980,7 @@ Select the type of feedback.
 |**Parameter Number:**|6293|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-249"></span>
+<span id="page-248"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -1042,9 +1042,9 @@ Set the integral time of the PID controller. Values above 10000 deactivate the I
 |---|---|---|
 |**Parameter Number:**<br>6320|**Unit:**|s|
 
-![](../../_img/p0249-21.png){width=720px}
+![](../../_img/p0248-21.png){width=701px}
 
-<span id="page-250"></span>
+<span id="page-249"></span>
 
 |**Data Type:**<br>REAL<br>**Access Type:**|Read/Write|
 |---|---|
@@ -1103,7 +1103,7 @@ Set the reference point where the auto tuning is executed. Values are entered in
 |**Default Value:**<br>0|**Parameter Type:**|Range (-1000000 — 1000000)|
 |---|---|---|
 
-<span id="page-251"></span>
+<span id="page-250"></span>
 
 |**Parameter Number:**|6195|**Unit:**|–|
 |---|---|---|---|

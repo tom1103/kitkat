@@ -6,7 +6,7 @@ The parameter group 9 I/O contains the parameters for the hardware configuration
 
 This application guide contains only the parameter descriptions for the Integrated I/O. The parameter information for option boards such as the Encoder/Resolver Option OC7M0 can be found in the _iC7 Functional Extensions Operating Guide_ .
 
-<span id="page-317"></span>
+<span id="page-326"></span>
 
 ## Group 9.3 Integrated I/O Status
 
@@ -19,7 +19,7 @@ Shows the digital input I/O word. Each bit represents the status of a digital in
 |**Parameter Number:**|1614|**Unit:**|–|
 |**Data Type:**|WORD|**Access Type:**|Read Only|
 
-**Table 47: I/O Digital Input Status Bits**
+**Table 45: I/O Digital Input Status Bits**
 
 |**Bit**|**Description**|
 |---|---|
@@ -40,7 +40,7 @@ Shows the digital output I/O word. Each bit represents a requested value assigne
 |**Parameter Number:**|1615|**Unit:**|–|
 |**Data Type:**|WORD|**Access Type:**|Read Only|
 
-**Table 48: I/O Digital Output Status Bits**
+**Table 46: I/O Digital Output Status Bits**
 
 |**Bit**|**Description**|
 |---|---|
@@ -61,9 +61,9 @@ Shows the requested value assigned to the terminal.
 |**Parameter Number:**|1613|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-![](../_img/p0317-15.png){width=720px}
+![](../_img/p0326-15.png){width=701px}
 
-<span id="page-318"></span>
+<span id="page-327"></span>
 
 #### P 9.3.4 T33 Analog Input Value
 
@@ -123,7 +123,7 @@ Select the mode for the terminal.
 |**Parameter Number:**|2015|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-319"></span>
+<span id="page-328"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -182,9 +182,9 @@ The following are the selections for the parameter.
 |0|Standard reaction time (1ms tick)|Use the digital input in the same way as other inputs.|
 |1|Fast reaction time (0.5µs tick)|Enables a fast reaction time for a certain event via digital input.|
 
-![](../_img/p0319-18.png){width=720px}
+![](../_img/p0328-18.png){width=701px}
 
-<span id="page-320"></span>
+<span id="page-329"></span>
 
 #### P 9.4.2.6 T13 Pulse Trigger Mode
 
@@ -244,7 +244,7 @@ The following are the selections for the parameter.
 
 #### P 9.4.3.2 T14 Signal Inversion
 
-<span id="page-321"></span>
+<span id="page-330"></span>
 
 Select whether the signal of the terminal is inverted.
 
@@ -303,7 +303,7 @@ Select the trigger mode for the digital pulse input.
 |**Parameter Number:**|2031|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-322"></span>
+<span id="page-331"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -359,9 +359,9 @@ Select whether the signal of the terminal is inverted.
 |---|---|---|---|
 |**Parameter Number:**|2295|**Unit:**|–|
 
-![](../_img/p0322-17.png){width=701px}
+![](../_img/p0331-17.png){width=720px}
 
-<span id="page-323"></span>
+<span id="page-332"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -416,7 +416,7 @@ Select the trigger mode for the digital pulse input.
 |**Parameter Number:**|2044|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-324"></span>
+<span id="page-333"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -474,7 +474,7 @@ Set the frequency representing 0% of the signal.
 
 Set the frequency representing 100% of the signal.
 
-<span id="page-325"></span>
+<span id="page-334"></span>
 
 |**Default Value:**|100000|**Parameter Type:**|Range (0 — 100000)|
 |---|---|---|---|
@@ -531,7 +531,7 @@ Set the fast debounce filtering time for the terminal.
 
 Set the standard debounce filtering time for the terminal.
 
-<span id="page-326"></span>
+<span id="page-335"></span>
 
 |**Default Value:**|5.00|**Parameter Type:**|Range (0.00 — 127.00)|
 |---|---|---|---|
@@ -590,9 +590,9 @@ Set the frequency representing 100% of the signal.
 |**Parameter Number:**|2055|**Unit:**|Hz|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-![](../_img/p0326-18.png){width=701px}
+![](../_img/p0335-18.png){width=720px}
 
-<span id="page-327"></span>
+<span id="page-336"></span>
 
 #### P 9.4.5.9 T16 Digital Output Logic
 
@@ -652,7 +652,7 @@ The following are the selections for the parameter.
 
 #### P 9.4.6.2 T17 Signal Inversion
 
-<span id="page-328"></span>
+<span id="page-337"></span>
 
 Select whether the signal of the terminal is inverted.
 
@@ -711,7 +711,7 @@ Select the trigger mode for the digital pulse input.
 |**Parameter Number:**|2036|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-329"></span>
+<span id="page-338"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -767,7 +767,7 @@ Select whether the signal of the terminal is inverted.
 |**Parameter Number:**|2294|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-330"></span>
+<span id="page-339"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -826,9 +826,9 @@ The following are the selections for the parameter.
 |2|Falling Edge|Trigger an event at the falling edge.|
 |3|Both Edges|Trigger an event at both the rising and falling edges.|
 
-![](../_img/p0330-18.png){width=701px}
+![](../_img/p0339-18.png){width=720px}
 
-<span id="page-331"></span>
+<span id="page-340"></span>
 
 #### P 9.4.7.7 T18 Pulse Min. Frequency
 
@@ -889,7 +889,7 @@ The following are the selections for the parameter.
 
 Set the voltage or current representing 0% of the signal.
 
-<span id="page-332"></span>
+<span id="page-341"></span>
 
 |**Default Value:**|–|**Parameter Type:**|Range (0 — 20)|
 |---|---|---|---|
@@ -905,9 +905,7 @@ Set the voltage or current representing 100% of the signal.
 |**Parameter Number:**|2282|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-### Group 9.5.2 Input T33
-
-#### P 9.5.2.1 T33 Terminal Mode
+### Group 9.5.2 Input T33 P 9.5.2.1 T33 Terminal Mode
 
 Select the mode for the terminal.
 
@@ -950,7 +948,7 @@ Set the voltage or current representing 0% of the signal.
 
 #### P 9.5.2.4 T33 Maximum Value
 
-<span id="page-333"></span>
+<span id="page-342"></span>
 
 Set the voltage or current representing 100% of the signal.
 
@@ -1012,7 +1010,7 @@ Select the type of the terminal. If voltage is selected, the unit is V. If curre
 |**Default Value:**<br>2 (Current)|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-334"></span>
+<span id="page-343"></span>
 
 |**Parameter Number:**|2279|**Unit:**|–|
 |---|---|---|---|
@@ -1074,7 +1072,7 @@ Set the live zero timeout value for the terminal.
 
 Select which type of temperature sensor is connected to the terminal.
 
-<span id="page-335"></span>
+<span id="page-344"></span>
 
 |**Default Value:**|0 (No sensor)|**Parameter Type:**|Selection|
 |---|---|---|---|
@@ -1122,7 +1120,7 @@ The following are the selections for the parameter.
 
 #### P 9.5.3.10 T34 Temperature Calibration Offset
 
-<span id="page-336"></span>
+<span id="page-345"></span>
 
 Set the calibration offset for temperature input 34.
 
@@ -1135,17 +1133,17 @@ Set the calibration offset for temperature input 34.
 
 Delays can be configured for the activation and deactivation of the relays. A delay is useful when there are several panels made up of discrete components, or as a filter to ensure that the signal that triggers the relay is stable before the relay responds. The trigger signal must be active for the duration of the on delay before the relay activates, and inactive for the duration of the off delay before the relay deactivates.
 
-![](../_img/p0336-05.png){width=682px}
+![](../_img/p0345-05.png){width=682px}
 
-**Figure 96: Relay On Delay**
+**Figure 95: Relay On Delay**
 
-![](../_img/p0336-07.png){width=682px}
+![](../_img/p0345-07.png){width=682px}
 
-**Figure 97: Relay Off Delay**
+**Figure 96: Relay Off Delay**
 
 Group 9.6.1 Relay T2 Delays
 
-P 9.6.1.1 Relay T2 Turn-on Delay
+#### P 9.6.1.1 Relay T2 Turn-on Delay
 
 Set the turn-on delay for Relay T2. This parameter sets the time the relay takes to turn on after the turn-on signal is sent by switching the Ready Output.
 
@@ -1156,7 +1154,7 @@ Set the turn-on delay for Relay T2. This parameter sets the time the relay takes
 
 P 9.6.1.2 Relay T2 Turn-off Delay
 
-<span id="page-337"></span>
+<span id="page-346"></span>
 
 Set the turn-off delay for Relay T2. This parameter sets the time the relay takes to turn off after the turn-off signal is sent by switching the Ready Output.
 

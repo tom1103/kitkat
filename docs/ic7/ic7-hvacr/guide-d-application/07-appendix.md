@@ -8,7 +8,7 @@ The iC Speed profile is used with the iC7 series motor applications. The iC Spee
 
 ### Control Word
 
-**Table 51: iC Speed Profile Control Word Bits**
+**Table 49: iC Speed Profile Control Word Bits**
 
 |**Bit number**|**Name**|**Description**|
 |---|---|---|
@@ -24,9 +24,9 @@ The iC Speed profile is used with the iC7 series motor applications. The iC Spee
 |10|Data valid|0: Ignore the current process data. This is linked to the submodule where<br>the CTW is present. If signals are to be covered, the CTW/STW profile (for<br>example, the iC Speed profile) must be part of the signals list.<br>1: Use process data (controlled by PLC).<br>Use the previously processed data when the data valid bit was true (no<br>control by PLC).|
 |11|Reserved|Reserved for future use.|
 
-<span id="page-388"></span>
+<span id="page-397"></span>
 
-**Table 51: iC Speed Profile Control Word Bits -** (continued)
+**Table 49: iC Speed Profile Control Word Bits -** (continued)
 
 |**Bit number**|**Name**|**Description**|
 |---|---|---|
@@ -39,7 +39,7 @@ _1) Edge-triggered from 0 to 1 to reset the fault._
 
 ### Status Word
 
-**Table 52: iC Speed Profile Status Word Bits**
+**Table 50: iC Speed Profile Status Word Bits**
 
 |**Bit number**|**Name**|**Description**|
 |---|---|---|
@@ -54,9 +54,9 @@ _1) Edge-triggered from 0 to 1 to reset the fault._
 |8|Speed=reference|0 = The motor runs, but the current speed is different from the current<br>speed reference, for example, while the speed ramps up or down during<br>start or stop.<br>1 = The current motor speed matches the current speed reference within<br>a given tolerance. The tolerance is product-specific.|
 |9|Bus control/Local operation|0 = The device does not react on commands from the fieldbus, for 1 of the<br>following reasons:<br>l<br>CTW bit 10 = 0.<br>l<br>HMI is in local mode.<br>l<br>MyDrive® Insight has taken control.<br>l<br>Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.|
 
-<span id="page-389"></span>
+<span id="page-398"></span>
 
-**Table 52: iC Speed Profile Status Word Bits -** (continued)
+**Table 50: iC Speed Profile Status Word Bits -** (continued)
 
 |**Bit number**|**Name**|**Description**|
 |---|---|---|
@@ -67,13 +67,11 @@ _1) Edge-triggered from 0 to 1 to reset the fault._
 |14|User-defined|These bits are reserved for application-specific advanced control. For|
 |15|User-defined|more information, refer to the_Parameter Descriptions_chapter.|
 
-<span id="page-390"></span>
+<span id="page-399"></span>
 
-<span id="page-391"></span>
+<span id="page-400"></span>
 
-<span id="page-392"></span>
-
-![](_img/p0392-00.png){width=131px}
+![](_img/p0400-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

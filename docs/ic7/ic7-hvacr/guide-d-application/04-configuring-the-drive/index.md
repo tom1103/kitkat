@@ -6,5 +6,6 @@
 01-configuring-the-drive-with-smart-setups
 02-configuring-the-drive-with-setup-assistant
 03-configuring-the-drive-step-by-step/index
-04-application-examples
+04-configuring-condition-based-monitoring-in-the-drive
+05-application-examples
 ```

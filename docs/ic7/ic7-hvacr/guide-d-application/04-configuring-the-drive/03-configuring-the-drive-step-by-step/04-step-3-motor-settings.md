@@ -24,7 +24,9 @@ The parameters specified in the motor configuration cannot be adjusted when the 
 |4.2.2.4|Nominal Frequency|See motor nameplate.|403|
 |4.2.2.5|Nominal Voltage|See motor nameplate.|401|
 
-<span id="page-50"></span>
+<span id="page-51"></span>
+
+iC7 Series HVACR > Application Guide > Configuring the Drive
 
 NOTE: Changing the product label data causes a reset of the advanced motor data to default values, and the loss of AMA results.
 
@@ -65,7 +67,7 @@ NOTE: If a sine-wave filter is connected to the output of the drive, set paramet
 |4.2.4.3|d-axis Inductance Ld|AMA result or as on motor nameplate.|417|
 |4.2.4.4|d-axis Inductance LdSat|AMA result or as on motor nameplate.|418|
 
-<span id="page-51"></span>
+<span id="page-52"></span>
 
 **Table 11: Permanent Magnet Motors -** (continued)
 
@@ -76,19 +78,6 @@ NOTE: If a sine-wave filter is connected to the output of the drive, set paramet
 |4.2.4.7|q-axis Inductance LqSat|AMA result or as on motor nameplate.|422|
 |4.2.4.8|Lq Saturation Point|AMA result or as on motor nameplate.|424|
 |4.2.4.1|Back EMF|Only for Permanent Magnet Motors.<br>As on motor data sheet, as specified at<br>1000 RPM.|415|
-
-**Table 12: Synchronous Reluctance Motors**
-
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**<br>**ber**|
-|---|---|---|---|
-|4.2.5.1|Back EMF|AMA result or as on motor nameplate.|415|
-|4.2.5.2|Stator Resistance Rs|AMA result or as on motor nameplate.|408|
-|4.2.5.3|d-axis Inductance Ld|AMA result or as on motor nameplate.|417|
-|4.2.5.4|d-axis Inductance LdSat|AMA result or as on motor nameplate.|418|
-|4.2.5.5|Ld Saturation Point|AMA result or as on motor nameplate.|426|
-|4.2.5.6|q-axis Inductance Lq|AMA result or as on motor nameplate.|427|
-|4.2.5.7|q-axis Inductance LqSat|AMA result or as on motor nameplate.|422|
-|4.2.5.8|Lq Saturation Point|AMA result or as on motor nameplate.|424|
 
 4. Configure motor control.
 
@@ -108,11 +97,9 @@ NOTE: For motor control principles VVC+ and U/f, the following applies:
 
 NOTE: Synchronous Reluctance Motors can only operate in Flux Vector Control (FVC+). When the motor type is changed, the control principle is adjusted automatically:
 
-- ¢ **Switching to SynRM** (from IM or PM): the control principle is set to FVC+.
+   - ¢ **Switching to SynRM** (from IM or PM): the control principle is set to FVC+.
 
-- ¢ **Switching away from SynRM** (to IM or PM): the control principle is set to VVC+.
-
-<span id="page-52"></span>
+   - ¢ **Switching away from SynRM** (to IM or PM): the control principle is set to VVC+.
 
 5. Configure motor thermal protection and other protections.
 
@@ -129,6 +116,8 @@ The fault 0x7120-4177 Motor Thermal Overload is issued when the motor thermal lo
 6. Check motor rotation and perform a test run.
 
 The purpose of the rotation check is to run the motor with a low frequency (5 Hz) and visually inspect the rotation direction.
+
+<span id="page-53"></span>
 
 Perform the check:
 

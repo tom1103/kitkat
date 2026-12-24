@@ -4,7 +4,7 @@
 
 This parameter group contains parameters for configuring, monitoring, and controlling the input filters and output filters.
 
-<span id="page-119"></span>
+<span id="page-118"></span>
 
 ## Group 3.1 Filters & Brake Chopper Status
 
@@ -64,7 +64,7 @@ The following are the selections for the parameter.
 
 Select the output terminal for disconnecting the capacitor.
 
-<span id="page-120"></span>
+<span id="page-119"></span>
 
 |**Default Value:**<br>–|**Parameter Type:**|Selection|
 |---|---|---|
@@ -123,7 +123,7 @@ Select the output filter type.
 |**Default Value:**<br>0 (None)|**Parameter Type:**|Selection|
 |---|---|---|
 
-<span id="page-121"></span>
+<span id="page-120"></span>
 
 |**Parameter Number:**|5501|**Unit:**|–|
 |---|---|---|---|
@@ -131,10 +131,10 @@ Select the output filter type.
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|None|No output filter connected.||
-|1|Sine-wave Filter|When using a sine-wave filter, the maximum output current of the<br>drive might be reduced to protect the filter and drive. Check and<br>correct the values for filter capacitance and inductance.||
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|None|No output filter connected.|
+|1|Sine-wave Filter|When using a sine-wave filter, the maximum output current of the<br>drive might be reduced to protect the filter and drive. Check and<br>correct the values for filter capacitance and inductance.|
 
 #### P 3.5.2 Filter Capacitance
 

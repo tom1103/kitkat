@@ -6,8 +6,6 @@
 
 Select and apply the components in the safety control system appropriately to achieve the required level of operational safety. Before integrating and using STO in an installation, carry out a thorough risk analysis on the installation to determine whether the STO functionality and safety levels are appropriate and sufficient.
 
-<span id="page-290"></span>
-
 This parameter group contains non-safety-related parameters. They are used to configure the behavior of the drive after a functional safety event (for example, STO). Refer to the _iC7-Aqua and HVACR Functional Safety Operating Guide_ for more information.
 
 ## Group 7.1 Status
@@ -16,9 +14,13 @@ This parameter group contains non-safety-related parameters. They are used to co
 
 Shows the functional safety status word.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
+|**Default Value:**<br>NA<br>**Parameter Type:**|Range (\* — \*)|
+|---|---|
+
+<span id="page-299"></span>
+
 |**Parameter Number:**|4024|**Unit:**|–|
+|---|---|---|---|
 |**Data Type:**|WORD|**Access Type:**|Read Only|
 
 ## Safe Torque Off (STO)
@@ -57,22 +59,17 @@ The following are the selections for the parameter.
 
 Select an output for signaling the activation of Safe Torque Off.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>9911|**Unit:**|–|
-
-![](../_img/p0290-22.png){width=701px}
-
-<span id="page-291"></span>
-
-##### Data Type:
-
-Read/Write
+|**Default Value:**|–|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|9911|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
 
 ## Terminating STO and Resuming Normal Operation
 
 1. Reapply the 24 V DC supply to safe inputs.
 
 2. Give a reset signal (via fieldbus, digital I/0, or the control panel).
+
+<span id="page-300"></span>
 
 Set the STO function to restart automatically by setting the value of parameter 7.3.1 Safe Torque Off Response from the default value Fault (Manual reset) to the value Warning (Automatic reset). Automatic reset means that STO is terminated and normal operation is resumed when the 24 V DC is applied to STO inputs. No reset signal is required.

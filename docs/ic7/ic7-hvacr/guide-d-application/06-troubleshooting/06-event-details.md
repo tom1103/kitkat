@@ -4,15 +4,19 @@ Each event has a unique event number, a short descriptive name, and a more detai
 
 Unlike the individual event number, the groups are not unique, since multiple errors can be related to each other. As an example, different motor side ground faults share the same group number 0x2330.
 
-![](../_img/p0359-07.png){width=682px}
+![](../_img/p0368-07.png){width=682px}
 
-**Figure 109: Parts of the Event Notification in the Control Panel**
+**Figure 108: Parts of the Event Notification in the Control Panel**
 
-- **Number Explanation** 1 An icon indicating the event type. 2 An event group number (hexadecimal). 3 A unique event number.
+|**Number**|**Explanation**|
+|---|---|
+|1|An icon indicating the event type.|
+|2|An event group number (hexadecimal).|
+|3|A unique event number.|
 
-<span id="page-360"></span>
+<span id="page-369"></span>
 
-### Number Explanation
+##### Number Explanation
 
 - 4 A short descriptive headline.
 
@@ -26,7 +30,7 @@ Unlike the individual event number, the groups are not unique, since multiple er
 
       - A short description of mitigating actions to avoid or clear the event.
 
-In the example picture <u>Figure 109:</u>
+In the example picture <u>Figure 108:</u>
 
 - The bell icon indicates that the event is a fault.
 

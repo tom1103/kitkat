@@ -6,8 +6,8 @@
 - **Gamme** : Options iC7
 - **Type** : Fiche technique
 - **Langue** : Anglais
-- **Pages** : 46
-- **PDF officiel Danfoss** : <https://assets.danfoss.com/documents/latest/590379/document.pdf>
+- **Pages** : 50
+- **PDF officiel Danfoss** : <https://assets.danfoss.com/documents/latest/619397/document.pdf>
 ```
 
 ## Couverture et informations

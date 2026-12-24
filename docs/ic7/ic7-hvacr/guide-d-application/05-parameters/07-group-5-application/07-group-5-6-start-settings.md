@@ -4,11 +4,11 @@
 
 The application software provides the possibility to configure a DC start before entering normal motor control, for purposes of motor pre-heating, pre-magnetization, DC holding, or a start delay.
 
-<span id="page-167"></span>
+<span id="page-166"></span>
 
-![](../../_img/p0167-01.png){width=682px}
+![](../../_img/p0166-01.png){width=682px}
 
-**Figure 81: Induction Motor Start from Zero Speed with DC Start and Start Zero Speed Time > 0**
+**Figure 80: Induction Motor Start from Zero Speed with DC Start and Start Zero Speed Time > 0**
 
 DC start is configured using 3 parameters, 5.6.2.3 DC Start Current %, 5.6.2.1 DC Start Time, and 5.6.2.2 DC Start Rise Time.
 
@@ -22,23 +22,23 @@ DC start is only applied when starting at zero speed, or when parameter 5.6.1.2 
 
 DC start is also possible from zero speed with synchronous motor control.
 
-The following illustration shows a zero-speed example with DC start and initial position handling as rotor angle detection. To set the initial position handling to rotor angle detection, set parameter 5.6.3.1 Sync. Motor Start Mode to 0 [Rotor angle detection].
+The following illustration shows a zero-speed example with DC start and initial position handling as rotor angle detection. To set the initial position handling to rotor angle detection, set parameter 5.6.3.1 Sync. Motor Start Mode to 1 [Rotor angle detection].
 
-![](../../_img/p0167-10.png){width=682px}
+![](../../_img/p0166-10.png){width=682px}
 
-**Figure 82: Synchronous Motor Start from Zero Speed with DC Start**
+**Figure 81: Synchronous Motor Start from Zero Speed with DC Start**
 
-<span id="page-168"></span>
+<span id="page-167"></span>
 
-As an alternative to rotor angle detection for a synchronous motor, it is possible to set the initial position handling as rotor angle parking by setting parameter 5.6.3.1 Sync. Motor Start Mode to 1 [Rotor angle parking]. This option forces the motor shaft to move to a fixed position defined by the parameter 5.6.3.5 Sync. Motor Parking Angle Reference, before ramp release.
+As an alternative to rotor angle detection for a synchronous motor, it is possible to set the initial position handling as rotor angle parking by setting parameter 5.6.3.1 Sync. Motor Start Mode to 2 [Rotor angle parking]. This option forces the motor shaft to move to a fixed position defined by the parameter 5.6.3.5 Sync. Motor Parking Angle Reference, before ramp release.
 
 Synchronous motor start from zero speed with DC-Start and parking is shown in the following illustration.
 
-![](../../_img/p0168-03.png){width=438px}
+![](../../_img/p0167-03.png){width=438px}
 
-![](../../_img/p0168-04.png){width=7px}
+![](../../_img/p0167-04.png){width=7px}
 
-**Figure 83: Synchronous Motor Start from Zero Speed with DC Start and Parking**
+**Figure 82: Synchronous Motor Start from Zero Speed with DC Start and Parking**
 
 ## Group 5.6.1 General Settings
 
@@ -75,9 +75,9 @@ Select an input enabling the drive to run.
 |---|---|---|
 |**Parameter Number:**<br>103|**Unit:**|–|
 
-![](../../_img/p0168-18.png){width=701px}
+![](../../_img/p0167-18.png){width=720px}
 
-<span id="page-169"></span>
+<span id="page-168"></span>
 
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 |---|---|---|---|
@@ -137,18 +137,18 @@ Set the synchronous motor initial postion handling.
 |---|---|---|---|
 |**Parameter Number:**|2322|**Unit:**|–|
 
-<span id="page-170"></span>
+<span id="page-169"></span>
 
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
-|---|---|---|---|
+|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+|---|---|---|
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Disabled|Drive will not try to obtain motor angle.||
-|1|Rotor angle detection|The drive will force the motor to be at the angle set as motor<br>parking angle.||
-|2|Rotor angle parking|The drive will force the motor to be at the angle set as motor<br>parking angle.||
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|Disabled|Drive will not try to obtain motor angle.|
+|1|Rotor angle detection|The drive will force the motor to be at the angle set as motor<br>parking angle.|
+|2|Rotor angle parking|The drive will force the motor to be at the angle set as motor<br>parking angle.|
 
 ### P 5.6.3.2 Sync. Motor Detection Current
 
@@ -195,6 +195,6 @@ Set the ramp-up time of the current applied during the motor parking function. A
 |**Parameter Number:**|2327|**Unit:**|s|
 |**Data Type:**|REAL|**Access Type:**|Read/Write|
 
-![](../../_img/p0170-18.png){width=701px}
+![](../../_img/p0169-19.png){width=720px}
 
-<span id="page-171"></span>
+<span id="page-170"></span>

@@ -23,9 +23,9 @@ Shows the average line-to-line voltage (RMS).
 |---|---|---|
 |**Parameter Number:**<br>9040|**Unit:**|V|
 
-![](../_img/p0098-19.png){width=701px}
+![](../_img/p0097-19.png){width=720px}
 
-<span id="page-99"></span>
+<span id="page-98"></span>
 
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 |---|---|---|---|
@@ -84,7 +84,7 @@ Shows the current at the point of common coupling.
 |**Parameter Number:**|9060|**Unit:**|A|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-<span id="page-100"></span>
+<span id="page-99"></span>
 
 #### P 1.1.9 Grid Current %
 
@@ -147,7 +147,7 @@ Shows the grid reactive power in % of grid nominal power.
 |**Default Value:**<br>NA|**Parameter Type:**|Range (-1000 — 1000)|
 |---|---|---|
 
-<span id="page-101"></span>
+<span id="page-100"></span>
 
 |**Parameter Number:**|9052|**Unit:**|%|
 |---|---|---|---|
@@ -162,7 +162,7 @@ Shows the grid power factor.
 |**Parameter Number:**|9053|**Unit:**|–|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-### P 1.1.25 Phase 1 grid current (RMS)
+#### P 1.1.25 Phase 1 grid current (RMS)
 
 Shows the grid current (RMS) of phase 1.
 
@@ -171,7 +171,7 @@ Shows the grid current (RMS) of phase 1.
 |**Parameter Number:**|9066|**Unit:**|A|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-### P 1.1.26 Phase 2 grid current (RMS)
+#### P 1.1.26 Phase 2 grid current (RMS)
 
 Shows the grid current (RMS) of phase 2.
 
@@ -180,7 +180,7 @@ Shows the grid current (RMS) of phase 2.
 |**Parameter Number:**|9067|**Unit:**|A|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-### P 1.1.27 Phase 3 grid current (RMS)
+#### P 1.1.27 Phase 3 grid current (RMS)
 
 Shows the grid current (RMS) of phase 3.
 
@@ -189,7 +189,7 @@ Shows the grid current (RMS) of phase 3.
 |**Parameter Number:**|9068|**Unit:**|A|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-### P 1.1.28 Total Harmonic Current (THC)
+#### P 1.1.28 Total Harmonic Current (THC)
 
 Shows the total harmonic current (THC) of the grid current.
 
@@ -198,7 +198,7 @@ Shows the total harmonic current (THC) of the grid current.
 |**Parameter Number:**|9069|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-### P 1.1.29 Total Harmonic Distortion Current (THDi)
+#### P 1.1.29 Total Harmonic Distortion Current (THDi)
 
 Shows the total harmonic distortion of the grid currents relative to the fundamental current. At partial load a higher percentage of distortion is expected.
 
@@ -207,9 +207,9 @@ Shows the total harmonic distortion of the grid currents relative to the fundame
 |**Parameter Number:**|9090|**Unit:**|%|
 |**Data Type:**|REAL|**Access Type:**|Read Only|
 
-![](../_img/p0101-19.png){width=720px}
+![](../_img/p0100-19.png){width=701px}
 
-<span id="page-102"></span>
+<span id="page-101"></span>
 
 ## Group 1.2 Grid Settings
 
@@ -260,7 +260,7 @@ Select the response after detecting an invalid grid frequency.
 |**Parameter Number:**|2337|**Unit:**|–|
 |**Data Type:**|UINT|**Access Type:**|Read/Write|
 
-<span id="page-103"></span>
+<span id="page-102"></span>
 
 |**Selection Number**|**Selection Name**|**Selection Description**|
 |---|---|---|
@@ -317,9 +317,9 @@ The following are the selections for the parameter.
 |1|Fault or Warning|Issues a warning or fault if a grid voltage imbalance is detected.|
 |2|Automatically derate|The drive continues operation with derated performance.|
 
-![](../_img/p0103-17.png){width=720px}
+![](../_img/p0102-17.png){width=701px}
 
-<span id="page-104"></span>
+<span id="page-103"></span>
 
 ### P 1.3.10 Grid Spike Response
 

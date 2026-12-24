@@ -2,9 +2,11 @@
 
 The jogging feature can temporarily override the reference settings of the drive and run it in speed control at a fixed speed. This way the drive can be made to respond to special situations, such as slow down when the service door is opened or run at maximum speed for cleaning purposes, for example.
 
-<span id="page-208"></span>
+<span id="page-207"></span>
 
-Jogging has 2 channels. The channels can be used separately or simultaneously. When both channels are used, channel 2 has priority. When the jogging feature is activated, the drive is automatically given a start command.
+Jogging has 2 channels. The channels can be used separately or simultaneously. When both channels are used, channel 2 has priority.
+
+When the jogging feature is activated, the drive is automatically given a start command.
 
 NOTE: Jogging has its own ramping time, which overrides the set speed ramp times.
 
@@ -61,9 +63,9 @@ Select the output terminal or status bit indicating that jogging is active.
 |---|---|---|
 |**Parameter Number:**<br>1087|**Unit:**|–|
 
-![](../../_img/p0208-21.png){width=701px}
+![](../../_img/p0207-22.png){width=720px}
 
-<span id="page-209"></span>
+<span id="page-208"></span>
 
 |**Data Type:**<br>UINT|**Access Type:**|Read/Write|
 |---|---|---|

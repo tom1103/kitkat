@@ -6,9 +6,9 @@ Run permissive is a protection function that can trigger an external action upon
 
 A common use case is a fan application with a shutter, where run permissive helps ensure that a fan does not run against a closed shutter. Only upon feedback from the shutter - confirming that it is open - the drive is allowed to ramp up the speed. As an option, the drive can open and close the shutter using digital outputs or a relay. To control the shutter, run permissive must be enabled.
 
-<span id="page-61"></span>
+<span id="page-62"></span>
 
-![](../../_img/p0061-01.png){width=682px}
+![](../../_img/p0062-01.png){width=682px}
 
 **Figure 55: Run Permissive**
 
@@ -43,7 +43,7 @@ There are several features that are affected by the low reference monitor. The f
 
 - Process controller auto tuning
 
-<span id="page-62"></span>
+<span id="page-63"></span>
 
 - Jogging
 
@@ -55,7 +55,7 @@ There are several features that are affected by the low reference monitor. The f
 
 - Run permissive
 
-![](../../_img/p0062-06.png){width=682px}
+![](../../_img/p0063-06.png){width=682px}
 
 **Figure 56: Low Reference Monitor**
 
@@ -88,7 +88,7 @@ One or more detection methods can be selected at the same time, and they run sim
 |---|---|---|---|---|
 |5.31.1.4.1|No-Flow Detection Mode|6062|Disabled|Select the methods of detecting a no-flow sit-<br>uation.|
 
-<span id="page-63"></span>
+<span id="page-64"></span>
 
 ## Boost Detection
 
@@ -100,7 +100,7 @@ The boost detection function requires the drive to operate in process closed-loo
 
 - Feedback, setpoint, and process controller PID are configured.
 
-![](../../_img/p0063-06.png){width=682px}
+![](../../_img/p0064-06.png){width=682px}
 
 **Figure 57: Boost Detection Method**
 
@@ -110,22 +110,22 @@ Configuration steps:
 
 |**Index**|**Name**|**Number**|**Default value**|**Impact**|
 |---|---|---|---|---|
-|5.31.1.4.3|No Flow Speed Limit|6002|0.0 RPM/Hz|Set the minimum speed at which a no-flow<br>response is triggered. This value should<br>be the minimum pump speed. Also see<br>5.31.1.4.5 No Flow Delay.|
+|5.31.1.4.3|No-Flow Speed Limit|6002|0.0 RPM/Hz|Set the minimum speed at which a no-flow<br>response is triggered. This value should<br>be the minimum pump speed. Also see<br>5.31.1.4.5 No-Flow Delay.|
 |5.31.1.4.4|Detection Time|6003|60 s|Set the time that the speed must be stable<br>before a boost is issued. Reduce the value to<br>have more frequent boosts, or increase the<br>value to have less frequent boosts. More fre-<br>quent boosts mean more disturbances in the<br>pressure.|
-|5.31.1.4.5|No Flow Delay|6004|5 s|Set the time that the speed must stay below<br>5.21.1.4.3 No Flow Speed Limitto trigger a<br>no-flow response.|
+|5.31.1.4.5|No-Flow Delay|6004|5 s|Set the time that the speed must stay below<br>5.21.1.4.3 No-Flow Speed Limitto trigger a<br>no-flow response.|
 
-<span id="page-64"></span>
+<span id="page-65"></span>
 
 |**Index**|**Name**|**Number**|**Default value**|**Impact**|
 |---|---|---|---|---|
 |5.31.1.4.6|Setpoint Percent Boost Value|6007|5%|Set the level of boost that is applied to the<br>reference or setpoint. A value that is too low<br>does not trigger a sufficient slowdown in<br>speed. A value that is too high causes a no-<br>ticeable overpressure in the system.|
-|5.31.1.4.7|No Flow Boost Timeout|6020|60 s|Set the maximum time that a boost can last.<br>This setting is needed to handle cases where<br>conditions change while boosting, and the<br>conditions to end the boost cannot be met.|
+|5.31.1.4.7|No-Flow Boost Timeout|6020|60 s|Set the maximum time that a boost can last.<br>This setting is needed to handle cases where<br>conditions change while boosting, and the<br>conditions to end the boost cannot be met.|
 
 ## Power Curve
 
 The power curve represents the borderline between having flow and not having flow, defined by speed and power. By looking at the power consumption, the system determines if the pump uses energy to physically move water. The pump curve is unique for each drive-motor-pump combination. To calculate the power curve, the drive requires speed and power input on 2 points while the flow in the system is blocked. The 2 points must be measured at 50% and 85% of maximum speed in the system. Obtaining these 2 points is a manual process.
 
-![](../../_img/p0064-04.png){width=682px}
+![](../../_img/p0065-04.png){width=682px}
 
 **Figure 58: Power Curve**
 
@@ -141,10 +141,10 @@ To make the detection of no-flow easier, increase the 5.31.1.3.2 Correction Fact
 
 |**Index**|**Name**|**Number**|**Default**<br>**value**|**Impact**|
 |---|---|---|---|---|
-|5.31.1.3.2|Correction Factor|6623|100%|Add a correction factor to the power curve.<br>An increased power curve makes detection<br>of no-flow easier.|
+|5.31.1.3.2|Correction Factor|6623|105%|Add a correction factor to the power curve.<br>An increased power curve makes detection<br>of no-flow easier.|
 |5.31.1.3.3|Low Point Power|6620|0 kW|Define the power of the 1st speed/power<br>point.|
 
-<span id="page-65"></span>
+<span id="page-66"></span>
 
 |**Index**|**Name**|**Number**|**Default**<br>**value**|**Impact**|
 |---|---|---|---|---|
@@ -167,7 +167,7 @@ To make the detection of no-flow easier, increase the 5.31.1.3.2 Correction Fact
 |5.31.1.3.1|Guided Power Curve Gen-|6077|Off|Enable a guided process to automatically|
 ||eration|||acquire the needed data for a power|
 |||||curve.|
-|5.31.1.3.2|Correction Factor|6623|100%|Add a correction factor to the power|
+|5.31.1.3.2|Correction Factor|6623|105%|Add a correction factor to the power|
 |||||curve. An increased power curve makes<br>detection of no-flow easier.|
 
 ## Power Detection
@@ -184,14 +184,14 @@ Configuration steps:
 
 |**Index**|**Name**|**Number**|**Default value**|**Impact**|
 |---|---|---|---|---|
-|5.31.1.4.5|No Flow Delay|6004|5 s|Set the time that the speed must stay below|
-|||||5.21.1.4.3 No Flow Speed Limitin order to<br>trigger a no-flow response.|
+|5.31.1.4.5|No-Flow Delay|6004|5 s|Set the time that the speed must stay below|
+|||||5.21.1.4.3 No-Flow Speed Limitin order to<br>trigger a no-flow response.|
 
 ## Low-speed Detection
 
 This feature works both in closed loop and in open loop process control, if an external controller controls the process. When overpressure provokes a slowdown in the speed of the drive, the 5.31.1.4.3 No-Flow Speed Limit is used in determining if there is flow in the system or not.
 
-<span id="page-66"></span>
+<span id="page-67"></span>
 
 #### Configuration steps:
 
@@ -222,15 +222,15 @@ Configuration steps:
 
 |**Index**|**Name**|**Number**|**Default value**|**Impact**|
 |---|---|---|---|---|
-|5.31.1.4.2|No Flow Response|6031|Sleep Mode|Select the response to a no-flow situation.|
+|5.31.1.4.2|No-Flow Response|6031|Sleep Mode|Select the response to a no-flow situation.|
 
 ## Sleep Mode
 
 Sleep mode is a standby state of the drive, and is typically used together with no-flow detection. In sleep mode, the drive does not energize the motor. The drive is still in running state, but it enters an energy saving mode. The drive is still fulfilling its obligations, such as keeping the pressure within the programmed margins.
 
-The condition for exiting sleep mode to normal running state is defined by the Wake Up Margin, when there is a drop in feedback in %. When the drive is operating in open loop, the exiting condition is defined by the 5.31.1.6.5 Wake Up Reference.
+The condition for exiting sleep mode to normal running state is defined by the 5.31.1.6.4 Wake up Margin, when there is a drop in feedback in %. When the drive is operating in open loop, the exiting condition is defined by the 5.31.1.6.5 Wake up Reference.
 
-To prevent systems from starting and stopping too frequently, a Minimum Run Time and Minimum Sleep Time can be configured.
+To prevent systems from starting and stopping too frequently, a 5.31.1.6.2 Minimum Run Time and 5.31.1.6.3 Minimum Sleep Time can be configured.
 
 #### Prerequisites:
 
@@ -240,14 +240,14 @@ Configuration steps:
 
 1. These parameters are optional. Configure the required parameters.
 
-<span id="page-67"></span>
+<span id="page-68"></span>
 
 |**Index**|**Name**|**Number**|**Default value**|**Impact**|
 |---|---|---|---|---|
 |5.31.1.6.2|Minimum Run Time|5041|5 s|Set the minimum time that must pass from a<br>wake-up until sleep mode can be triggered.|
 |5.31.1.6.3|Minimum Sleep Time|5042|5 s|Set the minimum time that must pass from<br>entering sleep mode until a wake-up can be<br>triggered.|
-|5.31.1.6.4|Wake Up Margin|5043|10%|Set the deviation in feedback to the current<br>reference or setpoint that triggers a wake-up.|
-|5.31.1.6.5|Wake Up Reference|6199|0 Hz|Set the reference which triggers a wake-up.|
+|5.31.1.6.4|Wake up Margin|5043|10%|Set the deviation in feedback to the current<br>reference or setpoint that triggers a wake-up.|
+|5.31.1.6.5|Wake up Reference|6199|0 Hz|Set the reference which triggers a wake-up.|
 
 ## Sleep Mode with Boost
 
@@ -283,11 +283,11 @@ Configuration steps:
 
 |**Index**|**Name**|**Number**|**Default value**|**Impact**|
 |---|---|---|---|---|
-|5.31.1.5.1|Dry Run|6625|Disable|Enable or disable the monitor.|
-|5.31.1.5.2|Dry Run Response|6626|Warning|Set the desired response when the dry-run<br>conditions are met.|
-|5.31.1.5.3|Dry Run Delay|6627|5 s.|Set the time for which the physical dry-run<br>conditions must be present before the re-<br>sponse is triggered.|
+|5.31.1.5.1|Dry-Run|6625|Disable|Enable or disable the monitor.|
+|5.31.1.5.2|Dry-Run Response|6626|Warning|Set the desired response when the dry-run<br>conditions are met.|
+|5.31.1.5.3|Dry-Run Delay|6627|5 s.|Set the time for which the physical dry-run<br>conditions must be present before the re-<br>sponse is triggered.|
 
-<span id="page-68"></span>
+<span id="page-69"></span>
 
 ## End-of-curve Monitor
 
@@ -295,7 +295,7 @@ When a pump is operating far outside the highest efficiency point of the pump (a
 
 The end-of-curve monitor looks for instances when the pump is running at maximum speed while still not being able to fulfill the setpoint or reference given. The monitoring tolerance can be programmed. The tolerance also enables the feature to monitor for pipe bursts that make the drive unable to fulfill the setpoint or reference. This monitor relies on pressure feedback, and so it works in process closed loop only.
 
-![](../../_img/p0068-04.png){width=682px}
+![](../../_img/p0069-04.png){width=682px}
 
 **Figure 59: End-of-curve Monitor**
 
@@ -326,11 +326,11 @@ These are the available conversion methods:
 
 - Pressure to temperature via refrigeration tables. Used to convert pressure to temperature in compressor applications.
 
-<span id="page-69"></span>
+<span id="page-70"></span>
 
 The output of each converter is available as readouts in parameter 5.35.1 Signal Converter Status.
 
-![](../../_img/p0069-02.png){width=682px}
+![](../../_img/p0070-02.png){width=682px}
 
 **Figure 60: Signal Converter**
 
@@ -362,9 +362,9 @@ The converter is used in fan applications to convert the measured differential p
 |5|NOVENCO|||pa|m<sup>3</sup>/s|
 |6|Greenheck|||cfm (ft<sup>3</sup>/min)|in.w.g|
 
-**Prerequisites:**
+#### Prerequisites:
 
-<span id="page-70"></span>
+<span id="page-71"></span>
 
 K-factor Pressure to Flow is selected as the conversion method in 1 of the available signal converters.
 
@@ -400,7 +400,9 @@ Configuration steps:
 |5.35.6.2|Temperature Unit|6350|Select the unit of temperature.|
 |5.35.6.3|Signal Unit|6320|Specify the unit of the signal provided to the conver-<br>sion.|
 
-2. If a custom refrigerant is desired, set 5.35.6.1 Refrigerant to Custom and also configure these parameters.
+2.
+
+- If a custom refrigerant is desired, set 5.35.6.1 Refrigerant to Custom and also configure these parameters.
 
 |**Index**|**Name**|**Number**|**Impact**|
 |---|---|---|---|
@@ -411,7 +413,7 @@ Configuration steps:
 
 Valve fault detection monitors whether a valve actuator follows the commanded position. The drive continuously compares the selected setpoint signal and the selected feedback signal. When the deviation between these 2 signals exceeds the configured threshold, the drive registers a valve fault.
 
-<span id="page-71"></span>
+<span id="page-72"></span>
 
 The feature requires analog feedback from the valve and only functions when both a setpoint signal and a feedback signal are configured.
 
@@ -465,7 +467,7 @@ Configure the following parameters:
 |5.38.1|Enable Valve Fault Detection|6640|Enabled|Start valve monitoring.|
 |5.38.2|Valve Fault Response|6647|Warning|Drive keeps running after detection of a fault.|
 
-<span id="page-72"></span>
+<span id="page-73"></span>
 
 |**Index**|**Name**|**Number**|**Value**|**Impact**|
 |---|---|---|---|---|
@@ -486,13 +488,13 @@ The drive offers 3 auxiliary PIDs. The PIDs can be configured to control externa
 
 A reference can be set through a fieldbus, a preset value, or via an analog input available in the drive, including options. Feedback can be provided through any analog input in the drive, including options, or alternatively via a fieldbus. A PID can be configured and tuned to match the responses of the system. The speed of the external actuator can limit the response time of the system.
 
-![](../../_img/p0072-07.png){width=684px}
+![](../../_img/p0073-07.png){width=684px}
 
 *Figure 61: Auxiliary PID Configuration*
 
 **Figure 62: Possible PID References**
 
-<span id="page-73"></span>
+<span id="page-74"></span>
 
 |**Index**|**Name**|**Impact**|
 |---|---|---|
@@ -524,15 +526,15 @@ A reference can be set through a fieldbus, a preset value, or via an analog inpu
 
 3. Configure the following parameters to tune the individual contribution of P, I, and D.
 
-<span id="page-74"></span>
+<span id="page-75"></span>
 
 |**Index**|**Name**|**Impact**|
 |---|---|---|
 |5.34.x.5.1|Proportional Gain|Set the proportional gain of the PID controller.|
 |5.34.x.5.2|Integral Time|Set the integral time of the PID controller (in seconds).|
-|5.34.x.5.5|Derivative Time|Set the derivative time of the PID controller (in seconds). The<br>differentiator provides gain only when the error changes.<br>When set to 0, the derivative part is disabled.|
-|5.34.x.5.6|Derivative Gain|Set a limit for the differentiator gain. Limiting the gain en-<br>sures a constant differentiator gain for fast changes.|
-|5.34.x.5.7|PID Inverted|Invert the output of the PID controller (boolean).|
+|5.34.x.5.3|Derivative Time|Set the derivative time of the PID controller (in seconds). The<br>differentiator provides gain only when the error changes.<br>When set to 0, the derivative part is disabled.|
+|5.34.x.5.4|Derivative Gain|Set a limit for the differentiator gain. Limiting the gain en-<br>sures a constant differentiator gain for fast changes.|
+|5.34.x.5.5|PID Inverted|Invert the output of the PID controller (boolean).|
 
 ## PID Auto-tuning
 
@@ -564,15 +566,15 @@ The drive receives data on temperature and humidity from an external weather sta
 
 When the temperature and humidity settings are configured, the drive also calculates the dew point and shows it in the readout parameter 5.10.1.16 Dew Point.
 
-<span id="page-75"></span>
+<span id="page-76"></span>
 
-#### Prerequisites:
+###### Prerequisites:
 
 - The drive is programmed in closed loop.
 
 - Feedback from the coolant is configured.
 
-#### Configuration steps:
+Configuration steps:
 
 1. Configure the humidity and temperature sensor: source and scaling.
 
@@ -594,9 +596,9 @@ NOTE: Configure the physical properties of the analog inputs with parameter grou
 |---|---|---|
 |5.5.6.2.6|Adv. Process Reference<br>Source|Assign the wet bulb temperature reference to the advanced control place.|
 
-## Multi-pump Control
+#### Multi-pump Control
 
-## Multi-Pump Control Overview
+#### Multi-Pump Control Overview
 
 Multi-pump control enables the efficient operation of pump systems with variable demand. The drive acts as a master controller in a multi-pump system, maintaining constant pressure while optimizing flow. The system consists of the following:
 
@@ -614,7 +616,7 @@ The main benefits of multi-pump control are:
 
 - It optimizes energy consumption.
 
-<span id="page-76"></span>
+<span id="page-77"></span>
 
 - It equalizes wear across all pumps through intelligent prioritization.
 
@@ -630,13 +632,13 @@ Two staging modes are available:
 
 - **Normal Mode:** Provides optimal pressure stability by monitoring feedback settling before resuming automatic control.
 
-![](../../_img/p0076-08.png){width=661px}
+![](../../_img/p0077-08.png){width=661px}
 
 The VSP ramps down, the 1st FSP starts, feedback is monitored, the 2nd FSP starts, and process control resumes after stabilization.
 
 - **Rapid Staging Mode:** Offers a faster response by immediately resuming automatic control after the pump switch.
 
-![](../../_img/p0076-11.png){width=661px}
+![](../../_img/p0077-11.png){width=661px}
 
 The VSP ramps down, the FSP starts, and process control resumes immediately at the threshold speed.
 
@@ -648,7 +650,7 @@ When a stop command is issued, fixed-speed pumps destage sequentially with stabi
 
 Pump prioritization and load distribution
 
-<span id="page-77"></span>
+<span id="page-78"></span>
 
 The drive tracks running hours for each fixed-speed pump. When staging, the pump with the least running hours starts first. When destaging, the pump with the most running hours stops first. This automatic rotation equalizes wear across all pumps and extends the system lifetime.
 
@@ -662,7 +664,7 @@ When using soft starters, it is possible to configure a delay between the stagin
 
 To enable the soft starter delay, configure parameter 5.31.2.2.3 Motor Start Type to Softstarter.
 
-![](../../_img/p0077-07.png){width=682px}
+![](../../_img/p0078-07.png){width=682px}
 
 *Figure 64: Soft Starter Ramping Up*
 
@@ -680,7 +682,7 @@ Multi-pump control coordinates with other pump protection features:
 
 - **Auto-tuning:** Staging is disabled during tuning processes to ensure accurate measurements.
 
-<span id="page-78"></span>
+<span id="page-79"></span>
 
 #### Configuring Multi-Pump Control
 
@@ -719,7 +721,7 @@ Multi-pump control coordinates with other pump protection features:
 
 When multi-pump control is active, an additional status readout screen for multi-pump control is shown on the control panel between _Status Screen 1_ and _Status Screen 2_ . If the parameter 5.4.2.16 Operation Mode is set to something other than Multi-Pump Control, the multi-pump status screen is not visible.
 
-<span id="page-79"></span>
+<span id="page-80"></span>
 
 There are 6 status parameters shown on the screen:
 
@@ -775,7 +777,7 @@ When the fire alarm signal is removed, the drive returns to normal operation. A 
 
 If Fault Suppression (5.37.2.2) is set to All Faults and a drive-critical fault occurs during fire mode, the drive is permanently marked and the warranty is voided. This is visible in MyDrive® Insight and on the control panel.
 
-<span id="page-80"></span>
+<span id="page-81"></span>
 
 #### Configuring Fire Mode
 
@@ -791,19 +793,19 @@ A smoke extraction fan must run at 45 Hz whenever the fire alarm panel gives a s
 
 1. Configure fire mode for the smoke extraction fan:
 
-**Table 15: Smoke Extraction Fan Parameters**
+**Table 14: Smoke Extraction Fan Parameters**
 
 |**Index**|**Name**|**Number**|**Value**|**Impact**|
 |---|---|---|---|---|
-|5.37.2.1|Enable Fire Mode||Enabled|Enable fire mode.|
-|5.37.2.4|Activation Input 1||DI3|The fire alarm panel signal.|
-|5.37.2.12|Operation Mode||Speed Control|Run at a fixed speed.|
-|5.37.3.1|Reference Source||Preset Reference|Use a preset speed value.|
-|5.37.3.9|Preset Speed 1||45 Hz|Extraction fan speed.|
-|5.37.2.7|Direction Limit||Positive|Only allow forward rotation.|
-|5.37.2.10|Ramp Accel. Time||5 s|Time to reach 45 Hz.|
-|5.37.2.2|Fault Suppression||All Faults|Suppress all faults during a fire.|
-|5.37.1.4|Fire Mode Active Output||DO2|Signal to BMS|
+|5.37.2.1|Enable Fire Mode|6811|Enabled|Enable fire mode.|
+|5.37.2.4|Activation Input 1|6813|DI3|The fire alarm panel signal.|
+|5.37.2.12|Operation Mode|4577|Speed Control|Run at a fixed speed.|
+|5.37.3.1|Reference Source|6852|Preset Reference|Use a preset speed value.|
+|5.37.3.9|Preset Speed 1|6834|45 Hz|Extraction fan speed.|
+|5.37.2.7|Direction Limit|6857|Positive|Only allow forward rotation.|
+|5.37.2.10|Ramp Accel. Time|6121|5 s|Time to reach 45 Hz.|
+|5.37.2.2|Fault Suppression|4635|All Faults|Suppress all faults during a fire.|
+|5.37.1.2|Fire Mode Active Output|6809|DO2|Signal to BMS|
 
 -  When DI3 goes high, the fan ramps to 45 Hz in 5 s and suppresses all faults. When DI3 goes low, the fan stops and a new start command is required.
 
@@ -821,32 +823,32 @@ A pressurization fan must maintain 50 Pa in the stairwell during a fire. A press
 
 1. Configure fire mode for pressure regulation:
 
-**Table 16: Pressure Regulation Parameters**
+**Table 15: Pressure Regulation Parameters**
 
 |**Index**|**Name**|**Number**|**Value**|**Impact**|
 |---|---|---|---|---|
-|5.37.2.1|Enable Fire Mode||Enabled|Enable fire mode.|
-|5.37.2.4|Activation Input 1||DI5|The fire alarm panel signal.|
-|5.37.2.5|Activation Input 2||CTW bit 12|BMS confirmation.|
-|5.37.2.6|Activation Logic||AND|Both signals are required.|
-|5.37.2.12|Operation Mode||Process Control|Regulate pressure.|
-|5.37.4.1|Reference Source||Preset Reference|Use a preset setpoint.|
-|5.37.4.11|Preset Process Ref. 1||50|Target: 50 Pa.|
+|5.37.2.1|Enable Fire Mode|6811|Enabled|Enable fire mode.|
+|5.37.2.4|Activation Input 1|6813|DI5|The fire alarm panel signal.|
+|5.37.2.5|Activation Input 2|6814|CTW bit 12|BMS confirmation.|
+|5.37.2.6|Activation Logic|6816|AND|Both signals are required.|
+|5.37.2.12|Operation Mode|4677|Process Control|Regulate pressure.|
+|5.37.4.1|Reference Source|6827|Preset Reference|Use a preset setpoint.|
+|5.37.4.11|Preset Process Ref. 1|6819|50|Target: 50 Pa.|
 
-<span id="page-81"></span>
+<span id="page-82"></span>
 
-**Table 16: Pressure Regulation Parameters -** (continued)
+**Table 15: Pressure Regulation Parameters -** (continued)
 
 |**Index**|**Name**|**Number**|**Value**|**Impact**|
 |---|---|---|---|---|
-|5.37.5.1|Feedback Mode||FB1|Use 1 feedback sensor.|
-|5.37.5.2|Feedback 1 Type||Analog Input|Pressure sensor.|
-|5.37.5.3|Feedback 1 Max. Scaling||100|Sensor maximum value in Pa.|
-|5.37.5.4|Feedback 1 Min. Scaling||0|Sensor minimum value in Pa.|
-|5.37.2.13|Reference Loss Response||Fixed Speed|Fallback if the sensor fails.|
-|5.37.2.14|Fixed Speed Response Ref.||40 Hz|Fallback speed.|
-|5.37.2.10|Ramp Accel. Time||3 s|Response time.|
-|5.37.2.2|Fault Suppression||All Faults|Suppress all faults.|
+|5.37.5.1|Feedback Mode|6871|FB1|Use 1 feedback sensor.|
+|5.37.5.2|Feedback 1 Type|6872|Analog Input|Pressure sensor.|
+|5.37.5.3|Feedback 1 Maximum<br>Scaling|6873|100|Sensor maximum value in Pa.|
+|5.37.5.4|Feedback 1 Minimum<br>Scaling|6874|0|Sensor minimum value in Pa.|
+|5.37.2.13|Reference Loss Response|5125|Fixed Speed|Fallback if the sensor fails.|
+|5.37.2.14|Ref. Loss Response Fixed<br>Speed Reference|5124|40 Hz|Fallback speed.|
+|5.37.2.10|Ramp Accel. Time|6121|3 s|Response time.|
+|5.37.2.2|Fault Suppression|4635|All Faults|Suppress all faults.|
 
 -  When both DI5 and CTW bit 12 are active, the drive regulates pressure in the stairwell to 50 Pa. If the pressure sensor fails, the drive switches to 40 Hz as a safe fallback.
 

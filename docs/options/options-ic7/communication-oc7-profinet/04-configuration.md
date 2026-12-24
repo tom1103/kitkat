@@ -20,11 +20,12 @@ The X1 and X2 interfaces are internally connected with an Ethernet switch and sh
 
    - In the control panel, navigate to parameter group Communication Interfaces.
 
-|**Table 18: IPv4 Settings**<br>|||
-|---|---|---|
+**Table 18: IPv4 Settings**
+
 |**Function**|**Value**|**Description**|
+|---|---|---|
 |Interface X1/X2 MAC<br>address|00:1B:08:xx:xx:xx|The MAC address of interface X1/X2. The value is read-only.|
-|IPv4 addressing<br>|Disable|Only link-local IP address in the 169.254.xxx.xxx range is active.|
+|IPv4 addressing|Disable|Only link-local IP address in the 169.254.xxx.xxx range is active.|
 |method|Static IP|A static IP address is entered manually.|
 ||Automatic|IP address is assigned via a DHCP or BOOTP server.|
 ||DCP (default)|DCP is used with PROFINET where a PLC assigns the IP address, subnet<br>mask, and other relevant parameters.|
@@ -148,9 +149,8 @@ When using the iC7 series Active Front End application, the fieldbus profile is 
 
 1. Navigate to parameter Name of Station (7080).
 
-|**Parameter**|**Parameter**|**Value**|**Additional information**|
+|**Parameter**<br>**name**|**Parameter**<br>**number**|**Value**|**Additional information**|
 |---|---|---|---|
-|**name**|**number**|||
 |Name of|7080|Accepted characters:|Each PROFINET device has a|
 |Station||l<br>Lower case letters (a–z)<br>l<br>Numbers (0–9)<br>l<br>Special characters: dash (–), full stop (.)<br>The value can be up to 127 characters or digits in<br>total. The maximum length for each component<br>separated by a full stop or dash is 63 characters or<br>digits. Spaces are not allowed.|unique Name of Station.|
 

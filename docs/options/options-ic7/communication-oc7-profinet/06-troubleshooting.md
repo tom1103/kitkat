@@ -4,7 +4,7 @@
 
 The iC7 series supports diagnostic event messaging for control systems by using faults and warnings. The faults and warnings are enabled by default. Whenever one occurs, it is indicated on the display of a control system. If diagnosis interrupt is used by the control system, it is possible to read out the fault or warning event within the PLC program and to react accordingly.
 
-**Table 27: Diagnostics Parameters**
+**Table 28: Diagnostics Parameters**
 
 |**Parameter name**|**Parameter number**|**Value**|**Description**|
 |---|---|---|---|
@@ -26,13 +26,13 @@ The PROFINET report is available in MyDrive® Insight. The report shows:
 
 The report is a snapshot of the values from the time the report was created. It is not possible to see live data in the report.
 
-![](_img/p0042-13.png){width=330px}
+![](_img/p0044-13.png){width=330px}
 
-![](_img/p0042-14.png){width=330px}
+![](_img/p0044-14.png){width=330px}
 
 **Figure 13: Example of a PROFINET Report**
 
-<span id="page-43"></span>
+<span id="page-45"></span>
 
 ## 6.3 Configuring Port Mirroring Settings
 
@@ -40,7 +40,7 @@ Enable or disable the port mirroring function for network troubleshooting with a
 
 1. In MyDrive® Insight, go to Setup and Service > Interface Configuration > Port Mirroring Settings.
 
-**Table 28: Port Mirroring Settings**
+**Table 29: Port Mirroring Settings**
 
 |**Function**|**Selections**|**Description**|
 |---|---|---|
@@ -62,7 +62,7 @@ The winking function makes the fieldbus indicator LEDs ST, X1, and X2 flash yell
 
 3. To activate or deactivate the feature, click the toggle switch.
 
-![](_img/p0043-11.png){width=638px}
+![](_img/p0045-11.png){width=638px}
 
 See 6.5 <u>Fieldbus Indicator LEDs for more information on interpreting the LED signals and where the LEDs are located.</u>
 
@@ -70,17 +70,19 @@ See 6.5 <u>Fieldbus Indicator LEDs for more information on interpreting the LED 
 
 The fieldbus indicator LEDs are in the top right corner of the control panel and the bottom part of the front-facing side of the modular control unit.
 
-<span id="page-44"></span>
+<span id="page-46"></span>
 
-![](_img/p0044-01.png){width=682px}
+![](_img/p0046-01.png){width=682px}
 
 **Figure 14: Fieldbus Indicator LEDs on Control Panel**
 
-![](_img/p0044-03.png){width=682px}
+![](_img/p0046-03.png){width=696px}
 
-- 1 Fieldbus indicator LEDs (ST, X1, and X2)
+![](_img/p0046-04.png){width=682px}
 
 **Figure 15: Fieldbus Indicator LEDs on Modular Control Board**
+
+## 1 Fieldbus indicator LEDs (ST, X1, and X2)
 
 - The LED labeled ST shows the module status.
 
@@ -88,7 +90,9 @@ The fieldbus indicator LEDs are in the top right corner of the control panel and
 
 - The LED labeled X2 shows the network status on Ethernet port X2.
 
-**Table 29: Fieldbus Indicator LED Functions**
+<span id="page-47"></span>
+
+**Table 30: Fieldbus Indicator LED Functions**
 
 |**LED label**|**Status**|**LED pattern**|**Description**|
 |---|---|---|---|
@@ -98,24 +102,18 @@ The fieldbus indicator LEDs are in the top right corner of the control panel and
 ||Configuration mismatch|Flashing red|PROFINET configuration mismatch.|
 ||Configured/No I/O connection|Flashing green|Device is configured from PLC master but no I/O<br>connection has been established.|
 ||All I/O connections OK|Solid green|PROFINET I/O connection to device established.|
-
-<span id="page-45"></span>
-
-iC7-Automation PROFINET > Operating Guide > Troubleshooting
-
-**Table 29: Fieldbus Indicator LED Functions -** (continued)
-
-|**LED label**|**Status**|**LED pattern**|**Description**|
-|---|---|---|---|
-|X1/X2|DCP blink|Flashing yel-|PROFINET discovery protocol active, 3 s flashing.|
-|||low||
+|X1/X2|DCP blink|Flashing yel-<br>low|PROFINET discovery protocol active, 3 s flashing.|
 ||Link down|Off|–|
 ||Invalid configuration/Duplicated IP address|Solid red|IP configuration error|
 ||Link up|Solid green|The Ethernet link is active.|
 
-<span id="page-46"></span>
+<span id="page-48"></span>
 
-![](_img/p0046-00.png){width=131px}
+<span id="page-49"></span>
+
+<span id="page-50"></span>
+
+![](_img/p0050-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

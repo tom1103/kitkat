@@ -9,7 +9,7 @@ Shows the motor control status word.
 |**Parameter Number:**|1714|**Unit:**|–|
 |**Data Type:**|WORD|**Access Type:**|Read Only|
 
-**Table 38: Motor Ctrl. Status Word Bit Descriptions**
+**Table 36: Motor Ctrl. Status Word Bit Descriptions**
 
 |**Bit**|**Description**|
 |---|---|
@@ -31,7 +31,7 @@ Shows the motor control ready status word. All status bits must be true before t
 |**Parameter Number:**|1716|**Unit:**|–|
 |**Data Type:**|WORD|**Access Type:**|Read Only|
 
-**Table 39: Motor Ctrl. Ready Status Word bit descriptions**
+**Table 37: Motor Ctrl. Ready Status Word bit descriptions**
 
 |**Bit**|**Description**|
 |---|---|
@@ -47,7 +47,7 @@ Shows the motor control ready status word. All status bits must be true before t
 |9|Valid motor data.|
 |10|Valid control configuration.|
 
-<span id="page-143"></span>
+<span id="page-142"></span>
 
 ### P 5.1.3 Motor Regulator Status Word
 
@@ -58,7 +58,7 @@ Shows the current state of the motor regulator status word. The status word indi
 |**Parameter Number:**|1715|**Unit:**|–|
 |**Data Type:**|WORD|**Access Type:**|Read Only|
 
-**Table 40: Motor Regulator Status Word bit descriptions**
+**Table 38: Motor Regulator Status Word bit descriptions**
 
 |**Bit**|**Description**|
 |---|---|
@@ -82,7 +82,7 @@ Shows the fault status word 1.
 |**Parameter Number:**|6203|**Unit:**|–|
 |**Data Type:**|DWORD|**Access Type:**|–|
 
-**Table 41: Fault Status Word 1 bit descriptions**
+**Table 39: Fault Status Word 1 bit descriptions**
 
 |**Bit**|**Description**|**Event number**|
 |---|---|---|
@@ -97,9 +97,9 @@ Shows the fault status word 1.
 |8|Ground fault|4379, 4352, 4353, 4354, 4355|
 |9|Fan failure|4128, 4129, 4133, 4130|
 
-<span id="page-144"></span>
+<span id="page-143"></span>
 
-**Table 41: Fault Status Word 1 bit descriptions -** (continued)
+**Table 39: Fault Status Word 1 bit descriptions -** (continued)
 
 |**Bit**|**Description**|**Event number**|
 |---|---|---|
@@ -120,7 +120,7 @@ Shows the warning status word 1.
 |**Parameter Number:**|6205|**Unit:**|–|
 |**Data Type:**|DWORD|**Access Type:**|–|
 
-**Table 42: Warning Status Word 1 bit descriptions**
+**Table 40: Warning Status Word 1 bit descriptions**
 
 |**Bit**|**Description**|**Event number**|
 |---|---|---|
@@ -145,14 +145,14 @@ Shows the warning status word 1.
 
 Shows the application-specific status word.
 
-<span id="page-145"></span>
+<span id="page-144"></span>
 
 |**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
 |---|---|---|---|
 |**Parameter Number:**|1608|**Unit:**|–|
 |**Data Type:**|WORD|**Access Type:**|Read Only|
 
-**Table 43: Application Status Word bit descriptions**
+**Table 41: Application Status Word bit descriptions**
 
 |**Bit**|**Bit = False**|**Bit = True**|
 |---|---|---|

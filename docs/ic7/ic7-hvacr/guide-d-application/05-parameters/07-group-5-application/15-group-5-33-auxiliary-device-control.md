@@ -27,6 +27,6 @@ Select an output to control the cabinet cooling fan.
 |**Parameter Number:**<br>222|**Unit:**|–|
 |**Data Type:**<br>UINT|**Access Type:**|Read/Write|
 
-![](../../_img/p0231-21.png){width=720px}
+![](../../_img/p0230-21.png){width=701px}
 
-<span id="page-232"></span>
+<span id="page-231"></span>
