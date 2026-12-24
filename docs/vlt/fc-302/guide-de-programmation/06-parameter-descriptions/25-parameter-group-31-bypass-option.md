@@ -1,0 +1,79 @@
+# 6.25 Parameter Group 31- Bypass Option
+
+NOTE: This parameter group is only available in FC 302.
+
+### 31-00 Bypass Mode
+
+|**Default value:**|[0] Drive|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
+Select the bypass operating mode.
+
+|**Option**|**Name**|**Description**|
+|---|---|---|
+|[0]*|Drive|The drive operates the motor.|
+|[1]|Bypass|The motor is operated at full speed during bypass mode.|
+
+### 31-01 Bypass Start Time Delay
+
+|**Default value:**|30 s|**Parameter type:**|Range, 0 - 60 s|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
+
+Setting the time delay to pass from the bypass receives a run command until it starts the motor at full speed. A countdown timer shows the remaining time.
+
+### 31-02 Bypass Trip Time Delay
+
+|**Default value:**|0 s|**Parameter type:**|Range, 0 - 300 s|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|0|
+|**Data type:**|Uint16|**Change during operation:**|True|
+
+Setting the time delay to pass from the drive experiences an alarm that stops it and until the motor is automatically switched to bypass control. If the delay is set to 0, a drive alarm does not automatically switch the motor to bypass control.
+
+### 31-03 Test Mode Activation
+
+|**Default value:**|[0] Disabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+
+![](../_img/p0636-18.png){width=701px}
+
+<span id="page-637"></span>
+
+|**Option**|**Name**|**Description**|
+|---|---|---|
+|[0]*|Disabled|Test mode is disabled.|
+|[1]|Enabled|The motor runs in bypass while the drive can be tested into an<br>open circuit. In this mode, keypad does not control start/stop of<br>bypass.|
+
+### 31-10 Bypass Status Word
+
+|**Default value:**|0|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|74|
+|**Data type:**|V2|**Change during operation:**|False|
+
+View the status of the bypass as a hexadecimal value.
+
+### 31-11 Bypass Running Hours
+
+|**Default value:**|0 h|**Parameter type:**|Readout|
+|---|---|---|---|
+|**Setup:**|All setups|**Conversion index:**|74|
+|**Data type:**|Uint32|**Change during operation:**|False|
+
+View the number of hours in which the motor has run in bypass mode. The counter can be reset in parameter 15-07 Reset Running Hours Counter. The value is saved when the drive is turned off.
+
+### 31-19 Remote Bypass Activation
+
+|**Default value:**|[0] Disabled|**Parameter type:**|Option|
+|---|---|---|---|
+|**Setup:**|2 setups|**Conversion index:**|–|
+|**Data type:**|Uint8|**Change during operation:**|True|
+|**Option**|**Name**|**Description**||
+|[0]*|Disabled|||
+|[1]|Enabled|||

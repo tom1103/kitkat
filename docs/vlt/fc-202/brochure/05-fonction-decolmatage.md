@@ -1,0 +1,3 @@
+# 5. Fonction décolmatage
+
+Cette fonction du logiciel VLT® AQUA Drive offre une protection proactive de la pompe. Le décolmatage peut être configuré comme action préventive ou réactive. Il optimise l’efficacité de la pompe en contrôlant constamment la puissance consommée de l’arbre moteur par rapport au débit. En mode réactif, le variateur détecte le début de l’obstruction de la pompe et entre en mode lavage en inversant le sens de la pompe afin de garantir le passage de l’eau. À titre de mesure préventive, le variateur peut être configuré pour inverser périodiquement le sens de la pompe pour une auto-maintenance régulière.

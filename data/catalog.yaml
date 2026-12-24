@@ -33,7 +33,7 @@ categories:
             essential: true
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/602573/document.pdf" }
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/602571/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619259/document.pdf" }
           - name: "Manuel de configuration"
             type: guide
             versions:
@@ -54,17 +54,17 @@ categories:
             type: datasheet
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/597300/document.pdf" }
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/597294/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619267/document.pdf" }
           - name: "Fiche technique ED"
             type: datasheet
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/588092/document.pdf" }
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/587808/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619271/document.pdf" }
           - name: "Fiche technique Module Air"
             type: datasheet
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/593649/document.pdf" }
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/586403/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619269/document.pdf" }
           - name: "Encombrements"
             type: drawings
             essential: true
@@ -77,7 +77,7 @@ categories:
             url: "https://ftp.danfoss.com/public/file/jotbdyhqlec29gozcu3kga/Guides%20d'Application_iC7%20Commun.pdf"
           - name: "Firmware (dernière version)"
             type: software
-            url: "https://assets.danfoss.com/software/latest/589830/ID463226340394-1201.zip"
+            url: "https://assets.danfoss.com/software/latest/619121/ID463226340394-1301.zip"
           - name: "Guide d'application Motion"
             type: guide
             versions:
@@ -88,7 +88,50 @@ categories:
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/585073/document.pdf" }
           - name: "Fichier GSDML PROFINET"
             type: software
-            url: "https://assets.danfoss.com/software/latest/589810/ID463213737383-0801.zip"
+            url: "https://assets.danfoss.com/software/latest/619123/ID463213737383-0901.zip"
+          - name: "Guide d'installation 1.3-170A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/493208/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/493208/document.pdf" }
+          - name: "Guide d'installation 206-1260A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/619646/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619646/document.pdf" }
+          - name: "Manuel de configuration ED"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/594724/document.pdf" }
+          - name: "Guide d'installation ED"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/582683/document.pdf" }
+          - name: "Manuel de configuration Module Air"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/611846/document.pdf" }
+          - name: "Guide d'installation Module Air"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/611850/document.pdf" }
+          - name: "Notes de version du firmware"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/software/latest/619229/ID563730473424-0201.pdf" }
+          - name: "Notes de version du logiciel Modules système"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/software/latest/614644/ID578630699011-0101.pdf" }
+          - name: "Fichier EDS EtherNet/IP"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/619125/ID463214403384-1101.zip"
+          - name: "Fichier ESI EtherCAT"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/619144/ID490640824856-0801.zip"
+          - name: "Fichier ESI EtherCAT (Modules système)"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/614198/ID554831015510-0201.zip"
   - name: "iC-7 AQUA"
     family: ic7
     groups:
@@ -114,7 +157,7 @@ categories:
             type: guide
             essential: true
             versions:
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/611848/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619369/document.pdf" }
           - name: "Fiche technique ULH"
             type: datasheet
             versions:
@@ -136,7 +179,7 @@ categories:
             url: "https://ftp.danfoss.com/public/file/jotbdyhqlec29gozcu3kga/Guides%20d'Application_iC7%20Commun.pdf"
           - name: "Firmware (dernière version)"
             type: software
-            url: "https://assets.danfoss.com/software/latest/609443/ID556835586141-0201.zip"
+            url: "https://assets.danfoss.com/software/latest/618717/ID582329278410-0101.zip"
           - name: "Fichier GSDML PROFINET"
             type: software
             url: "https://assets.danfoss.com/software/latest/609446/ID556847024160-0201.zip"
@@ -146,6 +189,21 @@ categories:
           - name: "Fichier ESI EtherCAT"
             type: software
             url: "https://assets.danfoss.com/software/latest/609464/ID556847586162-0201.zip"
+          - name: "Guide d'installation 1.3-170A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/619409/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619409/document.pdf" }
+          - name: "Guide d'installation 206-1260A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/595388/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/595388/document.pdf" }
+          - name: "Guide d'installation ULH 43-106A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/591079/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/591079/document.pdf" }
   - name: "iC7-HVACR"
     family: ic7
     groups:
@@ -172,7 +230,7 @@ categories:
             type: guide
             essential: true
             versions:
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/611847/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619791/document.pdf" }
           - name: "Fiche technique ULH"
             type: datasheet
             versions:
@@ -194,7 +252,7 @@ categories:
             url: "https://ftp.danfoss.com/public/file/jotbdyhqlec29gozcu3kga/Guides%20d'Application_iC7%20Commun.pdf"
           - name: "Firmware (dernière version)"
             type: software
-            url: "https://assets.danfoss.com/software/latest/609435/ID556837117144-0201.zip"
+            url: "https://assets.danfoss.com/software/latest/618718/ID582329315411-0101.zip"
           - name: "Fichier GSDML PROFINET"
             type: software
             url: "https://assets.danfoss.com/software/latest/609454/ID556847369161-0201.zip"
@@ -204,6 +262,38 @@ categories:
           - name: "Fichier ESI EtherCAT"
             type: software
             url: "https://assets.danfoss.com/software/latest/609447/ID556847787163-0201.zip"
+          - name: "Guide d'installation 1.3-170A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/619409/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619409/document.pdf" }
+          - name: "Guide d'installation 206-1260A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/595388/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/595388/document.pdf" }
+          - name: "Guide d'installation ULH 43-106A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/591079/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/591079/document.pdf" }
+          - name: "Guide d'installation ULH 147-302A"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/595464/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/595464/document.pdf" }
+          - name: "Fiche technique Bypass"
+            type: datasheet
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/611022/document.pdf" }
+          - name: "Manuel de configuration Bypass"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/613608/document.pdf" }
+          - name: "Guide d'installation Bypass"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/611851/document.pdf" }
   - name: "iC2"
     family: ic2
     groups:
@@ -277,6 +367,28 @@ categories:
             type: list
             essential: true
             url: "https://ftp.danfoss.com/public/file/OZ--HXbh9UOlDG6oAHWBjQ/Guides%20d'application_FC300%20VLT%20AutomationDrive.pdf"
+          - name: "Fiche technique"
+            type: datasheet
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/597968/document.pdf" }
+          - name: "Guide d'installation 0.25-90kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+          - name: "Guide d'installation 90-400kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+          - name: "Guide d'installation 315-800kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+          - name: "Fichier de support (firmware)"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/613806/ID462513881940-3001.zip"
   - name: "FC-202"
     family: vlt
     groups:
@@ -292,7 +404,7 @@ categories:
             type: guide
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/274414/document.pdf" }
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/273713/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/618885/document.pdf" }
           - name: "Guide de dimensionnement 110-400kW"
             type: guide
             versions:
@@ -314,6 +426,24 @@ categories:
             type: list
             essential: true
             url: "https://ftp.danfoss.com/public/file/kzcv3Tw5KEuafjaM6Lg0YA/Guides%20d'Application_FC202%20VLT%20AQUA%20Drive.pdf"
+          - name: "Guide d'installation 0.25-90kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+          - name: "Guide d'installation 90-400kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+          - name: "Guide d'installation 315-800kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+          - name: "Fichier de support (firmware)"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/613812/ID461737806559-2401.zip"
   - name: "FC-102"
     family: vlt
     groups:
@@ -353,6 +483,24 @@ categories:
             type: list
             essential: true
             url: "https://ftp.danfoss.com/public/file/-snXSp3eJEykBjz15LCiMw/Guides%20d'Application_FC102%20VLT%20HVAC%20Drive.pdf"
+          - name: "Guide d'installation 0.25-90kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+          - name: "Guide d'installation 90-400kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+          - name: "Guide d'installation 315-800kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+          - name: "Fichier de support (firmware)"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/613813/ID462523276945-1601.zip"
   - name: "FC-101"
     family: vlt
     groups:
@@ -361,6 +509,26 @@ categories:
           - name: "Liste guide d'application"
             type: list
             url: "https://ftp.danfoss.com/public/file/s5cu-gmPyUat8yiT4B3KAg/Guides%20d'application_FC101%20VLT%20HVAC%20Basic%20Drive.pdf"
+          - name: "Brochure"
+            type: brochure
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/357510/document.pdf" }
+          - name: "Guide de dimensionnement"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/514925/document.pdf" }
+          - name: "Manuel d'utilisation"
+            type: manual
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/611864/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/596039/document.pdf" }
+          - name: "Guide de programmation"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/516642/document.pdf" }
+          - name: "Fichier de support (firmware)"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/317124/ID463108439220-0101.zip"
   - name: "FC-103"
     family: vlt
     groups:
@@ -369,6 +537,28 @@ categories:
           - name: "Liste guide d'application"
             type: list
             url: "https://ftp.danfoss.com/public/file/f6NjUaGNyEymkYYVG0U9GQ/Guides%20d'Application_FC103%20VLT%20Refrigeration%20Drive.pdf"
+          - name: "Brochure"
+            type: brochure
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/192637/document.pdf" }
+          - name: "Guide d'installation 0.25-90kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616189/document.pdf" }
+          - name: "Guide d'installation 90-400kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/618625/document.pdf" }
+          - name: "Guide d'installation 315-800kW"
+            type: guide
+            versions:
+              - { lang: FR, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616389/document.pdf" }
+          - name: "Fichier de support (firmware)"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/613814/ID461925281626-1201.zip"
   - name: "FC-280"
     family: vlt
     groups:
@@ -407,6 +597,9 @@ categories:
             type: list
             essential: true
             url: "https://ftp.danfoss.com/public/file/0mN4A_8vyEafVlJ4U7NE9A/Guides%20d'Application_FC280%20VLT%20Midi%20Drive.pdf"
+          - name: "Fichier de support (firmware)"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/286113/ID461031958951-0901.zip"
   - name: "FC-51"
     family: vlt
     groups:
@@ -516,6 +709,33 @@ categories:
           - name: "Guide d'application bus de terrain (iC7, Vacon, VLT)"
             type: guide
             url: "https://ftp.danfoss.com/public/file/2083Sgs4i0yc5fIPNGW_nA/Guides%20d'Application_Bus%20de%20terrain.pdf"
+          - name: "MCA120 Profinet (installation)"
+            type: manual
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616400/document.pdf" }
+          - name: "MCA121 EtherNet/IP"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/609346/document.pdf" }
+          - name: "MCA121 EtherNet/IP (installation)"
+            type: manual
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616396/document.pdf" }
+          - name: "MCA122 Modbus TCP (installation)"
+            type: manual
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616397/document.pdf" }
+          - name: "MCA125 BACnet/IP"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/562086/document.pdf" }
+          - name: "MCA125 BACnet/IP (installation)"
+            type: manual
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/616398/document.pdf" }
+          - name: "Fichier EDS EtherNet/IP"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/588204/ID461838311590-0301.zip"
       - name: "Extensions (MCB)"
         docs:
           - name: "MCB152"
@@ -523,6 +743,10 @@ categories:
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/277264/document.pdf" }
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/277255/document.pdf" }
+          - name: "MCB107 Alimentation 24 V DC"
+            type: manual
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/599558/document.pdf" }
       - name: "Sécurité & Monitoring"
         docs:
           - name: "CBM"
@@ -537,7 +761,7 @@ categories:
             type: datasheet
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/272672/document.pdf" }
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/272633/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/615847/document.pdf" }
       - name: "Applications"
         docs:
           - name: "Tenue aux microcoupures (VLT)"
@@ -551,6 +775,16 @@ categories:
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/277679/document.pdf" }
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/277639/document.pdf" }
+          - name: "Filtres harmoniques AHF 005/010"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/590578/document.pdf" }
+      - name: "Freinage"
+        docs:
+          - name: "Résistances de freinage MCE 101"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619796/document.pdf" }
   - name: "Options iC7"
     family: options
     groups:
@@ -560,7 +794,7 @@ categories:
             type: datasheet
             essential: true
             versions:
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/590379/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619397/document.pdf" }
           - name: "EtherNet/IP"
             type: datasheet
             essential: true
@@ -571,6 +805,26 @@ categories:
             essential: true
             versions:
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/590412/document.pdf" }
+          - name: "Modbus TCP"
+            type: datasheet
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/590378/document.pdf" }
+          - name: "Modbus RTU"
+            type: datasheet
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/585173/document.pdf" }
+          - name: "BACnet/IP"
+            type: datasheet
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619785/document.pdf" }
+          - name: "BACnet MS/TP"
+            type: datasheet
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619366/document.pdf" }
+          - name: "OPC UA"
+            type: datasheet
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/590485/document.pdf" }
       - name: "Extensions (OC7)"
         docs:
           - name: "Options d'extension fonctionnelle"
@@ -578,6 +832,10 @@ categories:
             essential: true
             versions:
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/607613/document.pdf" }
+          - name: "Surveillance de température ATEX (OC7T1)"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/619197/document.pdf" }
       - name: "Sécurité & Monitoring"
         docs:
           - name: "Guide de sécurité"
@@ -594,7 +852,15 @@ categories:
             type: guide
             essential: true
             versions:
-              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/601564/document.pdf" }
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/615829/document.pdf" }
+          - name: "Sécurité fonctionnelle (AQUA / HVACR)"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/566968/document.pdf" }
+          - name: "Cybersécurité (Automation)"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/614565/document.pdf" }
   - name: "Options Démarreurs"
     family: options
     groups:
@@ -624,6 +890,22 @@ categories:
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/273371/document.pdf" }
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/273362/document.pdf" }
+          - name: "Module USB"
+            type: manual
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/276852/document.pdf" }
+          - name: "Fichier GSD Profibus"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/615709/ID579836258709-0101.zip"
+          - name: "Fichier EDS DeviceNet"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/615698/ID463169628372-0201.zip"
+          - name: "Fichier EDS EtherNet/IP"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/615704/ID463172086376-0301.zip"
+          - name: "Fichier GSDML PROFINET"
+            type: software
+            url: "https://assets.danfoss.com/software/latest/615702/ID463215744387-0201.zip"
   - name: "Logiciels"
     family: outils
     groups:
@@ -632,17 +914,17 @@ categories:
           - name: "My Drive Insight"
             type: software
             essential: true
-            url: "https://datacore.mydrive.danfoss.com/assets/cbb2e9ce-10b8-4093-b955-7db8b8801c36"
+            url: "https://datacore.mydrive.danfoss.com/assets/84f173f5-9ec3-4631-be85-41b99dc595d6"
           - name: "MyDrive Suite"
             type: software
             url: "https://www.danfoss.com/fr-fr/service-and-support/downloads/dds/mydrive-suite/"
           - name: "MCT-10"
             type: software
             essential: true
-            url: "https://assets.danfoss.com/software/latest/607724/ID463243626411-0301.zip"
+            url: "https://datacore.mydrive.danfoss.com/assets/3072b4b2-f3fb-4417-be87-da5dac809a5a"
           - name: "Logiciel iC7 (dernière version)"
             type: software
-            url: "https://assets.danfoss.com/software/latest/589830/ID463226340394-1201.zip"
+            url: "https://assets.danfoss.com/software/latest/619121/ID463226340394-1301.zip"
           - name: "Logiciel système iC7-Automation (dernière version)"
             type: software
             url: "https://assets.danfoss.com/software/latest/614192/ID543724747716-0301.zip"
@@ -652,6 +934,14 @@ categories:
           - name: "TwinCAT Danfoss DriveManager Plug-in"
             type: software
             url: "https://assets.danfoss.com/software/latest/599351/ID461824814577-0801.zip"
+          - name: "Manuel d'utilisation MCT-10"
+            type: manual
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/602448/document.pdf" }
+          - name: "Guide MyDrive Insight pour iC7"
+            type: guide
+            versions:
+              - { lang: EN, url: "https://assets.danfoss.com/documents/latest/588993/document.pdf" }
   - name: "Librairies"
     family: outils
     groups:

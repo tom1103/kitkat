@@ -1,0 +1,1983 @@
+# 6.2 Descriptions of Warnings and Alarms
+
+## Warning 1, 10 Volts Low
+
+#### Cause
+
+The control card voltage is less than 10 V from terminal 50. Remove some of the load from terminal 50, as the 10 V supply is overloaded. Maximum 15 mA or minimum 590 Ω.
+
+A short circuit in a connected potentiometer or incorrect wiring of the potentiometer can cause this condition.
+
+#### Troubleshooting
+
+- Remove the wiring from terminal 50.
+
+- If the warning clears, the problem is with the wiring. If the warning does not clear, replace the control card.
+
+## WARNING/ALARM 2, Live Zero Error
+
+#### Cause
+
+This warning or alarm only appears if programmed in parameter 6-01 Live Zero Timeout Function. The signal on 1 of the analog inputs is less than 50% of the minimum value programmed for that input. Broken wiring or faulty device sending the signal can cause this condition.
+
+#### Troubleshooting
+
+- Check connections on all the analog input terminals. Control card terminals 53 and 54 for signals, terminal 55 common.
+
+- Check that the drive programming and switch settings match the analog signal type.
+
+- Perform the input terminal signal test.
+
+<span id="page-729"></span>
+
+## WARNING 3, No Motor
+
+#### Cause
+
+No motor is connected to the output of the drive.
+
+#### Troubleshooting
+
+- Check the cable connection between the drive and the motor.
+
+## WARNING/ALARM 4, Mains Phase Loss
+
+#### Cause
+
+A phase is missing on the supply side, or the mains voltage imbalance is too high. This message also appears for a fault in the input rectifier. Options are programmed in parameter 14-12 Response to Mains Imbalance.
+
+#### Troubleshooting
+
+- Check the supply voltage and supply currents to the drive.
+
+## Warning 5, DC Link Voltage High
+
+#### Cause
+
+The DC-link voltage (DC) is higher than the high-voltage warning limit. The limit depends on the drive voltage rating. The unit is still active.
+
+## Warning 6, DC Link Voltage Low
+
+#### Cause
+
+The DC-link voltage (DC) is lower than the low-voltage warning limit. The limit depends on the drive voltage rating. The unit is still active.
+
+## WARNING/ALARM 7, DC Overvoltage
+
+#### Cause
+
+If the DC-link voltage exceeds the limit, the drive trips after a time.
+
+#### Troubleshooting
+
+- Extend the ramp time.
+
+- Change the ramp type.
+
+## WARNING/ALARM 8, DC Under Voltage
+
+#### Cause
+
+If the DC-link voltage (DC-link) drops below the undervoltage limit, the drive trips after a fixed time delay. The time delay varies with unit size.
+
+#### Troubleshooting
+
+- Check that the supply voltage matches the drive voltage.
+
+- Perform the input voltage test.
+
+- Perform the soft charge circuit test.
+
+<span id="page-730"></span>
+
+## WARNING/ALARM 9, Inverter Overload
+
+#### Cause
+
+The drive is about to cut out because of an overload (too high current for too long). The counter for electronic, thermal inverter protection issues a warning at 90% and trips at 100%, while giving an alarm. The drive cannot be reset until the counter is below 90%.
+
+The fault occurs when the drive has run with more than 100% overload for too long.
+
+#### Troubleshooting
+
+- Compare the output current shown on the LCP with the drive rated current.
+
+- Compare the output current shown on the LCP with the measured motor current.
+
+- Show the thermal drive load on the LCP and monitor the value. When running above the drive continuous current rating, the counter increases. When running below the drive continuous current rating, the counter decreases.
+
+## WARNING/ALARM 10, Motor ETR Overtemperature
+
+#### Cause
+
+According to the electronic thermal protection (ETR), the motor is too hot. Select whether the drive issues a warning or an alarm when the counter reaches 100% in parameter 1-90 Motor Thermal Protection. The fault occurs when the motor runs with more than 100% overload for too long.
+
+#### Troubleshooting
+
+- Check for motor overheating.
+
+- Check if the motor is mechanically overloaded.
+
+- Check that the motor current set in parameter 1-24 Motor Current is correct.
+
+- Ensure that the motor data in parameter 1-20 to parameter 1-25 is set correctly.
+
+- Running AMA in parameter 1-29 Automatic Motor Adaptation (AMA) tunes the drive to the motor more accurately and reduces thermal loading.
+
+## WARNING/ALARM 11, Motor Thermistor Overtemperature
+
+#### Cause
+
+Check whether the thermistor is disconnected. Select whether the drive issues a warning or an alarm in parameter 1-90 Motor Thermal Protection.
+
+#### Troubleshooting
+
+- Check for motor overheating.
+
+- Check if the motor is mechanically overloaded.
+
+- When using terminal 53 or 54, check that the thermistor is connected correctly between either terminal 53 or 54 (analog voltage input) and terminal 50 (+10 V supply). Also check that the terminal switch for 53 or 54 is set for voltage. Check that parameter 1-93 Thermistor Resource selects terminal 53 or 54.
+
+- When using terminal 18, 19, 31, 32, or 33 (digital inputs), check that the thermistor is connected correctly between the digital input terminal used (digital input PNP only) and terminal 50. Select the terminal to use in parameter 1-93 Thermistor Resource.
+
+<span id="page-731"></span>
+
+## WARNING/ALARM 12, Torque Limit
+
+#### Cause
+
+The torque has exceeded the value in parameter 4-16 Torque Limit Motor Mode or the value in parameter 4-17 Torque Limit Generator Mode. Parameter 14-25 Trip Delay at Torque Limit can change this warning from a warning-only condition to a warning followed by an alarm.
+
+#### Troubleshooting
+
+- If the motor torque limit is exceeded during ramp-up, extend the ramp-up time.
+
+- If the generator torque limit is exceeded during ramp-down, extend the ramp-down time.
+
+- If torque limit occurs while running, increase the torque limit. Make sure that the system can operate safely at a higher torque.
+
+- Check the application for excessive current draw on the motor.
+
+## WARNING/ALARM 13, Overcurrent
+
+#### Cause
+
+The inverter peak current limit (approximately 200% of the rated current) is exceeded. The warning lasts about 5 s, then the drive trips and issues an alarm. Shock loading or fast acceleration with high-inertia loads can cause this fault.
+
+#### Troubleshooting
+
+- Remove power and check if the motor shaft can be turned.
+
+- Check that the motor size matches the drive.
+
+- Check parameters 1-20 to 1-25 for correct motor data.
+
+## ALARM 14, Ground Fault
+
+#### Cause
+
+There is current from the output phases to ground, either in the cable between the drive and the motor or in the motor itself.
+
+#### Troubleshooting
+
+- Remove power to the drive and repair the ground fault.
+
+- Check for ground faults in the motor by measuring the resistance to ground of the motor cables and the motor with a megohmmeter.
+
+## Alarm 15, Hardware Mismatch
+
+#### Cause
+
+A fitted option is not operational with the present control card hardware or software.
+
+#### Troubleshooting
+
+- Record the values of the following parameters and contact Danfoss.
+
+   - **a.** Parameter 15-40 FC Type
+
+   - **b.** Parameter 15-41 Power Section
+
+   - **c.** Parameter 15-42 Voltage
+
+   - **d.** Parameter 15-43 Software Version
+
+   - **e.** Parameter 15-45 Actual Typecode String
+
+   - **f.** Parameter 15-49 SW ID Control Card
+
+   - **g.** Parameter 15-50 SW ID Power Card
+
+<span id="page-732"></span>
+
+- **h.** Parameter 15-60 Option Mounted
+
+- **i.** Parameter 15-61 Option SW Version (for each option slot).
+
+## ALARM 16, Short Circuit
+
+#### Cause
+
+There is short-circuiting in the motor or motor wiring.
+
+#### Troubleshooting
+
+- Remove power to the drive and repair the short circuit.
+
+## WARNING/ALARM 17, Control Word Timeout
+
+#### Cause
+
+There is no communication to the drive. The warning is only active when parameter 8-04 Control Word Timeout Functionis NOT set to [0] Off. If parameter 8-04 Control Word Timeout Function is set to [5] Stop and Trip, a warning appears. The drive then ramps down until it trips, while giving an alarm. Parameter 8-03 Control Timeout Time could possibly be increased.
+
+#### Troubleshooting
+
+- Check connections on the serial communication cable.
+
+- Increase parameter 8-03 Control Word Timeout Time.
+
+- Check the operation of the communication equipment.
+
+- Verify a proper installation based on EMC requirements.
+
+## ALARM 18, Start Failed
+
+#### Cause
+
+The speed cannot exceed the value set in parameter 1-78 Compressor Start Max Speed [Hz] during start within the allowed time, which is set in parameter 1-79 Compressor Start Max Time to Trip. The alarm may be caused by a blocked motor.
+
+#### Troubleshooting
+
+- Check if the motor is blocked.
+
+- Check if the start maximum speed is set higher than the working speed after ramp up.
+
+- Check if the start maximum time to trip is set shorter than the normal ramp up time.
+
+## WARNING/ALARM 20, Temp. Input Error
+
+#### Cause
+
+The temperature detected by VLT® Sensor Input Option MCB 114 exceeds the limit.
+
+This warning/alarm is only active when [5] Stop and trip is selected in parameter 35-06 Temperature Sensor Alarm Function.
+
+#### Troubleshooting
+
+- Check the settings of the following parameters:
+
+   - **a.** Parameter group _35-1* Temp. Input X48/4_
+
+   - **b.** Parameter group _35-2* Temp. Input X48/7_
+
+   - **c.** Parameter group _35-3* Temp. Input X48/10_
+
+- Check the feedback temperature from the following parameters:
+
+   - **a.** Parameter 18-37 Temp. Input X48/4
+
+<span id="page-733"></span>
+
+- **b.** Parameter 18-38 Temp. Input X48/7
+
+- **c.** Parameter 18-39 Temp. Input X48/10
+
+## Warning/Alarm 21, Parameter Error
+
+#### Cause
+
+The parameter is out of range. The parameter number is shown in the display.
+
+#### Troubleshooting
+
+- Set the affected parameter to a valid value.
+
+## Warning 23, Internal Fan Fault
+
+#### Cause
+
+The fan warning function is a protective function that checks if the fan is running/mounted. The fan warning can be disabled in parameter 14-53 Fan Monitor by selecting [0] Disabled.
+
+For drives with DC fans, a feedback sensor is mounted in the fan. If the fan is commanded to run and there is no feedback from the sensor, this warning appears. For drives with AC fans, the voltage to the fan is monitored.
+
+#### Troubleshooting
+
+- Cycle for proper fan operation.
+
+- Cycle power to the drive and check that the fan operates briefly at start-up.
+
+- Check the sensors on the control card.
+
+## Warning 24, External Fan Fault
+
+#### Cause
+
+The fan warning function is a protective function that checks if the fan is running/mounted. The fan warning can be disabled in parameter 14-53 Fan Monitor by selecting [0] Disabled.
+
+For drives with DC fans, a feedback sensor is mounted in the fan. If the fan is commanded to run and there is no feedback from the sensor, this warning appears. For drives with AC fans, the voltage to the fan is monitored.
+
+#### Troubleshooting
+
+- Check for proper fan operation.
+
+- Cycle power to the drive and check that the fan operates briefly at start-up.
+
+- Check the sensors on the heat sink.
+
+## WARNING 25, Brake Resistor Short-circuited
+
+#### Cause
+
+The brake resistor is monitored during start-up. If a short circuit occurs, the brake function is disabled and the alarm appears. The drive is tripped.
+
+#### Troubleshooting
+
+- Remove the power to the drive and check the connection of the brake resistor.
+
+<span id="page-734"></span>
+
+## WARNING/ALARM 26, Brake Resistor Power Limit
+
+#### Cause
+
+The power transmitted to the brake resistor is calculated as an average value over the last 120 s of run time. The calculation is based on the DC-link voltage and the brake resistor value set in parameter 2-11 Brake Resistor (ohm). The warning is active when the dissipated braking power is higher than the value set in parameter 2-12 Brake Power Limit (kW). The drive trips if the warning persists for 1200 s.
+
+#### Troubleshooting
+
+- Decrease brake energy via lower speed or longer ramp time.
+
+## ALARM 27, Brake IGBT/Brake Chopper Short-circuited
+
+#### Cause
+
+The brake transistor is monitored during start-up. If a short circuit occurs, the brake function is disabled, and an alarm is issued. The drive is tripped.
+
+#### Troubleshooting
+
+- Remove the power to the drive and remove the brake resistor.
+
+## ALARM 28, Brake Check
+
+#### Cause
+
+The brake resistor is not connected or not working.
+
+#### Troubleshooting
+
+- Check if brake resistor is connected or it is too large for the drive.
+
+## ALARM 29, Power Module Temp
+
+#### Cause
+
+The maximum temperature of the heat sink is exceeded. The temperature fault is not reset until the temperature drops below a defined heat sink temperature. The trip and reset points are different, based on the drive power size.
+
+#### Troubleshooting
+
+Check for the following conditions:
+
+- The ambient temperature is too high.
+
+- The motor cables are too long.
+
+- Incorrect airflow clearance above and below the drive.
+
+- Blocked airflow around the drive.
+
+- Damaged heat sink fan.
+
+- Dirty heat sink.
+
+<span id="page-735"></span>
+
+## ALARM 30, Motor Phase U Missing
+
+#### Cause
+
+![](../_img/p0735-03.png){width=119px}
+
+**WARNING**
+
+#### HAZARDOUS VOLTAGE
+
+AC drives contain hazardous voltage when connected to the AC mains or connected on the DC terminals. Failure to perform installation, start-up, and maintenance by qualified personnel can result in death or serious injury.
+
+l Only qualified personnel must perform installation, start-up, and maintenance.
+
+Motor phase U between the drive and the motor is missing.
+
+#### Troubleshooting
+
+- Disconnect power from the drive and check motor phase U.
+
+## ALARM 31, Motor Phase V Missing
+
+#### Cause
+
+![](../_img/p0735-13.png){width=119px}
+
+**WARNING**
+
+#### HAZARDOUS VOLTAGE
+
+AC drives contain hazardous voltage when connected to the AC mains or connected on the DC terminals. Failure to perform installation, start-up, and maintenance by qualified personnel can result in death or serious injury.
+
+l Only qualified personnel must perform installation, start-up, and maintenance.
+
+Motor phase V between the drive and the motor is missing.
+
+#### Troubleshooting
+
+- Disconnect power from the drive and check motor phase V.
+
+## ALARM 32, Motor Phase W Missing
+
+#### Cause
+
+![](../_img/p0735-23.png){width=119px}
+
+**WARNING**
+
+#### HAZARDOUS VOLTAGE
+
+AC drives contain hazardous voltage when connected to the AC mains or connected on the DC terminals. Failure to perform installation, start-up, and maintenance by qualified personnel can result in death or serious injury.
+
+l Only qualified personnel must perform installation, start-up, and maintenance.
+
+Motor phase W between the drive and the motor is missing.
+
+#### Troubleshooting
+
+- Disconnect power from the drive and check motor phase W.
+
+<span id="page-736"></span>
+
+## ALARM 33, Inrush Fault
+
+#### Cause
+
+Too many power-ups have occurred within a short time period.
+
+#### Troubleshooting
+
+- Let the unit cool to operating temperature.
+
+- Check potential DC-link fault to ground.
+
+## WARNING/ALARM 34, Fieldbus Fault
+
+#### Cause
+
+The fieldbus on the communication option card is not working.
+
+#### Troubleshooting
+
+- Check the fieldbus communication option card.
+
+## ALARM 35, Option Fault
+
+#### Cause
+
+Fieldbus or option B detects internal faults.
+
+#### Troubleshooting
+
+- Contact the local supplier.
+
+## WARNING/ALARM 36, Mains Failure
+
+#### Cause
+
+This warning/alarm is only active if the supply voltage to the drive is lost and parameter 14-10 Mains Failure is not set to [0] No function.
+
+#### Troubleshooting
+
+- Check the fuses to the drive and mains supply to the unit.
+
+## ALARM 37, Phase Imbalance
+
+#### Cause
+
+There is a current imbalance between the power units.
+
+## ALARM 38, Internal Fault
+
+#### Cause
+
+When an internal fault occurs, a code number is shown.
+
+**Table 95: Internal Fault List**
+
+|**Fault number**|**Cause**|**Solution**|
+|---|---|---|
+|140–142|Power board EEPROM data error|Upgrade the software in the drive to the latest version.|
+|176|The firmware in the drive does not match the<br>drive.|Upgrade the software in the drive to the latest version.|
+|256|Flash ROM check-sum error.|Upgrade the software in the drive to the latest version.|
+|2304|Firmware mismatch between the control card<br>and the power card.|Upgrade the software in the drive to the latest version.|
+
+<span id="page-737"></span>
+
+**Table 95: Internal Fault List - (continued)**
+
+|**Fault number**|**Cause**|**Solution**|
+|---|---|---|
+|2560|Communication error between the control card<br>and the power card.|Upgrade the software in the drive to the latest version. If the alarm<br>occurs again, check the connection between the control card and<br>the power card.|
+|3840|Serial flash version error.|Upgrade the software in the drive to the latest version.|
+|4608|Drive power size error.|Upgrade the software in the drive to the latest version. If the alarm<br>occurs again, contact a Danfoss supplier.|
+|5632|Option hardware version error.|The hardware version of the option or the fieldbus variant is not<br>compatible with the drive software.|
+|5888|Option software version error.|The software version of the option or the fieldbus variant is not<br>compatible with the drive software. Change either the fieldbus<br>software or the drive software.|
+|6144|The option is not supported.|Check if the product supports this option.|
+|6400|Option combination error.|Remove the option.|
+|Other|Other internal faults.|Power cycle the drive. If the alarm occurs again, contact a Danfoss<br>supplier.|
+
+#### Troubleshooting
+
+- See the above table for the causes and solutions for different internal faults. If the fault persists, contact the Danfoss supplier or service department for assistance.
+
+## ALARM 39, Heat Sink Sensor
+
+#### Cause
+
+There is no feedback from the heat sink temperature sensor. The signal from the IGBT thermal sensor is not available on the power card.
+
+#### Troubleshooting
+
+- Check the ribbon cable between the power card and the gate drive card.
+
+- Check for a defective power card.
+
+- Check for a defective gate drive card.
+
+## WARNING 40, Overload T27
+
+#### Troubleshooting
+
+- Check the load connected to terminal 27 or remove the short-circuit connection.
+
+- Check parameter 5-00 Digital I/O Mode and parameter 5-01 Terminal 27 Mode.
+
+## WARNING 41, Overload T29
+
+#### Troubleshooting
+
+- Check the load connected to terminal 29 or remove the short-circuit connection.
+
+- Check parameter 5-00 Digital I/O Mode and parameter 5-02 Terminal 29 Mode.
+
+## WARNING 42, Ovrld X30/6-7
+
+#### Troubleshooting, X30/6
+
+- Check the load connected to the terminal or remove the short-circuit connection.
+
+<span id="page-738"></span>
+
+- Check parameter 5-32 Term X30/6 Digi Out (MCB 101) (VLT® General Purpose I/O MCB 101).
+
+#### Troubleshooting, X30/7
+
+- Check the load connected to the terminal or remove the short-circuit connection.
+
+- Check parameter 5-33 Term X30/7 Digi Out (MCB 101) (VLT® General Purpose I/O MCB 101).
+
+## WARNING 43, Ext. Supply
+
+#### Cause
+
+VLT® Extended Relay Option MCB 113 is mounted without 24 V DC. Select 1 of the options in the troubleshooting list.
+
+#### Troubleshooting
+
+- Connect a 24 V DC external supply.
+
+- Specify that no external supply is used via parameter 14-80 Option Supplied by External 24VDC set to [0] No. A change in parameter 14-80 Option Supplied by External 24VDC requires a power cycle.
+
+## ALARM 45, Earth (Ground) Fault 2
+
+#### Cause
+
+A ground fault has occurred.
+
+#### Troubleshooting
+
+- Check for proper grounding and loose connections.
+
+- Check for proper wire size.
+
+- Check the motor cables for short circuits or leakage currents.
+
+## ALARM 46, Power Card Supply
+
+#### Cause
+
+The supply on the power card is out of range. Another reason can be a defective heat sink fan. There are 3 supplies generated by the switch mode supply (SMPS) on the power card:
+
+- 24 V.
+
+- 5 V.
+
+- ±18 V.
+
+When powered with VLT® 24 V DC Supply MCB 107, only 24 V and 5 V supplies are monitored. When powered with 3-phase mains voltage, all 3 supplies are monitored.
+
+#### Troubleshooting
+
+- Check for a defective power card.
+
+- Check for a defective control card.
+
+- Check for a defective option card.
+
+- If 24 V DC is used, verify proper supply power.
+
+- Check for a defective heat sink fan.
+
+## WARNING/ALARM 47, 24 V Supply Low
+
+#### Cause
+
+The 24 V DC is measured on the control card.
+
+<span id="page-739"></span>
+
+#### Troubleshooting
+
+- Check for a defective control card.
+
+## ALARM 48, 1.8 V Supply Low
+
+#### Cause
+
+The 1.8 V DC supply used on the control card is outside of the allowed limits. The supply is measured on the control card.
+
+#### Troubleshooting
+
+- Check for a defective control card.
+
+- If an option is installed, check for overvoltage.
+
+## WARNING 49, Speed Limit
+
+#### Cause
+
+The warning is shown when the speed is outside of the specified range in parameter 4-12 Motor Speed Low Limit [Hz] and parameter 4-14 Motor Speed High Limit [Hz].
+
+#### Troubleshooting
+
+- Check if the system ran outside of the speed range.
+
+- Check if parameter 4-12 Motor Speed Low Limit [Hz] and parameter 4-14 Motor Speed High Limit [Hz] are set correctly.
+
+## ALARM 50, AMA Calibration
+
+#### Cause
+
+A calibration error has occurred.
+
+#### Troubleshooting
+
+- Contact a Danfoss supplier or the Danfoss service department.
+
+## ALARM 51, AMA check Unom and Inom
+
+#### Cause
+
+The settings for motor voltage, motor current, and motor power are wrong.
+
+#### Troubleshooting
+
+- Check the settings in parameter 1-20 to parameter 1-25.
+
+## ALARM 52, AMA Low Inom
+
+#### Cause
+
+The motor current is too low.
+
+#### Troubleshooting
+
+- Check the setting in parameter 1-24 Motor Current.
+
+## ALARM 53, AMA Big Motor
+
+#### Cause
+
+The power size of the motor is too large for the AMA to operate.
+
+<span id="page-740"></span>
+
+#### Troubleshooting
+
+- Check the settings in parameter group 1-2* Motor Data.
+
+## ALARM 54, AMA Small Motor
+
+#### Cause
+
+The power size of the motor is too small for the AMA to operate.
+
+#### Troubleshooting
+
+- Check the settings in parameter group 1-2* Motor Data.
+
+## ALARM 55, AMA Parameter Range
+
+#### Cause
+
+The parameter values of the motor are outside of the acceptable range. The AMA does not run.
+
+#### Troubleshooting
+
+- Check the settings in parameter group 1-2* Motor Data.
+
+## ALARM 56, AMA Interrupted
+
+#### Cause
+
+The AMA is manually interrupted.
+
+#### Troubleshooting
+
+- Re-run the AMA calibration.
+
+## ALARM 57, AMA Timeout
+
+#### Cause
+
+AMA timeout.
+
+#### Troubleshooting
+
+- Try to restart the AMA. Repeated restarts can overheat the motor.
+
+## ALARM 58, AMA Internal Fault
+
+#### Cause
+
+An AMA internal fault occurs.
+
+#### Troubleshooting
+
+- Contact a local Danfoss supplier.
+
+## WARNING/ALARM 59, Current Limit
+
+#### Cause
+
+The current is higher than the value in parameter 4-18 Current Limit.
+
+#### Troubleshooting
+
+- Ensure that the motor data in parameter 1-20 to parameter 1-25 is set correctly.
+
+- Possibly increase the current limit.
+
+- Be sure that the system can operate safely at a higher limit.
+
+<span id="page-741"></span>
+
+## ALARM 60, External Interlock
+
+#### Cause
+
+A digital input signal indicates a fault condition external to the drive. An external interlock has commanded the drive to trip.
+
+#### Troubleshooting
+
+- Clear the external fault condition.
+
+- To resume normal operation, apply 24 V DC to the terminal programmed for external interlock.
+
+- Reset the drive.
+
+## WARNING/ALARM 61, Feedback Error
+
+#### Cause
+
+An error between calculated speed and speed measurement from feedback device.
+
+#### Troubleshooting
+
+- Check the settings for warning/alarm/disabling in parameter 4-30 Motor Feedback Loss Function.
+
+- Set the tolerable error in parameter 4-31 Motor Feedback Speed Error.
+
+- Set the tolerable feedback loss time in parameter 4-32 Motor Feedback Loss Timeout.
+
+## WARNING/ALARM 62, Output Frequency Limit
+
+#### Cause for Flux Mode
+
+If the output frequency reaches the value set in parameter 4-19 Max Output Frequency, the drive issues a warning. The warning ceases when the output drops below the maximum limit. If the drive is unable to limit the frequency, it trips and issues an alarm. The latter may happen in the Flux mode if the drive loses control of the motor.
+
+#### Troubleshooting for Flux Mode
+
+- Check the application for possible causes. The load torque could be too significant to drag the motor run to a high speed.
+
+- Increase the output frequency limit. Ensure that the system can operate safely at a higher output frequency.
+
+#### Cause for VVC TCL Mode
+
+The output speed limit is reached, and the torque reference is derated. If the system is designed to reduce the speed by speed limit function, the warning only means that the speed limit is active.
+
+#### Troubleshooting for VVC TCL Mode
+
+- The system speed exceeds the speed limit, in this case, adjust the system speed or adjust the speed limit.
+
+- If the speed limit function is used to control system speed, the warning can be ignored.
+
+## ALARM 63, Mechanical Brake Low
+
+#### Cause
+
+The actual motor current has not exceeded the release brake current within the start delay time window.
+
+## WARNING 64, Voltage Limit
+
+#### Cause
+
+The load and speed combination demands a motor voltage higher than the actual DC-link voltage.
+
+<span id="page-742"></span>
+
+#### Troubleshooting
+
+- Check if the mains input is not high enough.
+
+- Check if the output frequency is too high above motor nominal frequency.
+
+## WARNING/ALARM 65, Control Card Over Temperature
+
+#### Cause
+
+The cutout temperature of the control card has exceeded the upper limit.
+
+#### Troubleshooting
+
+- Check that the ambient operating temperature is within the limits.
+
+- Check the fan operation.
+
+- Check the control card.
+
+## WARNING 66, Heat Sink Temperature Low
+
+#### Cause
+
+The drive is too cold to operate. This warning is based on the temperature sensor in the IGBT module.
+
+#### Troubleshooting
+
+- Increase the ambient temperature of the unit.
+
+- Supply a trickle amount of current to the drive whenever the motor is stopped by setting parameter 2-00 DC Hold/Preheat Current to 5% and parameter 1-80 Function at Stop.
+
+## ALARM 67, Option Module Configuration Has Changed
+
+#### Cause
+
+One or more options have either been added or removed since the last power-down.
+
+#### Troubleshooting
+
+- Check that the configuration change is intentional and reset the unit.
+
+## ALARM 68, Safe Stop Activated
+
+#### Cause
+
+The Safe Torque Off (STO) has been activated.
+
+#### Troubleshooting
+
+- To resume normal operation, apply 24 V DC to terminal 37, then send a reset signal via bus, digital I/O, or by pressing _[Reset]_ .
+
+## WARNING/ALARM 69, Power Card Temperature
+
+#### Cause
+
+The cutout temperature of the power card has exceeded the upper limit.
+
+#### Troubleshooting
+
+- Check that the ambient operating temperature is within limits.
+
+- Check fan operation.
+
+- Check the power card.
+
+<span id="page-743"></span>
+
+## ALARM 70, Illegal FC Configuration
+
+#### Cause
+
+The control card and power card are incompatible.
+
+#### Troubleshooting
+
+- To check compatibility, contact the Danfoss supplier with the type code from the unit nameplate and the part numbers on the cards.
+
+## ALARM 71, PTC 1 Safe Stop
+
+#### Cause
+
+Because the motor is too warm, the VLT® PTC Thermistor Card MCB 112 activated Safe Torque Off (STO).
+
+#### Troubleshooting
+
+- Once the motor temperature reaches an acceptable level, and the digital input from MCB 112 is deactivated, perform 1 of the following:
+
+   - Send a reset signal via bus or digital I/O.
+
+   - Press [Reset].
+
+## ALARM 72, Dangerous Failure
+
+#### Cause
+
+Safe Torque Off (STO) with trip lock. An unexpected combination of STO commands has occurred.
+
+#### Troubleshooting
+
+- VLT® PTC Thermistor Card MCB 112 enables X44/10, but STO is not enabled.
+
+- MCB 112 is the only device using STO (specified via [4] PTC 1 alarm or [5] PTC 12 warning in parameter 5-19 Terminal 37 Safe Stop). STO is activated, but X44/10 is not.
+
+## WARNING 73, Safe Stop Auto Restart
+
+#### Cause
+
+STO is activated.
+
+#### Troubleshooting
+
+- With automatic restart enabled, the motor can start when the fault is cleared.
+
+## WARNING 76, Power Unit Setup
+
+#### Cause
+
+The required number of power units does not match the detected number of active power units.
+
+#### Troubleshooting
+
+- When replacing a drive module, this warning can occur if the power-specific data in the module power card does not match the rest of the drive. Confirm that the spare part and its power card are the correct code number.
+
+## WARNING 77, Reduced Power Mode
+
+#### Cause
+
+The drive is operating in reduced power mode (less than allowed number of inverter sections). The warning is generated on power cycle when the drive is set to run with fewer inverters and remains on.
+
+<span id="page-744"></span>
+
+## ALARM 79, Illegal Power Section Configuration
+
+#### Cause
+
+The scaling card has an incorrect code number or is not installed. The MK102 connector on the power card could not be installed.
+
+## ALARM 80, Drive Initialized to Default Value
+
+#### Cause
+
+Parameter settings are initialized to default settings after a manual reset.
+
+#### Troubleshooting
+
+- To clear the alarm, reset the unit.
+
+## ALARM 81, CSIV Corrupt
+
+#### Cause
+
+The CSIV file has syntax errors.
+
+## ALARM 82, CSIV Parameter Error
+
+#### Cause
+
+CSIV failed to initialize a parameter.
+
+## ALARM 90, Feedback Monitor
+
+#### Troubleshooting
+
+- Check the connection to the encoder/resolver option and, if necessary, replace the VLT® Encoder Input MCB 102 or VLT® Resolver Input MCB 103.
+
+## ALARM 91, Analog Input 54 Wrong Settings
+
+#### Troubleshooting
+
+- Set switch S202 in position OFF (voltage input) when a KTY sensor is connected to analog input terminal 54.
+
+## WARNING/ALARM 92, No Flow
+
+#### Cause
+
+A no-flow condition has been detected in the system. Parameter 22-23 No-Flow Function is set for alarm.
+
+#### Troubleshooting
+
+- Troubleshoot the system and reset the drive after the fault has been cleared.
+
+## WARNING/ALARM 93, Dry Pump
+
+#### Cause
+
+A no-flow condition in the system with the drive operating at high speed may indicate a dry pump. Parameter 22-26 Dry Pump Function is set for warning or alarm.
+
+#### Troubleshooting
+
+- Troubleshoot the system.
+
+- Reset the drive when the fault is cleared.
+
+<span id="page-745"></span>
+
+## WARNING/ALARM 94, End of Curve
+
+#### Cause
+
+Feedback is lower than the setpoint. This may indicate a leakage in the system. Parameter 22-50 End of Curve Function is set for warning or alarm.
+
+#### Troubleshooting
+
+- Troubleshoot the system.
+
+- Reset the drive when the fault is cleared.
+
+## WARNING/ALARM 95, Broken Belt
+
+#### Cause
+
+Torque is below the torque level set for no load, indicating a broken belt. Parameter 22-60 Broken Belt Function is set for alarm.
+
+#### Troubleshooting
+
+- Troubleshoot the system and reset the drive after clearing the fault.
+
+## WARNING 96, Start Delayed
+
+#### Cause
+
+Motor start has been delayed due to short-cycle protection. Parameter 22-76 Inverval between Starts is enabled.
+
+#### Troubleshooting
+
+- Troubleshoot the system.
+
+- Reset the drive when the fault is cleared.
+
+## WARNING 97, Stop Delayed
+
+#### Cause
+
+Stopping the motor has been delayed due to short-cycle protection. Parameter 22-76 Interval between Startsis enabled.
+
+#### Troubleshooting
+
+- Troubleshoot the system.
+
+- Reset the drive when the fault is cleared.
+
+## WARNING 98, Clock Fault
+
+#### Cause
+
+Time is not set or the RTC clock has failed.
+
+#### Troubleshooting
+
+- Reset the clock in parameter 0-70 Date and Time.
+
+## ALARM 99, Locked Rotor
+
+#### Cause
+
+The rotor is blocked. It is only enabled for PM motor control.
+
+#### Troubleshooting
+
+- Check if the motor shaft is locked.
+
+<span id="page-746"></span>
+
+- Check if the start current triggers the current limit set in parameter 4-18 Current Limit.
+
+- Check if it increases the value in parameter 30-23 Locked Rotor Detection Time [s].
+
+## WARNING/ALARM 104, Mixing Fan Fault
+
+#### Cause
+
+The fan is not operating. The fan monitor checks that the fan is spinning at power-up or whenever the mixing fan is turned on. The mixing fan fault can be configured as a warning or an alarm in parameter 14-53 Fan Monitor.
+
+#### Troubleshooting
+
+- Cycle power to the drive to determine if the warning/alarm returns.
+
+## ALARM 144, Inrush Supply
+
+#### Cause
+
+A supply voltage on the inrush card is out of range.
+
+#### Troubleshooting
+
+- See the bit field result report value for more details.
+
+   - **a.** Bit 2: Vcc high
+
+   - **b.** Bit 3: Vcc low
+
+   - **c.** Bit 4: Vdd high
+
+   - **d.** Bit 5: Vdd low
+
+## ALARM 145, External SCR Disable
+
+#### Cause
+
+The alarm indicates a series DC-link capacitor voltage imbalance.
+
+## WARNING/ALARM 146, Mains Voltage
+
+#### Cause
+
+Mains voltage is outside valid operating range.
+
+#### Troubleshooting
+
+- See the following report values for details.
+
+   - **a.** Voltage too low: 0=R-S, 1=S-T, 2=T-R
+
+   - **b.** Voltage too high: 3=R-S, 4=S-T, 5=T-R
+
+## WARNING/ALARM 147, Mains Frequency
+
+#### Cause
+
+Mains frequency is outside valid operating range.
+
+#### Troubleshooting
+
+- The following report values provide more information:
+
+   - **a.** 0: frequency too low
+
+   - **b.** 1: frequency too high
+
+<span id="page-747"></span>
+
+## WARNING/ALARM 148, System Temp
+
+#### Cause
+
+One or more of the system temperature measurements is too high.
+
+## WARNING 163, ATEX ETR Cur.Lim.Warning
+
+#### Cause
+
+The drive has run above the characteristic curve for more than 50 s. The warning is activated at 83% and deactivated at 65% of the allowed thermal overload.
+
+## Alarm 164, ATEX ETR Cur.Lim.Alarm
+
+#### Cause
+
+Running above the characteristic curve for more than 60 s within a period of 600 s activated the alarm, and the drive trips.
+
+## WARNING 165, ATEX ETR Freq.Lim.Warning
+
+#### Cause
+
+The drive has run for more than 50 s below the allowed minimum frequency as set in parameter 1-98 ATEX ETR Interpol. Points.Freq.).
+
+## ALARM 166, ATEX ETR Freq.Lim.Alarm
+
+#### Cause
+
+The drive has run for more than 60 s in a period of 600 s below the allowed minimum frequency as set in parameter 1-98 ATEX ETR Interpol. Points. Freq.).
+
+## Warning 200, Emergency Mode
+
+#### Cause
+
+Emergency mode is active.
+
+#### Troubleshooting
+
+- The warning clears when emergency mode is removed.
+
+- See the emergency mode data in the alarm log.
+
+## Warning 201, Emerg. M Was Active
+
+#### Cause
+
+Emergency mode is no longer active.
+
+#### Troubleshooting
+
+- Cycle power to the unit to remove the warning. See the emergency mode data in the alarm log.
+
+## Warning 202, Emerg. M Limits Exceeded
+
+#### Cause
+
+While operating in emergency mode, 1 or more alarm conditions have been ignored, which would normally trip the unit. Operating in this condition voids the warranty of the unit.
+
+<span id="page-748"></span>
+
+#### Troubleshooting
+
+- Cycle power to the unit to remove this warning. See the emergency mode data in the alarm log. See parameter 18-10 Emergency Mode Log for further details.
+
+## Warning 217, Protection Mode
+
+Either motor current or DC voltage has reached the hardware limit.
+
+#### Troubleshooting
+
+- Check that the drive matches the motor requirements.
+
+- Check that the motor is not overloaded.
+
+- Check the input power supply and motor configurations.
+
+## Warning 218, Stall Limit
+
+During torque limit, current limit, or field weakening, the drive runs in stall protection and is not able to follow the reference.
+
+#### Troubleshooting
+
+- Check that the motor is not overloaded.
+
+- Tune the stall protection adjustment factor.
+
+## WARNING 220, Configuration File Version not Supported
+
+#### Cause
+
+The drive does not support the current configuration file version. Customization is aborted.
+
+## ALARM 243, Brake IGBT
+
+#### Cause
+
+This alarm is only for multi-drive systems. It is equivalent to _Alarm 27, Brake chopper fault_ . The report value in thie alarm log indicates which drive module generated the alarm. This IGBT fault can be caused by any of the following:
+
+- The DC fuse is blown.
+
+- The brake jumper is not in position.
+
+- The Klixon switch opened due to an overtemperature condition in the brake resistor.
+
+Indication of the drive module generating the alarm:
+
+- 1 = Left drive module.
+
+- 2 = Second drive module from left.
+
+- 3 = Third drive module from left (in 4-module systems).
+
+- 4 = Fourth drive module from left (in 4-module systems).
+
+## ALARM 244, Heat Sink Temperature
+
+#### Cause
+
+The maximum temperature of the heat sink has been exceeded. The temperature fault cannot reset until the temperature drops below the defined heat sink temperature. The trip and reset points are different, based on the power size. This alarm is equivalent to _Alarm 29, Power module temp_ .
+
+#### Troubleshooting
+
+- Check for the following:
+
+   - **a.** Ambient temperature too high.
+
+<span id="page-749"></span>
+
+- **b.** Motor cables too long.
+
+- **c.** Incorrect airflow clearance above or below the AC drive.
+
+- **d.** Blocked airflow around the unit.
+
+- **e.** Damaged heat sink fan.
+
+- **f.** Dirty heat sink.
+
+## ALARM 245, Heat Sink Sensor
+
+#### Cause
+
+There is no feedback from the heat sink temperature sensor. This signal form the IGBT thermal sensor is not available on the power card. This alarm is equivalent to _Alarm 39, Heat sink sensor_ .
+
+The report value in the alarm log indicates which drive module generated the alarm:
+
+- 1 = Left drive module.
+
+- 2 = Second drive module from the left.
+
+- 3 = Third drive module from the left (in 4-module systems).
+
+- 4 = Fourth drive module from the left (in 4-module systems).
+
+#### Troubleshooting
+
+- Check the power card.
+
+- Check the gate drive card.
+
+- Check the ribbon cable between the power card and the gate drive card.
+
+## ALARM 246, Power Card Supply
+
+#### Cause
+
+The supply on the power card is out of range. This alarm is only for multi-drive systems. It is equivalent to _Alarm 46, Power card supply_ .
+
+The report value in the alarm log indicates which drive module generated the alarm:
+
+- 1 = Left drive module.
+
+- 2 = Second drive module from left.
+
+- 3 = Third drive module from left (in 4-module systems).
+
+- 4 = Fourth drive module from left (in 4-module systems).
+
+## ALARM 247, Power Card Temperature
+
+#### Cause
+
+This alarm is only for multi-drive systems. It is equivalent to _Alarm 69, Power card temperature_ .
+
+The report value in the alarm log indicates which drive module generated the alarm:
+
+- 1 = Left drive module.
+
+- 2 = Second drive module from left.
+
+- 3 = Third drive module from left (in 4-module systems).
+
+- 4 = Fourth drive module from left (in 4-module systems).
+
+<span id="page-750"></span>
+
+## ALARM 248, Illegal Power Section Configuration
+
+#### Cause
+
+This alarm is only for multi-drive systems. It is equivalent to _Alarm 79, Illegal power section configuration_ .
+
+The report value in the alarm log indicates which drive module generated the alarm:
+
+- 1 = Left drive module.
+
+- 2 = Second drive module from left.
+
+- 3 = Third drive module from left (in 4-module systems).
+
+- 4 = Fourth drive module from left (in 4-module systems).
+
+#### Troubleshooting
+
+- Check the current scaling cards on the MDCIC.
+
+## WARNING 249, Rect. Low Temperature
+
+#### Cause
+
+The temperature of the rectifier heat sink is too low, which indicates that the temperature sensor may be detect.
+
+## WARNING 250, New Spare Part
+
+#### Cause
+
+A component in the drive system has been replaced.
+
+#### Troubleshooting
+
+- Enter the serial number and type code for canceling the trip lock status after a power cycle.
+
+## WARNING 251, New Typecode
+
+#### Cause
+
+The power card or other components have been replaced, and the type code has changed.
+
+#### Troubleshooting
+
+- Reset the drive for normal operation.
+
+## Alarm 260, AMA Complete
+
+An alarm has coasted the drive after AMA was executed via fieldbus.
+
+#### Troubleshooting
+
+- Ensure that AMA data is completed properly.
+
+- Check the AMA status in parameter 18-65 AMA Status.
+
+## Warning 280, Emcy M Service Warning
+
+#### Cause
+
+Emergency mode requires service.
+
+#### Troubleshooting
+
+- Contact a Danfoss supplier or the Danfoss service department.
+
+<span id="page-751"></span>
+
+## Warning 281, Emcy OPR unexpected
+
+## Cause
+
+Emergency mode critical alarm has occurred and impacts the drive performance in Emergency mode.
+
+## Troubleshooting
+
+- Reset the drive.
+
+- If resetting the drive does not solve the problem, contact Danfoss service department.
+
+## ALARM 421, FPC Temp
+
+## Cause
+
+A fault caused by the on-board temperature sensor is detected on the fan power card. The report values identify which fan power card detected the fault.
+
+## Troubleshooting
+
+- Check the wiring.
+
+- Check the on-board temperature sensor.
+
+- Replace the fan power card.
+
+## ALARM 423, FPC Updating
+
+## Cause
+
+The alarm is generated when the fan power card reports that it has an invalid PUD. The control card attempts to update the PUD. A subsequent alarm can result depending on the update. See _Alarm 424, FPC Update Successful_ and _Alarm 425, FPC Update Failure_ .
+
+## ALARM 424, FPC Update Successful
+
+## Cause
+
+This alarm is generated when the control card has updated the fan power card PUD successfully.
+
+## Troubleshooting
+
+- Press _[Reset]_ to stop the alarm.
+
+## ALARM 425, FPC Update Failure
+
+## Cause
+
+This alarm is generated after the control card failed to update the fan power card PUD.
+
+## Troubleshooting
+
+- Check the fan power card wiring.
+
+- Replace the fan power card.
+
+- Contact supplier.
+
+## ALARM 426, FPC Config
+
+## Cause
+
+The number of found fan power cards does not match the number of configured fan power cards. See parameter group 15-6* Option Ident for the number of configured fan power cards.
+
+<span id="page-752"></span>
+
+## Troubleshooting
+
+- Check fan power card wiring.
+
+- Replace the fan power card.
+
+## ALARM 427, FPC Supply
+
+## Cause
+
+Supply voltage faults (5 V, 24 V, or 48 V) on the fan power card is detected.
+
+## Troubleshooting
+
+- Check fan power card wiring.
+
+- Replace the fan power card.
+
+## ALARM 432, Inrush Mode Error
+
+## Cause
+
+An active inrush card reported the wrong mode. The report value indicates which inrush card reported the alarm.
+
+## Troubleshooting
+
+- Check inrush card wiring.
+
+- Replace the inrush card.
+
+## Warning 500, Motor Stator Winding Warning 2
+
+## Cause
+
+The stator winding reached condition orange. A severe fault might occur soon in the motor.
+
+## Troubleshooting
+
+- Check the stator windings.
+
+## Warning 501, Load Envelope Warning 2
+
+## Cause
+
+Application load has reached condition yellow.
+
+## Troubleshooting
+
+- Investigate the root cause for the increased motor load.
+
+## Warning 502, Vibration Monitoring Warning 2
+
+## Cause
+
+A significant increase in motor vibration is detected. The vibration levels have reached condition orange.
+
+## Troubleshooting
+
+- Investigate the root cause for severe vibration.
+
+## Warning 506, Load Envelope Low Warning 2
+
+The application load has reached condition orange low limit.
+
+## Troubleshooting
+
+- Investigate the root cause for the decrease in motor load and then check the load specified for the application
+
+<span id="page-753"></span>
+
+## Warning 507, Cavitation Warning 2
+
+## Cause
+
+There is a further increase of turbulence in the pump, indicating the possibility of cavitation. The cavitation has reached condition orange.
+
+## Troubleshooting
+
+- Investigate the root cause of the increased turbulence.
+
+- Check if the pump operates as specified in datasheets at the correct pressure-flow operation point.
+
+- Check the hydraulic system for pressure drop at the pump inlet.
+
+- Check for clogged pipes or filters.
+
+## ALARM 510, Motor Stator Winding Alarm
+
+## Cause
+
+Stator winding has reached condition red. A severe fault is detected in the motor.
+
+## Troubleshooting
+
+- Check motor stator winding.
+
+## WARNING 510, Motor Stator Winding Warning 1
+
+## Cause
+
+Stator winding reached condition yellow. An early fault is detected in the motor.
+
+## Troubleshooting
+
+- Check the motor stator winding.
+
+## ALARM 511, Load Envelope Alarm
+
+## Cause
+
+Application load has reached condition red.
+
+## Troubleshooting
+
+- Check root cause for excessive overload or underload.
+
+## WARNING 511, Load Envelope Warning 1
+
+## Cause
+
+Application load has reached condition yellow.
+
+## Troubleshooting
+
+- Check root cause for high motor load.
+
+## Alarm 512, Sensor 1 Monitoring Alarm
+
+## Cause
+
+There is an excessive amount of motor vibration on sensor 1. The vibration levels have reached condition red.
+
+## Troubleshooting
+
+- Investigate the root cause for the excessive vibration. Before commissioning of condition-based monitoring, ensure to comply with the ISO10816 standard for machinery.
+
+<span id="page-754"></span>
+
+## Warning 512, Sensor 1 Monitoring Warning 1
+
+## Cause
+
+An increase in the Sensor 1 value is detected. The value levels in Sensor 1 have reached condition yellow.
+
+## Troubleshooting
+
+- Investigate the root cause for the increased values.
+
+## Alarm 513, Sensor 2 Monitoring Warning 1
+
+## Cause
+
+There is an excessive amount of motor vibration on sensor 2. The vibration levels have reached condition red.
+
+## Troubleshooting
+
+- Investigate the root cause for the excessive vibration. Before commissioning of condition-based monitoring, ensure to comply with the ISO10816 standard for machinery.
+
+## Warning 513, Sensor 2 Monitoring Warning 1
+
+## Cause
+
+An increase in the Sensor 2 value is detected. The value levels in Sensor 2 have reached condition yellow.
+
+## Troubleshooting
+
+- Investigate the root cause for the increased values.
+
+## Alarm 514, Sensor 3 Monitoring Alarm
+
+## Cause
+
+There is an excessive amount of motor vibration on sensor 3. The vibration levels have reached condition red.
+
+## Troubleshooting
+
+- Investigate the root cause for the excessive vibration. Before commissioning of condition-based monitoring, ensure to comply with the ISO10816 standard for machinery.
+
+## Warning 514, Sensor 3 Monitoring Warning 1
+
+## Cause
+
+An increase in the Sensor 3 value is detected. The value levels in Sensor 3 have reached condition yellow.
+
+## Troubleshooting
+
+- Investigate the root cause for the increased values.
+
+## Alarm 515, Sensor 4 Monitoring Alarm
+
+## Cause
+
+There is an excessive amount of motor vibration on sensor 4. The vibration levels have reached condition red.
+
+## Troubleshooting
+
+- Investigate the root cause for the excessive vibration. Before commissioning of condition-based monitoring, ensure to comply with the ISO10816 standard for machinery.
+
+<span id="page-755"></span>
+
+## Warning 515, Sensor 4 Monitoring Warning 1
+
+## Cause
+
+An increase in the Sensor 4 value is detected. The value levels in Sensor 4 have reached condition yellow.
+
+## Troubleshooting
+
+- Investigate the root cause for the increased values.
+
+## Alarm 516, Load Envelope Low Alarm
+
+The application load has reached low-level condition red.
+
+## Troubleshooting
+
+- Investigate the root cause for the decrease in motor load and then check the load specified for the application.
+
+## Warning 516, Load Envelope Low Warning 1
+
+The application load has reached low-level condition yellow.
+
+## Troubleshooting
+
+- Investigate the root cause for the decrease in motor load and then check the load specified for the application.
+
+## Alarm 517, Cavitation Alarm
+
+## Cause
+
+There is an excessive turbulence at the pump, indicating the possibility of cavitation. Cavitation has reached condition red.
+
+## Troubleshooting
+
+- Investigate the root cause of the increased turbulence.
+
+- Check if the pump operates as specified in datasheets at the correct pressure-flow operation point.
+
+- Check the hydraulic system for pressure drop at the pump inlet.
+
+- Check for clogged pipes or filters.
+
+## Warning 517, Cavitation Warning 1
+
+## Cause
+
+There is an increased turbulence at the pump, indicating the possibility of cavitation. Cavitation has reached condition yellow.
+
+## Troubleshooting
+
+- Investigate the root cause of the increased turbulence.
+
+- Check if the pump operates as specified in datasheets, at the correct pressure-flow operation point.
+
+- Check the hydraulic system for pressure drop at the pump inlet.
+
+- Check for clogged pipes or filters.
+
+## Warning 520, Stator Thld At Max/Min
+
+## Cause
+
+The stator in the condition-based monitoring is either at its minimum or maximum limit.
+
+## Troubleshooting
+
+- Check the threshold values at maximum or minimum in parameter group 46-** CBM Adv Thresholds to parameter group 46-2* Stator and adjust the values if needed.
+
+<span id="page-756"></span>
+
+- Acknowledge the generation by setting parameter 45-46 Threshold Limit to  [0] Limit OK.
+
+## Warning 521, Load Thld At Max/Min
+
+## Cause
+
+The load threshold in the condition-based monitoring is either at its minimum or maximum.
+
+## Troubleshooting
+
+- Check the threshold values at maximum or minimum in parameter group 46-** CBM Adv Thresholds to parameter group 46-3* Load and adjust the values if needed.
+
+- Acknowledge the generation by setting parameter 45-46 Threshold Limit to  [0] Limit OK.
+
+## Warning 522, Sensor 1 Thld At Max/Min
+
+## Cause
+
+The sensor 1 threshold in the condition-based monitoring is at its minimum or maximum value of the Sensor 1 function.
+
+## Troubleshooting
+
+- Check the threshold values at maximum or minimum in parameter group 46-** CBM Adv Thresholds to parameter group 46-4* Sensor 1 and adjust the values if needed.
+
+- Acknowledge the generation by setting parameter 45-46 Threshold Limit to  [0] Limit OK.
+
+## Warning 523, Sensor 2 Thld At Max/Min
+
+## Cause
+
+The sensor 2 threshold in the condition-based monitoring is at its minimum or maximum value of the Sensor 2 function.
+
+## Troubleshooting
+
+- Check the threshold values at maximum or minimum in parameter group 46-** CBM Adv Thresholds to parameter group 46-5* Sensor 2 and adjust the values if needed.
+
+- Acknowledge the generation by setting parameter 45-46 Threshold Limit to  [0] Limit OK.
+
+## Warning 524, Sensor 3 Thld At Max/Min
+
+## Cause
+
+The sensor 3 threshold in the condition-based monitoring is at its minimum or maximum value of the Sensor 3 function.
+
+## Troubleshooting
+
+- Check the threshold values at maximum or minimum in parameter group 46-** CBM Adv Thresholds to parameter group 46-6* Sensor 3 and adjust the values if needed.
+
+- Acknowledge the generation by setting parameter 45-46 Threshold Limit to  [0] Limit OK.
+
+## Warning 525, Sensor 4 Thld At Max/Min
+
+## Cause
+
+The sensor 4 threshold in the condition-based monitoring is at its minimum or maximum value of the Sensor 4 function.
+
+## Troubleshooting
+
+- Check the threshold values at maximum or minimum in parameter group 46-** CBM Adv Thresholds to parameter group 46-7* Sensor 4 and adjust the values if needed.
+
+- Acknowledge the generation by setting parameter 45-46 Threshold Limit to  [0] Limit OK.
+
+<span id="page-757"></span>
+
+## Warning 527, Cavitation Thld At Max/Min
+
+## Cause
+
+The cavitation threshold in the condition-based monitoring is at its minimum or maximum value of the cavitation function.
+
+## Troubleshooting
+
+- Check the threshold values at maximum or minimum in parameter group 46-** CBM Adv Thresholds to parameter group 46-8* Cavitation and adjust the values if needed.
+
+- Acknowledge the generation by setting parameter 45-46 Threshold Limit to [0] Limit OK.
+
+## Warning 531, Sine-wave Filter Warning 2
+
+## Cause
+
+The sine-wave filter has reached condition orange. An increased degradation is detected on the capacitors in the output sine-wave filter. A severe fault may occur soon in the sine-wave filter.
+
+## Troubleshooting
+
+- Investigate the root cause for the capacitor degradation, such as high ambient temperature or humidity.
+
+- Check that the loading conditions and the drive switching frequency are within the specifications.
+
+- Check for aging.
+
+## Alarm 541, Sine-wave Filter Alarm
+
+## Cause
+
+The sine-wave filter has reached condition red. A severe degradation is detected on the capacitors in the output sine-wave filter. A severe fault is detected in the sine-wave filter.
+
+## Troubleshooting
+
+- Investigate the root cause for the capacitor degradation, such as high ambient temperature or humidity.
+
+- Check that the loading conditions and drive switching frequency are within the specifications.
+
+- Check for aging.
+
+## Warning 541, Sine-wave Filter Warning 1
+
+## Cause
+
+The sine-wave filter has reached condition yellow. An early degradation is detected on the capacitors in the sine-wave filter.
+
+## Troubleshooting
+
+- Investigate the root cause for the capacitor degradation, such as high ambient temperature or humidity.
+
+- Check that the loading conditions and drive switching frequency are within the specifications.
+
+- Check for aging.
+
+## Warning 549, Sine-wave Filter Out of Range Measurement
+
+## Cause
+
+The measurement range of the capacitors in the sine-wave filter reached its limits.
+
+## Troubleshooting
+
+- Extend the measurement range by increasing parameter 49-15 Frequency Sweep Max, or by decreasing parameter 49-14 Frequency Sweep Min. Alternatively, repeat the measurement at another operating point of the motor.
+
+<span id="page-758"></span>
+
+- Check for correct installation of the sine-wave filter.
+
+- Measure and replace capacitors if needed.
+
+## Alarm 550, Sensor 1 Low Monitoring Alarm
+
+The value measured on Sensor 1 is very low and has reached condition red low.
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+## Warning 550, Sensor 1 Low Monitoring Warning 1
+
+The value measured on Sensor 1 is very low and has reached condition yellow low.
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+## Alarm 551, Sensor 2 Low Monitoring Alarm
+
+The value measured on Sensor 2 is very low and has reached condition red low.
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+## Warning 551, Sensor 2 Low Monitoring Warning 1
+
+The value measured on Sensor 2 is very low and has reached condition yellow low.
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+## Alarm 552, Sensor 3 Low Monitoring Alarm
+
+The value measured on Sensor 3 is very low and has reached condition red low.
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+## Warning 552, Sensor 3 Low Monitoring Warning 1
+
+The value measured on Sensor 3 is very low and has reached condition yellow low.
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+## Alarm 553, Sensor 4 Low Monitoring Alarm
+
+The value measured on Sensor 4 is very low and has reached condition red low.
+
+<span id="page-759"></span>
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+## Warning 553, Sensor 4 Low Monitoring Warning 1
+
+The value measured on Sensor 4 is very low and has reached condition yellow low.
+
+## Troubleshooting
+
+- Investigate the root cause for the value reaching the red low level. For example, lost connection to analog inputs or no proper data communication on fieldbus sensors.
+
+<span id="page-760"></span>
+
+<span id="page-761"></span>
+
+<span id="page-762"></span>
+
+![](../_img/p0762-00.png){width=137px}
+
+**Danfoss Drives A/S** Ulsnaes DK-6300 Graasten danfoss.drives.com
+
+Any information, including, but not limited to information on selection of product, its application or use, product design, weight, dimensions, capacity or any other technical data in product manuals, catalog descriptions, advertisements, etc. and whether made available in writing, orally, electronically, online or via download, shall be considered informative, and is only binding if and to the extent, explicit reference is made in a quotation or order confirmation. Danfoss cannot accept any responsibility for possible errors in catalogs, brochures, videos and other material. Danfoss reserves the right to alter its products without notice. This also applies to products ordered but not delivered provided that such alterations can be made without changes to form, fit or function of the product. All trademarks in this material are property of Danfoss A/S or Danfoss group companies. Danfoss and the Danfoss logo are trademarks of Danfoss A/S. All rights reserved.

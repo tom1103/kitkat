@@ -87,5 +87,23 @@ Un `scope` cible les documents par `family`, `cat`, `group`, `type`, `name`
 > Les libellés d'alarmes sont une **aide à la recherche** : le PDF Danfoss
 > reste la référence pour la cause exacte et la procédure.
 
+## Documentations en ligne (Read the Docs)
+
+En complément des liens vers les PDF, le dossier `docs/` contient **toutes les
+documentations PDF du catalogue recréées en pages web** (site Sphinx publié sur
+Read the Docs) : une gamme = une section, un document = un sommaire, un chapitre = une
+page, avec schémas, plans, tableaux, illustrations et légendes. La recherche couvre
+toutes les documentations de toutes les gammes à la même adresse, sans téléchargement.
+
+Adresse directe, publiée avec le portail par GitHub Pages à chaque fusion dans `main` :
+<https://docs.mediamesures.fr/rdt/>
+
+Pour savoir si des liens du catalogue sont périmés : `python tools/check_updates.py`
+(`--apply` remplace les anciens liens par les nouveaux).
+
+Le site est généré à partir de `data/catalog.yaml` par les scripts de
+`tools/pdf2docs/` (voir [tools/pdf2docs/README.md](tools/pdf2docs/README.md)) ;
+la configuration Read the Docs est dans `.readthedocs.yaml`.
+
 ---
 *Ce portail est maintenu par MEDIA MESURES pour garantir un accès rapide et structuré aux ressources techniques officielles.*

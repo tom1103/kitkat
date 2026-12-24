@@ -55,6 +55,17 @@ jobs:
             --gc \
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
+      # Documentation Danfoss en pages web, servie sous /rdt/
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: docs/requirements.txt
+      - name: Build documentation with Sphinx
+        run: |
+          pip install -r docs/requirements.txt
+          python -m sphinx -T -j auto -b html -d "$RUNNER_TEMP/doctrees" docs public/rdt
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

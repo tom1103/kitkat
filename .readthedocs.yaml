@@ -1,0 +1,21 @@
+# Read the Docs : site « Documentation Danfoss » (Sphinx + MyST)
+# Le contenu de docs/ est genere hors ligne par tools/pdf2docs (conversion des PDF du
+# catalogue) puis commite : Read the Docs n'a plus qu'a construire le HTML.
+version: 2
+
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.12"
+  jobs:
+    # ~1 400 pages et ~5 800 images : build parallele pour rester sous la limite de temps
+    build:
+      html:
+        - python -m sphinx -T -j auto -b html -d _build/doctrees docs $READTHEDOCS_OUTPUT/html
+
+sphinx:
+  configuration: docs/conf.py
+
+python:
+  install:
+    - requirements: docs/requirements.txt

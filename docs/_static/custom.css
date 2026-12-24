@@ -1,0 +1,9 @@
+/* Documentation Danfoss : mise en forme du contenu converti depuis les PDF */
+.wy-nav-content { max-width: 1100px; }
+.rst-content img { max-width: 100%; height: auto; display: block; margin: 0.8em 0; background: #fff; }
+/* tableaux des fiches techniques : retour a la ligne dans les cellules */
+.rst-content table.docutils td, .rst-content table.docutils th { white-space: normal; vertical-align: top; }
+.rst-content table.docutils { display: block; overflow-x: auto; }
+.wy-side-nav-search, .wy-nav-top { background: #e2000f; }
+.wy-side-nav-search > a img.logo { max-height: 60px; }
+.search-context { font-size: 0.8em; color: #e2000f; text-transform: uppercase; letter-spacing: .03em; margin-top: .6em; }

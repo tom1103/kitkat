@@ -1,0 +1,168 @@
+# Group 3 Filters
+
+## Filters Overview
+
+This parameter group contains parameters for configuring, monitoring, and controlling the input filters and output filters.
+
+<span id="page-118"></span>
+
+## Group 3.1 Filters & Brake Chopper Status
+
+#### P 3.1.1 Brake Power
+
+Shows the power dissipated in the brake resistor.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0.00 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|2933|**Unit:**|kW|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+
+#### P 3.1.2 Average Brake Power
+
+Shows the average power dissipated in the brake resistor, calculated over 120 s.
+
+|**Default Value:**|NA|**Parameter Type:**|Range (0.00 — \*)|
+|---|---|---|---|
+|**Parameter Number:**|2934|**Unit:**|kW|
+|**Data Type:**|REAL|**Access Type:**|Read Only|
+
+#### P 3.1.3 AHF Capacitor Connected
+
+Shows if the advanced harmonic filter (AHF) capacitor is connected.
+
+|**Default Value:**|NA|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|5410|**Unit:**|–|
+|**Data Type:**|BOOL|**Access Type:**|Read Only|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|False|Fixed value - False.|
+|1|True|Fixed value - True.|
+
+## Group 3.4 Advanced Harmonic Filter
+
+#### P 3.4.1 Advanced Harmonic Filter
+
+Select if the Advanced Harmonic Filter is connected to the drive.
+
+|**Default Value:**|False|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|3410|**Unit:**|–|
+|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|Disabled|Disables the function.|
+|1|Enabled|Enables the function.|
+
+#### P 3.4.2 Capacitor Disconnect Output
+
+Select the output terminal for disconnecting the capacitor.
+
+<span id="page-119"></span>
+
+|**Default Value:**<br>–|**Parameter Type:**|Selection|
+|---|---|---|
+|**Parameter Number:**<br>3412|**Unit:**|–|
+|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+
+#### P 3.4.3 Thermal Switch Response
+
+Select which function is activated if the thermal input indicates too high a temperature.
+
+|**Default Value:**|1 (Fault, ramp to coast)|**Parameter Type:**|Selection|
+|---|---|---|---|
+|**Parameter Number:**|3413|**Unit:**|–|
+|**Data Type:**|UINT|**Access Type:**|Read/Write|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|1|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
+|2|Derate|The drive issues a fault, continues operation, and derates to<br>protect the filter.|
+
+#### P 3.4.4 Thermal Switch Input
+
+Select the digital input terminal for the thermal switch.
+
+|**Default Value:**<br>–|**Parameter Type:**|Selection|
+|---|---|---|
+|**Parameter Number:**<br>3414|**Unit:**|–|
+|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+
+#### P 3.4.5 Power Stabilizer Gain
+
+Set the controller gain for power stabilization. The power stabilizer dampens possible resonance with the grid. If set to -1 the value is selected automatically, if set to 0 the controller is disabled.
+
+|**Default Value:**|-1|**Parameter Type:**|Range (-1 — 500)|
+|---|---|---|---|
+|**Parameter Number:**|3415|**Unit:**|%|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+
+#### P 3.4.6 Power Stabilizer Bandwidth
+
+Set the controller bandwidth for power stabilization.
+
+|**Default Value:**|100|**Parameter Type:**|Range (1 — 10000)|
+|---|---|---|---|
+|**Parameter Number:**|3416|**Unit:**|%|
+|**Data Type:**|REAL|**Access Type:**|Read/Write|
+
+## Group 3.5 Output Filter
+
+#### P 3.5.1 Output Filter Type
+
+Select the output filter type.
+
+|**Default Value:**<br>0 (None)|**Parameter Type:**|Selection|
+|---|---|---|
+
+<span id="page-120"></span>
+
+|**Parameter Number:**|5501|**Unit:**|–|
+|---|---|---|---|
+|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+
+The following are the selections for the parameter.
+
+|**Selection Number**|**Selection Name**|**Selection Description**|
+|---|---|---|
+|0|None|No output filter connected.|
+|1|Sine-wave Filter|When using a sine-wave filter, the maximum output current of the<br>drive might be reduced to protect the filter and drive. Check and<br>correct the values for filter capacitance and inductance.|
+
+#### P 3.5.2 Filter Capacitance
+
+Set the capacitance of the output filter.
+
+|**Default Value:**|\*|**Parameter Type:**|Range (0.00 — 1000000.00)|
+|---|---|---|---|
+|**Parameter Number:**|5502|**Unit:**|μF|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+
+Set the Cy (capacitance) value of the output filter. See the filter product label for the capacitance value. The value is the equivalent starconnected capacitance of the filter. When the filters are installed in parallel, enter the combined capacitance value of the paralleled filter. The value is the equivalent star-connected capacitance (Cy) of the filter multiplied by the number of installed paralleled filters.
+
+#### P 3.5.3 Filter Inductance
+
+Set the inductance of the output filter.
+
+|**Default Value:**|\*|**Parameter Type:**|Range (0.00 — 1000.00)|
+|---|---|---|---|
+|**Parameter Number:**|5503|**Unit:**|mH|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+
+Set the inductance of the output filter. See the product label of the filter for the value of inductance. When filters are installed in parallel, enter the combined inductance value of the installed paralleled filters. The inductance value in the parameter is the inductance value of the filter divided by the number of paralleled filters.
+
+#### P 3.5.4 Filter Series Resistance
+
+Set the equivalent resistance for the inductance of the output filter as per filter nameplate.
+
+|**Default Value:**|\*|**Parameter Type:**|Range (0 — 1000000)|
+|---|---|---|---|
+|**Parameter Number:**|5499|**Unit:**|Ω|
+|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
