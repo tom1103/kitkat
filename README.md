@@ -96,7 +96,7 @@ page, avec schémas, plans, tableaux, illustrations et légendes. La recherche c
 toutes les documentations de toutes les gammes à la même adresse, sans téléchargement.
 
 Adresse directe, publiée avec le portail par GitHub Pages à chaque fusion dans `main` :
-<https://docs.mediamesures.fr/rdt/>
+<https://docs.mediamesures.fr/rtd/>
 
 Pour savoir si des liens du catalogue sont périmés : `python tools/check_updates.py`
 (`--apply` remplace les anciens liens par les nouveaux).

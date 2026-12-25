@@ -55,7 +55,7 @@ jobs:
             --gc \
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
-      # Documentation Danfoss en pages web, servie sous /rdt/
+      # Documentation Danfoss en pages web, servie sous /rtd/
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -65,7 +65,7 @@ jobs:
       - name: Build documentation with Sphinx
         run: |
           pip install -r docs/requirements.txt
-          python -m sphinx -T -j auto -b html -d "$RUNNER_TEMP/doctrees" docs public/rdt
+          python -m sphinx -T -j auto -b html -d "$RUNNER_TEMP/doctrees" docs public/rtd
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
