@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=125px}
-
 ## iC7-Automation System Modules Software release 26B
 
 ## Software Package Content
@@ -45,8 +43,6 @@ The software now supports 7 languages; English (default), German, French, Spanis
 Depending on configuration and licenses, supported communication interfaces include Modbus TCP, Modbus RTU, PROFINET RT, EtherCAT, EtherNet/IP (only in AFE and Industry), and OPC UA only available in Industry application.
 
 <span id="page-2"></span>
-
-![](_img/p0002-01.png){width=125px}
 
 ## New features and Improvements
 
@@ -99,8 +95,6 @@ Depending on configuration and licenses, supported communication interfaces incl
 - Fixed an issue where the Control Panel could remain stuck on the iC7 splash screen after performing a factory restore from an _Access denied_ state.
 
 <span id="page-3"></span>
-
-![](_img/p0003-01.png){width=125px}
 
 - Fixed a menu ordering issue that occurred when the amount of content exceeded the visible area.
 

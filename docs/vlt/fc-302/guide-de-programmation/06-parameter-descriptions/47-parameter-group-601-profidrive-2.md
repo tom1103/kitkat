@@ -10,6 +10,4 @@
 </table>
 </div>
 
-![](../_img/p0798-19.png){width=701px}
-
 <span id="page-799"></span>

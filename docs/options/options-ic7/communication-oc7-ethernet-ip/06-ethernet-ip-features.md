@@ -215,8 +215,6 @@ Data is structured in classes, instances, and attributes:
 
 <span id="page-47"></span>
 
-iC7-Automation EtherNet/IP > Operating Guide > EtherNet/IP Features
-
 **Table 39: Instance Attributes for Class ID 0xF6 Link Object -** (continued)
 
 <div class="pdf-table">
@@ -229,8 +227,6 @@ iC7-Automation EtherNet/IP > Operating Guide > EtherNet/IP Features
 </div>
 
 <span id="page-48"></span>
-
-![](_img/p0048-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

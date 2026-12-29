@@ -69,8 +69,6 @@ Select a digital output to signal that synchronizing has been aborted, for examp
 </table>
 </div>
 
-![](../../_img/p0286-20.png){width=701px}
-
 <span id="page-287"></span>
 
 ### P 5.15.1.5 Synchronizing Error Output
@@ -180,8 +178,6 @@ Set the numerator for the gear ratio used in gear mode. Is used in combination w
 <tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0288-11.png){width=701px}
 
 <span id="page-289"></span>
 

@@ -22,8 +22,6 @@ Fully Qualified Domain Name. Consists of a host name label and at least 1 higher
 
 <span id="page-157"></span>
 
-![](../_img/p0157-02.png){width=92px}
-
 #### 7.7.1.1.2 Ethernet Interface X0
 
 ## 7.7.1.1.2.1.1 IPv4 Settings
@@ -84,10 +82,6 @@ Select the configuration of the Ethernet link parameters.
 </div>
 
 <span id="page-158"></span>
-
-![](../_img/p0158-01.png){width=92px}
-
-### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -159,8 +153,6 @@ Enables diagnostic faults. When disabled, the device does not send any PROFINET�
 
 <span id="page-159"></span>
 
-![](../_img/p0159-02.png){width=92px}
-
 Enables diagnostic warnings. When disabled, the device does not send any PROFINET® diagnosis messages of "Maintenance required" severity when a warning is present on the device.
 
 <div class="pdf-table">
@@ -221,8 +213,6 @@ This is the EtherNet/IP report screen showing active EtherNet/IP connection and 
 
 <span id="page-160"></span>
 
-![](../_img/p0160-02.png){width=92px}
-
 ## 7.7.1.2.1.4 EtherCAT®
 
 ## 7.7.1.2.1.4.1 Status
@@ -274,8 +264,6 @@ This is a menu screen for enabling RS-485 Communication settings. The configurab
 
 <span id="page-161"></span>
 
-![](../_img/p0161-02.png){width=92px}
-
 ### 7.7.2.2 Modbus® Settings
 
 #### 7.7.2.2.1 Persistent Storage No. 7061
@@ -311,5 +299,3 @@ Select if persistent storage is active for Modbus® writes.
 </div>
 
 <span id="page-162"></span>
-
-![](../_img/p0162-02.png){width=92px}

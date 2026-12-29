@@ -18,9 +18,7 @@ NOTE: For the FE9 and FE10, the maximum switching frequency is 8 kHz.
 
 *Figure 139: Output Current Derating vs. Ambient Temperature*
 
-![](../_img/p0175-12.png){width=348px}
-
-![](../_img/p0175-13.png){width=356px}
+![](../_img/p0175-12.png){width=702px}
 
 <span id="page-176"></span>
 
@@ -32,7 +30,7 @@ NOTE: For the FE9 and FE10, the maximum switching frequency is 8 kHz.
 
 **Figure 141: Output Current Derating vs. Switching Frequency (INU)**
 
-![](../_img/p0176-05.png){width=348px}
+![](../_img/p0176-05.png){width=694px}
 
 B Switching frequency
 
@@ -52,9 +50,7 @@ NOTE:  The default switching frequency for AFE/GC modules is 3 kHz.
 
 **Figure 142: Output Current Derating vs. Ambient Temperature, 525–690 V AC**
 
-![](../_img/p0176-15.png){width=348px}
-
-![](../_img/p0176-16.png){width=356px}
+![](../_img/p0176-16.png){width=656px}
 
 <span id="page-177"></span>
 

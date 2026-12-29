@@ -26,8 +26,6 @@ Lors de la connexion du PC au variateur par un câble USB, Danfoss recommande d'
 
 <span id="page-166"></span>
 
-### Considérations relatives à ...
-
 ![](../_img/p0166-02.png){width=379px}
 
 - 3 Si le potentiel de la terre entre le variateur et le PLC est différent, du bruit électrique peut se produire et nuire à l'ensemble du système. Installer un câble d'égalisation à côté du câble de commande. Section min. du câble : 16 mm² (6 AWG).
@@ -72,7 +70,7 @@ Le numéro du kit pour la connexion du bus de terrain par le haut est 176F1742.
 
 ![](../_img/p0168-03.png){width=8px}
 
-![](../_img/p0168-04.png){width=252px}
+![](../_img/p0168-04.png){width=296px}
 
 **Illustration 10.10 Connexion par le haut du réseau de terrain**
 
@@ -174,7 +172,7 @@ L’Illustration 10.11 présente les connecteurs de variateur amovibles. Les fon
 
 **Utiliser des câbles blindés pour se conformer aux spécifications d'émissions CEM. Pour plus d'informations, voir chapitre 10.16 Installation selon critères CEM.**
 
-![](../_img/p0170-07.png){width=308px}
+![](../_img/p0170-07.png){width=314px}
 
 **Illustration 10.16 Terminaison du blindage et serre-câble pour câble de commande**
 
@@ -182,9 +180,7 @@ L’Illustration 10.11 présente les connecteurs de variateur amovibles. Les fon
 
 ## 10.4.4 Bornes de commande à 12 impulsions
 
-![](../_img/p0171-03.png){width=7px}
-
-![](../_img/p0171-04.png){width=642px}
+![](../_img/p0171-03.png){width=648px}
 
 **10 10**
 

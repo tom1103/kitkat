@@ -35,8 +35,6 @@ Set the input source for starting the unit when the active control place is I/O 
 
 <span id="page-100"></span>
 
-![](../../_img/p0100-02.png){width=92px}
-
 * Additional option: 8201 Logic Start
 
 **P2.4.1.8 I/O Stop Input No. 201**

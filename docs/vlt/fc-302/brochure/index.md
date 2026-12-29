@@ -24,26 +24,6 @@
 
 ### Contenu
 
-|||Atteignez la disponibilité optimale de votre système<br>– grâce à la surveillance conditionnelle.............................................. **18**<br>Variateur en tant que contrôleur.............................................................. **20**|
-|---|---|---|
-|S’intégrer parfaitement dans le futur.....................................................|**4**|Le maître incontesté de toutes les technologies de moteur .... **21**|
-|Toujours performant........................................................................................|**5**|Installation simplifiée – Obtenez une mise|
-|Conçu pour une intégration facile||en service plus rapide grâce au SmartStart....................................... **22**|
-|dans toutes les applications........................................................................|**6**|– Variateur avec connectivité sans fil..................................................... **23**|
-|Conçu pour un démarrage rapide et facile.......................................|**7**|Accéder au variateur à distance............................................................... **24**|
-|Fonctionnalité étendue pour une utilisation||Mise en service personnalisée................................................................... **25**|
-|à haute performance.......................................................................................|**8**|FCD 302 : le concept tout-en-un|
-|Intégration de la numérisation pour réduire||qui réduit le coût total de possession................................................... **26**|
-|les coûts de maintenance............................................................................|**9**|FCD 302 : le concept tout-en-un|
-|Flexible, modulaire et adaptable. Conçu pour durer................... **10**||Tout ce dont vous avez besoin en un seul boîtier........................ **28**|
-|VLT® FlexConcept® – plus rapide et plus économique............... **12**||Simplicité modulaire – VLT® AutomationDrive|
-|Flexibilité de l’application pour un accroissement||Protections A, B et C......................................................................................... **30**|
-|de votre activité.................................................................................................. **13**||Modularité haute puissance – VLT® AutomationDrive|
-|Contrôleur de mouvement intégré – pour les applications||Protections D, E et F.......................................................................................... **32**|
-|de positionnement et de synchronisation........................................ **14**||Fonctionnalité étendue pour|
-|Précision et vitesse améliorées.................................................................. **16**||une exploitation de haute performance|
-|La sécurité qui s’adapte à vos besoins.................................................. **17**||– Variateurs en armoire VLT® AutomationDrive............................... **34**|
-
 <span id="page-3"></span>
 
 ### Constance, fiabilité, polyvalence. Et toute la puissance dont vous avez besoin.
@@ -59,49 +39,6 @@ Comme tous les variateurs Danfoss, la gamme VLT® AutomationDrive est indépenda
 La gamme VLT® AutomationDrive tire profit de tous les éléments nouveaux apportés par l’ère numérique afin de répondre entièrement aux exigences de vos applications et d’optimiser vos process pendant tout le cycle de vie.
 
 Lorsque vous devez monter le variateur près du moteur, le VLT® Decentral Drive FCD 302 offre un format décentralisé hautes performances avec toutes les fonctionnalités de commande et les performances des variateurs centralisés de plus grande dimension. Sa protection IP 66 est spécialement conçue pour s’adapter aux applications multimoteurs dans un large éventail d’industries.
-
-|Conçu pour réduire les coûts grâce à son intelligence,|
-|---|
-|à sa compacité et à sa robustesse ...........................................................**36**|
-|Refroidissement par le canal arrière : Gestion efficace|
-|et économique de la chaleur du VLT® AutomationDrive .........**37**|
-|Optimisation des performances et de la protection|
-|du réseau ................................................................................................................**39**|
-|Atténuation des harmoniques :|
-|Investissez moins et économisez plus ! ...............................................**40**|
-|Atténuation des harmoniques ..................................................................**42**|
-|Atténuation économique ............................................................................**44**|
-|MyDrive®Suite garantit que vos outils numériques|
-|sont à portée de clic ........................................................................................**46**|
-|Services DrivePro® Life Cycle ......................................................................**48**|
-|Schéma de raccordement ...........................................................................**50**|
-|Caractéristiques techniques .......................................................................**51**|
-|Données électriques – VLT® AutomationDrive|
-|Protections A, B et C.........................................................................................**53**|
-|Code de type de commande VLT® AutomationDrive|
-|Protections A, B et C.........................................................................................**59**|
-|Données électriques – VLT® Decentral Drive FCD 302 ...............**60**|
-
-|Code de type de commande||
-|---|---|
-|<br>VLT® Decentral Drive FCD 302 ............................................................|.......**61**|
-|Données électriques||
-|– Protections VLT® AutomationDrive D, E et F ..........................|.......**62**|
-|Données électriques et dimensions||
-|– VLT® AutomationDrive 12 impulsions ........................................|.......**66**|
-|Formulaire de commande||
-|– protections VLT® AutomationDrive D, E et F ..........................|.......**68**|
-|Données électriques et dimensions du variateur||
-|en armoire VLT® ............................................................................................|.......**70**|
-|Code de type de commande pour||
-|– Variateurs en armoire VLT® AutomationDrive .......................|.......**74**|
-|Données électriques – VLT® AutomationDrive||
-|Low Harmonic Drive et VLT® Advanced Active Filter ............|.......**76**|
-|Options A : Bus de terrain ......................................................................|.......**78**|
-|Options B : Extensions fonctionnelles ...........................................|.......**80**|
-|Options C : Carte relais et contrôle du mouvement .............|.......**82**|
-|Options D : Alimentation de secours 24 V et RTC ..................|.......**83**|
-|Options de puissance ..............................................................................<br>Accessoires .....................................................................................................|.......**84**<br>.......**86**|
 
 <span id="page-4"></span>
 
@@ -793,7 +730,7 @@ Grâce à la fonction AEO, nous avons simplifié une tâche complexe et l’avon
 
 Le réglage automatique permet d’ajuster votre système pour en optimiser le fonctionnement, tout en réduisant le temps de programmation. La fonction de réglage automatique mesure une série de caractéristiques du système et trouve automatiquement les paramètres du régulateur de process pour un contrôle du système stable et précis.
 
-![](_img/p0021-12.png){width=504px}
+![](_img/p0021-12.png){width=506px}
 
 <span id="page-22"></span>
 
@@ -1067,21 +1004,17 @@ Bornes aisément accessibles pour la boucle interne
 
 Accès simple pour la connexion du logiciel PC
 
-![](_img/p0028-29.png){width=269px}
-
-![](_img/p0028-30.png){width=257px}
-
-![](_img/p0028-31.png){width=269px}
+![](_img/p0028-29.jpg){width=794px}
 
 <span id="page-29"></span>
 
-![](_img/p0029-00.png){width=370px}
+![](_img/p0029-00.jpg){width=449px}
 
 **Deux dimensions** Le variateur décentralisé VLT® Decentral Drive FCD 302 est disponible en deux tailles de boîtier de protection.
 
 <span id="page-30"></span>
 
-![](_img/p0030-01.png){width=412px}
+![](_img/p0030-01.png){width=794px}
 
 VLT® AutomationDrive FC 302 Protections IP20
 

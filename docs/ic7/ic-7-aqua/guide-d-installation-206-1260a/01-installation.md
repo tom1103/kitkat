@@ -34,8 +34,6 @@ Make sure that the items supplied and the information on the product label corre
 
 - 3 Power rating
 
-![](_img/p0003-21.png){width=701px}
-
 <span id="page-4"></span>
 
 |5|Compliance code used on certificate|6<br>2D code|

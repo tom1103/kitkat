@@ -99,8 +99,6 @@ _1) Available as option +AKFX_
 </table>
 </div>
 
-![](../_img/p0167-11.png){width=720px}
-
 <span id="page-168"></span>
 
 **Table 64: AC Fuses for NFE, 525–690 V AC -** (continued)
@@ -302,8 +300,6 @@ _2) Available as option +AJFX_
 <tr><td>iC7-60SA3x07-1060AE00</td><td>1060</td><td>PC73UD12C900TF</td><td>1200</td><td>900</td></tr>
 </table>
 </div>
-
-![](../_img/p0171-08.png){width=720px}
 
 <span id="page-172"></span>
 

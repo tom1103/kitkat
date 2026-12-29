@@ -139,8 +139,6 @@ _1) Model codes starting with iC7-60EA3x can be iC7-60EA3A or iC7-60EA3H._
 </table>
 </div>
 
-![](../_img/p0154-04.png){width=701px}
-
 <span id="page-155"></span>
 
 **Table 35: Motor Cable Size Recommendations, 380–500 V -** (continued)
@@ -182,8 +180,6 @@ _5) If the option Top-entry +KDOT is used, the maximum number of motor cables is
 <tr><td>iC7-60EA3x05-5 90A</td><td>451</td><td>3 x 4/0</td><td>LCAX4/0-12-X</td><td>500 MCM</td><td>- (Ø13.5)</td><td>4 (Ø10.5)</td></tr>
 </table>
 </div>
-
-![](../_img/p0155-11.png){width=720px}
 
 <span id="page-156"></span>
 
@@ -321,8 +317,6 @@ _6) The product variant does not fulfill the supply cable amount requirements of
 <tr><td>iC7-60EA3x0 7-590A</td><td>603</td><td>Cu 2x (3 x 240 + 120) Al 3x (3 x 185 + 57)</td><td>240 Cu/Al</td><td>4</td><td>M10</td><td>4</td><td>Ø10.5</td></tr>
 </table>
 </div>
-
-![](../_img/p0159-12.png){width=720px}
 
 <span id="page-160"></span>
 

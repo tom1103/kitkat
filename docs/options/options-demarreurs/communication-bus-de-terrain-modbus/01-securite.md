@@ -33,5 +33,3 @@ Il incombe à l'installateur de respecter toutes les instructions figurant dans 
 Utiliser toutes les pratiques de normes reconnues sur le plan international relatives à la communication RS485 lors de l'installation et de l'utilisation de cet équipement.
 
 <span id="page-5"></span>
-
-![](_img/p0005-02.png){width=68px}

@@ -23,12 +23,6 @@
 
 <span id="page-93"></span>
 
-![](../_img/p0093-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 **Tableau 77: 4-3 – Tps en arrêt**
 
 <div class="pdf-table">
@@ -101,10 +95,6 @@
 </div>
 
 <span id="page-94"></span>
-
-![](../_img/p0094-02.png){width=68px}
-
-## Manuel d’utilisation
 
 **Tableau 84: 4-10 – Mode mardi**
 
@@ -182,8 +172,6 @@
 </div>
 
 <span id="page-95"></span>
-
-![](../_img/p0095-03.png){width=68px}
 
 **Tableau 91: 4-18 – Tps arr jeudi**
 

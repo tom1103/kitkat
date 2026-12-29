@@ -88,8 +88,6 @@ The following example shows power loss and efficiency data for a drive with the 
 
 <span id="page-145"></span>
 
-VLT® Advanced Harmonic Filter AHF 005/AHF 010 > Design Guide > Appendix
-
 ![](_img/p0145-01.png){width=682px}
 
 **Figure 84: CDM Relative Losses (PL, CDM) [%] versus Speed (n) [% of Nominal Speed]**
@@ -238,8 +236,6 @@ To determine the power loss of the CDM, sum up the power losses in the operating
 <span id="page-149"></span>
 
 <span id="page-150"></span>
-
-![](_img/p0150-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

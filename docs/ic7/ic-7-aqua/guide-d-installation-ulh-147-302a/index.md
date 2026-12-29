@@ -14,13 +14,11 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=137px}
-
 ### iC7-Aqua and HVACR ULH Frequency Converters Ultra Low Harmonic, FA10b/FB10b/FK10b (147–302 A)
 
 **Installation Guide** / **Installationshandbuch** / **Guide d’installation** / **Guida di installazione** / **Guia de Instalação** / **Guía de instalación** /  安装指南  / **Instrukcja instalacji** / **Instalační příručka** / **Telepítési útmutató** / **Ghid de instalare** / **Οδηγός εγκατάστασης** / ركل الدل
 
-![](_img/p0001-03.png){width=693px}
+![](_img/p0001-03.png){width=708px}
 
 <span id="page-2"></span>
 

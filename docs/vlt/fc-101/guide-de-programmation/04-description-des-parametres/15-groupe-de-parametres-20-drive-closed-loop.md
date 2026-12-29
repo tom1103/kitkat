@@ -41,8 +41,6 @@ Ce paramètre définit l’entrée à utiliser comme source du signal de retour.
 </table>
 </div>
 
-![](../_img/p0173-05.png){width=364px}
-
 **20-01 Feedback 1 Conversion**
 
 <div class="pdf-table">
@@ -84,8 +82,6 @@ Le signal de retour réel est composé de trois signaux d’entrée différents 
 <tr><td>[3]</td><td>Pulse input 29</td></tr>
 </table>
 </div>
-
-![](../_img/p0173-14.png){width=703px}
 
 <span id="page-174"></span>
 
@@ -139,8 +135,6 @@ Le signal de retour réel est composé de trois signaux d’entrée différents 
 <tr><td>[101]</td><td>Bus feedback 2</td></tr>
 </table>
 </div>
-
-![](../_img/p0174-09.png){width=364px}
 
 #### 20-07 Feedback 3 Conversion
 

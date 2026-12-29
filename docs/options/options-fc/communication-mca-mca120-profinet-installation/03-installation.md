@@ -303,7 +303,7 @@ For grounding procedure, refer to 3.3.1 <u>Grounding.</u>
 
 <span id="page-20"></span>
 
-![](_img/p0020-01.png){width=131px}
+![](_img/p0020-01.png){width=277px}
 
 **Figure 12: Wiring of Enclosure Sizes A4, A5, B1–B4, and C1–C4**
 

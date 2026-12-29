@@ -133,8 +133,6 @@ This parameter determines the unit that is used for this feedback source before 
 </table>
 </div>
 
-![](../_img/p0420-06.png){width=702px}
-
 <span id="page-421"></span>
 
 <div class="pdf-table">
@@ -165,8 +163,6 @@ This parameter determines the unit that is used for this feedback source before 
 <tr><td>[180]</td><td>hp</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0421-02.png){width=362px}
 
 ### 20-03 Feedback 2 Source
 
@@ -279,8 +275,6 @@ This parameter determines the unit that is used for this feedback source before 
 </table>
 </div>
 
-![](../_img/p0423-06.png){width=702px}
-
 <span id="page-424"></span>
 
 <div class="pdf-table">
@@ -311,8 +305,6 @@ This parameter determines the unit that is used for this feedback source before 
 <tr><td>[180]</td><td>hp</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0424-02.png){width=362px}
 
 ### 20-06 Feedback 3 Source
 
@@ -425,8 +417,6 @@ This parameter determines the unit that is used for this feedback source before 
 </table>
 </div>
 
-![](../_img/p0426-06.png){width=702px}
-
 <span id="page-427"></span>
 
 <div class="pdf-table">
@@ -458,8 +448,6 @@ This parameter determines the unit that is used for this feedback source before 
 </table>
 </div>
 
-![](../_img/p0427-02.png){width=362px}
-
 ### 20-12 Reference/Feedback Unit
 
 <div class="pdf-table">
@@ -484,13 +472,9 @@ This parameter determines the unit that is used for references and feedback in c
 </table>
 </div>
 
-![](../_img/p0427-07.png){width=702px}
-
 <span id="page-428"></span>
 
 - **Option Name Description** [20] l/s [21] l/min [22] l/h [23] m<sup>3</sup> /s [24] m<sup>3</sup> /min [25] m<sup>3</sup> /h [30] kg/s [31] kg/min [32] kg/h [33] t/min [34] t/h [40] m/s [41] m/min [45] m [60] °C [70] mbar [71] bar [72] Pa [73] kPa [74] m WG [75] mm Hg [80] kW [120] GPM [121] gal/s [122] gal/min [123] gal/h [124] CFM [125] ft<sup>3</sup> /s [126] ft<sup>3</sup> /min [127] ft<sup>3</sup> /h [130] lb/s [131] lb/min [132] lb/h [140] ft/s [141] ft/min [145] ft
-
-![](../_img/p0428-02.png){width=702px}
 
 <span id="page-429"></span>
 
@@ -656,8 +640,6 @@ Select the PCL control principle. For extended PCL, the control principle is alw
 </table>
 </div>
 
-![](../_img/p0433-11.png){width=362px}
-
 ### 20-52 Gain Estimate
 
 <div class="pdf-table">
@@ -761,8 +743,6 @@ Select the unit to be used with parameter 18-50 Sensorless Readout [Unit].
 </table>
 </div>
 
-![](../_img/p0434-18.png){width=702px}
-
 <span id="page-435"></span>
 
 <div class="pdf-table">
@@ -781,8 +761,6 @@ Select the unit to be used with parameter 18-50 Sensorless Readout [Unit].
 <tr><td>[174]</td><td>in Hg</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0435-02.png){width=362px}
 
 ### 20-69 Sensorless Information
 
@@ -932,8 +910,6 @@ Enter the maximum allowable feedback level in user units as defined in parameter
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0437-16.png){width=701px}
 
 <span id="page-438"></span>
 

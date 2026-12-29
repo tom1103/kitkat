@@ -23,8 +23,6 @@ Select options to define the function of the relays. Relay 1 [0], relay 2 [1]. W
 </table>
 </div>
 
-![](../../_img/p0248-08.png){width=701px}
-
 <span id="page-249"></span>
 
 <div class="pdf-table">
@@ -54,8 +52,6 @@ Select options to define the function of the relays. Relay 1 [0], relay 2 [1]. W
 <tr><td>[24]</td><td>Ready, Voltage OK</td><td>The drive is ready for operation and the mains voltage is within the specified voltage range.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0249-02.png){width=720px}
 
 <span id="page-250"></span>
 
@@ -164,8 +160,6 @@ Select options to define the function of the relays. Relay 1 [0], relay 2 [1]. W
 |[151]|ATEX ETR cur. alarm||Selectable if para<br>to[20] ATEX ETRo<br>_cur.lim.alarm_is ac|meter1-90 Motor Thermal Protectionis set<br>r[21] Advanced ETR. If_alarm 164, ATEX ETR_<br>tive, the output is 1.|
 |[152]|ATEX ETR freq. alarm||Selectable if para<br>to[20] ATEX ETRo<br>_freq.lim.alarm_is a|meter1-90 Motor Thermal Protectionis set<br>r[21] Advanced ETR. If_alarm 166, ATEX ETR_<br>ctive, the output is 1.|
 
-![](../../_img/p0253-04.png){width=720px}
-
 <span id="page-254"></span>
 
 <div class="pdf-table">
@@ -213,8 +207,6 @@ Select options to define the function of the relays. Relay 1 [0], relay 2 [1]. W
 <tr><td>[233]</td><td>In power limit</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.3X or newer.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0255-02.png){width=720px}
 
 <span id="page-256"></span>
 

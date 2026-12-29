@@ -203,8 +203,6 @@ Set the resistance value of the brake resistor.
 </table>
 </div>
 
-![](_img/p0036-17.png){width=701px}
-
 <span id="page-37"></span>
 
 Set the power limit for resistor braking.
@@ -440,8 +438,6 @@ Overvoltage control (OVC) reduces the risk of the drive tripping due to an overv
 <tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](_img/p0041-13.png){width=720px}
 
 <span id="page-42"></span>
 
@@ -693,8 +689,6 @@ Overvoltage control (OVC) reduces the risk of the drive tripping due to an overv
 </table>
 </div>
 
-![](_img/p0046-13.png){width=701px}
-
 <span id="page-47"></span>
 
 View the brake power transmitted to an external brake resistor, stated as an instant value.
@@ -848,8 +842,6 @@ This parameter is only active in drives with a brake. This parameter enables mon
 <tr><td>[5]</td><td>Trip 30s</td><td>Trips the drive and shows an alarm when the calculated power exceeds 100% of the monitoring limit.</td></tr>
 </table>
 </div>
-
-![](_img/p0049-13.png){width=720px}
 
 <span id="page-50"></span>
 

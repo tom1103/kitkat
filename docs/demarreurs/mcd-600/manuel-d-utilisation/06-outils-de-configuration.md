@@ -44,8 +44,6 @@ La simulation n’est disponible que lorsque le démarreur progressif est régl�
 
 <span id="page-51"></span>
 
-![](_img/p0051-03.png){width=68px}
-
 **2.** Faire défiler jusqu’à Simulation fct et appuyer sur [Menu/Store].
 
 ![](_img/p0051-05.png){width=217px}
@@ -97,8 +95,6 @@ Le fichier interne contient les valeurs par défaut jusqu’à ce qu’un fichie
 **Procédure**
 
 <span id="page-52"></span>
-
-![](_img/p0052-03.png){width=68px}
 
 **2.** Faire défiler jusqu’à Charg./enreg. param. et appuyer sur [Menu/Store].
 
@@ -152,12 +148,6 @@ Le démarreur progressif crée un fichier appelé Master_Parameters.par au nivea
 
 <span id="page-53"></span>
 
-![](_img/p0053-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Outils de configuration
-
 ### Charger les paramètres maîtres
 
 Le démarreur progressif charge le fichier Master_Parameters.par à partir du niveau supérieur du lecteur USB. Le fichier peut être créé ou modifié à l’aide du VLT® Motion Control Tool MCT 10. Télécharger l’outil MCT 10 su[r www.danfoss.com d](https://www.danfoss.com/en/service-and-support/downloads/dds/vlt-motion-control-tool-mct-10/)ans les sections Service et assistance/Téléchargements.
@@ -208,8 +198,6 @@ Afin d’utiliser le VLT® Soft Starter MCD 600 sur un réseau Ethernet, il conv
 
 <span id="page-54"></span>
 
-![](_img/p0054-03.png){width=68px}
-
 **2.** Faire défiler jusqu’à Adresse réseau et appuyer sur [Menu/Store].
 
 **3.** Faire défiler jusqu’à la fonction souhaitée et appuyer sur [Menu/Store].
@@ -247,12 +235,6 @@ La ligne supérieure de l’écran indique les entrées de démarrage/arrêt, de
 **Illustration 21: Emplacement des E/S digitales**
 
 <span id="page-55"></span>
-
-![](_img/p0055-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Outils de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -310,10 +292,6 @@ L’écran de version logicielle indique la version de chaque composant logiciel
 
 <span id="page-56"></span>
 
-![](_img/p0056-02.png){width=68px}
-
-### Outils de configuration
-
 ## R E M A R Q U E
 
 Si nécessaire, un logiciel mis à jour comprenant d’autres langues peut être chargé sur le démarreur progressif via le port USB. Contacter le fournisseur local pour de plus amples informations.
@@ -335,5 +313,3 @@ La réinitialisation du modèle thermique du moteur compromet la protection du m
 - Ne réinitialiser le modèle thermique qu’en cas d’urgence.
 
 <span id="page-57"></span>
-
-![](_img/p0057-03.png){width=68px}

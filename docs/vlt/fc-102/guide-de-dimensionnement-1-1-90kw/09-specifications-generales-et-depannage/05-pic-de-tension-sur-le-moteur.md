@@ -36,8 +36,6 @@ Les longueurs de câbles sont exprimées en mètres.
 
 <span id="page-184"></span>
 
-## Spécifications générales et... Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Longueur</strong><br><strong>de câble [m]</strong></th><th><strong>Tension</strong><br><strong>secteur [V]</strong></th><th><strong>Temps de montée</strong><br><strong>[</strong>μ<strong>s]</strong></th><th><strong>Vpic</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
@@ -116,8 +114,6 @@ Les longueurs de câbles sont exprimées en mètres.
 
 <span id="page-185"></span>
 
-## Spécifications générales et... Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Longueur</strong><br><strong>de câble [m]</strong></th><th><strong>Tension</strong><br><strong>secteur [V]</strong></th><th><strong>Temps de montée</strong><br><strong>[</strong>μ<strong>s]</strong></th><th><strong>Vpic</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
@@ -194,8 +190,6 @@ Les longueurs de câbles sont exprimées en mètres.
 </div>
 
 <span id="page-186"></span>
-
-## Spécifications générales et... Manuel de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

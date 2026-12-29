@@ -36,8 +36,6 @@ The basic setup of the converter consists of the following configuration steps.
 
 <span id="page-52"></span>
 
-![](_img/p0052-02.png){width=92px}
-
 3. Configuring the I/O control place and its command inputs.
 
 4. Configuring readouts in the control panel.
@@ -91,8 +89,6 @@ The basic setup of the converter consists of the following configuration steps.
 Pre-charging of the DC-link capacitors is required before switching on main power to avoid a high inrush current. The pre-charging function of the converter requires auxiliary voltage for the control unit and the pre-charging circuit, and it must use the digital I/Os and relays of an I/O option. Once precharging is done, the converter can close the main circuit breaker and power up the power unit.
 
 <span id="page-53"></span>
-
-![](_img/p0053-02.png){width=92px}
 
 The following steps must be taken to configure the control of both the pre-charging circuitry and the main circuit breaker.
 
@@ -154,5 +150,3 @@ DC-link voltage control is used for bi-directional power transfer and stable DC-
 </div>
 
 <span id="page-54"></span>
-
-![](_img/p0054-02.png){width=92px}

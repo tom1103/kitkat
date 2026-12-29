@@ -4,7 +4,7 @@ Selon le châssis, les variateurs sont livrés dans un emballage simple en carto
 
 <span id="page-77"></span>
 
-![](../_img/p0077-01.png){width=701px}
+![](../_img/p0077-01.png){width=707px}
 
 - **3** Variateur **4** Boîte en carton
 

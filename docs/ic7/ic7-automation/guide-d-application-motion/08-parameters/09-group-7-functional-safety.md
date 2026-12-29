@@ -143,8 +143,6 @@ Select the response if there is a Safe Stop 1 event (Only available with safety 
 </table>
 </div>
 
-![](../_img/p0360-20.png){width=701px}
-
 <span id="page-361"></span>
 
 <div class="pdf-table">

@@ -64,7 +64,7 @@ Pour changer de process après une temporisation, la configuration suivante est 
 
 Ce paramètre n'est actif que si [0] Maintien proc. a été sélectionné au par. 8-05 Fonction fin dépass.tps..
 
-![](_img/p0041-08.png){width=321px}
+![](_img/p0041-08.png){width=326px}
 
 #### 8-07  Activation diagnostic
 
@@ -189,7 +189,7 @@ Sélectionner l'interprétation des mots de contrôle et d'état correspondant a
 
 Active/désactive la fonction de duplication du port. Pour le dépannage avec un outil d'analyse du réseau.
 
-![](_img/p0047-10.png){width=321px}
+![](_img/p0047-10.png){width=326px}
 
 **AVIS!**
 

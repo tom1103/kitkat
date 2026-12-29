@@ -66,8 +66,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0300-21.png){width=701px}
-
 <span id="page-301"></span>
 
 #### P 8.2.3 Speed Unit
@@ -156,8 +154,6 @@ The following are the selections for the parameter.
 <tr><td>6153</td><td>Control Panel Speed Reference</td><td>Shows the value of the speed reference given from the control panel.</td></tr>
 </table>
 </div>
-
-![](../_img/p0302-08.png){width=701px}
 
 <span id="page-303"></span>
 
@@ -301,8 +297,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0305-06.png){width=720px}
-
 <span id="page-306"></span>
 
 <div class="pdf-table">
@@ -396,8 +390,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0307-08.png){width=720px}
-
 <span id="page-308"></span>
 
 <div class="pdf-table">
@@ -437,8 +429,6 @@ The following are the selections for the parameter.
 <tr><td>6431</td><td>Dew Point</td><td>Dew Point calculated from temperature and humidity.</td></tr>
 </table>
 </div>
-
-![](../_img/p0308-02.png){width=701px}
 
 <span id="page-309"></span>
 
@@ -492,8 +482,6 @@ The following are the selections for the parameter.
 <tr><td>9050</td><td>L3-L1 Line Voltage (RMS)</td><td>Shows the L3-L1 line voltage (RMS).</td></tr>
 </table>
 </div>
-
-![](../_img/p0309-07.png){width=720px}
 
 <span id="page-310"></span>
 
@@ -580,8 +568,6 @@ Select the parameter for status value 1.3.
 <tr><td>2002</td><td>Energy Consumption</td><td>Shows the energy consumed.</td></tr>
 </table>
 </div>
-
-![](../_img/p0311-02.png){width=720px}
 
 <span id="page-312"></span>
 
@@ -675,8 +661,6 @@ The following are the selections for the parameter.
 <tr><td>6268</td><td>Auxiliary PID 2 Reference</td><td>Shows the auxiliary PID 2 reference.</td></tr>
 </table>
 </div>
-
-![](../_img/p0313-02.png){width=720px}
 
 <span id="page-314"></span>
 
@@ -786,8 +770,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0315-08.png){width=720px}
-
 <span id="page-316"></span>
 
 <div class="pdf-table">
@@ -828,8 +810,6 @@ The following are the selections for the parameter.
 <tr><td>5889</td><td>Asset Location</td><td>Specify the location of the drive to help identify it.</td></tr>
 </table>
 </div>
-
-![](../_img/p0316-02.png){width=701px}
 
 <span id="page-317"></span>
 
@@ -1028,8 +1008,6 @@ The following are the selections for the parameter.
 <tr><td>9000</td><td>Motor Current</td><td>Shows the actual motor current.</td></tr>
 </table>
 </div>
-
-![](../_img/p0320-07.png){width=701px}
 
 <span id="page-321"></span>
 
@@ -1242,8 +1220,6 @@ Disable the battery flat/low warning when the battery is not present. This monit
 <tr><td><strong>Parameter Number:</strong></td><td>2812</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0324-20.png){width=701px}
 
 <span id="page-325"></span>
 

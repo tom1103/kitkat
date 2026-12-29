@@ -39,8 +39,6 @@ Le mode de chargement/téléchargement de paramètres permet de lire et d'écrir
 
 <span id="page-9"></span>
 
-![](_img/p0009-02.png){width=68px}
-
 **REMARQUE**
 
 Le bit 4 de l'octet 0 doit être réglé sur 0 pour que le démarreur progressif puisse démarrer.
@@ -89,8 +87,6 @@ Le bit 4 de l'octet 0 doit être réglé sur 0 pour que le démarreur progressif
 
 <span id="page-10"></span>
 
-![](_img/p0010-02.png){width=68px}
-
 **REMARQUE**
 
 Un numéro de demande de données non valide entraîne le réglage du bit de numéro de demande de données non valide sur 1.
@@ -117,8 +113,6 @@ Un numéro de demande de données non valide entraîne le réglage du bit de num
 </div>
 
 <span id="page-11"></span>
-
-![](_img/p0011-02.png){width=68px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -149,8 +143,6 @@ Un numéro de demande de données non valide entraîne le réglage du bit de num
 </div>
 
 <span id="page-12"></span>
-
-![](_img/p0012-02.png){width=68px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -203,8 +195,6 @@ Ne pas modifier les valeurs par défaut des paramètres avancés ( _groupe de pa
 
 <span id="page-13"></span>
 
-![](_img/p0013-02.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Octet</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
@@ -217,8 +207,6 @@ Ne pas modifier les valeurs par défaut des paramètres avancés ( _groupe de pa
 </div>
 
 <span id="page-14"></span>
-
-![](_img/p0014-02.png){width=68px}
 
 ## 4.5 Codes d'arrêt
 
@@ -259,8 +247,6 @@ Ne pas modifier les valeurs par défaut des paramètres avancés ( _groupe de pa
 
 <span id="page-15"></span>
 
-![](_img/p0015-02.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
@@ -293,5 +279,3 @@ Ne pas modifier les valeurs par défaut des paramètres avancés ( _groupe de pa
 </div>
 
 <span id="page-16"></span>
-
-![](_img/p0016-02.png){width=68px}

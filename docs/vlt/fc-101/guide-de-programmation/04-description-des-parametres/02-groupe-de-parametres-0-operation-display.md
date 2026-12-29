@@ -52,8 +52,6 @@ Seul le LCP 32 prend en charge [10] Chinese.
 </table>
 </div>
 
-![](../_img/p0037-02.png){width=364px}
-
 #### 0-03 Regional Settings
 
 <div class="pdf-table">
@@ -290,7 +288,7 @@ La relation dépend du type d’unité sélectionné au paramètre 0-30 Custom R
 </table>
 </div>
 
-![](../_img/p0041-08.png){width=366px}
+![](../_img/p0041-08.png){width=701px}
 
 Régler l’unité à utiliser pour Custom Readout Value.
 

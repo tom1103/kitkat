@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-02.png){width=113px}
-
 #iC7-Automation frequency converter Software release 26B
 
 ##Software Package Content
@@ -51,17 +49,11 @@ Depending on configuration and licenses, supported communication interfaces incl
 
 -Default ramp up and ramp down times will depend on power sizes.
 
-![](_img/p0001-22.png){width=107px}
+![](_img/p0001-22.png){width=254px}
 
-![](_img/p0001-23.png){width=108px}
-
-![](_img/p0001-24.png){width=63px}
-
-![](_img/p0001-25.png){width=75px}
+![](_img/p0001-24.png){width=171px}
 
 <span id="page-2"></span>
-
-![](_img/p0002-01.png){width=113px}
 
 December 16, 2026
 
@@ -139,13 +131,9 @@ December 16, 2026
 
 -When stopping in gear mode the drive stops using the superimposed ramp instead of the "normal" speed ramp. Workaround: Stop the master first and afterwards stop the follower.
 
-![](_img/p0002-39.png){width=107px}
+![](_img/p0002-39.png){width=254px}
 
-![](_img/p0002-40.png){width=108px}
-
-![](_img/p0002-41.png){width=63px}
-
-![](_img/p0002-42.png){width=75px}
+![](_img/p0002-41.png){width=171px}
 
 <span id="page-3"></span>
 
@@ -159,8 +147,6 @@ December 16, 2026
 </table>
 </div>
 
-![](_img/p0003-01.png){width=113px}
-
 December 16, 2026
 
 ##FC300 Series converter specific new features and improvements
@@ -169,10 +155,6 @@ Enable logic as feedback source for process controller.
 ### Limitations:
 Not able to switch from telegram types of PPO to Standard Telegram 1 Only PROFIdrive profile.
 
-![](_img/p0003-07.png){width=107px}
+![](_img/p0003-07.png){width=254px}
 
-![](_img/p0003-08.png){width=108px}
-
-![](_img/p0003-09.png){width=63px}
-
-![](_img/p0003-10.png){width=75px}
+![](_img/p0003-09.png){width=171px}

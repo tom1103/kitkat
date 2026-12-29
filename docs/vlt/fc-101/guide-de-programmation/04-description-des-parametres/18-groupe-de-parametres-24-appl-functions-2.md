@@ -181,8 +181,6 @@ Sélectionner l’entrée à utiliser pour le signal de référence du mode ince
 </table>
 </div>
 
-![](../_img/p0197-04.png){width=364px}
-
 #### 24-07 Fire Mode Feedback Source
 
 <div class="pdf-table">

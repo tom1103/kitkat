@@ -49,8 +49,6 @@ Shows the actual DC-link power.
 </table>
 </div>
 
-![](../_img/p0099-21.png){width=720px}
-
 <span id="page-100"></span>
 
 <div class="pdf-table">

@@ -181,8 +181,6 @@ Régler le courant du moteur de pointe auquel le variateur désactive le PWM pou
 </table>
 </div>
 
-![](../_img/p0141-19.png){width=720px}
-
 <span id="page-142"></span>
 
 Durée maximale pendant laquelle le courant de pointe du moteur peut dépasser la limite de courant de protection du moteur avant que le variateur ne désactive le PWM pour protéger le moteur.

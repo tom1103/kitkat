@@ -14,7 +14,7 @@
 
 ![](../../_img/p0137-03.png){width=7px}
 
-![](../../_img/p0137-04.png){width=58px}
+![](../../_img/p0137-04.png){width=61px}
 
 ## Illustration 10.20 Vue arrière du boîtier D5h
 

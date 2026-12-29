@@ -22,8 +22,6 @@ Use cavitation control to lower the pump speed if a cavitation warning appears. 
 </table>
 </div>
 
-![](../_img/p0694-11.png){width=362px}
-
 ### 48-01 Status
 
 <div class="pdf-table">
@@ -48,8 +46,6 @@ This parameter shows the status of the cavitation controller.
 <tr><td>[5]</td><td>Standby - drive coasted</td><td>The cavitation control is on standby as the drive is coasted. The al-gorithm re-enables itself automatically when the drive is back in normal operation.</td></tr>
 </table>
 </div>
-
-![](../_img/p0694-17.png){width=702px}
 
 <span id="page-695"></span>
 
@@ -110,8 +106,6 @@ Set the discrete periodical control time of the cavitation control. The value mu
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0696-11.png){width=701px}
 
 <span id="page-697"></span>
 

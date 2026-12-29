@@ -48,8 +48,6 @@ _1) The designations in brackets indicate terminal addressing in software._
 
 <span id="page-74"></span>
 
-Functional Extension Options > Operating Guide > General Purpose I/O OC7C0 Installation and Configuration
-
 **Table 54: Technical Specifications for General Purpose I/O OC7C0 -** (continued)
 
 <div class="pdf-table">
@@ -877,8 +875,6 @@ The following are the selections for the parameter
 <tr><td><strong>Unit:</strong> ms</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read/Write</td></tr>
 </table>
 </div>
-
-![](_img/p0086-21.png){width=701px}
 
 <span id="page-87"></span>
 

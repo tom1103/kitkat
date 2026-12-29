@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ### Sécurité fonctionnelle pour iC7Automation
 
 Variateurs de fréquence, 1,3-1 260 A

@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=136px}
-
 ![](_img/p0001-02.png){width=794px}
 
 Manuel de configuration des filtres de sortie VLT<sup>®</sup> AutomationDrive FC 300 Variateur VLT® AQUA FC 200 Variateur VLT® HVAC FC 100

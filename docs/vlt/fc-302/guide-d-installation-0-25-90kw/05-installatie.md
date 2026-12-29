@@ -216,9 +216,7 @@ Controleer of de geleverde artikelen en de informatie op het productlabel overee
 
 <span id="page-39"></span>
 
-![](_img/p0039-02.png){width=521px}
-
-![](_img/p0039-03.png){width=143px}
+![](_img/p0039-02.png){width=659px}
 
 ![](_img/p0039-04.png){width=8px}
 

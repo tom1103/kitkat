@@ -47,8 +47,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0324-19.png){width=701px}
-
 <span id="page-325"></span>
 
 <div class="pdf-table">
@@ -207,8 +205,6 @@ User parameter providing user configurability for Logic. The value is retained a
 <tr><td><strong>Parameter Number:</strong></td><td>387</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0326-21.png){width=701px}
 
 <span id="page-327"></span>
 

@@ -68,13 +68,11 @@ Longueur max. du câble moteur,blindé/armé VLT<sup>®</sup> HVAC Drive : 150 m
 
 Les entrées analogiques sont isolées galvaniquement de la tension d'alimentation (PELV) et d'autres bornes haute tension.
 
-![](../_img/p0178-03.png){width=302px}
+![](../_img/p0178-03.png){width=312px}
 
 **Illustration 9.1 Isolation PELV des entrées analogiques**
 
 <span id="page-179"></span>
-
-## Spécifications générales et... Manuel de configuration
 
 |Entrées impulsions||
 |---|---|
@@ -124,10 +122,6 @@ La sortie digitale est isolée galvaniquement de la tension d'alimentation (PELV
 L'alimentation 24 V CC est isolée galvaniquement de la tension d'alimentation (PELV) tout en ayant le même potentiel que les entrées et sorties analogiques et digitales.
 
 <span id="page-180"></span>
-
-## Spécifications générales et...
-
-## Manuel de configuration
 
 |Sorties relais||
 |---|---|

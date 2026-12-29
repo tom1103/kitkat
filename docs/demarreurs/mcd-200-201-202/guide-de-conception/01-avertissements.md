@@ -43,5 +43,3 @@ L’attention du lecteur est particulièrement attirée sur le point concerné.
 <u>Avertissement de haute tension.</u>
 
 <span id="page-4"></span>
-
-## Manuel de configuration MCD 200

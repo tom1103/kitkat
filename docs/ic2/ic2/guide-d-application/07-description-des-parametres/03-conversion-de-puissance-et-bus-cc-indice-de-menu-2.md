@@ -222,8 +222,6 @@ La détection rapide n’est pas activée si la puissance réelle est inférieur
 </table>
 </div>
 
-![](../_img/p0112-15.png){width=701px}
-
 <span id="page-113"></span>
 
 <div class="pdf-table">
@@ -354,8 +352,6 @@ Régler la fréquence de commutation min. permise par l’application.
 <tr><td>10</td><td>16.0 kHz</td></tr>
 </table>
 </div>
-
-![](../_img/p0114-11.png){width=701px}
 
 <span id="page-115"></span>
 

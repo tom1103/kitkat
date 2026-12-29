@@ -57,8 +57,6 @@ The following table lists the different types of parameters.
 </table>
 </div>
 
-![](../_img/p0120-10.png){width=701px}
-
 <span id="page-121"></span>
 
 **Table 69: Parameter Types and Descriptions -** (continued)

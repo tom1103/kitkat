@@ -208,8 +208,6 @@ In this example, standard telegram 1 and universal data block 1 are placed in th
 
 <span id="page-105"></span>
 
-VLT® PROFINET MCA 120 > Programming Guide > Application Examples
-
 ![](_img/p0105-01.png){width=682px}
 
 **Figure 12: Standard Telegram 1 and Universal Data Block 1 Placed in the Input/Output Address**

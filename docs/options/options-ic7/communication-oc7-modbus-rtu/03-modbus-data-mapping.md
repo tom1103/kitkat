@@ -142,8 +142,6 @@ Events from the device event log can be mapped into holding registers, starting 
 
 It is also possible to map features to registers in MyDrive® Insight.
 
-![](_img/p0030-11.png){width=701px}
-
 <span id="page-31"></span>
 
 **Table 38: Example of a Feature Register Mapping**

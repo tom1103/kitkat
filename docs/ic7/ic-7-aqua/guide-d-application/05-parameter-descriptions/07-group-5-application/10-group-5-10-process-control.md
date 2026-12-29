@@ -124,8 +124,6 @@ Shows the actual value of feedback 2.
 </table>
 </div>
 
-![](../../_img/p0194-20.png){width=701px}
-
 <span id="page-195"></span>
 
 ### P 5.10.1.8 Feedback 3 Value
@@ -259,8 +257,6 @@ The following are the selections for the parameter.
 <tr><td>24</td><td>kg/min</td><td>Kilograms per minute.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0196-07.png){width=701px}
 
 <span id="page-197"></span>
 
@@ -414,8 +410,6 @@ Select the preset reference. The preset reference can be selected as a fixed val
 <tr><td><strong>Parameter Number:</strong></td><td>6032</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0198-21.png){width=701px}
 
 <span id="page-199"></span>
 
@@ -572,8 +566,6 @@ Set the value of the preset reference.
 <tr><td><strong>Parameter Number:</strong></td><td>6044</td><td><strong>Unit:</strong></td><td>CustomProcessUnit</td></tr>
 </table>
 </div>
-
-![](../../_img/p0200-21.png){width=701px}
 
 <span id="page-201"></span>
 
@@ -802,8 +794,6 @@ Set the maximum scaling value of the feedback.
 <tr><td><strong>Parameter Number:</strong></td><td>6102</td><td><strong>Unit:</strong></td><td>CustomProcessUnit</td></tr>
 </table>
 </div>
-
-![](../../_img/p0203-19.png){width=720px}
 
 <span id="page-204"></span>
 

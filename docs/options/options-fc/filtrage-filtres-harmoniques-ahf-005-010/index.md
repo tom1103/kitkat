@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 VLT® Advanced Harmonic Filter AHF 005/AHF 010 VLT® HVAC Drive FC 102 • VLT® Refrigeration Drive FC 103 VLT® AQUA Drive FC 202 • VLT® AutomationDrive FC 301/302
 
 ![](_img/p0001-03.png){width=99px}

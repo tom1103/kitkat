@@ -142,8 +142,6 @@ View the temperature sensor type detected at input X48/10.
 </table>
 </div>
 
-![](../_img/p0678-15.png){width=701px}
-
 <span id="page-679"></span>
 
 <div class="pdf-table">
@@ -218,8 +216,6 @@ Enter the minimum temperature reading that is expected for normal operation of t
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0679-16.png){width=720px}
 
 <span id="page-680"></span>
 
@@ -360,8 +356,6 @@ Enter the maximum temperature reading that is expected for normal operation of t
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0681-18.png){width=720px}
 
 <span id="page-682"></span>
 

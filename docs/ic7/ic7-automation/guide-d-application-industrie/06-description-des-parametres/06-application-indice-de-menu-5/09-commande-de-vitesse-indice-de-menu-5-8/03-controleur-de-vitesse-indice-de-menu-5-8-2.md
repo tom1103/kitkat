@@ -129,8 +129,6 @@ Active le contrôleur vitesse faible. Il doit être actif si une réponse de cou
 </table>
 </div>
 
-![](../../../_img/p0188-15.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -269,8 +267,6 @@ Active l’anticipation de couple supplémentaire à l’aide de la chaîne de r
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../../_img/p0190-15.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

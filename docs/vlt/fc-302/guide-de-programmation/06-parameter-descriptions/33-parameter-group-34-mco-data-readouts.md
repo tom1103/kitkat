@@ -72,8 +72,6 @@ Shows the value received in PCD5 of the fieldbus telegram.
 </table>
 </div>
 
-![](../_img/p0671-20.png){width=720px}
-
 <span id="page-672"></span>
 
 Shows the value received in PCD6 of the fieldbus telegram.
@@ -305,8 +303,6 @@ View the actual position in user unit.
 <tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
 </table>
 </div>
-
-![](../_img/p0674-19.png){width=701px}
 
 <span id="page-675"></span>
 

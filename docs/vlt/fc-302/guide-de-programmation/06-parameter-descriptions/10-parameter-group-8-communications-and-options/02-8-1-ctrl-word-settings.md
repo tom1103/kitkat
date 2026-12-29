@@ -36,8 +36,6 @@ Select the interpretation of the control and status words corresponding to the i
 </table>
 </div>
 
-![](../../_img/p0315-08.png){width=720px}
-
 <span id="page-316"></span>
 
 Select the interpretation of the control and status words corresponding to the installed fieldbus. Only the selections valid for the fieldbus installed in slot A are visible in the LCP display. For more guidelines in the selection of [1] PROFIdrive profile, refer to the installation guide for the installed fieldbus.
@@ -61,8 +59,6 @@ Select the interpretation of the control and status words corresponding to the i
 <tr><td>[13]</td><td>T29DI status</td><td>The bit indicates the status of terminal 29. 0 indicates that the terminal is low. 1 indicates that the terminal is high.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0316-03.png){width=701px}
 
 <span id="page-317"></span>
 
@@ -326,8 +322,6 @@ The configurable alarm and warning word has 16 bits (0–15). Each of those bits
 <tr><td>[59]</td><td>Current limit warning</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0325-03.png){width=720px}
 
 <span id="page-326"></span>
 

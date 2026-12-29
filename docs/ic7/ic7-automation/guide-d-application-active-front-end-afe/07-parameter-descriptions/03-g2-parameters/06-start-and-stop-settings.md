@@ -8,8 +8,6 @@ This group contains parameters for start related settings. For general informati
 
 <span id="page-104"></span>
 
-![](../../_img/p0104-02.png){width=92px}
-
 Set a delay to start the converter. This delay is applied after all “Ready to Run” conditions have been met (check parameter **No. 6525** ).
 
 ## P2.6.1.2 Run Enable Input No. 103
@@ -53,8 +51,6 @@ Once activated, quick stop blocks starting until all active start commands are r
 <u>Quick stop is not a Functional Safety feature.</u>
 
 <span id="page-105"></span>
-
-![](../../_img/p0105-02.png){width=92px}
 
 ## P2.6.2.1 Quick Stop Input No. 212
 
@@ -106,10 +102,6 @@ This group contains parameters for pre-charge related settings. For general info
 |Set pre-charge command digital output.||
 
 <span id="page-106"></span>
-
-![](../../_img/p0106-01.png){width=92px}
-
-## Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -172,10 +164,6 @@ Set the digital output for main circuit breaker closing command.
 
 <span id="page-107"></span>
 
-![](../../_img/p0107-01.png){width=92px}
-
-## Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -225,8 +213,6 @@ Set the digital output for main circuit breaker closing command.
 </div>
 
 <span id="page-108"></span>
-
-![](../../_img/p0108-02.png){width=92px}
 
 ## P2.6.4.5 MCB Close Pulse Output No. 6555
 
@@ -278,8 +264,6 @@ Set the digital input for main circuit breaker closing enable.
 Delay in seconds after which the main circuit feedback fault becomes active when the feedback is missing.
 
 <span id="page-109"></span>
-
-![](../../_img/p0109-02.png){width=92px}
 
 ## P2.6.4.9 MCB Closing Mode No. 6559
 

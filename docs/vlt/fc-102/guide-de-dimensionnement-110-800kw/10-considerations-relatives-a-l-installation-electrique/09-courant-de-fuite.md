@@ -18,17 +18,13 @@ Le courant de fuite à la terre provient de plusieurs sources et dépend des dif
 
 <span id="page-174"></span>
 
-![](../_img/p0174-03.png){width=62px}
-
-![](../_img/p0174-04.png){width=61px}
+![](../_img/p0174-03.png){width=314px}
 
 Renforcer la mise à la terre avec les exigences suivantes en matière de protection par mise à la terre :
 
 - Fil de mise à la terre (borne 95) d'au moins 10 mm² (8 AWG) de section.
 
 - Deux fils de terre séparés respectant les consignes de dimensionnement.
-
-![](../_img/p0174-08.png){width=308px}
 
 **Illustration 10.12 Influence de la longueur de câble du moteur et du dimensionnement puissance sur le courant de fuite. Puissance a > puissance b.**
 

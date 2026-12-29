@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Guide de programmation VLT<sup>®</sup> Midi Drive FC 280
 
 <span id="page-2"></span>

@@ -194,8 +194,6 @@ Following installation and connection of the motor, this function allows the cor
 </table>
 </div>
 
-![](../../_img/p0087-11.png){width=362px}
-
 ### 1-29 Automatic Motor Adaptation (AMA)
 
 <div class="pdf-table">

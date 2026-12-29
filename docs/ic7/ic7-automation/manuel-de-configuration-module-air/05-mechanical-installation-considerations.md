@@ -162,7 +162,7 @@ In the front, use countersunk screws.
 
    - b. Attach the system module to the table and to the top front bracket (screw M8x20).
 
-![](_img/p0037-05.png){width=638px}
+![](_img/p0037-05.png){width=643px}
 
 **Figure 17: Installing the NFE Module into the Cabinet, NR11**
 
@@ -355,11 +355,9 @@ In the system modules with integration units, there are 2 methods to arrange inl
 
 The outlet airflow can exit the system module directly from the top or through a top duct. The top duct is available as an accessory. Attach the top duct to the cabinet roof and back wall.
 
-![](_img/p0045-03.png){width=690px}
+![](_img/p0045-03.png){width=702px}
 
 *Figure 29: Outlet Airflow with or without a Top Duct*
-
-![](_img/p0045-04.png){width=234px}
 
 ### 5.9.5 Preventing the Recirculation of the Cooling Air
 

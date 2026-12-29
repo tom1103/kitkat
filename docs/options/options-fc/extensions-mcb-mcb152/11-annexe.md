@@ -37,8 +37,6 @@
 
 <span id="page-71"></span>
 
-![](_img/p0071-03.png){width=68px}
-
 ## 11.2 Conventions
 
 - Les listes numérotées correspondent à des procédures.
@@ -68,7 +66,3 @@
 - L’astérisque (*) indique le réglage par défaut d’un paramètre.
 
 <span id="page-72"></span>
-
-<span id="page-73"></span>
-
-![](_img/p0073-03.png){width=68px}

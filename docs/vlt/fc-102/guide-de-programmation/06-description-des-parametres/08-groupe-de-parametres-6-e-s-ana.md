@@ -755,8 +755,6 @@ Sélectionner la fonction de la borne X30/8 comme sortie de courant analogique.
 </table>
 </div>
 
-![](../_img/p0208-14.png){width=701px}
-
 <span id="page-209"></span>
 
 <div class="pdf-table">
@@ -787,8 +785,6 @@ Sélectionner la fonction de la borne X30/8 comme sortie de courant analogique.
 <tr><td>[131]</td><td>Référence 4-20 mA</td><td>Paramètre 3-00 Reference Range [-Max-Max] 0 % = 4 mA ; 100 % = 20 mA<br>Paramètre 3-00 Reference Range [-Max-Max] -100 % = 4 mA ; 0 % = 12 mA ; +100 % = 20 mA.</td></tr>
 </table>
 </div>
-
-![](../_img/p0209-02.png){width=720px}
 
 <span id="page-210"></span>
 
@@ -825,8 +821,6 @@ Sélectionner la fonction de la borne X30/8 comme sortie de courant analogique.
 <tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../_img/p0210-04.png){width=701px}
 
 <span id="page-211"></span>
 
@@ -881,8 +875,6 @@ Paramètres de configuration de la mise à l’échelle et des limites de la sor
 <tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../_img/p0211-15.png){width=720px}
 
 <span id="page-212"></span>
 
@@ -1003,8 +995,6 @@ Maintient le niveau de la sortie analogique 3 (borne X45/1) si contrôlée par l
 <tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>-2</td></tr>
 </table>
 </div>
-
-![](../_img/p0214-14.png){width=701px}
 
 <span id="page-215"></span>
 

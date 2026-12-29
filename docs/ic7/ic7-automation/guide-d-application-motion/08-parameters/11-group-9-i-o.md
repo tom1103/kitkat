@@ -346,8 +346,6 @@ Select whether the signal of the terminal is inverted.
 </table>
 </div>
 
-![](../_img/p0391-17.png){width=720px}
-
 <span id="page-392"></span>
 
 <div class="pdf-table">
@@ -499,8 +497,6 @@ Select whether the signal of the terminal is inverted.
 <tr><td><strong>Parameter Number:</strong></td><td>2295</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0393-17.png){width=720px}
 
 <span id="page-394"></span>
 
@@ -727,8 +723,6 @@ Set the fast debounce filtering time for the terminal.
 </table>
 </div>
 
-![](../_img/p0396-16.png){width=701px}
-
 <span id="page-397"></span>
 
 #### P 9.4.5.4 T16 Standard Debounce Filtering Time
@@ -892,8 +886,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0398-18.png){width=701px}
-
 <span id="page-399"></span>
 
 <div class="pdf-table">
@@ -972,8 +964,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Fast reaction time (0.5µs tick)</td><td>Enables a fast reaction time for a certain event via digital input.</td></tr>
 </table>
 </div>
-
-![](../_img/p0399-18.png){width=720px}
 
 <span id="page-400"></span>
 
@@ -1286,8 +1276,6 @@ Set the voltage or current representing 100% of the signal.
 </table>
 </div>
 
-![](../_img/p0403-20.png){width=720px}
-
 <span id="page-404"></span>
 
 <div class="pdf-table">
@@ -1582,8 +1570,6 @@ Set the turn-off delay for Relay T2. This parameter sets the time the relay take
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0407-11.png){width=720px}
 
 <span id="page-408"></span>
 

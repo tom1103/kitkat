@@ -6,7 +6,7 @@
 
 **Tableau 13.1 Type de code string**
 
-![](_img/p0215-07.png){width=311px}
+![](_img/p0215-07.png){width=317px}
 
 **Tableau 13.2 Exemple de type de code de commande d'un variateur**
 
@@ -253,8 +253,6 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 </div>
 
 <span id="page-222"></span>
-
-**Comment commander un variat...**
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

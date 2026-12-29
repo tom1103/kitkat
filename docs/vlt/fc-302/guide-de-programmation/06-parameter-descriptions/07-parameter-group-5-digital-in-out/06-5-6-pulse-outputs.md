@@ -79,8 +79,6 @@ This parameter group contains parameters for configuring pulse outputs with thei
 </table>
 </div>
 
-![](../../_img/p0261-05.png){width=720px}
-
 <span id="page-262"></span>
 
 <div class="pdf-table">
@@ -130,8 +128,6 @@ Set the maximum frequency for terminal 27 corresponding to the output variable s
 <tr><td>[105]</td><td>Torque related to rated</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0262-07.png){width=701px}
 
 <span id="page-263"></span>
 

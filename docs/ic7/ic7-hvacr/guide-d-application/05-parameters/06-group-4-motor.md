@@ -166,8 +166,6 @@ Shows the estimated thermal load of the motor calculated by the ETR function.
 </table>
 </div>
 
-![](../_img/p0122-20.png){width=701px}
-
 <span id="page-123"></span>
 
 #### P 4.1.17 Motor Current Output
@@ -386,8 +384,6 @@ Select the Automatic Motor Adaptation (AMA) mode. If motor type was set to induc
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0125-16.png){width=720px}
 
 <span id="page-126"></span>
 
@@ -764,8 +760,6 @@ Set the motor saturated q-axis inductance. Overwritten by AMA.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0130-19.png){width=701px}
 
 <span id="page-131"></span>
 
@@ -1287,8 +1281,6 @@ Select the input for the motor temperature sensor.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0137-18.png){width=720px}
 
 <span id="page-138"></span>
 

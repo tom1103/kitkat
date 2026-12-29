@@ -133,4 +133,4 @@ Accéder à ces outils **[suite.mydrive.danfoss.com](http://suite.mydrive.danfos
 
 **AM414644741332fr-000501**|© Copyright Danfoss Drives|2024.09
 
-![](_img/p0002-21.png){width=660px}
+![](_img/p0002-21.png){width=678px}

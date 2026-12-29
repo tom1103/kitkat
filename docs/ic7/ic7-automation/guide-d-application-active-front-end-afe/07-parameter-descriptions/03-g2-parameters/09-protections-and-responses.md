@@ -12,10 +12,6 @@ Enables retry functionality (ride-through) functionality for the following fault
 
 <span id="page-121"></span>
 
-![](../../_img/p0121-01.png){width=92px}
-
-## Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -71,10 +67,6 @@ External events are protection functions which can be configured to trigger conv
 **P2.9.3.1 External Event 1 Input No. 4557** Select an input for the external event.
 
 <span id="page-122"></span>
-
-![](../../_img/p0122-01.png){width=92px}
-
-## Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -134,10 +126,6 @@ Select an input for the external event.
 
 <span id="page-123"></span>
 
-![](../../_img/p0123-01.png){width=92px}
-
-## Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -192,8 +180,6 @@ The cooling monitor feature is relative for liquid-cooled converters. It is desi
 
 <span id="page-124"></span>
 
-![](../../_img/p0124-02.png){width=92px}
-
 ## P2.9.4.2 Cooling Monitor Fault Delay No. 2401
 
 Set a delay before the cooling monitor issues a fault. Only valid if fault is selected.
@@ -223,10 +209,6 @@ Figure 51: Operation principle of temperature measurement protection function.
 Additionally, a temperature measurement range check feature is also available, as presented in the following figure. A range can be defined for checking the validity of each measured temperature protection. If the absolute measurement value of any protection exceeds this range, a separate event can be triggered.
 
 <span id="page-125"></span>
-
-![](../../_img/p0125-01.png){width=92px}
-
-## Application Guide
 
 ![](../../_img/p0125-03.png){width=314px}
 
@@ -267,10 +249,6 @@ Set the temperature level for issuing a protection response.
 </div>
 
 <span id="page-126"></span>
-
-![](../../_img/p0126-01.png){width=92px}
-
-### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -334,10 +312,6 @@ Set the temperature level for issuing a warning.
 **P2.9.5.3.4 Temp. 3 Limit 2 Response** Select the response for exceeding the limit.
 
 <span id="page-127"></span>
-
-![](../../_img/p0127-01.png){width=92px}
-
-### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -406,10 +380,6 @@ Set the temperature level for issuing a protection response.
 
 <span id="page-128"></span>
 
-![](../../_img/p0128-01.png){width=92px}
-
-### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -472,8 +442,6 @@ Select the temperature sensor input for the temperature protection.
 
 <span id="page-129"></span>
 
-![](../../_img/p0129-02.png){width=92px}
-
 ### 7.3.9.5.8 Temp. 8 Protection P2.9.5.8.1 Temp. 8 Input No. 5240
 
 Select the temperature sensor input for the temperature protection.
@@ -533,8 +501,6 @@ Set the temperature level for issuing a warning.
 ### 7.3.9.5.10 Temp. 10 Protection P2.9.5.10.1 Temp. 10 Input
 
 <span id="page-130"></span>
-
-![](../../_img/p0130-02.png){width=92px}
 
 Select the temperature sensor input for the temperature protection.
 
@@ -599,10 +565,6 @@ The thermistor monitoring function provides three input channels that can be con
 
 <span id="page-131"></span>
 
-![](../../_img/p0131-01.png){width=92px}
-
-### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -653,8 +615,6 @@ The thermistor monitoring function provides three input channels that can be con
 This group contains parameters for setting responses, delays, and other settings for fieldbus related protections.
 
 <span id="page-132"></span>
-
-![](../../_img/p0132-02.png){width=92px}
 
 ## P2.9.7.1 Fieldbus Fault Response Select the behavior when a fieldbus fault occurs.
 
@@ -707,8 +667,6 @@ Set a delay for the triggering of the Process Data Timeout event. If process dat
 
 <span id="page-133"></span>
 
-![](../../_img/p0133-02.png){width=92px}
-
 ## P2.9.7.5 Fieldbus Watchdog Response No. 5244 Select the converter response for the fieldbus watchdog event.
 
 <div class="pdf-table">
@@ -750,8 +708,6 @@ Select the response after lost connection to the control panel or PC tool while 
 </div>
 
 <span id="page-134"></span>
-
-![](../../_img/p0134-02.png){width=92px}
 
 ## 7.3.9.9 Cooling Fan Supervision
 
@@ -818,8 +774,6 @@ Imbalance needed in run state for missing phase condition to be true.
 **P2.9.12.2 Phase Fault Limit Stop No. 264**
 
 <span id="page-135"></span>
-
-![](../../_img/p0135-02.png){width=92px}
 
 Imbalance needed in stop state for the missing phase condition to be true.
 

@@ -50,7 +50,7 @@ All brake resistors are cooled by natural convection. To ensure sufficient airfl
 
 <span id="page-17"></span>
 
-![](_img/p0017-01.png){width=95px}
+![](_img/p0017-01.png){width=102px}
 
 ![](_img/p0017-02.png){width=8px}
 

@@ -155,8 +155,6 @@ Initiate a guide to support acquiring the two speed points for a power curve.
 </table>
 </div>
 
-![](../../_img/p0216-21.png){width=701px}
-
 <span id="page-217"></span>
 
 <div class="pdf-table">
@@ -463,8 +461,6 @@ Set the minimum time that the drive stays in Sleep Mode.
 <tr><td><strong>Parameter Number:</strong></td><td>5042</td><td><strong>Unit:</strong></td><td>s</td></tr>
 </table>
 </div>
-
-![](../../_img/p0220-20.png){width=701px}
 
 <span id="page-221"></span>
 
@@ -850,8 +846,6 @@ Shows the number of times the fixed-speed pump 4 has started.
 <tr><td><strong>Parameter Number:</strong></td><td>5360</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0225-21.png){width=720px}
 
 <span id="page-226"></span>
 

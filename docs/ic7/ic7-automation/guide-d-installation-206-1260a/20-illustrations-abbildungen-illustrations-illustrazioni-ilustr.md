@@ -147,9 +147,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 ### FA11/FA12
 
-![](_img/p0089-03.png){width=260px}
-
-![](_img/p0089-04.png){width=636px}
+![](_img/p0089-03.png){width=650px}
 
 <span id="page-90"></span>
 
@@ -163,7 +161,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-92"></span>
 
-![](_img/p0092-01.png){width=388px}
+![](_img/p0092-01.png){width=403px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -198,9 +196,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 ### FK09–FK12, FB09–FB12
 
-![](_img/p0096-03.png){width=404px}
-
-![](_img/p0096-04.png){width=644px}
+![](_img/p0096-03.png){width=650px}
 
 <span id="page-97"></span>
 
@@ -214,9 +210,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 ### FK09–FK10/FB09–FB10
 
-![](_img/p0099-02.png){width=8px}
-
-![](_img/p0099-03.png){width=593px}
+![](_img/p0099-02.png){width=647px}
 
 <span id="page-100"></span>
 
@@ -224,7 +218,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-101"></span>
 
-![](_img/p0101-01.png){width=627px}
+![](_img/p0101-01.png){width=643px}
 
 ## FK11–FK12/FB11–FB12
 
@@ -234,9 +228,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-103"></span>
 
-![](_img/p0103-01.png){width=644px}
-
-![](_img/p0103-02.png){width=342px}
+![](_img/p0103-01.png){width=650px}
 
 <span id="page-104"></span>
 

@@ -378,7 +378,7 @@ When the MCT 10 database for a drive is outdated, the drive icon is shown with a
 
 Update the database either by right-clicking the drive icon and selecting _Download drive info_ , or by clicking _Download drive info_ .
 
-![](_img/p0072-04.png){width=682px}
+![](_img/p0072-04.png){width=687px}
 
 **Figure 74: Database Update**
 
@@ -431,8 +431,6 @@ Open the _About_ box to see the actual software version of VLT® Motion Control 
 NOTE: System information can be copied directly to the Windows clipboard.
 
 <span id="page-75"></span>
-
-VLT® Motion Control Tool MCT 10 > Operating Guide > Operation
 
 ![](_img/p0075-01.png){width=682px}
 

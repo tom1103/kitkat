@@ -318,9 +318,7 @@ La procédure est décrite à l’aide du schéma de câblage suivant.
 
 Pour plus d’informations sur les modes de limites flexibles, voir 6.6.9.3 Limites (indice de menu 5.9.2).
 
-![](_img/p0077-06.png){width=374px}
-
-![](_img/p0077-07.png){width=143px}
+![](_img/p0077-06.png){width=506px}
 
 **Illustration 53: Limites de commande de couple**
 

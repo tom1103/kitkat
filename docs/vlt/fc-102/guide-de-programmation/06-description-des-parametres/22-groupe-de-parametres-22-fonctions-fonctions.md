@@ -100,8 +100,6 @@ Utiliser la densité de l’air pour calculer le débit d’air. Saisir la densi
 </table>
 </div>
 
-![](../_img/p0492-12.png){width=701px}
-
 <span id="page-493"></span>
 
 <div class="pdf-table">
@@ -375,8 +373,6 @@ Pour les variateurs équipés d’un bipasse à vitesse constante : Si une fonct
 <tr><td>[1]</td><td>Avertissement</td><td>Le variateur continue de fonctionner, mais émet un avertissement de pompe à sec (avertissement 93, Pompe à sec). Une sortie digitale du variateur ou un bus de communication série peut transmettre un avertissement à un autre équipement.</td></tr>
 </table>
 </div>
-
-![](../_img/p0499-15.png){width=720px}
 
 <span id="page-500"></span>
 
@@ -945,8 +941,6 @@ Règle la durée de fonctionnement minimum après une commande de démarrage nor
 <tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
 </table>
 </div>
-
-![](../_img/p0512-15.png){width=701px}
 
 <span id="page-513"></span>
 

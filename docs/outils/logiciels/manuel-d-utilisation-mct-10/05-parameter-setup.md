@@ -40,7 +40,7 @@ The right view shows details of the element highlighted in the left view. In the
 
 <span id="page-38"></span>
 
-![](_img/p0038-01.jpg){width=682px}
+![](_img/p0038-01.jpg){width=687px}
 
 **Figure 25: Details Shown in the Right View**
 
@@ -108,8 +108,6 @@ Insert the drive, the active filter, or the soft starter in a project folder as 
 
 <span id="page-40"></span>
 
-VLT® Motion Control Tool MCT 10 > Operating Guide > Parameter Setup
-
 ![](_img/p0040-01.png){width=690px}
 
 *Figure 27: New Drive Window*
@@ -121,8 +119,6 @@ The _New Drive_ window consists of 4 sections:
 It is mandatory to fill in all fields. The different selections are available from the drop-down menus. Once the new drive is added to the Project folder, the drive data is stored in the offline Project folder. To view the data, click the drive icon.
 
 <span id="page-41"></span>
-
-VLT® Motion Control Tool MCT 10 > Operating Guide > Parameter Setup
 
 ![](_img/p0041-01.png){width=690px}
 
@@ -285,7 +281,7 @@ NOTE: Changes made to the removed setup are still stored in VLT® Motion Control
 
 3. In the left view of the _Customize Columns_ dialog, select the field to be added or removed.
 
-![](_img/p0046-15.png){width=296px}
+![](_img/p0046-15.png){width=363px}
 
 ![](_img/p0046-16.png){width=254px}
 
@@ -443,7 +439,7 @@ To start the comparison, right-click the project drive and select _Compare Multi
 
 A window appears which shows the relevant drives being read.
 
-![](_img/p0053-04.png){width=682px}
+![](_img/p0053-04.png){width=687px}
 
 **Figure 49: Drives Being Read**
 

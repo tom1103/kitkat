@@ -118,8 +118,6 @@ Groupe de paramètres de sélection des réglages de freinage dynamique.
 </table>
 </div>
 
-![](../_img/p0068-05.png){width=195px}
-
 Sélectionner méthode dissipation énergie freinage excédentaire.
 
 <div class="pdf-table">

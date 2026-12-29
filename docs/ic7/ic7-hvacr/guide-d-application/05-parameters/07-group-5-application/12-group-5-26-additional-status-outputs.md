@@ -147,8 +147,6 @@ Set the maximum value used for the scaling of analog signal 1.
 </table>
 </div>
 
-![](../../_img/p0209-17.png){width=720px}
-
 <span id="page-210"></span>
 
 ### P 5.26.5.1.5 Analog Signal 1 Filter time

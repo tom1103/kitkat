@@ -255,8 +255,6 @@ To configure alarm, set parameter 45-00.1 Function to [2] Alarm & Warnings. Foll
 </table>
 </div>
 
-![](_img/p0033-09.png){width=701px}
-
 <span id="page-34"></span>
 
 <div class="pdf-table">

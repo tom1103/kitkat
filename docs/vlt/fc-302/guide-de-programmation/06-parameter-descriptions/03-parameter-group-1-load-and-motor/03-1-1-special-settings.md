@@ -17,8 +17,6 @@ NOTE: The parameters within this parameter group cannot be adjusted while the mo
 </table>
 </div>
 
-![](../../_img/p0087-20.png){width=720px}
-
 <span id="page-88"></span>
 
 <div class="pdf-table">
@@ -65,8 +63,6 @@ NOTE: There are no models available for SynRM motors.
 <tr><td>[11]</td><td>Danfoss OGD V210</td><td>Selectable when [1] PM, non-salient SPM is selected in parameter 1-10 Motor Construction. Only available for T5 in 0.75–3.0 kW. Settings are loaded automatically for this specific motor.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0088-09.png){width=701px}
 
 <span id="page-89"></span>
 

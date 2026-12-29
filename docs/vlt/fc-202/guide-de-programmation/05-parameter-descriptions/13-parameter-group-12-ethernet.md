@@ -12,8 +12,6 @@
 </table>
 </div>
 
-![](../_img/p0263-05.png){width=362px}
-
 Select the method for assigning the IP address.
 
 <div class="pdf-table">
@@ -317,8 +315,6 @@ This parameter is read-only. It shows the connection to the master.
 </table>
 </div>
 
-![](../_img/p0267-02.png){width=362px}
-
 ### 12-22 Process Data Config Read
 
 <div class="pdf-table">
@@ -327,8 +323,6 @@ This parameter is read-only. It shows the connection to the master.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0267-05.png){width=701px}
 
 <span id="page-268"></span>
 
@@ -379,8 +373,6 @@ This parameter is read-only. It shows the connection to the master.
 </table>
 </div>
 
-![](../_img/p0268-02.png){width=702px}
-
 <span id="page-269"></span>
 
 <div class="pdf-table">
@@ -425,8 +417,6 @@ This parameter is read-only. It shows the connection to the master.
 <tr><td>[1677]</td><td>Analog out X30/8 [mA]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0269-02.png){width=701px}
 
 <span id="page-270"></span>
 
@@ -473,8 +463,6 @@ This parameter is read-only. It shows the connection to the master.
 </table>
 </div>
 
-![](../_img/p0270-02.png){width=701px}
-
 <span id="page-271"></span>
 
 <div class="pdf-table">
@@ -488,8 +476,6 @@ This parameter is read-only. It shows the connection to the master.
 <tr><td>[4911]</td><td>Baseline status</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0271-02.png){width=362px}
 
 ### 12-27 Primary Master
 
@@ -523,8 +509,6 @@ This parameter activates a function that stores all parameter values in the non-
 <tr><td>[2]</td><td>Store all setups</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0271-10.png){width=362px}
 
 ### 12-29 Store Always
 
@@ -773,8 +757,6 @@ This parameter is read-only. It shows the number of Modbus messages for which th
 </table>
 </div>
 
-![](../_img/p0274-14.png){width=701px}
-
 <span id="page-275"></span>
 
 <div class="pdf-table">
@@ -819,8 +801,6 @@ Select which interface BACnet/IP should use. If [0] All datalinks is selected, t
 <tr><td>[2]</td><td>BACnet Ethernet</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0275-11.png){width=362px}
 
 ### 12-72 BACnet UDP Port
 
@@ -918,8 +898,6 @@ Set the time in minutes that should pass between a device ID conflict and the lo
 </table>
 </div>
 
-![](../_img/p0276-12.png){width=362px}
-
 Enables/disables the built-in FTP server.
 
 <div class="pdf-table">
@@ -938,8 +916,6 @@ Enables/disables the built-in FTP server.
 <tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
 </table>
 </div>
-
-![](../_img/p0276-16.png){width=701px}
 
 <span id="page-277"></span>
 
@@ -1053,8 +1029,6 @@ Enables/disables advanced cable diagnosis function. If enabled, the distance to 
 </table>
 </div>
 
-![](../_img/p0278-18.png){width=701px}
-
 <span id="page-279"></span>
 
 **NOTE:** Disabling of the auto-crossover function requires crossed Ethernet cables for daisy-chaining the options.
@@ -1121,8 +1095,6 @@ Enable or disable the port-mirroring function. The function is used for troubles
 <tr><td>[11]</td><td>Port 2 disabled</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0279-14.png){width=701px}
 
 <span id="page-280"></span>
 

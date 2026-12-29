@@ -349,8 +349,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0206-14.png){width=701px}
-
 <span id="page-207"></span>
 
 <div class="pdf-table">
@@ -416,8 +414,6 @@ The following are the selections for the parameter.
 <tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0207-15.png){width=720px}
 
 <span id="page-208"></span>
 
@@ -673,8 +669,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0211-14.png){width=720px}
-
 <span id="page-212"></span>
 
 <div class="pdf-table">
@@ -820,8 +814,6 @@ Select the inputs for coasting when operating in combined control. False means t
 <tr><td><strong>Parameter Number:</strong></td><td>4724</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0213-19.png){width=720px}
 
 <span id="page-214"></span>
 
@@ -1012,8 +1004,6 @@ The following are the selections for the parameter.
 <tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0216-14.png){width=701px}
 
 <span id="page-217"></span>
 

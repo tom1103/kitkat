@@ -416,8 +416,6 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 <span id="page-134"></span>
 
-### Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th></th><th colspan="5"><strong>Taille de fusible max. recommandée</strong></th><th></th></tr>

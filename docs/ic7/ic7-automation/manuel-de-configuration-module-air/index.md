@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ### iC7 Series Air-cooled System Modules
 
 Non-Regenerative Frond-End, Active Front-End, Inverter, and Grid Converter Modules

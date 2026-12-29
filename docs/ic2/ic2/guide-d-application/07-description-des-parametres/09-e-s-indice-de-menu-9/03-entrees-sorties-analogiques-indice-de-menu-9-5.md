@@ -53,8 +53,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0247-13.png){width=720px}
-
 <span id="page-248"></span>
 
 <div class="pdf-table">
@@ -240,8 +238,6 @@ Une valeur différente de zéro pour le paramètre active la fonction de bande m
 <tr><td><strong>Type de données :</strong></td><td>uint16</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0250-15.png){width=701px}
 
 <span id="page-251"></span>
 

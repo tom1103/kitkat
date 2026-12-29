@@ -120,9 +120,9 @@ Danfoss recommande la résistance de freinage Rrec. Ce calcul garantit que le va
 
 La charge maximale autorisée pour la résistance de freinage est indiquée comme une puissance de pointe à un cycle d'utilisation intermittent donné. La valeur de la résistance de freinage est calculée comme suit :
 
-![](../_img/p0161-12.png){width=207px}
+![](../_img/p0161-12.png){width=212px}
 
-![](../_img/p0161-13.png){width=90px}
+![](../_img/p0161-13.png){width=95px}
 
 Ppointe = Pmoteur x Mfr [%] x ηmoteur x ηVLT [W]
 
@@ -138,7 +138,7 @@ Comme indiqué, la résistance de freinage dépend de la tension du circuit inte
 
 Pour les variateurs 200 V, 480 V, 500 V et 600 V, Rrec à un couple de freinage de 160 % s'écrit comme suit :
 
-![](../_img/p0161-18.png){width=138px}
+![](../_img/p0161-18.png){width=259px}
 
 **AVIS!**
 

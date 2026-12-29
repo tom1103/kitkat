@@ -152,7 +152,7 @@ The configuration tool automatically assigns addresses in the peripheral address
 
 Alternative: For PROFIBUS SW version 2.x and higher, autoconfiguration of process data is supported. This feature makes it possible to configure the process data (parameter 9-15 PCD Write Configuration and parameter 9-16 PCD Read Configuration) from the PLC/ master. To use auto-configuration, make sure to enable the feature under DP slave properties. See Illustration 3.9.
 
-![](_img/p0013-04.png){width=288px}
+![](_img/p0013-04.png){width=302px}
 
 **Illustration 3.9 Enable Feature under DP Slave Properties**
 

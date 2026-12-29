@@ -130,8 +130,6 @@ The counters are reset when the drive restarts, or a warm start or a cold start 
 
 <span id="page-53"></span>
 
-iC7 Series BACnet/IP > Operating Guide > Troubleshooting
-
 **Table 45: BACnet Diagnostic Counters**
 
 <div class="pdf-table">
@@ -150,8 +148,6 @@ iC7 Series BACnet/IP > Operating Guide > Troubleshooting
 <span id="page-55"></span>
 
 <span id="page-56"></span>
-
-![](_img/p0056-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

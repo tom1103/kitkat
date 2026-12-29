@@ -14,7 +14,7 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=57px}
+![](_img/p0001-00.png){width=99px}
 
 _GA = Guide d’Application_
 

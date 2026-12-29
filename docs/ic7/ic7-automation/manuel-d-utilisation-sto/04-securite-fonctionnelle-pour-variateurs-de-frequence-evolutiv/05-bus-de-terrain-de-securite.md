@@ -102,8 +102,6 @@ La couche de sécurité commence chaque fois que le canal de communication (PROF
 
 <span id="page-38"></span>
 
-Sécurité fonctionnelle pour iC7-Automation > Manuel d’utilisation > Sécurité fonctionnelle pour variateurs de fréquence, évolutive (+BEF2)
-
 **Tableau 25: Paramètres dans le PLC de sécurité -** (suite)
 
 <div class="pdf-table">
@@ -151,8 +149,6 @@ Le temps de surveillance minimum se divise en 4 parties :
 
 <span id="page-39"></span>
 
-Sécurité fonctionnelle pour variateurs de fréquence, évolutive (+BEF2) < Sécurité fonctionnelle pour iC7-Automation < Manuel d’utilisation
-
 ||94.10<br>F WD Time (minimum)|
 |---|---|
 ||30bu8|
@@ -199,8 +195,6 @@ Le temps de réponse de la fonction de sécurité est calculé selon la formule 
 Ajouter les pires temporisations possibles aux composants du système de sécurité pour obtenir la pire temporisation possible totale, comme indiqué dans le Tableau 29.
 
 <span id="page-40"></span>
-
-Sécurité fonctionnelle pour iC7-Automation > Manuel d’utilisation > Sécurité fonctionnelle pour variateurs de fréquence, évolutive (+BEF2)
 
 **Tableau 29: Paramètres de temps**
 

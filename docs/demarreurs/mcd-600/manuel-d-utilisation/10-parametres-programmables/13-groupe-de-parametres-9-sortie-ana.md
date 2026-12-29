@@ -44,5 +44,3 @@
 </div>
 
 <span id="page-111"></span>
-
-![](../_img/p0111-03.png){width=68px}

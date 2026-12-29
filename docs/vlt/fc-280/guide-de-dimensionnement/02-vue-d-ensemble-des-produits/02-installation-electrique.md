@@ -46,9 +46,7 @@ Cette section décrit le câblage du variateur de fréquence.
 
 - Respecter les exigences de câblage spécifiées par le fabricant du moteur.
 
-![](../_img/p0017-13.png){width=292px}
-
-![](../_img/p0017-14.png){width=141px}
+![](../_img/p0017-13.png){width=298px}
 
 **Illustration 2.4 Raccordement du moteur**
 
@@ -114,7 +112,7 @@ selon la norme CEI 61800-3 (voir l'Illustration 7.13, la vis du filtre RFI se si
 
 L'Illustration 2.8 montre les connecteurs amovibles du variateur de fréquence. Les fonctions des bornes et leurs réglages par défaut sont résumés dans le Tableau 2.3 et le Tableau 2.4.
 
-![](../_img/p0019-06.png){width=306px}
+![](../_img/p0019-06.png){width=311px}
 
 *Illustration 2.8 Emplacement des bornes de commande*
 

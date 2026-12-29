@@ -192,8 +192,6 @@ NOTE: The options [15] and [16] are only available in FC 302 with IMC software v
 </table>
 </div>
 
-![](../../_img/p0148-09.png){width=701px}
-
 <span id="page-149"></span>
 
 <div class="pdf-table">
@@ -295,8 +293,6 @@ Select a variable value to be added to the fixed value (defined in parameter 3-1
 - **Option Name Description** [0]* No function [1] Analog Input 53 [2] Analog Input 54 [3] 24V Encoder 32/33 [4] MCB 102 [5] MCB 103 [6] Virtual Master [7] Frequency Input 29 NOTE: This option is only available in FC 302.
 
 - [8] Frequency Input 33 [11] Local Bus Reference Reference from terminals 68 and 69. [12] Preset Reference [13] 24V Encoder 27/29 [14] MCB 102 Absolute [15] MCO Encoder 1 X56 [16] MCO Encoder 2 X55 [20] Digital Potmeter [21] Analog Input X30/11 [22] Analog Input X30/12
-
-![](../../_img/p0151-08.png){width=720px}
 
 <span id="page-152"></span>
 

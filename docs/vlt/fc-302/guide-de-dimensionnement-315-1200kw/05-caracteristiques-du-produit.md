@@ -368,11 +368,7 @@ Le contrôleur logique avancé (SLC) est une séquence d’actions définies par
 
 La condition d’un événement peut être un état particulier ou le fait qu’une sortie provenant d’une règle logique ou d’un opérande comparateur devienne VRAI. Cela entraîne une action associée comme indiqué sur l’Illustration 5.3.
 
-![](_img/p0027-09.png){width=301px}
-
-![](_img/p0027-10.png){width=122px}
-
-![](_img/p0027-11.png){width=58px}
+![](_img/p0027-09.png){width=307px}
 
 [0] est rempli (atteint la valeur VRAI), l’action [0] est exécutée. Après l’exécution de la 1<sup>re</sup> action, les conditions de l’événement suivant sont évaluées. Si l’événement est évalué comme étant vrai, l’action correspondante est alors exécutée. Un seul événement est évalué à chaque fois. Si un événement est évalué comme étant FAUX, rien ne se passe dans le SLC pendant l’intervalle de balayage en cours et aucun autre événement n’est évalué. Lorsque le SLC démarre, il évalue uniquement l’événement [0] à chaque intervalle de balayage. Ce n’est que lorsque l’événement [0] est évalué comme étant vrai que le SLC exécute l’action [0] et commence l’évaluation de l’événement suivant. Il est possible de programmer de 1 à 20 événements et actions.
 
@@ -515,7 +511,7 @@ Lorsque le couple atteint la valeur définie au paramétre 2-26 Réf. couple, le
 
 <span id="page-31"></span>
 
-![](_img/p0031-03.png){width=637px}
+![](_img/p0031-03.png){width=643px}
 
 **Illustration 5.8 Séquence de déclenchement du frein pour la commande de frein mécanique pour levage**
 

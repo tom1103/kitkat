@@ -49,7 +49,7 @@ Le tableau suivant fournit des informations sur les groupes de paramètres.
 
 <span id="page-48"></span>
 
-![](_img/p0048-01.png){width=701px}
+![](_img/p0048-01.png){width=707px}
 
 **Illustration 34: Groupes de paramètres**
 

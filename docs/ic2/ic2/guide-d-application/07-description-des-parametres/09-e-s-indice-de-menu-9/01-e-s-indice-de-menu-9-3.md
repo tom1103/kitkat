@@ -16,8 +16,6 @@ Afficher l’état réel des entrées digitales. La valeur doit être analysée 
 </table>
 </div>
 
-![](../../_img/p0215-08.png){width=720px}
-
 <span id="page-216"></span>
 
 Voici les descriptions des bits.

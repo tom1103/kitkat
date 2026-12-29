@@ -77,8 +77,6 @@ Enable the auxiliary PID controller.
 </table>
 </div>
 
-![](../../_img/p0231-23.png){width=720px}
-
 <span id="page-232"></span>
 
 <div class="pdf-table">
@@ -361,8 +359,6 @@ Set the maximum scaling value of the feedback.
 </table>
 </div>
 
-![](../../_img/p0235-21.png){width=720px}
-
 <span id="page-236"></span>
 
 <div class="pdf-table">
@@ -443,8 +439,6 @@ Set a limit for the differentiator gain. If there is no limit, the differentiato
 <tr><td><strong>Parameter Number:</strong></td><td>6189</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0236-20.png){width=701px}
 
 <span id="page-237"></span>
 
@@ -529,8 +523,6 @@ Select an output for indicating if the auxiliary process is operating on the cur
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0237-20.png){width=720px}
 
 <span id="page-238"></span>
 
@@ -659,8 +651,6 @@ The following are the selections for the parameter.
 <tr><td>30</td><td>m/h</td><td>Meters per hour.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0239-04.png){width=720px}
 
 <span id="page-240"></span>
 
@@ -819,8 +809,6 @@ Select the input or a predefined fixed value for the feedback.
 <tr><td><strong>Parameter Number:</strong></td><td>6262</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0241-21.png){width=720px}
 
 <span id="page-242"></span>
 
@@ -986,8 +974,6 @@ Indicates if the controlled process is operating on the current reference.
 </table>
 </div>
 
-![](../../_img/p0243-22.png){width=720px}
-
 <span id="page-244"></span>
 
 <div class="pdf-table">
@@ -1125,8 +1111,6 @@ The following are the selections for the parameter.
 <tr><td>22</td><td>°F</td><td>Degrees Fahrenheit.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0245-08.png){width=720px}
 
 <span id="page-246"></span>
 
@@ -1353,8 +1337,6 @@ Set the integral time of the PID controller. Values above 10000 deactivate the I
 <tr><td><strong>Parameter Number:</strong></td><td>6320</td><td><strong>Unit:</strong></td><td>s</td></tr>
 </table>
 </div>
-
-![](../../_img/p0248-21.png){width=701px}
 
 <span id="page-249"></span>
 

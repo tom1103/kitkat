@@ -114,8 +114,6 @@ Shows the actual position error in position units defined in parameter group 17-
 </table>
 </div>
 
-![](../_img/p0543-18.png){width=720px}
-
 <span id="page-544"></span>
 
 View the value of custom readout from parameter 0-30 Unit for Userdefined Readout to parameter 0-32 Custom Readout Max Value.
@@ -185,8 +183,6 @@ View the motor frequency without resonance damping.
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0544-20.png){width=701px}
 
 <span id="page-545"></span>
 
@@ -942,8 +938,6 @@ View the actual value at input X30/12 of VLT® General Purpose I/O MCB 101.
 <tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0555-18.png){width=720px}
 
 <span id="page-556"></span>
 

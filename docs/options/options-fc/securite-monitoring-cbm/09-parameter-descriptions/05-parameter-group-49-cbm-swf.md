@@ -379,8 +379,6 @@ Set the monitoring delay trigger time for alarm.
 </table>
 </div>
 
-![](../_img/p0122-20.png){width=701px}
-
 <span id="page-123"></span>
 
 <div class="pdf-table">

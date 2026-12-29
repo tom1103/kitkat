@@ -258,8 +258,6 @@ Set the U/f curve voltage point 0.
 </table>
 </div>
 
-![](../../_img/p0166-21.png){width=701px}
-
 <span id="page-167"></span>
 
 <div class="pdf-table">
@@ -572,8 +570,6 @@ Set the HF injection angle error compensation gain in degrees per nominal load t
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0170-20.png){width=701px}
 
 <span id="page-171"></span>
 

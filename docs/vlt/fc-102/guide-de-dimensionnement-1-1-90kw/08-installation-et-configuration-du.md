@@ -610,10 +610,6 @@ Le registre de maintien 40001 est adressé comme registre 0000 dans le champ d'a
 
 <span id="page-159"></span>
 
-### Installation et configurati...
-
-### Manuel de configuration
-
 |**Bobine**|**0**|**1**|**Numéro de**|**Description**|
 |---|---|---|---|---|
 |01|Référenceprédéfinie LSB||**registre**||

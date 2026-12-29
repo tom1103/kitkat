@@ -182,7 +182,7 @@ En cas d’ alarme verrouillée, le variateur cesse de fonctionner afin d’évi
 
 Outre le texte et le code d’alarme sur le LCP, 3 voyants d’état sont présents.
 
-![](_img/p0092-11.png){width=306px}
+![](_img/p0092-11.png){width=311px}
 
 ||**Voyant d’avertissement**|**Voyant d’alarme**|
 |---|---|---|

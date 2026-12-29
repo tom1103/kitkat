@@ -26,8 +26,6 @@
 
 <span id="page-10"></span>
 
-![](_img/p0010-03.png){width=68px}
-
 ## 1 Introduction
 
 ## 1.1 Objet de ce manuel d’utilisation
@@ -87,10 +85,6 @@ Le variateur est conforme aux exigences de sauvegarde de la capacité thermique 
 
 <span id="page-11"></span>
 
-![](_img/p0011-02.png){width=68px}
-
-### Manuel d’utilisation
-
 #### Conformité à ADN
 
 Pour plus d’informations sur la conformité à l’accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN), se reporter à la section Installation conforme à ADN dans le manuel de configuration du produit.
@@ -100,8 +94,6 @@ Pour plus d’informations sur la conformité à l’accord européen relatif au
 Ne pas jeter d’équipement contenant des composants électriques avec les ordures ménagères. Un tel équipement doit être collecté séparément conformément aux règlementations locales en vigueur.
 
 <span id="page-12"></span>
-
-![](_img/p0012-03.png){width=68px}
 
 ## 2 Sécurité
 
@@ -152,10 +144,6 @@ Les variateurs de fréquence contiennent des tensions élevées lorsqu’ils son
 - L’installation, le démarrage et la maintenance ne doivent être effectués que par du personnel qualifié.
 
 <span id="page-13"></span>
-
-![](_img/p0013-02.png){width=68px}
-
-### Manuel d’utilisation
 
 ## A T T E N T I O N
 
@@ -217,8 +205,6 @@ Les courants de fuite à la terre dépassent 3,5 mA. Le fait de ne pas mettre le
 
 <span id="page-14"></span>
 
-![](_img/p0014-03.png){width=68px}
-
 ## A T T E N T I O N
 
 #### DANGER DE PANNE INTERNE
@@ -234,8 +220,6 @@ Une panne interne dans le variateur peut entraîner des blessures graves si le v
 Une option de blindage réseau est disponible pour les boîtiers de protection nominale IP21/IP54 (Type 1/Type 12). Le blindage réseau est un cache Lexan installé dans le boîtier en guise de protection contre le contact accidentel avec les bornes de puissance, conformément à BGV A2, VBG 4.
 
 <span id="page-15"></span>
-
-![](_img/p0015-03.png){width=68px}
 
 ## 3 Vue d’ensemble des produits
 
@@ -286,8 +270,6 @@ Le variateur est destiné à une utilisation dans des environnements industriels
 
 <span id="page-16"></span>
 
-![](_img/p0016-03.png){width=68px}
-
 ## 3.3 Vue intérieure des boîtiers E1h/E2h
 
 ![](_img/p0016-05.png){width=636px}
@@ -295,10 +277,6 @@ Le variateur est destiné à une utilisation dans des environnements industriels
 **Illustration 2: Vue intérieure du boîtier E1h (le boîtier E2h est identique)**
 
 <span id="page-17"></span>
-
-![](_img/p0017-02.png){width=68px}
-
-### Vue d’ensemble des produits
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -311,8 +289,6 @@ Le variateur est destiné à une utilisation dans des environnements industriels
 
 <span id="page-18"></span>
 
-![](_img/p0018-03.png){width=68px}
-
 ## 3.4 Vue intérieure des boîtiers E3h/E4h
 
 ![](_img/p0018-05.png){width=628px}
@@ -320,10 +296,6 @@ Le variateur est destiné à une utilisation dans des environnements industriels
 **Illustration 3: Vue intérieure du boîtier E3h (le boîtier E4h est identique)**
 
 <span id="page-19"></span>
-
-![](_img/p0019-02.png){width=68px}
-
-### Vue d’ensemble des produits
 
 - 1 Bornes de répartition de la charge/régénération (en 8 Terminaison du blindage RFI (en option, mais de séroption) ie en cas de commande de filtre RFI)
 
@@ -338,12 +310,6 @@ Le variateur est destiné à une utilisation dans des environnements industriels
 **Illustration 4: Vue de la platine de contrôle**
 
 <span id="page-20"></span>
-
-![](_img/p0020-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Vue d’ensemble des produits
 
 - 1 Support du LCP (LCP non illustré) 8 Platine de contrôle 2 Commutateur de terminaison du bus (voir 5.11.8.29 Port USBConfiguration de la communication série RS485)10 Commutateurs d’entrée analogique A53/A54 (voir
 
@@ -376,10 +342,6 @@ A. Zone d’affichage
 Chaque lecture d’affichage a un paramètre qui lui est associé. Voir Tableau 3.L’information affichée sur le LCP peut être personnalisée pour des applications spécifiques. Se reporter à Mon menu personnel dans la section Menu du LCP.
 
 <span id="page-21"></span>
-
-![](_img/p0021-02.png){width=68px}
-
-### Vue d’ensemble des produits
 
 **Tableau 3: Zone d’affichage du LCP**
 
@@ -439,8 +401,6 @@ Les touches d’exploitation se trouvent en bas du panneau de commande local.
 
 <span id="page-22"></span>
 
-![](_img/p0022-03.png){width=68px}
-
 **Tableau 7: Touches d’exploitation du LCP et Reset**
 
 <div class="pdf-table">
@@ -499,8 +459,6 @@ Sélectionner Q5 Changes Made (Modif. effectuées) pour obtenir des informations
 
 <span id="page-23"></span>
 
-![](_img/p0023-03.png){width=68px}
-
 #### Q6 Loggings (Enregistrements)
 
 Utiliser Q6 Loggings (Enregistrements) pour rechercher une erreur. Sélectionner Loggings (Enregistrements) pour obtenir des informations concernant les lignes d’affichage. Les informations apparaissent sous forme graphique. Seuls les paramètres sélectionnés entre le paramètre 0-20 Affich. ligne 1.1 petit et le paramètre 0-24 Affich. ligne 3 grand peuvent être visualisés. Il est possible de mémoriser jusqu’à 120 exemples à des fins de référence ultérieure.
@@ -532,8 +490,6 @@ Le mode Main Menu (Menu principal) est utilisé pour :
 **Illustration 7: Affichage du menu principal**
 
 <span id="page-24"></span>
-
-![](_img/p0024-03.png){width=68px}
 
 ## 4 Installation mécanique
 
@@ -586,8 +542,6 @@ Réception/déchargement
 - Clé avec douilles métriques (7-17 mm).
 
 <span id="page-25"></span>
-
-![](_img/p0025-03.png){width=68px}
 
 - Extensions pour clé.
 
@@ -650,10 +604,6 @@ Lors de l’installation de l’unité dans un environnement poussiéreux, veill
 Veiller à ce qu’il n’y ait pas d’accumulation de poussière sur le radiateur et les ventilateurs. Lorsque la poussière s’accumule sur les composants électroniques, elle crée une couche d’isolation. Cette couche réduit la capacité de refroidissement des composants, ils deviennent ainsi plus chauds. L’environnement plus chaud diminue la durée de vie des composants électroniques. La poussière peut également s’accumuler sur les pales du ventilateur et causer un déséquilibre qui empêchera le ventilateur de refroidir l’unité
 
 <span id="page-26"></span>
-
-![](_img/p0026-02.png){width=68px}
-
-### Installation mécanique
 
 correctement. L’accumulation de poussière peut aussi endommager les paliers du ventilateur et entraîner une panne précoce de celui-ci.
 
@@ -719,9 +669,7 @@ Toute mauvaise installation peut entraîner une surchauffe et une réduction des
 
 <span id="page-27"></span>
 
-![](_img/p0027-03.png){width=68px}
-
-   - verticalement sur la plaque arrière du panneau (installation classique) ;
+- verticalement sur la plaque arrière du panneau (installation classique) ;
 
    - verticalement dans le sens inverse sur la plaque arrière du panneau. Consulter l’usine ;
 
@@ -785,8 +733,6 @@ Pour les boîtiers E3h et E4h (IP20/châssis), il faut au moins un ventilateur d
 
 <span id="page-28"></span>
 
-![](_img/p0028-03.png){width=68px}
-
 ## 4.8 Levage du variateur
 
 ## A V E R T I S S E M E N T
@@ -807,9 +753,9 @@ Le variateur est lourd, et le non-respect des réglementations de sécurité loc
 
 Toujours lever le variateur à l’aide d’une barre de levage introduite dans les anneaux de levage. Voirl’Illustration 9.
 
-![](_img/p0028-14.png){width=113px}
+![](_img/p0028-14.png){width=120px}
 
-![](_img/p0028-15.png){width=121px}
+![](_img/p0028-15.png){width=127px}
 
 ![](_img/p0028-16.png){width=8px}
 
@@ -834,8 +780,6 @@ La plaque d’entrée des câbles est nécessaire pour assurer le refroidissemen
 **3.** Installer le socle sur le sol et le fixer à l’aide de 6 boulons dans les trous de fixation.
 
 <span id="page-29"></span>
-
-![](_img/p0029-03.png){width=68px}
 
 #### Exemple
 
@@ -871,21 +815,13 @@ Le socle doit être fixé au sol à l’aide de 6 boulons avant d’installer le
 
 <span id="page-30"></span>
 
-![](_img/p0030-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Installation mécanique
-
-   - 4 Trou ovalisé dans le boîtier
+- 4 Trou ovalisé dans le boîtier
 
 - 1 Boîtier 4 Trou ovalisé dans le boîtier 2 Socle 5 Boulon à l’arrière du socle 3 Écrou M10 6 Support de verrouillage
 
    - 5 Boulon à l’arrière du socle
 
-![](_img/p0030-07.png){width=287px}
-
-![](_img/p0030-08.png){width=290px}
+![](_img/p0030-07.png){width=318px}
 
 **Illustration 12: Points de fixation du socle au boîtier**
 
@@ -911,13 +847,9 @@ La plaque d’entrée des câbles est une tôle munie de goujons le long du bord
 
 <span id="page-31"></span>
 
-![](_img/p0031-03.png){width=68px}
-
 #### Exemple
 
-![](_img/p0031-05.png){width=291px}
-
-![](_img/p0031-06.png){width=298px}
+![](_img/p0031-05.png){width=321px}
 
 **Illustration 13: Installation de la plaque d’entrée des câbles**
 
@@ -955,9 +887,7 @@ La plaque d’entrée des câbles recouvre la partie inférieure du boîtier du 
 
 <span id="page-32"></span>
 
-![](_img/p0032-03.png){width=68px}
-
-   - **b.** Retirer les 5 vis T20 reliant le bas du variateur et le haut de la protection borniers, puis ôter la protection borniers en tirant tout droit.
+- **b.** Retirer les 5 vis T20 reliant le bas du variateur et le haut de la protection borniers, puis ôter la protection borniers en tirant tout droit.
 
 **2.** Déterminer la taille et la position des câbles moteur, réseau et de terre. Noter leur position et leurs mesures.
 
@@ -987,23 +917,13 @@ La plaque d’entrée des câbles recouvre la partie inférieure du boîtier du 
 
 <span id="page-33"></span>
 
-![](_img/p0033-02.png){width=68px}
-
-### Installation mécanique
-
-![](_img/p0033-04.png){width=295px}
+![](_img/p0033-04.png){width=616px}
 
 ![](_img/p0033-05.png){width=10px}
 
 **Illustration 15: Assemblage de la plaque d’entrée des câbles et de la protection borniers**
 
 <span id="page-34"></span>
-
-![](_img/p0034-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Installation mécanique
 
 |1|Bornes de répartition de la charge/régén. (en op-|6<br>Support rainuré du variateur|
 |---|---|---|
@@ -1042,8 +962,6 @@ Les bornes de répartition de la charge/régén., situées en haut du variateur,
 </div>
 
 <span id="page-35"></span>
-
-![](_img/p0035-03.png){width=68px}
 
 ## 5 Installation électrique
 
@@ -1098,8 +1016,6 @@ Le réglage par défaut ne prévoit pas de protection contre la surcharge du mot
 Pour que l’installation soit conforme aux critères CEM, se reporter au schéma de câblage et suivre les instructions concernant :
 
 <span id="page-36"></span>
-
-![](_img/p0036-03.png){width=68px}
 
 - Raccordement du moteur.
 
@@ -1161,10 +1077,6 @@ Il existe un risque de surtension. L’isolation entre les composants et les pi�
 
 <span id="page-37"></span>
 
-![](_img/p0037-02.png){width=68px}
-
-### Installation électrique
-
 ## R E M A R Q U E
 
 #### CONFORMITÉ PELV
@@ -1177,12 +1089,6 @@ Il existe un risque de surtension. L’isolation entre les composants et les pi�
 
 <span id="page-38"></span>
 
-![](_img/p0038-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Installation électrique
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td>1</td><td>PLC</td><td>10</td><td>Câble réseau (non blindé)</td></tr>
@@ -1194,11 +1100,9 @@ Il existe un risque de surtension. L’isolation entre les composants et les pi�
 
 <span id="page-39"></span>
 
-![](_img/p0039-03.png){width=68px}
-
 ## 5.3 Schéma de câblage
 
-![](_img/p0039-05.png){width=566px}
+![](_img/p0039-05.png){width=584px}
 
 **Illustration 18: Schéma de câblage de base**
 
@@ -1217,8 +1121,6 @@ La tension induite des câbles moteurs de sortie acheminés ensemble peut charge
 - Verrouiller tous les variateurs en même temps.
 
 <span id="page-40"></span>
-
-![](_img/p0040-03.png){width=68px}
 
 - Respecter les réglementations locales et nationales pour les tailles de câble. Pour les tailles de câble maximales, consulter la section Données électriques.
 
@@ -1242,15 +1144,9 @@ La tension induite des câbles moteurs de sortie acheminés ensemble peut charge
 
 <span id="page-41"></span>
 
-![](_img/p0041-02.png){width=68px}
-
-### Manuel d’utilisation
-
 #### Exemple
 
-![](_img/p0041-05.png){width=8px}
-
-![](_img/p0041-06.png){width=561px}
+![](_img/p0041-05.png){width=566px}
 
 **Illustration 19: Bornes de moteur CA (E1h illustré).**
 
@@ -1272,8 +1168,6 @@ Danfoss ne recommande pas d’utiliser un contacteur de sortie pour les variateu
 
 <span id="page-42"></span>
 
-![](_img/p0042-03.png){width=68px}
-
 **2.** Établir une fixation mécanique et un contact électrique entre le blindage du câble et la terre en plaçant le fil dénudé sous l’étrier de serrage.
 
 **3.** Raccorder le fil de terre à la borne de mise à la terre la plus proche conformément aux instructions de mise à la terre fournies dans 5.6 Raccordement à la terre.
@@ -1286,15 +1180,13 @@ Danfoss ne recommande pas d’utiliser un contacteur de sortie pour les variateu
 
 #### Exemple
 
-![](_img/p0042-10.png){width=119px}
+![](_img/p0042-10.png){width=178px}
 
 ![](_img/p0042-12.png){width=339px}
 
 **Illustration 20: Bornes réseau CA (E1h illustré).**
 
 <span id="page-43"></span>
-
-![](_img/p0043-03.png){width=68px}
 
 ## 5.6 Raccordement à la terre
 
@@ -1340,19 +1232,13 @@ Il y a un risque de rafales transitoires lorsque le potentiel de la terre entre 
 
 <span id="page-44"></span>
 
-![](_img/p0044-03.png){width=68px}
-
 #### Exemple
 
-![](_img/p0044-05.png){width=622px}
+![](_img/p0044-05.png){width=627px}
 
 **Illustration 21: Bornes de terre (E1h illustré).**
 
 <span id="page-45"></span>
-
-![](_img/p0045-02.png){width=68px}
-
-### Installation électrique
 
 ## 5.7 Dimensions des bornes E1h
 
@@ -1362,19 +1248,11 @@ Il y a un risque de rafales transitoires lorsque le potentiel de la terre entre 
 
 <span id="page-46"></span>
 
-![](_img/p0046-02.png){width=68px}
-
-### Installation électrique
-
 ![](_img/p0046-04.png){width=638px}
 
 **Illustration 23: Dimensions des bornes E1h (vues latérales)**
 
 <span id="page-47"></span>
-
-![](_img/p0047-02.png){width=68px}
-
-### Installation électrique
 
 ## 5.8 Dimensions des bornes E2h
 
@@ -1392,19 +1270,11 @@ Il y a un risque de rafales transitoires lorsque le potentiel de la terre entre 
 
 <span id="page-48"></span>
 
-![](_img/p0048-02.png){width=68px}
-
-### Installation électrique
-
 ![](_img/p0048-04.png){width=641px}
 
 **Illustration 25: Dimensions des bornes E2h (vues latérales)**
 
 <span id="page-49"></span>
-
-![](_img/p0049-02.png){width=68px}
-
-### Installation électrique
 
 ## 5.9 Dimensions des bornes E3h
 
@@ -1414,27 +1284,17 @@ Il y a un risque de rafales transitoires lorsque le potentiel de la terre entre 
 
 <span id="page-50"></span>
 
-![](_img/p0050-03.png){width=68px}
-
 ![](_img/p0050-04.png){width=636px}
 
 **Illustration 27: Dimensions des bornes réseau, moteur et de terre E3h (vues latérales)**
 
 <span id="page-51"></span>
 
-![](_img/p0051-02.png){width=68px}
-
-### Installation électrique
-
 ![](_img/p0051-04.png){width=645px}
 
 **Illustration 28: Dimensions des bornes de répartition de la charge/régén. E3h (vues latérales)**
 
 <span id="page-52"></span>
-
-![](_img/p0052-02.png){width=68px}
-
-### Installation électrique
 
 ## 5.10 Dimensions des bornes E4h
 
@@ -1444,15 +1304,11 @@ Il y a un risque de rafales transitoires lorsque le potentiel de la terre entre 
 
 <span id="page-53"></span>
 
-![](_img/p0053-03.png){width=68px}
-
 ![](_img/p0053-04.png){width=645px}
 
 **Illustration 30: Dimensions des bornes réseau, moteur et de terre E4h (vues latérales)**
 
 <span id="page-54"></span>
-
-![](_img/p0054-03.png){width=68px}
 
 ![](_img/p0054-04.png){width=644px}
 
@@ -1480,8 +1336,6 @@ Toutes les bornes vers les câbles de commande sont à l’intérieur du variate
 
 <span id="page-55"></span>
 
-![](_img/p0055-03.png){width=68px}
-
 **5.** Connecter les câbles de commande conformément aux options concernées de la carte de commande. Pour plus de détails, voir les instructions sur le bus de terrain concerné. Le câble de bus de terrain doit être attaché et acheminé avec les autres câbles de commande dans l’unité.
 
 #### Exemple
@@ -1492,15 +1346,11 @@ Toutes les bornes vers les câbles de commande sont à l’intérieur du variate
 
 ## 5.11.3 Types de bornes de commande
 
-![](_img/p0055-10.png){width=285px}
+![](_img/p0055-10.png){width=291px}
 
 **Illustration 33: Emplacement des bornes de commande**
 
 <span id="page-56"></span>
-
-![](_img/p0056-02.png){width=68px}
-
-### Manuel d’utilisation
 
 ![](_img/p0056-04.png){width=324px}
 
@@ -1540,12 +1390,6 @@ Toutes les bornes vers les câbles de commande sont à l’intérieur du variate
 </div>
 
 <span id="page-57"></span>
-
-![](_img/p0057-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Installation électrique
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -1600,8 +1444,6 @@ Raccourcir au maximum les fils de commande et les séparer des câbles de puissa
 
 <span id="page-58"></span>
 
-![](_img/p0058-03.png){width=68px}
-
 #### Procédure
 
 **1.** Dénuder 10 mm (0,4 po) de couche en plastique extérieure de l’extrémité du fil.
@@ -1645,8 +1487,6 @@ Si la ligne d’état en bas du LCP affiche AUTO A DISTANCE ROUE LIBRE, l’unit
 Ne pas retirer le câblage installé en usine à la borne 27. Si le variateur ne fonctionne pas, se reporter à la documentation concernant l’équipement en option relié à la borne 27.
 
 <span id="page-59"></span>
-
-![](_img/p0059-03.png){width=68px}
 
 #### Procédure
 
@@ -1701,8 +1541,6 @@ La fonction Safe Torque Off (STO) est un composant du système de contrôle de l
 L’appareil de chauffage est une option destinée à empêcher la formation de condensation dans le boîtier lorsque l’unité est éteinte. Il est mis à la terre et contrôlé par un système de gestion HVAC.
 
 <span id="page-60"></span>
-
-![](_img/p0060-03.png){width=68px}
 
 Spécifications :
 
@@ -1768,8 +1606,6 @@ Les bornes d’entrées analogiques 53 et 54 permettent de régler le signal d�
 
 <span id="page-61"></span>
 
-![](_img/p0061-03.png){width=68px}
-
 #### Exemple
 
 ![](_img/p0061-05.png){width=285px}
@@ -1777,8 +1613,6 @@ Les bornes d’entrées analogiques 53 et 54 permettent de régler le signal d�
 **Illustration 39: Emplacement des commutateurs A53 et A54**
 
 <span id="page-62"></span>
-
-![](_img/p0062-03.png){width=68px}
 
 ## 6 Démarrage du variateur
 
@@ -1816,12 +1650,6 @@ Les bornes d’entrées analogiques 53 et 54 permettent de régler le signal d�
 </div>
 
 <span id="page-63"></span>
-
-![](_img/p0063-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Démarrage du variateur
 
 |**Inspecter**|✓<br>**Vérifier**|
 |---|---|
@@ -1877,8 +1705,6 @@ Si la ligne d’état en bas du LCP affiche AUTO A DISTANCE ROUE LIBRE ou si l�
 **9.** Mettre l’unité sous tension, mais ne pas démarrer le variateur. Pour les unités munies d’un interrupteur-sectionneur, utiliser la position ON pour mettre le variateur sous tension.
 
 <span id="page-64"></span>
-
-![](_img/p0064-03.png){width=68px}
 
 ## 6.3 Programmation du variateur
 
@@ -1942,10 +1768,6 @@ Pour une mise en service via un PC, installer le logiciel de programmation VLT<s
 
 <span id="page-65"></span>
 
-![](_img/p0065-02.png){width=68px}
-
-### Manuel d’utilisation
-
 **5.** Sélectionner [0] International ou [1] Amérique Nord en fonction et appuyer sur [OK]. (Cela modifie les réglages par défaut de plusieurs paramètres de base.)
 
 **6.** Appuyer sur [Quick Menus] sur le LCP, puis sélectionner 02 Config. rapide.
@@ -2001,8 +1823,6 @@ L’adaptation automatique au moteur (AMA) est une procédure qui optimise la co
 Le test s’effectue automatiquement, puis un message indique la fin du test.
 
 <span id="page-66"></span>
-
-![](_img/p0066-03.png){width=68px}
 
 ## 6.4 Tests avant le démarrage du système
 
@@ -2072,8 +1892,6 @@ Le démarrage du variateur peut entraîner le démarrage du moteur. Si le moteur
 
 <span id="page-67"></span>
 
-![](_img/p0067-03.png){width=68px}
-
 **1.** Appuyer sur [Auto On].
 
 Si des avertissements ou des alarmes se produisent, se reporter à la section Avertissements et alarmes.
@@ -2142,9 +1960,7 @@ La restauration des réglages par défaut entraîne une perte de la programmatio
 
 <span id="page-68"></span>
 
-![](_img/p0068-03.png){width=68px}
-
-   - options de communication série ;
+- options de communication série ;
 
    - réglages du menu personnel ;
 
@@ -2188,8 +2004,6 @@ Le démarrage prend un peu plus de temps que d’habitude.
 
 <span id="page-69"></span>
 
-![](_img/p0069-03.png){width=68px}
-
 ## 7 Exemples de configuration de câblage
 
 ## 7.1 Exemples d’applications
@@ -2224,10 +2038,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-70"></span>
 
-![](_img/p0070-02.png){width=68px}
-
-### Manuel d’utilisation
-
 ## 7.1.2 Configuration de câblage pour l’adaptation automatique au moteur sans borne 27
 
 **Tableau 17: AMA sans borne 27 connectée**
@@ -2241,10 +2051,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 ![](_img/p0070-09.png){width=663px}
 
 <span id="page-71"></span>
-
-![](_img/p0071-02.png){width=68px}
-
-### Manuel d’utilisation
 
 **Tableau 19: Référence de vitesse analogique (courant)**
 
@@ -2293,8 +2099,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-72"></span>
 
-![](_img/p0072-03.png){width=68px}
-
 ![](_img/p0072-04.png){width=63px}
 
 ![](_img/p0072-05.png){width=351px}
@@ -2308,10 +2112,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 ![](_img/p0072-09.png){width=663px}
 
 <span id="page-73"></span>
-
-![](_img/p0073-02.png){width=68px}
-
-### Manuel d’utilisation
 
 **Tableau 23: Transducteur de retour de tension analogique (3 fils)**
 
@@ -2345,8 +2145,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-74"></span>
 
-![](_img/p0074-03.png){width=68px}
-
 ## 7.1.5 Configuration de câblage : marche/arrêt
 
 **Tableau 25: Ordre de marche/arrêt avec verrouillage externe**
@@ -2372,8 +2170,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-75"></span>
 
-![](_img/p0075-03.png){width=68px}
-
 **Tableau 26: Ordre de marche/arrêt sans verrouillage externe**
 
 ||||**Paramètre**||
@@ -2398,8 +2194,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 |R2|04<br>05<br>06||||
 
 <span id="page-76"></span>
-
-![](_img/p0076-03.png){width=68px}
 
 **Tableau 27: Autorisation de marche**
 
@@ -2434,10 +2228,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-77"></span>
 
-![](_img/p0077-02.png){width=68px}
-
-### Manuel d’utilisation
-
 ![](_img/p0077-04.png){width=659px}
 
 **Illustration 41: Ordre de démarrage/arrêt avec Safe Torque Off**
@@ -2469,10 +2259,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 *Illustration 42: Démarrage par impulsion/arrêt*
 
 <span id="page-78"></span>
-
-![](_img/p0078-02.png){width=68px}
-
-### Manuel d’utilisation
 
 **Tableau 30: Démarrage/arrêt avec inversion et 4 vitesses prédéfinies**
 
@@ -2516,8 +2302,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-79"></span>
 
-![](_img/p0079-03.png){width=68px}
-
 ## 7.1.8 Configuration de câblage : RS485
 
 **Tableau 32: Raccordement du réseau RS485**
@@ -2557,8 +2341,6 @@ Risque de blessures ou de dommages à l’équipement.
 - Pour satisfaire aux exigences d’isolation PELV, utiliser uniquement des thermistances à isolation renforcée ou double.
 
 <span id="page-80"></span>
-
-![](_img/p0080-03.png){width=68px}
 
 **Tableau 33: Thermistance du moteur**
 
@@ -2609,10 +2391,6 @@ Risque de blessures ou de dommages à l’équipement.
 
 <span id="page-81"></span>
 
-![](_img/p0081-02.png){width=68px}
-
-### Manuel d’utilisation
-
 **Paramètres** Pour désactiver la régén., diminuer le paramètre 1-90 Protect. thermique mot. à 0 %. Si l’application utilise la puissance de freinage du moteur et que la régén. n’est pas activée, l’unité s’arrête.
 
 ## 7.1.11 Configuration de câblage pour une configuration de relais avec contrôle logique avancé
@@ -2650,8 +2428,6 @@ Le système est constitué d’une pompe submersible commandée par un VLT<sup>�
 
 <span id="page-82"></span>
 
-![](_img/p0082-03.png){width=68px}
-
 chemisé spécial est utilisé en raison des conditions d’humidité de l’installation. Configurer le système en fonction du courant de sortie afin de pouvoir faire tourner le moteur à la puissance nominale.
 
 - La pompe comporte des paliers de butée qui sont endommagés en cas de fonctionnement en dessous de la vitesse minimale, laquelle est normalement de 30 Hz.
@@ -2685,10 +2461,6 @@ Régler le format de l’entrée analogique 2 (borne 54) en mA (commutateur 202)
 Paramètre 1-20 Puissance moteur [kW]/paramètre 1-21 Puissance moteur [CV]
 
 <span id="page-83"></span>
-
-![](_img/p0083-02.png){width=68px}
-
-### Manuel d’utilisation
 
 |**Paramètre**|
 |---|
@@ -2736,8 +2508,6 @@ Performance
 
 <span id="page-84"></span>
 
-![](_img/p0084-03.png){width=68px}
-
 ## 7.1.13 Configuration de câblage pour un contrôleur de cascade
 
 Voir un exemple de contrôleur de cascade de base intégré, avec une pompe à vitesse variable (principale) et deux pompes à vitesse fixe, un transmetteur 4-20 mA et un verrouillage de sécurité du système, dans Illustration 45.
@@ -2747,8 +2517,6 @@ Voir un exemple de contrôleur de cascade de base intégré, avec une pompe à v
 **Illustration 45: Schéma de câblage du contrôleur de cascade**
 
 <span id="page-85"></span>
-
-![](_img/p0085-03.png){width=68px}
 
 ## 7.1.14 Configuration de câblage pour une pompe à vitesse fixe/variable
 
@@ -2766,8 +2534,6 @@ Chaque pompe doit être connectée à deux contacteurs (K1/K2 et K3/K4) à l'aid
 
 <span id="page-86"></span>
 
-![](_img/p0086-03.png){width=68px}
-
 - Les relais 1 (R1) et 2 (R2) sont les relais intégrés au variateur.
 
 - Quand tous les relais sont hors tension, le 1<sup>er</sup> relais intégré actif enclenche le contacteur correspondant à la pompe contrôlée par le relais. Par exemple, le relais 1 démarre le contacteur K1, qui devient la pompe principale.
@@ -2783,8 +2549,6 @@ Chaque pompe doit être connectée à deux contacteurs (K1/K2 et K3/K4) à l'aid
 Pour obtenir une description détaillée de la mise en service d’une pompe mixte et d’applications maître/esclave, consulter le manuel d’utilisation de VLT<sup>®</sup> Cascade Controller Options MCO 101/102.
 
 <span id="page-87"></span>
-
-![](_img/p0087-03.png){width=68px}
 
 ## 8 Maintenance, diagnostic et dépannage
 
@@ -2834,11 +2598,9 @@ L’utilisation de fixations plus longues que celles fournies à l’origine ave
 
 <span id="page-88"></span>
 
-![](_img/p0088-03.png){width=68px}
-
 #### Exemple
 
-![](_img/p0088-05.png){width=191px}
+![](_img/p0088-05.png){width=315px}
 
 **Illustration 48: Panneau d’accès au radiateur retiré de l’arrière du variateur**
 
@@ -2853,10 +2615,6 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 **Illustration 49: Écran d’état**
 
 <span id="page-89"></span>
-
-![](_img/p0089-02.png){width=68px}
-
-### Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -2908,10 +2666,6 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 
 <span id="page-90"></span>
 
-![](_img/p0090-02.png){width=68px}
-
-### Manuel d’utilisation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>État d’exploi-tation</strong></th><th><strong>Description</strong></th></tr>
@@ -2933,10 +2687,6 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 </div>
 
 <span id="page-91"></span>
-
-![](_img/p0091-02.png){width=68px}
-
-### Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -2962,10 +2712,6 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 </div>
 
 <span id="page-92"></span>
-
-![](_img/p0092-02.png){width=68px}
-
-### Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -3012,10 +2758,6 @@ Lorsqu’un défaut se déclenche, le LCP indique le type de défaut (alarme, av
 **Illustration 50: Voyants d’état**
 
 <span id="page-93"></span>
-
-![](_img/p0093-02.png){width=68px}
-
-### Manuel d’utilisation
 
 **Tableau 42: Types de défaut**
 
@@ -3075,8 +2817,6 @@ Une phase manque du côté de l’alimentation ou le déséquilibre de la tensio
 - Contrôler la tension et les courants d’alimentation vers le variateur.
 
 <span id="page-94"></span>
-
-![](_img/p0094-03.png){width=68px}
 
 ## 8.4.6 AVERTISSEMENT 5, DC Link Voltage High (Tension continue circuit intermédiaire élevée)
 
@@ -3150,10 +2890,6 @@ La thermistance du moteur indique que la température du moteur est trop élevé
 
 <span id="page-95"></span>
 
-![](_img/p0095-02.png){width=68px}
-
-### Manuel d’utilisation
-
 Dépannage
 
 - Vérifier si le moteur est en surchauffe.
@@ -3225,8 +2961,6 @@ Noter la valeur des paramètres suivants et contacter Danfoss :
 - Paramètre 15-61 Option SW Version (Version logicielle option) (pour chaque emplacement)
 
 <span id="page-96"></span>
-
-![](_img/p0096-03.png){width=68px}
 
 ## 8.4.15 ALARME 16, Court-circuit
 
@@ -3300,8 +3034,6 @@ Les variateurs munis de ventilateurs CC comportent un capteur de retour monté d
 
 <span id="page-97"></span>
 
-![](_img/p0097-03.png){width=68px}
-
 Dépannage
 
 - Vérifier que le ventilateur fonctionne correctement.
@@ -3373,8 +3105,6 @@ La température maximale du dissipateur de chaleur est dépassée. L’erreur de
 Vérifier les conditions suivantes :
 
 <span id="page-98"></span>
-
-![](_img/p0098-03.png){width=68px}
 
 - la température ambiante est trop élevée ;
 
@@ -3450,8 +3180,6 @@ Les variateurs de fréquence contiennent des tensions élevées lorsqu’ils son
 
 <span id="page-99"></span>
 
-![](_img/p0099-03.png){width=68px}
-
 ## 8.4.30 ALARME 33, Erreur charge
 
 #### Cause
@@ -3526,10 +3254,6 @@ Il peut être nécessaire de contacter le fournisseur Danfoss ou le service tech
 
 <span id="page-100"></span>
 
-![](_img/p0100-02.png){width=68px}
-
-### Manuel d’utilisation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro</strong></th><th><strong>Texte</strong></th></tr>
@@ -3580,8 +3304,6 @@ Dépannage
 - Vérifier le paramètre 5-00 Digital I/O Mode (Mode E/S digital) et le paramètre 5-02 Terminal 29 Mode (Mode born29).
 
 <span id="page-101"></span>
-
-![](_img/p0101-03.png){width=68px}
 
 ## 8.4.39 AVERTISSEMENT 42, Ovrld X30/6-7 (Surcharge X30/6-7)
 
@@ -3665,10 +3387,6 @@ Il existe 3 alimentations générées par l'alimentation du mode de commutation 
 
 <span id="page-102"></span>
 
-![](_img/p0102-02.png){width=68px}
-
-### Manuel d’utilisation
-
 - 24 V
 
 - 5 V
@@ -3744,8 +3462,6 @@ Cause
 L'AMA est interrompue manuellement.
 
 <span id="page-103"></span>
-
-![](_img/p0103-03.png){width=68px}
 
 ## 8.4.53 ALARME 57, AMA Internal Fault (Erreur interne AMA)
 
@@ -3831,8 +3547,6 @@ La température de déclenchement de la carte de commande a dépassé la limite 
 
 <span id="page-104"></span>
 
-![](_img/p0104-03.png){width=68px}
-
 Dépannage
 
 - Vérifier que la température ambiante de fonctionnement est dans les limites.
@@ -3913,8 +3627,6 @@ Dépannage
 
 <span id="page-105"></span>
 
-![](_img/p0105-03.png){width=68px}
-
 ## 8.4.68 ALARME 72, Panne danger
 
 #### Cause
@@ -3984,8 +3696,6 @@ La différence entre la valeur de consigne et la valeur effective dépasse la va
 - Ajuster l’intervalle d’erreur de traînée au paramètre 4-35 Tracking Error (Erreur de traînée) et au paramètre 4-37 Tracking Error Ramping (Erreur de trainée pendant la rampe).
 
 <span id="page-106"></span>
-
-![](_img/p0106-03.png){width=68px}
 
 ## 8.4.75 ALARM 79, Illegal Power Section Configuration (ConfigPSprohib)
 
@@ -4065,8 +3775,6 @@ Dépannage
 
 <span id="page-107"></span>
 
-![](_img/p0107-03.png){width=68px}
-
 ## 8.4.86 ALARME 99, Rotor verrouillé
 
 #### Cause
@@ -4142,8 +3850,6 @@ Vérifier les points suivants :
 - le dissipateur de chaleur est sale.
 
 <span id="page-108"></span>
-
-![](_img/p0108-03.png){width=68px}
 
 ## 8.4.94 AVERTISSEMENT 251, New Typecode (Nouv. code type)
 
@@ -4224,10 +3930,6 @@ Dépannage
 
 <span id="page-109"></span>
 
-![](_img/p0109-02.png){width=68px}
-
-### Manuel d’utilisation
-
 |**Symptôme**|**Cause possible**|**Test**|**Solution**|
 |---|---|---|---|
 ||Fusibles ouverts ou man-<br>quants|VoirFusibles de puissance ouverts<br>dans ce tableau pour connaître les<br>causes possibles.|Suivre les recommandations four-<br>nies.|
@@ -4246,10 +3948,6 @@ Dépannage
 ||Source du signal de référence<br>erronée|•<br>•<br>•<br>•<br>Vérifier le signal de référence :<br>Local<br>Référence distante ou bus ?<br>Référence prédéfinie active ?<br>Connexion des bornes correcte ?|Programmer les réglages corrects.<br>Vérifier leparamètre 3-13 Type référ-<br>ence. Régler la référence prédéfinie<br>active dans legroupe de paramètres<br>3-1* Consignes. Vérifier que le câ-<br>blage est correct. Vérifier la mise à<br>l’échelle des bornes. Vérifier le signal<br>de référence.|
 
 <span id="page-110"></span>
-
-![](_img/p0110-02.png){width=68px}
-
-### Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -4270,10 +3968,6 @@ Dépannage
 
 <span id="page-111"></span>
 
-![](_img/p0111-02.png){width=68px}
-
-### Manuel d’utilisation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Symptôme</strong></th><th><strong>Cause possible</strong></th><th><strong>Test</strong></th><th><strong>Solution</strong></th></tr>
@@ -4288,8 +3982,6 @@ Dépannage
 </div>
 
 <span id="page-112"></span>
-
-![](_img/p0112-03.png){width=68px}
 
 ## 9 Spécifications
 
@@ -4333,10 +4025,6 @@ Dépannage
 </div>
 
 <span id="page-113"></span>
-
-![](_img/p0113-01.png){width=68px}
-
-### Manuel d’utilisation
 
 ### Spécifications
 
@@ -4385,10 +4073,6 @@ Dépannage
 
 <span id="page-114"></span>
 
-![](_img/p0114-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Spécifications
 
 <div class="pdf-table">
@@ -4436,10 +4120,6 @@ Dépannage
 
 <span id="page-115"></span>
 
-![](_img/p0115-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Spécifications
 
 <div class="pdf-table">
@@ -4479,10 +4159,6 @@ Dépannage
 </div>
 
 <span id="page-116"></span>
-
-![](_img/p0116-01.png){width=68px}
-
-### Manuel d’utilisation
 
 ### Spécifications
 
@@ -4531,10 +4207,6 @@ Dépannage
 
 <span id="page-117"></span>
 
-![](_img/p0117-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Spécifications
 
 <div class="pdf-table">
@@ -4580,8 +4252,6 @@ L’unité peut être utilisée sur un circuit capable de délivrer un courant n
 > **2** Les calculs reposent sur la norme UL/CEI 61800-3.
 
 <span id="page-118"></span>
-
-![](_img/p0118-03.png){width=68px}
 
 ## 9.3 Caractéristiques de sortie du moteur et de couple
 
@@ -4641,10 +4311,6 @@ Temps de montée du couple en mode FLUX (pour fsw égale à 5 1 ms kHz) Temps de
 
 <span id="page-119"></span>
 
-![](_img/p0119-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Spécifications
 
 ## 9.5 Spécifications du câble
@@ -4698,10 +4364,6 @@ En cas d’utilisation d’un contacteur comportant une bobine CC avec la foncti
 Nombre d’entrées analogiques 2 Numéro de borne 53 (201), 54 (202) Modes Tension ou courant Sélection du mode Commutateurs A53 (S201) et A54 (S202) Tension Commutateur A53 (S201)/A54 (S202) = OFF (U)
 
 <span id="page-120"></span>
-
-![](_img/p0120-01.png){width=68px}
-
-### Manuel d’utilisation
 
 ### Spécifications
 
@@ -4759,10 +4421,6 @@ La sortie analogique est isolée galvaniquement de la tension d’alimentation (
 
 <span id="page-121"></span>
 
-![](_img/p0121-02.png){width=68px}
-
-### Manuel d’utilisation
-
 9.6.6 Carte de commande, communication série RS485 Numéro de borne
 
 Borne n<sup>o</sup> 61
@@ -4812,10 +4470,6 @@ L’alimentation 24 V CC est isolée galvaniquement de la tension d’alimentati
 
 <span id="page-122"></span>
 
-![](_img/p0122-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Spécifications
 
 <div class="pdf-table">
@@ -4860,8 +4514,6 @@ Les contacts de relais sont isolés galvaniquement du reste du circuit par une i
 |Norme USB|1.1 (pleine vitesse)<sup>**(1)**</sup>|
 
 <span id="page-123"></span>
-
-![](_img/p0123-02.png){width=68px}
 
 ### Spécifications
 
@@ -4925,10 +4577,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-124"></span>
 
-![](_img/p0124-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Spécifications
 
 <div class="pdf-table">
@@ -4948,17 +4596,11 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-125"></span>
 
-![](_img/p0125-02.png){width=68px}
-
-### Manuel d’utilisation
-
 ![](_img/p0125-04.png){width=438px}
 
 - 1 Panneau de coupure
 
 <span id="page-126"></span>
-
-![](_img/p0126-03.png){width=68px}
 
 ![](_img/p0126-04.png){width=439px}
 
@@ -4967,8 +4609,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 ![](_img/p0126-06.png){width=253px}
 
 <span id="page-127"></span>
-
-![](_img/p0127-02.png){width=68px}
 
 ### Spécifications
 
@@ -4984,8 +4624,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-128"></span>
 
-![](_img/p0128-03.png){width=68px}
-
 ## 9.8.2 Dimensions extérieures E2h
 
 ![](_img/p0128-05.png){width=486px}
@@ -4993,8 +4631,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 **Illustration 57: Vue de face du boîtier E2h**
 
 <span id="page-129"></span>
-
-![](_img/p0129-02.png){width=68px}
 
 ### Spécifications
 
@@ -5006,8 +4642,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-130"></span>
 
-![](_img/p0130-02.png){width=68px}
-
 ### Spécifications
 
 ![](_img/p0130-04.png){width=443px}
@@ -5017,8 +4651,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 ![](_img/p0130-06.png){width=253px}
 
 <span id="page-131"></span>
-
-![](_img/p0131-02.png){width=68px}
 
 ### Spécifications
 
@@ -5030,8 +4662,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-132"></span>
 
-![](_img/p0132-03.png){width=68px}
-
 ## 9.8.3 Dimensions extérieures E3h
 
 ![](_img/p0132-05.png){width=558px}
@@ -5042,13 +4672,9 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-133"></span>
 
-![](_img/p0133-03.png){width=68px}
-
 ![](_img/p0133-04.png){width=449px}
 
 <span id="page-134"></span>
-
-![](_img/p0134-02.png){width=68px}
 
 ### Spécifications
 
@@ -5062,8 +4688,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-135"></span>
 
-![](_img/p0135-04.png){width=68px}
-
 ![](_img/p0135-05.png){width=571px}
 
 ![](_img/p0135-06.png){width=474px}
@@ -5076,8 +4700,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-136"></span>
 
-![](_img/p0136-03.png){width=68px}
-
 ## 9.8.4 Dimensions extérieures E4h
 
 ![](_img/p0136-05.png){width=643px}
@@ -5086,13 +4708,9 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 <span id="page-137"></span>
 
-![](_img/p0137-03.png){width=68px}
-
 ![](_img/p0137-04.png){width=309px}
 
 <span id="page-138"></span>
-
-![](_img/p0138-02.png){width=68px}
 
 ### Spécifications
 
@@ -5103,8 +4721,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 - 1 Panneau d’accès au radiateur (en option)
 
 <span id="page-139"></span>
-
-![](_img/p0139-02.png){width=68px}
 
 ### Spécifications
 
@@ -5123,8 +4739,6 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 </div>
 
 <span id="page-140"></span>
-
-![](_img/p0140-02.png){width=68px}
 
 ### Spécifications
 
@@ -5156,10 +4770,6 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 
 <span id="page-141"></span>
 
-![](_img/p0141-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Spécifications
 
 <div class="pdf-table">
@@ -5179,8 +4789,6 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 </div>
 
 <span id="page-142"></span>
-
-![](_img/p0142-03.png){width=68px}
 
 ## 10 Annexe
 
@@ -5239,10 +4847,6 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 
 <span id="page-143"></span>
 
-![](_img/p0143-02.png){width=68px}
-
-### Manuel d’utilisation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Terme</strong></th><th><strong>Déﬁnition</strong></th></tr>
@@ -5282,10 +4886,6 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 </div>
 
 <span id="page-144"></span>
-
-![](_img/p0144-02.png){width=68px}
-
-### Manuel d’utilisation
 
 |**Terme**|**Définition**|
 |---|---|
@@ -5330,10 +4930,6 @@ Le réglage du paramètre 0-03 Réglages régionaux sur [0] International ou [1]
 </div>
 
 <span id="page-145"></span>
-
-![](_img/p0145-02.png){width=68px}
-
-### Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

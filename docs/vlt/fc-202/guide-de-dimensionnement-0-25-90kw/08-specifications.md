@@ -366,8 +366,6 @@
 
 #### Spécifications
 
-#### VLT<sup>®</sup> AQUA Drive FC 202
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>PK75</strong></th><th colspan="2"><strong>P1K1</strong></th><th colspan="2"><strong>P1K5</strong></th><th colspan="2"><strong>P2K2</strong></th></tr>
@@ -719,7 +717,7 @@ Le circuit de communication série RS485 est séparé fonctionnellement des autr
 
 Les entrées analogiques sont isolées galvaniquement de la tension d'alimentation (PELV) et d'autres bornes haute tension.
 
-![](_img/p0071-09.png){width=302px}
+![](_img/p0071-09.png){width=307px}
 
 **Illustration 8.1 Isolation PELV des entrées analogiques**
 

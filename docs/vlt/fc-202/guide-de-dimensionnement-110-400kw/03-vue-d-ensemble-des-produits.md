@@ -45,8 +45,6 @@ Pour les tailles de boîtier et les dimensionnements puissance des variateurs, s
 
 <span id="page-12"></span>
 
-### Vue d'ensemble des produits
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="2"><strong>Taille de boîtier</strong></th><th><strong>D5h</strong></th><th><strong>D6h</strong></th><th><strong>D7h</strong></th><th><strong>D8h</strong></th></tr>

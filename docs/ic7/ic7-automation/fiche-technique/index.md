@@ -44,7 +44,7 @@ Les variateurs intelligents de la série iC7 offrent un couple élevé dans un e
 
 Tension d’alimentation et plage de puissance 3 x 380-500 V CA 0,37-710 kW
 
-![](_img/p0001-16.png){width=445px}
+![](_img/p0001-16.png){width=451px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -144,7 +144,7 @@ Exemple
 
 <span id="page-3"></span>
 
-![](_img/p0003-02.png){width=682px}
+![](_img/p0003-02.png){width=687px}
 
 ### Dimensions et poids
 
@@ -182,8 +182,6 @@ Châssis FA02b à FA05b : Ajoutez 26 mm (1 po) à la profondeur. Les dimensions 
 |Le poids|est le poids maximum.|||||||||||
 
 <span id="page-4"></span>
-
-![](_img/p0004-01.png){width=131px}
 
 ![](_img/p0004-02.jpg){width=737px}
 

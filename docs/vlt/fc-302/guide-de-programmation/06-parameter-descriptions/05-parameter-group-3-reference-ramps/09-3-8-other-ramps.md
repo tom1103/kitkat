@@ -77,8 +77,6 @@ Enter the proportion of the total ramp-up time (parameter 3-41 Ramp 1 Ramp Up Ti
 </table>
 </div>
 
-![](../../_img/p0173-12.png){width=720px}
-
 <span id="page-174"></span>
 
 ## 3-89 Ramp Lowpass Filter Time

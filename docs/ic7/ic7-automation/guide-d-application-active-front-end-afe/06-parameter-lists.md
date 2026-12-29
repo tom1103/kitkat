@@ -56,8 +56,6 @@ The following is an overview of the data types used in the iC7 application softw
 
 <span id="page-55"></span>
 
-![](_img/p0055-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Data type</strong></th><th><strong>Description</strong></th><th><strong>Size (Bits)</strong></th><th><strong>Range</strong></th></tr>
@@ -113,10 +111,6 @@ The following is an overview of the data types used in the iC7 application softw
 </div>
 
 <span id="page-56"></span>
-
-![](_img/p0056-01.png){width=92px}
-
-#### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -182,10 +176,6 @@ The following is an overview of the data types used in the iC7 application softw
 
 <span id="page-57"></span>
 
-![](_img/p0057-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -249,10 +239,6 @@ The following is an overview of the data types used in the iC7 application softw
 
 <span id="page-58"></span>
 
-![](_img/p0058-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -309,8 +295,6 @@ Refer to 6.6.2.1 Temperature Measurement Status for the content of this menu.
 
 <span id="page-59"></span>
 
-![](_img/p0059-02.png){width=92px}
-
 ### 6.2.17 Voltage Measurement Status
 
 This group appears only if a Voltage Measurement Option OC7V0 is included in the converter. This menu appears as many times as there are these option boards in the system. Each menu and its parameters have the suffix of their option slot.
@@ -360,8 +344,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 </div>
 
 <span id="page-60"></span>
-
-![](_img/p0060-02.png){width=92px}
 
 ### 6.3.3 Limits
 
@@ -422,10 +404,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 
 <span id="page-61"></span>
 
-![](_img/p0061-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -472,10 +450,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 </div>
 
 <span id="page-62"></span>
-
-![](_img/p0062-01.png){width=92px}
-
-#### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -541,10 +515,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 
 <span id="page-63"></span>
 
-![](_img/p0063-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -605,8 +575,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 
 <span id="page-64"></span>
 
-![](_img/p0064-02.png){width=92px}
-
 #### 6.3.7.4 Fieldbus Control
 
 <div class="pdf-table">
@@ -662,8 +630,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 </div>
 
 <span id="page-65"></span>
-
-![](_img/p0065-02.png){width=92px}
 
 #### 6.3.8.4 Power Unit Settings
 
@@ -729,10 +695,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 </div>
 
 <span id="page-66"></span>
-
-![](_img/p0066-01.png){width=92px}
-
-#### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -803,10 +765,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 
 <span id="page-67"></span>
 
-![](_img/p0067-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -875,10 +833,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 
 <span id="page-68"></span>
 
-![](_img/p0068-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -937,10 +891,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 </div>
 
 <span id="page-69"></span>
-
-![](_img/p0069-01.png){width=92px}
-
-#### Application Guide
 
 #### 6.3.9.8 HMI Connection Loss
 
@@ -1005,10 +955,6 @@ Refer to 6.6.3.1 Voltage Measurement Status for the content of this menu.
 
 <span id="page-70"></span>
 
-![](_img/p0070-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -1063,8 +1009,6 @@ This is an active events screen shown only in the control panel. With MyDrive® 
 This is the event history screen shown only in the control panel. With MyDrive® Insight, the same information is available in the “Events” screen. Check the available information via the control panel or MyDrive® Insight.
 
 <span id="page-71"></span>
-
-![](_img/p0071-02.png){width=92px}
 
 #### 6.4.2.3 Event Simulation
 
@@ -1121,8 +1065,6 @@ This is a menu for restoring parameter backups from the control panel. With MyDr
 </div>
 
 <span id="page-72"></span>
-
-![](_img/p0072-02.png){width=92px}
 
 #### 6.4.5.2 Troubleshooting
 
@@ -1195,8 +1137,6 @@ This group and its subgroups appear only if an I/O and Relay Option OC7C1 is inc
 
 <span id="page-73"></span>
 
-![](_img/p0073-02.png){width=92px}
-
 #### 6.6.1.1 I/O and Relay Status
 
 <div class="pdf-table">
@@ -1259,10 +1199,6 @@ This group and its subgroups appear only if an I/O and Relay Option OC7C1 is inc
 </div>
 
 <span id="page-74"></span>
-
-![](_img/p0074-01.png){width=92px}
-
-#### Application Guide
 
 ##### 6.6.1.2.5 Input T17
 
@@ -1333,10 +1269,6 @@ This group and its subgroups appear only if an I/O and Relay Option OC7C1 is inc
 
 <span id="page-75"></span>
 
-![](_img/p0075-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -1394,10 +1326,6 @@ This group and its subgroups appear only if a Temperature Measurement Option OC7
 </div>
 
 <span id="page-76"></span>
-
-![](_img/p0076-01.png){width=92px}
-
-#### Application Guide
 
 ##### 6.6.2.2.2 Input T8
 
@@ -1462,10 +1390,6 @@ This group and its subgroups appear only if a Voltage Measurement Option OC7V0 i
 
 <span id="page-77"></span>
 
-![](_img/p0077-01.png){width=92px}
-
-#### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Num</strong></th><th><strong>Min</strong></th><th><strong>Max</strong></th><th><strong>Default</strong></th><th><strong>Unit</strong></th><th><strong>Reso</strong></th><th><strong>Handling Type</strong></th><th><strong>Data Type</strong></th></tr>
@@ -1523,8 +1447,6 @@ This group and its subgroups appear only if a Voltage Measurement Option OC7V0 i
 </div>
 
 <span id="page-78"></span>
-
-![](_img/p0078-02.png){width=92px}
 
 ##### 6.7.1.1.2 Ethernet Interface X0
 
@@ -1586,8 +1508,6 @@ This is a menu screen containing information about the IP configuration of the X
 </div>
 
 <span id="page-79"></span>
-
-![](_img/p0079-02.png){width=92px}
 
 ##### 6.7.1.1.7 Port Mirroring
 
@@ -1653,10 +1573,6 @@ This is the EtherCAT report screen showing active EtherCAT connection and config
 
 <span id="page-80"></span>
 
-![](_img/p0080-01.png){width=92px}
-
-#### Application Guide
-
 ### 6.7.1.2.4.2 Configuration
 
 <div class="pdf-table">
@@ -1695,5 +1611,3 @@ This is a menu screen for enabling RS-485 Communication settings. The configurab
 </div>
 
 <span id="page-81"></span>
-
-![](_img/p0081-02.png){width=92px}

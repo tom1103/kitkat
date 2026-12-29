@@ -154,6 +154,4 @@ It must be handed over to the applicable take-back scheme for the recycling of e
 
 - Comply with all local and currently applicable laws and regulations.
 
-![](_img/p0013-12.png){width=720px}
-
 <span id="page-14"></span>

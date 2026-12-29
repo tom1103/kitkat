@@ -35,8 +35,6 @@ Figure **1: Example of a Product Label**
 </table>
 </div>
 
-![](_img/p0003-17.png){width=701px}
-
 <span id="page-4"></span>
 
 ## 1.4 EMC-compliant Installation

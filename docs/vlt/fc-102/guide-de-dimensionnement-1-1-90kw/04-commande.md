@@ -84,8 +84,6 @@ Le système de configuration du variateur se trouve sur le site Internet : www.d
 
 <span id="page-77"></span>
 
-#### Commande
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Description</strong></th><th><strong>Pos.</strong></th><th><strong>Choix possible</strong></th></tr>
@@ -153,8 +151,6 @@ Le système de configuration du variateur se trouve sur le site Internet : www.d
 
 <span id="page-79"></span>
 
-#### Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Type</strong></th><th><strong>Description</strong></th><th><strong>Référence</strong></th></tr>
@@ -195,8 +191,6 @@ Le système de configuration du variateur se trouve sur le site Internet : www.d
 Pour obtenir des informations concernant la compatibilité des options de bus de terrain et d'application avec des versions logicielles moins récentes, contacter le distributeur Danfoss.
 
 <span id="page-80"></span>
-
-#### Commande
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

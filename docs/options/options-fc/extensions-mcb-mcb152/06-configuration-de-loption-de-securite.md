@@ -52,8 +52,6 @@ Octet 0, Bit 0 : POWER_REMOVED Bit 00 = 0 : Safe Torque Off inactive. Bit 00 = 1
 
 <span id="page-37"></span>
 
-![](_img/p0037-03.png){width=68px}
-
 Octet 1, Bit 1 : état de l’entrée digitale 2 Bit 01 = 0 : l’entrée digitale est active.
 
 Bit 01 = 1 : l’entrée digitale est inactive.
@@ -114,8 +112,6 @@ La réinitialisation du mot de passe ramène tous les paramètres de l’option 
 
 <span id="page-38"></span>
 
-![](_img/p0038-03.png){width=68px}
-
 ## 6.2 État sur le bus de terrain
 
 L’état de l’option de sécurité peut être récupéré comme une partie du mot d’état. Son comportement change en fonction du profil de mot de contrôle sélectionné.
@@ -166,10 +162,6 @@ Le paramètre 42-80 État option de sécurité affiche uniquement la fonction de
 </div>
 
 <span id="page-39"></span>
-
-![](_img/p0039-02.png){width=68px}
-
-### Guide d'installation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -236,8 +228,6 @@ Réservé aux fonctions de sécurité ultérieures.
 - Bit 14 = 1 : erreur externe active.
 
 <span id="page-40"></span>
-
-![](_img/p0040-03.png){width=68px}
 
 - Bit 15 : fonction de sécurité en attente
 
@@ -318,10 +308,6 @@ Le paramètre 42-81 État option de sécurité 2 indique quelle entrée digitale
 
 <span id="page-41"></span>
 
-![](_img/p0041-02.png){width=68px}
-
-### Guide d'installation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit</strong></th><th><strong>Description</strong></th><th><strong>État</strong></th></tr>
@@ -361,8 +347,6 @@ Cette section décrit comment configurer la communication PROFIsafe entre le VLT
 
 <span id="page-42"></span>
 
-![](_img/p0042-03.png){width=68px}
-
 ### 6.4.1 Configuration du matériel
 
 Configurer la communication PROFINET avec le F-PLC en utilisant le guide d’installation du VLT® PROFINET MCA 120.
@@ -386,12 +370,6 @@ Configurer la communication PROFINET avec le F-PLC en utilisant le guide d’ins
 **6.** Sélectionner le module et ajouter le protocole d’E/S suivant : PROFIsafe 30 -6/6 Bytes, Standard Telegram 30.
 
 <span id="page-43"></span>
-
-![](_img/p0043-01.png){width=68px}
-
-### Guide d'installation
-
-### Configuration de l’option de sécurité
 
 ![](_img/p0043-04.png){width=621px}
 
@@ -422,10 +400,6 @@ Le réglage du temps de surveillance dépend de la vitesse de la connexion du PR
 - Valeur par défaut : 150 ms
 
 <span id="page-44"></span>
-
-![](_img/p0044-02.png){width=68px}
-
-### Guide d'installation
 
 Si l’option de sécurité ne reçoit pas de nouveau télégramme PROFIsafe valide dans ce délai, l’option de sécurité entre en état de sécurité. Le temps de surveillance est configuré sur une valeur suffisamment longue pour éviter les fausses alertes et assez courte pour détecter les erreurs de communication. La formule qui permet de calculer le temps de surveillance minimum est la suivante : F_WD_TIME = 2 x BT + HAT + DAT
 
@@ -463,8 +437,6 @@ Configurer la communication PROFINET avec le F-PLC en utilisant le guide d’ins
 
 <span id="page-45"></span>
 
-![](_img/p0045-03.png){width=68px}
-
 ![](_img/p0045-04.png){width=621px}
 
 **6.** Sélectionner le protocole d’E/S suivant : PROFIsafe 30 -6/6 Bytes, Standard Telegram 30.
@@ -484,5 +456,3 @@ Consulter la documentation Siemens pour en savoir plus sur la sécurité distrib
 - Contrôleurs à sécurité intégrée SIMATIC Sécurité intégrée. Passivation et réintégration de F-E/S en prenant l’ET 200S en exemple.
 
 <span id="page-46"></span>
-
-![](_img/p0046-03.png){width=68px}

@@ -24,9 +24,9 @@ Lever toujours le variateur par les anneaux de levage prévus à cet effet. Util
 
 - **Angle de la partie supérieure du variateur au câble de levage : 60** ° **ou plus.**
 
-![](_img/p0141-16.png){width=118px}
+![](_img/p0141-16.png){width=124px}
 
-![](_img/p0141-17.png){width=111px}
+![](_img/p0141-17.png){width=117px}
 
 **Illustration 9.1 Méthode de levage recommandée**
 
@@ -309,8 +309,6 @@ L'Illustration 9.2 indique qu'à une température de 41,7 °C (107 °F), 100 % d
 Utiliser les graphiques dans le Tableau 9.4 et le Tableau 9.5 pour déterminer si le courant de sortie doit être déclassé en fonction de la fréquence de commutation et de la température ambiante. Sur les graphiques, Iout correspond au pourcentage de courant nominal de sortie et fsw à la fréquence de commutation.
 
 <span id="page-146"></span>
-
-##### Considérations relatives à ...
 
 ![](_img/p0146-02.png){width=649px}
 

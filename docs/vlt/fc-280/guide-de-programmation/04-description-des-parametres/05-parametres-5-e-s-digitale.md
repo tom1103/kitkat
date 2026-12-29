@@ -14,8 +14,6 @@ Les entrées digitales permettent de sélectionner diverses fonctions du variate
 
 <span id="page-59"></span>
 
-## Guide de programmation
-
 ||réglage du param<br>décélération 3-x1/|ètre de rampe<br>3-x2.|d'accélération/|
 |---|---|---|---|
 |||**Arrêt**|**Rattrapage**|
@@ -88,10 +86,6 @@ Les entrées digitales permettent de sélectionner diverses fonctions du variate
 
 <span id="page-61"></span>
 
-## Description des paramètres
-
-## Guide de programmation
-
 ![](../_img/p0061-03.png){width=321px}
 
 |**Option:**||**Fonction:**|
@@ -137,8 +131,6 @@ La borne 42 peut aussi être configurée comme sortie digitale.
 ![](../_img/p0062-03.png){width=658px}
 
 <span id="page-63"></span>
-
-## Guide de programmation
 
 ![](../_img/p0063-03.png){width=658px}
 
@@ -260,8 +252,6 @@ Par. d'entrées d'impulsions servant à définir une fenêtre adaptée à la zon
 </div>
 
 <span id="page-68"></span>
-
-## Description des paramètres
 
 ![](../_img/p0068-03.png){width=658px}
 

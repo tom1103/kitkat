@@ -156,8 +156,6 @@ Votre variateur est équipé d’une protection matérielle de pointe contre les
 
 <span id="page-4"></span>
 
-![](_img/p0004-00.png){width=131px}
-
 ## Spécifications clés
 
 |**Entrée**||

@@ -86,8 +86,6 @@ Large choix d’options d’entrée et de sortie
 
 <span id="page-15"></span>
 
-![](_img/p0015-03.png){width=68px}
-
 ### Fonctionnalités supplémentaires pour applications avancées
 
 - Cartes métier.
@@ -110,9 +108,7 @@ Large choix d’options d’entrée et de sortie
 
 ## 3.2 Code de type
 
-![](_img/p0015-15.png){width=406px}
-
-![](_img/p0015-16.png){width=165px}
+![](_img/p0015-15.png){width=568px}
 
 **Illustration 1: Type de code string**
 
@@ -133,8 +129,6 @@ Le courant nominal du démarreur progressif n’est valable que s’il est utili
 Contacter le fournisseur local pour connaître les valeurs nominales dans des conditions de fonctionnement non disponibles dans ces tableaux.
 
 <span id="page-16"></span>
-
-![](_img/p0016-03.png){width=68px}
 
 ![](_img/p0016-04.png){width=276px}
 
@@ -180,10 +174,6 @@ Toutes les valeurs nominales sont calculées à une altitude de 1 000 m (3 280 p
 </div>
 
 <span id="page-17"></span>
-
-![](_img/p0017-02.png){width=68px}
-
-### Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -244,10 +234,6 @@ Les modèles MCD6-0590C~MCD6-1134C doivent être installés avec un contacteur d
 
 <span id="page-18"></span>
 
-![](_img/p0018-02.png){width=68px}
-
-### Manuel d’utilisation
-
 **Tableau 7: Installation en triangle intérieur, bipasse interne, MCD6-0063B~MCD6-1250B**
 
 <div class="pdf-table">
@@ -294,8 +280,6 @@ Les modèles MCD6-0590C~MCD6-1134C doivent être installés avec un contacteur d
 </div>
 
 <span id="page-19"></span>
-
-![](_img/p0019-03.png){width=68px}
 
 **Tableau 9: Installation en triangle intérieur, bipasse externe, MCD6-0590C~MCD6-1134C**
 
@@ -347,12 +331,6 @@ Toutes les valeurs nominales sont calculées à une altitude de 1 000 m (3 280 p
 
 <span id="page-20"></span>
 
-![](_img/p0020-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Conception du système
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th></th><th colspan="4"><strong>Normale 350 %, 30 s, 4 démarrages par heure</strong></th><th colspan="4"><strong>Forte 450 %, 30 s, 4 démarrages par heure</strong></th></tr>
@@ -396,8 +374,6 @@ Toutes les valeurs nominales sont calculées à une altitude de 1 000 m (3 280 p
 
 <span id="page-21"></span>
 
-![](_img/p0021-03.png){width=68px}
-
 ## 3.6 Dimensions et poids
 
 ![](_img/p0021-05.png){width=645px}
@@ -431,12 +407,6 @@ Toutes les valeurs nominales sont calculées à une altitude de 1 000 m (3 280 p
 </div>
 
 <span id="page-22"></span>
-
-![](_img/p0022-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Conception du système
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -476,8 +446,6 @@ Toutes les valeurs nominales sont calculées à une altitude de 1 000 m (3 280 p
 </div>
 
 <span id="page-23"></span>
-
-![](_img/p0023-03.png){width=68px}
 
 ## 3.8 Accessoires
 
@@ -542,9 +510,7 @@ Les protège-doigts sont compatibles avec les modèles :
 
 <span id="page-24"></span>
 
-![](_img/p0024-03.png){width=68px}
-
-   - Référence : 175G0186
+- Référence : 175G0186
 
 - Châssis de taille S3
 
@@ -598,8 +564,6 @@ Pour utiliser le VLT® Soft Starter MCD 600 afin de contrôler la correction du 
 
 <span id="page-25"></span>
 
-![](_img/p0025-03.png){width=68px}
-
 ![](_img/p0025-04.png){width=324px}
 
 **Illustration 6: Schéma de raccordement**
@@ -649,10 +613,6 @@ Un réglage élevé du couple de freinage peut entraîner des courants de crête
 - S’assurer que des fusibles de protection installés dans le circuit de dérivation du moteur sont sélectionnés de manière adéquate.
 
 <span id="page-26"></span>
-
-![](_img/p0026-02.png){width=68px}
-
-### Conception du système
 
 ## A T T E N T I O N
 
@@ -707,8 +667,6 @@ Ces fusibles ont été sélectionnés sur la base d’un courant de démarrage d
 
 <span id="page-27"></span>
 
-![](_img/p0027-03.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th></th><th><strong>Courant nominal [A]</strong></th><th><strong>SCR I<sup>2</sup>t (A<sup>2</sup>s)</strong></th><th><strong>Coordination de type 1,</strong><br><strong>500 V CA, 100 kA</strong></th><th><strong>Coordination de type 2, 690 V CA,</strong><br><strong>100 kA</strong></th></tr>
@@ -762,12 +720,6 @@ Convient pour une utilisation dans un circuit limité au niveau indiqué d’amp
 </div>
 
 <span id="page-28"></span>
-
-![](_img/p0028-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Conception du système
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -825,10 +777,6 @@ Ces valeurs nominales sont basées sur un courant de démarrage de 300 % du FLC 
 
 <span id="page-29"></span>
 
-![](_img/p0029-02.png){width=68px}
-
-### Conception du système
-
 ## R E M A R Q U E
 
 Les modèles MCD6-0160C~MCD6-0448C ne sont pas répertoriés UL.
@@ -855,12 +803,6 @@ Les modèles MCD6-0160C~MCD6-0448C ne sont pas répertoriés UL.
 
 <span id="page-30"></span>
 
-![](_img/p0030-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Conception du système
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th rowspan="2"><strong>Modèle</strong></th><th rowspan="2"><strong>Valeur nomi-nale [A]</strong></th><th colspan="4"><strong>À 480 V CA</strong></th></tr>
@@ -875,5 +817,3 @@ Les modèles MCD6-0160C~MCD6-0448C ne sont pas répertoriés UL.
 </div>
 
 <span id="page-31"></span>
-
-![](_img/p0031-03.png){width=68px}

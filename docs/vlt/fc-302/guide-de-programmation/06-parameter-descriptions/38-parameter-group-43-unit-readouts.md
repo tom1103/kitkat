@@ -156,8 +156,6 @@ Shows the measured speed of fan A on the power card. Each power card has up to 3
 </table>
 </div>
 
-![](../_img/p0729-21.png){width=720px}
-
 <span id="page-730"></span>
 
 Shows the measured speed of fan B on the power card. Each power card has up to 3 fan connections. Place the fan in the drive according to the operating guide. A typical placement for fan B is on the enclosure door (the internal fan). The value of this parameter is:
@@ -393,8 +391,6 @@ View the motor current measured when the logged event occurred.
 </table>
 </div>
 
-![](../_img/p0732-19.png){width=701px}
-
 <span id="page-733"></span>
 
 <div class="pdf-table">
@@ -474,8 +470,6 @@ View the actual CBM value for this warning.
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0733-20.png){width=720px}
 
 <span id="page-734"></span>
 

@@ -72,9 +72,7 @@ La distorsion de courant est liée aux performances des appareils et à la charg
 
 Un terme couramment utilisé pour décrire l'impédance d'un réseau est le rapport de court-circuit Rsce, défini comme le rapport entre la puissance apparente de courtcircuit de l'alimentation au point PCC (Ssc) et la puissance
 
-![](../_img/p0178-05.png){width=265px}
-
-![](../_img/p0178-06.png){width=189px}
+![](../_img/p0178-05.png){width=301px}
 
 **Effets négatifs des harmoniques**
 

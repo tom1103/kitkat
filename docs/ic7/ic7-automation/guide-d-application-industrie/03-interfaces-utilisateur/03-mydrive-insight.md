@@ -78,8 +78,6 @@ Si l’appareil n’a pas de port Ethernet RJ45 ou si celui-ci est déjà utilis
 
 <span id="page-50"></span>
 
-##### Interfaces utilisateur
-
 ![](../_img/p0050-02.png){width=593px}
 
 **Illustration 27: Paramètres (En direct)**
@@ -87,8 +85,6 @@ Si l’appareil n’a pas de port Ethernet RJ45 ou si celui-ci est déjà utilis
 - **1** Groupe de paramètres : Naviguer dans les **2** Champ Rechercher : Utiliser la fonction de différents groupes de paramètres du variateur. recherche pour trouver un paramètre spécifique.
 
 - **3** Champ de valeur : Afficher et modifier la valeur ou **4** Bouton _Commande PC_ : Passez au contrôle via PC la sélection d’un paramètre. Tous les paramètres pour démarrer ou arrêter le variateur à l’aide de du variateur sont affichés sur l’écran Live. MyDrive® Insight.
-
-![](../_img/p0050-06.png){width=316px}
 
       - **5** Favoris : Sélectionnez un paramètre comme favori en cliquant sur l’étoile dans la ligne correspondante. Ouvrez le panneau des favoris sur le côté droit de l’écran en cliquant sur l’étoile en haut de la page.
 
@@ -102,9 +98,7 @@ Si l’appareil n’a pas de port Ethernet RJ45 ou si celui-ci est déjà utilis
 
 <span id="page-51"></span>
 
-#### Interfaces utilisateur
-
-![](../_img/p0051-02.png){width=618px}
+![](../_img/p0051-02.png){width=635px}
 
 **Illustration 28: Navigation dans les groupes de paramètres**
 
@@ -252,8 +246,6 @@ Le tableau suivant décrit les éléments de l’interface utilisateur :
 
 <span id="page-57"></span>
 
-#### Interfaces utilisateur
-
 **Tableau 13: Champs de réglage du Datalogger - (suite)**
 
 <div class="pdf-table">
@@ -282,19 +274,11 @@ Le tableau suivant décrit les éléments de l’interface utilisateur :
 
 ![](../_img/p0059-01.png){width=113px}
 
-**Tableau 13: Champs de réglage du Datalogger - (suite)**
-
-![](../_img/p0059-03.png){width=659px}
-
 *Illustration 35: Liste des sources de déclenchement*
 
 *Illustration 36: Liste des signaux*
 
-![](../_img/p0059-04.png){width=152px}
-
 <span id="page-60"></span>
-
-**Interfaces utilisateur**
 
 ![](../_img/p0060-02.png){width=701px}
 
@@ -413,8 +397,6 @@ Il est possible d’inclure ou d’exclure les réglages du port Ethernet lors d
 **8.** Pour confirmer l’action de restauration, cliquez sur _Restaurer_ .
 
 <span id="page-65"></span>
-
-**Interfaces utilisateur**
 
 ![](../_img/p0065-02.png){width=218px}
 

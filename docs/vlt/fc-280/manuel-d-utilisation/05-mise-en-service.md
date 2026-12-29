@@ -150,7 +150,7 @@ Le menu rapide permet d'accéder facilement aux paramètres les plus fréquemmen
 
 ######
 
-![](_img/p0032-07.png){width=566px}
+![](_img/p0032-07.png){width=572px}
 
 <span id="page-33"></span>
 

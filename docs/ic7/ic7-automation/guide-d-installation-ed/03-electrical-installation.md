@@ -118,11 +118,9 @@ To keep the protection rating IP54:
 
 <span id="page-26"></span>
 
-![](_img/p0026-01.png){width=638px}
+![](_img/p0026-01.png){width=657px}
 
 **Figure 27: Cabling Methods (IEC)**
-
-![](_img/p0026-03.png){width=652px}
 
 8. Connect the mains cables to the terminals L1, L2, and L3, and the motor cables to the terminals U, V, and W.
 
@@ -193,7 +191,7 @@ To keep the protection rating IP54:
 
 6. To make a 360° connection, expose the shield of the cables. Use a cable tie to attach the knitted metal mesh tube.
 
-![](_img/p0028-10.png){width=652px}
+![](_img/p0028-10.png){width=657px}
 
 *Figure 30: Cabling Methods (IEC)*
 
@@ -271,11 +269,9 @@ To keep the protection rating IP54:
 
 <span id="page-31"></span>
 
-![](_img/p0031-01.png){width=638px}
+![](_img/p0031-01.png){width=657px}
 
 **Figure 34: Cabling Methods (IEC)**
-
-![](_img/p0031-03.png){width=652px}
 
 12. Connect the mains cables to the terminals L1, L2, and L3, and the motor cables to the terminals U, V, and W.
 
@@ -369,7 +365,7 @@ To keep the protection rating IP54:
 
 11. To make a 360° connection, expose the shield of the cables. Use a cable tie to attach the knitted metal mesh tube.
 
-![](_img/p0034-04.png){width=638px}
+![](_img/p0034-04.png){width=643px}
 
 **Figure 39: Cabling Methods (IEC)**
 

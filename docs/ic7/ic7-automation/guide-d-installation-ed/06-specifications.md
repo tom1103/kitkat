@@ -109,8 +109,6 @@ _5) If the option Top-entry +KCIT is used, the hole size is 13 mm._
 </table>
 </div>
 
-![](_img/p0055-11.png){width=720px}
-
 <span id="page-56"></span>
 
 **Table 13: Motor Cable Size Recommendations, 380–500 V -** (continued)
@@ -385,8 +383,6 @@ _1) with the mains contactor option_
 <span id="page-63"></span>
 
 <span id="page-64"></span>
-
-![](_img/p0064-00.png){width=131px}
 
 **Danfoss Drives Oy** Runsorintie 7 FIN-65380 Vaasa drives.danfoss.com
 

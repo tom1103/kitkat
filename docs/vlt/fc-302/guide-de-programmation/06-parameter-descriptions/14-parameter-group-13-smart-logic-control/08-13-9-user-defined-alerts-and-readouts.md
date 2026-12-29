@@ -138,8 +138,6 @@ Select the event that triggers the user-defined action and message.
 </table>
 </div>
 
-![](../../_img/p0488-07.png){width=701px}
-
 <span id="page-489"></span>
 
 <div class="pdf-table">
@@ -194,8 +192,6 @@ Select the action that the drive performs when the event defined in parameter 13
 <tr><td>[3]</td><td>Freeze output &amp; warn</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0489-06.png){width=720px}
 
 <span id="page-490"></span>
 

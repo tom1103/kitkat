@@ -27,9 +27,7 @@ Illustration 4.1 Automation Studio
 
 2. Sélectionner un fichier XDD pour que Automation Studio l'importe dans sa bibliothèque. Pour enregistrer de nouvelles informations, sélectionner le menu [Enregistrer tout] ou l'icône à plusieurs disquettes.
 
-![](_img/p0017-14.png){width=9px}
-
-![](_img/p0017-15.png){width=274px}
+![](_img/p0017-14.png){width=289px}
 
 Illustration 4.2 Sélection du fichier XDD
 
@@ -49,9 +47,7 @@ Illustration 4.3 Ouvrir POWERLINK
 
 2. Cliquer droit sur l'icône réseau et sélectionner [Insérer].
 
-![](_img/p0018-04.png){width=9px}
-
-![](_img/p0018-05.png){width=276px}
+![](_img/p0018-04.png){width=291px}
 
 Illustration 4.4 Aperçu physique
 

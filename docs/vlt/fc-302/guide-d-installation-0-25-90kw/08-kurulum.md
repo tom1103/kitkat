@@ -210,11 +210,9 @@ l Sınıf 20 motor aşırı yük koruması sağlamak çn ETR şlevn�
 
 Tedark edlen öğelern ve ürün etketndek blglern sparşle eşleştğn doğrulayın. Ürün etket sürücünün dışındadır. Model kodunu, kod numarasını, ser numarasını ve üretm tarhn ürün etketndek 2D koddan almak çn Data Matrx ECC 200 uyumlu br barkod okuyucu kullanın.
 
-![](_img/p0061-04.png){width=682px}
+![](_img/p0061-04.png){width=729px}
 
 Şekl **1: Ürün Etket Örneğ**
-
-![](_img/p0061-06.png){width=696px}
 
 ## 1.8 EMC Uyumlu Kurulum
 

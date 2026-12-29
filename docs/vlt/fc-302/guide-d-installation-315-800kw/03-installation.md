@@ -218,7 +218,7 @@ Vérifier que les éléments fournis et les informations figurant sur l’étiqu
 
 <span id="page-23"></span>
 
-![](_img/p0023-03.png){width=568px}
+![](_img/p0023-03.png){width=621px}
 
 - 1 Code type 2 Référence et numéro de série 3 Dimensionnement puissance 4 Entrées/sorties tension, fréquence et courant 5 Classe de protection du variateur 6 Taille du boîtier de protection 7 Code 2D 8 Étiquette du produit avec temps de décharge
 

@@ -158,11 +158,7 @@ _2) The number of option slots varies between frames. For details, see 7.3.2 Opt
 
 ###### See <u>Figure 4</u> for an illustration of the control unit mechanics.
 
-![](_img/p0025-06.png){width=253px}
-
-![](_img/p0025-07.png){width=56px}
-
-![](_img/p0025-08.png){width=55px}
+![](_img/p0025-06.png){width=471px}
 
 ![](_img/p0025-09.png){width=10px}
 
@@ -173,8 +169,6 @@ _2) The number of option slots varies between frames. For details, see 7.3.2 Opt
 - 3 Option placed in slot C
 
 - 2 Interface board 4 Option connectors
-
-![](_img/p0025-14.png){width=720px}
 
 <span id="page-26"></span>
 

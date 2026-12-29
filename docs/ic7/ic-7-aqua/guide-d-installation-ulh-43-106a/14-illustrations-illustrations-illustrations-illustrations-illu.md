@@ -1,8 +1,6 @@
 # Illustrations /  Illustrations  /  Illustrations  /  Illustrations  /  Illustrations  / Illustrations  / Illustrations /  Illustrations  /  Illustrations  /  Illustrations  / Illustrations  /  Illustrations  / Illustrations
 
-![](_img/p0056-03.png){width=10px}
-
-![](_img/p0056-04.png){width=682px}
+![](_img/p0056-03.png){width=687px}
 
 <span id="page-57"></span>
 
@@ -28,9 +26,7 @@
 
 ![](_img/p0061-01.png){width=204px}
 
-![](_img/p0061-02.png){width=582px}
-
-![](_img/p0061-03.png){width=463px}
+![](_img/p0061-02.png){width=595px}
 
 ![](_img/p0061-04.png){width=8px}
 
@@ -44,15 +40,9 @@
 
 <span id="page-63"></span>
 
-![](_img/p0063-02.png){width=10px}
+![](_img/p0063-02.png){width=33px}
 
-![](_img/p0063-03.png){width=297px}
-
-![](_img/p0063-04.png){width=250px}
-
-![](_img/p0063-05.png){width=318px}
-
-![](_img/p0063-06.png){width=633px}
+![](_img/p0063-03.png){width=638px}
 
 <span id="page-64"></span>
 
@@ -60,9 +50,9 @@
 
 <span id="page-65"></span>
 
-![](_img/p0065-02.png){width=606px}
+![](_img/p0065-02.png){width=626px}
 
-![](_img/p0065-03.png){width=596px}
+![](_img/p0065-03.png){width=626px}
 
 <span id="page-66"></span>
 

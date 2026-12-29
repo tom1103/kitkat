@@ -44,7 +44,7 @@ The standard ISO 10816/20816 states the recommendation for vibration monitoring.
 
 The turbulence of the pump, that is the cavitation signature, is mapped during baseline for a pump running at different speeds in normal operating conditions. During monitoring, the cavitation signature increases heavily when cavitation occurs. In this example, cavitation starts from a speed higher than 3000 RPM. As soon as the signature level crosses the imposed thresholds, an event is generated as warning.
 
-![](_img/p0025-04.png){width=682px}
+![](_img/p0025-04.png){width=691px}
 
 **Figure 9: Cavitation Signature Level**
 

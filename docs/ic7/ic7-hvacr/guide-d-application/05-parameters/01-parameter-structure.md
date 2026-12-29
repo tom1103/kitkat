@@ -46,7 +46,7 @@ The detailed structure and hierarchy within the parameter groups can vary, depen
 
 <span id="page-95"></span>
 
-![](../_img/p0095-01.png){width=550px}
+![](../_img/p0095-01.png){width=557px}
 
 *Depending on the hardware configuration
 

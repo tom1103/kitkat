@@ -82,8 +82,6 @@ Set the output phase sequence of the panel unit. This function virtually swaps t
 </table>
 </div>
 
-![](../../_img/p0259-17.png){width=720px}
-
 <span id="page-260"></span>
 
 <div class="pdf-table">

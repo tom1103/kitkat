@@ -35,8 +35,6 @@ La valeur du temps d’intégration du contrôleur de sauvegarde cinétique perm
 </table>
 </div>
 
-![](../_img/p0649-17.png){width=720px}
-
 <span id="page-650"></span>
 
 Type de données : Uint16 Changement pendant Vrai l’exploitation :
@@ -161,8 +159,6 @@ Afficher le courant du moteur mesuré lorsque l’événement enregistré s’es
 <tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
 </table>
 </div>
-
-![](../_img/p0651-17.png){width=720px}
 
 <span id="page-652"></span>
 
@@ -441,8 +437,6 @@ Utiliser ce paramètre pour configurer le sous-masque de l’option.
 </table>
 </div>
 
-![](../_img/p0655-17.png){width=720px}
-
 <span id="page-656"></span>
 
 Utiliser ce paramètre pour définir la passerelle par défaut pour IPv6.
@@ -514,8 +508,6 @@ Sélectionner le profil pour publier les données sur le protocole IoT sélectio
 <tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 64, tableau [8]</td></tr>
 </table>
 </div>
-
-![](../_img/p0656-17.png){width=701px}
 
 <span id="page-657"></span>
 

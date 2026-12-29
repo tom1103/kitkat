@@ -174,8 +174,6 @@ Set the threshold for detecting a actuator fault. A lower value increases sensit
 </table>
 </div>
 
-![](../../_img/p0268-19.png){width=701px}
-
 <span id="page-269"></span>
 
 ### P 5.38.1.4 Feedback Terminal
@@ -330,8 +328,6 @@ Indicates if a actuator fault has been detected.
 </table>
 </div>
 
-![](../../_img/p0270-19.png){width=701px}
-
 <span id="page-271"></span>
 
 <div class="pdf-table">
@@ -410,8 +406,6 @@ Set the threshold for detecting a actuator fault. A lower value increases sensit
 <tr><td><strong>Parameter Number:</strong></td><td>6660</td><td><strong>Unit:</strong></td><td>%</td></tr>
 </table>
 </div>
-
-![](../../_img/p0271-20.png){width=720px}
 
 <span id="page-272"></span>
 

@@ -106,8 +106,6 @@ Only visible if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR.
 </table>
 </div>
 
-![](../../_img/p0111-05.png){width=362px}
-
 Select the used type of thermistor sensor.
 
 <div class="pdf-table">

@@ -619,8 +619,6 @@ Danfoss recommends using Danfoss filters with iC7-Aqua frequency converters. For
 </table>
 </div>
 
-![](_img/p0199-08.png){width=720px}
-
 <span id="page-200"></span>
 
 **Table 114: Selection Table for Advanced Harmonic Filter OF7P2, 440–480 V, 60 Hz Supply -** (continued)
@@ -868,8 +866,6 @@ For filters not included in table <u>Table 120, contact Danfoss.</u>
 </table>
 </div>
 
-![](_img/p0204-10.png){width=701px}
-
 <span id="page-205"></span>
 
 **Table 122: Code Numbers for Ordering Options and Accessories -** (continued)
@@ -1044,8 +1040,6 @@ Parts that may need to be replaced during the lifetime of the drive are availabl
 <span id="page-209"></span>
 
 <span id="page-210"></span>
-
-![](_img/p0210-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

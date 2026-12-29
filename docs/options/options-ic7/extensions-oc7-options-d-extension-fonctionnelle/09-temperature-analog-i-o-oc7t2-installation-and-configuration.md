@@ -47,8 +47,6 @@ _1) The designations in parentheses indicate terminal addressing in software._
 
 <span id="page-103"></span>
 
-Functional Extension Options > Operating Guide > Temperature & Analog I/O OC7T2 Installation and Configuration
-
 **Table 64: Technical Specifications for Temperature & Analog I/O OC7T2 -** (continued)
 
 <div class="pdf-table">
@@ -192,8 +190,6 @@ Shows the actual value of the terminal.
 <tr><td><strong>Parameter Number:</strong></td><td>8056</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](_img/p0105-12.png){width=720px}
 
 <span id="page-106"></span>
 
@@ -677,8 +673,6 @@ Set the maximum value of the physical terminal.
 <tr><td><strong>Parameter Number:</strong></td><td>8063</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](_img/p0111-20.png){width=720px}
 
 <span id="page-112"></span>
 

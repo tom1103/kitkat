@@ -515,7 +515,7 @@ Erreur max. 0,5 % de l'échelle totale 100 Hz
 
 Les entrées analogiques sont isolées galvaniquement de la tension d'alimentation (PELV) et d'autres bornes haute tension.
 
-![](_img/p0049-06.png){width=302px}
+![](_img/p0049-06.png){width=307px}
 
 **Illustration 7.1 Isolation PELV**
 

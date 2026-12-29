@@ -4,9 +4,7 @@
 
 **Figure 111: BWD250xxx, Top View**
 
-![](../../_img/p0160-04.png){width=348px}
-
-![](../../_img/p0160-05.png){width=356px}
+![](../../_img/p0160-04.png){width=702px}
 
 ![](../../_img/p0160-06.png){width=682px}
 

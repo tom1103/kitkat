@@ -29,8 +29,6 @@ Set a delay before the cooling monitor issues a fault. Only valid if fault is se
 </table>
 </div>
 
-![](../../_img/p0184-15.png){width=701px}
-
 <span id="page-185"></span>
 
 <div class="pdf-table">
@@ -102,8 +100,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0185-18.png){width=720px}
 
 <span id="page-186"></span>
 
@@ -486,8 +482,6 @@ Select the temperature sensor input for the temperature protection.
 <tr><td><strong>Parameter Number:</strong></td><td>5218</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0190-21.png){width=701px}
 
 <span id="page-191"></span>
 

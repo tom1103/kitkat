@@ -24,8 +24,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0278-17.png){width=701px}
-
 <span id="page-279"></span>
 
 <div class="pdf-table">
@@ -416,8 +414,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Positive Direction</td><td>Movement always in the positive direction, even if it means crossing the minimum or maximum position.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0284-14.png){width=701px}
 
 <span id="page-285"></span>
 

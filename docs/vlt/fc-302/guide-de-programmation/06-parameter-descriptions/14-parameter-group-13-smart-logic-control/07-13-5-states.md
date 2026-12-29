@@ -32,8 +32,6 @@
 </table>
 </div>
 
-![](../../_img/p0455-05.png){width=720px}
-
 <span id="page-456"></span>
 
 <div class="pdf-table">
@@ -117,8 +115,6 @@
 </table>
 </div>
 
-![](../../_img/p0457-02.png){width=720px}
-
 <span id="page-458"></span>
 
 <div class="pdf-table">
@@ -145,8 +141,6 @@
 <tr><td>[232]</td><td>Logic rule 6</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0458-02.png){width=701px}
 
 <span id="page-459"></span>
 
@@ -226,8 +220,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 </table>
 </div>
 
-![](../../_img/p0460-02.png){width=701px}
-
 <span id="page-461"></span>
 
 <div class="pdf-table">
@@ -261,8 +253,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 </table>
 </div>
 
-![](../../_img/p0461-02.png){width=720px}
-
 <span id="page-462"></span>
 
 <div class="pdf-table">
@@ -280,8 +270,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[131]</td><td>Deact. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the speed mode and activates the option selected in parameter 1-00 Configuration Mode.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0462-02.png){width=701px}
 
 <span id="page-463"></span>
 
@@ -330,8 +318,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0463-03.png){width=720px}
 
 <span id="page-464"></span>
 
@@ -483,8 +469,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 </table>
 </div>
 
-![](../../_img/p0467-06.png){width=720px}
-
 <span id="page-468"></span>
 
 <div class="pdf-table">
@@ -523,8 +507,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[62]</td><td>Counter A (up)</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0468-02.png){width=701px}
 
 <span id="page-469"></span>
 
@@ -582,8 +564,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[1]</td><td>True</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0470-03.png){width=701px}
 
 <span id="page-471"></span>
 
@@ -828,8 +808,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 </table>
 </div>
 
-![](../../_img/p0477-02.png){width=720px}
-
 <span id="page-478"></span>
 
 <div class="pdf-table">
@@ -869,8 +847,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[11]</td><td>Below speed low</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0478-03.png){width=701px}
 
 <span id="page-479"></span>
 
@@ -951,8 +927,6 @@ Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or 
 
 [91] ATEX ETR cur. alarm Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If _alarm 166, ATEX ETR freq.lim.alarm_ is active, the output is 1. [92] ATEX ETR freq. warning Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If _alarm 163, ATEX ETR cur.lim.warning_ is active, the output is 1. [93] ATEX ETR freq. alarm Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If _warning 165, ATEX ETR freq.lim.warning_ is active, the output is 1. [94] RS Flipflop 0 See parameter group 13-1* Comparators. [95] RS Flipflop 1 See parameter group 13-1* Comparators. [96] RS Flipflop 2 See parameter group 13-1* Comparators. [97] RS Flipflop 3 See parameter group 13-1* Comparators. [98] RS Flipflop 4 See parameter group 13-1* Comparators. [99] RS Flipflop 5 See parameter group 13-1* Comparators.
 
-![](../../_img/p0480-04.png){width=701px}
-
 <span id="page-481"></span>
 
 <div class="pdf-table">
@@ -979,8 +953,6 @@ Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or 
 <tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0481-02.png){width=720px}
 
 <span id="page-482"></span>
 
@@ -1060,8 +1032,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[31]</td><td>Start timer 2</td><td>Starts timer 2, see parameter 13-20 SL Controller Timer for further description.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0483-02.png){width=720px}
 
 <span id="page-484"></span>
 

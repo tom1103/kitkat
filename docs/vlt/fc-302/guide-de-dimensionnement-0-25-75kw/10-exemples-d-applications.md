@@ -28,10 +28,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-148"></span>
 
-##### Exemples d'applications
-
-##### Manuel de configuration
-
 ![](_img/p0148-03.png){width=649px}
 
 *Tableau 10.4 Référence de vitesse analogique (courant)*
@@ -43,10 +39,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 *Illustration 10.2 Démarrage par impulsion/arrêt*
 
 <span id="page-149"></span>
-
-##### Exemples d'applications
-
-##### Manuel de configuration
 
 ![](_img/p0149-03.png){width=649px}
 
@@ -71,8 +63,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 **Tableau 10.11 Raccordement du réseau RS-485**
 
 <span id="page-151"></span>
-
-#### Manuel de configuration
 
 ![](_img/p0151-03.png){width=649px}
 

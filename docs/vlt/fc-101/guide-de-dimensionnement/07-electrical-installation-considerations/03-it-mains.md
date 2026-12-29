@@ -16,8 +16,6 @@ On IP20/Open type, 200–240 V, 0.25–11 kW (0.33–15 hp) and 380–480 V, IP2
 
 ## 1 EMC screw
 
-![](../_img/p0052-14.png){width=364px}
-
 On 400 V, 30–90 kW (40–125 hp) and 600 V units, set parameter 14-50 RFI Filter to [0] Off when operating in IT mains.
 
 For IP54, 400 V, 0.75–18.5 kW (1.0–25 hp) units, the EMC screw is inside the drive, as shown in Figure 50.

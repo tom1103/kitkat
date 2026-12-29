@@ -212,7 +212,7 @@ l To provide class 20 motor overload protection, enable the ETR function. See th
 
 Verify that the items supplied and the information on the product label match the order. The product label is on the exterior of the drive. Use a Data Matrix ECC 200 compatible barcode reader to obtain the model code, code number, serial number, and manufacture date from the 2D code on the product label.
 
-![](_img/p0007-18.png){width=568px}
+![](_img/p0007-18.png){width=621px}
 
 - 1 Type code 2 Part number and serial number 3 Power rating 4 Input/output voltage, frequency, and current 5 Enclosure protection rating 6 Enclosure size 7 2D code 8 Product label with discharge time
 

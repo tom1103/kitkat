@@ -97,8 +97,6 @@ Select a variable for display in line 1, left position.
 </table>
 </div>
 
-![](../../_img/p0053-02.png){width=720px}
-
 <span id="page-54"></span>
 
 <div class="pdf-table">
@@ -170,8 +168,6 @@ Select a variable for display in line 1, left position.
 </table>
 </div>
 
-![](../../_img/p0055-02.png){width=720px}
-
 <span id="page-56"></span>
 
 <div class="pdf-table">
@@ -214,8 +210,6 @@ Select a variable for display in line 1, left position.
 </table>
 </div>
 
-![](../../_img/p0056-02.png){width=701px}
-
 <span id="page-57"></span>
 
 <div class="pdf-table">
@@ -245,8 +239,6 @@ Select a variable for display in line 1, left position.
 <tr><td>[3111]</td><td>Bypass running hours</td><td>Shows the number of hours in which the motor has run in bypass mode. The counter can be reset in parameter 15-07 Reset Running Hours Counter. The value is saved when the drive is turned off.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0057-02.png){width=720px}
 
 <span id="page-58"></span>
 
@@ -320,8 +312,6 @@ Select a variable for display in line 1, left position.
 <tr><td>[4591]</td><td>Load [%]</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0059-02.png){width=720px}
 
 <span id="page-60"></span>
 

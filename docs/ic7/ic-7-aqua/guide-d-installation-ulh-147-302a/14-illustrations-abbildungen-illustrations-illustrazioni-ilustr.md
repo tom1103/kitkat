@@ -1,10 +1,6 @@
 # Illustrations /  Abbildungen  /  Illustrations  /  Illustrazioni  /  Ilustrações  / Ilustraciones  / 图表 /  Ilustracje  /  Obrázky  /  Illusztrációk  /  Ilustrații  / Εικόνες  / ه حص و الرسوم ال
 
-![](_img/p0056-02.png){width=8px}
-
-![](_img/p0056-03.png){width=10px}
-
-![](_img/p0056-04.png){width=682px}
+![](_img/p0056-02.png){width=687px}
 
 <span id="page-57"></span>
 
@@ -28,7 +24,7 @@
 
 <span id="page-61"></span>
 
-![](_img/p0061-01.png){width=12px}
+![](_img/p0061-01.png){width=33px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -44,15 +40,11 @@
 
 <span id="page-62"></span>
 
-![](_img/p0062-01.png){width=273px}
-
-![](_img/p0062-02.png){width=589px}
-
-![](_img/p0062-03.png){width=582px}
+![](_img/p0062-01.png){width=648px}
 
 <span id="page-63"></span>
 
-![](_img/p0063-02.png){width=10px}
+![](_img/p0063-02.png){width=33px}
 
 **FA10b**
 
@@ -72,13 +64,9 @@
 
 <span id="page-67"></span>
 
-![](_img/p0067-01.png){width=319px}
-
-![](_img/p0067-02.png){width=8px}
+![](_img/p0067-01.png){width=650px}
 
 ### FB10b/FK10b
-
-![](_img/p0067-04.png){width=644px}
 
 <span id="page-68"></span>
 
@@ -86,9 +74,9 @@
 
 <span id="page-69"></span>
 
-![](_img/p0069-02.png){width=606px}
+![](_img/p0069-02.png){width=626px}
 
-![](_img/p0069-03.png){width=596px}
+![](_img/p0069-03.png){width=626px}
 
 <span id="page-70"></span>
 

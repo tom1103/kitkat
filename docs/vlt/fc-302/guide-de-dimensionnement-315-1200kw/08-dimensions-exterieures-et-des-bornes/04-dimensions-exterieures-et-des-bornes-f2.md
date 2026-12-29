@@ -28,9 +28,7 @@
 
 <span id="page-89"></span>
 
-![](../_img/p0089-03.png){width=262px}
-
-![](../_img/p0089-04.png){width=649px}
+![](../_img/p0089-03.png){width=654px}
 
 ### Illustration 8.31 Dimensions de la borne de l'armoire de l'onduleur F2/F4, vue latérale
 

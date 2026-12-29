@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=137px}
-
 iC7-HVACR Bypass PK11–PK12 (1.3–43 A)
 
 ### Installation Guide

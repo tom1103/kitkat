@@ -210,9 +210,7 @@ Se reporter à l’ pour un exemple sur la façon de garantir une installation c
 
 <span id="page-80"></span>
 
-![](_img/p0080-02.png){width=534px}
-
-![](_img/p0080-03.png){width=329px}
+![](_img/p0080-02.png){width=604px}
 
 **Illustration 39: Exemple d’installation conforme aux exigences CEM**
 
@@ -600,7 +598,7 @@ Sur les moteurs sans isolation de phase, papier ou autre renforcement d’isolat
 
 **Illustration 47: Raccordement réseau, moteur et mise à la terre des unités triphasées (exemple de MA02a)**
 
-![](_img/p0091-04.png){width=706px}
+![](_img/p0091-04.png){width=712px}
 
 ### 7.10.2 Raccordement du moteur
 
@@ -783,7 +781,7 @@ Pour éviter les parasites CEM sur la communication série, la borne 61 est mise
 
 <span id="page-97"></span>
 
-![](_img/p0097-01.png){width=706px}
+![](_img/p0097-01.png){width=712px}
 
 **Illustration 57: Connexion à la répartition de la charge et au frein**
 

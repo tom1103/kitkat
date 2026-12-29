@@ -28,13 +28,7 @@ My Personal Menu allows direct access to up to 50 user-selectable parameters.
 
 The LCP can be detached and used to copy settings to other Refrigeration Drives in the system. It can also be
 
-![](_img/p0020-06.png){width=150px}
-
-![](_img/p0020-07.png){width=141px}
-
-![](_img/p0020-08.png){width=140px}
-
-![](_img/p0020-09.png){width=216px}
+![](_img/p0020-06.png){width=474px}
 
 <span id="page-21"></span>
 
@@ -288,7 +282,7 @@ Because of the high-density integration, the tight housings of the VLT® Refrige
 
 The VLT® Refrigeration Drive is also available with a mains switch option. This switch interrupts the mains supply and has a free useable auxiliary contact.
 
-![](_img/p0028-09.png){width=167px}
+![](_img/p0028-09.png){width=223px}
 
 Motor and power cables are mounted securely through glands in the base plate.
 
@@ -330,7 +324,7 @@ Eliminating airflow over the electronics increases drive lifetime as contaminant
 
 Back channel cooling minimizes heat loss while increasing energy efficiency, a significant benefit for high power drives.
 
-![](_img/p0029-16.png){width=305px}
+![](_img/p0029-16.png){width=426px}
 
 <span id="page-30"></span>
 
@@ -382,7 +376,7 @@ Sainsbury’s stores, amongst the leading supermarket chain in the United Kingdo
 
 VLT® Refrigeration Drives FC 103 are applied on screw compressors and evaporator fans.
 
-![](_img/p0032-11.jpg){width=442px}
+![](_img/p0032-11.jpg){width=736px}
 
 **VLT® drives are employed to keep correct and constant temperature in Maersk containers. Compact design, high efficiency, extreme reliability and dedicated refrigeration features are necessary for drives to operate cooling containers at sea and in trains and trucks all over the world. The quality of the cargo depends on it.**
 
@@ -390,7 +384,7 @@ Maersk Containers, Denmark
 
 <span id="page-33"></span>
 
-![](_img/p0033-00.png){width=209px}
+![](_img/p0033-00.jpg){width=483px}
 
 ## Corman, Belgium
 
@@ -406,15 +400,13 @@ Grupo Bimbo, S.A.B. de C.V.  is the largest Mexican-owned baking company, with o
 
 The company has used and trusted Danfoss products for a long time. At the Hazpan plant in Mexico Bimbo applied a VLT® frequency converter to control an 200kW ammonium cooling compressor – the investment payed back in two years.
 
-![](_img/p0033-08.png){width=209px}
-
 ## Versacold Group, Canada
 
 The Versacold Group operates approximately 24 large cold storage and distribution facilities across Canada and the Pacific Northwest, United States.
 
 The warehouses are refrigerated by VLT® drives and provide storage for a variety of pharmaceutical and retailwholesale grocery chains, contributing to improved quality of life in large metropolitan areas and small villages throughout North America.
 
-![](_img/p0033-12.png){width=210px}
+![](_img/p0033-12.png){width=216px}
 
 ## CUB Yatala brewery, Australia
 
@@ -511,7 +503,7 @@ On the 68 (P+) and 69 (N-) terminals’ RS 485 interface, the drive can be contr
 
 ## 3 phases
 
-![](_img/p0036-02.png){width=701px}
+![](_img/p0036-02.png){width=706px}
 
 n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – available in US only n IP54/Type 12 n IP55/Type 12 n IP66/NEMA 4X
 
@@ -597,8 +589,6 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 
 <span id="page-38"></span>
 
-## VLT® Refrigeration Drive 3 x 380-480 V AC
-
 |**I**|**P20/Chassis**<sup>**4)**</sup>|||**A2**||||**A3**|
 |---|---|---|---|---|---|---|---|---|
 |**Enclosure**<br>**IP55/Type 12, IP**|**66/NEMA 4X**|||**A4 + A5**||||**A5**|
@@ -641,8 +631,6 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 
 <span id="page-39"></span>
 
-## VLT® Refrigeration Drive 3 x 380-480 V AC
-
 |**Enclosure**<br>**I**<br>**IP21/Type 1,**<br>**IP**|**P20/Chassis**<sup>**5)**</sup><br>**IP55/Type 12**<br>**66/NEMA 4X**||**B3**<br>**B1**|||**B4**<br>**B2**||
 |---|---|---|---|---|---|---|---|
 |||**P11K**|**P15K**|**P18K**|**P22K**||**P30K**|
@@ -674,8 +662,6 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 |**IP21/Type 1, IP55/Type 12, IP66/NEMA 4X**|[kg]|23|2|3||27||
 
 <span id="page-40"></span>
-
-## VLT® Refrigeration Drive 3 x 380-480 V AC
 
 |**Enclosure**<br>**I**<br>**IP21/Type 1,**<br>**IP**|**P20/Chassis**<sup>**5)**</sup><br>**IP55/Type 12**<br>**66/NEMA 4X**|**B4**|**C3**<br>**C1**||**C**<br>**C**|**4**<br>**2**|
 |---|---|---|---|---|---|---|
@@ -713,15 +699,11 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 
 > **2) The typical power loss is at normal load conditions and expected to be within ± 15 % (tolerance relates to variations in voltage and cable conditions). Values are based on a typical motor ef** fi **ciency. Lower ef** fi **ciency motors will also add to the power loss in the frequency converter and vice versa. If the switching frequency is raised from nominal, the power losses may rise signif** i **cantly. LCP and typical control card power consumptions are included. Further options and customer load may add up to 30 W to the losses. (Though typically only 4 W extra for a fully loaded control card or options for slot A or slot B, each). Although measurements are made with state of the art equipment, some measurement inaccuracy must be allowed for (± 5 %).**
 
-> **3) Measured using 5 m screened motor cables at rated load and rated frequency.**
-
 > **4) Enclosure types A2 + A3 can be converted to IP21 using a conversion kit. See also Mechanical mounting and IP21/Type 1 enclosure kit in the Design Guide.**
 
 > **5) Enclosure types B3 + B4 and C3 + C4 can be converted to IP21 using a conversion kit. See also Mechanical mounting and IP21/Type 1 enclosure kit in the Design Guide.**
 
 <span id="page-41"></span>
-
-## VLT® Refrigeration Drive 3 x 380-480 V AC
 
 ||**IP20**||**D3h**|||**D4h**|||**E2**||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -767,8 +749,6 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 > **6) Additional frame size weights are as follows: D5h – 166 (255) / D6h – 129 (285) / D7h – 200 (440) / D8h – 225 (496). Weights are in kg (lbs).**
 
 <span id="page-42"></span>
-
-## VLT® Refrigeration Drive 3 x 525-600 V AC
 
 |**Enclosure**<br>**IP20/Chassis**<br>|**, IP21/Type 1**<br>**IP55/Type 12**||**A3**||**A5**|**A**|**3**||
 |---|---|---|---|---|---|---|---|---|
@@ -831,8 +811,6 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 
 <span id="page-43"></span>
 
-## VLT® Refrigeration Drive 3 x 525-600 V AC
-
 ||**IP20/Chassis**||**C3**|||**C4**|
 |---|---|---|---|---|---|---|
 |**Enclosure**<br>**IP21/Type 1,**<br>**IP**|**IP55/Type 12**<br>**66/NEMA 4X**||**C1**|||**C2**|
@@ -867,8 +845,6 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 |**IP21/Type 1, IP55/Type 12, IP66/NEMA 4X**|[kg]||45|||65|
 
 <span id="page-44"></span>
-
-## VLT® Refrigeration Drive 3 x 525-690 V AC
 
 ||**IP20**|||**D3h**||||**D**|**4h**||
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -924,8 +900,6 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 
 <span id="page-45"></span>
 
-## VLT® Refrigeration Drive 3 x 525-690 V AC
-
 ||**IP00**||**E2**||||
 |---|---|---|---|---|---|---|
 |**Enclosure**|**IP21, IP54**||**E1**||||
@@ -973,15 +947,11 @@ n IP00/Chassis n IP20/Chassis n IP21/Type 1 n IP21 with upgrade kit – availabl
 
 ## Dimensions and air flow
 
-![](_img/p0046-01.png){width=52px}
+![](_img/p0046-01.png){width=308px}
 
 A2 IP20
 
-![](_img/p0046-03.png){width=108px}
-
-![](_img/p0046-04.png){width=104px}
-
-![](_img/p0046-05.png){width=65px}
+![](_img/p0046-04.png){width=410px}
 
 A3 with IP21/Type 12 NEMA 1 Kit
 
@@ -991,7 +961,7 @@ A4 IP55 with mains disconnect
 
 B3 IP20
 
-![](_img/p0046-10.png){width=687px}
+![](_img/p0046-10.png){width=794px}
 
 B4 IP20
 

@@ -41,12 +41,6 @@
 
 <span id="page-32"></span>
 
-![](_img/p0032-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Spécifications
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td>MCD6-0020B~MCD6-0129B</td><td>IP20</td></tr>
@@ -86,5 +80,3 @@ Durée de vie opérationnelle attendue
 100 000 exploitations
 
 <span id="page-33"></span>
-
-![](_img/p0033-03.png){width=68px}

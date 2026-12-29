@@ -11,12 +11,6 @@
 
 <span id="page-96"></span>
 
-![](../_img/p0096-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 **Tableau 99: 5-2 – Tps déséq.courant**
 
 <div class="pdf-table">
@@ -91,10 +85,6 @@
 
 <span id="page-97"></span>
 
-![](../_img/p0097-02.png){width=68px}
-
-## Paramètres programmables
-
 **Tableau 107: 5-10 – Tempo. surtension**
 
 <div class="pdf-table">
@@ -168,12 +158,6 @@
 </div>
 
 <span id="page-98"></span>
-
-![](../_img/p0098-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 **Tableau 115: 5-18 – Ordre des phases**
 

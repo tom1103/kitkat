@@ -254,8 +254,6 @@ Select the function from the available digital output range and the additional o
 </table>
 </div>
 
-![](../../_img/p0239-07.png){width=720px}
-
 <span id="page-240"></span>
 
 <div class="pdf-table">
@@ -339,8 +337,6 @@ Select the function from the available digital output range and the additional o
 |[85]|SL digital output F||
 |[90]|kWh counter pulse||
 |[96]|Reverse after ramp||
-
-![](../../_img/p0241-03.png){width=720px}
 
 <span id="page-242"></span>
 
@@ -464,8 +460,6 @@ This parameter is active when option module VLT® General Purpose I/O MCB 101 is
 </table>
 </div>
 
-![](../../_img/p0244-10.png){width=701px}
-
 <span id="page-245"></span>
 
 <div class="pdf-table">
@@ -551,8 +545,6 @@ This parameter is active when option module VLT® General Purpose I/O MCB 101 is
 |[96]|Reverse after ramp||
 
 NOTE: This option is only available in FC 302 with IMC software 48.1X or newer.
-
-![](../../_img/p0246-03.png){width=701px}
 
 <span id="page-247"></span>
 

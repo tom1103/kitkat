@@ -47,8 +47,6 @@ Shows the value received in PCD3 of the fieldbus telegram.
 </table>
 </div>
 
-![](../_img/p0595-19.png){width=701px}
-
 <span id="page-596"></span>
 
 <div class="pdf-table">

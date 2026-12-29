@@ -118,8 +118,6 @@ Shows the set positioning deceleration in position units per second².
 </table>
 </div>
 
-![](../../_img/p0273-19.png){width=720px}
-
 <span id="page-274"></span>
 
 ## 8.7.13.2 Group 5.13.2 Position Feedback
@@ -274,8 +272,6 @@ Set the number of motor rotations for moving the distance set as Position Unit N
 <tr><td><strong>Parameter Number:</strong></td><td>771</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0275-19.png){width=720px}
 
 <span id="page-276"></span>
 

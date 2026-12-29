@@ -120,8 +120,6 @@ Chaque extension fonctionnelle porte une étiquette de produit qui contient des 
 
    - **6** Numéro de commande identifiant le kit d’option commandé
 
-![](_img/p0127-04.png){width=362px}
-
 - **7** Marquages de conformité et d’homologation (s’ils ne sont pas couverts par les homologations des variateurs)
 
 Pour plus de détails, se reporter à la documentation des options.
@@ -451,8 +449,6 @@ Pour un fonctionnement dans des conditions stressantes, Danfoss propose le servi
 </table>
 </div>
 
-![](_img/p0136-14.png){width=702px}
-
 <span id="page-137"></span>
 
 **Tableau 56: Programme de maintenance pour les variateurs de fréquence à refroidissement par air - (suite)**
@@ -474,8 +470,6 @@ Pour un fonctionnement dans des conditions stressantes, Danfoss propose le servi
 <tr><td>Vibration</td><td>1 an</td><td>–</td><td>Vérifier l’absence de vibrations ou de bruits anormaux provenant du variateur pour s’assurer que l’environnement est stable pour les composants électroniques.</td></tr>
 </table>
 </div>
-
-![](_img/p0137-03.png){width=702px}
 
 <span id="page-138"></span>
 

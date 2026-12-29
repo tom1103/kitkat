@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Manuel d’utilisation VLT<sup>®</sup> HVAC Drive FC 102 110-400 kW, tailles de boîtier D1h-D8h
 
 ![](_img/p0001-03.png){width=794px}

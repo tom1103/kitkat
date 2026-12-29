@@ -378,8 +378,6 @@ Control input and outputs are galvanically isolated from supply voltage (PELV) a
 
 <span id="page-17"></span>
 
-iC7-Aqua and iC7-HVACR Functional Safety > Operating Guide > Functional Safety with STO, Not Upgradable (+BEG1)
-
 **Table 9: 24 V Digital Input for STO Input -** (continued)
 
 <div class="pdf-table">
@@ -460,8 +458,6 @@ Check the operating conditions for each drive from the product-specific design g
 <span id="page-19"></span>
 
 <span id="page-20"></span>
-
-![](_img/p0020-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

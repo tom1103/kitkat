@@ -128,8 +128,6 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour désactiver le contrôl
 </table>
 </div>
 
-![](../../_img/p0310-02.png){width=701px}
-
 <span id="page-311"></span>
 
 <div class="pdf-table">
@@ -214,8 +212,6 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour désactiver le contrôl
 </table>
 </div>
 
-![](../../_img/p0312-02.png){width=701px}
-
 <span id="page-313"></span>
 
 ## 13-16 RS-FF Operand R
@@ -292,8 +288,6 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour désactiver le contrôl
 <tr><td>[48]</td><td>Touche bas</td><td>[▼]</td></tr>
 </table>
 </div>
-
-![](../../_img/p0314-02.png){width=701px}
 
 <span id="page-315"></span>
 

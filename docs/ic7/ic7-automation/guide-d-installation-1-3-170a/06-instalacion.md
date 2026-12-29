@@ -22,9 +22,7 @@ Con el convertidor de frecuencia se incluyen una guía de instalación rápida y
 
 Asegúrese de que los elementos suministrados y la información de las etiquetas de los productos se correspondan con la confirmación del pedido. La etiqueta del producto se encuentra en la parte superior del convertidor.
 
-![](_img/p0023-15.png){width=387px}
-
-![](_img/p0023-16.png){width=415px}
+![](_img/p0023-15.png){width=431px}
 
 ![](_img/p0023-17.png){width=8px}
 

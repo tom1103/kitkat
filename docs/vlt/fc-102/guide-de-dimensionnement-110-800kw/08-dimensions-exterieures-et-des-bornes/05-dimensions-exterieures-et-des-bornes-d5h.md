@@ -50,9 +50,7 @@
 
 <span id="page-92"></span>
 
-![](../_img/p0092-03.png){width=631px}
-
-![](../_img/p0092-04.png){width=649px}
+![](../_img/p0092-03.png){width=654px}
 
 **Illustration 8.33 Dimensions des bornes D5h avec option freinage (vue frontale)**
 

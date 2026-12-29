@@ -14,8 +14,6 @@ Indique l’état de la procédure d’estimation de l’inertie. 0 = Inactif, 1
 </table>
 </div>
 
-![](../../_img/p0147-09.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">

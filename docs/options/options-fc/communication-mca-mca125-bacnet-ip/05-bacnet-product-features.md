@@ -174,8 +174,6 @@ Parameters for PTU 025 are available without PTU 025 options as well. It is poss
 </table>
 </div>
 
-![](_img/p0039-09.png){width=720px}
-
 <span id="page-40"></span>
 
 **Table 24: Filter Monitoring Objects -** (continued)
@@ -421,8 +419,6 @@ The following list shows the parameters which contain warning log data:
 </table>
 </div>
 
-![](_img/p0044-04.png){width=701px}
-
 <span id="page-45"></span>
 
 **Table 26: BACnet Objects that are Mapped with the Alarm and Warning Logs -** (continued)
@@ -660,7 +656,7 @@ This is where the remote drive is located. This network has no controller, and t
 
 This is where the BMS controller is connected. The IP address of the BMS controller is 192.168.1.10, and the BMS controller also has the BBMD feature. The BBMD uses port number 47808.
 
-![](_img/p0050-12.png){width=682px}
+![](_img/p0050-12.png){width=687px}
 
 **Figure 10: Example with 2 Networks**
 

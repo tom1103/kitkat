@@ -20,8 +20,6 @@
 </table>
 </div>
 
-![](../../_img/p0121-07.png){width=720px}
-
 <span id="page-122"></span>
 
 ![](../../_img/p0122-01.png){width=682px}

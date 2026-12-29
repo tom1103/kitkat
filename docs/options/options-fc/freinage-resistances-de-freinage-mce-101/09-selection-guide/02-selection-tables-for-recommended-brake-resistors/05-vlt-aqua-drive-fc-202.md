@@ -68,8 +68,6 @@
 </table>
 </div>
 
-![](../../_img/p0074-06.png){width=701px}
-
 <span id="page-75"></span>
 
 <div class="pdf-table">
@@ -333,8 +331,6 @@
 </table>
 </div>
 
-![](../../_img/p0080-06.png){width=701px}
-
 <span id="page-81"></span>
 
 <div class="pdf-table">
@@ -377,8 +373,6 @@
 <tr><td>T7</td><td>3.0 (4.0)</td><td>260</td><td>312.5</td><td>270</td><td>1.130</td><td>–</td><td>175U3119</td><td>–</td><td>1.5 (16)</td><td>2.0</td></tr>
 </table>
 </div>
-
-![](../../_img/p0081-06.png){width=720px}
 
 <span id="page-82"></span>
 

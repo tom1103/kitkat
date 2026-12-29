@@ -216,7 +216,7 @@ Vérifier que les éléments fournis et les informations figurant sur l’étiqu
 
 <span id="page-23"></span>
 
-![](_img/p0023-02.png){width=521px}
+![](_img/p0023-02.png){width=653px}
 
 ![](_img/p0023-03.png){width=8px}
 

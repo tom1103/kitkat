@@ -182,8 +182,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0216-20.png){width=701px}
-
 <span id="page-217"></span>
 
 ### P 5.31.1.3.2 Correction Factor
@@ -413,8 +411,6 @@ Select the Dry-Run Response.
 </table>
 </div>
 
-![](../../_img/p0219-20.png){width=720px}
-
 <span id="page-220"></span>
 
 <div class="pdf-table">
@@ -577,8 +573,6 @@ Set the percentage of the setpoint that the pressure can fall below before the E
 <tr><td><strong>Parameter Number:</strong></td><td>6108</td><td><strong>Unit:</strong></td><td>PercentageFromFraction</td></tr>
 </table>
 </div>
-
-![](../../_img/p0221-20.png){width=720px}
 
 <span id="page-222"></span>
 
@@ -1120,8 +1114,6 @@ Select the input to lock or unlock fixed-speed pump 3.
 </table>
 </div>
 
-![](../../_img/p0228-20.png){width=701px}
-
 <span id="page-229"></span>
 
 ### P 5.31.2.3.9 Fixed-Speed Pump 4 Interlock
@@ -1194,8 +1186,6 @@ Set the staging bandwidth that is applied when the variable-speed pump is halted
 <tr><td><strong>Parameter Number:</strong></td><td>5355</td><td><strong>Unit:</strong></td><td>CustomProcessUnit</td></tr>
 </table>
 </div>
-
-![](../../_img/p0229-19.png){width=720px}
 
 <span id="page-230"></span>
 

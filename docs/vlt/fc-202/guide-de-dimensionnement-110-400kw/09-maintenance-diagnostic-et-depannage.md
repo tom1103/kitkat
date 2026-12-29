@@ -191,7 +191,7 @@ Cet avertissement ou cette alarme s'affichent uniquement s'ils ont été program
 
 Outre le texte et le code d’alarme sur le LCP, 3 voyants d’état sont présents.
 
-![](_img/p0091-22.png){width=306px}
+![](_img/p0091-22.png){width=311px}
 
 ||**Voyant d’avertissement**|**Voyant d’alarme**|
 |---|---|---|

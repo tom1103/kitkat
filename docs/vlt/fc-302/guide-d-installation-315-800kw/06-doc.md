@@ -214,7 +214,7 @@ l 要提供 20 类电机过载保护，请启⽤ ETR 功能。有关详细信息
 
 <span id="page-46"></span>
 
-![](_img/p0046-02.png){width=568px}
+![](_img/p0046-02.png){width=621px}
 
    - 2 零件号和序列号
 

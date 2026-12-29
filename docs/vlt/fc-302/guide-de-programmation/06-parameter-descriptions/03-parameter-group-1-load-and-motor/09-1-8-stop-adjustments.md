@@ -71,8 +71,6 @@ Set the speed at which to activate parameter 1-80 Function at Stop.
 </table>
 </div>
 
-![](../../_img/p0116-07.png){width=701px}
-
 <span id="page-117"></span>
 
 <div class="pdf-table">
@@ -112,8 +110,6 @@ The precise-stop function is set up here and enabled from a digital input on ter
 <tr><td>[2]</td><td>Cnt stop w/o reset</td><td>Same as [2] Cnt stop with reset but the number of pulses counted during ramp down to 0 RPM are deducted from the counter value entered in parameter 1-84 Precise Stop Counter Value. This reset function can be used to compensate for the extra distance done during ramping down and to reduce the impacts of gradual wear of mechanical parts.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0117-11.png){width=720px}
 
 <span id="page-118"></span>
 

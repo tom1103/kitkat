@@ -34,7 +34,7 @@ As an alternative to rotor angle detection for a synchronous motor, it is possib
 
 Synchronous motor start from zero speed with DC-Start and parking is shown in the following illustration.
 
-![](../../_img/p0167-03.png){width=438px}
+![](../../_img/p0167-03.png){width=448px}
 
 ![](../../_img/p0167-04.png){width=7px}
 
@@ -86,8 +86,6 @@ Select an input enabling the drive to run.
 <tr><td><strong>Parameter Number:</strong></td><td>103</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0167-18.png){width=720px}
 
 <span id="page-168"></span>
 
@@ -248,7 +246,5 @@ Set the ramp-up time of the current applied during the motor parking function. A
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0169-19.png){width=720px}
 
 <span id="page-170"></span>

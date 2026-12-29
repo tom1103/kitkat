@@ -58,8 +58,6 @@ Une fois l’alimentation appliquée au variateur, ce dernier détecte automatiq
 
 <span id="page-30"></span>
 
-![](_img/p0030-03.png){width=68px}
-
 ## 5.4 Mise en service en mode En ligne
 
 Cette procédure donne un exemple de procédure de mise en service de l’option de sécurité avec le VLT® Motion Control Tool MCT 10. Dans cet exemple :
@@ -90,10 +88,6 @@ Si la fonction STO est inactive (le variateur est opérationnel) lors du démarr
 
 <span id="page-31"></span>
 
-![](_img/p0031-02.png){width=68px}
-
-### Mise en service
-
 ![](_img/p0031-04.png){width=621px}
 
 **5.** Procéder aux autres réglages spécifiques à l’application. **6.** Dans le module Safe Plug-in, cliquer sur Write to Drive.
@@ -114,12 +108,6 @@ Si la fonction STO est inactive (le variateur est opérationnel) lors du démarr
 
 <span id="page-32"></span>
 
-![](_img/p0032-01.png){width=68px}
-
-### Guide d'installation
-
-### Mise en service
-
 ![](_img/p0032-04.png){width=620px}
 
 **9.** Dans la boîte de dialogue Configuration Approval, vérifier la configuration de sécurité et cliquer sur Approve pour commencer à écrire les paramètres de sécurité.
@@ -133,12 +121,6 @@ Pour annuler le processus de personnalisation et revenir à l’état précéden
 **11.** Le MCT 10 génère et ouvre le rapport de mise en service.
 
 <span id="page-33"></span>
-
-![](_img/p0033-01.png){width=68px}
-
-### Guide d'installation
-
-### Mise en service
 
 ![](_img/p0033-04.png){width=621px}
 
@@ -194,10 +176,6 @@ S’assurer que les conditions préalables suivantes sont respectées :
 
 <span id="page-34"></span>
 
-![](_img/p0034-02.png){width=68px}
-
-### Mise en service
-
 ## 5.6 Fonctionnement
 
 ## A V E R T I S S E M E N T
@@ -234,8 +212,6 @@ En cours de fonctionnement :
 
 <span id="page-35"></span>
 
-![](_img/p0035-03.png){width=68px}
-
 ## 5.7 Exemples de configuration de mise en service
 
 ![](_img/p0035-05.png){width=645px}
@@ -245,5 +221,3 @@ En cours de fonctionnement :
 ![](_img/p0035-07.png){width=628px}
 
 <span id="page-36"></span>
-
-![](_img/p0036-03.png){width=68px}

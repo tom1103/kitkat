@@ -158,8 +158,6 @@ This parameter sets the maximum value to be shown when the speed of the motor ha
 </table>
 </div>
 
-![](../../_img/p0063-10.png){width=720px}
-
 <span id="page-64"></span>
 
 <div class="pdf-table">

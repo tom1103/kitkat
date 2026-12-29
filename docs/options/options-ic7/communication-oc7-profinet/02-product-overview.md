@@ -53,8 +53,6 @@ The iC7 series complies with PROFINET and PROFIdrive standards, mandatory PNU ob
 
 <span id="page-11"></span>
 
-iC7-Automation PROFINET > Operating Guide > Product Overview
-
 **Table 5: Communication Profiles and Supported Applications -** (continued)
 
 <div class="pdf-table">
@@ -473,8 +471,6 @@ Each functional extension option is defined by its own PROFINET device model wit
 Slot 1 contains the application and the subsequent slots contain the installed options. Each option supports a module access point (MAP), and other submodules contain the process data.
 
 <span id="page-23"></span>
-
-iC7-Automation PROFINET > Operating Guide > Product Overview
 
 ![](_img/p0023-01.png){width=682px}
 

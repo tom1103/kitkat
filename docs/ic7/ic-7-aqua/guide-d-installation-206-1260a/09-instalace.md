@@ -32,8 +32,6 @@ Přesvědčte se, zda obsah balení a informace na typovém štítku odpovídaj�
 
 - 3 Jmenovitý výkon
 
-![](_img/p0041-20.png){width=701px}
-
 <span id="page-42"></span>
 
 |5|Kód shody použitý v certifikátu|6<br>2D kód|

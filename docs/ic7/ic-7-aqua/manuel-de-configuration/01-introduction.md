@@ -107,8 +107,6 @@ The original language of this guide is English.
 
 <span id="page-13"></span>
 
-iC7-Aqua Frequency Converters > Design Guide > Introduction
-
 **Table 1: Version History**
 
 <div class="pdf-table">

@@ -69,8 +69,6 @@ Select the station address. Every station connected to the same network must hav
 </table>
 </div>
 
-![](../_img/p0371-16.png){width=720px}
-
 <span id="page-372"></span>
 
 View the number of CAN control transmission errors since the last power-up.
@@ -179,8 +177,6 @@ NOTE: A change to this parameter is executed immediately.
 </table>
 </div>
 
-![](../_img/p0373-02.png){width=720px}
-
 <span id="page-374"></span>
 
 <div class="pdf-table">
@@ -219,8 +215,6 @@ NOTE: A change to this parameter is executed immediately.
 </table>
 </div>
 
-![](../_img/p0374-02.png){width=701px}
-
 <span id="page-375"></span>
 
 <div class="pdf-table">
@@ -257,8 +251,6 @@ NOTE: A change to this parameter is executed immediately.
 <tr><td>[1583]</td><td>Motor Ud</td><td>View the motor voltage on the d-axis. The value is a calculated value used for controlling the motor.</td></tr>
 </table>
 </div>
-
-![](../_img/p0375-02.png){width=720px}
 
 <span id="page-376"></span>
 
@@ -301,8 +293,6 @@ NOTE: A change to this parameter is executed immediately.
 <tr><td>[1635]</td><td>Inverter thermal</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0376-02.png){width=701px}
 
 <span id="page-377"></span>
 
@@ -383,8 +373,6 @@ NOTE: A change to this parameter is executed immediately.
 </table>
 </div>
 
-![](../_img/p0378-02.png){width=701px}
-
 <span id="page-379"></span>
 
 <div class="pdf-table">
@@ -425,8 +413,6 @@ NOTE: A change to this parameter is executed immediately.
 <tr><td>[3450]</td><td>Actual position</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0379-02.png){width=720px}
 
 <span id="page-380"></span>
 
@@ -771,8 +757,6 @@ Only elements [2] and [3] of this array can be selected. [0] and [1] are fixed.
 </table>
 </div>
 
-![](../_img/p0385-02.png){width=720px}
-
 <span id="page-386"></span>
 
 <div class="pdf-table">
@@ -840,8 +824,6 @@ Only elements [2] and [3] of this array can be selected. [0] and [1] are fixed.
 |**Setup:**|All setups|**Conversion index:**<br>–|
 |**Data type:**|Uint16|**Change during operation:**<br>True|
 
-![](../_img/p0387-02.png){width=720px}
-
 <span id="page-388"></span>
 
 Only elements [2] and [3] of this array can be selected. [0] and [1] are fixed.
@@ -885,8 +867,6 @@ Only elements [2] and [3] of this array can be selected. [0] and [1] are fixed.
 <tr><td>[1618]</td><td>Motor thermal</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0388-03.png){width=701px}
 
 <span id="page-389"></span>
 
@@ -972,8 +952,6 @@ Only elements [2] and [3] of this array can be selected. [0] and [1] are fixed.
 </table>
 </div>
 
-![](../_img/p0390-02.png){width=701px}
-
 <span id="page-391"></span>
 
 <div class="pdf-table">
@@ -1009,7 +987,5 @@ Only elements [2] and [3] of this array can be selected. [0] and [1] are fixed.
 <tr><td>[1899]</td><td>Speed PID torque FF. [Nm]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0391-02.png){width=720px}
 
 <span id="page-392"></span>

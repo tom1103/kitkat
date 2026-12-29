@@ -186,8 +186,6 @@
 </table>
 </div>
 
-![](../../_img/p0086-06.png){width=701px}
-
 <span id="page-87"></span>
 
 **Table 45: Flat-pack IP65 Brake Resistors for Horizontal Conveyors, FC 301 T4, 380–480 V -** (continued)

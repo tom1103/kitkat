@@ -32,11 +32,7 @@
 </table>
 </div>
 
-![](_img/p0044-08.png){width=701px}
-
 <span id="page-45"></span>
-
-iC7 Series Functional Safety > Operating Guide > Troubleshooting
 
 **Table 23: Instances of STO Feedback for Systems with Modular Control -** (continued)
 

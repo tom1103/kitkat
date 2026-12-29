@@ -22,9 +22,7 @@ The advanced safety unit can be controlled with the digital I/Os and over safe f
 
 <span id="page-13"></span>
 
-![](_img/p0013-01.png){width=634px}
-
-![](_img/p0013-02.png){width=8px}
+![](_img/p0013-01.png){width=648px}
 
 **Figure 2: iC7 Functional Safety System Architecture with Parallel Power Units and Safety Fieldbus**
 

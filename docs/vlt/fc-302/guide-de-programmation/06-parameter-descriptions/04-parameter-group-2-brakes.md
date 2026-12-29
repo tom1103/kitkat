@@ -111,8 +111,6 @@ Set current as percentage of rated motor current, parameter 1-24 Motor Current. 
 </table>
 </div>
 
-![](../_img/p0129-18.png){width=720px}
-
 <span id="page-130"></span>
 
 Set the duration of the parking current set in parameter 2-06 Parking Current, once activated.
@@ -203,8 +201,6 @@ This parameter is only active in drives with a brake. This parameter enables mon
 <tr><td>[6]</td><td>Warning &amp; trip 30s</td><td>Activates both of the above, including warning and alarm.</td></tr>
 </table>
 </div>
-
-![](../_img/p0131-12.png){width=720px}
 
 <span id="page-132"></span>
 
@@ -297,8 +293,6 @@ NOTE: Parameter 2-16 AC brake Max. Current has no effect when parameter 1-10 Mot
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0133-14.png){width=720px}
 
 <span id="page-134"></span>
 
@@ -405,8 +399,6 @@ Set the motor speed for activation of the mechanical braking when a stop conditi
 </table>
 </div>
 
-![](../_img/p0135-13.png){width=720px}
-
 <span id="page-136"></span>
 
 Set the motor frequency for activation of the mechanical braking when a stop condition is present.
@@ -468,8 +460,6 @@ The value defines the torque applied against the closed mechanical brake before 
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0136-16.png){width=701px}
 
 <span id="page-137"></span>
 

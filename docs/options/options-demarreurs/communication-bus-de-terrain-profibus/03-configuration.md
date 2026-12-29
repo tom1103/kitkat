@@ -33,5 +33,3 @@ Régler le paramètre Communication Timeout (Temporisation de communication) dan
 Si le paramètre Communication Timeout (Temporisation de communication) est réglé sur 0, l'état actuel du démarreur progressif reste inchangé lors d'une panne de réseau. Cela permet de faire fonctionner le démarreur progressif à l'aide de la commande locale, mais ce n'est PAS un fonctionnement de sécurité.
 
 <span id="page-8"></span>
-
-![](_img/p0008-02.png){width=68px}

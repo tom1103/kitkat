@@ -167,8 +167,6 @@ Paramètre de configuration de la fonction d’entrée de la borne d’entrée 1
 </table>
 </div>
 
-![](../_img/p0084-02.png){width=705px}
-
 <span id="page-85"></span>
 
 <div class="pdf-table">
@@ -246,8 +244,6 @@ Paramètre de configuration de la fonction d’entrée de la borne d’entrée 1
 <tr><td>[190]</td><td>Fire Mode Ref Bit 0</td><td>Permet de choisir l’une des huit références de mode incendie, conformément au Tableau 12.</td></tr>
 </table>
 </div>
-
-![](../_img/p0087-02.png){width=705px}
 
 <span id="page-88"></span>
 
@@ -327,8 +323,6 @@ Paramètre de configuration de la fonction d’entrée de la borne d’entrée 2
 <tr><td>[190]</td><td>Fire Mode Ref Bit 0</td><td>Permet de choisir l’une des huit références de mode incendie, conformément au Tableau 12.</td></tr>
 </table>
 </div>
-
-![](../_img/p0090-02.png){width=705px}
 
 <span id="page-91"></span>
 

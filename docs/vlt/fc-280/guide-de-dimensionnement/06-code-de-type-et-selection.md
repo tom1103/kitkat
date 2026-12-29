@@ -216,8 +216,6 @@ Danfoss propose une gamme complète de différentes résistances spécialement c
 
 <span id="page-82"></span>
 
-**Code de type et sélection**
-
 ||||||||||**Fréquence**|||
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |**Caractéristiques de puissance<br>de fréq**|||**et de co**<br>**uence**|**urant des variateurs**||**Couran   i**|**t nominal d i**|**u filtre**|**de**<br>**commutati**<br>**on**<sup>**1)**</sup>|**Référence**||
@@ -257,8 +255,6 @@ Pour le K1S2 et le K2S2 avec des filtres CEM externes repris dans le Tableau 6.1
 Pour le K1T4, le K2T4 et le K3T4 avec un filtre A1 interne et des filtres CEM externes repris dans le Tableau 6.10, la longueur maximale du câble blindé est de 100 m (328 pi) selon la norme EN/CEI 61800-3 C2 (EN 55011 A1) ou de 25 m (82 pi) selon la norme EN/CEI 61800-3 C1 (EN 55011 B).
 
 <span id="page-83"></span>
-
-##### Code de type et sélection
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

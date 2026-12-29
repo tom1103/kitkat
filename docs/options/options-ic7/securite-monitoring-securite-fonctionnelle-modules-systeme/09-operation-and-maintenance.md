@@ -60,9 +60,7 @@ Only Danfoss authorized, qualified personnel are allowed to replace functional s
 
 Before installation, verify that the replacement power unit or control unit includes functional safety capability. Power units and control units with functional safety capability have a **Functional Safety** marking on the replacement module sticker. See <u>Figure 15</u> for an example of the **Functional Safety** markings.
 
-![](_img/p0043-09.png){width=189px}
-
-![](_img/p0043-10.png){width=188px}
+![](_img/p0043-09.png){width=388px}
 
 **Figure 15: Example of Functional Safety Markings on Control Unit and Power Unit Stickers**
 

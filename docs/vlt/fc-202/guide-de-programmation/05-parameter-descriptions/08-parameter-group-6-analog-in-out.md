@@ -157,8 +157,6 @@ Enter the high current value corresponding to the high reference/feedback set in
 </table>
 </div>
 
-![](../_img/p0187-18.png){width=702px}
-
 <span id="page-188"></span>
 
 <div class="pdf-table">
@@ -701,8 +699,6 @@ Output signal 10 mA is needed at maximum reference (100% of range). Set paramete
 </table>
 </div>
 
-![](../_img/p0197-13.png){width=701px}
-
 <span id="page-198"></span>
 
 Holds the level of output 42 if controlled by bus.
@@ -776,8 +772,6 @@ Select the function of terminal X30/8 as an analog current output.
 </table>
 </div>
 
-![](../_img/p0198-16.png){width=702px}
-
 <span id="page-199"></span>
 
 <div class="pdf-table">
@@ -817,8 +811,6 @@ Select the function of terminal X30/8 as an analog current output.
 <tr><td>[144]</td><td>Ext. CL 2 4–20mA</td><td>0–100%</td></tr>
 </table>
 </div>
-
-![](../_img/p0199-02.png){width=701px}
 
 <span id="page-200"></span>
 
@@ -872,8 +864,6 @@ Scales the maximum output of the selected analog signal on terminal X30/8. Scale
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
 </table>
 </div>
-
-![](../_img/p0200-10.png){width=701px}
 
 <span id="page-201"></span>
 

@@ -34,8 +34,6 @@ The setting in this parameter overrides the settings in parameter 8-50 Coasting 
 </table>
 </div>
 
-![](../_img/p0037-15.png){width=720px}
-
 <span id="page-38"></span>
 
 #### Data type: Uint8 Change during operation: True
@@ -80,8 +78,6 @@ Enter the maximum time expected to pass between the reception of 2 consecutive t
 <tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>â€“</td></tr>
 </table>
 </div>
-
-![](../_img/p0038-10.png){width=701px}
 
 <span id="page-39"></span>
 
@@ -313,8 +309,6 @@ Select the interpretation of the control and status words corresponding to the i
 </table>
 </div>
 
-![](../_img/p0044-02.png){width=701px}
-
 <span id="page-45"></span>
 
 <div class="pdf-table">
@@ -398,8 +392,6 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 <tr><td>[14]</td><td>Ramp 2</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.0X or newer.<br>Select between ramp 1 (parameter group 3-4* Ramp 1) and ramp 2 (parameter group 3-5* Ramp 2).</td></tr>
 </table>
 </div>
-
-![](../_img/p0047-02.png){width=720px}
 
 <span id="page-48"></span>
 

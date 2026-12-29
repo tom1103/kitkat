@@ -4,8 +4,6 @@
 
 <span id="page-79"></span>
 
-## Guide de programmation
-
 ![](../_img/p0079-03.png){width=321px}
 
 |**8-42  PC  i**|**D Write Configuration**||

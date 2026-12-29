@@ -130,8 +130,6 @@ The maximum brake cable length is 10 m/33 ft.
 
 - 1 Control cable grommet 2 Cable installation tubes, 2 pcs, diameter 32 mm (1.3 in) 3 Control cables from the top 4 Strain relief and cable grounding 5 Auxiliary power terminals 6 Control cables from the bottom
 
-![](_img/p0050-18.png){width=701px}
-
 <span id="page-51"></span>
 
 - 7 Auxiliary power cable 8 Control cable grommet 9 Mains cable 10 Grommets 11 Control board and option boards 12 Terminal blocks 13 Strain relief and 360° grounding 14 PE busbar 15 Motor cable 16 Brake cable
@@ -186,7 +184,7 @@ Cable clamps are not included in the delivery. Use a Sormat KP or Meka CCA serie
 
 7. To make a 360° connection, expose the shield of the cables. Use a cable tie to attach the knitted metal mesh tube.
 
-![](_img/p0052-09.png){width=638px}
+![](_img/p0052-09.png){width=643px}
 
 **Figure 41: Cabling Methods (IEC)**
 
@@ -266,11 +264,11 @@ Cable clamps are not included in the delivery. Use a Sormat KP or Meka CCA serie
 
 6. To make a 360° connection, expose the shield of the cables. Use a cable tie to attach the knitted metal mesh tube.
 
-![](_img/p0055-07.png){width=638px}
+![](_img/p0055-07.png){width=643px}
 
 **Figure 45: Cabling Methods (IEC)**
 
-![](_img/p0055-09.png){width=652px}
+![](_img/p0055-09.png){width=657px}
 
 7. Connect the mains cables to the terminals L1, L2, and L3, and the motor cables to the terminals U, V, and W.
 
@@ -356,11 +354,9 @@ Cable clamps are not included in the delivery. Use a Sormat KP or Meka CCA serie
 
 11. To make a 360° connection, expose the shield of the cables. Use a cable tie to attach the knitted metal mesh tube.
 
-![](_img/p0058-04.png){width=638px}
+![](_img/p0058-04.png){width=657px}
 
 **Figure 50: Cabling Methods (IEC)**
-
-![](_img/p0058-06.png){width=652px}
 
 12. Connect the mains cables to the terminals L1, L2, and L3, and the motor cables to the terminals U, V, and W.
 
@@ -458,7 +454,7 @@ Cable clamps are not included in the delivery. Use a Sormat KP or Meka CCA serie
 
 11. To make a 360° connection, expose the shield of the cables. Use a cable tie to attach the knitted metal mesh tube.
 
-![](_img/p0061-16.png){width=638px}
+![](_img/p0061-16.png){width=643px}
 
 **Figure 56: Cabling Methods (IEC)**
 

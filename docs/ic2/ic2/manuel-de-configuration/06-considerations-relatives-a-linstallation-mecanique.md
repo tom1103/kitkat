@@ -477,7 +477,7 @@ Pour toutes les installations, la température du site d’installation doit êt
 
 <span id="page-72"></span>
 
-![](_img/p0072-02.png){width=206px}
+![](_img/p0072-02.png){width=211px}
 
 ![](_img/p0072-03.png){width=10px}
 

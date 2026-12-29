@@ -38,8 +38,6 @@ Le démarreur progressif n'accepte les ordres provenant de la carte d'extension 
 
 <span id="page-8"></span>
 
-![](_img/p0008-02.png){width=68px}
-
 **REMARQUE**
 
 Si l'entrée Reset est active, le démarreur progressif ne fonctionne pas. Si un commutateur Reset n'est pas requis, faire un pont entre les bornes RESET et COM+ du démarreur progressif.
@@ -60,5 +58,3 @@ Si l'entrée Reset est active, le démarreur progressif ne fonctionne pas. Si un
 Si la communication est inactive, le démarreur progressif peut s'arrêter dans Network Communications (Communications réseau). Si le _paramètre 6-13 Network Communications (Communications réseau)_ est réglé sur _Soft Trip and Log (Arrêt progressif et enregistrement)_ ou _Trip Starter (Déclenchement démarreur)_ , le démarreur progressif nécessite un Reset.
 
 <span id="page-9"></span>
-
-![](_img/p0009-02.png){width=68px}

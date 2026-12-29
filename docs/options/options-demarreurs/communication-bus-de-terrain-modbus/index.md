@@ -26,8 +26,6 @@ Modbus RTU Card VLT® Soft Starter MCD 600
 
 <span id="page-4"></span>
 
-![](_img/p0004-02.png){width=68px}
-
 ## Sommaire
 
 ```{toctree}

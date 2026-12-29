@@ -96,7 +96,7 @@ La mise en service guidée à l’aide du panneau opérateur est simplifiée gr�
 
 ##### Découvrez les outils [numériques MyDrive®Suite](https://suite.mydrive.danfoss.com/introduction?lang=EN)
 
-![](_img/p0002-19.png){width=118px}
+![](_img/p0002-19.png){width=156px}
 
 **Indicateur halo** Fonctionnement normal = blanc Avertissement = orange Défaut = rouge
 
@@ -157,8 +157,6 @@ La mise en service guidée à l’aide du panneau opérateur est simplifiée gr�
 2] La longueur de câblage varie en fonction de la taille du produit
 
 <span id="page-4"></span>
-
-![](_img/p0004-00.png){width=131px}
 
 ### Spécifications principales (suite)
 

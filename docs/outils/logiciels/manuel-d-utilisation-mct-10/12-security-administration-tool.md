@@ -377,7 +377,7 @@ Rules for the copy directive:
 </table>
 </div>
 
-![](_img/p0225-04.png){width=364px}
+![](_img/p0225-04.png){width=379px}
 
 **Figure 287: Password Example**
 

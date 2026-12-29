@@ -79,8 +79,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0149-12.png){width=720px}
-
 <span id="page-150"></span>
 
 ### P 5.5.1.7 Mot contrôle configurable
@@ -251,8 +249,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0152-11.png){width=701px}
-
 <span id="page-153"></span>
 
 ## P 5.5.2.4 Sélect.dém.
@@ -353,8 +349,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0154-10.png){width=701px}
-
 <span id="page-155"></span>
 
 ## 7.6.4.3 Référence (indice de menu 5.5.3)
@@ -414,8 +408,6 @@ Voici les sélections pour le paramètre.
 <tr><td>25</td><td>m³/h</td></tr>
 </table>
 </div>
-
-![](../../_img/p0155-12.png){width=720px}
 
 <span id="page-156"></span>
 
@@ -583,8 +575,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0158-13.png){width=701px}
-
 <span id="page-159"></span>
 
 <div class="pdf-table">
@@ -646,8 +636,6 @@ Utiliser ce paramètre, un tableau [8], pour définir une valeur fixe à ajouter
 <tr><td><strong>Type de données :</strong></td><td>int16</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0159-13.png){width=720px}
 
 <span id="page-160"></span>
 

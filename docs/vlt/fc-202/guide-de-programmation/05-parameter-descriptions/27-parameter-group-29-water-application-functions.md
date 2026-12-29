@@ -196,8 +196,6 @@ The number of cycles the drive derags.
 </table>
 </div>
 
-![](../_img/p0579-04.png){width=362px}
-
 Select when to use the derag function.
 
 <div class="pdf-table">
@@ -209,8 +207,6 @@ Select when to use the derag function.
 <tr><td>[3]</td><td>Start and stop</td><td>The drive derags at start and stop.</td></tr>
 </table>
 </div>
-
-![](../_img/p0579-07.png){width=362px}
 
 ### 29-12 Deragging Run Time
 
@@ -423,8 +419,6 @@ Set the derag power at low speed in hp.
 </table>
 </div>
 
-![](../_img/p0582-21.png){width=701px}
-
 <span id="page-583"></span>
 
 <div class="pdf-table">
@@ -631,8 +625,6 @@ The drive trips with the alarm Flow Not Confirmed if the expected digital input 
 
 - **t0** Start command issued (for example, terminal 18 is set to **t1** Digital signal from an external device becomes active active). before parameter 29-50 Validation Time expires.
 
-![](../_img/p0586-06.png){width=362px}
-
 - **t2** When parameter 29-51 Verification Time passes, the drive checks the signal from the external device again and then runs normally.
 
 ### 29-50 Validation Time
@@ -825,8 +817,6 @@ Select the source for the flow meter signal. Available options depend on the har
 </table>
 </div>
 
-![](../_img/p0589-04.png){width=362px}
-
 ### 29-62 Flow Meter Unit
 
 <div class="pdf-table">
@@ -836,8 +826,6 @@ Select the source for the flow meter signal. Available options depend on the har
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0589-07.png){width=362px}
 
 Select the unit for the flow meter output.
 
@@ -858,8 +846,6 @@ Select the unit for the flow meter output.
 <tr><td>[11]</td><td>in<sup>3</sup>/h</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0589-10.png){width=702px}
 
 <span id="page-590"></span>
 
@@ -882,8 +868,6 @@ Select the unit for the flow meter output.
 </table>
 </div>
 
-![](../_img/p0590-04.png){width=362px}
-
 Select the unit for parameter 29-65 Totalized Volume.
 
 <div class="pdf-table">
@@ -900,8 +884,6 @@ Select the unit for parameter 29-65 Totalized Volume.
 </table>
 </div>
 
-![](../_img/p0590-07.png){width=362px}
-
 ### 29-64 Actual Volume Unit
 
 <div class="pdf-table">
@@ -911,8 +893,6 @@ Select the unit for parameter 29-65 Totalized Volume.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0590-10.png){width=362px}
 
 Select the unit for parameter 29-66 Actual Volume.
 

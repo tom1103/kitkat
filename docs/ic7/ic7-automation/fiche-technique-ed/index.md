@@ -141,8 +141,6 @@ Les variateurs en armoire iC7-Automation sont disponibles en tailles d’armoire
 
 <span id="page-4"></span>
 
-![](_img/p0004-01.png){width=131px}
-
 ## Options d’armoire
 
 <div class="pdf-table">
@@ -168,4 +166,4 @@ Les variateurs en armoire iC7-Automation sont disponibles en tailles d’armoire
 
 **AM480047856372fr-000601**|© Copyright Danfoss Drives|2026.05
 
-![](_img/p0004-05.png){width=669px}
+![](_img/p0004-05.png){width=686px}

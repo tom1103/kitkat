@@ -85,8 +85,6 @@ Les étapes sont décrites en détail comme suit :
 </table>
 </div>
 
-![](_img/p0050-23.png){width=701px}
-
 <span id="page-51"></span>
 
 <div class="pdf-table">

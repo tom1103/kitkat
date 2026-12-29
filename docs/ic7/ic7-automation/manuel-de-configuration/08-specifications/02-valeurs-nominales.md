@@ -95,8 +95,6 @@ Les valeurs nominales des variateurs de fréquence pour une alimentation 380-500
 </table>
 </div>
 
-![](../_img/p0050-14.png){width=703px}
-
 <span id="page-51"></span>
 
 **Tableau 11: Courant nominal et dimensionnement puissance 380-440 V CA – Classe de tension : Basse (Ptyp en kW à 400 V) - (suite)**

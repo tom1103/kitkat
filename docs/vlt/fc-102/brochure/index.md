@@ -40,27 +40,6 @@ Le variateur de fréquence VLT® HVAC Drive est le variateur de fréquence préf
 
 Le concept Danfoss EC+ combine le VLT® HVAC Drive avec les technologies moteur à haute efficacité, de classe IE3 et supérieures. EC+ fournit aux propriétaires de bâtiments un système flexible, prometteur et rentable qui répond et surpasse la législation environnementale toujours plus stricte.
 
-|Aperçu des boîtiers de tailles D, E et F.....................................................53|
-|---|
-|Données électriques – Formats D, E et F ........................................54|
-|Encombrement des formats de tailles D, E et F .........................56|
-|Données électriques et dimensions – VLT® 12-Pulse ..............57|
-|Code de type de commande pour les formats D, E et F ......58|
-|Données électriques et dimensions – VLT® Low Harmonic|
-|Drive et VLT® Advanced Active Filters ......................................................60|
-|Données électriques du variateur en armoire  ..................................62|
-|Dimensions du variateur en armoire ................................................63|
-|Code de type de commande pour boîtiers|
-|de variateur en armoire .............................................................................64|
-|Options A : Bus de terrain ................................................................................66|
-|Options B : Extensions fonctionnelles .....................................................67|
-|Options C : Carte relais ......................................................................................68|
-|Option D : Alimentation de secours 24 V ..............................................68|
-|Options d'alimentation .....................................................................................69|
-|Accessoires ...............................................................................................................70|
-|Compatibilité des accessoires avec le format .............................72|
-|Kits en vrac pour formats de tailles D, E et F .................................74|
-
 Chaque variateur VLT® HVAC Drive est le résultat de 30 années d'expérience et d'innovation. Faciles à utiliser, tous les modèles suivent le même concept de base et le même principe de fonctionnement. Notre portefeuille de variateurs vous offre des modèles à très grande largeur et profondeur. Toutefois, quel que soit le variateur choisi, une fois que vous savez en utiliser un, vous les connaissez tous. Ce guide de sélection vous aidera à choisir et à configurer le variateur qui convient le mieux aux applications dans la plage 1,1 à 1 400 kW.
 
 <span id="page-4"></span>
@@ -133,7 +112,7 @@ de nombreuses années, vous pouvez simplement continuer à compter vos gains sur
 
 **Bureaux, institutions et sports**
 
-![](_img/p0005-07.jpg){width=315px}
+![](_img/p0005-07.jpg){width=714px}
 
 **Hôpitaux**
 
@@ -472,7 +451,7 @@ Cette solution innovante est conforme à la directive sur l'écoconception ErP, 
 Lire la fiche technique
 Réglages de la courbe de pression/vitesse
 
-![](_img/p0014-17.png){width=365px}
+![](_img/p0014-17.png){width=452px}
 
 ### Fonctions HVAC intelligentes
 
@@ -560,7 +539,7 @@ Le réglage automatique permet au variateur de contrôler constamment la réacti
 
 ![](_img/p0016-15.png){width=34px}
 
-![](_img/p0016-16.png){width=210px}
+![](_img/p0016-16.png){width=215px}
 
 De nombreuses applications de ventilateur sont toujours pilotées par une courroie. Cette fonction surveille si la courroie est toujours utilisée ou si elle a cessé de fonctionner en raison de l'usure. Le programme de maintenance intégré vous aide à contrôler la courroie à intervalles réguliers.
 
@@ -596,13 +575,9 @@ Si la pompe fonctionne sans toutefois permettre d'obtenir la pression souhaitée
 
 ######PressionPressure
 
-![](_img/p0017-15.png){width=141px}
+![](_img/p0017-15.png){width=210px}
 
 ![](_img/p0017-16.png){width=257px}
-
-![](_img/p0017-17.png){width=164px}
-
-![](_img/p0017-18.png){width=205px}
 
 ### Compensation du débit
 
@@ -615,7 +590,7 @@ PressionPressure
 
 Ce procédé fonctionne avec un liquide non compressible et aucune sonde supplémentaire n'est nécessaire. Le variateur peut communiquer ses données sans capteur à un contrôleur de process externe, le cas échéant.
 
-![](_img/p0017-25.png){width=206px}
+![](_img/p0017-25.png){width=211px}
 
 <span id="page-18"></span>
 
@@ -1176,9 +1151,7 @@ Le variateur est un élément important des systèmes CTA/RTU pour le confort et
 
 De série, le VLT® HVAC Drive est conforme à la classe 3C2 (CEI 60721-3-3) et des options de revêtement d'environnement difficile conforme à la classe 3C3 sont disponibles. Le variateur est disponible en version « renforcée » pour garantir que les composants restent en place dans des applications caractérisées par des niveaux élevés de vibration, comme les équipements mobiles et marins. Tous ces facteurs fonctionnent ensemble pour garantir la fiabilité de ce variateur dans les environnements les plus exigeants.
 
-![](_img/p0032-09.jpg){width=349px}
-
-![](_img/p0032-10.png){width=102px}
+![](_img/p0032-09.jpg){width=794px}
 
 **PCB tropicalisé par défaut dans tous les variateurs haute puissance**
 
@@ -1199,8 +1172,6 @@ Des algorithmes intelligents garantissent que le variateur continue à fonctionn
 avec une capacité de courant de courtcircuit potentiel de 100 kA pour un fonctionnement fiable, quels que soient vos besoins.
 
 Le boîtier du variateur sépare complètement l'air de refroidissement et les composants électroniques internes afin de les protéger des contaminants poussiéreux. Une élimination efficace de la chaleur aide à prolonger la durée de vie du produit, augmente la disponibilité générale du système et réduit les défauts associés aux températures élevées.
-
-Danfoss Drives · DKDD.PB.102.B2.02 **33**
 
 <span id="page-34"></span>
 

@@ -11,8 +11,6 @@
 </table>
 </div>
 
-![](../_img/p0210-06.png){width=701px}
-
 <span id="page-211"></span>
 
 **Table 112: Mains Connection, NFE/AFE/GC Modules -** (continued)
@@ -190,8 +188,6 @@ _2) For NFE modules, specifications from IEC/EN 61800-5-1 were used._
 <span id="page-217"></span>
 
 <span id="page-218"></span>
-
-![](../_img/p0218-00.png){width=131px}
 
 **Danfoss Drives Oy** Runsorintie 7 FIN-65380 Vaasa drives.danfoss.com
 

@@ -4,9 +4,7 @@ Les selfs DC bien connues assurent une réduction des courants harmoniques confo
 
 <span id="page-33"></span>
 
-![](_img/p0033-00.png){width=255px}
-
-![](_img/p0033-01.png){width=664px}
+![](_img/p0033-00.png){width=723px}
 
 Les variateurs VLT® transmettent plus de 98 % de l’énergie électrique au moteur. Seuls 2 % ou moins restent dans l’électronique de puissance sous forme de chaleur devant être évacuée.
 
@@ -252,7 +250,7 @@ Une modification à venir de la norme IEEE-519 inclura probablement des exigence
 
 Les économies réalisées sur les coûts d’installation et le rendement de la solution hors pair de Danfoss pour l’atténuation des harmoniques sont supérieurs à l’efficacité énergétique améliorée obtenue en investissant dans des moteurs IE3 plutôt que dans des moteurs IE2.
 
-![](_img/p0041-02.png){width=679px}
+![](_img/p0041-02.png){width=685px}
 
 **Filtre**
 
@@ -373,8 +371,6 @@ Par rapport au variateur de fréquence, les différentes solutions comportent di
 ![](_img/p0044-10.png){width=278px}
 
 <span id="page-45"></span>
-
-![](_img/p0045-00.png){width=794px}
 
 ## Impédance du système
 
@@ -742,9 +738,7 @@ Approbations d’agence
 
 ![](_img/p0052-05.png){width=32px}
 
-![](_img/p0052-06.png){width=72px}
-
-![](_img/p0052-07.png){width=34px}
+![](_img/p0052-06.png){width=116px}
 
 ![](_img/p0052-08.png){width=26px}
 
@@ -936,8 +930,6 @@ Approbations d’agence
 
 <span id="page-56"></span>
 
-## [T6] 3 x 525-600 V CA – surcharge élevée
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="7"><strong>Surcharge élevée (160 % 1 min/10 min)</strong></th><th colspan="4"><strong>Taille du boîtier de protection</strong></th></tr>
@@ -993,8 +985,6 @@ Approbations d’agence
 </div>
 
 <span id="page-57"></span>
-
-## [T7] 3 x 525-690 V CA – surcharge élevée
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -1247,11 +1237,11 @@ N’oubliez pas que toutes les combinaisons ne sont pas possibles. Vous obtiendr
 
 **Taille du boîtier de protection MF1 (0,37-2,2 kW/0,5-3,0 HP)**
 
-![](_img/p0060-06.png){width=205px}
+![](_img/p0060-06.png){width=228px}
 
 **Taille du boîtier de protection MF2 (0,37-3 kW/0,5-4,0 HP)**
 
-![](_img/p0060-08.png){width=239px}
+![](_img/p0060-08.png){width=260px}
 
 ![](_img/p0060-09.png){width=54px}
 
@@ -1326,8 +1316,6 @@ Les mesures sont indiquées en [mm]
 
 <span id="page-63"></span>
 
-## [T5] 3 x 380-500 V CA – surcharge élevée
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="9"><strong>Surcharge élevée (150 % 1 min/10 min)</strong></th><th colspan="3"><strong>Taille du boîtier de protection</strong></th></tr>
@@ -1383,8 +1371,6 @@ Les mesures sont indiquées en [mm]
 </div>
 
 <span id="page-64"></span>
-
-## [T7] 3 x 525-690 V CA – surcharge élevée
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -1514,7 +1500,7 @@ D3h/D4h
 
 E1h
 
-![](_img/p0065-13.png){width=366px}
+![](_img/p0065-13.png){width=428px}
 
 F
 
@@ -1565,8 +1551,6 @@ Données électriques et dimensions – VLT® AutomationDrive 12 impulsions
 </div>
 
 <span id="page-67"></span>
-
-## [T7] 6 x 525-690 V CA – surcharge élevée
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -1874,8 +1858,6 @@ Données électriques et dimensions du variateur en armoire VLT®
 </div>
 
 <span id="page-71"></span>
-
-## [T7] 3 x 525-690 V CA – surcharge élevée
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -2800,7 +2782,7 @@ Fonctions :
 
 Cela permet à une unité LCP (y compris réglages des paramètres) ainsi qu’à toutes les options installées de fonctionner pleinement sans raccordement au secteur.
 
-![](_img/p0083-05.png){width=187px}
+![](_img/p0083-05.png){width=193px}
 
 - Plage de tension d’entrée ......24 V CC +/- 15 % (max. 37 V pour 10 sec.)
 
@@ -2810,7 +2792,7 @@ Cela permet à une unité LCP (y compris réglages des paramètres) ainsi qu’�
 
 - Longueur max. du câble  ................................75 m
 
-![](_img/p0083-10.png){width=173px}
+![](_img/p0083-10.png){width=179px}
 
 - Charge capacitive d’entrée ..................... < 10 uF
 
@@ -3252,8 +3234,6 @@ Cette option est également recommandée pour relier la sortie d’un variateur 
 Conçue pour surveiller les températures des composants du système externes tels que les bobinages ou les paliers du moteur. Inclut huit modules d’entrées universels plus deux modules d’entrées de thermistance dédiés. Les dix modules sont tous intégrés dans le circuit Safe Torque Off du variateur et peuvent être surveillés via un bus de terrain
 
 qui nécessite l’acquisition d’un coupleur module/bus séparé. Une option de Safe Torque Off doit être commandée lorsque vous sélectionnez la surveillance de la température extérieure.
-
-## Entrées universelles (5)
 
 Types de signaux : Entrées RTD (y compris Pt100), 3 ou 4 fils Thermocouple Courant ou tension analogique
 

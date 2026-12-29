@@ -18,7 +18,7 @@ Ce paramètre active et contrôle la fonction de diagnostic/ d'urgence du variat
 
 #### 8-07  Activation diagnostic
 
-![](_img/p0033-08.png){width=321px}
+![](_img/p0033-08.png){width=326px}
 
 #### 8-08  Filtrage affichage
 
@@ -143,15 +143,9 @@ La fonction sert si les affichages de valeur du signal de retour de la vitesse s
 
 <span id="page-37"></span>
 
-![](_img/p0037-03.png){width=658px}
-
-![](_img/p0037-04.png){width=321px}
+![](_img/p0037-03.png){width=663px}
 
 <span id="page-38"></span>
-
-#### Paramètres
-
-#### Manuel d'utilisation du MCA 124 EtherCAT
 
 ![](_img/p0038-03.png){width=321px}
 

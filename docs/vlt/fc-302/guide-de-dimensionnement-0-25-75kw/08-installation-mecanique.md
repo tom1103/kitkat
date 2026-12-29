@@ -41,8 +41,6 @@ Voir le chapitre 2 Sécurité pour les consignes de sécurité générales.
 
 <span id="page-112"></span>
 
-##### Installation mécanique Manuel de configuration
-
 |**Type deprotection**|**A1**|**A**|**2**||**A3**|**A4**|**A5**|**B1**|**B2**|**B3**|**B4**|
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |**Power**<br>**200-240 V**|**0,25-1,5**|**0.25**|**-2.2**|**3-**|**3,7**|**0.25-2.2**|**0.25-3.7**|**5.5-7.5**|**11**|**5.5-7.5**|**11-15**|

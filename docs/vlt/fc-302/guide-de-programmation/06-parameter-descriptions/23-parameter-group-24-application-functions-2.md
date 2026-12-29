@@ -87,8 +87,6 @@ NOTE: Alarms are produced or ignored in accordance with the selection in paramet
 </table>
 </div>
 
-![](../_img/p0614-10.png){width=701px}
-
 <span id="page-615"></span>
 
 ### 24-01 Emergency Mode Configuration
@@ -140,8 +138,6 @@ By default, emergency mode is configured for open-loop control where only the mo
 </table>
 </div>
 
-![](../_img/p0615-11.png){width=720px}
-
 <span id="page-616"></span>
 
 <div class="pdf-table">
@@ -185,8 +181,6 @@ By default, emergency mode is configured for open-loop control where only the mo
 <tr><td>[140]</td><td>ft/s</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0616-02.png){width=701px}
 
 <span id="page-617"></span>
 
@@ -298,8 +292,6 @@ In emergency mode closed-loop operation, feedback is requested for the internal 
 <tr><td>[3]</td><td>Frequency input 29</td><td>NOTE: This option is only available in FC 302.</td></tr>
 </table>
 </div>
-
-![](../_img/p0618-10.png){width=701px}
 
 <span id="page-619"></span>
 

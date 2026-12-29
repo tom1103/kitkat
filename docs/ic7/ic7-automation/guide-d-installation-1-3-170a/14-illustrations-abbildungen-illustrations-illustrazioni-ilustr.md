@@ -84,13 +84,9 @@
 
 <span id="page-62"></span>
 
-![](_img/p0062-01.png){width=9px}
+![](_img/p0062-01.png){width=650px}
 
 ### FA06–FA07
-
-![](_img/p0062-03.png){width=637px}
-
-![](_img/p0062-04.png){width=170px}
 
 <span id="page-63"></span>
 
@@ -114,9 +110,7 @@
 
 <span id="page-68"></span>
 
-![](_img/p0068-02.png){width=452px}
-
-![](_img/p0068-03.png){width=622px}
+![](_img/p0068-02.png){width=627px}
 
 <span id="page-69"></span>
 
@@ -174,9 +168,7 @@
 
 <span id="page-77"></span>
 
-![](_img/p0077-01.png){width=204px}
-
-![](_img/p0077-02.png){width=451px}
+![](_img/p0077-01.png){width=510px}
 
 ![](_img/p0077-03.png){width=8px}
 

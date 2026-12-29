@@ -62,8 +62,6 @@ The parameter shows the status of the monitor function, also when it is pending 
 </table>
 </div>
 
-![](../_img/p0063-15.png){width=702px}
-
 <span id="page-64"></span>
 
 <div class="pdf-table">
@@ -90,8 +88,6 @@ The parameter shows the status of the monitor function, also when it is pending 
 <tr><td>[14]</td><td>Hold - Filter TC modified</td><td>Cavitation monitoring is disabled as parameter 45-82 Filter Time Constant is modified, and the value is now different from the one used during baseline.<br>Resolution: Change the filter time constant to the same value as used during baseline.<br>Alternatively, run a new baseline with the new filter time constant value.</td></tr>
 </table>
 </div>
-
-![](../_img/p0065-02.png){width=702px}
 
 <span id="page-66"></span>
 
@@ -469,8 +465,6 @@ This parameter shows the current status of baseline capturing. The baseline must
 </table>
 </div>
 
-![](../_img/p0071-13.png){width=701px}
-
 <span id="page-72"></span>
 
 <div class="pdf-table">
@@ -482,8 +476,6 @@ This parameter shows the current status of baseline capturing. The baseline must
 <tr><td>[5]</td><td>Online inadequate data</td></tr>
 </table>
 </div>
-
-![](../_img/p0072-02.png){width=532px}
 
 #### 45-22 Progress
 
@@ -525,8 +517,6 @@ The parameter shows the status of the baseline result, that is, showing the reas
 </table>
 </div>
 
-![](../_img/p0072-10.png){width=532px}
-
 #### 45-24 Duration
 
 <div class="pdf-table">
@@ -564,8 +554,6 @@ Select a suitable duration for baseline computation. If a value is not selected,
 <tr><td>[52]</td><td>6 months</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0073-02.png){width=362px}
 
 #### 45-25 Online Speed Band
 
@@ -990,8 +978,6 @@ The parameters in this parameter group support the generation of the CBM thresho
 </table>
 </div>
 
-![](../_img/p0079-12.png){width=702px}
-
 <span id="page-80"></span>
 
 <div class="pdf-table">
@@ -1053,8 +1039,6 @@ Select an analog input source for receiving sensor signals. Scaling of analog in
 <tr><td>[5]</td><td>Analog Input X42/1</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0080-12.png){width=701px}
 
 <span id="page-81"></span>
 
@@ -1188,8 +1172,6 @@ Use this parameter to activate the resonance region supply imbalance control. En
 <tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
 </table>
 </div>
-
-![](../_img/p0082-13.png){width=701px}
 
 <span id="page-83"></span>
 
@@ -1336,8 +1318,6 @@ This parameter shows the actual sensor 1 monitor value in % at motor output spee
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0084-20.png){width=701px}
 
 <span id="page-85"></span>
 

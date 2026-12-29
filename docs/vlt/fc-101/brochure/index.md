@@ -188,9 +188,7 @@ Categories according to C1 C2 C3 C4 EN 61800-3 **Limits according to EN 55011** 
 
 ## Compact and convenient enclosures
 
-![](_img/p0005-01.png){width=364px}
-
-![](_img/p0005-02.png){width=56px}
+![](_img/p0005-01.png){width=428px}
 
 ### IP20,UL Type 1/IP21, IP54 enclosures
 
@@ -554,7 +552,7 @@ Use this USB 2.0 based programming interface for PC programming of the drives, w
 
 ### Ordering codes IP21/UL Type 1 kit
 
-![](_img/p0012-22.png){width=68px}
+![](_img/p0012-22.png){width=106px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

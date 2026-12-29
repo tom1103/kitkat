@@ -75,8 +75,6 @@ The iC7 series supports all mandatory PNU objects and some optional and the devi
 </table>
 </div>
 
-![](_img/p0042-03.png){width=701px}
-
 <span id="page-43"></span>
 
 **Table 26: Supported PROFIdrive PNUs -** (continued)

@@ -313,7 +313,7 @@ The EMC level requirements for the drive depend on the installation environment.
 
 <span id="page-36"></span>
 
-![](_img/p0036-01.png){width=638px}
+![](_img/p0036-01.png){width=643px}
 
 **Figure 43: EMC Protection Level 4**
 
@@ -338,8 +338,6 @@ The terminals at the top of the system module have been updated. Both the versio
 **Figure 45: Previous Revision of the Auxiliary Terminals**
 
 <span id="page-37"></span>
-
-iC7 Series Air-cooled System Modules > Installation Guide > Electrical Installation
 
 X25 AuxBus terminal (This terminal is not used in NFE X80 Service 24 V DC supply terminal modules.) X81 Control terminal X67 24 V DC output terminal (This terminal is not used in NFE modules.)
 
@@ -367,11 +365,7 @@ An AuxBus cable is included in the delivery. If the AuxBus cable was ordered as 
 
 4. Strip the wires 7 mm (0.28 in), except for the LCL terminal 10–11 mm (0.39–0.43 in).
 
-![](_img/p0038-07.png){width=98px}
-
-![](_img/p0038-08.png){width=75px}
-
-![](_img/p0038-09.png){width=168px}
+![](_img/p0038-07.png){width=468px}
 
 **Figure 48: The Ready AuxBus Cable**
 

@@ -311,8 +311,6 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 <span id="page-18"></span>
 
-**Vue d'ensemble des produits**
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Taille de boîtier</strong></th><th><strong>E1</strong></th><th><strong>E2</strong></th></tr>
@@ -431,8 +429,6 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 </div>
 
 <span id="page-20"></span>
-
-#### Vue d'ensemble des produits
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

@@ -179,8 +179,6 @@ The drive has the IP address 192.168.0.121, and the data is updated cyclical eve
 
 <span id="page-21"></span>
 
-VLT® EtherNet/IP MCA 121 > Programming Guide > Configuration
-
 ![](_img/p0021-01.jpg){width=682px}
 
 *Figure 6: Changing the Settings*

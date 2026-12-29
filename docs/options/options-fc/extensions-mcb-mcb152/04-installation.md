@@ -38,10 +38,6 @@ Il n’est pas possible d’installer le VLT® Safety OptionMCB 152 dans un VLT�
 
 <span id="page-23"></span>
 
-![](_img/p0023-02.png){width=68px}
-
-### Installation
-
 ![](_img/p0023-04.png){width=297px}
 
 **Illustration 7: Vue d’ensemble de l’installation et de la mise en service**
@@ -56,11 +52,7 @@ Placer le VLT® AutomationDrive FC 302 avec option de sécurité (y compris la c
 
 <span id="page-24"></span>
 
-![](_img/p0024-03.png){width=68px}
-
-![](_img/p0024-04.png){width=247px}
-
-![](_img/p0024-05.png){width=67px}
+![](_img/p0024-04.png){width=314px}
 
 **Illustration 8: Comment installer l’option de sécurité**
 
@@ -102,10 +94,6 @@ Respecter ces directives afin de garantir un câblage correct :
 
 <span id="page-25"></span>
 
-![](_img/p0025-02.png){width=68px}
-
-### Guide d'installation
-
 - Utiliser le câblage approprié pour éviter les courts-circuits entre les entrées ou avec la ligne d’alimentation.
 
 - Utiliser un câble multi-âmes pour la tension d’alimentation afin d’éviter les courts-circuits entre le câble de la sortie (S37) et la ligne d’alimentation 24 V CC.
@@ -144,8 +132,6 @@ Si des courts-circuits et des courts-circuits transversaux peuvent accompagner l
 
 <span id="page-26"></span>
 
-![](_img/p0026-03.png){width=68px}
-
 ### 4.4.3 Procédures de câblage
 
 #### Procédure
@@ -161,12 +147,6 @@ Si des courts-circuits et des courts-circuits transversaux peuvent accompagner l
 **2.** Raccorder la sortie de sécurité S37 de l’option de sécurité à la borne 37 de la carte de commande (longueur de câble maximale : 100 mm (3,9 po)).
 
 <span id="page-27"></span>
-
-![](_img/p0027-01.png){width=68px}
-
-### Guide d'installation
-
-### Installation
 
 ![](_img/p0027-04.png){width=307px}
 
@@ -186,8 +166,6 @@ Si des courts-circuits et des courts-circuits transversaux peuvent accompagner l
 
 <span id="page-28"></span>
 
-![](_img/p0028-03.png){width=68px}
-
 **6.** Remonter le LCP ou le couvercle aveugle du châssis du LCP.
 
 **7.** Remettre le variateur sous tension.
@@ -203,5 +181,3 @@ Avant de terminer l’installation de l’unité, inspecter l’ensemble de l’
 - manuel d’utilisation du VLT® Decentral Drive FCD 302 ;
 
 <span id="page-29"></span>
-
-![](_img/p0029-03.png){width=68px}

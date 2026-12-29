@@ -91,6 +91,4 @@ l When the fieldbus cable intersects with a motor cable or a brake resistor cabl
 
 - 1 Fieldbus cable 2 90° intersection 3 ≥200 mm (7.9 in) (≥500 mm (20 in) for power sizes >315 kW (450 hp))
 
-![](_img/p0032-14.png){width=701px}
-
 <span id="page-33"></span>

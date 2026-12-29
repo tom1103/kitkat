@@ -6,7 +6,7 @@
 
 Le but de cette consigne est de faciliter le processus de raccordement du codeur au variateur de fréquence. Avant d'installer le codeur, les réglages élémentaires pour un système de contrôle de vitesse en boucle fermée sont affichés.
 
-![](_img/p0051-06.png){width=291px}
+![](_img/p0051-06.png){width=296px}
 
 ![](_img/p0051-07.png){width=307px}
 
@@ -15,8 +15,6 @@ Le but de cette consigne est de faciliter le processus de raccordement du codeur
 ## 3 3
 
 ### 3.1.2 Sens de rotation du codeur
-
-![](_img/p0051-11.png){width=173px}
 
 **Illustration 3.1 Codeur 24 V**
 
@@ -52,13 +50,7 @@ Les applications exigeant une commande de frein mécanique requièrent normaleme
 
 ### 3.2.2 Vitesse
 
-![](_img/p0052-04.png){width=76px}
-
-![](_img/p0052-05.png){width=351px}
-
-![](_img/p0052-06.png){width=290px}
-
-![](_img/p0052-07.png){width=290px}
+![](_img/p0052-04.png){width=653px}
 
 *Illustration 3.3 Configuration élémentaire pour la commande*
 

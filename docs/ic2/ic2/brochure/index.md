@@ -232,7 +232,7 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 
 ![](_img/p0007-07.png){width=25px}
 
-![](_img/p0007-08.png){width=464px}
+![](_img/p0007-08.png){width=470px}
 
 <span id="page-8"></span>
 
@@ -338,9 +338,7 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 
 ## Référence du modèle de commande
 
-![](_img/p0009-04.png){width=694px}
-
-![](_img/p0009-05.png){width=79px}
+![](_img/p0009-04.png){width=700px}
 
 * Voir le dimensionnement puissance aux pages 8-9
 
@@ -389,11 +387,7 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 
 - Schémas d’ingénierie
 
-![](_img/p0010-11.png){width=122px}
-
-![](_img/p0010-12.png){width=90px}
-
-![](_img/p0010-13.png){width=126px}
+![](_img/p0010-11.png){width=452px}
 
 - Fichiers d’images de produits
 
@@ -430,11 +424,11 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 ||Câble du panneau de commande 1,5 m OA2|132G0237|
 ||Câble du panneau de commande, 3 m OA2|132G0238|
 
-![](_img/p0011-02.png){width=424px}
+![](_img/p0011-02.png){width=430px}
 
 Montage encastré
 
-![](_img/p0011-04.png){width=230px}
+![](_img/p0011-04.png){width=237px}
 
 Montage en surface
 
@@ -562,7 +556,7 @@ Il est désormais très facile de déterminer les classes IE et IES selon la nor
 
 **DrivePro® Services** Fournir une expérience de service personnalisée!
 
-![](_img/p0014-01.png){width=73px}
+![](_img/p0014-01.png){width=569px}
 
 Chaque application régulée par un variateur de fréquence est différente. Les services DrivePro® sont une collection de **produits conçus sur mesure en fonction de vos besoins.**
 
@@ -572,19 +566,19 @@ De la fourniture de pièces de rechange optimisés jusqu’aux solutions de main
 
 ![](_img/p0015-00.jpg){width=269px}
 
-![](_img/p0015-01.png){width=90px}
+![](_img/p0015-01.png){width=110px}
 
 ## DrivePro® Extended Warranty Tranquillité d’esprit à long terme
 
 Bénéficiez de la plus longue garantie proposée dans l’industrie pour garder l’esprit tranquille, réaliser de solides analyses de rentabilité et vous doter d’un budget stable et fiable. Vous connaissez les coûts annuels de maintenance de vos variateurs, jusqu’à six ans à l’avance.
 
-![](_img/p0015-04.png){width=468px}
+![](_img/p0015-04.png){width=474px}
 
 ## DrivePro® Spare Parts Anticipez les imprévus avec vos kits de pièces détachées
 
 Dans les situations critiques, vous ne pouvez tolérer aucun retard. Grâce au service DrivePro® Spare Parts, vous disposez toujours des pièces nécessaires à temps. Maintenez le rendement maximal de vos variateurs et assurez des performances optimales de vos systèmes.
 
-![](_img/p0015-07.png){width=468px}
+![](_img/p0015-07.png){width=474px}
 
 ## DrivePro® Exchange
 
@@ -608,4 +602,4 @@ L’iC2-Micro est le variateur pratique qui vous offre une nouvelle façon d’o
 
 **Suivez-nous et obtenez de plus amples informations sur les variateurs de fréquence**
 
-![](_img/p0016-04.png){width=387px}
+![](_img/p0016-04.png){width=410px}

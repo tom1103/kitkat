@@ -4,7 +4,7 @@
 
 The application software provides the possibility to configure a DC start before entering normal motor control, for purposes of motor pre-heating, pre-magnetization, DC holding, or a start delay.
 
-![](../../_img/p0217-06.png){width=444px}
+![](../../_img/p0217-06.png){width=449px}
 
 ![](../../_img/p0217-07.png){width=6px}
 
@@ -204,8 +204,6 @@ Set the electrical parking angle for the rotor.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0220-20.png){width=701px}
 
 <span id="page-221"></span>
 

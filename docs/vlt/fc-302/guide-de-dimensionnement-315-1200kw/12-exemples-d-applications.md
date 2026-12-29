@@ -46,8 +46,6 @@ Les applications exigeant une commande de frein mécanique nécessitent normalem
 
 <span id="page-208"></span>
 
-#### Exemples d'applications
-
 ![](_img/p0208-03.png){width=313px}
 
 **Tableau 12.2 Configuration de câblage pour l'AMA sans borne 27 connectée**
@@ -171,9 +169,7 @@ Le sens de rotation du codeur, identifié en regardant l'extrémité de l'arbre,
 
 **Longueur max. de câble 5 m (16 pi).**
 
-![](_img/p0213-13.png){width=305px}
-
-![](_img/p0213-14.png){width=148px}
+![](_img/p0213-13.png){width=310px}
 
 Codeur 24V ou 10–30V
 

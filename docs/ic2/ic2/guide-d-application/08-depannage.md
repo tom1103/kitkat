@@ -119,8 +119,6 @@ Les mots de défaut, d’avertissement et d’état élargi peuvent être lus à
 </table>
 </div>
 
-![](_img/p0262-03.png){width=701px}
-
 <span id="page-263"></span>
 
 **Tableau 70: Résumé des événements d’avertissement et de défaut -** (suite)
@@ -159,8 +157,6 @@ Pour le diagnostic, afficher les mots de défaut, les mots d’avertissement et 
 <tr><td>2</td><td>00000004</td><td>4</td><td>Défaut terre</td><td>Réservé</td><td>Réservé</td><td>Défaut terre</td><td>Réservé</td><td>Démarrage CW/CCW</td><td>Réservé</td></tr>
 </table>
 </div>
-
-![](_img/p0263-08.png){width=720px}
 
 <span id="page-264"></span>
 

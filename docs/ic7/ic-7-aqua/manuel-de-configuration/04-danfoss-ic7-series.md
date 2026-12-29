@@ -60,7 +60,7 @@ The frequency converter is labeled with the efficiency class and the power losse
 
 Elements causing power loss in the system are shown in Figure 2.
 
-![](_img/p0020-06.png){width=639px}
+![](_img/p0020-06.png){width=659px}
 
 **Figure 2: Drive System Design**
 

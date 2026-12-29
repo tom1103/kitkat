@@ -63,7 +63,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-65"></span>
 
-![](_img/p0065-02.png){width=10px}
+![](_img/p0065-02.png){width=32px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -134,15 +134,9 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-70"></span>
 
-![](_img/p0070-01.png){width=488px}
+![](_img/p0070-01.png){width=687px}
 
 ### FA08
-
-![](_img/p0070-03.png){width=202px}
-
-![](_img/p0070-04.png){width=338px}
-
-![](_img/p0070-05.png){width=171px}
 
 <span id="page-71"></span>
 
@@ -156,25 +150,17 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-73"></span>
 
-![](_img/p0073-01.png){width=420px}
-
-![](_img/p0073-02.png){width=370px}
+![](_img/p0073-01.png){width=650px}
 
 <span id="page-74"></span>
 
-![](_img/p0074-01.png){width=415px}
+![](_img/p0074-01.png){width=650px}
 
 ### FB06–FB07
 
-![](_img/p0074-03.png){width=379px}
-
 <span id="page-75"></span>
 
-![](_img/p0075-01.png){width=252px}
-
-![](_img/p0075-02.png){width=424px}
-
-![](_img/p0075-03.png){width=377px}
+![](_img/p0075-01.png){width=650px}
 
 <span id="page-76"></span>
 
@@ -182,9 +168,7 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-77"></span>
 
-![](_img/p0077-01.png){width=422px}
-
-![](_img/p0077-02.png){width=332px}
+![](_img/p0077-01.png){width=648px}
 
 T1 – [2 Nm (18 in-lb)]
 
@@ -216,21 +200,11 @@ T1 – [2 Nm (18 in-lb)]
 
 <span id="page-81"></span>
 
-![](_img/p0081-02.png){width=302px}
-
-![](_img/p0081-03.png){width=188px}
-
-![](_img/p0081-04.png){width=25px}
-
-![](_img/p0081-05.png){width=611px}
-
-![](_img/p0081-06.png){width=435px}
+![](_img/p0081-02.png){width=650px}
 
 <span id="page-82"></span>
 
-![](_img/p0082-02.png){width=590px}
-
-![](_img/p0082-03.png){width=264px}
+![](_img/p0082-02.png){width=687px}
 
 <span id="page-83"></span>
 
@@ -250,9 +224,7 @@ T1 – [2 Nm (18 in-lb)]
 
 <span id="page-87"></span>
 
-![](_img/p0087-01.png){width=627px}
-
-![](_img/p0087-02.png){width=306px}
+![](_img/p0087-01.png){width=650px}
 
 <span id="page-88"></span>
 
@@ -260,9 +232,7 @@ T1 – [2 Nm (18 in-lb)]
 
 <span id="page-89"></span>
 
-![](_img/p0089-01.png){width=682px}
-
-![](_img/p0089-02.png){width=626px}
+![](_img/p0089-01.png){width=687px}
 
 <span id="page-90"></span>
 
@@ -285,7 +255,7 @@ T1 – [2 Nm (18 in-lb)]
 </table>
 </div>
 
-![](_img/p0090-03.png){width=644px}
+![](_img/p0090-03.png){width=650px}
 
 <span id="page-91"></span>
 
@@ -335,13 +305,13 @@ T1 – [2 Nm (18 in-lb)]
 
 ![](_img/p0100-05.png){width=9px}
 
-![](_img/p0100-06.png){width=627px}
+![](_img/p0100-06.png){width=632px}
 
 <span id="page-101"></span>
 
-![](_img/p0101-02.png){width=609px}
+![](_img/p0101-02.png){width=626px}
 
-![](_img/p0101-03.jpg){width=600px}
+![](_img/p0101-03.jpg){width=626px}
 
 <span id="page-102"></span>
 

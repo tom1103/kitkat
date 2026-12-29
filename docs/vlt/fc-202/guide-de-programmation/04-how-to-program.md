@@ -98,8 +98,6 @@ The control keys are divided into functions. The keys below the display and indi
 </table>
 </div>
 
-![](_img/p0029-09.png){width=702px}
-
 <span id="page-30"></span>
 
 **Table 2: LCP Keys and Description - (continued)**

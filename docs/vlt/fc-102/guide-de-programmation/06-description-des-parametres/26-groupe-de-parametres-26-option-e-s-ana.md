@@ -415,8 +415,6 @@ Saisir la valeur de tension élevée. Cette valeur de mise à l’échelle de l�
 </table>
 </div>
 
-![](../_img/p0582-16.png){width=701px}
-
 <span id="page-583"></span>
 
 Saisir la valeur de mise à l’échelle de l’entrée analogique de manière à ce qu’elle corresponde à la valeur de basse tension définie au paramètre 26-30 Éch.min.U/born. X42/5.
@@ -698,8 +696,6 @@ Régler la fonction de la borne X42/11 comme sortie de courant analogique.
 <tr><td>[88]</td><td>Capteur de pression 2</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0587-16.png){width=720px}
 
 <span id="page-588"></span>
 

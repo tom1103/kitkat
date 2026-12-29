@@ -222,7 +222,7 @@ Controleer of de geleverde artikelen en de informatie op het productlabel overee
 
 ![](_img/p0039-03.png){width=297px}
 
-![](_img/p0039-04.png){width=109px}
+![](_img/p0039-04.png){width=162px}
 
 - 1 Typecode 2 Onderdeelnummer en serienummer 3 Vermogensklasse 4 In-/uitgangsspanning, in-/uitgangsfrequentie en in-/ uitgangsstroom
 

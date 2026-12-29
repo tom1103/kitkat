@@ -311,8 +311,6 @@ Permet la fermeture immédiate du frein en cas de défaut. Certains défauts pro
 </table>
 </div>
 
-![](../../_img/p0247-13.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -334,8 +332,6 @@ Configurer le temps de surveillance de l’erreur de retour de freinage. L’err
 <tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0247-19.png){width=701px}
 
 <span id="page-248"></span>
 

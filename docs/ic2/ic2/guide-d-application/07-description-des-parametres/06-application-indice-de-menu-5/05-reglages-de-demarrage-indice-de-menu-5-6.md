@@ -130,8 +130,6 @@ Utiliser ce paramètre pour permettre un couple de démarrage élevé. Le temps 
 </table>
 </div>
 
-![](../../_img/p0165-15.png){width=720px}
-
 <span id="page-166"></span>
 
 <div class="pdf-table">

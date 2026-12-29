@@ -110,7 +110,7 @@ Mounting brackets are not included in the delivery, but are available as accesso
 
    - b. Attach the system module to the table and to the top front bracket (screw M8x20).
 
-![](_img/p0015-05.png){width=638px}
+![](_img/p0015-05.png){width=643px}
 
 **Figure 11: Installing the NFE Module into the Cabinet, NR11**
 
@@ -275,9 +275,7 @@ In the system modules with integration units, there are 2 methods to arrange out
 
 **Figure 22: Outlet Airflow with or without a Top Duct**
 
-![](_img/p0022-03.png){width=326px}
-
-![](_img/p0022-04.png){width=334px}
+![](_img/p0022-03.png){width=657px}
 
 ### 2.7.3 Preventing the Recirculation of the Cooling Air
 

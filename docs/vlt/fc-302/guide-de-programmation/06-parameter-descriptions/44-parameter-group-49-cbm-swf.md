@@ -14,8 +14,6 @@ Use the parameters in this group for configuring and providing overall status of
 </table>
 </div>
 
-![](../_img/p0787-21.png){width=720px}
-
 <span id="page-788"></span>
 
 Autonomous monitoring function for CBM-SWF. Select [1] Warning or [2] Alarm & warning notification to start the monitoring of the sine-wave filter.
@@ -79,8 +77,6 @@ This parameter shows the status of the monitoring function.
 <tr><td>[22]</td><td>Upper measurement limit exceeded on all phases</td><td>Same description as [16] Upper measurement limit exceeded on phase U.</td></tr>
 </table>
 </div>
-
-![](../_img/p0789-02.png){width=720px}
 
 <span id="page-790"></span>
 
@@ -200,8 +196,6 @@ This parameter shows the status of the baseline monitoring function.
 <tr><td>[24]</td><td>BL fail - speed not in range</td><td>The speed is outside the specified range of 1.5 Hz to 110% nominal speed. Set the speed in the specified range and restart the baseline.</td></tr>
 </table>
 </div>
-
-![](../_img/p0792-02.png){width=701px}
 
 <span id="page-793"></span>
 
@@ -372,8 +366,6 @@ Set the monitoring delay trigger time for warning S1.
 </table>
 </div>
 
-![](../_img/p0795-18.png){width=720px}
-
 <span id="page-796"></span>
 
 <div class="pdf-table">
@@ -452,8 +444,6 @@ This parameter shows the capacitance of the U phase measured during monitoring.
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0796-20.png){width=701px}
 
 <span id="page-797"></span>
 

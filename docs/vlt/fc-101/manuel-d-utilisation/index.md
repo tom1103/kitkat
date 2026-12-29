@@ -16,7 +16,7 @@
 
 ## *130R1506*
 
-![](_img/p0001-03.png){width=66px}
+![](_img/p0001-03.png){width=504px}
 
 AQ556841237153fr-010101Manuel d’utilisation
 
@@ -97,7 +97,7 @@ l A. Affichage l B. Touche Menu l C. Touches de navigation et voyants
 
 l D. Touches d’exploitation et voyants
 
-![](_img/p0001-39.png){width=436px}
+![](_img/p0001-39.png){width=467px}
 
 **Illustration 1: Panneau de commande local (LCP 32)**
 
@@ -451,7 +451,7 @@ l Le _VLT® HVAC Basic Drive FC 101 Guide de programmation_ fournit des informat
 
 *Illustration 2: Étiquette du produit (exemple)*
 
-![](_img/p0003-26.png){width=457px}
+![](_img/p0003-26.png){width=462px}
 
 **Illustration 3: Encombrement**
 
@@ -504,7 +504,7 @@ l Le _VLT® HVAC Basic Drive FC 101 Guide de programmation_ fournit des informat
 
 1 Réseau 2 Moteur 3 Relais Se reporter au manuel de configuration pour les schémas d’installation des câbles de terre, d’alimentation réseau et moteur pour les autres tailles de coffret.
 
-![](_img/p0004-04.png){width=457px}
+![](_img/p0004-04.png){width=462px}
 
 **Illustration 5: Bornes de commande**
 

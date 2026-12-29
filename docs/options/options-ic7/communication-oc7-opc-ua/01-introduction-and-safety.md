@@ -149,8 +149,6 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 </table>
 </div>
 
-![](_img/p0007-25.png){width=720px}
-
 <span id="page-8"></span>
 
 **Table 1: Abbreviations -** (continued)

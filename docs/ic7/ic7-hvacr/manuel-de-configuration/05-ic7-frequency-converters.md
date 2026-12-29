@@ -166,8 +166,6 @@ _2) The number of option slots varies between frames. For details, see 7.3.2 Opt
 
 - 1 Control board 2 Interface board 3 Option placed in slot C 4 Option connectors
 
-![](_img/p0025-10.png){width=720px}
-
 <span id="page-26"></span>
 
 <div class="pdf-table">

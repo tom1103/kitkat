@@ -30,7 +30,7 @@
 
 <span id="page-13"></span>
 
-![](_img/p0013-02.png){width=10px}
+![](_img/p0013-02.png){width=33px}
 
 **FB12h (R54)**
 
@@ -56,9 +56,7 @@
 
 ### FB12h (L54)
 
-![](_img/p0017-02.png){width=8px}
-
-![](_img/p0017-03.png){width=682px}
+![](_img/p0017-02.png){width=687px}
 
 <span id="page-18"></span>
 
@@ -83,8 +81,6 @@
 <span id="page-23"></span>
 
 <span id="page-24"></span>
-
-![](_img/p0024-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten
 

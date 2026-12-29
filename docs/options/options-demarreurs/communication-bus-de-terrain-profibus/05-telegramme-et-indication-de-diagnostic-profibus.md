@@ -24,5 +24,3 @@ Si un numéro du paramètre est modifié via le LCP, le numéro de paramètre co
 Un numéro de paramètre modifié ne définit pas une indication de diagnostic.
 
 <span id="page-17"></span>
-
-![](_img/p0017-02.png){width=68px}

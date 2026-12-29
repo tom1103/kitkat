@@ -12,7 +12,7 @@
 
 ![](_img/p0007-09.png){width=276px}
 
-![](_img/p0007-10.png){width=276px}
+![](_img/p0007-10.png){width=305px}
 
 Illustration 3.2
 
@@ -106,9 +106,7 @@ Tableau 3.3 Indication de la LED d'état
 
 Tableau 3.4 Led de liaison/act.
 
-![](_img/p0009-04.png){width=18px}
-
-![](_img/p0009-05.png){width=6px}
+![](_img/p0009-04.png){width=172px}
 
 Illustration 3.4
 
@@ -124,7 +122,7 @@ Le module EtherCAT comporte un contrôleur esclave EtherCAT intégré et dispose
 
 Les deux ports ne sont pas identiques, il est donc important de raccorder le port gauche supérieur au port d'entrée de l'appareil. Prendre les mêmes précautions pour
 
-![](_img/p0010-06.png){width=216px}
+![](_img/p0010-06.png){width=564px}
 
 raccorder le port droit (port de sortie) au port d'entrée de l'appareil suivant.
 
@@ -156,6 +154,6 @@ Toujours observer les réglementations nationales et locales en vigueur, par exe
 
 Le câble de communication Ethernet doit être maintenu à l'écart des câbles de moteur et de résistance de freinage afin d'éviter une nuisance réciproque des bruits liés aux hautes fréquences. Normalement, une distance de 200 mm (8 pouces) est suffisante, mais il est recommandé de maintenir la plus grande distance possible, notamment en cas d'installation de câbles en parallèle sur de grandes distances. Si le câble Ethernet doit croiser un câble de moteur et de résistance de freinage, il doit le faire suivant un angle de 90°.
 
-![](_img/p0011-08.png){width=283px}
+![](_img/p0011-08.png){width=296px}
 
 <span id="page-12"></span>

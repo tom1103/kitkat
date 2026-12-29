@@ -176,8 +176,6 @@ See <u>Figure 25 for an example of how to ensure a proper EMC-compliant installa
 
 - 9 Motor cable (shielded) 10 Mains cable (unshielded) 11 Output contactor 12 Cable insulation stripped
 
-![](_img/p0064-04.png){width=701px}
-
 <span id="page-65"></span>
 
 <div class="pdf-table">
@@ -454,8 +452,6 @@ The control connections in the iC7-HVACR Bypass comes in 2 different colors, eac
 </table>
 </div>
 
-![](_img/p0070-07.png){width=701px}
-
 <span id="page-71"></span>
 
 The bypass can be equipped with 1–4 functional extension options. The number of options depends on the frame and the control board. For detailed information about the number of option slots in each frame, see 7.3.1 <u>Overview of Functional Extension Options.</u>
@@ -615,8 +611,6 @@ Connections are made by pushing solid wire into the connector. If flexible (mult
 </div>
 
 <span id="page-75"></span>
-
-iC7-HVACR Bypass > Design Guide > Electrical Installation Considerations
 
 **Table 43: Cable Sizing for Connectors X31, X32**
 

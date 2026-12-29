@@ -352,8 +352,6 @@ Utiliser les paramètres de ce groupe pour configurer le mode de capture des don
 </table>
 </div>
 
-![](../_img/p0669-14.png){width=720px}
-
 <span id="page-670"></span>
 
 Utiliser le paramètre pour sélectionner le type de calcul de référence.
@@ -455,8 +453,6 @@ Sélectionner une durée appropriée pour le calcul de la référence. Si aucune
 <tr><td>[30]</td><td>2 days</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0671-09.png){width=720px}
 
 <span id="page-672"></span>
 
@@ -583,8 +579,6 @@ Sélectionner un mode pour définir la limite de seuil pour les avertissements.
 <tr><td>[2]</td><td>Factor</td><td>Calcule le seuil en tant que données de référence x facteur.</td></tr>
 </table>
 </div>
-
-![](../_img/p0673-14.png){width=720px}
 
 <span id="page-674"></span>
 
@@ -719,8 +713,6 @@ Saisir la valeur de seuil pour le calcul d’une notification d’avertissement 
 <tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-2</td></tr>
 </table>
 </div>
-
-![](../_img/p0675-15.png){width=720px}
 
 <span id="page-676"></span>
 
@@ -913,8 +905,6 @@ Sélectionner une source d’entrée analogique pour recevoir les signaux du cap
 <tr><td>[2]</td><td>Entrée ANA 54</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0678-12.png){width=701px}
 
 <span id="page-679"></span>
 

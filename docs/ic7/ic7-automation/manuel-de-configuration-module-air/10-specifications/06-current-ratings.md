@@ -274,8 +274,6 @@ The current rating tables show the ratings of the system modules at relevant vol
 </table>
 </div>
 
-![](../_img/p0179-07.png){width=720px}
-
 <span id="page-180"></span>
 
 <div class="pdf-table">
@@ -523,8 +521,6 @@ The current rating tables show the ratings of the system modules at relevant vol
 </table>
 </div>
 
-![](../_img/p0184-06.png){width=701px}
-
 <span id="page-185"></span>
 
 <div class="pdf-table">
@@ -767,8 +763,6 @@ The current rating tables show the ratings of the system modules at relevant vol
 </table>
 </div>
 
-![](../_img/p0189-06.png){width=720px}
-
 <span id="page-190"></span>
 
 <div class="pdf-table">
@@ -902,8 +896,6 @@ _1) For high overload ratings, derating starts from 35 °C (95 °F) in combinati
 <tr><td>iC7-60SAIN07-1180</td><td>1205</td><td>1180</td><td>1298</td><td>980</td><td>1470</td><td>1666</td><td>900</td><td>710</td><td>1392</td></tr>
 </table>
 </div>
-
-![](../_img/p0192-06.png){width=701px}
 
 <span id="page-193"></span>
 

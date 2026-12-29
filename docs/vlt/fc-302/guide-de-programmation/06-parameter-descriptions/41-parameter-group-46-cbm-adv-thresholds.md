@@ -219,8 +219,6 @@ Set the threshold value which defines a high alarm for stator monitoring. When t
 </table>
 </div>
 
-![](../_img/p0760-15.png){width=701px}
-
 <span id="page-761"></span>
 
 Set the threshold value which defines a warning S2 alarm for stator monitoring. When the value of the monitored value exceeds the threshold specified in the parameter for the duration of time specified in warning S2 time, a high warning S2 is triggered. The parameter contains 20 index values to manually configure Stator Winding Monitoring Warning S2 High Threshold for each individual speed point.

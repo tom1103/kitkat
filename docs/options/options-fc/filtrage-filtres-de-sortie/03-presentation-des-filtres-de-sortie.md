@@ -167,9 +167,7 @@ Un certain nombre de mesures peuvent être prises pour empêcher l'usure prémat
 
 La production de décharges électriques dans les paliers du moteur peut être mesurée avec un oscilloscope et une brosse pour relever la tension de l'arbre. Cette méthode est difficile et l'interprétation des formes d'ondes mesurées requiert une compréhension précise des phénomènes relatifs aux courants de paliers. Une solution de remplacement simple consiste à utiliser un détecteur de décharges électriques (130B8000), comme l'indique l'Illustration 3.6. Ce dispositif est composé d'une antenne cadre qui reçoit les signaux dans la plage de fréquences de 50-200 MHz et d'un compteur. Chaque décharge électrique produit une onde électromagnétique détectée par l'instrument et le compteur est augmenté. Si le compteur affiche un nombre de décharges élevé, cela signifie que les décharges dans le palier sont nombreuses et que des mesures d'atténuation doivent être prises pour empêcher l'usure prématurée du palier. Cet instrument peut être utilisé pour déterminer de façon expérimentale le nombre exact de noyaux nécessaire pour réduire les courants de palier. Commencer avec un ensemble de 2 noyaux. Si les décharges ne sont ni éliminées ni fortement réduites, il convient d'ajouter d'autres noyaux. Le nombre de noyaux présentés dans le tableau ci-dessus est une valeur indicative susceptible de couvrir la plupart des applications avec une marge de sécurité généreuse. Si les noyaux sont installés sur les bornes du variateur et qu'un problème de saturation du noyau survient à cause des câbles moteur trop longs (les noyaux n'ont aucun effet sur les courants de palier), vérifier l'exactitude de l'installation. Si la saturation des noyaux se poursuit après l'installation conformément aux meilleures pratiques CEM, envisager de déplacer les noyaux vers les bornes du moteur.
 
-![](_img/p0011-05.png){width=186px}
-
-![](_img/p0011-06.png){width=133px}
+![](_img/p0011-05.png){width=313px}
 
 Illustration 3.6 Détecteur de décharges électriques
 

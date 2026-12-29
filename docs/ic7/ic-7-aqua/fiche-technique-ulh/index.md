@@ -44,7 +44,7 @@ Composant unique 3 fils en entrée,
 
 - Conformité aux normes de demain
 
-![](_img/p0001-16.png){width=271px}
+![](_img/p0001-16.png){width=332px}
 
 La série iC7 intelligente comprend une solution entièrement intégrée pour l’atténuation des harmoniques de nouvelle génération. Le variateur à très faibles harmoniques iC7-HVACR n’a pas les inconvénients des solutions à très faibles harmoniques traditionnelles. Fort d’une signature harmonique totale inférieure à 3 % THDi, le variateur de fréquence iC7-Aqua ULH ne produit pratiquement aucune distorsion sur le réseau électrique, même à des charges moteur partielles.
 
@@ -151,8 +151,6 @@ Votre variateur est équipé d’une protection matérielle de pointe contre les
 Grâce à l’Edge Computing, ces fonctions sont réalisées directement dans le variateur, sans qu’il soit nécessaire de transférer les informations vers le cloud pour analyse. Le variateur est ainsi mieux protégé contre tout accès non autorisé.
 
 <span id="page-4"></span>
-
-![](_img/p0004-00.png){width=131px}
 
 ## Spécifications clés
 

@@ -50,11 +50,7 @@ Les variateurs de fréquence FC 280 peuvent prendre en charge des moteurs asynch
 
 Le principe de détection du courant des variateurs de fréquence FC 280 repose sur la mesure du courant dans le circuit intermédiaire par une résistance. La protection contre le défaut de mise à la terre et le comportement en cas de courtcircuit sont gérés par la même résistance.
 
-![](../_img/p0022-07.png){width=7px}
-
-![](../_img/p0022-08.png){width=545px}
-
-![](../_img/p0022-09.png){width=125px}
+![](../_img/p0022-07.png){width=642px}
 
 **Illustration 2.10 Schéma de commande**
 
@@ -92,7 +88,7 @@ Démarrer et arrêter le variateur de fréquence via le LCP à l'aide des touche
 
 Réinitialiser les alarmes à l'aide de la touche [Reset] ou via une entrée digitale si la borne est programmée sur Reset.
 
-![](../_img/p0023-16.png){width=308px}
+![](../_img/p0023-16.png){width=474px}
 
 **Illustration 2.12 Touches de commande du GLCP**
 

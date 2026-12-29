@@ -30,8 +30,6 @@ Si l'installation n'est pas exécutée selon les directives et lorsque des câbl
 
 <span id="page-135"></span>
 
-## Manuel de configuration
-
 ![](../_img/p0135-03.png){width=307px}
 
 **Illustration 6.63 Schéma de raccordement électrique**

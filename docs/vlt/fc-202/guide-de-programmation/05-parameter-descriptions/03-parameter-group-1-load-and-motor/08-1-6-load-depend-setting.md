@@ -43,8 +43,6 @@ Enter the % value to compensate voltage in relation to load when the motor is ru
 </table>
 </div>
 
-![](../../_img/p0101-02.png){width=362px}
-
 #### 1-62 Slip Compensation
 
 <div class="pdf-table">

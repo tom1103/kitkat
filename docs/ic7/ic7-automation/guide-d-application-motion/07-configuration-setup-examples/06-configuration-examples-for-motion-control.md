@@ -871,8 +871,6 @@ Additional configuration for fieldbus control using the iC motion profile
 
 <span id="page-117"></span>
 
-iC7 Series Motion > Application Guide > Configuration Setup Examples
-
 **Table 65: Control Word Bits Used**
 
 <div class="pdf-table">

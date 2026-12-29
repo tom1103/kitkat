@@ -28,6 +28,7 @@ from concurrent.futures import ProcessPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalog  # noqa: E402
+import pagefix  # noqa: E402
 import tablefix  # noqa: E402
 import tablegrid  # noqa: E402
 
@@ -41,7 +42,7 @@ TYPE_LABELS = {
     "drawings": "Encombrements", "software": "Logiciel",
 }
 SKIP_TOC = re.compile(r"^\s*(table des mati[eè]res|sommaire|contents?|table of contents|"
-                      r"inhalt|inhaltsverzeichnis|index)\s*$", re.I)
+                      r"inhalt|inhaltsverzeichnis|index|indice)\s*$", re.I)
 CAPTION = re.compile(r"^\s*(Illustration|Tableau|Figure|Fig\.|Table|Abbildung|Graphique|Exemple)"
                      r"\s*[0-9A-Z][^\n]{0,200}$")
 SAFETY = re.compile(r"^(WARNING|CAUTION|NOTICE|NOTE|DANGER|AVERTISSEMENT|ATTENTION|AVIS|"
@@ -63,6 +64,7 @@ RUBRIC_ORDER = ["presentation", "fiches-techniques", "conception", "installation
                 "utilisation", "listes-applications", "notes-de-version"]
 MIN_RUBRICS = 4         # en dessous, une gamme garde une liste simple
 STATS = collections.Counter()
+TOC_LOG = []  # pages de sommaire imprime ecartees sans signet
 PAGE_MARK = "\x00PAGE %d\x00"
 CURRENT = {"img": None}
 IMG_WIDTH = {}  # largeur en pixels des images du document en cours
@@ -113,12 +115,92 @@ def image_ref(path, img_map):
     """Lien image Markdown, a la taille qu'avait l'image dans le PDF (rendu 150 dpi ->
     largeur CSS = pixels x 96/150 ; la feuille de style limite a la largeur de la page)."""
     name = img_map.get(os.path.basename(path.replace("\\", "/")), os.path.basename(path))
+    if not name:  # logo, ou morceau reuni dans une figure complete
+        return ""
     w = IMG_WIDTH.get(name)
     return "![](\x01IMG/%s)%s" % (name, "{width=%dpx}" % round(w * 96 / 150) if w else "")
 
 
-def clean_page(text, edges_to_drop, img_map, words=None, grids=None):
-    text = clean_mark(text)
+LEADER = re.compile(r"(?:\.{4,}|(?:\. ){4,}|…+)[\s.*|]*(?:<br>)?[\s*]*\d{1,3}(?:[-.]\d+)?(?:, ?\d{1,3})*[\s*|]*$")
+
+
+def toc_page(text, ratio=0.6):
+    """Page de sommaire imprime ou d'index : presque toutes les lignes sont du type
+    « Titre ........ 12 »."""
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    lines = [l for l in text.split("\n") if re.search(r"[A-Za-zÀ-ÿ]{3}", l)]
+    hits = sum(1 for l in lines if LEADER.search(l))
+    return hits >= 6 and hits >= ratio * len(lines) and not has_prose(text)
+
+
+def has_prose(text):
+    """Vrai texte redige sur la page (elle ne peut alors pas etre ecartee en entier)."""
+    return sum(len(l) for l in text.split("\n")
+               if len(l) > 90 and not l.startswith("|") and not LEADER.search(l)) > 250
+
+
+def drop_toc_tables(text):
+    """Retire d'une page mixte les blocs de tableau qui sont un sommaire imprime."""
+    def block(m):
+        rows = [l for l in m.group(0).split("\n") if re.search(r"[A-Za-zÀ-ÿ]{3}", l)]
+        hits = sum(1 for l in rows if LEADER.search(l))
+        if hits >= 6 and hits >= 0.5 * len(rows):
+            STATS["sommaires de page"] += 1
+            return "\n"
+        return m.group(0)
+    return re.sub(r"(?:^\|.*(?:\n|$))+", block, text, flags=re.M)
+
+
+def printed_toc(pages, n):
+    """Sommaires imprimes et index sans signet : pages a points de conduite, et pages
+    intitulees « Sommaire / Contents » en debut de document avec leurs suites."""
+    out = {p for p in pages if toc_page(pages[p])}
+    p = 1
+    while p <= min(n, 15):
+        titled = any(SKIP_TOC.match(re.sub(r"<[^>]+>|[*#|_]", "", l)) for l in pages[p].split("\n") if l.strip())
+        if titled and n > 6:
+            while p <= n and looks_like_toc(pages[p], 0.6) and not has_prose(pages[p]):
+                out.add(p)
+                p += 1
+        p += 1
+    return out
+
+
+NUMBERED = re.compile(r"^#{1,6}\s+\**\d{1,2}(?:\.\d+)*\.?\s+\S")  # vrai titre de chapitre, jamais un en-tete
+
+
+def drop_running(text, fix):
+    """Retire les en-tetes et pieds de page reperes dans le PDF (pagefix). Un texte present
+    aussi dans le corps de la page (titre de chapitre) y est conserve."""
+    drop, body = fix.get("drop") or {}, fix.get("body") or {}
+    if not drop:
+        return text
+    lines = text.split("\n")
+    where = collections.defaultdict(list)
+    keys = sorted(drop, key=len, reverse=True)
+    for i, l in enumerate(lines):
+        if l.lstrip().startswith(("|", "!", "<!--")) or not l.strip() or NUMBERED.match(l):
+            continue
+        rest, used = pagefix.norm(re.sub(r"<[^>]+>", "", l)), []
+        while rest:
+            k = next((k for k in keys if rest.startswith(k)), None)
+            if not k:
+                break
+            used.append(k)
+            rest = rest[len(k):]
+        if used and not rest:
+            where[tuple(used)].append(i)
+    gone = set()
+    for used, idx in where.items():
+        extra = len(idx) - (body.get(used[0], 0) if len(used) == 1 else 0)
+        if extra > 0:
+            gone.update(idx[:extra] if drop[used[0]] else idx[-extra:])
+    STATS["entetes"] += len(gone)
+    return "\n".join(l for i, l in enumerate(lines) if i not in gone)
+
+
+def clean_page(text, edges_to_drop, img_map, words=None, grids=None, fix=None):
+    text = drop_running(clean_mark(text), fix or {})
     if words:
         text = tablegrid.replace_tables(text, grids or [], STATS)
         text = tablefix.merge_split_cells(text, words)
@@ -253,13 +335,13 @@ def synth_toc(pages):
         [t for t in toc if SKIP_TOC.match(t[1])]
 
 
-def looks_like_toc(text):
+def looks_like_toc(text, ratio=0.4):
     """Page de sommaire : la plupart des lignes finissent par un numero de page."""
     lines = [l for l in re.split(r"\n|<br>", text) if re.search(r"[A-Za-zÀ-ÿ]{3}", l)]
     if not lines:
         return False
     hits = sum(1 for l in lines if re.search(r"(\.{3,}|…)\s*\d+|[\s|]\d{1,3}\s*\|?\s*$", l))
-    return hits >= 3 and hits >= 0.4 * len(lines)
+    return hits >= 3 and hits >= ratio * len(lines)
 
 
 def skipped_pages(toc, n, pages=None):
@@ -284,7 +366,7 @@ def skipped_pages(toc, n, pages=None):
         # jusqu'au signet suivant, quel que soit son niveau ; sans signet suivant :
         # l'index va jusqu'a la fin, le sommaire n'occupe que sa page. Dans tous les cas
         # au plus quelques pages, pour ne jamais ecarter le contenu du document.
-        is_index = re.match(r"^\s*index\s*$", t, re.I)
+        is_index = re.match(r"^\s*(?:index|indice)\s*$", t, re.I)
         nxt = next((q for _, _, q in entries[i + 1:] if q > p), n + 1 if is_index else p + 1)
         out.update(range(p, min(nxt, n + 1, p + (30 if is_index else 15))))
     return out
@@ -488,6 +570,8 @@ def build_document(doc):
     os.makedirs(img_dir, exist_ok=True)
     img_map = {}
     IMG_WIDTH.clear()
+    fixes = pagefix.load(doc["key"])
+    redrawn = {f: new for v in fixes.values() for f, new in v["img"].items()}
     src_img = os.path.join(conv, "img")
     if os.path.isdir(src_img):
         cited = set(re.findall(r"([^/\\()]+\.png)\)", "\n".join(raw.values())))
@@ -496,7 +580,15 @@ def build_document(doc):
                 continue
             m = re.search(r"-(\d{4})-(\d+)\.(\w+)$", f)
             short = "p%s-%s" % (m.group(1), m.group(2)) if m else os.path.splitext(f)[0]
-            img_map[f] = optimize_image(os.path.join(src_img, f), doc["key"], short, img_dir)
+            src = os.path.join(src_img, f)
+            if f in redrawn:
+                if not redrawn[f]:
+                    img_map[f] = ""
+                    STATS["images retirees"] += 1
+                    continue
+                src = os.path.join(pagefix.FIG_DIR, doc["key"], redrawn[f])
+                STATS["figures recomposees"] += 1
+            img_map[f] = optimize_image(src, doc["key"], short, img_dir)
 
     edges = doc_edges(raw) if n >= 4 else set()
     import pymupdf
@@ -505,15 +597,23 @@ def build_document(doc):
     toc = clean_toc(info["toc"])
     skip = skipped_pages(toc, n)
     if not toc or poor_toc(toc, n):
-        cleaned = {p: clean_page(raw[p], edges, img_map) for p in raw}
+        cleaned = {p: clean_page(raw[p], edges, img_map, fix=fixes.get(str(p))) for p in raw}
         found = synth_toc(cleaned)
         if found or not toc:
             toc, skip = found, skipped_pages(found, n, cleaned)
+    bare = {p: drop_running(clean_mark(raw[p]), fixes.get(str(p)) or {}) for p in raw}
+    more = printed_toc(bare, n) - skip
+    if more:
+        STATS["pages de sommaire"] += len(more)
+        TOC_LOG.append("%s : %s" % (doc["path"], sorted(more)))
+    skip = skip | more
+    for p in range(1, min(n, 15) + 1):
+        raw[p] = drop_toc_tables(raw[p])
     full, page_starts = "", {}
     for p in range(1, n + 1):
         page_starts[p] = len(full)
         body = "" if p in skip else clean_page(
-            raw[p], edges, img_map, page_words(pdf, p), grids.get(str(p)))
+            raw[p], edges, img_map, page_words(pdf, p), grids.get(str(p)), fixes.get(str(p)))
         full += PAGE_MARK % p + "\n\n" + body + "\n\n"
     page_starts[n + 1] = page_starts[n + 2] = len(full)
 
@@ -600,7 +700,8 @@ En cas de doute sur une valeur, un schéma ou une procédure, se reporter au PDF
 def build_one(doc):
     """Un document (dans son propre processus) : nombre de chapitres, tableaux traites."""
     STATS.clear()
-    return build_document(doc), dict(STATS)
+    TOC_LOG.clear()
+    return build_document(doc), dict(STATS), list(TOC_LOG)
 
 
 def main():
@@ -625,9 +726,11 @@ def main():
         canonical[d["key"]] = d["path"]
         todo.append(d)
     with ProcessPoolExecutor(args.jobs) as ex:
-        for d, (count, stats) in zip(todo, ex.map(build_one, todo)):
+        for d, (count, stats, log) in zip(todo, ex.map(build_one, todo)):
             STATS.update(stats)
             print("%4d chapitres  %s" % (count, d["path"]), flush=True)
+            for line in log:
+                print("       sommaire imprime ecarte :", line)
 
     # index par famille et par gamme (un meme PDF peut figurer dans plusieurs gammes)
     families = collections.OrderedDict()
@@ -691,6 +794,8 @@ def main():
                        "\n" + toctree(["hors-ligne"], caption="Consulter sans réseau")))
     print("Termine : %d documents ; tableaux : %d avec cellules d'origine, %d en Markdown" % (
         len(canonical), STATS["grille"], STATS["markdown"]))
+    print("Nettoyage :", ", ".join("%d %s" % (STATS[k], k) for k in (
+        "entetes", "images retirees", "figures recomposees", "pages de sommaire", "sommaires de page")))
 
 
 if __name__ == "__main__":

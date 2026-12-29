@@ -38,8 +38,6 @@
 
 <span id="page-10"></span>
 
-![](_img/p0010-03.png){width=68px}
-
 ## Sommaire
 
 ```{toctree}

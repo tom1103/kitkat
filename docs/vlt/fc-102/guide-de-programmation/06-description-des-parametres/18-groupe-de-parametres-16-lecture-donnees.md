@@ -48,8 +48,6 @@ Afficher la référence totale. La référence totale est la somme des référen
 </table>
 </div>
 
-![](../_img/p0408-17.png){width=701px}
-
 <span id="page-409"></span>
 
 Afficher le mot d’état envoyé par le variateur via la communication série en code hexadécimal.
@@ -556,8 +554,6 @@ Afficher la référence totale, c.-à-d. la somme des références digitales, an
 </table>
 </div>
 
-![](../_img/p0416-19.png){width=701px}
-
 <span id="page-417"></span>
 
 <div class="pdf-table">
@@ -790,8 +786,6 @@ Afficher la valeur binaire de toutes les sorties digitales.
 <tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0420-18.png){width=701px}
 
 <span id="page-421"></span>
 

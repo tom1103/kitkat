@@ -14,8 +14,6 @@ Use this parameter group to enable condition-based monitoring, define units, bas
 </table>
 </div>
 
-![](../_img/p0734-20.png){width=701px}
-
 <span id="page-735"></span>
 
 Set the notification level and enable monitoring of the drive.
@@ -68,8 +66,6 @@ The parameter shows the status of the monitor function, also when it is pending 
 </table>
 </div>
 
-![](../_img/p0735-09.png){width=720px}
-
 <span id="page-736"></span>
 
 <div class="pdf-table">
@@ -118,8 +114,6 @@ The parameter shows the status of the monitor function, also when it is pending 
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0737-06.png){width=720px}
 
 <span id="page-738"></span>
 
@@ -193,8 +187,6 @@ Set the readout setting.
 <tr><td>[2]</td><td>Actual rel. To S2 High</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0738-14.png){width=701px}
 
 <span id="page-739"></span>
 
@@ -386,8 +378,6 @@ The parameter shows the minimum threshold limit for warning stage 1 notification
 </table>
 </div>
 
-![](../_img/p0741-13.png){width=720px}
-
 <span id="page-742"></span>
 
 <div class="pdf-table">
@@ -455,8 +445,6 @@ Use the parameters in this group to configure how to capture baseline data.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0742-14.png){width=701px}
 
 <span id="page-743"></span>
 
@@ -1018,8 +1006,6 @@ The parameters in this parameter group support the generation of the CBM thresho
 </table>
 </div>
 
-![](../_img/p0751-07.png){width=720px}
-
 <span id="page-752"></span>
 
 ### 45-46 Threshold Limits
@@ -1222,8 +1208,6 @@ When the motor output frequency matches the frequency of the DC-link voltage rip
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
 </table>
 </div>
-
-![](../_img/p0754-13.png){width=701px}
 
 <span id="page-755"></span>
 

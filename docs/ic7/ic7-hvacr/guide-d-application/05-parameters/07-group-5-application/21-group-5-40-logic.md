@@ -132,8 +132,6 @@ User parameter providing user configurability for Logic. The value is retained a
 </table>
 </div>
 
-![](../../_img/p0276-21.png){width=701px}
-
 <span id="page-277"></span>
 
 <div class="pdf-table">
@@ -298,8 +296,6 @@ User parameter providing output from Logic to Fieldbus. The value is not retaine
 <tr><td><strong>Parameter Number:</strong></td><td>373</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0278-21.png){width=701px}
 
 <span id="page-279"></span>
 

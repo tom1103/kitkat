@@ -106,7 +106,7 @@ Parfois, la référence (dans de rares cas, le signal de retour aussi) doit pré
 
 P1 ou P2 définit les dimensions de la zone morte comme indiqué sur l'Illustration 2.19.
 
-![](../_img/p0027-12.png){width=468px}
+![](../_img/p0027-12.png){width=475px}
 
 *Illustration 2.19 Dimensions de la zone morte*
 

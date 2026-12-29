@@ -27,8 +27,6 @@ Shows the bitwise status of each digital input of this card.
 
 <span id="page-143"></span>
 
-![](../_img/p0143-02.png){width=92px}
-
 ## P9.3.2 Digital Output Bit Word
 
 ## No. 1615
@@ -96,8 +94,6 @@ Select the mode for the terminal.
 ## No. 2024
 
 <span id="page-144"></span>
-
-![](../_img/p0144-02.png){width=92px}
 
 #### 7.6.1.2.2 Input T14 P9.4.2.1 T14 Terminal Mode
 
@@ -173,8 +169,6 @@ Select whether the signal of the terminal is inverted.
 
 <span id="page-145"></span>
 
-![](../_img/p0145-02.png){width=92px}
-
 ## P9.4.4.2 T16 Signal Inversion No. 2296 Select whether the signal of the terminal is inverted.
 
 <div class="pdf-table">
@@ -247,8 +241,6 @@ Select the mode for the terminal.
 
 <span id="page-146"></span>
 
-![](../_img/p0146-02.png){width=92px}
-
 #### 7.6.1.2.7 Output T21 P9.4.7.1 T21 Terminal Mode No. 4015
 
 Select the mode for the terminal.
@@ -319,8 +311,6 @@ Select the mode for the terminal.
 
 <span id="page-147"></span>
 
-![](../_img/p0147-02.png){width=92px}
-
 ## P9.5.1.2 T31 Terminal Type No. 2284
 
 Select the type of the terminal. If voltage is selected, the unit is V. If current is selected, the unit is mA.
@@ -380,8 +370,6 @@ Set the live zero timeout value for the terminal. The response to a live zero ev
 
 <span id="page-148"></span>
 
-![](../_img/p0148-02.png){width=92px}
-
 #### 7.6.1.3.3 Input T34
 
 **P9.5.3.1 T34 Terminal Mode** Select the mode for the terminal.
@@ -439,8 +427,6 @@ Shows the measured temperature of the terminal.
 **P9.3.4 T12 Temperature Value No. 4042** Shows the measured temperature of the terminal.
 
 <span id="page-149"></span>
-
-![](../_img/p0149-02.png){width=92px}
 
 ## P9.3.5 T16 Temperature Value
 
@@ -507,10 +493,6 @@ Select the mode for the terminal.
 </div>
 
 <span id="page-150"></span>
-
-![](../_img/p0150-01.png){width=92px}
-
-### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -580,10 +562,6 @@ Select the mode for the terminal.
 
 <span id="page-151"></span>
 
-![](../_img/p0151-01.png){width=92px}
-
-#### Application Guide
-
 ![](../_img/p0151-03.png){width=660px}
 
 <div class="pdf-table">
@@ -631,8 +609,6 @@ Select the mode for the terminal.
 </div>
 
 <span id="page-152"></span>
-
-![](../_img/p0152-02.png){width=92px}
 
 ### P9.4.3.3 T12 Temperature Sensor Type No. 4055 Select which type of temperature sensor is connected to the terminal.
 
@@ -696,8 +672,6 @@ Select the mode for the terminal.
 
 <span id="page-153"></span>
 
-![](../_img/p0153-02.png){width=92px}
-
 ### P9.4.4.3 T16 Temperature Sensor Type No. 4059 Select which type of temperature sensor is connected to the terminal.
 
 <div class="pdf-table">
@@ -760,8 +734,6 @@ Select the mode for the terminal.
 
 <span id="page-154"></span>
 
-![](../_img/p0154-02.png){width=92px}
-
 ### P9.4.5.3 T20 Temperature Sensor Type No. 4063 Select which type of temperature sensor is connected to the terminal.
 
 <div class="pdf-table">
@@ -817,8 +789,6 @@ Shows the phase difference between external voltage measurement board channel X5
 ### No. 4082
 
 <span id="page-155"></span>
-
-![](../_img/p0155-02.png){width=92px}
 
 Shows the voltage of pin L1 of connector X52 of the external voltage measurement board.
 
@@ -888,8 +858,6 @@ Set the converter-side winding nominal voltage of measurement transformer connec
 Set the phase shift of converter-side voltage to grid-side voltage of measurement transformer connected to voltage measurement option X52. Positive values (counterclockwise) phase-lead. Negative values (clockwise) phase-lag.
 
 <span id="page-156"></span>
-
-![](../_img/p0156-02.png){width=92px}
 
 ### 7.6.3.3 Voltage Input X53
 

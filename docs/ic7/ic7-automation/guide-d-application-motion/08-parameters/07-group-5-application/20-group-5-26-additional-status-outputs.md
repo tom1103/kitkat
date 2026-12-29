@@ -200,8 +200,6 @@ Select a signal for the analog output with custom scaling.
 </table>
 </div>
 
-![](../../_img/p0316-19.png){width=701px}
-
 <span id="page-317"></span>
 
 <div class="pdf-table">
@@ -318,8 +316,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0318-17.png){width=701px}
-
 <span id="page-319"></span>
 
 <div class="pdf-table">
@@ -374,8 +370,6 @@ Set the maximum value used for the scaling of analog signal 3.
 <tr><td><strong>Parameter Number:</strong></td><td>2393</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0319-12.png){width=720px}
 
 <span id="page-320"></span>
 
@@ -435,8 +429,6 @@ The following are the selections for the parameter.
 <tr><td>896</td><td>Touch Probe Distance</td><td>Shows the distance between the events at source B and source A. The value is updated at the event of source B.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0320-10.png){width=701px}
 
 <span id="page-321"></span>
 

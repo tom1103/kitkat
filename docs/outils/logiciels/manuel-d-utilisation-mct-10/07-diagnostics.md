@@ -310,8 +310,6 @@ Set up a comparator in the smart logic control to get a trigger signal when the 
 
 <span id="page-91"></span>
 
-VLT® Motion Control Tool MCT 10 > Operating Guide > Diagnostics
-
 ![](_img/p0091-01.png){width=638px}
 
 *Figure 102: Real-time Log Style*

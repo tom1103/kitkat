@@ -413,8 +413,6 @@ This parameter is read-only. It shows the connection to the master.
 </table>
 </div>
 
-![](../_img/p0088-02.png){width=701px}
-
 <span id="page-89"></span>
 
 <div class="pdf-table">
@@ -455,8 +453,6 @@ This parameter is read-only. It shows the connection to the master.
 </table>
 </div>
 
-![](../_img/p0089-02.png){width=720px}
-
 <span id="page-90"></span>
 
 <div class="pdf-table">
@@ -496,8 +492,6 @@ This parameter is read-only. It shows the connection to the master.
 </table>
 </div>
 
-![](../_img/p0090-02.png){width=701px}
-
 <span id="page-91"></span>
 
 <div class="pdf-table">
@@ -529,8 +523,6 @@ This parameter is read-only. It shows the connection to the master.
 <tr><td>[1833]</td><td>Analog out X42/7 [V]</td><td>NOTE: This option is only available in FC 102 and FC 202.</td></tr>
 </table>
 </div>
-
-![](../_img/p0091-02.png){width=720px}
 
 <span id="page-92"></span>
 
@@ -793,8 +785,6 @@ NOTE: This option is only available in FC 102 and FC 202.
 </table>
 </div>
 
-![](../_img/p0095-18.png){width=720px}
-
 <span id="page-96"></span>
 
 Enables/disables the built-in HTTP (web) server.
@@ -859,8 +849,6 @@ Use this parameter to detect and resolve IP address conflict.
 <tr><td><strong>Data type:</strong></td><td>OctStr[35]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0096-12.png){width=701px}
 
 <span id="page-97"></span>
 
@@ -934,8 +922,6 @@ NOTE: The cable diagnostics function is only issued on ports where there is no l
 <tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0097-19.png){width=720px}
 
 <span id="page-98"></span>
 

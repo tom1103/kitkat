@@ -14,10 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=147px}
-
-![](_img/p0001-01.png){width=139px}
-
 ### MyDrive Insight for iC7
 
 ![](_img/p0001-03.png){width=99px}

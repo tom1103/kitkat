@@ -38,8 +38,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 
 - **Option Name Description** [0] None [177] Compressor start max speed [RPM] [178] Compressor start max speed [Hz] [302] Minimum reference [303] Maximum reference [311] Jog speed [Hz] [319] Jog speed [RPM] [341] Ramp 1 ramp up time [342] Ramp 1 ramp down time [351] Ramp 2 ramp up time [352] Ramp 2 ramp down time [380] Jog ramp time [381] Quick stop ramp time [411] Motor speed low limit [RPM] [412] Motor speed low limit [Hz]
 
-![](../_img/p0234-13.png){width=701px}
-
 <span id="page-235"></span>
 
 <div class="pdf-table">
@@ -74,8 +72,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 </table>
 </div>
 
-![](../_img/p0235-02.png){width=362px}
-
 ### 9-16 PCD Read Configuration
 
 <div class="pdf-table">
@@ -96,8 +92,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 <tr><td>[177]</td><td>Compressor start max speed [RPM]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0235-07.png){width=701px}
 
 <span id="page-236"></span>
 
@@ -144,8 +138,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 </table>
 </div>
 
-![](../_img/p0236-02.png){width=701px}
-
 <span id="page-237"></span>
 
 <div class="pdf-table">
@@ -191,8 +183,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 </table>
 </div>
 
-![](../_img/p0237-02.png){width=701px}
-
 <span id="page-238"></span>
 
 <div class="pdf-table">
@@ -236,8 +226,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 <tr><td>[4901]</td><td>Autonomous status</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0238-02.png){width=702px}
 
 <span id="page-239"></span>
 
@@ -285,8 +273,6 @@ For PROFINET, select which profile to be used with standard telegrams and drive-
 </table>
 </div>
 
-![](../_img/p0239-08.png){width=362px}
-
 ### 9-22 Telegram Selection
 
 <div class="pdf-table">
@@ -311,8 +297,6 @@ Select a standard PROFIBUS telegram configuration for the drive as an alternativ
 <tr><td>[104]</td><td>PPO 4</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0239-13.png){width=702px}
 
 <span id="page-240"></span>
 
@@ -369,8 +353,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0240-05.png){width=702px}
-
 <span id="page-241"></span>
 
 <div class="pdf-table">
@@ -415,8 +397,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[1620]</td><td>Motor angle</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0241-02.png){width=701px}
 
 <span id="page-242"></span>
 
@@ -463,8 +443,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0242-02.png){width=702px}
-
 <span id="page-243"></span>
 
 <div class="pdf-table">
@@ -509,8 +487,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[1843]</td><td>Analog out X49/7</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0243-02.png){width=701px}
 
 <span id="page-244"></span>
 
@@ -557,8 +533,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0244-02.png){width=702px}
-
 <span id="page-245"></span>
 
 <div class="pdf-table">
@@ -592,8 +566,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[4911]</td><td>Baseline status</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0245-02.png){width=362px}
 
 ### 9-27 Parameter Edit
 
@@ -773,8 +745,6 @@ This parameter shows the actual PROFIBUS baud rate. The PROFIBUS master automati
 </table>
 </div>
 
-![](../_img/p0248-02.png){width=532px}
-
 ### 9-64 Device Identification
 
 <div class="pdf-table">
@@ -805,8 +775,6 @@ The device identification parameter. The data type is array [n] of unsigned16. T
 </table>
 </div>
 
-![](../_img/p0248-08.png){width=362px}
-
 ### 9-65 Profile Number
 
 <div class="pdf-table">
@@ -816,8 +784,6 @@ The device identification parameter. The data type is array [n] of unsigned16. T
 <tr><td><strong>Data type:</strong></td><td>OctStr[2]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0248-11.png){width=701px}
 
 <span id="page-249"></span>
 
@@ -859,8 +825,6 @@ This parameter delivers the status word for a master class 2 in the same format 
 </table>
 </div>
 
-![](../_img/p0249-11.png){width=362px}
-
 Select the setup to be programmed during operation.
 
 <div class="pdf-table">
@@ -874,8 +838,6 @@ Select the setup to be programmed during operation.
 <tr><td>[9]*</td><td>Active set-up</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0249-14.png){width=362px}
 
 ### 9-71 PROFIBUS Save Data Value
 
@@ -900,8 +862,6 @@ Parameter values changed via RS-485 are not automatically stored in a non-volati
 </table>
 </div>
 
-![](../_img/p0250-02.png){width=362px}
-
 ### 9-72 PROFIBUSDriveReset
 
 <div class="pdf-table">
@@ -923,8 +883,6 @@ Parameter values changed via RS-485 are not automatically stored in a non-volati
 <tr><td>[3]</td><td>Comm option reset</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0250-07.png){width=362px}
 
 ### 9-80 Defined Parameters (1)
 
@@ -970,8 +928,6 @@ This parameter shows a list of all the defined drive parameters available for PR
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0250-19.png){width=701px}
 
 <span id="page-251"></span>
 

@@ -24,8 +24,6 @@ Select the switching pattern: 60° AVM or SFAVM.
 </table>
 </div>
 
-![](../_img/p0344-13.png){width=362px}
-
 #### 14-01 Switching Frequency
 
 <div class="pdf-table">
@@ -64,8 +62,6 @@ Select the drive switching frequency. Changing the switching frequency reduces a
 <tr><td>[14]</td><td>16.0 kHz</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0345-02.png){width=362px}
 
 #### 14-02 Switching Pattern Shift Frequency
 
@@ -160,9 +156,7 @@ Parameter 14-10 Mains Failure is typically used where short mains interruptions 
 
 <span id="page-348"></span>
 
-![](../_img/p0348-01.png){width=161px}
-
-![](../_img/p0348-02.png){width=364px}
+![](../_img/p0348-01.png){width=708px}
 
 **Figure 79: Kinetic Back-up**
 
@@ -199,8 +193,6 @@ This option is valid in VVC+ only. Kinetic back-up with recovery combines the fe
 </div>
 
 If mains returns while in kinetic back-up at a speed below parameter 14-15 Kin. Back-up Trip Recovery Level, the drive ramps down to 0 RPM using the ramp and then trips. If the ramp is
-
-![](../_img/p0349-07.png){width=701px}
 
 <span id="page-350"></span>
 
@@ -429,8 +421,6 @@ Select the reset function after tripping. Once reset, the drive can be restarted
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0354-12.png){width=701px}
 
 <span id="page-355"></span>
 
@@ -701,8 +691,6 @@ Turn the RFI filter on or off. The RFI filter ensures that the drive complies wi
 <tr><td>[1]*</td><td>On</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0359-16.png){width=362px}
 
 #### 14-51 DC-link Compensation
 

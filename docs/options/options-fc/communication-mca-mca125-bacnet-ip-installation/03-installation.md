@@ -232,9 +232,7 @@ For grounding procedure, refer to 3.3.1 <u>Grounding.</u>
 
 3. Fix the cable shield to the metal base plate using the springs.
 
-![](_img/p0018-05.png){width=131px}
-
-![](_img/p0018-06.png){width=161px}
+![](_img/p0018-05.png){width=284px}
 
 **Figure 11: Wiring of Enclosure Sizes A4, A5, B1–B4, and C1–C4**
 

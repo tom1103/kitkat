@@ -400,8 +400,6 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 </table>
 </div>
 
-![](../_img/p0387-03.png){width=720px}
-
 <span id="page-388"></span>
 
 <div class="pdf-table">
@@ -542,8 +540,6 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 </div>
 
 <span id="page-395"></span>
-
-iC7 Series HVACR > Application Guide > Troubleshooting
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

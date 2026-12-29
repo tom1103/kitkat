@@ -61,8 +61,6 @@
 
 <span id="page-112"></span>
 
-![](../_img/p0112-03.png){width=68px}
-
 **Tableau 166: 10-6 – Etalonnage courant**
 
 <div class="pdf-table">
@@ -109,12 +107,6 @@
 </div>
 
 <span id="page-113"></span>
-
-![](../_img/p0113-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -166,12 +158,6 @@
 </div>
 
 <span id="page-114"></span>
-
-![](../_img/p0114-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

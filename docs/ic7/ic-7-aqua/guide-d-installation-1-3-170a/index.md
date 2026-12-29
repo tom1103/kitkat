@@ -16,8 +16,6 @@
 
 Installation Guide /  Installationshandbuch  /  Guide d’installation  /  Guida di installazione  /  Guia de Instalação  /  Guía de instalación  /  安装指南  /  Instrukcja instalacji  /  Instalační příručka  /  Telepítési útmutató  /  Ghid de instalare  /  Οδηγός εγκατάστασης  / ركل ال         دل
 
-![](_img/p0001-01.png){width=137px}
-
 iC7-Aqua and HVACR Frequency Converters FA02–FA08/FB03–FB08/FK03–FK08 (1.3–170 A)
 
 ![](_img/p0001-03.png){width=99px}

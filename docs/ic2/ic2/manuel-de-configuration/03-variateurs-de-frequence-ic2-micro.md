@@ -352,9 +352,7 @@ _2) Sélectionner la programmation process au paramètre_ P 6.6.2 Process actif 
 
 Une porte coulissante, qui sert de capot de protection au port RJ45, est conçue sur le cache du bornier du variateur. Lorsque le variateur est raccordé à l’option Panneau de commande 2.0 OP2 qui peut être installée sur la porte d’armoire, retirer la porte coulissante pour s’assurer que le cache du bornier reste sur le variateur, afin d’assurer un fonctionnement en toute sécurité.
 
-![](_img/p0025-06.png){width=299px}
-
-![](_img/p0025-07.png){width=162px}
+![](_img/p0025-06.png){width=332px}
 
 **Illustration 10: Porte coulissante sur le cache du bornier**
 

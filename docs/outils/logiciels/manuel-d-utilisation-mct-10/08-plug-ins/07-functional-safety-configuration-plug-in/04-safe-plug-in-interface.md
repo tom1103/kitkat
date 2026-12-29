@@ -42,7 +42,7 @@ The _Notification_ icon is shown when there are changes pending for the drive th
 
 The left-hand side of the safe plug-in for the VLT® Safety Option MCB 15x Series contains the _Status_ pane. The _Status_ pane contains informative LED status icons that help to monitor the functionality and status of the safe plug-in for MCB 15x configuration entities.
 
-![](../../_img/p0138-15.png){width=104px}
+![](../../_img/p0138-15.png){width=135px}
 
 **Figure 157: LED Status Area**
 

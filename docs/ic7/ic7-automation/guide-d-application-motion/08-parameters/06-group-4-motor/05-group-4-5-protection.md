@@ -45,8 +45,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0176-18.png){width=701px}
-
 <span id="page-177"></span>
 
 ### P 4.5.3 Disconnected Motor Response

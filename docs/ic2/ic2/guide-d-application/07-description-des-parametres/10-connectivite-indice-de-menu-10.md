@@ -63,8 +63,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0256-16.png){width=701px}
-
 <span id="page-257"></span>
 
 <div class="pdf-table">
@@ -135,8 +133,6 @@ Ce paramètre indique le nombre de télégrammes valides détectés sur le bus.
 <tr><td><strong>Numéro de paramètre :</strong></td><td>880</td><td><strong>Unité :</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0257-17.png){width=720px}
 
 <span id="page-258"></span>
 

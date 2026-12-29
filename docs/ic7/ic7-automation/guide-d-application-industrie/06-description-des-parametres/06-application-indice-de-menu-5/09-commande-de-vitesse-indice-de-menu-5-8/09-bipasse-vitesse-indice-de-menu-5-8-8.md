@@ -89,8 +89,6 @@ Configurer la bande de vitesse de l’hystérésis du bipasse, limite haute.
 
 <span id="page-210"></span>
 
-### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>

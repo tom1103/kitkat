@@ -278,8 +278,6 @@ Sélectionner l’entrée de référence à utiliser pour le deuxième signal de
 </table>
 </div>
 
-![](../_img/p0132-07.png){width=701px}
-
 <span id="page-133"></span>
 
 <div class="pdf-table">

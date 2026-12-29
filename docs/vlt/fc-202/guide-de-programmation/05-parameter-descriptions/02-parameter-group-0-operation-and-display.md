@@ -221,8 +221,6 @@ To enable conflict-free changes from 1 setup to another during operation, link s
 </table>
 </div>
 
-![](../_img/p0052-05.png){width=362px}
-
 ## 0-13 Readout: Linked Set-ups
 
 <div class="pdf-table">
@@ -430,8 +428,6 @@ Select a variable for display in line 1, left position.
 </table>
 </div>
 
-![](../_img/p0056-02.png){width=701px}
-
 <span id="page-57"></span>
 
 <div class="pdf-table">
@@ -474,8 +470,6 @@ Select a variable for display in line 1, left position.
 <tr><td>[1850]</td><td>Sensorless readout [Unit]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0057-02.png){width=702px}
 
 <span id="page-58"></span>
 
@@ -552,8 +546,6 @@ Select a variable for display in line 1, left position.
 <tr><td>[3429]</td><td>PCD 9 read from MCO</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0059-02.png){width=702px}
 
 <span id="page-60"></span>
 
@@ -674,8 +666,6 @@ The relation depends on the type of unit selected in parameter 0-30 Custom Reado
 It is possible to program a value to be shown in the display of the LCP. The value has a linear, squared, or cubed relation to speed. This relation depends on the unit selected (see _table Speed Relations for Different Unit Types_ ). The actual calculated value can be read in parameter 16-09 Custom Readout, and/or shown in the display by selecting [16-09] Custom Readout in parameter 0-20 Display Line 1.1 Small to parameter 0-24 Display Line 3 Large.
 
 - **Option Name Description** [0] None [1]* % [5] PPM [10] 1/min [11] RPM [12] Pulse/s [20] l/s [21] l/min [22] l/h [23] m<sup>3</sup> /s [24] m<sup>3</sup> /min [25] m<sup>3</sup> /h [30] kg/s [31] kg/min [32] kg/h [33] t/min [34] t/h [40] m/s [41] m/min [45] m [60] °C [70] mbar [71] bar [72] Pa [73] kPa [74] m WG [75] mm Hg [80] kW
-
-![](../_img/p0062-05.png){width=702px}
 
 <span id="page-63"></span>
 
@@ -981,8 +971,6 @@ Copy parameters from and to the LCP. Use these parameters for saving and copying
 </table>
 </div>
 
-![](../_img/p0067-11.png){width=702px}
-
 <span id="page-68"></span>
 
 ## 0-51 Set-up Copy
@@ -1146,8 +1134,6 @@ Sets the date and time of the internal clock. The format to be used is set in pa
 </table>
 </div>
 
-![](../_img/p0070-10.png){width=362px}
-
 Select the date format to be used in the LCP.
 
 <div class="pdf-table">
@@ -1158,8 +1144,6 @@ Select the date format to be used in the LCP.
 <tr><td>[2]</td><td>MM/DD/YYYY</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0070-13.png){width=362px}
 
 ## 0-72 Time Format
 
@@ -1213,8 +1197,6 @@ Select how to handle daylight saving time/summer time. For manual setting of DST
 </table>
 </div>
 
-![](../_img/p0071-08.png){width=362px}
-
 ## 0-75 Last Power Off Time
 
 <div class="pdf-table">
@@ -1261,8 +1243,6 @@ Sets the date and time when DST/summer time ends. The date is programmed in the 
 </table>
 </div>
 
-![](../_img/p0071-20.png){width=701px}
-
 <span id="page-72"></span>
 
 Enables or disables the clock warning when the clock has not been set, or has been reset due to a power-down and no backup is installed.
@@ -1274,8 +1254,6 @@ Enables or disables the clock warning when the clock has not been set, or has be
 <tr><td>[1]</td><td>Enabled</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0072-03.png){width=362px}
 
 ## 0-81 Working Days
 
@@ -1296,8 +1274,6 @@ Array with 7 elements [0]–[6] shown below the parameter number in the display.
 <tr><td>[1]</td><td>Yes</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0072-08.png){width=362px}
 
 ## 0-82 Additional Working Days
 
@@ -1343,8 +1319,6 @@ Shows the time for fieldbus.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0072-20.png){width=701px}
 
 <span id="page-73"></span>
 

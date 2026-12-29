@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ATEX Temperature Monitor OC7T1 iC7 Series
 
 ![](_img/p0001-03.png){width=99px}

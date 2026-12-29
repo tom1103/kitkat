@@ -258,8 +258,6 @@ All digital inputs can be programmed to these functions:
 </table>
 </div>
 
-![](../../_img/p0205-03.png){width=720px}
-
 <span id="page-206"></span>
 
 <div class="pdf-table">
@@ -454,8 +452,6 @@ Select the function from the available digital input range and the additional op
 <tr><td>[34]</td><td>Ramp bit 0</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0213-05.png){width=720px}
 
 <span id="page-214"></span>
 
@@ -726,8 +722,6 @@ The options for this parameter are the same as those listed for parameter 5-10 T
 </table>
 </div>
 
-![](../../_img/p0220-02.png){width=701px}
-
 <span id="page-221"></span>
 
 <div class="pdf-table">
@@ -815,8 +809,6 @@ The options for this parameter are the same as those listed for parameter 5-10 T
 <tr><td>[191]</td><td>Emcy mode ref bit 1</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0223-02.png){width=720px}
 
 <span id="page-224"></span>
 
@@ -922,8 +914,6 @@ Use this parameter to configure the Safe Torque Off functionality. A warning mes
 <tr><td>[7]</td><td>PTC 1 &amp; Relay W</td><td>This option is used when the VLT® PTC Thermistor Card MCB 112 gates with a stop key through a safety relay to terminal 37. Coasts the drive when Safe Torque Off is activated (terminal 37 off). When the Safe Torque Off circuit is re-established, the drive continues without manual reset, unless a digital input set to [80] PTC Card 1 is still enabled.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0225-10.png){width=720px}
 
 <span id="page-226"></span>
 
@@ -1055,8 +1045,6 @@ NOTE: This option is only available in FC 302.
 <tr><td>[112]</td><td>Relative position</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.0X or newer.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0228-02.png){width=701px}
 
 <span id="page-229"></span>
 

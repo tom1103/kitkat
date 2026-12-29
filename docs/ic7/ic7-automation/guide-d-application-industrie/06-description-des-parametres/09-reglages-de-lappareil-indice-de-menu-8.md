@@ -58,8 +58,6 @@ Sélectionner le système d’unité utilisé.
 </table>
 </div>
 
-![](../_img/p0285-16.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -88,8 +86,6 @@ Sélectionner l’unité de vitesse.
 <tr><td><strong>Type de données :</strong></td><td>USINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0286-03.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -143,8 +139,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0286-16.png){width=702px}
-
 <span id="page-287"></span>
 
 <div class="pdf-table">
@@ -188,8 +182,6 @@ Sélectionner le paramètre pour le champ de droite dans la ligne d’état.
 
 <span id="page-288"></span>
 
-##### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
@@ -225,8 +217,6 @@ Sélectionner le paramètre pour le champ de droite dans la ligne d’état.
 <tr><td>21095</td><td>Durée dans l’état actuel</td><td>Indique la durée pendant laquelle l’état actuel de la logique a été actif.</td></tr>
 </table>
 </div>
-
-![](../_img/p0288-03.png){width=702px}
 
 <span id="page-289"></span>
 
@@ -276,8 +266,6 @@ Voici les sélections pour le paramètre.
 <tr><td>6155</td><td>Référence de couple locale</td><td>Affiche la référence de couple locale définie sur le panneau de commande.</td></tr>
 </table>
 </div>
-
-![](../_img/p0289-08.png){width=702px}
 
 <span id="page-290"></span>
 
@@ -461,8 +449,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0293-08.png){width=702px}
-
 <span id="page-294"></span>
 
 <div class="pdf-table">
@@ -513,8 +499,6 @@ Voici les sélections pour le paramètre.
 <tr><td>6075</td><td>Sortie contrôleur de process</td><td>Indique la sortie du contrôleur de process en Hz. Il s’agit de la référence de vitesse fournie au contrôleur de vitesse.</td></tr>
 </table>
 </div>
-
-![](../_img/p0294-08.png){width=702px}
 
 <span id="page-295"></span>
 
@@ -694,8 +678,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0298-08.png){width=702px}
-
 <span id="page-299"></span>
 
 <div class="pdf-table">
@@ -749,8 +731,6 @@ Voici les sélections pour le paramètre.
 
 <span id="page-300"></span>
 
-##### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
@@ -793,11 +773,7 @@ Sélectionner le paramètre pour la valeur d’état 2.4.
 </table>
 </div>
 
-![](../_img/p0300-06.png){width=701px}
-
 <span id="page-301"></span>
-
-##### Description des paramètres
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -917,8 +893,6 @@ Sélectionner le mode temps. Active automatiquement le NTP.
 </table>
 </div>
 
-![](../_img/p0303-07.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -950,8 +924,6 @@ Configurer l’adresse IPv4 du serveur NTP 1 demandé.
 <tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
 </table>
 </div>
-
-![](../_img/p0303-15.png){width=701px}
 
 <span id="page-304"></span>
 

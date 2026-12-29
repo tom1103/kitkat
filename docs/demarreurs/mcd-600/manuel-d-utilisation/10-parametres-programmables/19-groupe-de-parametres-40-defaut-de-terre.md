@@ -22,10 +22,6 @@ La protection contre les défauts de terre est disponible uniquement si une cart
 
 <span id="page-121"></span>
 
-![](../_img/p0121-02.png){width=68px}
-
-## Paramètres programmables
-
 **Tableau 212: 40-3 – Décl. déf. terre actif**
 
 <div class="pdf-table">
@@ -66,5 +62,3 @@ La protection contre les défauts de terre est disponible uniquement si une cart
 </div>
 
 <span id="page-122"></span>
-
-![](../_img/p0122-03.png){width=68px}

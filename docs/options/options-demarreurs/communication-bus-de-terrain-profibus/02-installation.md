@@ -42,8 +42,6 @@ La carte d'extension doit être installée dans le démarreur progressif.
 
 <span id="page-6"></span>
 
-![](_img/p0006-02.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>N<sup>o</sup> de broche</strong></th><th><strong>Attribution</strong></th></tr>
@@ -76,5 +74,3 @@ Si la communication est inactive, le démarreur progressif peut s'arrêter dans 
 En cas d'échec de communication entre le dispositif et le réseau, le voyant Bus Status (État de bus) s'éteint. Une fois la communication rétablie, le voyant Bus Status (État de bus) s'allume de nouveau.
 
 <span id="page-7"></span>
-
-![](_img/p0007-02.png){width=68px}

@@ -130,8 +130,6 @@ Use this parameter for configuring custom analog value objects.
 </table>
 </div>
 
-![](_img/p0052-18.png){width=701px}
-
 <span id="page-53"></span>
 
 Select the method for assigning the IP address.
@@ -204,8 +202,6 @@ This parameter is read-only. It shows the IP address of the found DHCP or BOOTP 
 <tr><td>Setup:</td><td>All setups</td><td>Conversion index:</td><td>0</td></tr>
 </table>
 </div>
-
-![](_img/p0053-17.png){width=720px}
 
 <span id="page-54"></span>
 
@@ -283,8 +279,6 @@ The following applies for the whole parameter group:
 <tr><td>Setup:</td><td>All setups</td><td>Conversion index:</td><td>–</td></tr>
 </table>
 </div>
-
-![](_img/p0054-22.png){width=701px}
 
 <span id="page-55"></span>
 
@@ -574,8 +568,6 @@ Sets the registration interval at which the drive re-registers itself in the rem
 </table>
 </div>
 
-![](_img/p0058-18.png){width=701px}
-
 <span id="page-59"></span>
 
 Set the time in minutes that should pass between a device ID conflict and the logging of the conflict. If the parameter is set to 0, logging is disabled.
@@ -727,8 +719,6 @@ The name of the IP address causing the most recent address conflict.
 <tr><td>Setup:</td><td>1 setup</td><td>Conversion index:</td><td>0</td></tr>
 </table>
 </div>
-
-![](_img/p0060-15.png){width=701px}
 
 <span id="page-61"></span>
 

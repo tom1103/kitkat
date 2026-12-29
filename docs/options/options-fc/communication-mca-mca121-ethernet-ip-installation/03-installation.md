@@ -103,7 +103,7 @@ When using line topology, take precautions to avoid timeout in the PLC when more
 
 <span id="page-13"></span>
 
-![](_img/p0013-02.png){width=145px}
+![](_img/p0013-02.png){width=585px}
 
 **Figure 3: Line Topology**
 
@@ -207,7 +207,7 @@ To configure a DLR network, connect all devices to the network. Temporarily, avo
 
 <span id="page-16"></span>
 
-![](_img/p0016-02.png){width=364px}
+![](_img/p0016-02.png){width=609px}
 
 **Figure 6: Configuration with 1 Physical Connection Left Out**
 
@@ -534,7 +534,7 @@ For grounding procedure, refer to 3.3.1 <u>Grounding.</u>
 
 <span id="page-30"></span>
 
-![](_img/p0030-01.png){width=131px}
+![](_img/p0030-01.png){width=277px}
 
 **Figure 13: Wiring of Enclosure Sizes A4, A5, B1–B4, and C1–C4**
 

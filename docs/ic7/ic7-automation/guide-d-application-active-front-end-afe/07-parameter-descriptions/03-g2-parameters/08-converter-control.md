@@ -36,8 +36,6 @@ Set the switching frequency. The actual switching frequency is regulated by the 
 
 <span id="page-118"></span>
 
-![](../../_img/p0118-02.png){width=92px}
-
 ## 7.3.8.2 Advanced Grid Control
 
 This group contains parameters for fine-tuning grid control settings.
@@ -95,8 +93,6 @@ This group contains parameters for fine-tuning DC-link voltage control settings.
 
 <span id="page-119"></span>
 
-![](../../_img/p0119-02.png){width=92px}
-
 **P2.8.3.2 DC-link Voltage Ctrl. Ti No. 2903** Scaling of internally computed DC-link voltage control integral time.
 
 **P2.8.3.3 DC-link Voltage Ctrl. Td No. 2907** Scaling of internally computed DC-link voltage control differential time.
@@ -138,10 +134,6 @@ After Factory Reset or Node Commissioning, the drive automatically sets this par
 Select the mode of the high-frequency filter in the DC link.
 
 <span id="page-120"></span>
-
-![](../../_img/p0120-01.png){width=92px}
-
-## Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

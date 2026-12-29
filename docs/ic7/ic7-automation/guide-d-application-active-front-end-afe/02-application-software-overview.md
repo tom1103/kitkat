@@ -14,8 +14,6 @@ Figure 1: Overview of AFE application software.
 
 <span id="page-10"></span>
 
-![](_img/p0010-02.png){width=92px}
-
 The Active Front End has the following elements:
 
 - **Control module:** The Active Front End application software controls the AFE unit functions.
@@ -60,8 +58,6 @@ Both converter and process related signals are logged and stored. The process-re
 
 <span id="page-11"></span>
 
-![](_img/p0011-02.png){width=92px}
-
 The converter records important events which help in understanding how the converter or module is used. Apart from standard events logged automatically by the converter, other recordable events can be selected.
 
 ### Auto-detection of I/O
@@ -92,10 +88,6 @@ Paralleling refers to a system in which multiple AFEs (equipped with their own c
 
 <span id="page-12"></span>
 
-![](_img/p0012-01.png){width=92px}
-
-#### Application Guide
-
 ![](_img/p0012-03.png){width=486px}
 
 Figure 3: Paralleled AFEs connected to a common DC bus.
@@ -113,8 +105,6 @@ Figure 4: Operation principle of DC voltage drooping.
 The Active Front End application software includes multiple protection features. The following is a short summary of the most relevant protections.
 
 <span id="page-13"></span>
-
-![](_img/p0013-02.png){width=92px}
 
 ### DC-link Overvoltage Protection
 
@@ -152,8 +142,6 @@ The Quick Stop function can be initiated from the fieldbus or using digital inpu
 
 <span id="page-14"></span>
 
-![](_img/p0014-02.png){width=92px}
-
 ### 2.1.3 Logic Feature
 
 Logic is a versatile feature that allows the customization and control of the operation of the drive without the need for a separate programming tool or language. By utilizing Logic, the operation of the drive can be customized using a limited number of programmable function blocks and a limited number of states. Logic in MyDrive® Insight extends the features of the drive and provides increased flexibility. Logic enables applying conditional controls, implementing fault detection and diagnostics, creating sequencing, modes, states, and interlocking logic. Refer to the MyDrive® Insight Logic Feature Application Guide for more comprehensive information about the feature.
@@ -178,23 +166,17 @@ In a typical startup sequence, the unit is responsible for controlling the DC-li
 
 <span id="page-15"></span>
 
-![](_img/p0015-02.png){width=92px}
-
 ![](_img/p0015-03.png){width=397px}
 
 Figure 5: Start Sequence Flow Chart.
 
 <span id="page-16"></span>
 
-![](_img/p0016-02.png){width=92px}
-
 ![](_img/p0016-03.png){width=340px}
 
 Figure 6: Stop Sequence Flow Chart.
 
 <span id="page-17"></span>
-
-![](_img/p0017-02.png){width=92px}
 
 ![](_img/p0017-03.png){width=555px}
 
@@ -206,15 +188,11 @@ In this mode, the DC link is charged first, and the converter is allowed to run 
 
 <span id="page-18"></span>
 
-![](_img/p0018-02.png){width=92px}
-
 ![](_img/p0018-03.png){width=342px}
 
 Figure 8: Start Sequence when LCL Filter Energized is the MCB Closing Mode.
 
 <span id="page-19"></span>
-
-![](_img/p0019-02.png){width=92px}
 
 This mode reduces the inrush current from the grid when the main circuit breaker is closed. Before the main circuit breaker is closed, the filter voltage is ramped up to the measured grid voltage during the time defined by parameter **No. 5161** . If filter energization takes more than the time defined by parameter **No. 5162** , the filter energization fails and causes a fault. DC-link pre-charge has a minimum pre-charge time, which can be set using parameter **No. 6565** . The minimum pre-charge time must be configured according to the dimensioning of the pre-charge circuit.
 
@@ -226,25 +204,17 @@ The following figures present standard procedures which are only applicable when
 
 <span id="page-20"></span>
 
-![](_img/p0020-02.png){width=92px}
-
 ![](_img/p0020-03.png){width=591px}
 
 Figure 9: Start- and stop sequence flow chart when using separate commands for pre-charge (CW.bit4) and start (CW.bit3).
 
 <span id="page-21"></span>
 
-![](_img/p0021-02.png){width=92px}
-
 ![](_img/p0021-03.png){width=597px}
 
 Figure 10: Start- and stop sequence flow chart when start bit (CW.bit3) is used both for pre-charge and start commands.
 
 <span id="page-22"></span>
-
-![](_img/p0022-01.png){width=92px}
-
-#### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -278,8 +248,6 @@ Figure 10: Start- and stop sequence flow chart when start bit (CW.bit3) is used 
 
 <span id="page-23"></span>
 
-![](_img/p0023-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Further Information</strong></th></tr>
@@ -312,5 +280,3 @@ Figure 10: Start- and stop sequence flow chart when start bit (CW.bit3) is used 
 </div>
 
 <span id="page-24"></span>
-
-![](_img/p0024-02.png){width=92px}

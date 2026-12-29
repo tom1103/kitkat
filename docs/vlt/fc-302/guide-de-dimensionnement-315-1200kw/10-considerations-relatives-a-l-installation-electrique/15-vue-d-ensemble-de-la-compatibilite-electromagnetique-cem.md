@@ -47,8 +47,6 @@ Les courants de fuite sont imputables aux courants capacitifs affectant le câbl
 
 <span id="page-188"></span>
 
-## Considérations relatives à ...
-
 ![](../_img/p0188-03.png){width=628px}
 
 <div class="pdf-table">

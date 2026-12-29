@@ -24,9 +24,7 @@ Do napędu dołączona jest skrócona instrukcja instalacji oraz podręcznik dot
 
 Należy się upewnić, że dostarczone elementy oraz informacje znajdujące się na etykiecie produktu odpowiadają informacjom zawartym w potwierdzeniu zamówienia. Etykieta produktu znajduje się na górnej stronie przetwornicy częstotliwości.
 
-![](_img/p0031-16.png){width=387px}
-
-![](_img/p0031-17.png){width=415px}
+![](_img/p0031-16.png){width=431px}
 
 ![](_img/p0031-18.png){width=8px}
 

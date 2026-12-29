@@ -66,8 +66,6 @@ This parameter defines the velocity of homing. It must not exceed parameter 32-8
 </table>
 </div>
 
-![](../_img/p0650-17.png){width=701px}
-
 <span id="page-651"></span>
 
 Define the behavior when the home switch is found: Reversing without index (0 pulse) search, or forwarding without index search.
@@ -230,8 +228,6 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 </table>
 </div>
 
-![](../_img/p0653-09.png){width=720px}
-
 <span id="page-654"></span>
 
 ### 33-25 Marker Number for Ready
@@ -385,8 +381,6 @@ Define the behavior when the home switch is found: Reversing without index (0 pu
 </table>
 </div>
 
-![](../_img/p0655-13.png){width=720px}
-
 <span id="page-656"></span>
 
 This parameter is active only during positioning if parameter 33-42 Negative Software Limit Active is set to [1] Active. When parameter 34-50 Actual Position reaches below the negative software limit set in this parameter, a position control fault alarm is reported.
@@ -461,8 +455,6 @@ When this parameter is set to active, the drive continuously checks whether the 
 </table>
 </div>
 
-![](../_img/p0656-14.png){width=701px}
-
 <span id="page-657"></span>
 
 33-47 Size of Target Window
@@ -529,8 +521,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 </table>
 </div>
 
-![](../_img/p0657-09.png){width=720px}
-
 <span id="page-658"></span>
 
 <div class="pdf-table">
@@ -584,8 +574,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 <tr><td>[15]</td><td>Program select</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0658-04.png){width=701px}
 
 <span id="page-659"></span>
 
@@ -645,8 +633,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 <tr><td>[8]</td><td>Error clear nc</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0659-05.png){width=720px}
 
 <span id="page-660"></span>
 
@@ -758,8 +744,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 </table>
 </div>
 
-![](../_img/p0661-03.png){width=720px}
-
 <span id="page-662"></span>
 
 <div class="pdf-table">
@@ -815,8 +799,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 <tr><td>[4]</td><td>Neg. end switch nc</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0662-03.png){width=701px}
 
 <span id="page-663"></span>
 
@@ -880,8 +862,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 <tr><td>[9]</td><td>Break prog. exe no</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0663-06.png){width=720px}
 
 <span id="page-664"></span>
 
@@ -1000,8 +980,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 <tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0665-08.png){width=720px}
 
 <span id="page-666"></span>
 
@@ -1140,8 +1118,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 </table>
 </div>
 
-![](../_img/p0667-09.png){width=720px}
-
 <span id="page-668"></span>
 
 <div class="pdf-table">
@@ -1207,8 +1183,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0668-06.png){width=701px}
 
 <span id="page-669"></span>
 
@@ -1289,8 +1263,6 @@ Defines the size of the target window with user unit. A position is only viewed 
 <tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0669-12.png){width=720px}
 
 <span id="page-670"></span>
 

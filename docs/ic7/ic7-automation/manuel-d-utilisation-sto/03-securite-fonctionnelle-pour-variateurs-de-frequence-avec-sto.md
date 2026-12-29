@@ -130,7 +130,7 @@ Pour s’adapter facilement au système de sécurité, les entrées STO présent
 
 ![](_img/p0013-01.png){width=324px}
 
-![](_img/p0013-02.png){width=273px}
+![](_img/p0013-02.png){width=312px}
 
 **Illustration 2: Durée de l’écart**
 
@@ -543,8 +543,6 @@ L’entrée et les sorties de commande sont isolées galvaniquement de la tensio
 </div>
 
 <span id="page-24"></span>
-
-Sécurité fonctionnelle pour iC7-Automation > Manuel d’utilisation > Sécurité fonctionnelle pour variateurs de fréquence avec STO, non évolutive (+BEF1)
 
 **Tableau 15: Conditions de fonctionnement pour la sécurité fonctionnelle -** (suite)
 

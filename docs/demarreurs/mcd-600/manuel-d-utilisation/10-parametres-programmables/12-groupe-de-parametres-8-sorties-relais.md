@@ -49,12 +49,6 @@
 
 <span id="page-109"></span>
 
-![](../_img/p0109-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="2"><strong>Option</strong></th><th><strong>Fonction</strong></th></tr>
@@ -110,10 +104,6 @@
 </div>
 
 <span id="page-110"></span>
-
-![](../_img/p0110-02.png){width=68px}
-
-## Manuel d’utilisation
 
 **Tableau 155: 8-9 – Détect. temp. mot.**
 

@@ -37,8 +37,6 @@ Sélectionner la réponse en cas de signal d’absence de surveillance de refroi
 </table>
 </div>
 
-![](../../_img/p0135-17.png){width=701px}
-
 <span id="page-136"></span>
 
 <div class="pdf-table">
@@ -379,8 +377,6 @@ Sélectionner l’entrée du capteur de température pour la protection thermiqu
 </table>
 </div>
 
-![](../../_img/p0140-19.png){width=701px}
-
 <span id="page-141"></span>
 
 #### P 5.2.3.4.2 Temp. 3 limite 1
@@ -454,8 +450,6 @@ Configurer le niveau de température pour émettre un avertissement.
 <tr><td><strong>Numéro de paramètre :</strong></td><td>5219</td><td><strong>Unité :</strong></td><td>°C</td></tr>
 </table>
 </div>
-
-![](../../_img/p0141-20.png){width=701px}
 
 <span id="page-142"></span>
 
@@ -535,8 +529,6 @@ Configurer le niveau de température pour générer une réponse de protection.
 <tr><td><strong>Valeur par défaut :</strong></td><td>150</td><td><strong>Type de paramètre :</strong></td><td>Plage (-300 à 300)</td></tr>
 </table>
 </div>
-
-![](../../_img/p0142-18.png){width=701px}
 
 <span id="page-143"></span>
 
@@ -747,8 +739,6 @@ Sélectionner la réponse en cas de perte de connexion au panneau de commande ou
 <tr><td><strong>Numéro de paramètre :</strong></td><td>5420</td><td><strong>Unité :</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0145-18.png){width=701px}
 
 <span id="page-146"></span>
 

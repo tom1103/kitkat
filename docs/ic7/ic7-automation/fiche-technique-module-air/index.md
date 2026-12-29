@@ -172,11 +172,9 @@ Unités d’alimentation de secours, de commande et en étoile programmables sur
 
 Les valeurs de poids concernent le module avec une unité d’intégration vide, à l’exclusion du poids du filtre. Pour plus d’informations, reportez-vous au manuel d’utilisation des modules système refroidis par air iC7-60. Le poids du module NFE varie en fonction de la puissance nominale et de la variante d’unité d’intégration.
 
-![](_img/p0003-09.png){width=607px}
+![](_img/p0003-09.png){width=686px}
 
 <span id="page-4"></span>
-
-![](_img/p0004-00.png){width=131px}
 
 ## Dimensions et poids<sup>2]</sup> : Modules onduleur, AFE et NFE avec unité d’intégration standard
 
@@ -198,4 +196,4 @@ Les valeurs de poids concernent le module avec une unité d’intégration vide,
 
 ![](_img/p0004-05.png){width=328px}
 
-![](_img/p0004-06.png){width=667px}
+![](_img/p0004-06.png){width=686px}

@@ -360,8 +360,6 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 </table>
 </div>
 
-![](../_img/p0381-03.png){width=720px}
-
 <span id="page-382"></span>
 
 <div class="pdf-table">
@@ -401,8 +399,6 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 <tr><td>0x7120</td><td>4382</td><td>Blocked Rotor</td><td>The rotor is blocked.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0383-03.png){width=720px}
 
 <span id="page-384"></span>
 

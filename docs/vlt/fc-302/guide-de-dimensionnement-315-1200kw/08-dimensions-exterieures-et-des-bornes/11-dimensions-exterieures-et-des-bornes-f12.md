@@ -30,9 +30,7 @@
 
 <span id="page-143"></span>
 
-![](../_img/p0143-03.png){width=262px}
-
-![](../_img/p0143-04.png){width=649px}
+![](../_img/p0143-03.png){width=654px}
 
 ### Illustration 8.85 Dimensions de la borne de l'armoire de l'onduleur F12-F13, vue latérale
 
@@ -78,9 +76,7 @@
 
 <span id="page-151"></span>
 
-![](../_img/p0151-03.png){width=262px}
-
-![](../_img/p0151-04.png){width=649px}
+![](../_img/p0151-03.png){width=654px}
 
 **Illustration 8.93 Dimensions de la borne de l'armoire de l'onduleur F12-F13, vue latérale**
 

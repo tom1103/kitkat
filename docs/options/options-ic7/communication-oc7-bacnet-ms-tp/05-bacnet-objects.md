@@ -240,8 +240,6 @@ All analog value objects are available from the iC7 drive integrated control boa
 </table>
 </div>
 
-![](_img/p0032-13.png){width=701px}
-
 <span id="page-33"></span>
 
 **Table 28: Analog Value Object Instances -** (continued)
@@ -398,8 +396,6 @@ All Binary Value objects are available from the integrated control board of the 
 <tr><td>BV:33</td><td>Running</td><td>R</td><td>1307</td><td>5.27.1.50</td></tr>
 </table>
 </div>
-
-![](_img/p0035-12.png){width=720px}
 
 <span id="page-36"></span>
 
@@ -564,8 +560,6 @@ _1)_ • . _R: Read-only_
 </div>
 
 <span id="page-39"></span>
-
-iC7 Series BACnet MS/TP > Operating Guide > BACnet Objects
 
 **Table 36: Trend Log Object Instances -** (continued)
 

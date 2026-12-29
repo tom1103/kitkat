@@ -204,8 +204,6 @@ Certification number: PTB 14 ATEX 3009
 
 <span id="page-11"></span>
 
-ATEX Temperature Monitor OC7T1 > Operating Guide > Introduction
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Abbreviation</strong></th><th><strong>Reference</strong></th><th><strong>Description</strong></th></tr>

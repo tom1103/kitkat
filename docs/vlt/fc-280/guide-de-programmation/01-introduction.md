@@ -208,9 +208,7 @@ Tension nominale du moteur (données de la plaque signalétique).
 
 #### Couple de décrochage
 
-![](_img/p0007-08.png){width=294px}
-
-![](_img/p0007-09.png){width=283px}
+![](_img/p0007-08.png){width=300px}
 
 **Illustration 1.1 Couple de décrochage**
 
@@ -350,7 +348,7 @@ Couper le secteur jusqu'à ce que l'affichage (LCP) devienne sombre, puis mettre
 
 Le facteur de puissance est le rapport entre I1 et IRMS.
 
-![](_img/p0008-25.png){width=228px}
+![](_img/p0008-25.png){width=287px}
 
 Le facteur de puissance indique dans quelle mesure le variateur de fréquence impose une charge à l'alimentation secteur.
 
@@ -460,7 +458,7 @@ Connecter les entrées et sorties digitales et analogiques séparément aux entr
 
 Voir le chapitre Utilisation de câbles de commande blindés du Manuel de configuration pour la terminaison correcte des câbles de commande.
 
-![](_img/p0011-11.png){width=308px}
+![](_img/p0011-11.png){width=314px}
 
 **Illustration 1.5 Mise à la terre des câbles de commande blindés/armés**
 

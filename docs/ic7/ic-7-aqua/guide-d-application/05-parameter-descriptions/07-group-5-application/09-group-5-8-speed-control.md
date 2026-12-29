@@ -77,8 +77,6 @@ Shows the value of speed reference before the ramp generator.
 </table>
 </div>
 
-![](../../_img/p0177-23.png){width=720px}
-
 <span id="page-178"></span>
 
 <div class="pdf-table">
@@ -778,8 +776,6 @@ Select the digital input used as bit 0 addressing the speed ramp.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0188-16.png){width=701px}
 
 <span id="page-189"></span>
 

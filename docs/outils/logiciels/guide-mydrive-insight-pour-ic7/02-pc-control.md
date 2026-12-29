@@ -74,7 +74,7 @@ If the device does not have an RJ45 Ethernet port or it is already in use, then 
 
 <span id="page-9"></span>
 
-![](_img/p0009-01.png){width=617px}
+![](_img/p0009-01.png){width=633px}
 
 **Figure 7: Navigating the Parameter Groups**
 
@@ -357,7 +357,7 @@ NOTE: To restore functional safety related values, log in as a Safety Admin user
 
 <span id="page-21"></span>
 
-![](_img/p0021-01.png){width=701px}
+![](_img/p0021-01.png){width=707px}
 
 **Figure 27: Confirm the Restore**
 
@@ -372,8 +372,6 @@ NOTE: To restore functional safety related values, log in as a Safety Admin user
 <span id="page-23"></span>
 
 <span id="page-24"></span>
-
-![](_img/p0024-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

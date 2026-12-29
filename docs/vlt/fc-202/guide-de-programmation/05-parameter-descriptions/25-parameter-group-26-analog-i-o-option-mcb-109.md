@@ -117,8 +117,6 @@ If set for temperature and used as feedback, set the unit for either Celsius or 
 </table>
 </div>
 
-![](../_img/p0538-13.png){width=362px}
-
 ### 26-01 Terminal X42/3 Mode
 
 <div class="pdf-table">
@@ -155,8 +153,6 @@ If set for temperature and used as feedback, set the unit for either Celsius or 
 <tr><td>[5]</td><td>Ni 1000 [°F]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0539-03.png){width=362px}
 
 ### 26-02 Terminal X42/5 Mode
 
@@ -471,8 +467,6 @@ Parameters for configuring the scaling and output function for analog output ter
 </table>
 </div>
 
-![](../_img/p0543-16.png){width=362px}
-
 Set the function of terminal X42/7 as an analog current output.
 
 <div class="pdf-table">
@@ -482,8 +476,6 @@ Set the function of terminal X42/7 as an analog current output.
 <tr><td>[52]</td><td>MCO</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0543-19.png){width=702px}
 
 <span id="page-544"></span>
 
@@ -614,8 +606,6 @@ Set the function of terminal X42/9 as an analog current output.
 <tr><td>[254]</td><td>DC link</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0546-02.png){width=362px}
 
 ### 26-51 Terminal X42/9 Min. Scale
 

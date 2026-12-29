@@ -214,7 +214,7 @@ Assicurarsi che gli elementi forniti e le informazioni sull'etichetta corrispond
 
 <span id="page-31"></span>
 
-![](_img/p0031-02.png){width=521px}
+![](_img/p0031-02.png){width=653px}
 
 ![](_img/p0031-03.png){width=8px}
 

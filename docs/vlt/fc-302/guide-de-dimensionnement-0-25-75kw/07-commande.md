@@ -161,10 +161,6 @@ Pour commander des variateurs de fréquence avec un autre ensemble de langues, c
 
 <span id="page-95"></span>
 
-#### Commande
-
-#### Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Description</strong></th><th colspan="2"><strong>Référence</strong></th></tr>
@@ -612,7 +608,7 @@ L'IP54 est avec un câble fixe de 1 000 mm non blindé. Montages horizontal et v
 
 IP21 et IP65 sont avec une borne à vis pour l'extrémité de câble. Montages horizontal et vertical. Déclassement requis par le montage horizontal. L'IP20 est avec un raccordement à boulon pour l'extrémité de câble. Montage au sol.
 
-![](_img/p0102-11.png){width=204px}
+![](_img/p0102-11.png){width=311px}
 
 ![](_img/p0102-12.png){width=311px}
 
@@ -768,8 +764,6 @@ IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un r
 
 <span id="page-106"></span>
 
-###### Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th rowspan="2" colspan="2"><strong>Caractéristiques de puissance et de courant</strong></th><th rowspan="2"><strong>Moteur typique</strong></th><th><strong>Courant nominal du filtre</strong></th><th rowspan="2" colspan="2"><strong>N° de commande AHF 005</strong></th><th rowspan="2" colspan="2"><strong>N° de commande AHF 010</strong></th></tr>
@@ -869,10 +863,6 @@ IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un r
 
 <span id="page-108"></span>
 
-###### Commande
-
-###### Manuel de configuration
-
 ||||||||||**Fréquence**||||||
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |**Caractéristiques de puissance et de courant des variateurs de**||**fréquence**||||**Courant nominal du filtre**|||**commuta-**|**de**<br>**tion**|||**Référence**||
@@ -940,8 +930,6 @@ IP20 : Refroidi par convection naturelle ou ventilateurs intégrés. IP00 : Un r
 **7 7**
 
 <span id="page-110"></span>
-
-###### Manuel de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

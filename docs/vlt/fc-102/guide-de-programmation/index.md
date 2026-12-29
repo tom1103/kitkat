@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ### VLT® HVAC Drive FC 102
 
 Version logicielle 7.61

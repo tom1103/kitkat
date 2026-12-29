@@ -157,9 +157,7 @@ Lorsque le kit d'option relais est commandé séparément, il comprend :
 
 **Tableau 3.5 Légende de l'Illustration 3.5 et de l'Illustration 3.6**
 
-![](_img/p0064-13.png){width=100px}
-
-![](_img/p0064-14.png){width=364px}
+![](_img/p0064-13.png){width=495px}
 
 ![](_img/p0064-15.png){width=175px}
 
@@ -222,10 +220,6 @@ Alimentation 24 V CC externe
 Une alimentation 24 V CC externe peut être installée pour servir d'alimentation basse tension pour la carte de commande et toute carte d'option installée. Cela permet au LCP (y compris réglages des paramètres) et aux réseaux de terrain de fonctionner pleinement sans raccordement au secteur.
 
 <span id="page-66"></span>
-
-#### Sélection
-
-#### Manuel de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -571,9 +565,7 @@ Placer le couvercle supérieur comme illustré. Si une option A ou B est utilis�
 
 <span id="page-74"></span>
 
-![](_img/p0074-03.png){width=282px}
-
-![](_img/p0074-04.png){width=285px}
+![](_img/p0074-03.png){width=310px}
 
 **Illustration 3.22 Protections de types B4, C3, C4**
 

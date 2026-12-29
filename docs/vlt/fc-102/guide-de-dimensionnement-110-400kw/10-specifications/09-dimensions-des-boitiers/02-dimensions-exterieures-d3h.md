@@ -8,7 +8,7 @@
 
 <span id="page-131"></span>
 
-![](../../_img/p0131-00.png){width=720px}
+![](../../_img/p0131-00.png){width=723px}
 
 ## Illustration 10.14 Vue arrière du boîtier D3h
 

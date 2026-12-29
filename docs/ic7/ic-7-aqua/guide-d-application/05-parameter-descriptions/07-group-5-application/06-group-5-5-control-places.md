@@ -42,8 +42,6 @@ Shows the control place that is currently controlling the drive.
 </table>
 </div>
 
-![](../../_img/p0156-20.png){width=701px}
-
 <span id="page-157"></span>
 
 <div class="pdf-table">
@@ -272,8 +270,6 @@ Select the action of the stop button in the control panel. Selecting 'Stop, Hold
 </table>
 </div>
 
-![](../../_img/p0159-18.png){width=720px}
-
 <span id="page-160"></span>
 
 <div class="pdf-table">
@@ -417,8 +413,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0161-15.png){width=720px}
-
 <span id="page-162"></span>
 
 ### P 5.5.4.12 Fieldbus Process Reference Source
@@ -496,8 +490,6 @@ Select the digital input for the inverted coast command. The command is inverted
 </table>
 </div>
 
-![](../../_img/p0162-19.png){width=701px}
-
 <span id="page-163"></span>
 
 ### P 5.5.5.5 Reversing Input
@@ -568,8 +560,6 @@ The following are the selections for the parameter.
 <tr><td>3</td><td>Reference 1 Input</td><td>Use the reference from I/O reference 1.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0163-17.png){width=720px}
 
 <span id="page-164"></span>
 
@@ -802,8 +792,6 @@ Select the inputs for resetting faults when operating in combined control.
 <tr><td><strong>Parameter Number:</strong></td><td>4751</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0166-20.png){width=701px}
 
 <span id="page-167"></span>
 

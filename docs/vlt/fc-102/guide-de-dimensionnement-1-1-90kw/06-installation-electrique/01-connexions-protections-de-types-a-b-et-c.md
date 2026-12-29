@@ -47,10 +47,6 @@ En outre, la vis du bornier doit être resserrée deux jours après en raison de
 
 <span id="page-96"></span>
 
-## Installation électrique
-
-## Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Type de protection</strong></th><th><strong>200-240 V [kW]</strong></th><th><strong>380-480 V [kW]</strong></th><th><strong>525-690 V [kW]</strong></th><th><strong>Câble pour</strong></th><th><strong>Couple de serrage [Nm]</strong></th></tr>
@@ -126,7 +122,7 @@ Le raccordement au secteur est réalisé sur l'interrupteur de secteur si celui-
 
 **Illustration 6.3 Serrage du câble de terre**
 
-![](../_img/p0097-10.png){width=157px}
+![](../_img/p0097-10.png){width=162px}
 
 **6 6**
 
@@ -164,9 +160,7 @@ En cas d'utilisation d'un sectionneur (protection de type A4/A5), la terre doit 
 
 <span id="page-99"></span>
 
-![](../_img/p0099-03.png){width=149px}
-
-![](../_img/p0099-04.png){width=142px}
+![](../_img/p0099-03.png){width=161px}
 
 ![](../_img/p0099-05.png){width=157px}
 
@@ -230,9 +224,7 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 4. Raccorder le câblage du moteur triphasé aux bornes 96 (U), 97 (V) et 98 (W), voir l'Illustration 6.14.
 
-![](../_img/p0100-18.png){width=305px}
-
-![](../_img/p0100-19.png){width=141px}
+![](../_img/p0100-18.png){width=310px}
 
 **Illustration 6.14 Raccordement du moteur**
 
@@ -262,13 +254,9 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 <span id="page-102"></span>
 
-## Installation électrique
-
-![](../_img/p0102-03.png){width=642px}
+![](../_img/p0102-03.png){width=647px}
 
 *Tableau 6.2 Descriptions des bornes*
-
-![](../_img/p0102-04.png){width=301px}
 
 **Illustration 6.21 A2 - IP21**
 
@@ -292,13 +280,11 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 <span id="page-103"></span>
 
-## Manuel de configuration
-
 ![](../_img/p0103-03.png){width=308px}
 
 **Illustration 6.22 A3 - IP21**
 
-![](../_img/p0103-05.png){width=290px}
+![](../_img/p0103-05.png){width=311px}
 
 **Illustration 6.24 Orifices de presse-étoupe fileté A4 - IP55**
 
@@ -327,7 +313,7 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 1) Tolérance ± 0,2 mm
 
-![](../_img/p0103-11.png){width=278px}
+![](../_img/p0103-11.png){width=307px}
 
 **Illustration 6.23 A4 - IP55**
 
@@ -364,10 +350,6 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 <span id="page-104"></span>
 
-## Installation électrique
-
-## Manuel de configuration
-
 ![](../_img/p0104-03.png){width=306px}
 
 *Illustration 6.26 Orifices de presse-étoupe A5 - IP55*
@@ -394,7 +376,7 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 **Illustration 6.27 B1 - IP21**
 
-![](../_img/p0104-15.png){width=649px}
+![](../_img/p0104-15.png){width=654px}
 
 *Illustration 6.29 Orifices de presse-étoupe B1 - IP55*
 

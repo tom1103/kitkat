@@ -77,8 +77,6 @@ Shows the value of speed reference before the ramp generator.
 </table>
 </div>
 
-![](../../_img/p0174-23.png){width=701px}
-
 <span id="page-175"></span>
 
 <div class="pdf-table">
@@ -227,8 +225,6 @@ Set the speed value which activates the high speed fault after a delay.
 <tr><td><strong>Parameter Number:</strong></td><td>1201</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
 </table>
 </div>
-
-![](../../_img/p0176-21.png){width=701px}
 
 <span id="page-177"></span>
 
@@ -786,8 +782,6 @@ Select the digital input used as bit 0 addressing the speed ramp.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0185-16.png){width=720px}
 
 <span id="page-186"></span>
 

@@ -510,8 +510,6 @@ This parameter shows the maximum value for load envelope readings for the previo
 </table>
 </div>
 
-![](../_img/p0684-21.png){width=701px}
-
 <span id="page-685"></span>
 
 <div class="pdf-table">
@@ -922,8 +920,6 @@ This parameter shows the mean and 3 standard deviations of Sensor 3 readings for
 </table>
 </div>
 
-![](../_img/p0689-21.png){width=701px}
-
 <span id="page-690"></span>
 
 <div class="pdf-table">
@@ -1248,8 +1244,6 @@ This parameter shows the maximum speed of the actual baseline data.
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0693-20.png){width=701px}
 
 <span id="page-694"></span>
 

@@ -30,8 +30,6 @@ La carte d'extension doit être installée dans le démarreur progressif.
 
 <span id="page-6"></span>
 
-![](_img/p0006-02.png){width=68px}
-
 #### Exemple:
 
 ![](_img/p0006-04.png){width=131px}
@@ -48,5 +46,3 @@ La carte d'extension doit être installée dans le démarreur progressif.
 </div>
 
 <span id="page-7"></span>
-
-![](_img/p0007-02.png){width=68px}

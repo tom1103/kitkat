@@ -226,7 +226,7 @@ iC7-Automation does normally not contain sensitive data that must be disposed of
 
 However, flash storage with wear-levelling can mark a cell as bad when it stops being reliable. The cell is then ignored and cannot be written to again, but it may still contain the last data that was in the cell. Similarly, wear-levelling does not erase the data in a cell until it is necessary to reuse the cell, and it prefers writing data to a less used cell first. This means that fragments of deleted data may be restorable if the cells not have been overwritten. An adversary normally must de-solder the storage chip to read it, as the iC7-Automation does not provide direct access to the file system for users. If this is a concern, the storage chips can be physically destroyed, for example, by drilling through each storage chip. The flash memory chip is identified in <u>Figure 96.</u>
 
-![](_img/p0074-05.png){width=682px}
+![](_img/p0074-05.png){width=687px}
 
 **Figure 96: Location of the Flash and Memory Chip**
 

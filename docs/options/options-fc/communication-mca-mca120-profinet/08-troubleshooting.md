@@ -475,8 +475,6 @@ PROFINET alarm words and warning words are shown on the drive display in hex for
 </table>
 </div>
 
-![](_img/p0115-04.png){width=720px}
-
 <span id="page-116"></span>
 
 **Table 61: Description of Alarm Word, Warning Word, and Extended Status Word -** (continued)
@@ -517,8 +515,6 @@ The alarm words, warning words and extended status words can be read out via ser
 <tr><td>11</td><td>Motor thermistor overtemperature</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 1-90 Motor Thermal Protection</td></tr>
 </table>
 </div>
-
-![](_img/p0116-07.png){width=701px}
 
 <span id="page-117"></span>
 
@@ -607,8 +603,6 @@ The alarm words, warning words and extended status words can be read out via ser
 <tr><td>244</td><td>Heat sink temp</td><td>X</td><td>X</td><td>X</td><td></td></tr>
 </table>
 </div>
-
-![](_img/p0119-03.png){width=720px}
 
 <span id="page-120"></span>
 

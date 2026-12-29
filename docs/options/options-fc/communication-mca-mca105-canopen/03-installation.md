@@ -32,7 +32,7 @@ To obtain an EMC-compliant installation, follow the instructions provided in the
 
 **When the fieldbus cable crosses a motor cable or a brake resistor cable, ensure that the cables cross at an angle of 90°.**
 
-![](_img/p0008-20.png){width=230px}
+![](_img/p0008-20.png){width=285px}
 
 ![](_img/p0008-21.png){width=7px}
 

@@ -45,8 +45,6 @@ Options [1] Reference % to [31] Counter B are variables which are compared based
 
 NOTE: This option is only available in FC 302. The value is in %.
 
-![](../../_img/p0425-09.png){width=720px}
-
 <span id="page-426"></span>
 
 <div class="pdf-table">
@@ -77,8 +75,6 @@ NOTE: This option is only available in FC 302. The value is in %.
 <tr><td>[54]</td><td>Running</td><td>The motor runs.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0426-02.png){width=701px}
 
 <span id="page-427"></span>
 
@@ -152,8 +148,6 @@ NOTE: This option is only available in FC 302. The value is in %.
 <tr><td>[130]</td><td>Digital input DI18</td><td>Digital input 18 (high=true).</td></tr>
 </table>
 </div>
-
-![](../../_img/p0428-02.png){width=701px}
 
 <span id="page-429"></span>
 

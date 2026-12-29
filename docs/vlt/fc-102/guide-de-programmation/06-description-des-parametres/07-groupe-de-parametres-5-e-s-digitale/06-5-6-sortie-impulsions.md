@@ -99,8 +99,6 @@ Régler la fréquence maximale de la borne 27 correspondant à la variable de so
 </table>
 </div>
 
-![](../../_img/p0190-08.png){width=701px}
-
 <span id="page-191"></span>
 
 <div class="pdf-table">
@@ -158,8 +156,6 @@ Régler la fréquence maximale de la borne 27 correspondant à la variable de so
 <tr><td>[48]</td><td>Ctrl bus, tempo.</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0191-07.png){width=720px}
 
 <span id="page-192"></span>
 

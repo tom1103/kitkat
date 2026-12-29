@@ -22,7 +22,7 @@ The protection rating of the products is IP21 or IP54. The enclosed drives can w
 
 - 7 Motor terminals 8 PE busbar 9 Inlet air grill 10 IP54 grommet for mains and motor cables (IEC)
 
-![](_img/p0017-02.png){width=696px}
+![](_img/p0017-02.png){width=702px}
 
 **Figure 2: Interior View of FE9 with Top-entry Option**
 
@@ -93,9 +93,7 @@ A View from the top
 
 ### 4.2.4 Interior View of the Cabinet, 2 x AE10 + 2 x IE10
 
-![](_img/p0021-03.png){width=511px}
-
-![](_img/p0021-04.png){width=554px}
+![](_img/p0021-03.png){width=655px}
 
 **Figure 6: Interior View of the Cabinet, 2 x AE10 + 2 x IE10**
 
@@ -127,8 +125,6 @@ A View from the top
 
 - 4 Main switch 6 AC fuses 8 Inlet air grill
 
-![](_img/p0022-13.png){width=701px}
-
 <span id="page-23"></span>
 
 - 9 Control cable grommet, top 10 DC fuses, behind the touch protection plate 11 Control compartment 12 Motor terminals 13 Motor fan control/supply terminals (+ICF1-4), Auxiliary AC 14 IP54 grommet for mains cable (IEC) supply terminals (+IHAS), motor heater supply (+IAMH), behind the PE busbar
@@ -157,9 +153,7 @@ A View from the top
 
 ### 4.2.7 Interior View of the Cabinet, 3 x AE11 + 3 x IE11
 
-![](_img/p0024-03.png){width=618px}
-
-![](_img/p0024-04.png){width=591px}
+![](_img/p0024-03.png){width=686px}
 
 **Figure 9: Interior View of the Cabinet, 3 x AE11 + 3 x IE11**
 

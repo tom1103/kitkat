@@ -315,13 +315,9 @@ View an extra description of the error.
 </table>
 </div>
 
-![](../_img/p0641-11.png){width=702px}
-
 <span id="page-642"></span>
 
 - **Option Name Description** [25] m<sup>3</sup> /h [30] kg/s [31] kg/min [32] kg/h [33] t/min [34] t/h [40] m/s [41] m/min [45] m [60] °C [70] mbar [71] bar [72] Pa [73] kPa [74] m WG [75] mm Hg [80] kW [120] GPM [121] gal/s [122] gal/min [123] gal/h [124] CFM [125] ft<sup>3</sup> /s [126] ft<sup>3</sup> /s [127] ft<sup>3</sup> /h [130] lb/s [131] lb/min [132] lb/h [140] ft/s [141] ft/min [145] ft [160] °F [170] psi [171] lb/in<sup>2</sup> [172] in WG [173] ft WG
-
-![](../_img/p0642-02.png){width=702px}
 
 <span id="page-643"></span>
 
@@ -475,8 +471,6 @@ View the event type of the logged alarm.
 <tr><td>[6]</td><td>Successful login</td></tr>
 </table>
 </div>
-
-![](../_img/p0644-18.png){width=701px}
 
 <span id="page-645"></span>
 

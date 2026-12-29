@@ -330,8 +330,6 @@ Ce paramètre définit l’entrée du variateur à traiter comme la source du si
 </table>
 </div>
 
-![](../_img/p0474-14.png){width=701px}
-
 <span id="page-475"></span>
 
 <div class="pdf-table">
@@ -569,8 +567,6 @@ Sélectionner l’unité souhaitée pour la référence et le signal de retour.
 </table>
 </div>
 
-![](../_img/p0478-16.png){width=701px}
-
 <span id="page-479"></span>
 
 <div class="pdf-table">
@@ -614,8 +610,6 @@ Sélectionner l’unité souhaitée pour la référence et le signal de retour.
 <tr><td>[132]</td><td>lb/h</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0479-02.png){width=720px}
 
 <span id="page-480"></span>
 
@@ -727,8 +721,6 @@ Ce paramètre définit l’entrée du variateur à traiter comme la source du si
 </table>
 </div>
 
-![](../_img/p0481-09.png){width=720px}
-
 <span id="page-482"></span>
 
 <div class="pdf-table">
@@ -779,8 +771,6 @@ La référence de consigne est utilisée dans la boucle fermée étendue 2. La v
 <tr><td>Valeur par défaut :</td><td>0 ExtPID2Unit</td><td>Type de paramètre :</td><td>Plage, -999999,999 à 999999,999 Ext.PID2Unit</td></tr>
 </table>
 </div>
-
-![](../_img/p0482-07.png){width=701px}
 
 <span id="page-483"></span>
 
@@ -901,8 +891,6 @@ Régler la limite pour le gain différentiel (GD). Le GD augmente en cas de chan
 </table>
 </div>
 
-![](../_img/p0484-15.png){width=701px}
-
 <span id="page-485"></span>
 
 Saisir la largeur de bande sur référence. Lorsque l’erreur du régulateur PID (différence entre la référence et le retour) est inférieure à la valeur de ce paramètre, le bit d’état Sur réf. est haut.
@@ -952,8 +940,6 @@ Sélectionner l’unité souhaitée pour la référence et le signal de retour.
 <tr><td>[74]</td><td>m WG</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0485-07.png){width=720px}
 
 <span id="page-486"></span>
 
@@ -1056,8 +1042,6 @@ Ce paramètre définit l’entrée du variateur à traiter comme la source du si
 <tr><td>[38]</td><td>Entrée ANA X49/3</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0487-11.png){width=720px}
 
 <span id="page-488"></span>
 

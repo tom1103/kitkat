@@ -319,8 +319,6 @@ l In POWERLINK: If no connection is active, None is shown, otherwise it shows th
 </table>
 </div>
 
-![](../_img/p0396-04.png){width=701px}
-
 <span id="page-397"></span>
 
 <div class="pdf-table">
@@ -363,8 +361,6 @@ l In POWERLINK: If no connection is active, None is shown, otherwise it shows th
 <tr><td>[891]</td><td>Bus jog 2 speed</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0397-02.png){width=720px}
 
 <span id="page-398"></span>
 
@@ -1021,8 +1017,6 @@ This parameter is the SDO Timeout in ms. The value of this parameter is read dur
 </table>
 </div>
 
-![](../_img/p0409-12.png){width=720px}
-
 <span id="page-410"></span>
 
 <div class="pdf-table">
@@ -1172,8 +1166,6 @@ Use this parameter to either enable or disable the SNMP agent.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0411-12.png){width=720px}
 
 <span id="page-412"></span>
 

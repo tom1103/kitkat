@@ -30,10 +30,6 @@
 
 <span id="page-66"></span>
 
-#### Spécifications du produit
-
-#### Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P5K5</strong></th><th colspan="2"><strong>P7K5</strong></th><th colspan="2"><strong>P11K</strong></th></tr>
@@ -122,10 +118,6 @@
 **Tableau 6.4 Alimentation 380-500 V (FC 302), 380-480 V (FC 301), PK37-P7K5**
 
 <span id="page-68"></span>
-
-#### Spécifications du produit
-
-#### Manuel de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -259,10 +251,6 @@
 
 <span id="page-72"></span>
 
-#### Spécifications du produit
-
-#### Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P37K</strong></th><th colspan="2"><strong>P45K</strong></th><th colspan="2"><strong>P55K</strong></th><th colspan="2"><strong>P75K</strong></th></tr>
@@ -329,10 +317,6 @@
 
 <span id="page-74"></span>
 
-#### Spécifications du produit
-
-#### Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P11K</strong></th><th colspan="2"><strong>P15K</strong></th><th colspan="2"><strong>P18K</strong></th><th colspan="2"><strong>P22K</strong></th></tr>
@@ -364,8 +348,6 @@
 **Tableau 6.11 Protection B2/B4, alimentation secteur 525-690 V IP20/IP21/IP55 - Châssis/NEMA 1/NEMA 12 (FC 302 uniquement), P11K-P22K**
 
 <span id="page-75"></span>
-
-#### Spécifications du produit Manuel de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -527,8 +509,6 @@ L'utilisation de l'unité convient sur un circuit limité à 100 000 ampères sy
 
 <span id="page-78"></span>
 
-### Spécifications du produit Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td>Arrêt de sécurité, borne 37<sup>3, 4)</sup> (borne 37 logique PNP)</td><td></td></tr>
@@ -572,15 +552,11 @@ Toutes les entrées digitales sont isolées galvaniquement de la tension d'alime
 
 Les entrées analogiques sont isolées galvaniquement de la tension d'alimentation (PELV) et d'autres bornes haute tension.
 
-![](_img/p0078-10.png){width=282px}
+![](_img/p0078-10.png){width=291px}
 
 **Illustration 6.1 Isolation PELV**
 
 <span id="page-79"></span>
-
-### Spécifications du produit
-
-### Manuel de configuration
 
 |Entrées codeur/impulsions|
 |---|
@@ -633,8 +609,6 @@ Les entrées analogiques sont isolées galvaniquement de la tension d'alimentati
 L'alimentation 10 V CC est isolée galvaniquement de la tension d'alimentation (PELV) et d'autres bornes haute tension.
 
 <span id="page-80"></span>
-
-### Manuel de configuration
 
 Carte de commande,communication série RS-485 N° de borne 68(P,TX+,RX+),69(N,TX-,RX-)Borne n° 61 Commun des bornes 68 et 69
 
@@ -952,10 +926,6 @@ Le pic de tension sur les bornes du moteur est causé par l'activation des IGBT.
 </div>
 
 <span id="page-88"></span>
-
-### Spécifications du produit
-
-### Manuel de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

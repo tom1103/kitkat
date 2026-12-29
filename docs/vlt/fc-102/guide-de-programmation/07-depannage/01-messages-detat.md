@@ -181,8 +181,6 @@ Si plusieurs sélections sont cochées par défaut, cela indique que l’avertis
 </table>
 </div>
 
-![](../_img/p0719-03.png){width=720px}
-
 <span id="page-720"></span>
 
 <div class="pdf-table">
@@ -258,8 +256,6 @@ Si plusieurs sélections sont cochées par défaut, cela indique que l’avertis
 </table>
 </div>
 
-![](../_img/p0722-03.png){width=701px}
-
 <span id="page-723"></span>
 
 <div class="pdf-table">
@@ -286,8 +282,6 @@ Si plusieurs sélections sont cochées par défaut, cela indique que l’avertis
 <tr><td>199</td><td>Err. int. MCO</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0723-03.png){width=720px}
 
 <span id="page-724"></span>
 
@@ -317,8 +311,6 @@ Si plusieurs sélections sont cochées par défaut, cela indique que l’avertis
 </table>
 </div>
 
-![](../_img/p0724-03.png){width=701px}
-
 <span id="page-725"></span>
 
 <div class="pdf-table">
@@ -342,8 +334,6 @@ Si plusieurs sélections sont cochées par défaut, cela indique que l’avertis
 <tr><td>253</td><td>Surcharge X49/9</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0725-03.png){width=720px}
 
 <span id="page-726"></span>
 
@@ -370,8 +360,6 @@ Si plusieurs sélections sont cochées par défaut, cela indique que l’avertis
 <tr><td>503</td><td>Sensor 2 high S2</td><td>(X)</td><td>(X)</td><td></td><td>Paramètre 45-00.3 Function</td><td>Ignoré</td><td>Ignoré</td><td>Ignoré</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0726-03.png){width=701px}
 
 <span id="page-727"></span>
 
@@ -537,8 +525,6 @@ Une alarme verrouillée est une action qui se produit en cas d’alarme pouvant 
 <tr><td>31</td><td>80000000</td><td>2147483648</td><td>Mot d’état élargi</td><td>–</td><td>Stator</td></tr>
 </table>
 </div>
-
-![](../_img/p0731-03.png){width=720px}
 
 <span id="page-732"></span>
 

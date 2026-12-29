@@ -65,8 +65,6 @@ Le système de contrôle de la sécurité :
 
 <span id="page-10"></span>
 
-![](_img/p0010-03.png){width=68px}
-
 Les dispositifs de sécurité sont connectés aux entrées digitales de l’option de sécurité ou de l’entrée digitale du PLC.
 
 - Assure une connexion sûre entre l’option de sécurité et un système de contrôle de la sécurité.
@@ -119,8 +117,6 @@ Le VLT® Safety OptionMCB 152 est une option B standard compatible avec :
 
 <span id="page-11"></span>
 
-![](_img/p0011-03.png){width=68px}
-
 ### 1.5.5 Vue frontale
 
 ![](_img/p0011-05.png){width=313px}
@@ -161,12 +157,8 @@ Le MCB 152 est testé et certifié par PNO.
 
 <span id="page-12"></span>
 
-![](_img/p0012-03.png){width=68px}
-
 ## 1.7 Mise au rebut
 
 Ne pas jeter d’équipement contenant des composants électriques avec les ordures ménagères. Un tel équipement doit être collecté séparément conformément à la législation locale en vigueur.
 
 <span id="page-13"></span>
-
-![](_img/p0013-03.png){width=68px}

@@ -22,8 +22,6 @@ Select the trigger for the coasting function.
 </table>
 </div>
 
-![](../../_img/p0075-17.png){width=720px}
-
 <span id="page-76"></span>
 
 <div class="pdf-table">
@@ -214,8 +212,6 @@ Select control of the drive OFF2 selection via the terminals (digital input) and
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../../_img/p0078-12.png){width=701px}
 
 <span id="page-79"></span>
 

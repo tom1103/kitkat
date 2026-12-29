@@ -89,7 +89,7 @@ En outre, la vis du bornier doit être resserrée deux jours après en raison de
 
 L'utilisation proposée des orifices n'est qu'une suggestion mais d'autres solutions sont possibles. Les entrées de câble inutilisées doivent être fermées de façon étanche à l'aide d'œillets en caoutchouc (pour IP21).
 
-![](../_img/p0118-12.png){width=305px}
+![](../_img/p0118-12.png){width=310px}
 
 **Illustration 9.2 A3 - IP21**
 
@@ -121,11 +121,7 @@ L'utilisation proposée des orifices n'est qu'une suggestion mais d'autres solut
 
 <span id="page-119"></span>
 
-### Installation électrique
-
-### Manuel de configuration
-
-![](../_img/p0119-03.png){width=290px}
+![](../_img/p0119-03.png){width=311px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -194,8 +190,6 @@ L'utilisation proposée des orifices n'est qu'une suggestion mais d'autres solut
 
 <span id="page-120"></span>
 
-### Manuel de configuration
-
 ![](../_img/p0120-03.png){width=311px}
 
 ![](../_img/p0120-04.png){width=308px}
@@ -217,10 +211,6 @@ L'utilisation proposée des orifices n'est qu'une suggestion mais d'autres solut
 **Illustration 9.11 B2 - IP55**
 
 <span id="page-121"></span>
-
-### Installation électrique
-
-### Manuel de configuration
 
 ![](../_img/p0121-03.png){width=308px}
 

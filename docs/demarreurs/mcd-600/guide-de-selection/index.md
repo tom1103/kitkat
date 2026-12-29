@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=131px}
-
 Améliorer la disponibilité, économiser de l’énergie et protéger efficacement les moteurs
 
 Les démarreurs progressifs génèrent zéro harmonique : plus besoin de filtres et de câbles blindés
@@ -430,13 +428,9 @@ Le bipasse intégré assure à la fois un rendement extrêmement élevé et un f
 
 Il offre également une simplicité d’utilisation accrue avec des fonctions telles que le nettoyage de la pompe, le fonctionnement par alimentation continue et la planification basée sur un calendrier ou sur le temps de fonctionnement. De plus, une protection renforcée garantit une disponibilité accrue.
 
-![](_img/p0010-09.png){width=158px}
-
-![](_img/p0010-10.png){width=156px}
+![](_img/p0010-09.png){width=444px}
 
 VLT® Soft Starter MCD 600 en bref :
-
-![](_img/p0010-12.png){width=135px}
 
 **Plage de tension réseau**
 
@@ -690,9 +684,7 @@ Pour plus de détails, consultez **https://www.eltwin.com/solutions/ic-contactor
 
 ### VLT® Soft Starter MCD 600
 
-![](_img/p0016-06.png){width=562px}
-
-![](_img/p0016-07.png){width=696px}
+![](_img/p0016-06.png){width=702px}
 
 <span id="page-17"></span>
 
@@ -1242,8 +1234,6 @@ Pour différentes conditions de fonctionnement, utilisez le logiciel d’évalua
 <span id="page-28"></span>
 
 Pour en savoir plus à propos de VLT® Soft Starter, consultez : [danfoss.com/fr/products/dds/soft-starters/](https://www.danfoss.com/en/products/dds/soft-starters/)
-
-![](_img/p0028-01.png){width=131px}
 
 ![](_img/p0028-02.jpg){width=737px}
 

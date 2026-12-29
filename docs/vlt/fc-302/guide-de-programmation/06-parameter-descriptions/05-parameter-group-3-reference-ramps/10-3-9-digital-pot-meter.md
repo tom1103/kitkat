@@ -30,8 +30,6 @@ Enter the increment size required for increase/decrease as a percentage of the s
 </table>
 </div>
 
-![](../../_img/p0174-14.png){width=701px}
-
 <span id="page-175"></span>
 
 Enter the ramp time, that is the time for adjustment of the reference 0–100% of the specified digital potentiometer function (increase, decrease, or clear). If increase/decrease is activated for longer than the ramp delay period specified in parameter 3-95 Ramp Delay, the actual reference is ramped up/down according to this ramp time. The ramp time is defined as the time used to adjust the reference by the step size specified in parameter 3-90 Step Size.

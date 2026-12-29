@@ -186,8 +186,6 @@ Ce paramètre contient une liste de signaux pouvant être sélectionnés au para
 </table>
 </div>
 
-![](../_img/p0248-03.png){width=701px}
-
 <span id="page-249"></span>
 
 <div class="pdf-table">
@@ -554,8 +552,6 @@ Ce paramètre affiche la vitesse de transmission réelle du PROFIBUS. Le maître
 </table>
 </div>
 
-![](../_img/p0255-11.png){width=720px}
-
 <span id="page-256"></span>
 
 <div class="pdf-table">
@@ -681,8 +677,6 @@ Sélectionner process à programmer pendant fct.
 <tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0257-16.png){width=720px}
 
 <span id="page-258"></span>
 

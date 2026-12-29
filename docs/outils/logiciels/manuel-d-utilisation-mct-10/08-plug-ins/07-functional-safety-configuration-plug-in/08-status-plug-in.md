@@ -10,7 +10,7 @@ The Status plug-in is an online plug-in that shows the digital status words, con
 
 The plug-in only shows the available parameters. For each control word and status word, it shows the value in hex, reference, and control word profile. The plug-in shows all bits. Green LEDs indicate active bits (value = 1), while gray LEDs indicate inactive bits. The highlighted text shows the meaning of the bit status.
 
-![](../../_img/p0161-02.png){width=682px}
+![](../../_img/p0161-02.png){width=687px}
 
 **Figure 174: Example of Bit Status for Control Word**
 
@@ -26,7 +26,7 @@ An information symbol in the left column of the screen indicates that a paramete
 
 **Figure 176: Example of Maintenance Word**
 
-![](../../_img/p0162-04.png){width=280px}
+![](../../_img/p0162-04.png){width=295px}
 
 **Figure 177: Example of Digital Input**
 

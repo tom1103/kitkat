@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=131px}
-
 ## Need exceptional control for food, beverage, and industrial applications?
 
 ![](_img/p0001-03.png){width=209px}
@@ -164,8 +162,6 @@ VLT® Advanced Harmonic Filter AHF 005 and AHF 010 This advance passive harmonic
 - Compatible with all drives in the entire Danfoss product portfolio
 
 <span id="page-4"></span>
-
-![](_img/p0004-00.png){width=131px}
 
 ### Specifications
 

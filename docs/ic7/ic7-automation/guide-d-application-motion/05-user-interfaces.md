@@ -759,7 +759,7 @@ Port X0 Interface
 
 **Table 8: Port X0 Interface Parameters**
 
-![](_img/p0048-02.png){width=698px}
+![](_img/p0048-02.png){width=703px}
 
 All X0 IPv4 Settings except the MAC address:
 

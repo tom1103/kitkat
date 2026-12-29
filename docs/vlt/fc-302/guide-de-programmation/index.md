@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 VLT® AutomationDrive FC 301/FC 302 Software versions 10.00 and 49.1x
 
 ![](_img/p0001-03.png){width=99px}

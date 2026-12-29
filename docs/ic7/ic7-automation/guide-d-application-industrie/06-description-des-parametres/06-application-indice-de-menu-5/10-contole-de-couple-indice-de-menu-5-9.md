@@ -492,8 +492,6 @@ Configurer la valeur de référence minimale du couple en % du couple moteur nom
 </table>
 </div>
 
-![](../../_img/p0221-21.png){width=701px}
-
 <span id="page-222"></span>
 
 <div class="pdf-table">

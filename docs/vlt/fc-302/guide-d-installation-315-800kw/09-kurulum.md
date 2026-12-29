@@ -210,7 +210,7 @@ l Sınıf 20 motor aşırı yük koruması sağlamak çn ETR şlevn�
 
 Tedark edlen öğelern ve ürün etketndek blglern sparşle eşleştğn doğrulayın. Ürün etket sürücünün dışındadır. Model kodunu, kod numarasını, ser numarasını ve üretm tarhn ürün etketndek 2D koddan almak çn Data Matrx ECC 200 uyumlu br barkod okuyucu kullanın.
 
-![](_img/p0069-18.png){width=568px}
+![](_img/p0069-18.png){width=621px}
 
 - 1 Tür kodu 2 Parça numarası ve ser numarası 3 Güç değer 4 Grş/çıkış voltajı, frekansı ve akımı 5 Muhafaza koruma dereces 6 Muhafaza boyutu 7 2D kod 8 Deşarj süresn gösteren ürün etket
 

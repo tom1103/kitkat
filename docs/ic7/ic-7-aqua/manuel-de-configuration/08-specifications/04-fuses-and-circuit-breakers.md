@@ -104,8 +104,6 @@ _1) The product code consists of the product type, mains voltage, and current ra
 </table>
 </div>
 
-![](../_img/p0059-06.png){width=720px}
-
 <span id="page-60"></span>
 
 **Table 34: Recommended IEC-Compliant Fuses for IP21 Frames FK03–FK12 and IP55/IP54 Frames FB03–FB12 (Voltage Range 380–480 V) -** (continued)

@@ -131,8 +131,6 @@ Sélectionner la condition (Vrai ou Faux) qui désactive le contrôleur logique 
 </table>
 </div>
 
-![](../_img/p0128-06.png){width=705px}
-
 <span id="page-129"></span>
 
 <div class="pdf-table">
@@ -225,8 +223,6 @@ Sélectionner la variable qui doit être surveillée par le comparateur. Il s’
 <tr><td>[6]</td><td>Motor power</td></tr>
 </table>
 </div>
-
-![](../_img/p0130-12.png){width=703px}
 
 <span id="page-131"></span>
 
@@ -327,8 +323,6 @@ Sélectionner la première entrée booléenne (Vrai ou Faux) pour la règle logi
 </table>
 </div>
 
-![](../_img/p0132-15.png){width=705px}
-
 <span id="page-133"></span>
 
 <div class="pdf-table">
@@ -408,8 +402,6 @@ Sélectionner le premier opérateur logique à utiliser sur les entrées boolée
 <tr><td>[8]</td><td>NOT OR NOT</td></tr>
 </table>
 </div>
-
-![](../_img/p0134-05.png){width=703px}
 
 <span id="page-135"></span>
 
@@ -542,8 +534,6 @@ Sélectionner la troisième entrée booléenne (Vrai ou Faux) pour la règle log
 </table>
 </div>
 
-![](../_img/p0137-06.png){width=705px}
-
 <span id="page-138"></span>
 
 <div class="pdf-table">
@@ -632,8 +622,6 @@ Sélectionner l’entrée booléenne (Vrai ou Faux) pour définir l’événemen
 <tr><td>[28]</td><td>Logic rule 2</td></tr>
 </table>
 </div>
-
-![](../_img/p0139-07.png){width=703px}
 
 <span id="page-140"></span>
 

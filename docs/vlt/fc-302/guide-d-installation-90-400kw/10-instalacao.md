@@ -212,7 +212,7 @@ Verifique se os itens fornecidos e as informações na etiqueta do produto corre
 
 <span id="page-77"></span>
 
-![](_img/p0077-02.png){width=489px}
+![](_img/p0077-02.png){width=590px}
 
 ![](_img/p0077-03.png){width=8px}
 

@@ -53,8 +53,6 @@ Shows the actual DC-link power.
 </table>
 </div>
 
-![](../_img/p0128-22.png){width=701px}
-
 <span id="page-129"></span>
 
 <div class="pdf-table">
@@ -416,8 +414,6 @@ Set the delay before the selected response is triggered after the drive has reac
 </table>
 </div>
 
-![](../_img/p0134-19.png){width=701px}
-
 <span id="page-135"></span>
 
 #### P 2.2.1.15 Power Limit Motor Response
@@ -573,8 +569,6 @@ Select the main fan operating mode.
 </table>
 </div>
 
-![](../_img/p0136-21.png){width=701px}
-
 <span id="page-137"></span>
 
 <div class="pdf-table">
@@ -709,8 +703,6 @@ The following are the selections for the parameter.
 <tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
 </table>
 </div>
-
-![](../_img/p0138-17.png){width=701px}
 
 <span id="page-139"></span>
 
@@ -923,8 +915,6 @@ Select the response to an insufficient supply voltage.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0141-19.png){width=720px}
 
 <span id="page-142"></span>
 

@@ -44,7 +44,7 @@ Toutes les entrées digitales sont isolées galvaniquement de la tension d’ali
 
 Les entrées analogiques sont isolées galvaniquement de la tension d’alimentation (PELV) et d’autres bornes haute tension.
 
-![](../_img/p0115-06.png){width=302px}
+![](../_img/p0115-06.png){width=307px}
 
 **Illustration 10.1 Isolation PELV**
 

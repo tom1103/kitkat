@@ -18,7 +18,7 @@ The output current must be derated in the following cases.
 
 **Figure 149: Output Current Derating vs. Installation Altitude, 380–500 V AC**
 
-![](../_img/p0197-11.png){width=348px}
+![](../_img/p0197-11.png){width=694px}
 
 B Installation altitude, above sea level
 

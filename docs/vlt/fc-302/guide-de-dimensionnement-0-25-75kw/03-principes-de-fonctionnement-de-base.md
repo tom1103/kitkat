@@ -323,7 +323,7 @@ Les consignes de réglage suivantes sont pertinentes lorsque l'on utilise l'un d
 
 La valeur du 30-83 PID vit.gain P dépend de l'inertie combinée du moteur et de la charge ; la largeur de bande sélectionnée peut être calculée à l'aide de la formule suivante :
 
-![](_img/p0028-07.png){width=308px}
+![](_img/p0028-07.png){width=314px}
 
 **AVIS!**
 
@@ -418,7 +418,7 @@ Le variateur de fréquence peut être actionné manuellement via le panneau de c
 
 Après avoir appuyé sur la touche [Auto On], le variateur de fréquence passe en mode Auto et suit (par défaut) la référence distante. Dans ce mode, il est possible de contrôler le variateur via les entrées digitales et diverses interfaces série (RS-485, USB ou un bus de terrain en option). Consulter les informations complémentaires concernant le démarrage, l'arrêt, les rampes variables et les configurations de paramètres, etc. dans le groupe de paramètres 5-1* Entrées digitales ou 8-5* Communication série.
 
-![](_img/p0031-15.png){width=264px}
+![](_img/p0031-15.png){width=285px}
 
 ![](_img/p0031-16.png){width=8px}
 

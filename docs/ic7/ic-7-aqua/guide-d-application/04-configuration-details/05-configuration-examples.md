@@ -92,8 +92,6 @@ The parameters whose settings differ from the default settings are bolded in the
 </table>
 </div>
 
-![](../_img/p0084-03.png){width=701px}
-
 <span id="page-85"></span>
 
 ## Speed Control 2: Basic Speed Control with 4 Preset References

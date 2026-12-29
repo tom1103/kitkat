@@ -86,9 +86,7 @@ Activer la fonction STO en procédant comme suit :
 
 1. Retirer le cavalier entre les bornes de commande 12 (24 V), 37 et 38. La coupure ou la rupture du cavalier n’est pas suffisante pour éviter les courtscircuits. Voir le cavalier sur l'Illustration 6.3.
 
-![](_img/p0046-20.png){width=182px}
-
-![](_img/p0046-21.png){width=269px}
+![](_img/p0046-20.png){width=311px}
 
 **Illustration 6.3 Cavalier entre les bornes 12 (24 V), 37 et 38**
 

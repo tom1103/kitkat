@@ -14,7 +14,7 @@ Dans les applications de compresseur de climatisation, il est souvent utile de c
 
 Sélectionner le réfrigérant utilisé dans l’application de compresseur. Ce paramètre doit être spécifié correctement pour que la conversion de la pression en température soit précise. Si le réfrigérant utilisé n’est pas répertorié dans les options [0] à [6], sélectionner [7] Déf. par utilis. Utiliser ensuite le paramètre 20-31 Réfrigérant déf. par utilis. A1, le paramètre 20-32 Réfrigérant déf. par utilis. A2et le paramètre 20-33 Réfrigérant déf. par utilis. A3 pour obtenir A1, A2 et A3 pour la formule ci-dessous :
 
-![](../../_img/p0457-16.png){width=696px}
+![](../../_img/p0457-16.png){width=702px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -23,8 +23,6 @@ Sélectionner le réfrigérant utilisé dans l’application de compresseur. Ce 
 <tr><td>[1]</td><td>R134a</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0457-18.png){width=720px}
 
 <span id="page-458"></span>
 

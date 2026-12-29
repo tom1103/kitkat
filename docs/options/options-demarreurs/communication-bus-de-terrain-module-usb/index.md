@@ -28,19 +28,15 @@ These instructions detail the installation, set-up and configuration of the USB 
 
 Remove mains and control voltage from the soft starter before attaching or removing accessories. Failure to do so may damage the equipment.
 
-![](_img/p0001-09.png){width=228px}
+![](_img/p0001-09.png){width=271px}
 
 ### MCD 200
 
 Plug the module onto the side of the soft starter.
 
-![](_img/p0001-12.png){width=210px}
-
 ### MCD 500:
 
 To plug the module onto the side of the soft starter, line the interface up with the comms port slot. Press the top retaining clip of the module into the soft starter chassis first, then press in the bottom retaining clip.
-
-![](_img/p0001-15.png){width=164px}
 
 Remove the module using the following procedure:
 
@@ -56,13 +52,9 @@ Remove the module using the following procedure:
 
 <span id="page-2"></span>
 
-![](_img/p0002-02.png){width=97px}
-
-![](_img/p0002-03.png){width=413px}
+![](_img/p0002-03.png){width=612px}
 
 ## 3. Connection
-
-![](_img/p0002-05.png){width=539px}
 
 For the USB Module to accept serial commands, a link must be fitted across terminals A1-N2 on MCD 200 starters.
 
@@ -73,8 +65,6 @@ Input links are required across terminals 17 and 25 to 18 if the MCD 500 soft st
 MCD 500 parameter 3-2 selects whether the soft starter will accept Start and Stop commands from the Serial Network Master while in Remote Mode. See the soft starter user manual for parameter details.
 
 <span id="page-3"></span>
-
-![](_img/p0003-02.png){width=97px}
 
 ## 4. Configuration
 
@@ -104,8 +94,6 @@ Click on Ok, then Next.  The software will install.  If you see a prompt, click 
 
 <span id="page-4"></span>
 
-![](_img/p0004-02.png){width=97px}
-
 6. Identify the USB Serial Port assignment by checking Control panel > System > Hardware > Device Manager> Ports (COM & LPT).
 
 ![](_img/p0004-04.png){width=234px}
@@ -129,8 +117,6 @@ Protocol: AP Binary or AP ASCII Baud rate: 9600 Serial Port: Use the serial port
 The drivers will configure the USB port that the module is connected to.  You must use the same physical USB port every time you connect the module to the PC.
 
 <span id="page-5"></span>
-
-![](_img/p0005-02.png){width=97px}
 
 ## 5. Specifications
 

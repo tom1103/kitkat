@@ -53,8 +53,6 @@ Shows the actual motor speed.
 </table>
 </div>
 
-![](../../_img/p0213-22.png){width=720px}
-
 <span id="page-214"></span>
 
 <div class="pdf-table">

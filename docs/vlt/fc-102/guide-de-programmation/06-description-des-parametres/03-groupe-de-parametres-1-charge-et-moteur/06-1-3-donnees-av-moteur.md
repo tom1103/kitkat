@@ -156,8 +156,6 @@ La valeur du paramètre est mise à jour après chaque étalonnage de couple si 
 </table>
 </div>
 
-![](../../_img/p0096-24.png){width=701px}
-
 <span id="page-97"></span>
 
 <div class="pdf-table">
@@ -267,8 +265,6 @@ Ce paramètre correspond à la saturation de l’inductance de Lq. Idéalement, 
 <tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../../_img/p0098-16.png){width=701px}
 
 <span id="page-99"></span>
 

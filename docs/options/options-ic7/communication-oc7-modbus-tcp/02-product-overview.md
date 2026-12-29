@@ -430,7 +430,7 @@ In many applications, line topology enables simpler cabling and the use of fewer
 
 **NOTICE**
 
-![](_img/p0021-02.png){width=700px}
+![](_img/p0021-02.png){width=706px}
 
 NOTE: Using tools such as MyDrive® Insight may influence system performance in a line topology.
 

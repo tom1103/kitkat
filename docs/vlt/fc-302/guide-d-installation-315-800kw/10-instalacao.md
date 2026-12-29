@@ -212,7 +212,7 @@ Verifique se os itens fornecidos e as informações na etiqueta do produto corre
 
 <span id="page-77"></span>
 
-![](_img/p0077-03.png){width=568px}
+![](_img/p0077-03.png){width=621px}
 
 - 1 Código do tipo 2 Número de peça e número de série 3 Valor nominal da potência 4 Tensão, frequência e corrente de entrada/saída 5 Características nominais de proteção do gabinete 6 Tamanho do gabinete metálico
 

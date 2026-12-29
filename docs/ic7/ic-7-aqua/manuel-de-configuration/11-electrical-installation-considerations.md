@@ -74,7 +74,7 @@ As the currents have different frequencies, it is not useful to measure an effec
 
 ![](_img/p0165-01.png){width=10px}
 
-![](_img/p0165-02.png){width=406px}
+![](_img/p0165-02.png){width=511px}
 
 **Figure 100: Example of FFT Measurement**
 
@@ -478,8 +478,6 @@ _2) Applies to both FK10a and FK10c._
 
 <span id="page-175"></span>
 
-iC7-Aqua Frequency Converters > Design Guide > Electrical Installation Considerations
-
 **Table 81: Torque Requirements for IP54/IP55/UL Type 12 Frames -** (continued)
 
 <div class="pdf-table">
@@ -522,8 +520,6 @@ The control connections in iC7-Aqua drives come in 3 different colors, each colo
 **Figure 104: Location of Connections on the Standard Control Board (B5S, B5E) and Advanced Control Board (A5S, A5E) without Functional Extension Options**
 
 <span id="page-177"></span>
-
-iC7-Aqua Frequency Converters > Design Guide > Electrical Installation Considerations
 
 **Table 83: I/O Connectors**
 

@@ -6,8 +6,6 @@
 
 - 1 Installation and safety guides and accessory bag 2 Insert 3 Drive 4 Cardboard box 5 Cardboard cover 6 Accessory box 7 Cardboard tray 8 Pallet 9 Spacer
 
-![](../_img/p0076-08.png){width=701px}
-
 <span id="page-77"></span>
 
 ![](../_img/p0077-01.png){width=682px}

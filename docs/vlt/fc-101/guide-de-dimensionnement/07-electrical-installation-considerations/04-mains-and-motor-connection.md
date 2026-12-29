@@ -60,7 +60,7 @@ The drive is designed to operate all standard 3-phase induction motors.
 
 ## 7.4.7 Connecting to Mains and Motor for Enclosure Size H9
 
-![](../_img/p0056-06.png){width=684px}
+![](../_img/p0056-06.png){width=690px}
 
 **Figure 55: Connecting the Drive to the Motor, Enclosure Size H9 IP20/Open type, 525–600 V, 2.2–7.5 kW (3.0–10 hp)**
 
@@ -70,7 +70,7 @@ The drive is designed to operate all standard 3-phase induction motors.
 
 ![](../_img/p0057-01.png){width=8px}
 
-![](../_img/p0057-02.png){width=284px}
+![](../_img/p0057-02.png){width=298px}
 
 **Figure 56: Mounting the Mounting Plate**
 

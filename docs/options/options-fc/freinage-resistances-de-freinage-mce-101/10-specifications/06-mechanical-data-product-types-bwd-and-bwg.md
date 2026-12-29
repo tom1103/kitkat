@@ -26,8 +26,6 @@
 </table>
 </div>
 
-![](../_img/p0113-08.png){width=720px}
-
 <span id="page-114"></span>
 
 **Table 63: Mechanical Data, Product Types BWD and BWG -** (continued)

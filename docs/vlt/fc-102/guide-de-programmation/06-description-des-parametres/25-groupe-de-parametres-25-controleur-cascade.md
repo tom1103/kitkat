@@ -69,8 +69,6 @@ Pour que les pompes à vitesse fixe présentent le même nombre d’heures d’e
 </table>
 </div>
 
-![](../_img/p0557-06.png){width=720px}
-
 <span id="page-558"></span>
 
 #### 25-05 Pomp.princ fixe
@@ -148,7 +146,7 @@ En cas de forte demande de changement rapide du système (comme une demande en e
 
 ![](../_img/p0560-01.png){width=682px}
 
-![](../_img/p0560-02.png){width=695px}
+![](../_img/p0560-02.png){width=701px}
 
 **Illustration 103: Dépass.larg.bande**
 
@@ -174,8 +172,6 @@ Lorsque le système de contrôle en cascade fonctionne normalement et que le var
 <tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0560-10.png){width=701px}
 
 <span id="page-561"></span>
 

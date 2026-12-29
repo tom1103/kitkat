@@ -27,8 +27,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0293-16.png){width=720px}
-
 <span id="page-294"></span>
 
 ### P 5.17.1.2 Home Active Output
@@ -415,8 +413,6 @@ The following are the selections for the parameter.
 <tr><td>6</td><td>1st time after start (running in negative direction)</td><td>Actual Position is set to Home Position at first passing of the home sensor in the negative direction after start. Can be used instead of executing a one-time homing function before starting.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0299-07.png){width=720px}
 
 <span id="page-300"></span>
 

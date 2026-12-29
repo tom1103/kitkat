@@ -946,8 +946,6 @@ _2) Available as option +AJFX_
 </table>
 </div>
 
-![](_img/p0069-08.png){width=720px}
-
 <span id="page-70"></span>
 
 **Table 37: DC Fuses for AFE, 640–1100 V DC -** (continued)
@@ -1080,8 +1078,6 @@ _1) Available as option +AKFX_
 <span id="page-73"></span>
 
 <span id="page-74"></span>
-
-![](_img/p0074-00.png){width=131px}
 
 **Danfoss Drives Oy** Runsorintie 7 FIN-65380 Vaasa drives.danfoss.com
 

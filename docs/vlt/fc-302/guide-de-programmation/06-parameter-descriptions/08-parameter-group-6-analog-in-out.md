@@ -695,8 +695,6 @@ Scales the minimum output of the selected analog signal on terminal X30/8. Scale
 </table>
 </div>
 
-![](../_img/p0284-07.png){width=701px}
-
 <span id="page-285"></span>
 
 <div class="pdf-table">
@@ -876,8 +874,6 @@ This parameter group contains parameters for configuring the scaling and limits 
 </table>
 </div>
 
-![](../_img/p0288-14.png){width=701px}
-
 <span id="page-289"></span>
 
 Select the function of terminal X45/3 as an analog current output.
@@ -943,8 +939,6 @@ Select the function of terminal X45/3 as an analog current output.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
 </table>
 </div>
-
-![](../_img/p0290-03.png){width=701px}
 
 <span id="page-291"></span>
 

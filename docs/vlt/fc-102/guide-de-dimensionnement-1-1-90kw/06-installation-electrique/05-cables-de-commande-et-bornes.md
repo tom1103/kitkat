@@ -24,7 +24,7 @@ Dans les châssis (IP00) et les unités (NEMA 1), il est aussi possible de conne
 
 Numéro du kit pour la connexion du bus de terrain par le haut : 176F1742
 
-![](../_img/p0124-16.png){width=287px}
+![](../_img/p0124-16.png){width=308px}
 
 **Illustration 6.45 Emplacement intérieur du bus de terrain**
 
@@ -150,9 +150,7 @@ Réglages par défaut
 
 37 = Absence sûre du couple inversée
 
-![](../_img/p0127-18.png){width=267px}
-
-![](../_img/p0127-19.png){width=269px}
+![](../_img/p0127-18.png){width=285px}
 
 **Illustration 6.54 Câblage de base**
 
@@ -180,7 +178,7 @@ Les câbles de commande très longs et les signaux analogiques peuvent, dans de 
 
 *Illustration 6.56 Polarité d'entrée PNP (Source)*
 
-![](../_img/p0129-05.png){width=247px}
+![](../_img/p0129-05.png){width=253px}
 
 **Illustration 6.58 Mise à la terre des câbles de commande blindés/armés**
 

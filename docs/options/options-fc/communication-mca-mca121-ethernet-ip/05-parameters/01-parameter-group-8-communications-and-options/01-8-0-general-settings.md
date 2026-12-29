@@ -105,8 +105,6 @@ To change the setup after a timeout, configure as follows:
 </table>
 </div>
 
-![](../../_img/p0043-15.png){width=720px}
-
 <span id="page-44"></span>
 
 |**Option**|**Name**|**Description**||

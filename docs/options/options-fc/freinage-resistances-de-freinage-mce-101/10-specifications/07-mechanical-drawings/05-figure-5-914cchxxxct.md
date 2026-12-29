@@ -39,8 +39,6 @@
 </table>
 </div>
 
-![](../../_img/p0128-09.png){width=701px}
-
 <span id="page-129"></span>
 
 <div class="pdf-table">

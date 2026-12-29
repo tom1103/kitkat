@@ -269,8 +269,6 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 </table>
 </div>
 
-![](../_img/p0439-03.png){width=720px}
-
 <span id="page-440"></span>
 
 <div class="pdf-table">
@@ -397,8 +395,6 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 </table>
 </div>
 
-![](../_img/p0445-03.png){width=720px}
-
 <span id="page-446"></span>
 
 <div class="pdf-table">
@@ -446,8 +442,6 @@ The reaction of the inverter (drive output) and the brake chopper: C - Coasts th
 <tr><td>0x8100</td><td>5162</td><td>Alternative Control Place due to Fieldbus Timeout</td><td>Fieldbus process data timeout caused a change to the alternative control place.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0447-03.png){width=720px}
 
 <span id="page-448"></span>
 

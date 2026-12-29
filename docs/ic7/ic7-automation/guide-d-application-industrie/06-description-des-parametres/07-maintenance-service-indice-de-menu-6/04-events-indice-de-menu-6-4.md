@@ -14,8 +14,6 @@ Sélectionner une réponse pour déclencher un événement simulé.
 </table>
 </div>
 
-![](../../_img/p0274-14.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -48,8 +46,6 @@ Sélectionner une réaction pour déclencher un événement simulé persistant. 
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0275-04.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

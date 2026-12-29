@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=137px}
-
 ### iC7-Aqua and HVACR ULH Frequency Converters Ultra Low Harmonic, FB07/FK07 (43–106 A)
 
 **Installation Guide** / **Installationshandbuch** / **Guide d’installation** / **Guida di installazione** / **Guia de Instalação** / **Guía de instalación** /  安装指南  / **Instrukcja instalacji** / **Instalační příručka** / **Telepítési útmutató** / **Ghid de instalare** / **Οδηγός εγκατάστασης** / ركل ال         دل

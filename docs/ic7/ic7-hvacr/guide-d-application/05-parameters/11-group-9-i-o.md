@@ -76,8 +76,6 @@ Shows the requested value assigned to the terminal.
 </table>
 </div>
 
-![](../_img/p0326-15.png){width=701px}
-
 <span id="page-327"></span>
 
 #### P 9.3.4 T33 Analog Input Value
@@ -234,8 +232,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Fast reaction time (0.5µs tick)</td><td>Enables a fast reaction time for a certain event via digital input.</td></tr>
 </table>
 </div>
-
-![](../_img/p0328-18.png){width=701px}
 
 <span id="page-329"></span>
 
@@ -467,8 +463,6 @@ Select whether the signal of the terminal is inverted.
 <tr><td><strong>Parameter Number:</strong></td><td>2295</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0331-17.png){width=720px}
 
 <span id="page-332"></span>
 
@@ -776,8 +770,6 @@ Set the frequency representing 100% of the signal.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0335-18.png){width=720px}
 
 <span id="page-336"></span>
 
@@ -1088,8 +1080,6 @@ The following are the selections for the parameter.
 <tr><td>3</td><td>Both Edges</td><td>Trigger an event at both the rising and falling edges.</td></tr>
 </table>
 </div>
-
-![](../_img/p0339-18.png){width=720px}
 
 <span id="page-340"></span>
 

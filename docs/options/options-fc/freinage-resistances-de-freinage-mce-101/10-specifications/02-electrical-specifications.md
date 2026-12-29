@@ -15,8 +15,6 @@
 |Power rating (continuous load 100%):||
 |- Without temperature switch|100% of continuous power rating @ 40 °C (104 °F)|
 
-![](../_img/p0098-07.png){width=701px}
-
 <span id="page-99"></span>
 
 <div class="pdf-table">

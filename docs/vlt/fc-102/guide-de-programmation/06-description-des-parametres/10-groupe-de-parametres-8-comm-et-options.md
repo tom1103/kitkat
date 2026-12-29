@@ -99,8 +99,6 @@ l Régler le paramètre 0-10 Process actuel sur [9] Multi process. l Sélectionn
 </table>
 </div>
 
-![](../_img/p0225-11.png){width=720px}
-
 <span id="page-226"></span>
 
 <div class="pdf-table">
@@ -272,8 +270,6 @@ Sélectionner l’interprétation des mots de contrôle et d’état corresponda
 </table>
 </div>
 
-![](../_img/p0228-11.png){width=701px}
-
 <span id="page-229"></span>
 
 <div class="pdf-table">
@@ -325,8 +321,6 @@ Sélectionner l’interprétation des mots de contrôle et d’état corresponda
 <tr><td>[78]</td><td>Logic Rule 8</td><td>Voir le groupe de paramètres 13-4* Règles de Logique. Si la règle logique 8 est évaluée comme étant vraie, la sortie augmente. Sinon, elle est basse.</td></tr>
 </table>
 </div>
-
-![](../_img/p0230-02.png){width=701px}
 
 <span id="page-231"></span>
 
@@ -459,8 +453,6 @@ Sélectionner le protocole à utiliser. Le changement de protocole est uniquemen
 <tr><td>[3]</td><td>Metasys N2</td><td>Protocole de communication. Le protocole logiciel N2 est de nature générale afin de s’adapter aux propriétés uniques de chaque dispositif. Voir le manuel d’utilisation du VLT® HVAC Drive Metasys.</td></tr>
 </table>
 </div>
-
-![](../_img/p0233-13.png){width=720px}
 
 <span id="page-234"></span>
 

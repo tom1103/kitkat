@@ -244,11 +244,7 @@ Indique le courant réseau (RMS) de la phase 3.
 </table>
 </div>
 
-![](../_img/p0087-17.png){width=701px}
-
 <span id="page-88"></span>
-
-##### Description des paramètres
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -379,8 +375,6 @@ Active la protection contre les sous-tensions. Le variateur disjoncte lorsque la
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0090-03.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

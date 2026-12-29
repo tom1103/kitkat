@@ -143,8 +143,6 @@ Exemples :
 
 <span id="page-114"></span>
 
-### Listes des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Paramétre 1-10 Construction moteur</strong></th><th colspan="2"><strong>Moteur CA</strong></th></tr>
@@ -444,8 +442,6 @@ Exemples :
 
 <span id="page-120"></span>
 
-### Listes des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
@@ -564,8 +560,6 @@ Exemples :
 
 <span id="page-122"></span>
 
-### Listes des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
@@ -682,8 +676,6 @@ Exemples :
 
 <span id="page-124"></span>
 
-### Listes des paramètres
-
 |**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
 |---|---|---|---|---|---|---|
 |9-75|Identification DO|0 N/A|All set-ups|TRUE|0|Uint16|
@@ -799,8 +791,6 @@ Exemples :
 
 <span id="page-126"></span>
 
-#### Listes des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
@@ -914,8 +904,6 @@ Exemples :
 </div>
 
 <span id="page-128"></span>
-
-#### Listes des paramètres
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

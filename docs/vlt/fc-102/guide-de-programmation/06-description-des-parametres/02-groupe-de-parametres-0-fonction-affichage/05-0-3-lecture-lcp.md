@@ -69,13 +69,9 @@ Il est possible de programmer une valeur à afficher sur l’écran du LCP. La v
 </table>
 </div>
 
-![](../../_img/p0065-10.png){width=720px}
-
 <span id="page-66"></span>
 
 - **Option Nom Description** [11] tr/min [12] Imp/s [20] l/s [21] l/min [22] l/h [23] m<sup>3</sup> /s [24] m<sup>3</sup> /min [25] m<sup>3</sup> /h [30] kg/s [31] kg/min [32] kg/h [33] t/min [34] t/h [40] m/s [41] m/min [45] m [60] °C [70] mbar [71] bar [72] Pa [73] kPa [74] m WG [75] mm Hg [80] kW [120] GPM [121] gal/s [122] gal/min [123] gal/h [124] CFM [125] ft<sup>3</sup> /s [126] ft<sup>3</sup> /min [127] ft<sup>3</sup> /h [130] lb/s [131] lb/min [132] lb/h [140] pi/s
-
-![](../../_img/p0066-02.png){width=701px}
 
 <span id="page-67"></span>
 

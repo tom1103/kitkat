@@ -101,8 +101,6 @@ Select which function is activated if the thermal input indicates too high a tem
 </table>
 </div>
 
-![](../_img/p0115-21.png){width=720px}
-
 <span id="page-116"></span>
 
 <div class="pdf-table">
@@ -180,8 +178,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Sine-wave Filter</td><td>When using a sine-wave filter, the maximum output current of the drive might be reduced to protect the filter and drive. Check and correct the values for filter capacitance and inductance.</td></tr>
 </table>
 </div>
-
-![](../_img/p0116-19.png){width=701px}
 
 <span id="page-117"></span>
 

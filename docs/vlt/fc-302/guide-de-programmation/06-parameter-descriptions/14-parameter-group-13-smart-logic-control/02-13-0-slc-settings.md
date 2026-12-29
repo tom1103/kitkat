@@ -83,8 +83,6 @@ Select the boolean (true or false) input to activate smart logic control.
 
 NOTE: This option is only available in FC 302. Use the result of digital input 29.
 
-![](../../_img/p0418-03.png){width=701px}
-
 <span id="page-419"></span>
 
 <div class="pdf-table">
@@ -171,8 +169,6 @@ Select the boolean (true or false) input to deactivate smart logic control.
 <tr><td>[1]</td><td>True</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0420-04.png){width=701px}
 
 <span id="page-421"></span>
 
@@ -292,8 +288,6 @@ NOTE: This option is only available in FC 302.
 <tr><td>[226]</td><td>Touch on target</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X or newer.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0423-02.png){width=720px}
 
 <span id="page-424"></span>
 

@@ -36,12 +36,6 @@ Se reporter au guide de programmation du VLT® AutomationDrive FC 301/FC 302 pou
 
 <span id="page-47"></span>
 
-![](_img/p0047-01.png){width=68px}
-
-### Guide d'installation
-
-### Configuration des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Paramè-tre</strong></th><th><strong>Options/Plage val-ide</strong></th><th><strong>Valeur par dé-faut</strong></th><th><strong>Description</strong></th><th><strong>In-dice de con-ver-sion</strong></th><th><strong>Type de don-nées</strong></th></tr>
@@ -64,8 +58,6 @@ Se reporter au guide de programmation du VLT® AutomationDrive FC 301/FC 302 pou
 </div>
 
 <span id="page-48"></span>
-
-![](_img/p0048-03.png){width=68px}
 
 ### 7.2.3 Groupe de paramètres 42-6* Safe Fieldbus
 
@@ -96,12 +88,6 @@ Se reporter au guide de programmation du VLT® AutomationDrive FC 301/FC 302 pou
 </div>
 
 <span id="page-49"></span>
-
-![](_img/p0049-01.png){width=68px}
-
-### Guide d'installation
-
-### Configuration des paramètres
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -140,12 +126,6 @@ Le groupe de paramètres 600-** PROFIsafe est visible uniquement dans le VLT® M
 
 <span id="page-50"></span>
 
-![](_img/p0050-01.png){width=68px}
-
-### Guide d'installation
-
-### Configuration des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Paramètre</strong></th><th><strong>Options/Plage valide</strong></th><th><strong>Valeur par dé-faut</strong></th><th><strong>Description</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type de données</strong></th></tr>
@@ -166,5 +146,3 @@ Le groupe de paramètres 600-** PROFIsafe est visible uniquement dans le VLT® M
 </div>
 
 <span id="page-51"></span>
-
-![](_img/p0051-03.png){width=68px}

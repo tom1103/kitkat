@@ -665,8 +665,6 @@ It is possible to restore customizations, such as Modbus interface mappings and 
 
 <span id="page-37"></span>
 
-iC7 Series HVACR > Application Guide > User Interfaces
-
 ![](_img/p0037-01.png){width=295px}
 
 **Figure 36: Confirm the Restore**

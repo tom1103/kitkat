@@ -231,8 +231,6 @@ Select the baud rate of the attached encoder. The parameter is only accessible w
 </table>
 </div>
 
-![](../_img/p0564-14.png){width=701px}
-
 <span id="page-565"></span>
 
 ## 6.18.4 17-4* Fieldbus Reference 2
@@ -470,8 +468,6 @@ Change the detected encoder rotation direction without changing the wiring to th
 Select which action the drive should take if a faulty encoder signal is detected. The encoder function in parameter 17-61 Feedback Signal Monitoring is an electrical check of the hardware circuit in the encoder system.
 
 - **Option Name Description** [0] Disabled [1]* Warning [2] Trip [3] Jog [4] Freeze output [5] Max speed [6] Switch to open loop [7] Select setup 1 [8] Select setup 2 [9] Select setup 3
-
-![](../_img/p0568-16.png){width=701px}
 
 <span id="page-569"></span>
 
@@ -791,8 +787,6 @@ Select the homing function. The homing function creates a position reference in 
 </table>
 </div>
 
-![](../_img/p0575-02.png){width=720px}
-
 <span id="page-576"></span>
 
 <div class="pdf-table">
@@ -956,8 +950,6 @@ Activation manner of drive homing and master homing. Master homing can be activa
 <tr><td>[1]</td><td>Auto</td><td>Homing function selected in parameter 17-80 Homing Function is activated automatically when the Homing OK signal is low and start signal is applied.</td></tr>
 </table>
 </div>
-
-![](../_img/p0579-07.png){width=720px}
 
 <span id="page-580"></span>
 

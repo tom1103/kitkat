@@ -46,7 +46,7 @@ Que ce soit pour gérer le service municipal de distribution d’eau, le traitem
 
 La variante iC7-Aqua ULH est dotée d’un redresseur actif pour une qualité
 
-![](_img/p0003-13.png){width=404px}
+![](_img/p0003-13.png){width=412px}
 
 ### Points forts
 
@@ -90,7 +90,7 @@ Performances et protection accrues de la pompe Le variateur offre une rampe en 2
 
 1] En attente
 
-![](_img/p0004-14.png){width=552px}
+![](_img/p0004-14.png){width=686px}
 
 Le variateur agit comme Le variateur agit Intelligence un concentrateur 1 comme un capteur 2 3 intégrée de capteurs
 
@@ -124,7 +124,7 @@ Réduit votre facture d’énergie et vous aide à atteindre plus rapidement les
 
 Redirige 90 % de la chaleur hors du panneau, pour une réduction significative des besoins de refroidissement dans les salles de contrôle, car la chaleur peut être dirigée vers l’extérieur. Assure un retour sur investissement plus rapide.
 
-![](_img/p0005-16.png){width=109px}
+![](_img/p0005-16.png){width=685px}
 
 Élimination de 90 % de la chaleur de l’armoire ou de la salle de contrôle avec refroidissement par canal arrière
 
@@ -158,13 +158,7 @@ Une suite complète d’outils, accessibles depuis n’importe quel navigateur W
 
 ###### Interface utilisateur conviviale
 
-![](_img/p0006-16.png){width=115px}
-
-![](_img/p0006-17.png){width=115px}
-
-![](_img/p0006-18.png){width=115px}
-
-![](_img/p0006-19.png){width=115px}
+![](_img/p0006-16.png){width=686px}
 
 - Aucune formation spécifique requise pour la programmation
 
@@ -270,9 +264,7 @@ Ce variateur robuste satisfait aux exigences de résistance aux vibrations requi
 
 Prend en charge ces protocoles de communication sans matériel supplémentaire
 
-![](_img/p0008-27.png){width=65px}
-
-![](_img/p0008-28.png){width=99px}
+![](_img/p0008-27.png){width=687px}
 
 <span id="page-9"></span>
 
@@ -1339,8 +1331,6 @@ Description du code produit : Code du modèle iC7-Aqua et variantes ULH Pour plu
 ![](_img/p0035-01.jpg){width=738px}
 
 <span id="page-36"></span>
-
-![](_img/p0036-01.png){width=131px}
 
 ![](_img/p0036-02.jpg){width=737px}
 
