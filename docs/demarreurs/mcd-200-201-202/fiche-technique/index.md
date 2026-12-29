@@ -113,8 +113,11 @@ Remote Operator and display with 4–20 mA analog output proportional to motor c
 
 ### Cabinet sizes
 
-|**Power range (400 V)**|**7 – 30 kW**|**37 – 55 kW**|**75 – 110 kW**|
-|---|---|---|---|
-|Height[mm]|203|215|240|
-|Width[mm]|98|145|202|
-|Depth[mm]|165|193|214|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Power range (400 V)</strong></th><th><strong>7 – 30 kW</strong></th><th><strong>37 – 55 kW</strong></th><th><strong>75 – 110 kW</strong></th></tr>
+<tr><td>Height [mm]</td><td>203</td><td>215</td><td>240</td></tr>
+<tr><td>Width [mm]</td><td>98</td><td>145</td><td>202</td></tr>
+<tr><td>Depth [mm]</td><td>165</td><td>193</td><td>214</td></tr>
+</table>
+</div>

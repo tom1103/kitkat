@@ -36,8 +36,11 @@
 
 ![](../_img/p0063-02.png){width=720px}
 
-|1<br>Bornes d'alimentation<br>2<br>Bornes du moteur|
-|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Bornes d'alimentation</td><td>2</td><td>Bornes du moteur</td></tr>
+</table>
+</div>
 
 **Illustration 8.14 Dimensions des bornes D2h (vues latérales)**
 

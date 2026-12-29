@@ -201,15 +201,18 @@ Prolongez la durée de vie des équipements électroniques et réduisez signific
 |Outils techniques<br> <br>|MyDrive® Harmonics, MyDrive®<br>Select, MyDrive® Energy|
 |Installation facile des câbles<br> <br> <br>i<br>|Bornes glissantes pour unités<br>de 30-90 kW (40-125 ch).<br>Bornes enfichables pour unités<br>IP20 jusqu’à 22 kW (30 ch).|
 
-|**Fonctions HVAC dédiées**||
-|---|---|
-|Protection mode incendie|Protection mode incendie<br>de base et standard|
-|Optimisation tour<br>de refroidissement|Algorithme intégré|
-|Enthalpie|Conversion point de rosée et<br>température du bulbe humide|
-|Référence (consigne)|Retour, plage|
-|Boucles PID|x 3 (interne, registres,<br>actionneurs de vanne)|
-|Surveillance conditionnelle|Enroulements du stator,<br>enveloppe de charge,<br>surveillance des vibrations|
-|Énergie|Compteur kWh, heures<br>de fonctionnement, kW|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonctions HVAC dédiées</strong></th><th></th></tr>
+<tr><td>Protection mode incendie</td><td>Protection mode incendie<br>de base et standard</td></tr>
+<tr><td>Optimisation tour<br>de refroidissement</td><td>Algorithme intégré</td></tr>
+<tr><td>Enthalpie</td><td>Conversion point de rosée et température du bulbe humide</td></tr>
+<tr><td>Référence (consigne)</td><td>Retour, plage</td></tr>
+<tr><td>Boucles PID</td><td>x 3 (interne, registres,<br>actionneurs de vanne)</td></tr>
+<tr><td>Surveillance conditionnelle</td><td>Enroulements du stator,<br>enveloppe de charge,<br>surveillance des vibrations</td></tr>
+<tr><td>Énergie</td><td>Compteur kWh, heures<br>de fonctionnement, kW</td></tr>
+</table>
+</div>
 
 **AM533835213194fr-000201**|© Copyright Danfoss Drives|2026.04
 

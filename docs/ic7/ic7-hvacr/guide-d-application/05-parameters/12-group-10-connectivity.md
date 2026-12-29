@@ -34,10 +34,13 @@ P 10.2.1.1 Fully Qualified Domain Name
 
 Fully Qualified Domain Name. Consists of a host name label and at least 1 higher-level domain separated by the symbol "." with up to 240 characters in total. Each label contains upto 63 characters and starts with a lowercase letter and ends with alphanumeric lowercase character and have as interior characters only alphanumeric lowercase characters and '-'.
 
-|**Default Value:**|\*|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|7036|**Unit:**|–|
-|**Data Type:**|STRING|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>\*</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7036</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Group 10.2.2 Ethernet Interface X0
 
@@ -161,38 +164,50 @@ The Ethernet Interface X1/X2 IPv4 status view contains the following fields:
 
 Select the configuration of the Ethernet link parameters.
 
-|**Default Value:**|0 (Auto negotiation)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7047|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Auto negotiation)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7047</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../_img/p0348-34.png){width=701px}
 
 <span id="page-349"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Auto negotiation|The drive handles the speed and duplex settings.|
-|1|10 Mbps full duplex|10 Mbps with full duplex.|
-|2|10 Mbps half duplex|10 Mbps with half duplex.|
-|3|100 Mbps full duplex|100 Mbps with full duplex.|
-|4|100 Mbps half duplex|100 Mbps with half duplex.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Auto negotiation</td><td>The drive handles the speed and duplex settings.</td></tr>
+<tr><td>1</td><td>10 Mbps full duplex</td><td>10 Mbps with full duplex.</td></tr>
+<tr><td>2</td><td>10 Mbps half duplex</td><td>10 Mbps with half duplex.</td></tr>
+<tr><td>3</td><td>100 Mbps full duplex</td><td>100 Mbps with full duplex.</td></tr>
+<tr><td>4</td><td>100 Mbps half duplex</td><td>100 Mbps with half duplex.</td></tr>
+</table>
+</div>
 
 #### P 10.2.4.2.6 Enable Ethernet Port X0
 
 Enable or disable Ethernet port X0. Disabling Ethernet ports in a product is a best practice for security, network stability, and resource management, particularly when the device is physically accessible to unauthorized individuals or located in a public or unsecured area.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7053|**Unit:**|–|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7053</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Enabled|Enables the function.|
-|2|Disabled|Disables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+<tr><td>2</td><td>Disabled</td><td>Disables the function.</td></tr>
+</table>
+</div>
 
 ### Group 10.2.5 Ethernet port X1
 
@@ -202,20 +217,26 @@ The following are the selections for the parameter.
 
 Select the configuration of the Ethernet link parameters.
 
-|**Default Value:**|0 (Auto negotiation)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7048|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Auto negotiation)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7048</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Auto negotiation|The drive handles the speed and duplex settings.|
-|1|10 Mbps full duplex|10 Mbps with full duplex.|
-|2|10 Mbps half duplex|10 Mbps with half duplex.|
-|3|100 Mbps full duplex|100 Mbps with full duplex.|
-|4|100 Mbps half duplex|100 Mbps with half duplex.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Auto negotiation</td><td>The drive handles the speed and duplex settings.</td></tr>
+<tr><td>1</td><td>10 Mbps full duplex</td><td>10 Mbps with full duplex.</td></tr>
+<tr><td>2</td><td>10 Mbps half duplex</td><td>10 Mbps with half duplex.</td></tr>
+<tr><td>3</td><td>100 Mbps full duplex</td><td>100 Mbps with full duplex.</td></tr>
+<tr><td>4</td><td>100 Mbps half duplex</td><td>100 Mbps with half duplex.</td></tr>
+</table>
+</div>
 
 #### P 10.2.5.2.6 Enable Ethernet Port X1
 
@@ -223,17 +244,23 @@ Enable or disable Ethernet port X1. Disabling Ethernet ports in a product is a b
 
 <span id="page-350"></span>
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7054|**Unit:**|–|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7054</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Enabled|Enables the function.|
-|2|Disabled|Disables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+<tr><td>2</td><td>Disabled</td><td>Disables the function.</td></tr>
+</table>
+</div>
 
 ### Group 10.2.6 Ethernet port X2
 
@@ -243,36 +270,48 @@ The following are the selections for the parameter.
 
 Select the configuration of the Ethernet link parameters.
 
-|**Default Value:**|0 (Auto negotiation)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7049|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Auto negotiation)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7049</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Auto negotiation|The drive handles the speed and duplex settings.|
-|1|10 Mbps full duplex|10 Mbps with full duplex.|
-|2|10 Mbps half duplex|10 Mbps with half duplex.|
-|3|100 Mbps full duplex|100 Mbps with full duplex.|
-|4|100 Mbps half duplex|100 Mbps with half duplex.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Auto negotiation</td><td>The drive handles the speed and duplex settings.</td></tr>
+<tr><td>1</td><td>10 Mbps full duplex</td><td>10 Mbps with full duplex.</td></tr>
+<tr><td>2</td><td>10 Mbps half duplex</td><td>10 Mbps with half duplex.</td></tr>
+<tr><td>3</td><td>100 Mbps full duplex</td><td>100 Mbps with full duplex.</td></tr>
+<tr><td>4</td><td>100 Mbps half duplex</td><td>100 Mbps with half duplex.</td></tr>
+</table>
+</div>
 
 #### P 10.2.6.2.6 Enable Ethernet Port X2
 
 Enable or disable Ethernet port X2. Disabling Ethernet ports in a product is a best practice for security, network stability, and resource management, particularly when the device is physically accessible to unauthorized individuals or located in a public or unsecured area.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7055|**Unit:**|–|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7055</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Enabled|Enables the function.|
-|2|Disabled|Disables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+<tr><td>2</td><td>Disabled</td><td>Disables the function.</td></tr>
+</table>
+</div>
 
 ### Group 10.2.7 Port Mirroring
 
@@ -298,125 +337,164 @@ S Screen Not Found. ID = 9801414
 
 Select the fieldbus profile. The selection affects the interpretation of the control word and status word.
 
-|**Default Value:**|101;401|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1301|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>101;401</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1301</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|101|iC Speed Profile|The fieldbus control word and status word are interpretated<br>according the iC Speed Profile definition.|
-|201|PROFIdrive Standard Telegram 1|The fieldbus control word and status word are interpretated<br>according to the PROFIdrive Standard Telegram 1 standard.|
-|401|BACnet Profile|Select this profile when using BACnet.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>101</td><td>iC Speed Profile</td><td>The fieldbus control word and status word are interpretated according the iC Speed Profile definition.</td></tr>
+<tr><td>201</td><td>PROFIdrive Standard Telegram 1</td><td>The fieldbus control word and status word are interpretated according to the PROFIdrive Standard Telegram 1 standard.</td></tr>
+<tr><td>401</td><td>BACnet Profile</td><td>Select this profile when using BACnet.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.1.3 Fieldbus Fault Response
 
 Select the behavior when a fieldbus fault occurs.
 
-|**Default Value:**|1 (Info)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1303|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Info)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1303</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-352"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Info|The event is logged in the event log.|
-|3|Warning|The drive issues a warning.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>9</td><td>Fault, ramp to coast</td><td>Issues a fault, ramps down, and coast.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.1.4 No Fieldbus Connection Response
 
 Select the response in case there is no fieldbus connection.
 
-|**Default Value:**|1 (Info)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1327|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Info)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1327</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Info|The event is logged in the event log.|
-|3|Warning|The drive issues a warning.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>9</td><td>Fault, ramp to coast</td><td>Issues a fault, ramps down, and coast.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.1.6 Process Data Timeout Time
 
 Set the timeout time. If process data is not received within the time set, a process data timeout is triggered.
 
-|**Default Value:**|60|**Parameter Type:**|Range (0 — 18000)|
-|---|---|---|---|
-|**Parameter Number:**|1340|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>60</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 18000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1340</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.1.12 Process Data Timeout Response
 
 Select the response to a process data timeout.
 
-|**Default Value:**|1 (Info)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1341|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Info)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1341</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Info|The event is logged in the event log.|
-|3|Warning|The drive issues a warning.|
-|5|Warning - Change Control Place|The drive issues a warning, and the control place changes to<br>the selected alternative while the timeout warning is active.<br>The control place will change back to the original one when the<br>fieldbus process data returns.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>5</td><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to<br>the selected alternative while the timeout warning is active.<br>The control place will change back to the original one when the fieldbus process data returns.</td></tr>
+</table>
+</div>
 
 <span id="page-353"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|6|Warning - Change Control Place - Persistent|The drive issues a warning, and the control place changes to|
-|||the selected alternative while the timeout warning is active. The|
-|||control place requires a reset command to change back to the|
-|||original one after the fieldbus process data returns.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>6</td><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to<br>the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+<tr><td>9</td><td>Fault, ramp to coast</td><td>Issues a fault, ramps down, and coast.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.1.13 Process Data Timeout Control Place
 
 Select the alternative control place to be used in case of a fieldbus timeout. This setting is only valid in case of timeout warning or info.
 
-|**Default Value:**|1 (Local Control)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|112|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Local Control)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>112</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Local Control|The drive is controlled by a connected control panel.|
-|2|Fieldbus Control|The drive is controlled via a fieldbus.|
-|3|I/O control|The drive is controlled via I/O.|
-|4|Combined Control|The drive is controlled via a combination of I/O and fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Local Control</td><td>The drive is controlled by a connected control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus Control</td><td>The drive is controlled via a fieldbus.</td></tr>
+<tr><td>3</td><td>I/O control</td><td>The drive is controlled via I/O.</td></tr>
+<tr><td>4</td><td>Combined Control</td><td>The drive is controlled via a combination of I/O and fieldbus.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.1.14 SNMP Agent
 
 Activate the local SNMP Agent.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5907|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5907</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 Group 10.3.2 PROFINET
 
@@ -436,10 +514,13 @@ S 10.3.2.1.1 PROFINET Report
 
 Set the name of station. The PROFINET device is identified by its name of station. Each name must be unique in the network.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|
-|**Parameter Number:**<br>7080|**Unit:**|–|
-|**Data Type:**<br>STRING|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7080</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### Group 10.3.2.3 Diagnosis
 
@@ -447,17 +528,23 @@ Set the name of station. The PROFINET device is identified by its name of statio
 
 Enables diagnostic fault. When disabled the device will not send any PROFINET diagnosis message with severity "Fault" when a fault is present on device.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7081|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7081</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0354-14.png){width=701px}
 
@@ -467,17 +554,23 @@ The following are the selections for the parameter.
 
 Enables diagnostic warning. When disabled the device will not send any PROFINET diagnosis message with severity "Maintenance required" when a warning is present on device.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7083|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7083</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 #### Group 10.3.3 Modbus
 
@@ -487,33 +580,45 @@ The following are the selections for the parameter.
 
 Select if persistent storage is active for Modbus writes.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7061|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7061</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Modbus writings are not written to persistent storage.|
-|1|Enabled|Modbus writings are written to persistent storage.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Modbus writings are not written to persistent storage.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Modbus writings are written to persistent storage.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.3.2.3 Byte Order
 
 Select the byte order.
 
-|**Default Value:**|0 (Big Endian)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7062|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Big Endian)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7062</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Big Endian|Byte order is defined as big-endian - The most significant value to<br>the left.|
-|1|Little Endian|Byte order is defined as little-endian - The least significant value to<br>the left.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Big Endian</td><td>Byte order is defined as big-endian - The most significant value to the left.</td></tr>
+<tr><td>1</td><td>Little Endian</td><td>Byte order is defined as little-endian - The least significant value to the left.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.3.2.4 Word Order
 
@@ -521,17 +626,23 @@ Select the word order.
 
 <span id="page-356"></span>
 
-|**Default Value:**|1 (Little Endian)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7063|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Little Endian)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7063</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Big Endian|Byte order is defined as big-endian - The most significant value to<br>the left.|
-|1|Little Endian|Byte order is defined as little-endian - The least significant value to<br>the left.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Big Endian</td><td>Byte order is defined as big-endian - The most significant value to the left.</td></tr>
+<tr><td>1</td><td>Little Endian</td><td>Byte order is defined as little-endian - The least significant value to the left.</td></tr>
+</table>
+</div>
 
 #### Group 10.3.4 EtherNet/IP
 
@@ -561,10 +672,13 @@ S 10.3.4.1.1 EtherNet/IP Report
 
 The EtherCAT Explicit Device Identification is an optional feature for identifying an EtherCAT slave explictly. If set, the value must be unique within a network configuration.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|7084|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7084</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### Group 10.3.7 BACnet
 
@@ -574,52 +688,70 @@ The EtherCAT Explicit Device Identification is an optional feature for identifyi
 
 For every message, whether it is transmitted or received, this counter increments by 1.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|6250|**Unit:**|–|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6250</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.1.2 Transmitted Messages
 
 For every transmitted message this counter increments by 1.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|6251|**Unit:**|–|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6251</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.1.3 Received Messages
 
 For every received message this counter increments by 1, whether or not the message is valid.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|6252|**Unit:**|–|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6252</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.1.4 Valid Received Messages
 
 For every received valid message this counter increments by 1.
 
-|**Default Value:**<br>0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|
-|**Parameter Number:**<br>6253|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6253</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0357-23.png){width=720px}
 
 <span id="page-358"></span>
 
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.1.5 Invalid Received Messages
 
 For every received invalid message this counter increments by 1.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|6254|**Unit:**|–|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6254</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### Group 10.3.7.2 Configuration
 
@@ -627,44 +759,59 @@ For every received invalid message this counter increments by 1.
 
 Device instance for BACnet.
 
-|**Default Value:**|1|**Parameter Type:**|Range (1 — 4194303)|
-|---|---|---|---|
-|**Parameter Number:**|7100|**Unit:**|–|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 4194303)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7100</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.2 Max Manager
 
 The maximum number of managers that can be configured in the BACnet network.
 
-|**Default Value:**|32|**Parameter Type:**|Range (0 — 127)|
-|---|---|---|---|
-|**Parameter Number:**|7101|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>32</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 127)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7101</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.3 Max Info Frames
 
 The maximum number of information frames that a BACnet device can send or receive in a single transmission.
 
-|**Default Value:**|1|**Parameter Type:**|Range (1 — 255)|
-|---|---|---|---|
-|**Parameter Number:**|7102|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 255)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7102</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.4 "I-AM" Service
 
 Select whether the device sends the "I-Am" service message only at powerup or continuously with an interval of approximately 1 min.
 
-|**Default Value:**|0 (Send at Power-up)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7103|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Send at Power-up)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7103</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Send at Power-up|Sending the BACnet I am service message at power-up.|
-|1|Continuously|Sending the BACnet I am service message continuously.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Send at Power-up</td><td>Sending the BACnet I am service message at power-up.</td></tr>
+<tr><td>1</td><td>Continuously</td><td>Sending the BACnet I am service message continuously.</td></tr>
+</table>
+</div>
 
 P 10.3.7.2.6 APDU Segment Timeout
 
@@ -672,62 +819,83 @@ P 10.3.7.2.6 APDU Segment Timeout
 
 Enter the wait time for a device to acknowledge the transmitted segment.
 
-|**Default Value:**|5000|**Parameter Type:**|Range (3000 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|7105|**Unit:**|ms|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5000</td><td><strong>Parameter Type:</strong></td><td>Range (3000 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7105</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.7 APDU Timeout
 
 Set the wait time for a device to receive a response after a message sent.
 
-|**Default Value:**|6000|**Parameter Type:**|Range (5000 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|7106|**Unit:**|ms|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>6000</td><td><strong>Parameter Type:</strong></td><td>Range (5000 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7106</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.8 Number Of APDU Retries
 
 Set the maximum number of times the system attempts to resend an APDU if an acknowledge is not received.
 
-|**Default Value:**|3|**Parameter Type:**|Range (0 — 255)|
-|---|---|---|---|
-|**Parameter Number:**|7109|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 255)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7109</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.9 Daylight Saving Status
 
 Indicates whether daylight savings time is in effect at the BACnet device location.
 
-|**Default Value:**|False|**Parameter Type:**|Range (False — True)|
-|---|---|---|---|
-|**Parameter Number:**|7107|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Range (False — True)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7107</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.10 UTC Offset
 
 Set time zone adjustment from Coordinated Universal Time (UTC). The adjustment is measured in minutes.
 
-|**Default Value:**|0|**Parameter Type:**|Range (-1440 — 1440)|
-|---|---|---|---|
-|**Parameter Number:**|7110|**Unit:**|min|
-|**Data Type:**|INT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (-1440 — 1440)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7110</td><td><strong>Unit:</strong></td><td>min</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>INT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.11 Character Format
 
 Represents the character format of BACnet. The only supported values are 0 = ANSI_X34/UTF8 and 5 =ISO8859.
 
-|**Default Value:**|0 (ANSI_X3.4/UTF8)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7111|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (ANSI_X3.4/UTF8)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7111</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|ANSI_X3.4/UTF8||
-|5|ISO8859||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>ANSI_X3.4/UTF8</td><td></td></tr>
+<tr><td>5</td><td>ISO8859</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0359-20.png){width=720px}
 
@@ -737,65 +905,86 @@ The following are the selections for the parameter.
 
 Set the password needed to control the drive.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|
-|**Parameter Number:**<br>7112|**Unit:**|–|
-|**Data Type:**<br>STRING|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7112</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.13 BACnet/IP UDP Port
 
 Set the UDP port for BACnet/IP. It is recommended to use a port number in the range of 47808-47823 or 49152-65535.
 
-|**Default Value:**|47808|**Parameter Type:**|Range (47808 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|7113|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>47808</td><td><strong>Parameter Type:</strong></td><td>Range (47808 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7113</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.14 BACnet Connection Timeout
 
 Set the BACnet timeout time. If BACnet data is not received within the time set, a BACnet connection timeout is triggered.
 
-|**Default Value:**|60|**Parameter Type:**|Range (10 — 18000)|
-|---|---|---|---|
-|**Parameter Number:**|6448|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>60</td><td><strong>Parameter Type:</strong></td><td>Range (10 — 18000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6448</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.15 BACnet Timeout Control Place
 
 Select the alternative control place to be used in case of BACnet timeout. This setting is only valid in case of a timeout warning or info.
 
-|**Default Value:**|1 (Local Control)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4877|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Local Control)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4877</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Local Control|The drive is controlled by a connected control panel.|
-|2|Fieldbus Control|The drive is controlled via a fieldbus.|
-|3|I/O control|The drive is controlled via I/O.|
-|4|Combined Control|The drive is controlled via a combination of I/O and fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Local Control</td><td>The drive is controlled by a connected control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus Control</td><td>The drive is controlled via a fieldbus.</td></tr>
+<tr><td>3</td><td>I/O control</td><td>The drive is controlled via I/O.</td></tr>
+<tr><td>4</td><td>Combined Control</td><td>The drive is controlled via a combination of I/O and fieldbus.</td></tr>
+</table>
+</div>
 
 ##### P 10.3.7.2.16 BACnet Timeout Response
 
 Select the response to a BACnet data timeout.
 
-|**Default Value:**|1 (Info)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4587|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Info)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4587</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-361"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Info|The event is logged in the event log.|
-|3|Warning|The drive issues a warning.|
-|5|Warning - Change Control Place|The drive issues a warning, and the control place changes to<br>the selected alternative while the timeout warning is active.<br>The control place will change back to the original one when the<br>fieldbus process data returns.|
-|6|Warning - Change Control Place - Persistent|The drive issues a warning, and the control place changes to<br>the selected alternative while the timeout warning is active. The<br>control place requires a reset command to change back to the<br>original one after the fieldbus process data returns.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>5</td><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to<br>the selected alternative while the timeout warning is active.<br>The control place will change back to the original one when the fieldbus process data returns.</td></tr>
+<tr><td>6</td><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to<br>the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+<tr><td>9</td><td>Fault, ramp to coast</td><td>Issues a fault, ramps down, and coast.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 <span id="page-362"></span>

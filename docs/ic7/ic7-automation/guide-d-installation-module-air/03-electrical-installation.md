@@ -32,11 +32,13 @@ See 6.1 <u>Tightening Torques.</u>
 
 **Table 1: Minimum Distances from Motor Cables to Other Cables**
 
-|**Distance to other cables**|**Length of the shielded motor cable**|
-|---|---|
-|**[m (ft)]**|**[m (ft)]**|
-|0.3 (1.0)|≤ 50 (164)|
-|1.0 (3.3)|≤ 150 (492)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Distance to other cables</strong><br><strong>[m (ft)]</strong></th><th><strong>Length of the shielded motor cable</strong><br><strong>[m (ft)]</strong></th></tr>
+<tr><td>0.3 (1.0)</td><td>≤ 50 (164)</td></tr>
+<tr><td>1.0 (3.3)</td><td>≤ 150 (492)</td></tr>
+</table>
+</div>
 
 1. Before starting, make sure that none of the components of the drive is live. Read all safety precautions in this guide and other documents available for this product.
 
@@ -190,9 +192,12 @@ The output terminals are connected to the AFE module during installation.
 
 **Figure 35: LCL Filter Terminals to the AFE Module**
 
-|1<br>Output terminal L3|2<br>Output terminal L2|
-|---|---|
-|3<br>Output terminal L1|4<br>Screw for attaching the lower and upper parts of the<br>LCL Filter to each other|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Output terminal L3</td><td>2</td><td>Output terminal L2</td></tr>
+<tr><td>3</td><td>Output terminal L1</td><td>4</td><td>Screw for attaching the lower and upper parts of the LCL Filter to each other</td></tr>
+</table>
+</div>
 
 ## 3.9 Installing the Cables for Inverter Modules
 

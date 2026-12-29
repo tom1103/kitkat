@@ -28,25 +28,27 @@ Toutes les entrées et sorties de commande sont isolées galvaniquement de la te
 
 **Tableau 3: Bornes d’E/S de sécurité fonctionnelle dans les variateurs de fréquence**
 
-|**Borne X31**|||**Borne X32**|||
-|---|---|---|---|---|---|
-|**Numérotation**|**Nom de la borne**|**Fonctions**|**Numérotation**|**Nom de la borne**|**Fonctions**|
-|41|24 V|+ Sortie 24 V CC|45|GND|0 V/GND|
-|42|S.INA+|+ Entrée STO canal A|46|S.INA-|- Entrée STO canal A|
-|43|S.INB+|+ Entrée STO canal B|47|S.INB-|- Entrée STO canal B|
-|44|S.FB+|+ Retour STO|48|S.FB-|- Retour STO|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Borne X31</strong></th><th colspan="3"><strong>Borne X32</strong></th></tr>
+<tr><td><strong>Numérotation</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonctions</strong></td><td><strong>Numérotation</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonctions</strong></td></tr>
+<tr><td>41</td><td>24 V</td><td>+ Sortie 24 V CC</td><td>45</td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ Entrée STO canal A</td><td>46</td><td>S.INA-</td><td>- Entrée STO canal A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ Entrée STO canal B</td><td>47</td><td>S.INB-</td><td>- Entrée STO canal B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ Retour STO</td><td>48</td><td>S.FB-</td><td>- Retour STO</td></tr>
+</table>
+</div>
 
 **Tableau 4: instances de la fonction STO et de la sortie de retour STO**
 
-|**Entrées STO**|**Conditions de fonction-**|**Fonction STO**|**Signal de retour STO**|**Texte de défaut ou**|
-|---|---|---|---|---|
-||**nement**|||**d’avertissement**|
-|Les deux entrées sont|Fonctionnement normal|Désactivée|Désactivée|Aucun défaut ou avertis-|
-|sous tension 24 V CC||||sement|
-|Alimentation coupée aux|Demande STO|Activée|Activée|« STO activée »<sup>(1)</sup>|
-|deux entrées|||||
-|Une seule entrée sous|Panne demandée ou due|Activée|Désactivée|« STO – Défaut [nom du|
-|tension|à un défaut interne|||canal] »<sup>(2)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Entrées STO</strong></th><th><strong>Conditions de fonction-nement</strong></th><th><strong>Fonction STO</strong></th><th><strong>Signal de retour STO</strong></th><th><strong>Texte de défaut ou d’avertissement</strong></th></tr>
+<tr><td>Les deux entrées sont sous tension 24 V CC</td><td>Fonctionnement normal</td><td>Désactivée</td><td>Désactivée</td><td>Aucun défaut ou avertis-sement</td></tr>
+<tr><td>Alimentation coupée aux deux entrées</td><td>Demande STO</td><td>Activée</td><td>Activée</td><td>« STO activée »<sup>(1)</sup></td></tr>
+<tr><td>Une seule entrée sous tension</td><td>Panne demandée ou due à un défaut interne</td><td>Activée</td><td>Désactivée</td><td>« STO – Défaut [nom du canal] »<sup>(2)</sup></td></tr>
+</table>
+</div>
 
 _1) Demande STO normale : Il peut s’agir d’un défaut ou d’un avertissement en fonction des réglages de redémarrage._
 
@@ -176,13 +178,16 @@ Si des câbles multibrins sont utilisés au cours de l’installation, des embou
 
 **Tableau 5: Bornes d’E/S de sécurité fonctionnelle dans les variateurs de fréquence**
 
-|**Borne X31**|||**Borne X32**|||
-|---|---|---|---|---|---|
-|**Numérotation**|**Nom de la borne**|**Fonctions**|**Numérotation**|**Nom de la borne**|**Fonctions**|
-|41|24 V|+ Sortie 24 V CC|45|GND|0 V/GND|
-|42|S.INA+|+ Entrée STO canal A|46|S.INA-|- Entrée STO canal A|
-|43|S.INB+|+ Entrée STO canal B|47|S.INB-|- Entrée STO canal B|
-|44|S.FB+|+ Retour STO|48|S.FB-|- Retour STO|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Borne X31</strong></th><th colspan="3"><strong>Borne X32</strong></th></tr>
+<tr><td><strong>Numérotation</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonctions</strong></td><td><strong>Numérotation</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonctions</strong></td></tr>
+<tr><td>41</td><td>24 V</td><td>+ Sortie 24 V CC</td><td>45</td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ Entrée STO canal A</td><td>46</td><td>S.INA-</td><td>- Entrée STO canal A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ Entrée STO canal B</td><td>47</td><td>S.INB-</td><td>- Entrée STO canal B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ Retour STO</td><td>48</td><td>S.FB-</td><td>- Retour STO</td></tr>
+</table>
+</div>
 
 Le variateur de fréquence est livré sans aucun câble aux bornes d’E/S de sécurité fonctionnelle. Par conséquent, toutes les entrées de sécurité sont mises hors tension et la fonction STO est active.
 
@@ -256,44 +261,53 @@ Pour réaliser un essai de mise en service :
 
 **Tableau 6: Essai de mise en service en mode de redémarrage manuel**
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|1|Mettre le variateur de fréquence sous tension.|☐|
-|2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
-|3|Démarrer le moteur.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>1</td><td>Mettre le variateur de fréquence sous tension.</td><td>☐</td></tr>
+<tr><td>2</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td>☐</td></tr>
+<tr><td>3</td><td>Démarrer le moteur.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>
 
 **Tableau 6: Essai de mise en service en mode de redémarrage manuel -** (suite)
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|4|Couper l’alimentation 24 V CC des deux bornes d’entrée STO à l’aide du dispositif de sécurité, pen-<br>dant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau<br>n’est pas interrompue).|☐|
-|5|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|6|Si un panneau de commande est installé, vérifier si**STO activée**s’affiche sur le panneau de com-<br>mande.|☐|
-||Si le panneau de commande n’est pas installé, vérifier si**STO activée**est répertorié dans le journal<br>des événements.||
-|7|Si le retour STO est utilisé, vérifier que la fonction STO est activée en vérifiant l’état du retour STO.<br>VoirIllustration<br>12<br>.|☐|
-|8|Appliquer à nouveau 24 V CC aux entrées STO.|☐|
-|9|S’assurer que le moteur demeure en état de roue libre et que tous les relais raccordés restent acti-<br>vés.|☐|
-|10|Envoyer un signal de reset via le bus de terrain, l’E/S numérique ou le panneau de commande.|☐|
-|11|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>4</td><td>Couper l’alimentation 24 V CC des deux bornes d’entrée STO à l’aide du dispositif de sécurité, pen-dant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).</td><td>☐</td></tr>
+<tr><td>5</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td rowspan="2">6</td><td>Si un panneau de commande est installé, vérifier si <strong>STO activée</strong> s’affiche sur le panneau de com-mande.</td><td rowspan="2">☐</td></tr>
+<tr><td>Si le panneau de commande n’est pas installé, vérifier si <strong>STO activée</strong> est répertorié dans le journal des événements.</td></tr>
+<tr><td>7</td><td>Si le retour STO est utilisé, vérifier que la fonction STO est activée en vérifiant l’état du retour STO. Voir Illustration 12.</td><td>☐</td></tr>
+<tr><td>8</td><td>Appliquer à nouveau 24 V CC aux entrées STO.</td><td>☐</td></tr>
+<tr><td>9</td><td>S’assurer que le moteur demeure en état de roue libre et que tous les relais raccordés restent acti-vés.</td><td>☐</td></tr>
+<tr><td>10</td><td>Envoyer un signal de reset via le bus de terrain, l’E/S numérique ou le panneau de commande.</td><td>☐</td></tr>
+<tr><td>11</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+</table>
+</div>
 
 #### 3.3.2.3 Essai de mise en service pour les applications STO en mode de redémarrage automatique
 
 **Tableau 7: Essai de mise en service en mode de redémarrage automatique**
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|1|Mettre le variateur de fréquence sous tension.|☐|
-|2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
-|3|Démarrer le moteur.|☐|
-|4|Couper l’alimentation 24 V CC des deux bornes d’entrée STO à l’aide du dispositif de sécurité, pen-<br>dant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau<br>n’est pas interrompue).|☐|
-|5|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|6|Si un panneau de commande est installé, vérifier si**STO activée**s’affiche sur le panneau de com-<br>mande.|☐|
-||Si le panneau de commande n’est pas installé, vérifier si**STO activée**est répertorié dans le journal<br>des événements.||
-|7|Si le retour STO est utilisé, vérifier que la fonction STO est activée en vérifiant l’état du retour STO.<br>VoirIllustration<br>12<br>.|☐|
-|8|Appliquer à nouveau 24 V CC aux entrées STO.|☐|
-|9|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>1</td><td>Mettre le variateur de fréquence sous tension.</td><td>☐</td></tr>
+<tr><td>2</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td>☐</td></tr>
+<tr><td>3</td><td>Démarrer le moteur.</td><td>☐</td></tr>
+<tr><td>4</td><td>Couper l’alimentation 24 V CC des deux bornes d’entrée STO à l’aide du dispositif de sécurité, pen-dant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).</td><td>☐</td></tr>
+<tr><td>5</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td rowspan="2">6</td><td>Si un panneau de commande est installé, vérifier si <strong>STO activée</strong> s’affiche sur le panneau de com-mande.</td><td rowspan="2">☐</td></tr>
+<tr><td>Si le panneau de commande n’est pas installé, vérifier si <strong>STO activée</strong> est répertorié dans le journal des événements.</td></tr>
+<tr><td>7</td><td>Si le retour STO est utilisé, vérifier que la fonction STO est activée en vérifiant l’état du retour STO. Voir Illustration 12.</td><td>☐</td></tr>
+<tr><td>8</td><td>Appliquer à nouveau 24 V CC aux entrées STO.</td><td>☐</td></tr>
+<tr><td>9</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 
@@ -323,19 +337,22 @@ Le signal de retour est actif chaque fois que la fonction STO est activée en in
 
 **Tableau 8: Test fonctionnel utilisant le signal de retour STO**
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|1|Mettre le variateur de fréquence sous tension.|☐|
-|2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
-|3|Démarrer le moteur.|☐|
-|4|Vérifier que la sortie de retour STO n’indique pas une STO active.|☐|
-|5|Activer la fonction STO en coupant l’alimentation 24 V CC des**canaux d’entrée STO A et B**pen-<br>dant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau<br>n’est pas interrompue).|☐|
-|6|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|7|Vérifier que la sortie de retour STO indique une STO active. La sortie indique une STO complète<br>uniquement lorsque les deux canaux sont appelés.|☐|
-|8|Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-<br>ment du variateur. Le moteur ne doit pas démarrer.|☐|
-|9|Appliquer à nouveau 24 V CC aux entrées STO.|☐|
-|10|**Étape optionnelle, uniquement avec le réglage du mode reset manuel :**<br>Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.|☐|
-|11|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>1</td><td>Mettre le variateur de fréquence sous tension.</td><td>☐</td></tr>
+<tr><td>2</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td>☐</td></tr>
+<tr><td>3</td><td>Démarrer le moteur.</td><td>☐</td></tr>
+<tr><td>4</td><td>Vérifier que la sortie de retour STO n’indique pas une STO active.</td><td>☐</td></tr>
+<tr><td>5</td><td>Activer la fonction STO en coupant l’alimentation 24 V CC des <strong>canaux d’entrée STO A et B</strong> pen-dant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).</td><td>☐</td></tr>
+<tr><td>6</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td>7</td><td>Vérifier que la sortie de retour STO indique une STO active. La sortie indique une STO complète uniquement lorsque les deux canaux sont appelés.</td><td>☐</td></tr>
+<tr><td>8</td><td>Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-ment du variateur. Le moteur ne doit pas démarrer.</td><td>☐</td></tr>
+<tr><td>9</td><td>Appliquer à nouveau 24 V CC aux entrées STO.</td><td>☐</td></tr>
+<tr><td>10</td><td><strong>Étape optionnelle, uniquement avec le réglage du mode reset manuel :</strong><br>Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.</td><td>☐</td></tr>
+<tr><td>11</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
@@ -345,27 +362,30 @@ Il est également possible de vérifier la fonction STO sans signal de retour. D
 
 **Tableau 9: Test fonctionnel sans utiliser le signal de retour STO**
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|1|Mettre le variateur de fréquence sous tension.|☐|
-|2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
-|3|Démarrer le moteur.|☐|
-|4|Couper l’alimentation 24 V CC des bornes du**canal d’entrée STO A**tandis que le moteur est en-<br>traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).|☐|
-|5|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|6|Si un panneau de commande est installé, vérifier si**STO – Défaut canal A**s’affiche sur le panneau<br>de commande.|☐|
-|7|Si le panneau de commande n’est pas installé, vérifier si**STO – Défaut canal A**est répertorié dans<br>le journal des événements.|☐|
-|8|Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-<br>ment du variateur. Le moteur ne doit pas démarrer.|☐|
-|9|Appliquer à nouveau 24 V CC aux entrées STO.|☐|
-|10|Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.|☐|
-|11|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
-|12|Couper l’alimentation 24 V CC des bornes du**canal d’entrée STO B**tandis que le moteur est en-<br>traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).|☐|
-|13|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|14|Si un panneau de commande est installé, vérifier si**STO – Défaut canal B**s’affiche sur le panneau<br>de commande.|☐|
-|15|Si le panneau de commande n’est pas installé, vérifier si**STO – Défaut canal B**est répertorié dans<br>le journal des événements.|☐|
-|16|Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-<br>ment du variateur. Le moteur ne doit pas démarrer.|☐|
-|17|Appliquer à nouveau 24 V CC aux entrées STO.|☐|
-|18|Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.|☐|
-|19|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>1</td><td>Mettre le variateur de fréquence sous tension.</td><td>☐</td></tr>
+<tr><td>2</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td>☐</td></tr>
+<tr><td>3</td><td>Démarrer le moteur.</td><td>☐</td></tr>
+<tr><td>4</td><td>Couper l’alimentation 24 V CC des bornes du <strong>canal d’entrée STO A</strong> tandis que le moteur est en-traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).</td><td>☐</td></tr>
+<tr><td>5</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td>6</td><td>Si un panneau de commande est installé, vérifier si <strong>STO – Défaut canal A</strong> s’affiche sur le panneau de commande.</td><td>☐</td></tr>
+<tr><td>7</td><td>Si le panneau de commande n’est pas installé, vérifier si <strong>STO – Défaut canal A</strong> est répertorié dans le journal des événements.</td><td>☐</td></tr>
+<tr><td>8</td><td>Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-ment du variateur. Le moteur ne doit pas démarrer.</td><td>☐</td></tr>
+<tr><td>9</td><td>Appliquer à nouveau 24 V CC aux entrées STO.</td><td>☐</td></tr>
+<tr><td>10</td><td>Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.</td><td>☐</td></tr>
+<tr><td>11</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+<tr><td>12</td><td>Couper l’alimentation 24 V CC des bornes du <strong>canal d’entrée STO B</strong> tandis que le moteur est en-traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).</td><td>☐</td></tr>
+<tr><td>13</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td>14</td><td>Si un panneau de commande est installé, vérifier si <strong>STO – Défaut canal B</strong> s’affiche sur le panneau de commande.</td><td>☐</td></tr>
+<tr><td>15</td><td>Si le panneau de commande n’est pas installé, vérifier si <strong>STO – Défaut canal B</strong> est répertorié dans le journal des événements.</td><td>☐</td></tr>
+<tr><td>16</td><td>Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-ment du variateur. Le moteur ne doit pas démarrer.</td><td>☐</td></tr>
+<tr><td>17</td><td>Appliquer à nouveau 24 V CC aux entrées STO.</td><td>☐</td></tr>
+<tr><td>18</td><td>Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.</td><td>☐</td></tr>
+<tr><td>19</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+</table>
+</div>
 
 ### 3.4.2 Tests de diagnostic
 
@@ -373,37 +393,43 @@ Si le signal de retour STO est utilisé, effectuer un test supplémentaire pour 
 
 **Tableau 10: Test de diagnostic du signal de retour STO**
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|1|Mettre le variateur de fréquence sous tension.|☐|
-|2|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>1</td><td>Mettre le variateur de fréquence sous tension.</td><td>☐</td></tr>
+<tr><td>2</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
 **Tableau 10: Test de diagnostic du signal de retour STO -** (suite)
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|3|Démarrer le moteur.|☐|
-|4|Vérifier que la sortie de retour STO n’indique pas une STO active.|☐|
-|5|Couper l’alimentation 24 V CC des bornes du**canal d’entrée STO A**tandis que le moteur est en-<br>traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).|☐|
-|6|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|7|Si un panneau de commande est installé, vérifier si**STO – Défaut canal A**s’affiche sur le panneau<br>de commande.|☐|
-|8|Si le panneau de commande n’est pas installé, vérifier si**STO – Défaut canal A**est répertorié dans<br>le journal des événements.|☐|
-|9|Vérifier que la sortie de retour STO n’indique pas une STO active. (La sortie indique une STO com-<br>plète uniquement lorsque les deux canaux sont appelés.)|☐|
-|10|Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-<br>ment du variateur. Le moteur ne doit pas démarrer.|☐|
-|11|Appliquer à nouveau 24 V CC aux entrées STO.|☐|
-|12|Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.|☐|
-|13|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
-|14|Couper l’alimentation 24 V CC des bornes du**canal d’entrée STO B**tandis que le moteur est en-<br>traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).|☐|
-|15|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|16|Si un panneau de commande est installé, vérifier si**STO – Défaut canal B**s’affiche sur le panneau<br>de commande.|☐|
-|17|Si le panneau de commande n’est pas installé, vérifier si**STO – Défaut canal B**est répertorié dans<br>le journal des événements.|☐|
-|18|Vérifier que la sortie de retour STO n’indique pas une STO active. (La sortie indique une STO com-<br>plète uniquement lorsque les deux canaux sont appelés.)|☐|
-|19|Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-<br>ment du variateur. Le moteur ne doit pas démarrer|☐|
-|20|Appliquer à nouveau 24 V CC aux entrées STO.|☐|
-|21|Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.|☐|
-|22|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>3</td><td>Démarrer le moteur.</td><td>☐</td></tr>
+<tr><td>4</td><td>Vérifier que la sortie de retour STO n’indique pas une STO active.</td><td>☐</td></tr>
+<tr><td>5</td><td>Couper l’alimentation 24 V CC des bornes du <strong>canal d’entrée STO A</strong> tandis que le moteur est en-traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).</td><td>☐</td></tr>
+<tr><td>6</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td>7</td><td>Si un panneau de commande est installé, vérifier si <strong>STO – Défaut canal A</strong> s’affiche sur le panneau de commande.</td><td>☐</td></tr>
+<tr><td>8</td><td>Si le panneau de commande n’est pas installé, vérifier si <strong>STO – Défaut canal A</strong> est répertorié dans le journal des événements.</td><td>☐</td></tr>
+<tr><td>9</td><td>Vérifier que la sortie de retour STO n’indique pas une STO active. (La sortie indique une STO com-plète uniquement lorsque les deux canaux sont appelés.)</td><td>☐</td></tr>
+<tr><td>10</td><td>Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-ment du variateur. Le moteur ne doit pas démarrer.</td><td>☐</td></tr>
+<tr><td>11</td><td>Appliquer à nouveau 24 V CC aux entrées STO.</td><td>☐</td></tr>
+<tr><td>12</td><td>Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.</td><td>☐</td></tr>
+<tr><td>13</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+<tr><td>14</td><td>Couper l’alimentation 24 V CC des bornes du <strong>canal d’entrée STO B</strong> tandis que le moteur est en-traîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrompue).</td><td>☐</td></tr>
+<tr><td>15</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td>16</td><td>Si un panneau de commande est installé, vérifier si <strong>STO – Défaut canal B</strong> s’affiche sur le panneau de commande.</td><td>☐</td></tr>
+<tr><td>17</td><td>Si le panneau de commande n’est pas installé, vérifier si <strong>STO – Défaut canal B</strong> est répertorié dans le journal des événements.</td><td>☐</td></tr>
+<tr><td>18</td><td>Vérifier que la sortie de retour STO n’indique pas une STO active. (La sortie indique une STO com-plète uniquement lorsque les deux canaux sont appelés.)</td><td>☐</td></tr>
+<tr><td>19</td><td>Donner une commande de démarrage pour s’assurer que la fonction STO bloque le fonctionne-ment du variateur. Le moteur ne doit pas démarrer</td><td>☐</td></tr>
+<tr><td>20</td><td>Appliquer à nouveau 24 V CC aux entrées STO.</td><td>☐</td></tr>
+<tr><td>21</td><td>Envoyer un signal de reset via le bus de terrain, l’E/S digitale ou le panneau de commande.</td><td>☐</td></tr>
+<tr><td>22</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 3.5 Spécifications
 
@@ -415,37 +441,40 @@ Toutes les fonctions de sécurité des variateurs iC7 répondent aux exigences d
 
 **Tableau 11: Normes et performances en matière de sécurité fonctionnelle**
 
-|**Directive ou norme**||**Version**|
-|---|---|---|
-|**Directives européennes**|Directive Machines (2006/42/CE)|EN ISO 13849-1:2015, EN ISO 13849-2:2012|
-|||EN CEI 61800-5-2:2007|
-||Directive CEM (2014/30/UE)|EN CEI 61800-3:2018 – second environne-<br>ment|
-|||EN CEI 61326-3-1:2017|
-||Directive basse tension (2014/35/UE)|EN CEI 61800-5-1:2017|
-|**Normes de sécurité**|Sécurité des machines|EN ISO 13849-1:2015, CEI 60204-1:2018|
-||Sécurité fonctionnelle|CEI 61508-1:2010, CEI 61508-2:2010,<br>EN CEI 61800-5-2:2017|
-|**Fonction de sécurité**||EN CEI 61800-5-2:2017 Safe Torque<br>Off (STO)|
-|||CEI 60204-1:2018 Catégorie d’arrêt 0|
-|**Performance de sécurité**|**EN ISO 13849-1:2015**||
-||Catégorie|Cat. 3|
-||Couverture du test (fonctionnel) de diag-<br>nostic|> 90 % (moyen)|
-||Niveau de performance|Jusqu’à PL e|
-||Intervalle maximal des tests de diagnostic|PL e : 3 mois|
-||pour le niveau de performance associé|PL d : 12 mois|
-||Durée moyenne de fonctionnement avant<br>une panne dangereuse|Élevée (100 ans par canal)|
-||**CEI 61508:2010**||
-||Niveau d’intégrité de sécurité|Jusqu’à SIL 3|
-||Intervalle maximal des test de diagnostic|SIL 3 : 3 mois|
-||pour le niveau d’intégrité de sécurité asso-<br>cié|SIL 2 : 12 mois|
-||Probabilité de panne dangereuse par heure|PFH : < 8 FIT|
-||Probabilité de panne dangereuse sur de-<br>mande|PFD : < 5·10<sup>-4</sup>|
-||HFT|Tolérance aux défauts du matériel = 1|
-||Classement du sous-système|Type A|
-||Intervalle des tests de validité T1|20 ans|
-||Durée de mission TM|20 ans|
-|Temps de réaction|Temps de réponse de l’entrée à la sortie|<30 ms|
-||Temps de réaction en cas de défaut|< 30 ms|
-|Mode de fonctionnement|Forte demande, faible demande et continu||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Directive ou norme</strong></th><th><strong>Version</strong></th></tr>
+<tr><td rowspan="5"><strong>Directives européennes</strong></td><td rowspan="2">Directive Machines (2006/42/CE)</td><td>EN ISO 13849-1:2015, EN ISO 13849-2:2012</td></tr>
+<tr><td>EN CEI 61800-5-2:2007</td></tr>
+<tr><td rowspan="2">Directive CEM (2014/30/UE)</td><td>EN CEI 61800-3:2018 – second environne-ment</td></tr>
+<tr><td>EN CEI 61326-3-1:2017</td></tr>
+<tr><td>Directive basse tension (2014/35/UE)</td><td>EN CEI 61800-5-1:2017</td></tr>
+<tr><td rowspan="2"><strong>Normes de sécurité</strong></td><td>Sécurité des machines</td><td>EN ISO 13849-1:2015, CEI 60204-1:2018</td></tr>
+<tr><td>Sécurité fonctionnelle</td><td>CEI 61508-1:2010, CEI 61508-2:2010,<br>EN CEI 61800-5-2:2017</td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Fonction de sécurité</strong></td><td>EN CEI 61800-5-2:2017 Safe Torque<br>Off (STO)</td></tr>
+<tr><td>CEI 60204-1:2018 Catégorie d’arrêt 0</td></tr>
+<tr><td rowspan="17"><strong>Performance de sécurité</strong></td><td colspan="2"><strong>EN ISO 13849-1:2015</strong></td></tr>
+<tr><td>Catégorie</td><td>Cat. 3</td></tr>
+<tr><td>Couverture du test (fonctionnel) de diag-nostic</td><td>&gt; 90 % (moyen)</td></tr>
+<tr><td>Niveau de performance</td><td>Jusqu’à PL e</td></tr>
+<tr><td rowspan="2">Intervalle maximal des tests de diagnostic pour le niveau de performance associé</td><td>PL e : 3 mois</td></tr>
+<tr><td>PL d : 12 mois</td></tr>
+<tr><td>Durée moyenne de fonctionnement avant une panne dangereuse</td><td>Élevée (100 ans par canal)</td></tr>
+<tr><td colspan="2"><strong>CEI 61508:2010</strong></td></tr>
+<tr><td>Niveau d’intégrité de sécurité</td><td>Jusqu’à SIL 3</td></tr>
+<tr><td rowspan="2">Intervalle maximal des test de diagnostic pour le niveau d’intégrité de sécurité asso-cié</td><td>SIL 3 : 3 mois</td></tr>
+<tr><td>SIL 2 : 12 mois</td></tr>
+<tr><td>Probabilité de panne dangereuse par heure</td><td>PFH : &lt; 8 FIT</td></tr>
+<tr><td>Probabilité de panne dangereuse sur de-mande</td><td>PFD : &lt; 5·10<sup>-4</sup></td></tr>
+<tr><td>HFT</td><td>Tolérance aux défauts du matériel = 1</td></tr>
+<tr><td>Classement du sous-système</td><td>Type A</td></tr>
+<tr><td>Intervalle des tests de validité T1</td><td>20 ans</td></tr>
+<tr><td>Durée de mission TM</td><td>20 ans</td></tr>
+<tr><td rowspan="2">Temps de réaction</td><td>Temps de réponse de l’entrée à la sortie</td><td>&lt;30 ms</td></tr>
+<tr><td>Temps de réaction en cas de défaut</td><td>&lt; 30 ms</td></tr>
+<tr><td>Mode de fonctionnement</td><td colspan="2">Forte demande, faible demande et continu</td></tr>
+</table>
+</div>
 
 _1) Temps de réponse entre l’entrée et la sortie avec des câbles blindés. Sinon, un maximum de 20 ms peut être ajouté à cette valeur dans les conditions CEM les plus défavorables._
 
@@ -457,49 +486,61 @@ L’entrée et les sorties de commande sont isolées galvaniquement de la tensio
 
 **Tableau 12: Entrée digitale 24 V pour entrée STO**
 
-|**Fonction**|**Données**|
-|---|---|
-|Type d’entrée|À une seule extrémité/flottante|
-|Logique|PNP|
-|Niveau de tension|0-24 V CC|
-|Niveau de tension, logique 0 PNP|<5 V|
-|Niveau de tension, logique 1 PNP|>11 V|
-|Tension maximale sur l’entrée au niveau de l’état fonctionnel|30 V|
-|Tension maximale sur l’entrée au niveau de l’état de sécurité|60 V|
-|Courant d’entrée|8 mA > Ic> 5 mA à 24 V|
-|Résistance interne équivalente|3 kΩ < Ri < 4,7 kΩ à 24 V|
-|Isolation|Fonctionnel|
-|Protection contre l’inversion de polarité|Oui|
-|Courant d’entrée maximal à l’état désactivé|0,1 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Type d’entrée</td><td>À une seule extrémité/flottante</td></tr>
+<tr><td>Logique</td><td>PNP</td></tr>
+<tr><td>Niveau de tension</td><td>0-24 V CC</td></tr>
+<tr><td>Niveau de tension, logique 0 PNP</td><td>&lt;5 V</td></tr>
+<tr><td>Niveau de tension, logique 1 PNP</td><td>&gt;11 V</td></tr>
+<tr><td>Tension maximale sur l’entrée au niveau de l’état fonctionnel</td><td>30 V</td></tr>
+<tr><td>Tension maximale sur l’entrée au niveau de l’état de sécurité</td><td>60 V</td></tr>
+<tr><td>Courant d’entrée</td><td>8 mA &gt; Ic &gt; 5 mA à 24 V</td></tr>
+<tr><td>Résistance interne équivalente</td><td>3 kΩ &lt; Ri &lt; 4,7 kΩ à 24 V</td></tr>
+<tr><td>Isolation</td><td>Fonctionnel</td></tr>
+<tr><td>Protection contre l’inversion de polarité</td><td>Oui</td></tr>
+<tr><td>Courant d’entrée maximal à l’état désactivé</td><td>0,1 mA</td></tr>
+</table>
+</div>
 
 **Tableau 13: Sorties digitales 24 V pour retour STO**
 
-|**Fonction**|**Données**|
-|---|---|
-|Type de sortie|Radiateur/source|
-|Tension nominale|Collecteur ouvert 24 V CC/60 V maximum|
-|Courant nominal|50 mA|
-|Isolation|Oui|
-|Protection surcharge|Oui|
-|Protection contre l’inversion de polarité|Oui|
-|Tension à l’état ON|>17,4 V|
-|Courant de fuite dans l’état désactivé|0,1 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Type de sortie</td><td>Radiateur/source</td></tr>
+<tr><td>Tension nominale</td><td>Collecteur ouvert 24 V CC/60 V maximum</td></tr>
+<tr><td>Courant nominal</td><td>50 mA</td></tr>
+<tr><td>Isolation</td><td>Oui</td></tr>
+<tr><td>Protection surcharge</td><td>Oui</td></tr>
+<tr><td>Protection contre l’inversion de polarité</td><td>Oui</td></tr>
+<tr><td>Tension à l’état ON</td><td>&gt;17,4 V</td></tr>
+<tr><td>Courant de fuite dans l’état désactivé</td><td>0,1 mA</td></tr>
+</table>
+</div>
 
 **Tableau 14: Tensions auxiliaires**
 
-|**Fonction**||**Données**|
-|---|---|---|
-|Sortie 24 V, sécurité fonctionnelle (X31,|Tension de sortie|24 V ±15 %|
-|X32)|Charge maximale|100 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td rowspan="2">Sortie 24 V, sécurité fonctionnelle (X31, X32)</td><td>Tension de sortie</td><td>24 V ±15 %</td></tr>
+<tr><td>Charge maximale</td><td>100 mA</td></tr>
+</table>
+</div>
 
 ### 3.5.3 Conditions de fonctionnement
 
 **Tableau 15: Conditions de fonctionnement pour la sécurité fonctionnelle**
 
-|**Fonction**|**Données**|
-|---|---|
-|Température de fonctionnement|Selon les spécifications du variateur de fréquence.|
-|Température de stockage|-40 °C...+70 °C (-40 °F...+158 °F)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Température de fonctionnement</td><td>Selon les spécifications du variateur de fréquence.</td></tr>
+<tr><td>Température de stockage</td><td>-40 °C...+70 °C (-40 °F...+158 °F)</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
@@ -507,12 +548,14 @@ Sécurité fonctionnelle pour iC7-Automation > Manuel d’utilisation > Sécurit
 
 **Tableau 15: Conditions de fonctionnement pour la sécurité fonctionnelle -** (suite)
 
-|**Fonction**|**Données**|
-|---|---|
-|Humidité relative de l’air|Selon les spécifications du variateur de fréquence (sans condensation).|
-|Altitude de fonctionnement|Selon les spécifications du variateur de fréquence.|
-|Conditions environnementales|Le produit doit être installé dans un environnement conforme à la norme<br>EN CEI 61800-5-1:2017 Degré de pollution 2 – sans condensation.|
-||Pour les environnements de degré de pollution 2 avec condensation, le pro-<br>duit doit être installé dans une armoire IP54/NEMA 12 conformément à la norme<br>EN CEI 60529 AMD 2:2013 ou équivalente.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Humidité relative de l’air</td><td>Selon les spécifications du variateur de fréquence (sans condensation).</td></tr>
+<tr><td>Altitude de fonctionnement</td><td>Selon les spécifications du variateur de fréquence.</td></tr>
+<tr><td>Conditions environnementales</td><td>Le produit doit être installé dans un environnement conforme à la norme<br>EN CEI 61800-5-1:2017 Degré de pollution 2 – sans condensation.<br>Pour les environnements de degré de pollution 2 avec condensation, le pro-<br>duit doit être installé dans une armoire IP54/NEMA 12 conformément à la norme<br>EN CEI 60529 AMD 2:2013 ou équivalente.</td></tr>
+</table>
+</div>
 
 Vérifier les conditions de fonctionnement de chaque variateur dans le manuel de configuration ou le manuel d’utilisation spécifique au produit. Les dernières versions des manuels de produit Danfoss peuvent être téléchargées sur <u>[https://www.danfoss.com/en/service-and-](https://www.danfoss.com/en/service-and-support/documentation/) [support/documentation/.](https://www.danfoss.com/en/service-and-support/documentation/)</u>
 
@@ -520,13 +563,14 @@ Vérifier les conditions de fonctionnement de chaque variateur dans le manuel de
 
 **Tableau 16: Dimensionnement des câbles pour les connecteurs X31, X32**
 
-|**Type de fil**|**Section [mm**<sup>**2**</sup>**(AWG)]**|**Longueur de dénudage [mm (po)]**|
-|---|---|---|
-|Solide|0,5-1,5 (24-16)|10 (0,4)|
-|Flexible|0,5-1,5 (24-16)|10 (0,4)|
-|Flexible avec embout sans manchon en|0,5-1,5 (24-16)|10 (0,4)|
-|plastique|||
-|Flexible avec embout et manchon en plas-|0,5 (24)|10 (0,4)|
-|tique|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de fil</strong></th><th><strong>Section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Longueur de dénudage [mm (po)]</strong></th></tr>
+<tr><td>Solide</td><td>0,5-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible</td><td>0,5-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout sans manchon en plastique</td><td>0,5-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout et manchon en plas-tique</td><td>0,5 (24)</td><td>10 (0,4)</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>

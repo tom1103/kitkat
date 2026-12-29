@@ -52,57 +52,72 @@ Vue d’ensemble du panneau de commande 2.0 OP2.
 
 **Tableau 2: Boutons de fonctionnement et potentiomètre**
 
-|**Nom**|**Fonction**|
-|---|---|
-|Home/Menu|Bascule entre l’affichage d’état et le menu principal.<br>Appuyer longuement pour accéder au menu de raccourcis permettant de lire et de modifier rapidement les para-<br>mètres.|
-|Haut/bas|Commute l’état/le groupe de paramètres/les numéros de paramètres et règle les valeurs des paramètres.|
-|Gauche|Déplace le curseur d’un bit vers la gauche.|
-|Retour|Permet de revenir à l’étape précédente de la structure du menu ou d’annuler le réglage pendant l’ajustement des<br>valeurs des paramètres.|
-|OK|Confirme l’opération.|
-|Distant/local|Bascule entre le mode distant et le mode local.|
-|Démarrage|Démarre le variateur en mode local.|
-|Arrêt/Reset|Arrête le variateur en mode local.|
-||Réinitialise le variateur pour effacer un défaut.|
-|Potentiomètre|Modifie la valeur de référence lorsque celle-ci est sélectionnée comme potentiomètre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>Home/Menu</td><td>Bascule entre l’affichage d’état et le menu principal.<br>Appuyer longuement pour accéder au menu de raccourcis permettant de lire et de modifier rapidement les para-mètres.</td></tr>
+<tr><td>Haut/bas</td><td>Commute l’état/le groupe de paramètres/les numéros de paramètres et règle les valeurs des paramètres.</td></tr>
+<tr><td>Gauche</td><td>Déplace le curseur d’un bit vers la gauche.</td></tr>
+<tr><td>Retour</td><td>Permet de revenir à l’étape précédente de la structure du menu ou d’annuler le réglage pendant l’ajustement des valeurs des paramètres.</td></tr>
+<tr><td>OK</td><td>Confirme l’opération.</td></tr>
+<tr><td>Distant/local</td><td>Bascule entre le mode distant et le mode local.</td></tr>
+<tr><td>Démarrage</td><td>Démarre le variateur en mode local.</td></tr>
+<tr><td rowspan="2">Arrêt/Reset</td><td>Arrête le variateur en mode local.</td></tr>
+<tr><td>Réinitialise le variateur pour effacer un défaut.</td></tr>
+<tr><td>Potentiomètre</td><td>Modifie la valeur de référence lorsque celle-ci est sélectionnée comme potentiomètre.</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
 **Tableau 3: Voyants de statut**
 
-|**Nom**|**Fonction**|
-|---|---|
-|MON|Actif : L’écran principal affiche l’état du variateur.|
-|PGM|Actif : Le variateur est en mode programmation.|
-|TOR|Actif : L’entraînement est en mode couple.|
-||Inactif : Le variateur est en mode vitesse.|
-|LOC|Actif : Le variateur est en mode local.|
-||Inactif : Le variateur est en mode distant.|
-|REV|Actif : Le variateur est en marche arrière.|
-||Inactif : Le variateur est en marche avant.|
-|ST2|Se reporter au Tableau<br>6<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>MON</td><td>Actif : L’écran principal affiche l’état du variateur.</td></tr>
+<tr><td>PGM</td><td>Actif : Le variateur est en mode programmation.</td></tr>
+<tr><td rowspan="2">TOR</td><td>Actif : L’entraînement est en mode couple.</td></tr>
+<tr><td>Inactif : Le variateur est en mode vitesse.</td></tr>
+<tr><td rowspan="2">LOC</td><td>Actif : Le variateur est en mode local.</td></tr>
+<tr><td>Inactif : Le variateur est en mode distant.</td></tr>
+<tr><td rowspan="2">REV</td><td>Actif : Le variateur est en marche arrière.</td></tr>
+<tr><td>Inactif : Le variateur est en marche avant.</td></tr>
+<tr><td>ST2</td><td>Se reporter au Tableau 6.</td></tr>
+</table>
+</div>
 
 **Tableau 4: Témoins lumineux de fonctionnement**
 
-|**Nom**|**Fonction**|
-|---|---|
-|WARN|Allumé en permanence en cas d’avertissement.|
-|READY|Allumé en permanence lorsque le variateur est prêt.|
-|FAULT|Clignote en cas d’erreur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>WARN</td><td>Allumé en permanence en cas d’avertissement.</td></tr>
+<tr><td>READY</td><td>Allumé en permanence lorsque le variateur est prêt.</td></tr>
+<tr><td>FAULT</td><td>Clignote en cas d’erreur.</td></tr>
+</table>
+</div>
 
 **Tableau 5: Voyant de fonctionnement**
 
-|**Nom**|**Fonction**|
-|---|---|
-|RUN|Actif : Le variateur est en fonctionnement normal.|
-||Inactif : Le variateur s’est arrêté.|
-||Clignotement : Pendant le processus d’arrêt du moteur ; ou le variateur a reçu un ordre_RUN_, mais aucune fré-<br>quence en sortie.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td rowspan="3">RUN</td><td>Actif : Le variateur est en fonctionnement normal.</td></tr>
+<tr><td>Inactif : Le variateur s’est arrêté.</td></tr>
+<tr><td>Clignotement : Pendant le processus d’arrêt du moteur ; ou le variateur a reçu un ordre RUN, mais aucune fré-quence en sortie.</td></tr>
+</table>
+</div>
 
 **Tableau 6: Voyant de configuration multiple**
 
-|**ST2**|**Inactif**|**Actif**|**Clignotement**|**Clignotement rapide**|
-|---|---|---|---|---|
-|Process actuel<sup>(1)</sup>|Proc.1|Proc. 2|Proc. 1|Proc.2|
-|Programmation process<sup>(2)</sup>|Proc.1|Proc. 2|Proc. 2|Proc.1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ST2</strong></th><th><strong>Inactif</strong></th><th><strong>Actif</strong></th><th><strong>Clignotement</strong></th><th><strong>Clignotement rapide</strong></th></tr>
+<tr><td>Process actuel<sup>(1)</sup></td><td>Proc.1</td><td>Proc. 2</td><td>Proc. 1</td><td>Proc.2</td></tr>
+<tr><td>Programmation process<sup>(2)</sup></td><td>Proc.1</td><td>Proc. 2</td><td>Proc. 2</td><td>Proc.1</td></tr>
+</table>
+</div>
 
 _1) Sélectionner le process actif au paramètre_ P6.6.1 Process actif _._
 
@@ -400,26 +415,32 @@ Les réglages d’usine par défaut sont restaurés pendant le démarrage. Cela 
 
 **Tableau 7: Description des éléments du panneau de commande**
 
-|**Légende**|**Nom de l’élément**|**Description**|
-|---|---|---|
-|1|Écran|Permet d’accéder au contenu et aux paramètres. L’écran fournit des informations détaillées sur<br>l’état du variateur.|
-|2|Home/Menu|l<br>Bascule entre l’affichage d’état et le menu principal.<br>l<br>Appuyer longuement pour accéder au menu de raccourcis permettant de lire et de modifier<br>rapidement les paramètres.|
-|3|Flèches et OK|l<br>**Flèches**: Naviguer dans les différents écrans et menus, et régler les valeurs des paramètres.<br>l<br>**[OK]**: Confirme les sélections et les données sur l’écran du panneau de commande.|
-|4|Info|Fournit des informations relatives au variateur en appuyant sur le bouton_Info_depuis la page<br>d’accueil, par exemple le type de variateur, le code du modèle commandé, le numéro de série du<br>variateur, la version de l’application.|
-|5|Arrêt/Reset|Arrête le fonctionnement du variateur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Nom de l’élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Écran</td><td>Permet d’accéder au contenu et aux paramètres. L’écran fournit des informations détaillées sur l’état du variateur.</td></tr>
+<tr><td>2</td><td>Home/Menu</td><td>• Bascule entre l’affichage d’état et le menu principal.<br>• Appuyer longuement pour accéder au menu de raccourcis permettant de lire et de modifier rapidement les paramètres.</td></tr>
+<tr><td>3</td><td>Flèches et OK</td><td>• <strong>Flèches</strong> : Naviguer dans les différents écrans et menus, et régler les valeurs des paramètres.<br>• <strong>[OK]</strong> : Confirme les sélections et les données sur l’écran du panneau de commande.</td></tr>
+<tr><td>4</td><td>Info</td><td>Fournit des informations relatives au variateur en appuyant sur le bouton Info depuis la page d’accueil, par exemple le type de variateur, le code du modèle commandé, le numéro de série du variateur, la version de l’application.</td></tr>
+<tr><td>5</td><td>Arrêt/Reset</td><td>Arrête le fonctionnement du variateur.</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
 **Tableau 7: Description des éléments du panneau de commande -** (suite)
 
-|**Légende**|**Nom de l’élément**|**Description**|
-|---|---|---|
-|6|LED OFF|Le voyant présente les états suivants :<br>l<br>**Allumé en continu :**Le voyant est dans cet état lorsque :<br><br>Le variateur n’est pas en modulation et est en roue libre.<br><br>Le signal d’arrêt ou de roue libre est appliqué. Les temps de rampe, les protections et les<br>fonctions d’arrêt peuvent prolonger cet état.<br>l<br>**Inactif :**Le variateur fonctionne, un signal de démarrage est appliqué, et la sortie est active.<br>Cela inclut également la rampe, le fonctionnement sur référence et l’AMA.|
-|7|LED RUN|Le voyant présente les états suivants :<br>l<br>**Actif :**Le variateur est en fonctionnement normal.<br>l<br>**Inactif :**Le variateur s’est arrêté.<br>l<br>**Clignotement :**Le voyant est dans cet état lorsque :<br><br>Pendant le processus d’arrêt du moteur (rampe de décélération).<br><br>ou le variateur a reçu un ordre_RUN_, mais aucune fréquence en sortie.|
-|8|Run|Lance le fonctionnement du variateur.|
-|9|REM/LOC|Permet de passer de la commande à distance à la commande locale.|
-|10|Back|Permet de naviguer vers l’écran affiché précédemment ou vers un niveau de menu supérieur au<br>menu actuel.|
-|11|Indicateurs de statut<br>du variateur|Les LED correspondantes indiquent l’état du variateur.<br>l<br>**[WARN]**: Un voyant jaune allumé en continu indique un avertissement.<br>l<br>**[READY]**: Un voyant vert allumé en continu indique que le variateur est prêt.<br>l<br>**[FAULT]**: Un voyant rouge clignotant indique un défaut.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Nom de l’élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>6</td><td>LED OFF</td><td>Le voyant présente les états suivants :<br>• <strong>Allumé en continu :</strong> Le voyant est dans cet état lorsque :<br>• Le variateur n’est pas en modulation et est en roue libre.<br>• Le signal d’arrêt ou de roue libre est appliqué. Les temps de rampe, les protections et les fonctions d’arrêt peuvent prolonger cet état.<br>• <strong>Inactif :</strong> Le variateur fonctionne, un signal de démarrage est appliqué, et la sortie est active. Cela inclut également la rampe, le fonctionnement sur référence et l’AMA.</td></tr>
+<tr><td>7</td><td>LED RUN</td><td>Le voyant présente les états suivants :<br>• <strong>Actif :</strong> Le variateur est en fonctionnement normal.<br>• <strong>Inactif :</strong> Le variateur s’est arrêté.<br>• <strong>Clignotement :</strong> Le voyant est dans cet état lorsque :<br>• Pendant le processus d’arrêt du moteur (rampe de décélération).<br>• ou le variateur a reçu un ordre RUN, mais aucune fréquence en sortie.</td></tr>
+<tr><td>8</td><td>Run</td><td>Lance le fonctionnement du variateur.</td></tr>
+<tr><td>9</td><td>REM/LOC</td><td>Permet de passer de la commande à distance à la commande locale.</td></tr>
+<tr><td>10</td><td>Back</td><td>Permet de naviguer vers l’écran affiché précédemment ou vers un niveau de menu supérieur au menu actuel.</td></tr>
+<tr><td>11</td><td>Indicateurs de statut du variateur</td><td>Les LED correspondantes indiquent l’état du variateur.<br>• <strong>[WARN]</strong> : Un voyant jaune allumé en continu indique un avertissement.<br>• <strong>[READY]</strong> : Un voyant vert allumé en continu indique que le variateur est prêt.<br>• <strong>[FAULT]</strong> : Un voyant rouge clignotant indique un défaut.</td></tr>
+</table>
+</div>
 
 ### 3.2.6 Configurations de base du panneau de commande 2.0 OP2
 
@@ -485,21 +506,26 @@ Le _Menu_ principal comprend différentes fonctions qui sont présentées au Tab
 
 **Tableau 8: Écran de menu**
 
-|**Menu**|**Fonction**|
-|---|---|
-|Accès rapide|Accès rapide pour la configuration rapide d’un variateur. Voir3.2.4.3.2<br>Navigation par accès rapide<br>.|
-|Tous les paramètres|Afficher et régler les paramètres.|
-|Événements|Liste des événements (y compris les défauts et les avertissements survenus dans le variateur).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Menu</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>Accès rapide</td><td>Accès rapide pour la configuration rapide d’un variateur. Voir 3.2.4.3.2 Navigation par accès rapide.</td></tr>
+<tr><td>Tous les paramètres</td><td>Afficher et régler les paramètres.</td></tr>
+<tr><td>Événements</td><td>Liste des événements (y compris les défauts et les avertissements survenus dans le variateur).</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
 **Tableau 8: Écran de menu -** (suite)
 
-|**Menu**|**Fonction**|
-|---|---|
-|Régl.affich.|Régler la langue et le rétroéclairage de l’écran.|
-|Sauvegarde et restaura-|Sauvegarder et restaurer les informations relatives au variateur.|
-|tion||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Menu</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>Régl.affich.</td><td>Régler la langue et le rétroéclairage de l’écran.</td></tr>
+<tr><td>Sauvegarde et restaura-tion</td><td>Sauvegarder et restaurer les informations relatives au variateur.</td></tr>
+</table>
+</div>
 
 Techniques de navigation de base
 
@@ -519,12 +545,15 @@ L’écran de groupe de paramètres contient les informations suivantes :
 
 **Tableau 9: Tableau de légende**
 
-|**Légende**|**Description**|
-|---|---|
-|1|État de contrôle du variateur. La valeur au centre sans icône de point de consigne indique la fréquence de sortie.|
-|2|Nom du menu, du groupe et du paramètre actif actuellement dans le variateur.|
-|3|Groupe, sous-groupe ou liste de paramètres.|
-|4|Barre de défilement|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>État de contrôle du variateur. La valeur au centre sans icône de point de consigne indique la fréquence de sortie.</td></tr>
+<tr><td>2</td><td>Nom du menu, du groupe et du paramètre actif actuellement dans le variateur.</td></tr>
+<tr><td>3</td><td>Groupe, sous-groupe ou liste de paramètres.</td></tr>
+<tr><td>4</td><td>Barre de défilement</td></tr>
+</table>
+</div>
 
 #### 3.2.6.5 Modification des sélections dans un paramètre
 
@@ -682,12 +711,15 @@ Voici une vue d’ensemble de l’écran _Parameters (Live)_ (Paramètres [en di
 
 **Tableau 10: Tableau de légende**
 
-|**Légende**|**Nom**|**Description**|
-|---|---|---|
-|1|Groupe de para-<br>mètres|Naviguer dans les différents groupes de paramètres du variateur.|
-|2|Bouton Rechercher|Pour trouver un paramètre spécifique.|
-|3|Champ de valeur|Afficher et modifier la valeur ou la sélection d’un paramètre. Sur l’écran En direct, tous les paramètres<br>du variateur sont affichés dans MyDrive® Insight.|
-|4|Bouton de com-<br>mande PC|Passer au contrôle via PC pour démarrer ou arrêter le variateur à l’aide de MyDrive® Insight.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Groupe de para-mètres</td><td>Naviguer dans les différents groupes de paramètres du variateur.</td></tr>
+<tr><td>2</td><td>Bouton Rechercher</td><td>Pour trouver un paramètre spécifique.</td></tr>
+<tr><td>3</td><td>Champ de valeur</td><td>Afficher et modifier la valeur ou la sélection d’un paramètre. Sur l’écran En direct, tous les paramètres du variateur sont affichés dans MyDrive® Insight.</td></tr>
+<tr><td>4</td><td>Bouton de com-mande PC</td><td>Passer au contrôle via PC pour démarrer ou arrêter le variateur à l’aide de MyDrive® Insight.</td></tr>
+</table>
+</div>
 
 #### Naviguer dans les différents groupes de paramètres
 
@@ -731,27 +763,32 @@ Le groupe de paramètres 4 Moteur est illustré dans cet exemple.
 
 **Tableau 11: Tableau de légende**
 
-|**Numéro**|**Nom du champ**|**Description**|
-|---|---|---|
-|1|_Indice_|En fonction de l’arborescence du groupe de paramètres, l’indice détermine l’emplacement du para-<br>mètre. L’indice n’est pas utilisé comme identificateur unique d’un paramètre.|
-|2|_Nom_|Nom du paramètre.|
-|3|État ou valeur du<br>paramètre|Indique l’état ou la valeur actuel(le) d’un paramètre. Le paramètre affiché en gris clair ne peut pas<br>être modifié.|
-|4|Paramètres de sé-|Pour voir toutes les sélections disponibles pour le paramètre, cliquer sur la valeur dans le champ_Va-_|
-||lection|_leur_.|
-|5|_Par défaut_|Le réglage d’usine (valeur par défaut) du paramètre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Nom du champ</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Indice</td><td>En fonction de l’arborescence du groupe de paramètres, l’indice détermine l’emplacement du para-mètre. L’indice n’est pas utilisé comme identificateur unique d’un paramètre.</td></tr>
+<tr><td>2</td><td>Nom</td><td>Nom du paramètre.</td></tr>
+<tr><td>3</td><td>État ou valeur du paramètre</td><td>Indique l’état ou la valeur actuel(le) d’un paramètre. Le paramètre affiché en gris clair ne peut pas être modifié.</td></tr>
+<tr><td>4</td><td>Paramètres de sé-lection</td><td>Pour voir toutes les sélections disponibles pour le paramètre, cliquer sur la valeur dans le champ Va-leur.</td></tr>
+<tr><td>5</td><td>Par défaut</td><td>Le réglage d’usine (valeur par défaut) du paramètre.</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
 **Tableau 11: Tableau de légende -** (suite)
 
-|**Numéro**|**Nom du champ**|**Description**|
-|---|---|---|
-|6|Plage de para-<br>mètres|La valeur du paramètre peut être modifiée en fonction des plages définies (valeurs maximales et mi-<br>nimales).|
-|7|_Unité_|Le cas échéant, l’unité utilisateur du paramètre s’affiche dans le champ_Unité_.|
-|8|_Numéro_|Le numéro de paramètre (PUN) est l’identifiant unique d’un paramètre pour les registres Modbus.<br>Voir6.1.6.2.8<br>Numéro de paramètre (PNU)<br>.|
-|9|Aide|Cliquer sur le bouton_?_pour afficher la description du paramètre. Pour des descriptions plus dé-<br>taillées, voir7.1<br>Lecture du tableau des paramètres<br>.|
-|10|Favori|Pour ajouter des paramètres aux_favoris_, cliquer sur le bouton.|
-|11|Modifier et ré-<br>initialiser les co-<br>lonnes|Utiliser l’icône à trois points pour sélectionner les types de colonnes requis ou réinitialiser toutes les<br>colonnes. L’ordre des colonnes peut être modifié en cliquant sur l’une d’entre elles et en la faisant<br>glisser tout en maintenant le bouton de la souris enfoncé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Nom du champ</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>6</td><td>Plage de para-mètres</td><td>La valeur du paramètre peut être modifiée en fonction des plages définies (valeurs maximales et mi-nimales).</td></tr>
+<tr><td>7</td><td>Unité</td><td>Le cas échéant, l’unité utilisateur du paramètre s’affiche dans le champ Unité.</td></tr>
+<tr><td>8</td><td>Numéro</td><td>Le numéro de paramètre (PUN) est l’identifiant unique d’un paramètre pour les registres Modbus. Voir 6.1.6.2.8 Numéro de paramètre (PNU).</td></tr>
+<tr><td>9</td><td>Aide</td><td>Cliquer sur le bouton ? pour afficher la description du paramètre. Pour des descriptions plus dé-taillées, voir 7.1 Lecture du tableau des paramètres.</td></tr>
+<tr><td>10</td><td>Favori</td><td>Pour ajouter des paramètres aux favoris, cliquer sur le bouton.</td></tr>
+<tr><td>11</td><td>Modifier et ré-initialiser les co-lonnes</td><td>Utiliser l’icône à trois points pour sélectionner les types de colonnes requis ou réinitialiser toutes les colonnes. L’ordre des colonnes peut être modifié en cliquant sur l’une d’entre elles et en la faisant glisser tout en maintenant le bouton de la souris enfoncé.</td></tr>
+</table>
+</div>
 
 ### 3.3.5 Commande PC pour faire fonctionner le variateur à l’aide de MyDrive® Insight
 

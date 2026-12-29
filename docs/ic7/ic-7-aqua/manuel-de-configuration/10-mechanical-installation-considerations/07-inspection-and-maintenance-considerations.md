@@ -40,13 +40,16 @@ Example: DrivePro® Preventive Maintenance schedule for drives >30 kW at 400 V a
 
 **Table 63: Example of Normal Operating Conditions for a Drive**
 
-|**Operating condition**|**Data**|
-|---|---|
-|Temperature|<40 °C (104 °F)|
-|Ambient|Standard<sup>(1)</sup>|
-|Current load profile|<70%|
-|Daily hours usage|<16 h|
-|Relative humidity|<80%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Operating condition</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Temperature</td><td>&lt;40 °C (104 °F)</td></tr>
+<tr><td>Ambient</td><td>Standard<sup>(1)</sup></td></tr>
+<tr><td>Current load profile</td><td>&lt;70%</td></tr>
+<tr><td>Daily hours usage</td><td>&lt;16 h</td></tr>
+<tr><td>Relative humidity</td><td>&lt;80%</td></tr>
+</table>
+</div>
 
 _1) Standard ambient condition indicates that the drive and fan have no signs of dust on the drive or on surrounding equipment within the same location._
 
@@ -66,13 +69,16 @@ Example: DrivePro® Preventive Maintenance schedule for drives >30 kW at 400 V a
 
 **Table 64: Example of Extreme Operating Conditions for a Drive**
 
-|**Operating condition**|**Data**|
-|---|---|
-|Temperature|>45 °C|
-|Ambient|Extreme<sup>(1)</sup>|
-|Current load profile|90–100%|
-|Daily hours usage|20–24 h|
-|Relative humidity|>90%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Operating condition</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Temperature</td><td>&gt;45 °C</td></tr>
+<tr><td>Ambient</td><td>Extreme<sup>(1)</sup></td></tr>
+<tr><td>Current load profile</td><td>90–100%</td></tr>
+<tr><td>Daily hours usage</td><td>20–24 h</td></tr>
+<tr><td>Relative humidity</td><td>&gt;90%</td></tr>
+</table>
+</div>
 
 _1) Extreme ambient condition is indicated by heavier dirt, particles, vapors caused by force air drafts or corrosive contaminants._
 

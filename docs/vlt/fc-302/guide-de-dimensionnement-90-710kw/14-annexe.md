@@ -2,101 +2,111 @@
 
 ## 14.1 Abréviations et symboles
 
-|60°AVM|Modulation vectorielle asynchrone 60°|
-|---|---|
-|A|Ampère|
-|CA|Courant alternatif|
-|AD|Rejet d'air|
-|AEO|Optimisation automatique de l'énergie|
-|AI|Entrée analogique|
-|AIC|Courant d'interruption en ampères|
-|AMA|Adaptation automatique au moteur|
-|AWG|American Wire Gauge (calibre américain des fils)|
-|°C|Degrés Celsius|
-|CB|Disjoncteur|
-|CD|Décharge constante|
-|CDM|Module d'entraînement complet : le variateur, la<br>section d'alimentation et les auxiliaires|
-|CE|Conformité européenne (normes de sécurité<br>européennes)|
-|CM|Mode commun|
-|CT|Couple constant|
-|CC|Courant continu|
-|DI|Entrée dig.|
-|DM|Mode différentiel|
-|D-TYPE|Dépend du variateur|
-|CEM|Compatibilité électromagnétique|
-|FEM|Force électromotrice|
-|ETR|Relais thermique électronique|
-|°F|Degrés Fahrenheit|
-|fJOG|Fréquence du moteur lorsque la fonction jogging<br>est activée|
-|fM|Fréquence du moteur|
-|fMAX|Fréquence de sortie maximale que le variateur<br>applique à sa sortie|
-|fMIN|Fréquence minimale du moteur du variateur|
-|fM,N|Fréquence nominale du moteur|
-|FC|Variateur de fréquence|
-|FSP|Pompe à vitesse fixe|
-|HIPERFACE<sup>®</sup>|HIPERFACE<sup>®</sup>est une marque déposée de<br>Stegmann|
-|HO|Surcharge élevée|
-|HP|Cheval-puissance|
-|HTL|Impulsions du codeur HTL (10-30 V) – Haute<br>tension logique de transistor|
-|Hz|Hertz|
-|IINV|Courant de sortie nominal onduleur|
-|ILIM|Limite de courant|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
-|IVLT,N|Courant nominal de sortie fourni par le variateur|
-|kHz|Kilohertz|
-|LCP|Panneau de commande local|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>60° AVM</td><td>Modulation vectorielle asynchrone 60°</td></tr>
+<tr><td>A</td><td>Ampère</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AD</td><td>Rejet d'air</td></tr>
+<tr><td>AEO</td><td>Optimisation automatique de l'énergie</td></tr>
+<tr><td>AI</td><td>Entrée analogique</td></tr>
+<tr><td>AIC</td><td>Courant d'interruption en ampères</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>AWG</td><td>American Wire Gauge (calibre américain des ﬁls)</td></tr>
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>CB</td><td>Disjoncteur</td></tr>
+<tr><td>CD</td><td>Décharge constante</td></tr>
+<tr><td>CDM</td><td>Module d'entraînement complet : le variateur, la section d'alimentation et les auxiliaires</td></tr>
+<tr><td>CE</td><td>Conformité européenne (normes de sécurité européennes)</td></tr>
+<tr><td>CM</td><td>Mode commun</td></tr>
+<tr><td>CT</td><td>Couple constant</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>DI</td><td>Entrée dig.</td></tr>
+<tr><td>DM</td><td>Mode diﬀérentiel</td></tr>
+<tr><td>D-TYPE</td><td>Dépend du variateur</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>FEM</td><td>Force électromotrice</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>°F</td><td>Degrés Fahrenheit</td></tr>
+<tr><td>fJOG</td><td>Fréquence du moteur lorsque la fonction jogging est activée</td></tr>
+<tr><td>fM</td><td>Fréquence du moteur</td></tr>
+<tr><td>fMAX</td><td>Fréquence de sortie maximale que le variateur applique à sa sortie</td></tr>
+<tr><td>fMIN</td><td>Fréquence minimale du moteur du variateur</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>FC</td><td>Variateur de fréquence</td></tr>
+<tr><td>FSP</td><td>Pompe à vitesse ﬁxe</td></tr>
+<tr><td>HIPERFACE<sup>®</sup></td><td>HIPERFACE<sup>®</sup> est une marque déposée de Stegmann</td></tr>
+<tr><td>HO</td><td>Surcharge élevée</td></tr>
+<tr><td>HP</td><td>Cheval-puissance</td></tr>
+<tr><td>HTL</td><td>Impulsions du codeur HTL (10-30 V) – Haute tension logique de transistor</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>ILIM</td><td>Limite de courant</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur</td></tr>
+<tr><td>kHz</td><td>Kilohertz</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+</table>
+</div>
 
-|Lsb|Bit de poids faible|
-|---|---|
-|m|Mètre|
-|mA|Milliampère|
-|MCM|Mille Circular Mil|
-|MCT|Outil de contrôle du mouvement|
-|mH|Inductance en millihenry|
-|mm|Millimètre|
-|ms|Milliseconde|
-|Msb|Bit de poids fort|
-|ηVLT|Rendement du variateur défini comme le rapport<br>entre la puissance dégagée et la puissance<br>absorbée|
-|nF|Capacitance en nanofarad|
-|NLCP|Panneau de commande local numérique|
-|Nm|Newton-mètre|
-|NO|Surcharge normale|
-|ns|Vitesse moteur synchrone|
-|Paramètres<br>en ligne/hors<br>ligne|Les modifications apportées aux paramètres en<br>ligne sont activées immédiatement après modifi-<br>cation de la valeur des données|
-|Pfr,cont.|Puissance nominale de la résistance de freinage<br>(puissance moyenne pendant le freinage continu)|
-|PCB|Carte à circuits imprimés|
-|PCD|Données de process|
-|PDS|Entraînement électrique de puissance : CDM et un<br>moteur|
-|PELV|Protective extra low voltage (très basse tension de<br>protection)|
-|Pm|Puissance de sortie nominale du variateur en<br>surcharge élevée|
-|PM,N|Puissance nominale du moteur|
-|Moteur PM|Moteur à aimant permanent|
-|Process PID|Régulateur proportionnel intégral dérivé qui<br>maintient la vitesse, la pression, la température,<br>etc.|
-|Rfr,nom|Valeur de résistance nominale qui garantit une<br>puissance de freinage sur l'arbre moteur de<br>150 %/160 % pendant une minute|
-|RCD|Relais de protection différentielle|
-|Régén.|Bornes régénératrices|
-|Rmin|Valeur de résistance de freinage minimale<br>autorisée par le variateur|
-|RMS|Valeur efficace|
-|tr/min|Tours par minute|
-|Rrec|<br>Résistance de freinage recommandée des<br>résistances de freinage Danfoss|
-|s|Seconde|
-|SCCR|Courant nominal de court-circuit|
-|SFAVM<br>STW|Modulation vectorielle asynchrone à flux<br>statorique orienté<br>Mot d'état|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Lsb</td><td>Bit de poids faible</td></tr>
+<tr><td>m</td><td>Mètre</td></tr>
+<tr><td>mA</td><td>Milliampère</td></tr>
+<tr><td>MCM</td><td>Mille Circular Mil</td></tr>
+<tr><td>MCT</td><td>Outil de contrôle du mouvement</td></tr>
+<tr><td>mH</td><td>Inductance en millihenry</td></tr>
+<tr><td>mm</td><td>Millimètre</td></tr>
+<tr><td>ms</td><td>Milliseconde</td></tr>
+<tr><td>Msb</td><td>Bit de poids fort</td></tr>
+<tr><td>ηVLT</td><td>Rendement du variateur déﬁni comme le rapport entre la puissance dégagée et la puissance absorbée</td></tr>
+<tr><td>nF</td><td>Capacitance en nanofarad</td></tr>
+<tr><td>NLCP</td><td>Panneau de commande local numérique</td></tr>
+<tr><td>Nm</td><td>Newton-mètre</td></tr>
+<tr><td>NO</td><td>Surcharge normale</td></tr>
+<tr><td>ns</td><td>Vitesse moteur synchrone</td></tr>
+<tr><td>Paramètres en ligne/hors ligne</td><td>Les modiﬁcations apportées aux paramètres en ligne sont activées immédiatement après modiﬁ-cation de la valeur des données</td></tr>
+<tr><td>Pfr,cont.</td><td>Puissance nominale de la résistance de freinage (puissance moyenne pendant le freinage continu)</td></tr>
+<tr><td>PCB</td><td>Carte à circuits imprimés</td></tr>
+<tr><td>PCD</td><td>Données de process</td></tr>
+<tr><td>PDS</td><td>Entraînement électrique de puissance : CDM et un moteur</td></tr>
+<tr><td>PELV</td><td>Protective extra low voltage (très basse tension de protection)</td></tr>
+<tr><td>Pm</td><td>Puissance de sortie nominale du variateur en surcharge élevée</td></tr>
+<tr><td>PM,N</td><td>Puissance nominale du moteur</td></tr>
+<tr><td>Moteur PM</td><td>Moteur à aimant permanent</td></tr>
+<tr><td>Process PID</td><td>Régulateur proportionnel intégral dérivé qui maintient la vitesse, la pression, la température, etc.</td></tr>
+<tr><td>Rfr,nom</td><td>Valeur de résistance nominale qui garantit une puissance de freinage sur l'arbre moteur de<br>150 %/160 % pendant une minute</td></tr>
+<tr><td>RCD</td><td>Relais de protection diﬀérentielle</td></tr>
+<tr><td>Régén.</td><td>Bornes régénératrices</td></tr>
+<tr><td>Rmin</td><td>Valeur de résistance de freinage minimale autorisée par le variateur</td></tr>
+<tr><td>RMS</td><td>Valeur eﬃcace</td></tr>
+<tr><td>tr/min</td><td>Tours par minute</td></tr>
+<tr><td>Rrec</td><td>Résistance de freinage recommandée des résistances de freinage Danfoss</td></tr>
+<tr><td>s</td><td>Seconde</td></tr>
+<tr><td>SCCR</td><td>Courant nominal de court-circuit</td></tr>
+<tr><td>SFAVM</td><td>Modulation vectorielle asynchrone à ﬂux statorique orienté</td></tr>
+<tr><td>STW</td><td>Mot d'état</td></tr>
+</table>
+</div>
 
 <span id="page-208"></span>
 
-|SMPS|Alimentation à découpage|
-|---|---|
-|THD|Taux d'harmoniques|
-|TLIM|Limite de couple|
-|TTL|Impulsions du codeur TTL (5 V) – Logique de<br>transistor|
-|UM,N|Tension nominale du moteur|
-|UL|Underwriters Laboratories (organisation des États-<br>Unis responsable de la certification de sécurité)|
-|V|Volts|
-|VSP|Pompe à vitesse variable|
-|VT|Couple variable|
-|VVC<sup>+</sup>|Commande vectorielle de tension plus|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>SMPS</td><td>Alimentation à découpage</td></tr>
+<tr><td>THD</td><td>Taux d'harmoniques</td></tr>
+<tr><td>TLIM</td><td>Limite de couple</td></tr>
+<tr><td>TTL</td><td>Impulsions du codeur TTL (5 V) – Logique de transistor</td></tr>
+<tr><td>UM,N</td><td>Tension nominale du moteur</td></tr>
+<tr><td>UL</td><td>Underwriters Laboratories (organisation des États-Unis responsable de la certiﬁcation de sécurité)</td></tr>
+<tr><td>V</td><td>Volts</td></tr>
+<tr><td>VSP</td><td>Pompe à vitesse variable</td></tr>
+<tr><td>VT</td><td>Couple variable</td></tr>
+<tr><td>VVC<sup>+</sup></td><td>Commande vectorielle de tension plus</td></tr>
+</table>
+</div>
 
 **Tableau 14.1 Abréviations et symboles**
 

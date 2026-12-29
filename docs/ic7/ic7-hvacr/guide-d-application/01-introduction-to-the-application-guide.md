@@ -6,9 +6,12 @@ This guide is regularly reviewed and updated. All suggestions for improvement ar
 
 The original language of this guide is English.
 
-|**Version**|**Remarks**|**Software Version**|
-|---|---|---|
-|AB493837940842, version 04|Release 26B, stator monitoring parameters<br>added.|4.1.0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th><th><strong>Software Version</strong></th></tr>
+<tr><td>AB493837940842, version 04</td><td>Release 26B, stator monitoring parameters added.</td><td>4.1.0</td></tr>
+</table>
+</div>
 
 ## Purpose of this Application Guide
 

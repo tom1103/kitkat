@@ -36,103 +36,109 @@ S'il est impossible de remettre une alarme à zéro, il se peut que la cause n'a
 
 <span id="page-194"></span>
 
-|**N°**|**Description**|**Avertis-**<br>**sement**|**Alarme/**<br>**déclen-**<br>**chement**|**Alarme/alarme**<br>**verrouillée**|**Référence du**<br>**paramètre**|
-|---|---|---|---|---|---|
-|1|10 V bas|X||||
-|2|Déf zéro signal|(X)|(X)||6-01|
-|3<br>|Pas de moteur<br>|(X)<br>|||1-80<br>|
-|4|Pertephase secteur|(X)|(X)|(X)|14-12|
-|5|Tension CC bus haute|X||||
-|6|Tension CC bus basse|X||||
-|7|Surtension CC|X|X|||
-|8|Sous-tension CC|X|X|||
-|9|Surcharge onduleur|X|X|||
-|10|Surchauffe ETR mot.|(X)|(X)||1-90|
-|11|Surchauffe therm. mot.|(X)|(X)||1-90|
-|12|Limite de couple|X|X|||
-|13|Surcourant|X|X|X||
-|14|Défaut terre|X|X|X||
-|15|Incompatibilité matérielle||X|X||
-|16|Court-circuit||X|X||
-|17|Dépas. tps mot de contrôle|(X)|(X)||8-04|
-|18|Échec au démar.||X|||
-|23|Panne de ventilateur interne|X||||
-|24|Panne de ventilateur externe|X|||14-53|
-|25|Court-circuit résistance de freinage|X||||
-|26|Limitepuissance résistance freinage|(X)|(X)||2-13|
-|27|Court-circuit hacheur de freinage|X|X|||
-|28|Ctrl freinage|(X)|(X)||2-15|
-|29|Surchauffe variateur|X|X|X||
-|30|Phase U moteur absente|(X)|(X)|(X)|4-58|
-|31|Phase V moteur absente|(X)|(X)|(X)|4-58|
-|32|Phase W moteur absente|(X)|(X)|(X)|4-58|
-|33|Erreur charge||X|X||
-|34|Défaut com.bus|X|X|||
-|35|Hors de laplage de fréquence|X|X|||
-|36|Défaut secteur|X|X|||
-|37|Défaut dephase moteur|X|X|||
-|38|Erreur interne||X|X||
-|39|Capteur radiateur||X|X||
-|40|Surcharge borne de sortie digitale 27|(X)|||5-00, 5-01|
-|41|Surcharge borne de sortie digitale 29|(X)|||5-00, 5-02|
-|42|Surcharge sortie digitale sur X30/6|(X)|||5-32|
-|42|Surcharge sortie digitale sur X30/7|(X)|||5-33|
-|46|Alim. cartepuis.||X|X||
-|47|Alim. 24 V bas|X|X|X||
-|48|Alim. 1,8 V bas||X|X||
-|49|Limite vit.|X|(X)||1-86|
-|50|AMA échouée||X|||
-|51|AMA Unomet Inom||X|||
-|52|AMA Inombas||X|||
-|53|AMA moteur trop gros||X|||
-|54|AMA moteur trop petit||X|||
-|55|AMA horsgam.||X|||
-|56|AMA interrompuepar l'utilisateur||X|||
-|57|Dépas. tps AMA||X|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th><th><strong>Avertis-sement</strong></th><th><strong>Alarme/déclen-chement</strong></th><th><strong>Alarme/alarme verrouillée</strong></th><th><strong>Référence du paramètre</strong></th></tr>
+<tr><td>1</td><td>10 V bas</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td>Déf zéro signal</td><td>(X)</td><td>(X)</td><td></td><td>6-01</td></tr>
+<tr><td>3</td><td>Pas de moteur</td><td>(X)</td><td></td><td></td><td>1-80</td></tr>
+<tr><td>4</td><td>Perte phase secteur</td><td>(X)</td><td>(X)</td><td>(X)</td><td>14-12</td></tr>
+<tr><td>5</td><td>Tension CC bus haute</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>Tension CC bus basse</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td>Surtension CC</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>8</td><td>Sous-tension CC</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>9</td><td>Surcharge onduleur</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>10</td><td>Surchauffe ETR mot.</td><td>(X)</td><td>(X)</td><td></td><td>1-90</td></tr>
+<tr><td>11</td><td>Surchauffe therm. mot.</td><td>(X)</td><td>(X)</td><td></td><td>1-90</td></tr>
+<tr><td>12</td><td>Limite de couple</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>13</td><td>Surcourant</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>14</td><td>Défaut terre</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>15</td><td>Incompatibilité matérielle</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>16</td><td>Court-circuit</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>17</td><td>Dépas. tps mot de contrôle</td><td>(X)</td><td>(X)</td><td></td><td>8-04</td></tr>
+<tr><td>18</td><td>Échec au démar.</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>23</td><td>Panne de ventilateur interne</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>24</td><td>Panne de ventilateur externe</td><td>X</td><td></td><td></td><td>14-53</td></tr>
+<tr><td>25</td><td>Court-circuit résistance de freinage</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>26</td><td>Limite puissance résistance freinage</td><td>(X)</td><td>(X)</td><td></td><td>2-13</td></tr>
+<tr><td>27</td><td>Court-circuit hacheur de freinage</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>28</td><td>Ctrl freinage</td><td>(X)</td><td>(X)</td><td></td><td>2-15</td></tr>
+<tr><td>29</td><td>Surchauffe variateur</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>30</td><td>Phase U moteur absente</td><td>(X)</td><td>(X)</td><td>(X)</td><td>4-58</td></tr>
+<tr><td>31</td><td>Phase V moteur absente</td><td>(X)</td><td>(X)</td><td>(X)</td><td>4-58</td></tr>
+<tr><td>32</td><td>Phase W moteur absente</td><td>(X)</td><td>(X)</td><td>(X)</td><td>4-58</td></tr>
+<tr><td>33</td><td>Erreur charge</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>34</td><td>Défaut com.bus</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>35</td><td>Hors de la plage de fréquence</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>36</td><td>Défaut secteur</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>37</td><td>Défaut de phase moteur</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>38</td><td>Erreur interne</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>39</td><td>Capteur radiateur</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>40</td><td>Surcharge borne de sortie digitale 27</td><td>(X)</td><td></td><td></td><td>5-00, 5-01</td></tr>
+<tr><td>41</td><td>Surcharge borne de sortie digitale 29</td><td>(X)</td><td></td><td></td><td>5-00, 5-02</td></tr>
+<tr><td>42</td><td>Surcharge sortie digitale sur X30/6</td><td>(X)</td><td></td><td></td><td>5-32</td></tr>
+<tr><td>42</td><td>Surcharge sortie digitale sur X30/7</td><td>(X)</td><td></td><td></td><td>5-33</td></tr>
+<tr><td>46</td><td>Alim. carte puis.</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>47</td><td>Alim. 24 V bas</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>48</td><td>Alim. 1,8 V bas</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>49</td><td>Limite vit.</td><td>X</td><td>(X)</td><td></td><td>1-86</td></tr>
+<tr><td>50</td><td>AMA échouée</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>51</td><td>AMA Unom et Inom</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>52</td><td>AMA Inom bas</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>53</td><td>AMA moteur trop gros</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>54</td><td>AMA moteur trop petit</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>55</td><td>AMA hors gam.</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>56</td><td>AMA interrompue par l'utilisateur</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>57</td><td>Dépas. tps AMA</td><td></td><td>X</td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-195"></span>
 
 ## Spécifications générales et... Manuel de configuration
 
-|**N°**|**Description**|**Avertis-**<br>**sement**|**Alarme/**<br>**déclen-**<br>**chement**|**Alarme/alarme**<br>**verrouillée**|**Référence du**<br>**paramètre**|
-|---|---|---|---|---|---|
-|58|AMA défaut interne|X|X|||
-|59|Limite de courant|X||||
-|60|Verrouillage externe|X||||
-|62|Limite fréquence de sortie|X||||
-|64|Limite tension|X||||
-|65|Surtempérature carte de commande|X|X|X||
-|66|Température radiateur basse|X||||
-|67|La configuration des options a changé||X|||
-|68|Arrêt de sécurité|(X)|X<sup>1)</sup>||5-19|
-|69|T° cartepuis.||X|X||
-|70|Configuration FC illégale|||X||
-|71|Arrêt de sécurité PTC 1|X|X<sup>1)</sup>|||
-|72|Panne dangereuse|||X<sup>1)</sup>||
-|73|Arrêt de sécurité Redém. auto|||||
-|76|Configalim.|X||||
-|79|ConfigPSprohib||X|X||
-|80|Variateur initialisé à val. défaut||X|||
-|91|Réglages incorrects entrée analogique 54|||X||
-|92|Abs. de débit|X|X||22-2*|
-|93|Pompe à sec|X|X||22-2*|
-|94|Fin de courbe|X|X||22-5*|
-|95|Courroie cassée|X|X||22-6*|
-|96|Démar. retardé|X|||22-7*|
-|97|Arrêt retardé|X|||22-7*|
-|98|Déf.horloge|X|||0-7*|
-|201|M.inc. été act.|||||
-|202|Lim.m.inc. dép.|||||
-|203|Mot. manquant|||||
-|204|Rotor verrouil.|||||
-|243|Frein IGBT|X|X|||
-|244|Temp. radiateur|X|X|X||
-|245|Capteur radiateur||X|X||
-|246|Alim. cartepuis.||X|X||
-|247|T° cartepuis.||X|X||
-|248|ConfigPSprohib||X|X||
-|250|Nouvellespièces|||X||
-|251|Nouv. code type||X|X||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th><th><strong>Avertis-sement</strong></th><th><strong>Alarme/déclen-chement</strong></th><th><strong>Alarme/alarme verrouillée</strong></th><th><strong>Référence du paramètre</strong></th></tr>
+<tr><td>58</td><td>AMA défaut interne</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>59</td><td>Limite de courant</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>60</td><td>Verrouillage externe</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>62</td><td>Limite fréquence de sortie</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>64</td><td>Limite tension</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>65</td><td>Surtempérature carte de commande</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>66</td><td>Température radiateur basse</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>67</td><td>La configuration des options a changé</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>68</td><td>Arrêt de sécurité</td><td>(X)</td><td>X<sup>1)</sup></td><td></td><td>5-19</td></tr>
+<tr><td>69</td><td>T° carte puis.</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>70</td><td>Configuration FC illégale</td><td></td><td></td><td>X</td><td></td></tr>
+<tr><td>71</td><td>Arrêt de sécurité PTC 1</td><td>X</td><td>X<sup>1)</sup></td><td></td><td></td></tr>
+<tr><td>72</td><td>Panne dangereuse</td><td></td><td></td><td>X<sup>1)</sup></td><td></td></tr>
+<tr><td>73</td><td>Arrêt de sécurité Redém. auto</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>76</td><td>Config alim.</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>79</td><td>ConfigPSprohib</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>80</td><td>Variateur initialisé à val. défaut</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>91</td><td>Réglages incorrects entrée analogique 54</td><td></td><td></td><td>X</td><td></td></tr>
+<tr><td>92</td><td>Abs. de débit</td><td>X</td><td>X</td><td></td><td>22-2*</td></tr>
+<tr><td>93</td><td>Pompe à sec</td><td>X</td><td>X</td><td></td><td>22-2*</td></tr>
+<tr><td>94</td><td>Fin de courbe</td><td>X</td><td>X</td><td></td><td>22-5*</td></tr>
+<tr><td>95</td><td>Courroie cassée</td><td>X</td><td>X</td><td></td><td>22-6*</td></tr>
+<tr><td>96</td><td>Démar. retardé</td><td>X</td><td></td><td></td><td>22-7*</td></tr>
+<tr><td>97</td><td>Arrêt retardé</td><td>X</td><td></td><td></td><td>22-7*</td></tr>
+<tr><td>98</td><td>Déf.horloge</td><td>X</td><td></td><td></td><td>0-7*</td></tr>
+<tr><td>201</td><td>M.inc. été act.</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>202</td><td>Lim.m.inc. dép.</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>203</td><td>Mot. manquant</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>204</td><td>Rotor verrouil.</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>243</td><td>Frein IGBT</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>244</td><td>Temp. radiateur</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>245</td><td>Capteur radiateur</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>246</td><td>Alim. carte puis.</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>247</td><td>T° carte puis.</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>248</td><td>ConfigPSprohib</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>250</td><td>Nouvelles pièces</td><td></td><td></td><td>X</td><td></td></tr>
+<tr><td>251</td><td>Nouv. code type</td><td></td><td>X</td><td>X</td><td></td></tr>
+</table>
+</div>
 
 **Tableau 9.34 Liste des codes d'alarme/avertissement**
 
@@ -144,48 +150,54 @@ Un déclenchement est l'action qui se produit lorsqu'une alarme apparaît. Il me
 
 <span id="page-196"></span>
 
-|Avertissement|jaune|
-|---|---|
-|Alarme|rouge clignotant|
-|Alarme verrouillée|jaune et rouge|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Avertissement</td><td>jaune</td></tr>
+<tr><td>Alarme</td><td>rouge clignotant</td></tr>
+<tr><td>Alarme verrouillée</td><td>jaune et rouge</td></tr>
+</table>
+</div>
 
 **Tableau 9.35 Indication LED**
 
-|**Mot d'**|**alarme et mot d'état élargi**|||||
-|---|---|---|---|---|---|
-|**Bit**|**Hex**|**Déc**|**Mot d'alarme**|**Mot avertis.**|**Mot d'état élargi**|
-|0|00000001|1|Contrôle freinage|Contrôle freinage|Marche rampe|
-|1|00000002|2|T° cartepuis.|T° cartepuis.|AMA active|
-|2|00000004|4|Défaut terre|Défaut terre|Démarrage SH/SAH|
-|3|00000008|8|Ctrl T° carte|Ctrl T° carte|Ralentis.|
-|4|00000010|16|Dép. tps.mot ctrl|Dép. tps.mot ctrl|Rattrapage|
-|5|00000020|32|Surcourant|Surcourant|Sign.retour ht|
-|6|00000040|64|Limite couple|Limite couple|Sign.retour bs|
-|7|00000080|128|Surt.therm.mot.|Surt.therm.mot.|Courant sortie haut|
-|8|00000100|256|Surch.ETR mot.|Surch.ETR mot.|Courant sortie bas|
-|9|00000200|512|Surch.onduleur|Surch.onduleur|Fréq. sortie haute|
-|10|00000400|1024|Soustension CC|Soustension CC|Fréq. sortie basse|
-|11|00000800|2048|Surtension CC|Surtension CC|Test frein OK|
-|12|00001000|4096|Court-circuit|Tens.CCbus bas|Freinage max.|
-|13|00002000|8192|Erreur charge|Tens.DC Bus Hte|Freinage|
-|14|00004000|16384|Pertephase secteur|Pertephase secteur|Horsplage de vitesse|
-|15|00008000|32768|AMApas OK|Pas de moteur|OVC active|
-|16|00010000|65536|Déf.zéro signal|Déf.zéro signal||
-|17|00020000|131072|Erreur interne|10 V bas||
-|18|00040000|262144|Frein surcharge|Frein surcharge||
-|19|00080000|524288|Phase U abs.|Résistance de freinage||
-|20|00100000|1048576|Phase V abs.|Frein IGBT||
-|21|00200000|2097152|Phase W abs.|Limite Vit.||
-|22|00400000|4194304|Défaut com.bus|Défaut com.bus||
-|23|00800000|8388608|Alim. 24 V bas|Alim. 24 V bas||
-|24|01000000|16777216|Panne secteur|Panne secteur||
-|25|02000000|33554432|Alim. 1,8 V bas|Limite courant||
-|26|04000000|67108864|Résistance de freinage|Temp. basse||
-|27|08000000|134217728|Frein IGBT|Limite tension||
-|28|10000000|268435456|Modif. option|Inutilisé||
-|29|20000000|536870912|Init. variateur|Inutilisé||
-|30|40000000|1073741824|Arrêt de sécurité|Inutilisé||
-|31|80000000|2147483648|Frein méca. bas (A63)|Mot d'état élargi||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="6"><strong>Mot d'alarme et mot d'état élargi</strong></th></tr>
+<tr><td><strong>Bit</strong></td><td><strong>Hex</strong></td><td><strong>Déc</strong></td><td><strong>Mot d'alarme</strong></td><td><strong>Mot avertis.</strong></td><td><strong>Mot d'état élargi</strong></td></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Contrôle freinage</td><td>Contrôle freinage</td><td>Marche rampe</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>T° carte puis.</td><td>T° carte puis.</td><td>AMA active</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Défaut terre</td><td>Défaut terre</td><td>Démarrage SH/SAH</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Ctrl T° carte</td><td>Ctrl T° carte</td><td>Ralentis.</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Dép. tps.mot ctrl</td><td>Dép. tps.mot ctrl</td><td>Rattrapage</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Surcourant</td><td>Surcourant</td><td>Sign.retour ht</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Limite couple</td><td>Limite couple</td><td>Sign.retour bs</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Surt.therm.mot.</td><td>Surt.therm.mot.</td><td>Courant sortie haut</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Surch.ETR mot.</td><td>Surch.ETR mot.</td><td>Courant sortie bas</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Surch.onduleur</td><td>Surch.onduleur</td><td>Fréq. sortie haute</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>Soustension CC</td><td>Soustension CC</td><td>Fréq. sortie basse</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>Surtension CC</td><td>Surtension CC</td><td>Test frein OK</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Court-circuit</td><td>Tens.CCbus bas</td><td>Freinage max.</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>Erreur charge</td><td>Tens.DC Bus Hte</td><td>Freinage</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Perte phase secteur</td><td>Perte phase secteur</td><td>Hors plage de vitesse</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>AMA pas OK</td><td>Pas de moteur</td><td>OVC active</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>Déf.zéro signal</td><td>Déf.zéro signal</td><td></td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>Erreur interne</td><td>10 V bas</td><td></td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>Frein surcharge</td><td>Frein surcharge</td><td></td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>Phase U abs.</td><td>Résistance de freinage</td><td></td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>Phase V abs.</td><td>Frein IGBT</td><td></td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>Phase W abs.</td><td>Limite Vit.</td><td></td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>Défaut com.bus</td><td>Défaut com.bus</td><td></td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>Alim. 24 V bas</td><td>Alim. 24 V bas</td><td></td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Panne secteur</td><td>Panne secteur</td><td></td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>Alim. 1,8 V bas</td><td>Limite courant</td><td></td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>Résistance de freinage</td><td>Temp. basse</td><td></td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>Frein IGBT</td><td>Limite tension</td><td></td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>Modif. option</td><td>Inutilisé</td><td></td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Init. variateur</td><td>Inutilisé</td><td></td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>Arrêt de sécurité</td><td>Inutilisé</td><td></td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>Frein méca. bas (A63)</td><td>Mot d'état élargi</td><td></td></tr>
+</table>
+</div>
 
 **Tableau 9.36 Description du mot d'alarme, du mot d'avertissement et du mot d'état élargi**
 
@@ -211,77 +223,83 @@ Les mots d'alarme, d'avertissement et d'état élargi peuvent être lus à des f
 
 ## 9.7.3 Mots d'état élargi
 
-|**Bit**<br>**(Hex)**|**Mot d'état élargi**<br>**(16-94 Mot état élargi)**|
-|---|---|
-|00000001|Marche rampe|
-|00000002|Adaptation AMA|
-|00000004|Démarrage SH/SAH|
-|00000008|Non utilisé|
-|00000010|Non utilisé|
-|00000020|Signal de retour haut|
-|00000040|Sign.retour bs|
-|00000080|Courant de sortie haut|
-|00000100|Courant de sortie bas|
-|00000200|Fréquence de sortie élevée|
-|00000400|Fréquence de sortie basse|
-|00000800|Contrôle freinage OK|
-|00001000|Freinage max.|
-|00002000|Freinage|
-|00004000|Horsgamme vit.|
-|00008000|OVC active|
-|00010000|Frein CA|
-|00020000|Serrure à horloge avec mot depasse|
-|00040000|Protectionpar mot depasse|
-|00080000|Référence élevée|
-|00100000|Référence basse|
-|00200000|Réf. locale/réf.dist.|
-|00400000|Réservé|
-|00800000|Réservé|
-|01000000|Réservé|
-|02000000|Réservé|
-|04000000|Réservé|
-|08000000|Réservé|
-|10000000|Réservé|
-|20000000|Réservé|
-|40000000|Réservé|
-|80000000|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong><br><strong>(Hex)</strong></th><th><strong>Mot d'état élargi</strong><br><strong>(16-94 Mot état élargi)</strong></th></tr>
+<tr><td>00000001</td><td>Marche rampe</td></tr>
+<tr><td>00000002</td><td>Adaptation AMA</td></tr>
+<tr><td>00000004</td><td>Démarrage SH/SAH</td></tr>
+<tr><td>00000008</td><td>Non utilisé</td></tr>
+<tr><td>00000010</td><td>Non utilisé</td></tr>
+<tr><td>00000020</td><td>Signal de retour haut</td></tr>
+<tr><td>00000040</td><td>Sign.retour bs</td></tr>
+<tr><td>00000080</td><td>Courant de sortie haut</td></tr>
+<tr><td>00000100</td><td>Courant de sortie bas</td></tr>
+<tr><td>00000200</td><td>Fréquence de sortie élevée</td></tr>
+<tr><td>00000400</td><td>Fréquence de sortie basse</td></tr>
+<tr><td>00000800</td><td>Contrôle freinage OK</td></tr>
+<tr><td>00001000</td><td>Freinage max.</td></tr>
+<tr><td>00002000</td><td>Freinage</td></tr>
+<tr><td>00004000</td><td>Hors gamme vit.</td></tr>
+<tr><td>00008000</td><td>OVC active</td></tr>
+<tr><td>00010000</td><td>Frein CA</td></tr>
+<tr><td>00020000</td><td>Serrure à horloge avec mot de passe</td></tr>
+<tr><td>00040000</td><td>Protection par mot de passe</td></tr>
+<tr><td>00080000</td><td>Référence élevée</td></tr>
+<tr><td>00100000</td><td>Référence basse</td></tr>
+<tr><td>00200000</td><td>Réf. locale/réf.dist.</td></tr>
+<tr><td>00400000</td><td>Réservé</td></tr>
+<tr><td>00800000</td><td>Réservé</td></tr>
+<tr><td>01000000</td><td>Réservé</td></tr>
+<tr><td>02000000</td><td>Réservé</td></tr>
+<tr><td>04000000</td><td>Réservé</td></tr>
+<tr><td>08000000</td><td>Réservé</td></tr>
+<tr><td>10000000</td><td>Réservé</td></tr>
+<tr><td>20000000</td><td>Réservé</td></tr>
+<tr><td>40000000</td><td>Réservé</td></tr>
+<tr><td>80000000</td><td>Réservé</td></tr>
+</table>
+</div>
 
 **Tableau 9.41 Mot d'état élargi, 16-94 Mot état élargi**
 
-|**Bit**<br>**(Hex)**|**Mot d'état élargi 2**<br>**(16-95 Mot état élargi 2)**|
-|---|---|
-|00000001|Inactif|
-|00000002|Mode manuel/automatique|
-|00000004|Non utilisé|
-|00000008|Non utilisé|
-|00000010|Non utilisé|
-|00000020|Relais 123 actif|
-|00000040|Démarrage empêché|
-|00000080|Commandeprête|
-|00000100|Variateurprêt|
-|00000200|Arrêt rapide|
-|00000400|Freinage CC|
-|00000800|Arrêt|
-|00001000|En attente|
-|00002000|Demande degel sortie|
-|00004000|Gel sortie|
-|00008000|Demandejog.|
-|00010000|Jogging|
-|00020000|Démarr. demandé|
-|00040000|Démarrage|
-|00080000|Démarrage appliqué|
-|00100000|Retard démar.|
-|00200000|Veille|
-|00400000|Augm. veille|
-|00800000|Fonctionne|
-|01000000|Bipasse|
-|02000000|Mode incendie|
-|04000000|Réservé|
-|08000000|Réservé|
-|10000000|Réservé|
-|20000000|Réservé|
-|40000000|Réservé|
-|80000000|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong><br><strong>(Hex)</strong></th><th><strong>Mot d'état élargi 2</strong><br><strong>(16-95 Mot état élargi 2)</strong></th></tr>
+<tr><td>00000001</td><td>Inactif</td></tr>
+<tr><td>00000002</td><td>Mode manuel/automatique</td></tr>
+<tr><td>00000004</td><td>Non utilisé</td></tr>
+<tr><td>00000008</td><td>Non utilisé</td></tr>
+<tr><td>00000010</td><td>Non utilisé</td></tr>
+<tr><td>00000020</td><td>Relais 123 actif</td></tr>
+<tr><td>00000040</td><td>Démarrage empêché</td></tr>
+<tr><td>00000080</td><td>Commande prête</td></tr>
+<tr><td>00000100</td><td>Variateur prêt</td></tr>
+<tr><td>00000200</td><td>Arrêt rapide</td></tr>
+<tr><td>00000400</td><td>Freinage CC</td></tr>
+<tr><td>00000800</td><td>Arrêt</td></tr>
+<tr><td>00001000</td><td>En attente</td></tr>
+<tr><td>00002000</td><td>Demande de gel sortie</td></tr>
+<tr><td>00004000</td><td>Gel sortie</td></tr>
+<tr><td>00008000</td><td>Demande jog.</td></tr>
+<tr><td>00010000</td><td>Jogging</td></tr>
+<tr><td>00020000</td><td>Démarr. demandé</td></tr>
+<tr><td>00040000</td><td>Démarrage</td></tr>
+<tr><td>00080000</td><td>Démarrage appliqué</td></tr>
+<tr><td>00100000</td><td>Retard démar.</td></tr>
+<tr><td>00200000</td><td>Veille</td></tr>
+<tr><td>00400000</td><td>Augm. veille</td></tr>
+<tr><td>00800000</td><td>Fonctionne</td></tr>
+<tr><td>01000000</td><td>Bipasse</td></tr>
+<tr><td>02000000</td><td>Mode incendie</td></tr>
+<tr><td>04000000</td><td>Réservé</td></tr>
+<tr><td>08000000</td><td>Réservé</td></tr>
+<tr><td>10000000</td><td>Réservé</td></tr>
+<tr><td>20000000</td><td>Réservé</td></tr>
+<tr><td>40000000</td><td>Réservé</td></tr>
+<tr><td>80000000</td><td>Réservé</td></tr>
+</table>
+</div>
 
 **Tableau 9.42 Mot d'état élargi 2, 16-95 Mot état élargi 2**
 
@@ -587,35 +605,38 @@ Vérifier que l'option est correctement installée. Rechercher d'éventuels câb
 
 Il peut être nécessaire de contacter le fournisseur Danfoss local ou le service technique. Noter le numéro de code pour faciliter le dépannage ultérieur.
 
-|**N°**|**Texte**|
-|---|---|
-|0|Impossible d'initialiser le port série. Contacter le<br>fournisseur Danfoss local ou le service technique<br>de Danfoss.|
-|256-258|Données EEPROM de puissance incorrectes ou<br>obsolètes. Remplacer la carte depuissance.|
-|512-519|Erreur interne. Contacter le fournisseur Danfoss<br>local ou le service technique de Danfoss.|
-|783|Valeur duparamètre hors limites min/max|
-|1024-1284|Erreur interne. Contacter le fournisseur Danfoss<br>local ou le service technique de Danfoss.|
-|1299|Logiciel option A tropancien|
-|1300|Logiciel option B tropancien|
-|1302|Logiciel option C1 tropancien|
-|1315|Logiciel option A nonpris en charge (non autorisé)|
-|1316|Logiciel option B nonpris en charge (non autorisé)|
-|1318|Logiciel option C1 non pris en charge (non<br>autorisé)|
-|1379-2819|Erreur interne. Contacter le fournisseur Danfoss<br>local ou le service technique de Danfoss.|
-|1792|Reset HW de DSP|
-|1793|Paramètres dérivés du moteur non transférés<br>correctement au DSP|
-|1794|Données de puissance non transférées correc-<br>tement au DSP lors de la mise sous tension|
-|1795|Le DSP a reçu tropde télégrammes SPI inconnus|
-|1796|Erreur copie RAM|
-|2561|Remplacer la carte de commande.|
-|2820|Dépassement depile LCP|
-|2821|Dépassementport série|
-|2822|Dépassementport USB|
-|3072-5122|Valeur deparamètre hors limites|
-|5123|Option A : matériel incompatible avec celui de la<br>carte de commande|
-|5124|Option B : matériel incompatible avec celui de la<br>carte de commande|
-|5125|Option C0 : matériel incompatible avec celui de la<br>carte de commande|
-|5126|Option C1 : matériel incompatible avec celui de la<br>carte de commande|
-|5376-6231|Erreur interne. Contacter le fournisseur Danfoss<br>local ou le service technique de Danfoss.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Texte</strong></th></tr>
+<tr><td>0</td><td>Impossible d'initialiser le port série. Contacter le fournisseur Danfoss local ou le service technique de Danfoss.</td></tr>
+<tr><td>256-258</td><td>Données EEPROM de puissance incorrectes ou obsolètes. Remplacer la carte de puissance.</td></tr>
+<tr><td>512-519</td><td>Erreur interne. Contacter le fournisseur Danfoss local ou le service technique de Danfoss.</td></tr>
+<tr><td>783</td><td>Valeur du paramètre hors limites min/max</td></tr>
+<tr><td>1024-1284</td><td>Erreur interne. Contacter le fournisseur Danfoss local ou le service technique de Danfoss.</td></tr>
+<tr><td>1299</td><td>Logiciel option A trop ancien</td></tr>
+<tr><td>1300</td><td>Logiciel option B trop ancien</td></tr>
+<tr><td>1302</td><td>Logiciel option C1 trop ancien</td></tr>
+<tr><td>1315</td><td>Logiciel option A non pris en charge (non autorisé)</td></tr>
+<tr><td>1316</td><td>Logiciel option B non pris en charge (non autorisé)</td></tr>
+<tr><td>1318</td><td>Logiciel option C1 non pris en charge (non autorisé)</td></tr>
+<tr><td>1379-2819</td><td>Erreur interne. Contacter le fournisseur Danfoss local ou le service technique de Danfoss.</td></tr>
+<tr><td>1792</td><td>Reset HW de DSP</td></tr>
+<tr><td>1793</td><td>Paramètres dérivés du moteur non transférés correctement au DSP</td></tr>
+<tr><td>1794</td><td>Données de puissance non transférées correc-tement au DSP lors de la mise sous tension</td></tr>
+<tr><td>1795</td><td>Le DSP a reçu trop de télégrammes SPI inconnus</td></tr>
+<tr><td>1796</td><td>Erreur copie RAM</td></tr>
+<tr><td>2561</td><td>Remplacer la carte de commande.</td></tr>
+<tr><td>2820</td><td>Dépassement de pile LCP</td></tr>
+<tr><td>2821</td><td>Dépassement port série</td></tr>
+<tr><td>2822</td><td>Dépassement port USB</td></tr>
+<tr><td>3072-5122</td><td>Valeur de paramètre hors limites</td></tr>
+<tr><td>5123</td><td>Option A : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5124</td><td>Option B : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5125</td><td>Option C0 : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5126</td><td>Option C1 : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5376-6231</td><td>Erreur interne. Contacter le fournisseur Danfoss local ou le service technique de Danfoss.</td></tr>
+</table>
+</div>
 
 ## Tableau 9.43 Codes d'erreur interne
 

@@ -50,12 +50,15 @@ Indicates information considered important, but not hazard-related (for example,
 
 <span id="page-6"></span>
 
-|ISO warning symbol for general warnings|
-|---|
-|ISO warning symbol for hot surfaces and burn hazard|
-|ISO warning symbol for high voltage and electric shock|
-|Symbol for indicating the required discharge time of the capacitors in the product.|
-|ISO action symbol for referring to the instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>ISO warning symbol for general warnings</td></tr>
+<tr><td></td><td>ISO warning symbol for hot surfaces and burn hazard</td></tr>
+<tr><td></td><td>ISO warning symbol for high voltage and electric shock</td></tr>
+<tr><td></td><td>Symbol for indicating the required discharge time of the capacitors in the product.</td></tr>
+<tr><td></td><td>ISO action symbol for referring to the instructions</td></tr>
+</table>
+</div>
 
 ## 1.4 Qualified Personnel
 
@@ -135,13 +138,16 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations**
 
-|**Term**|**Definition**|
-|---|---|
-|AddressSpace|Collection of information that an OPC UA Server makes visible to its clients.|
-|Attribute|Data element of a node which can be read and written by a client.|
-|BrowseName|Attribute of a node: Nodes have a BrowseName attribute that is used as a non-localized human-read-<br>able name when browsing the AddressSpace to create paths out of BrowseNames.|
-|Compute|The device using data from servers to aggregate information, for example a SCADA or cloud.|
-|Endpoint|A physical address available on a network that allows clients to access 1 or more services provided by<br>a server.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Term</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>AddressSpace</td><td>Collection of information that an OPC UA Server makes visible to its clients.</td></tr>
+<tr><td>Attribute</td><td>Data element of a node which can be read and written by a client.</td></tr>
+<tr><td>BrowseName</td><td>Attribute of a node: Nodes have a BrowseName attribute that is used as a non-localized human-read-able name when browsing the AddressSpace to create paths out of BrowseNames.</td></tr>
+<tr><td>Compute</td><td>The device using data from servers to aggregate information, for example a SCADA or cloud.</td></tr>
+<tr><td>Endpoint</td><td>A physical address available on a network that allows clients to access 1 or more services provided by a server.</td></tr>
+</table>
+</div>
 
 ![](_img/p0007-25.png){width=720px}
 
@@ -149,26 +155,29 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations -** (continued)
 
-|**Term**|**Definition**|
-|---|---|
-|Discovery|Mechanism which allows OPC UA clients to find OPC UA servers on the network.|
-|DiscoveryUrl|A URL for a network endpoint that provides the information required to connect to a server.|
-|DisplayName|Attribute of a node: a human-readable name that is used to identify the node during browsing oper-<br>ations.|
-|Information Model|Organizational framework that defines, characterizes, and relates information resources of a given<br>system or set of systems.|
-|Method|Callable software function that is a component of an object.|
-|MyDrive® Insight|Commissioning tool|
-|Namespace|A container for NodeIDs with commonalities. Typically used for companion specification content and<br>other OPC specifications, for example, UA and/or DA.|
-|Node|A fundamental component of an address space.|
-|NodeId|A unique identifier assigned to every node (variables, methods, objects) in the address space. The<br>NodeId is used by clients to access the node directly, for example, reading, writing and calling meth-<br>ods.|
-|Object|Node that represents a physical or abstract element of a system.|
-|ObjectType|Node that represents the type definition for an object.|
-|OPC UA|OPC Unified Architecture (OPC UA) is a machine-to-machine communication protocol used for in-<br>dustrial automation and developed by the OPC Foundation.|
-|Reference|Explicit relationship (a named pointer) from 1 node to another node.|
-|SCADA|Supervisory Control And Data Acquisition, typically the machine-user interface.|
-|Secure Channel|A logical connection between a single client and a single server.|
-|Service|Client-callable operation in an OPC UA server.|
-|Session|A long-term logical connection between a single client and a single server on OPC UA application<br>level.|
-|Variable|Node that contains a value.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Term</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>Discovery</td><td>Mechanism which allows OPC UA clients to find OPC UA servers on the network.</td></tr>
+<tr><td>DiscoveryUrl</td><td>A URL for a network endpoint that provides the information required to connect to a server.</td></tr>
+<tr><td>DisplayName</td><td>Attribute of a node: a human-readable name that is used to identify the node during browsing oper-ations.</td></tr>
+<tr><td>Information Model</td><td>Organizational framework that defines, characterizes, and relates information resources of a given system or set of systems.</td></tr>
+<tr><td>Method</td><td>Callable software function that is a component of an object.</td></tr>
+<tr><td>MyDrive® Insight</td><td>Commissioning tool</td></tr>
+<tr><td>Namespace</td><td>A container for NodeIDs with commonalities. Typically used for companion specification content and other OPC specifications, for example, UA and/or DA.</td></tr>
+<tr><td>Node</td><td>A fundamental component of an address space.</td></tr>
+<tr><td>NodeId</td><td>A unique identifier assigned to every node (variables, methods, objects) in the address space. The NodeId is used by clients to access the node directly, for example, reading, writing and calling meth-ods.</td></tr>
+<tr><td>Object</td><td>Node that represents a physical or abstract element of a system.</td></tr>
+<tr><td>ObjectType</td><td>Node that represents the type definition for an object.</td></tr>
+<tr><td>OPC UA</td><td>OPC Unified Architecture (OPC UA) is a machine-to-machine communication protocol used for in-dustrial automation and developed by the OPC Foundation.</td></tr>
+<tr><td>Reference</td><td>Explicit relationship (a named pointer) from 1 node to another node.</td></tr>
+<tr><td>SCADA</td><td>Supervisory Control And Data Acquisition, typically the machine-user interface.</td></tr>
+<tr><td>Secure Channel</td><td>A logical connection between a single client and a single server.</td></tr>
+<tr><td>Service</td><td>Client-callable operation in an OPC UA server.</td></tr>
+<tr><td>Session</td><td>A long-term logical connection between a single client and a single server on OPC UA application level.</td></tr>
+<tr><td>Variable</td><td>Node that contains a value.</td></tr>
+</table>
+</div>
 
 ## 1.7 Trademarks
 
@@ -182,10 +191,12 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ513539982268, version 0201|User management information replaced with references to application guides with com-|
-||prehensive information on user management.|
-|AQ513539982268, version 0101|First release.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ513539982268, version 0201</td><td>User management information replaced with references to application guides with com-prehensive information on user management.</td></tr>
+<tr><td>AQ513539982268, version 0101</td><td>First release.</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>

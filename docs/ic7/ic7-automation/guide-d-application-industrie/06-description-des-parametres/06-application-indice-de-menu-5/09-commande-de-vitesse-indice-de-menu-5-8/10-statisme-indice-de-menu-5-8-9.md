@@ -4,114 +4,142 @@
 
 Sélectionner le mode de statisme de la charge – Uniquement disponible en mode FVC+.
 
-|**Valeur par défaut :**|0 (Statique)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|670|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 (Statique)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>670</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Statique|Statisme simple et robuste, mais qui entraînera une erreur de<br>vitesse en fonction de la charge.|
-|1|Dynamique|Ce système fonctionne à la bonne vitesse indépendamment de<br>la charge, mais nécessite un démarrage et un arrêt synchronisés<br>pour éviter les écarts de couple entre les variateurs.|
-|2|Combiné|Cette option exécutera une combinaison de statisme statique<br>et dynamique à vitesse faible, sinon identique au statisme<br>dynamique.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Statique</td><td>Statisme simple et robuste, mais qui entraînera une erreur de vitesse en fonction de la charge.</td></tr>
+<tr><td>1</td><td>Dynamique</td><td>Ce système fonctionne à la bonne vitesse indépendamment de<br>la charge, mais nécessite un démarrage et un arrêt synchronisés pour éviter les écarts de couple entre les variateurs.</td></tr>
+<tr><td>2</td><td>Combiné</td><td>Cette option exécutera une combinaison de statisme statique<br>et dynamique à vitesse faible, sinon identique au statisme dynamique.</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.2 Statisme en %
 
 Configurer le statisme en % de la vitesse nominale du moteur dans des conditions de charge nominale.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 1000)|
-|---|---|---|---|
-|**Numéro de**|671|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 1000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>671</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.3 Cste temps filtre passe bas statisme
 
 Configurer la constante de temps du filtre passe-bas du statisme.
 
-|**Valeur par défaut :**|5.00|**Type de paramètre :**|Plage (0.00 à 1000.00)|
-|---|---|---|---|
-|**Numéro de**|672|**Unité :**|ms|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>5.00</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00 à 1000.00)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>672</td><td><strong>Unité :</strong></td><td>ms</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.4 Cste temps filtre passe haut statisme
 
 Configurer la constante de temps de filtrage passe-haut du statisme. Active uniquement en mode statisme dynamique.
 
-|**Valeur par défaut :**<br>1000.00|**Type de paramètre :**<br>Plage (0.00 à 100000.00)|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1000.00</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00 à 100000.00)</td></tr>
+</table>
+</div>
 
 <span id="page-211"></span>
 
-|**Numéro de**|673|**Unité :**|ms|
-|---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>673</td><td><strong>Unité :</strong></td><td>ms</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.5 Mode de suppression du statisme
 
 Sélectionner le mode de suppression du statisme.
 
-|**Valeur par défaut :**|0 (Statisme constant)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|4581|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 (Statisme constant)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4581</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Statisme constant|Si l’option Statisme constant est sélectionnée, le mode<br>suppression du statisme est désactivée. Il est même possible de<br>réduire la vitesse en sens inverse.|
-|1|En dessous de la vitesse de suppression|Le gain de statisme est réduit de la vitesse de suppression à zéro.<br>Ce mode protège contre le fonctionnement en sens inverse de la<br>vitesse.|
-|2|Linéaire en dessous de la vitesse nominale|Le gain de statisme est réduit de façon linéaire, de la fréquence<br>nominale du moteur à zéro.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Statisme constant</td><td>Si l’option Statisme constant est sélectionnée, le mode suppression du statisme est désactivée. Il est même possible de réduire la vitesse en sens inverse.</td></tr>
+<tr><td>1</td><td>En dessous de la vitesse de suppression</td><td>Le gain de statisme est réduit de la vitesse de suppression à zéro. Ce mode protège contre le fonctionnement en sens inverse de la vitesse.</td></tr>
+<tr><td>2</td><td>Linéaire en dessous de la vitesse nominale</td><td>Le gain de statisme est réduit de façon linéaire, de la fréquence nominale du moteur à zéro.</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.6 Vitesse de suppression du statisme
 
 Configurer la vitesse de transition de suppression du statisme.
 
-|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0.001 à 1000)|
-|---|---|---|---|
-|**Numéro de**|4582|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.001 à 1000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4582</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.15 Facteur statique amélioré
 
 Configurer le pourcentage de chute statique à des vitesses inférieures à la valeur définie dans « 5.8.9.16 Vitesse basse de transition améliorée ». 0 % correspond à chute dynamique uniquement et 100 % à chute statique.
 
-|**Valeur par défaut :**|1,5|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|675|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1,5</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>675</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.16 Vitesse basse de transition améliorée
 
 Configurer la vitesse à laquelle commence la transition entre le statisme combiné statique et dynamique et le statisme dynamique uniquement.
 
-|**Valeur par défaut :**<br>589.999|**Type de paramètre :**|Plage (0 à \*)|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>589.999</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à \*)</td></tr>
+</table>
+</div>
 
 <span id="page-212"></span>
 
-|**Numéro de**|676|**Unité :**|Hz|
-|---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>676</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.9.17 Vitesse haute de transition améliorée
 
 Configurer la vitesse à laquelle la transition entre le statisme combiné statique et dynamique et le statisme dynamique uniquement est terminée.
 
-|**Valeur par défaut :**|590|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|677|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>590</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>677</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>

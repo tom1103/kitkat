@@ -2,30 +2,33 @@
 
 ## 5.1 Abbreviations
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|API|Actual packet interval|
-|CTW|Control word|
-|DHCP|Dynamic host confiuration protocol|
-|EMC|Electromagnetic compatibility|
-|IGMP|Internet group management protocol|
-|I/O|Input/output|
-|IP|Internet protocol|
-|LCP|Local control panel|
-|LED|Light-emitting diode|
-|LSB|Least significant bit|
-|MAV|Main actual value (actual output)|
-|MSB|Most significant bit|
-|MRV|Main reference value|
-|ODVA|Open DeviceNet Vendor Association|
-|PC|Personal computer|
-|PLC|Programmable logic controller|
-|PNU|Parameter number|
-|REF|Reference (=MRV)|
-|s|Second|
-|STP|Spanning tree protocol|
-|STW|Status word|
-|TCP|Transmission control protocol|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>API</td><td>Actual packet interval</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>DHCP</td><td>Dynamic host confiuration protocol</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>IGMP</td><td>Internet group management protocol</td></tr>
+<tr><td>I/O</td><td>Input/output</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>LSB</td><td>Least significant bit</td></tr>
+<tr><td>MAV</td><td>Main actual value (actual output)</td></tr>
+<tr><td>MSB</td><td>Most significant bit</td></tr>
+<tr><td>MRV</td><td>Main reference value</td></tr>
+<tr><td>ODVA</td><td>Open DeviceNet Vendor Association</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>PNU</td><td>Parameter number</td></tr>
+<tr><td>REF</td><td>Reference (=MRV)</td></tr>
+<tr><td>s</td><td>Second</td></tr>
+<tr><td>STP</td><td>Spanning tree protocol</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+<tr><td>TCP</td><td>Transmission control protocol</td></tr>
+</table>
+</div>
 
 ## 5.2 Conventions
 

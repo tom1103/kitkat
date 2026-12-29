@@ -70,11 +70,13 @@ Do not use this setting in any other case.
 
 **Table 11: Minimum Distances from Motor Cables to Other Cables**
 
-|**Distance to other cables**|**Length of the shielded motor cable**|
-|---|---|
-|**[m (ft)]**|**[m (ft)]**|
-|0.3 (1.0)|≤ 50 (164)|
-|1.0 (3.3)|≤ 150 (492)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Distance to other cables</strong><br><strong>[m (ft)]</strong></th><th><strong>Length of the shielded motor cable</strong><br><strong>[m (ft)]</strong></th></tr>
+<tr><td>0.3 (1.0)</td><td>≤ 50 (164)</td></tr>
+<tr><td>1.0 (3.3)</td><td>≤ 150 (492)</td></tr>
+</table>
+</div>
 
 1. Before starting, make sure that none of the components of the drive is live. Read all safety precautions in this guide and other documents available for this product.
 
@@ -110,12 +112,15 @@ Do not use this setting in any other case.
 
 **Figure 34: Cabling Principle**
 
-|1|Grounding of the control cable|2|Control cable|
-|---|---|---|---|
-|3|Grounding conductor|4|PE busbar|
-|5|Mains cables|6|Grounding of the enclosure|
-|7|Motor cables|8|Strain relief|
-|9|The grounding clamp, 360° grounding|10|Grounding of the system module to the PE busbar|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Grounding of the control cable</td><td>2</td><td>Control cable</td></tr>
+<tr><td>3</td><td>Grounding conductor</td><td>4</td><td>PE busbar</td></tr>
+<tr><td>5</td><td>Mains cables</td><td>6</td><td>Grounding of the enclosure</td></tr>
+<tr><td>7</td><td>Motor cables</td><td>8</td><td>Strain relief</td></tr>
+<tr><td>9</td><td>The grounding clamp, 360° grounding</td><td>10</td><td>Grounding of the system module to the PE busbar</td></tr>
+</table>
+</div>
 
 ## 6.6 Recommended Installation of Motor Cables
 
@@ -142,33 +147,38 @@ The LCL Filter fan supply is protected with internal fuses. Use external fuses i
 
 **Table 12: DC-link Voltage Supply**
 
-|**Item**|**Value**|
-|---|---|
-|Maximum load current|2 A|
-|Maximum voltage|05: 740 V DC|
-||07: 1100 V DC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Maximum load current</td><td>2 A</td></tr>
+<tr><td>Maximum voltage</td><td>05: 740 V DC<br>07: 1100 V DC</td></tr>
+</table>
+</div>
 
 **Table 13: Connector X121**
 
-|**Item**|**Value**|
-|---|---|
-|Connector|Wago, 831-3103/037-000|
-|Maximum wire insulation diameter|7 mm (0.3 in)|
-|Wire stripping length|14 mm (0.6 in)|
-|Conductor size|Maximum 10 mm<sup>2</sup>/AWG 8|
-|Fine-stranded conductor|Ferrule maximum 6 mm<sup>2</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Connector</td><td>Wago, 831-3103/037-000</td></tr>
+<tr><td>Maximum wire insulation diameter</td><td>7 mm (0.3 in)</td></tr>
+<tr><td>Wire stripping length</td><td>14 mm (0.6 in)</td></tr>
+<tr><td>Conductor size</td><td>Maximum 10 mm<sup>2</sup>/AWG 8</td></tr>
+<tr><td>Fine-stranded conductor</td><td>Ferrule maximum 6 mm<sup>2</sup></td></tr>
+</table>
+</div>
 
 <span id="page-52"></span>
 
 **Table 14: Cable Requirements**
 
-|**Area**|**Requirements**|**Example wire**|
-|---|---|---|
-|IEC|Voltage class 05: Minimum 800 V DC<br>Voltage class 07: Minimum 1100 V DC|Leoni BETAtrans® 4 GKW-ENX R 1800 V M,<br>1x2.5 mm<sup>2</sup>, order number 312474|
-||Minimum current 2 A||
-|UL|Minimum 600 V|UL AWM style 10269, AWG14|
-||Minimum size AWG14||
-||Minimum rated for 80 °C (176 °F)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Area</strong></th><th><strong>Requirements</strong></th><th><strong>Example wire</strong></th></tr>
+<tr><td>IEC</td><td>Voltage class 05: Minimum 800 V DC Voltage class 07: Minimum 1100 V DC Minimum current 2 A</td><td>Leoni BETAtrans® 4 GKW-ENX R 1800 V M, 1x2.5 mm<sup>2</sup>, order number 312474</td></tr>
+<tr><td>UL</td><td>Minimum 600 V<br>Minimum size AWG14<br>Minimum rated for 80 °C (176 °F)</td><td>UL AWM style 10269, AWG14</td></tr>
+</table>
+</div>
 
 ## 6.8 Connecting the LCL Filter Fan Supply
 
@@ -398,9 +408,12 @@ The terminals at the top of the system module have been updated. Both the versio
 
 **Figure 53: Previous Revision of the Service Voltage Terminals**
 
-|X25|AuxBus terminal|X80|Service 24 V DC supply terminal|
-|---|---|---|---|
-|X81|Control terminal|X67|24 V DC output terminal|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>X25</td><td>AuxBus terminal</td><td>X80</td><td>Service 24 V DC supply terminal</td></tr>
+<tr><td>X81</td><td>Control terminal</td><td>X67</td><td>24 V DC output terminal</td></tr>
+</table>
+</div>
 
 The service 24 V DC supply terminal X80 for the power unit and with older terminals, also the output terminal X67, are used for service purposes. When there is a 24 V DC power, it is possible to update the firmware, do commissioning checks, or check node communication.
 
@@ -412,9 +425,12 @@ For service and commissioning procedures, connect 24 V DC supply to both termina
 
 The 24 V DC output terminal X67 provides power supply and AuxBus connectivity for the system module.
 
-|Connector type|Molex Mini-Fit Jr. Receptacle Housing, dual row, 2 circuits, part number: 39012025|
-|---|---|
-|Terminal type|Molex Mini-Fit Female Crimp Terminal, part number: 39000039 (bag)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Connector type</td><td>Molex Mini-Fit Jr. Receptacle Housing, dual row, 2 circuits, part number: 39012025</td></tr>
+<tr><td>Terminal type</td><td>Molex Mini-Fit Female Crimp Terminal, part number: 39000039 (bag)</td></tr>
+</table>
+</div>
 
 The recommended connector is 1769919/Phoenix Contact. The correct tightening torque is 0.22–0.25 Nm (1.9–2.2 in-lb).
 
@@ -422,9 +438,12 @@ The recommended connector is 1769919/Phoenix Contact. The correct tightening tor
 
 For service and commissioning procedures, connect 24 V DC supply to terminal **X80** . After the tasks are completed, disconnect the 24 V DC supply.
 
-|Connector type|Molex Mini-Fit Jr. Receptacle Housing, dual row, 2 circuits, part number: 39012025|
-|---|---|
-|Terminal type|Molex Mini-Fit Female Crimp Terminal, part number: 39000039 (bag)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Connector type</td><td>Molex Mini-Fit Jr. Receptacle Housing, dual row, 2 circuits, part number: 39012025</td></tr>
+<tr><td>Terminal type</td><td>Molex Mini-Fit Female Crimp Terminal, part number: 39000039 (bag)</td></tr>
+</table>
+</div>
 
 The recommended connector for terminal X67 is Wago 2-pole female plug (172Z0289), and for terminal X25 Wago 5-pole female plug (172K9710). The correct tightening torque is 0.22–0.25 Nm (1.9–2.2 in-lb).
 
@@ -464,11 +483,14 @@ l Keep AuxBus cables as short as possible and separate them from high-power cabl
 
 **Table 15: Cable Requirements for Other than Danfoss-provided Cables**
 
-|**Item**|**Value**|
-|---|---|
-|Cable type|6-wire, shielded and twisted pair (STP)|
-|Impedance|120 Ω|
-|Maximum length|10 m (33 ft)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Cable type</td><td>6-wire, shielded and twisted pair (STP)</td></tr>
+<tr><td>Impedance</td><td>120 Ω</td></tr>
+<tr><td>Maximum length</td><td>10 m (33 ft)</td></tr>
+</table>
+</div>
 
 Cable (example): LAPP KABEL, UNITRONIC® BUS LD FB P, 2170215.
 

@@ -58,14 +58,17 @@ Par définition, le personnel qualifié est un personnel formé, autorisé à in
 
 **3. Attendre que les condensateurs soient complètement déchargés avant de procéder à un entretien ou à une réparation. Le temps d'attente est indiqué dans le Tableau 2.1.**
 
-|**Tension [V]**|**Temps d'a**|**ttente minimum (**|**minutes)**|
-|---|---|---|---|
-||**4**|**7**|**15**|
-|200-240|0,25-3,7 kW||5,5-37 kW|
-|380-500|0,25-7,5 kW||11-75 kW|
-|525-600|0,75-7,5 kW||11-75 kW|
-|525-690||1,5-7,5 kW|11-75 kW|
-|Une haute ten<br>d'avertisseme|sion peut être pr<br>nt sont éteints.|ésente même lorsque les voyants||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Tension [V]</strong></th><th colspan="3"><strong>Temps d'attente minimum (minutes)</strong></th></tr>
+<tr><td><strong>4</strong></td><td><strong>7</strong></td><td><strong>15</strong></td></tr>
+<tr><td>200-240</td><td>0,25-3,7 kW</td><td></td><td>5,5-37 kW</td></tr>
+<tr><td>380-500</td><td>0,25-7,5 kW</td><td></td><td>11-75 kW</td></tr>
+<tr><td>525-600</td><td>0,75-7,5 kW</td><td></td><td>11-75 kW</td></tr>
+<tr><td>525-690</td><td></td><td>1,5-7,5 kW</td><td>11-75 kW</td></tr>
+<tr><td colspan="4">Une haute tension peut être présente même lorsque les voyants d'avertissement sont éteints.</td></tr>
+</table>
+</div>
 
 **Tableau 2.1 Temps de décharge**
 

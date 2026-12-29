@@ -445,21 +445,26 @@ L’architecture ouverte du VLT® FlexConcept® permet aux variateurs Danfoss VL
 
 Le VLT® AutomationDrive est conçu pour créer de la valeur pour vous. Il permet une performance maximale dans toutes les applications principales, quel que soit le domaine d’activité.
 
-|**Applications**|**Domai**<br>**HVAC**|**nes d’ac**<br>**Industrie de l’alimentation et**<br>**des boissons, conditionnement**|**tivité**<br>**Eau et eaux usées**|**Réfrigération**|**Secteurs maritime et offshore**|**Exploitation minière**<br>**et minéraux**|**Métallurgie**|**Chimie**|**Grues et levage**|**Escaliers mécaniques**<br>**et ascenseurs**|**Manutention**|**Pétrole et gaz**|**Textile**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Pompes|**�**|**�**|**�**|**�**|**�**|**�**|**�**|**�**||||**�**|**�**|
-|Ventilateurs|**�**|**�**|**�**|**�**|**�**|**�**|**�**|**�**|||**�**|**�**|**�**|
-|Compresseurs|**�**|**�**|**�**|**�**|**�**|**�**|**�**|**�**||||**�**||
-|Convoyeurs||**�**|||**�**|**�**|**�**|**�**|||**�**|||
-|Process, traitement matériel||**�**|**�**|||**�**|**�**|**�**||||**�**|**�**|
-|Broyeurs, tambours, séchoirs||||||**�**|**�**|||||||
-|Enroulement, déroulement|||||||**�**||||||**�**|
-|Perçage||||||**�**||||||**�**||
-|Propulsion, propulseurs|||||**�**|||||||||
-|Treuils|||||**�**|||||||||
-|Mouvement horizontal et vertical||**�**|**�**||**�**|**�**|**�**|**�**|**�**|**�**||**�**|**�**|
-|Conversion d’énergie, réseaux intelligents|||||**�**||||**�**|**�**||||
-|Positionnement, synchronisation||**�**|||||**�**|**�**|||**�**||**�**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Applications</strong></th><th colspan="13"><strong>Domaines d’activité</strong></th></tr>
+<tr><td rowspan="2"></td><td>HVAC</td><td>Industrie de l’alimentation et des boissons, conditionnement</td><td>Eau et eaux usées</td><td>Réfrigération</td><td>Secteurs maritime et oﬀshore</td><td>Exploitation minière et minéraux</td><td>Métallurgie</td><td>Chimie</td><td>Grues et levage</td><td>Escaliers mécaniques et ascenseurs</td><td>Manutention</td><td>Pétrole et gaz</td><td>Textile</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Pompes</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td></td><td></td><td></td><td>•</td><td>•</td></tr>
+<tr><td>Ventilateurs</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td></td><td></td><td>•</td><td>•</td><td>•</td></tr>
+<tr><td>Compresseurs</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td></td><td></td><td></td><td>•</td><td></td></tr>
+<tr><td colspan="2">Convoyeurs</td><td>•</td><td></td><td></td><td>•</td><td>•</td><td>•</td><td>•</td><td></td><td></td><td>•</td><td></td><td></td></tr>
+<tr><td colspan="2">Process, traitement matériel</td><td>•</td><td>•</td><td></td><td></td><td>•</td><td>•</td><td>•</td><td></td><td></td><td></td><td>•</td><td>•</td></tr>
+<tr><td colspan="2">Broyeurs, tambours, séchoirs</td><td></td><td></td><td></td><td></td><td>•</td><td>•</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Enroulement, déroulement</td><td></td><td></td><td></td><td></td><td></td><td>•</td><td></td><td></td><td></td><td></td><td></td><td>•</td></tr>
+<tr><td colspan="2">Perçage</td><td></td><td></td><td></td><td></td><td>•</td><td></td><td></td><td></td><td></td><td></td><td>•</td><td></td></tr>
+<tr><td colspan="2">Propulsion, propulseurs</td><td></td><td></td><td></td><td>•</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Treuils</td><td></td><td></td><td></td><td>•</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Mouvement horizontal et vertical</td><td>•</td><td>•</td><td></td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td>•</td><td></td><td>•</td><td>•</td></tr>
+<tr><td colspan="2">Conversion d’énergie, réseaux intelligents</td><td></td><td></td><td></td><td>•</td><td></td><td></td><td></td><td>•</td><td>•</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Positionnement, synchronisation</td><td>•</td><td></td><td></td><td></td><td></td><td>•</td><td>•</td><td></td><td></td><td>•</td><td></td><td>•</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>
 

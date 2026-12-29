@@ -42,12 +42,15 @@ Conformément à la norme produit CEM pour les variateurs de fréquence, EN/CEI 
 
 **Tableau 51: Catégorie de conformité et utilisation prévue du variateur**
 
-|**Catégorie de conformité**|**Utilisation prévue du variateur**|
-|---|---|
-|C1|Variateurs installés dans des environnements résidentiels, commerciaux ou industriels légers, avec une ten-<br>sion d’alimentation inférieure à 1 000 V.|
-|C2|Variateurs avec une tension d’alimentation inférieure à 1 000 V, qui ne sont ni enfichables ni amovibles et<br>ne sont pas destinés à être utilisés dans des zones résidentielles. En cas d’installation dans des environne-<br>ments commerciaux ou industriels légers, ils doivent être installés et mis en service par un professionnel.|
-|C3|Variateurs installés dans des environnements industriels et non destinés à être utilisés dans des environne-<br>ments résidentiels, commerciaux ou industriels légers, avec une tension d’alimentation inférieure à 1 000 V.|
-|C4|Variateurs installés dans des systèmes complexes dans un environnement industriel, ou avec une tension<br>d’alimentation supérieure ou égale à 1 000 V, ou des courants nominaux supérieurs ou égaux à 400 A.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie de conformité</strong></th><th><strong>Utilisation prévue du variateur</strong></th></tr>
+<tr><td>C1</td><td>Variateurs installés dans des environnements résidentiels, commerciaux ou industriels légers, avec une ten-sion d’alimentation inférieure à 1 000 V.</td></tr>
+<tr><td>C2</td><td>Variateurs avec une tension d’alimentation inférieure à 1 000 V, qui ne sont ni enfichables ni amovibles et ne sont pas destinés à être utilisés dans des zones résidentielles. En cas d’installation dans des environne-ments commerciaux ou industriels légers, ils doivent être installés et mis en service par un professionnel.</td></tr>
+<tr><td>C3</td><td>Variateurs installés dans des environnements industriels et non destinés à être utilisés dans des environne-ments résidentiels, commerciaux ou industriels légers, avec une tension d’alimentation inférieure à 1 000 V.</td></tr>
+<tr><td>C4</td><td>Variateurs installés dans des systèmes complexes dans un environnement industriel, ou avec une tension d’alimentation supérieure ou égale à 1 000 V, ou des courants nominaux supérieurs ou égaux à 400 A.</td></tr>
+</table>
+</div>
 
 Les variateurs sont conçus pour être conformes à l’une des quatre catégories suivantes, définies dans la norme produit CEM EN/CEI 61800-3.
 
@@ -55,18 +58,21 @@ Les variateurs sont conçus pour être conformes à l’une des quatre catégori
 
 **Tableau 52: Niveaux de conformité CEM à la longueur maximale du câble moteur**
 
-|**Catégorie CEM (code du**|**Châssis**|**Catégorie de**|**conformité EN/CEI**|**61800-3**||||
-|---|---|---|---|---|---|---|---|
-|**modèle)**||**Émission transmise**|||**Émissi**<br>**ment**|**on par ray**|**onne-**|
-|||**C1**|**C2**|**C3**|**C1**|**C2**|**C3**|
-|||**Longueur de**|**câble [m (pi)]**|||||
-|F1 – Filtre combiné C1 et<br>C2|Fx02-Fx08|50 (164)|150 (492)|150 (492)|Non|Oui|Oui|
-|F2 – Filtre C2|Fx02-Fx08|–|150 (492)|150 (492)|Non|Oui|Oui|
-||Fx09-Fx12|–|150 (492)|150 (492)|Non|Oui|Oui|
-|F3 – Filtre C3|Fx02-Fx05|–|–|250 (820)|Non|Non|Oui|
-||Fx06-Fx08|–|–|300 (984)|Non|Non|Oui|
-||Fx09-Fx12|–|–|150 (492)|Non|Non|Oui|
-|F4 – Pas de filtre|Fx02-Fx12|–|–|–|Non|Non|Non|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="4"><strong>Catégorie CEM (code du modèle)</strong></th><th rowspan="4"><strong>Châssis</strong></th><th colspan="6"><strong>Catégorie de conformité EN/CEI 61800-3</strong></th></tr>
+<tr><td colspan="3"><strong>Émission transmise</strong></td><td colspan="3"><strong>Émission par rayonne-ment</strong></td></tr>
+<tr><td><strong>C1</strong></td><td><strong>C2</strong></td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C2</strong></td><td><strong>C3</strong></td></tr>
+<tr><td colspan="6"><strong>Longueur de câble [m (pi)]</strong></td></tr>
+<tr><td>F1 – Filtre combiné C1 et C2</td><td>Fx02-Fx08</td><td>50 (164)</td><td>150 (492)</td><td>150 (492)</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td rowspan="2">F2 – Filtre C2</td><td>Fx02-Fx08</td><td>–</td><td>150 (492)</td><td>150 (492)</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td>Fx09-Fx12</td><td>–</td><td>150 (492)</td><td>150 (492)</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td rowspan="3">F3 – Filtre C3</td><td>Fx02-Fx05</td><td>–</td><td>–</td><td>250 (820)</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td>Fx06-Fx08</td><td>–</td><td>–</td><td>300 (984)</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td>Fx09-Fx12</td><td>–</td><td>–</td><td>150 (492)</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td>F4 – Pas de filtre</td><td>Fx02-Fx12</td><td>–</td><td>–</td><td>–</td><td>Non</td><td>Non</td><td>Non</td></tr>
+</table>
+</div>
 
 Pour les châssis Fx02-Fx08, les niveaux d’émission sont mesurés avec un seul câble moteur et ne s’appliquent pas aux câbles moteur parallèles. L’utilisation de câbles plus longs que la longueur maximale spécifiée peut entraîner un dépassement des limites de niveau d’émission.
 

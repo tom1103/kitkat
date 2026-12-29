@@ -14,10 +14,13 @@ En cas d'utilisation d'un câble blindé pour le relais, le câble de commande, 
 
 **Illustration 2.32 Situation à l'origine de courants de fuite**
 
-|1|Fil de terre|4|Variateur de fréquence|
-|---|---|---|---|
-|2|Écran|5|Câble moteur blindé|
-|3|Alimentation secteur CA|6|Moteur|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Fil de terre</td><td>4</td><td>Variateur de fréquence</td></tr>
+<tr><td>2</td><td>Écran</td><td>5</td><td>Câble moteur blindé</td></tr>
+<tr><td>3</td><td>Alimentation secteur CA</td><td>6</td><td>Moteur</td></tr>
+</table>
+</div>
 
 **Tableau 2.16 Légende de l'Illustration 2.32**
 
@@ -33,24 +36,27 @@ Utiliser les câbles de moteur et de la résistance de freinage les plus courts 
 
 Conformément à la norme produit CEM EN/CEI 61800-3:2004 pour les variateurs de fréquence à vitesse variable, les conditions CEM dépendent de l'usage prévu du variateur de fréquence. Quatre catégories sont définies dans la norme produit CEM. Ces définitions, ainsi que les conditions des émissions transmises sur l'alimentation secteur, sont présentées dans le Tableau 2.17.
 
-|**Catégorie**|**Définition**|**Condition d'émission transmise**<br>**selon les limites indiquées dans**<br>**EN 55011**|
-|---|---|---|
-|C1|Variateurs de fréquence installés dans un environnement premier (habitat et<br>commerce) avec une tension d'alimentation inférieure à 1 000 V.|Classe B|
-|C2|Variateurs de fréquence installés dans un environnement premier (habitat et<br>commerce) avec une tension d'alimentation inférieure à 1 000 V, qui ne sont<br>ni enfichables ni amovibles et prévus pour être installés et mis en service par<br>unprofessionnel.|Classe A groupe 1|
-|C3|Variateurs de fréquence installés dans un environnement second (industriel)<br>avec une tension d'alimentation inférieure à 1 000 V.|Classe A groupe 2|
-|C4|Variateurs de fréquence installés dans un environnement second avec une<br>tension d'alimentation égale ou supérieure à 1 000 V ou un courant nominal<br>égal ou supérieur à 400 A ou prévus pour un usage dans des systèmes<br>complexes.|Aucune limite.<br>Un plan CEM doit être effectué.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Définition</strong></th><th><strong>Condition d'émission transmise selon les limites indiquées dans EN 55011</strong></th></tr>
+<tr><td>C1</td><td>Variateurs de fréquence installés dans un environnement premier (habitat et commerce) avec une tension d'alimentation inférieure à 1 000 V.</td><td>Classe B</td></tr>
+<tr><td>C2</td><td>Variateurs de fréquence installés dans un environnement premier (habitat et commerce) avec une tension d'alimentation inférieure à 1 000 V, qui ne sont ni enfichables ni amovibles et prévus pour être installés et mis en service par un professionnel.</td><td>Classe A groupe 1</td></tr>
+<tr><td>C3</td><td>Variateurs de fréquence installés dans un environnement second (industriel) avec une tension d'alimentation inférieure à 1 000 V.</td><td>Classe A groupe 2</td></tr>
+<tr><td>C4</td><td>Variateurs de fréquence installés dans un environnement second avec une tension d'alimentation égale ou supérieure à 1 000 V ou un courant nominal égal ou supérieur à 400 A ou prévus pour un usage dans des systèmes complexes.</td><td>Aucune limite.<br>Un plan CEM doit être effectué.</td></tr>
+</table>
+</div>
 
 **Tableau 2.17 Conditions d'émission**
 
 Lorsque les normes d'émissions génériques (transmises) sont utilisées, les variateurs de fréquence doivent être conformes aux limites suivantes :
 
-|**Environnement**|**Norme générique**|**Condition d'émission transmise**<br>**selon les limites indiquées dans EN**|
-|---|---|---|
-|||**55011**|
-|Environnement premier|Norme EN/CEI 61000-6-3 concernant les émissions dans les|Classe B|
-|(habitat et commerce)|environnements résidentiels, commerciaux et de l'industrie<br>légère.||
-|Environnement second|Norme EN/CEI 61000-6-4 concernant les émissions dans les|Classe A groupe 1|
-|(environnement industriel)|environnements industriels.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environnement</strong></th><th><strong>Norme générique</strong></th><th><strong>Condition d'émission transmise selon les limites indiquées dans EN 55011</strong></th></tr>
+<tr><td>Environnement premier<br>(habitat et commerce)</td><td>Norme EN/CEI 61000-6-3 concernant les émissions dans les environnements résidentiels, commerciaux et de l'industrie légère.</td><td>Classe B</td></tr>
+<tr><td>Environnement second (environnement industriel)</td><td>Norme EN/CEI 61000-6-4 concernant les émissions dans les environnements industriels.</td><td>Classe A groupe 1</td></tr>
+</table>
+</div>
 
 **Tableau 2.18 Limites des normes d'émission génériques**
 
@@ -60,31 +66,32 @@ Lorsque les normes d'émissions génériques (transmises) sont utilisées, les v
 
 Les résultats des essais suivants ont été obtenus sur un système regroupant un variateur de fréquence, un câble de commande blindé, un boîtier de commande doté d'un potentiomètre ainsi qu'un moteur et un câble moteur blindé à une fréquence de commutation nominale. Dans le Tableau 2.19, les longueurs maximum de câble pour obtenir la conformité sont indiquées.
 
-|**Filtre de**||**Émission transmise**|||**Émission par rayonnement**|||
-|---|---|---|---|---|---|---|---|
-|**type RFI**||||||||
-|||**Longueur de**|**câble [m]**||**Longueur de câble [m]**|||
-|**Normes et**<br>**exigences**|**EN 55011**|**Classe B**<br>Habitat,<br>commerce<br>et industrie<br>légère|**Classe A**<br>**groupe 1**<br>Environ-<br>nement<br>industriel|**Classe A**<br>**groupe 2**<br>Environ-<br>nement<br>industriel|**Classe B**<br>Habitat,<br>commerce et<br>industrie<br>légère|**Classe A**<br>**groupe 1**<br>Environnement<br>industriel|**Classe A**<br>**groupe 2**<br>Environnement<br>industriel|
-||**EN/CEI 61800-3**|**Catégorie**<br>**C1**<br>Environ-<br>nement<br>premier,<br>habitat et|**Catégorie**<br>**C2**<br>Environ-<br>nement<br>premier,<br>habitat et|**Catégorie**<br>**C3**<br>Environ-<br>nement<br>second,<br>industriel|**Catégorie C1**<br>Environ-<br>nement<br>premier,<br>habitat et<br>commerce|**Catégorie C2**<br>Environnement<br>premier, habitat<br>et commerce|**Catégorie C3**<br>Environnement<br>second, industriel|
-|||commerce|commerce|||||
-|**H1**||||||||
-|FC 102|1,1-45 kW 200-240 V|50|150|150|Non|Oui|Oui|
-||1,1-90 kW 380-480 V|50|150|150|Non|Oui|Oui|
-|**H2**||||||||
-|FC 102|1,1-3,7 kW 200-240 V|Non|Non|5|Non|Non|Non|
-||5,5-45 kW 200-240 V|Non|Non|25|Non|Non|Non|
-||1,1-7,5 kW 380-500 V|Non|Non|5|Non|Non|Non|
-||11-90 kW 380-500 V<sup>4)</sup>|Non|Non|25|Non|Non|Non|
-||11-22 kW 525-690 V<sup>1, 4)</sup>|Non|Non|25|Non|Non|Non|
-||30-90 kW 525-690 V<sup>2, 4)</sup>|Non|Non|25|Non|Non|Non|
-|**H3**||||||||
-|FC 102|1,1-45 kW 200-240 V|10|50|75|Non|Oui|Oui|
-||1,1-90 kW 380-480 V|10|50|75|Non|Oui|Oui|
-|**H4**||||||||
-|FC 102|11-30 kW 525-690 V<sup>1)</sup>|Non|100|100|Non|Oui|Oui|
-||37-90 kW 525-690 V<sup>2)</sup>|Non|150|150|Non|Oui|Oui|
-|**Hx**<sup>3)</sup>||||||||
-|FC 102|1,1-90 kW 525-600 V|Non|Non|Non|Non|Non|Non|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Filtre de type RFI</strong></th><th></th><th colspan="3"><strong>Émission transmise</strong></th><th colspan="3"><strong>Émission par rayonnement</strong></th></tr>
+<tr><td></td><td></td><td colspan="3"><strong>Longueur de câble [m]</strong></td><td colspan="3"><strong>Longueur de câble [m]</strong></td></tr>
+<tr><td rowspan="2"><strong>Normes et exigences</strong></td><td><strong>EN 55011</strong></td><td><strong>Classe B</strong> Habitat, commerce et industrie légère</td><td><strong>Classe A groupe 1</strong> Environ-nement industriel</td><td><strong>Classe A groupe 2</strong> Environ-nement industriel</td><td><strong>Classe B</strong> Habitat, commerce et industrie légère</td><td><strong>Classe A</strong><br><strong>groupe 1</strong> Environnement industriel</td><td><strong>Classe A</strong><br><strong>groupe 2</strong> Environnement industriel</td></tr>
+<tr><td><strong>EN/CEI 61800-3</strong></td><td><strong>Catégorie C1</strong><br>Environ-nement premier, habitat et commerce</td><td><strong>Catégorie C2</strong> Environ-nement premier, habitat et commerce</td><td><strong>Catégorie C3</strong><br>Environ-nement second, industriel</td><td><strong>Catégorie C1</strong> Environ-nement premier, habitat et commerce</td><td><strong>Catégorie C2</strong> Environnement premier, habitat et commerce</td><td><strong>Catégorie C3</strong> Environnement second, industriel</td></tr>
+<tr><td colspan="8"><strong>H1</strong></td></tr>
+<tr><td>FC 102</td><td>1,1-45 kW 200-240 V</td><td>50</td><td>150</td><td>150</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>1,1-90 kW 380-480 V</td><td>50</td><td>150</td><td>150</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td colspan="7"><strong>H2</strong></td><td></td></tr>
+<tr><td>FC 102</td><td>1,1-3,7 kW 200-240 V</td><td>Non</td><td>Non</td><td>5</td><td>Non</td><td>Non</td><td>Non</td></tr>
+<tr><td></td><td>5,5-45 kW 200-240 V</td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Non</td></tr>
+<tr><td></td><td>1,1-7,5 kW 380-500 V</td><td>Non</td><td>Non</td><td>5</td><td>Non</td><td>Non</td><td>Non</td></tr>
+<tr><td></td><td>11-90 kW 380-500 V<sup>4)</sup></td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Non</td></tr>
+<tr><td></td><td>11-22 kW 525-690 V <sup>1, 4)</sup></td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Non</td></tr>
+<tr><td></td><td>30-90 kW 525-690 V <sup>2, 4)</sup></td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Non</td></tr>
+<tr><td colspan="8"><strong>H3</strong></td></tr>
+<tr><td>FC 102</td><td>1,1-45 kW 200-240 V</td><td>10</td><td>50</td><td>75</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>1,1-90 kW 380-480 V</td><td>10</td><td>50</td><td>75</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td colspan="8"><strong>H4</strong></td></tr>
+<tr><td>FC 102</td><td>11-30 kW 525-690 V <sup>1)</sup></td><td>Non</td><td>100</td><td>100</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>37-90 kW 525-690 V<sup>2)</sup></td><td>Non</td><td>150</td><td>150</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td colspan="8"><strong>Hx</strong><sup>3)</sup></td></tr>
+<tr><td>FC 102</td><td>1,1-90 kW 525-600 V</td><td>Non</td><td>Non</td><td>Non</td><td>Non</td><td>Non</td><td>Non</td></tr>
+</table>
+</div>
 
 **Tableau 2.19  Résultats des essais CEM (émission)**
 
@@ -120,9 +127,12 @@ H5 - Versions marines. Conformes aux mêmes niveaux d'émissions que les version
 
 Un variateur de fréquence consomme un courant non sinusoïdal qui accroît le courant d'entrée IRMS. Un courant non sinusoïdal peut être transformé à l'aide d'une analyse de Fourier en une somme de courants sinusoïdaux de fréquences différentes, c'est-à-dire en harmoniques de courant In différents dont la fréquence de base est égale à 50 Hz :
 
-||**I1**|**I5**|**I7**|
-|---|---|---|---|
-|Hz|50|250|350|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>I1</strong></th><th><strong>I5</strong></th><th><strong>I7</strong></th></tr>
+<tr><td>Hz</td><td>50</td><td>250</td><td>350</td></tr>
+</table>
+</div>
 
 **Tableau 2.20 Harmoniques de courant**
 
@@ -144,12 +154,13 @@ La distorsion de la tension d'alimentation secteur dépend de la taille des harm
 
 (UN% de U)
 
-|**Options**|**Définition**|
-|---|---|
-|1|CEI/EN 61000-3-2 Classe A pour équipement<br>triphasé équilibré (pour équipement professionnel<br>uniquementjusqu'à unepuissance totale de 1 kW).|
-|2|CEI/EN 61000-3-12 Équipement 16 A-75 A et|
-||équipement professionnel depuis 1 kW jusqu'à un|
-||courant dephase de 16 A.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Options</strong></th><th><strong>Définition</strong></th></tr>
+<tr><td>1</td><td>CEI/EN 61000-3-2 Classe A pour équipement triphasé équilibré (pour équipement professionnel uniquement jusqu'à une puissance totale de 1 kW).</td></tr>
+<tr><td>2</td><td>CEI/EN 61000-3-12 Équipement 16 A-75 A et équipement professionnel depuis 1 kW jusqu'à un courant de phase de 16 A.</td></tr>
+</table>
+</div>
 
 **Tableau 2.21 Équipement raccordé**
 
@@ -157,19 +168,18 @@ La distorsion de la tension d'alimentation secteur dépend de la taille des harm
 
 Les puissances allant jusqu'à PK75 en T2 et T4 sont conformes à la norme CEI/EN 61000-3-2 Classe A. Les puissances de P1K1 à P18K en T2 et jusqu'à P90K en T4 sont conformes à la norme CEI/EN 61000-3-12, tableau 4. Les puissances P110 - P450 en T4 respectent également la norme CEI/EN 61000-3-12 même si cela n'est pas obligatoire car les courants sont supérieurs à 75 A.
 
-||**Harmoniques de courant individuels In/I1 (%)**|||
-|---|---|---|---|
-||**I5**<br>**I7**|**I11**|**I13**|
-|**Réel**<br>**(typique)**|40<br>20|10|8|
-|**Limite**||||
-|**pour**|40<br>25|15|10|
-|**Rsce≥120**||||
-||**Taux de distorsion des harmoni<br>(%)**||**ques de courant**|
-||**THD**||**PWHD**|
-|**Réel**<br>**(typique)**|46||45|
-|**Limite**||||
-|**pour**|48||46|
-|**Rsce≥120**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="4"><strong>Harmoniques de courant individuels In/I1 (%)</strong></th></tr>
+<tr><td><strong>I5</strong></td><td><strong>I7</strong></td><td><strong>I11</strong></td><td><strong>I13</strong></td></tr>
+<tr><td><strong>Réel (typique)</strong></td><td>40</td><td>20</td><td>10</td><td>8</td></tr>
+<tr><td><strong>Limite pour Rsce≥120</strong></td><td>40</td><td>25</td><td>15</td><td>10</td></tr>
+<tr><td rowspan="2"></td><td colspan="4"><strong>Taux de distorsion des harmoniques de courant (%)</strong></td></tr>
+<tr><td colspan="2"><strong>THD</strong></td><td colspan="2"><strong>PWHD</strong></td></tr>
+<tr><td><strong>Réel (typique)</strong></td><td colspan="2">46</td><td colspan="2">45</td></tr>
+<tr><td><strong>Limite pour Rsce≥120</strong></td><td colspan="2">48</td><td colspan="2">46</td></tr>
+</table>
+</div>
 
 **Tableau 2.22 Résultats des essais harmoniques (émission)**
 
@@ -207,21 +217,24 @@ Afin de pouvoir documenter l'immunité à l'égard d'interférences provenant de
 
 #### Voir le Tableau 2.23.
 
-|**Norme de base**|**Rafale**<br>**CEI 61000-4-4**|**Surtension**<br>**CEI 61000-4-5**|**Décharge**<br>**électro-**<br>**statique**<br>**CEI**<br>**61000-4-2**|**Champ électromagnétique**<br>**rayonné**<br>**CEI 61000-4-3**|**Tension mode**<br>**commun RF**<br>**CEI 61000-4-6**|
-|---|---|---|---|---|---|
-|**Critère d'acceptation**|**B**|**B**|**B**|**A**|**A**|
-|**Plage de tension : 200-240 V,**|**380-500 V, 525-60**|**0 V, 525-690 V**||||
-|Ligne|4 kV CM|2 kV/2 Ω DM<br>4 kV/12 Ω CM|—|—|10 VRMS|
-|Moteur|4 kV CM|4 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Frein|4 kV CM|4 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Répartition de la charge|4 kV CM|4 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Fils de commande|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Bus standard|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Fils du relais|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Options d'application et bus|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Câble LCP|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Alimentation externe 24 V<br>CC|2 V CM|0,5 kV/2 Ω DM<br>1 kV/12 Ω CM|—|—|10 VRMS|
-|Protection|—|—|8 kV AD<br>6 kV CD|10 V/m|—|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Norme de base</strong></th><th><strong>Rafale</strong><br><strong>CEI 61000-4-4</strong></th><th><strong>Surtension CEI 61000-4-5</strong></th><th><strong>Décharge électro-statique CEI 61000-4-2</strong></th><th><strong>Champ électromagnétique rayonné</strong><br><strong>CEI 61000-4-3</strong></th><th><strong>Tension mode commun RF CEI 61000-4-6</strong></th></tr>
+<tr><td><strong>Critère d'acceptation</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>A</strong></td><td><strong>A</strong></td></tr>
+<tr><td colspan="6"><strong>Plage de tension : 200-240 V, 380-500 V, 525-600 V, 525-690 V</strong></td></tr>
+<tr><td>Ligne</td><td>4 kV CM</td><td>2 kV/2 Ω DM<br>4 kV/12 Ω CM</td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Moteur</td><td>4 kV CM</td><td>4 kV/2 Ω <sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Frein</td><td>4 kV CM</td><td>4 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Répartition de la charge</td><td>4 kV CM</td><td>4 kV/2 Ω <sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Fils de commande</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Bus standard</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Fils du relais</td><td>2 kV CM</td><td>2 kV/2 Ω <sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Options d'application et bus</td><td>2 kV CM</td><td>2 kV/2 Ω <sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Câble LCP</td><td>2 kV CM</td><td>2 kV/2 Ω <sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Alimentation externe 24 V CC</td><td>2 V CM</td><td>0,5 kV/2 Ω DM 1 kV/12 Ω CM</td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Protection</td><td>—</td><td>—</td><td>8 kV AD 6 kV CD</td><td>10 V/m</td><td>—</td></tr>
+</table>
+</div>
 
 **Tableau 2.23 Schéma d'immunité CEM**
 

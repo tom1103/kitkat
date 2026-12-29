@@ -348,25 +348,28 @@ Un hâcheur de freinage intégré permet une faire des économies et de gagner d
 
 ## Dimensions et poids
 
-|**Taille du boîtier**||**Puissance**|**[kW (hp)]**||**B**||
-|---|---|---|---|---|---|---|
-|**de protection**|**1 x 200-240 V**|**3 x 380-480 V**|**3 x 200-240 V**|**1 x 100-120 V**|**b**||
-|**MA01c**|0,37-0,75 (0,5-1,0)|–|–|0,37 (0,5)|||
-|**MA02c**|1,5 (2,0)|–|–|1,1 (1,5)|||
-|**MA01a**|–|0,37-1,5 (0,5-2,0)|0,37-0,75 (0,5-1,0)|–||**A**<br>**a**|
-|**MA02a**|2,2 (3,0)|2,2-4,0 (3,0-5,5)|1,5 (2,0)|–|||
-|**MA03a**|–|5,5-7,5 (7,5-10)|2,2-3,7 (3,0-5,0)|–|||
-|**MA04a**|–|11-15 (15-20)|5,5-7,5 (7,5-10)|–|||
-|**MA05a**|–|18,5-22 (22-30)|11 (15)|–|**C**||
-|**Taille du boîtier**<br>|**Hau**<br>**[mm**|**teur**<br>**(po)]**|**Larg**<br>**[mm (**|**eur**<br>**po)]**|**Profondeur**<sup>**1]**</sup><br>**[mm (po)]**|**Poids**|
-|**de protection**|**A**|**a**|**B**|**b**|**C**|**[kg (lb)]**|
-|**MA01c**|150 (5,9)|140,4 (5,5)|70 (2,8)|55 (2,2)|143 (5,6)|1,0 (2,4)|
-|**MA02c**|176 (6,9)|150,5 (5,9)|75 (3,0)|59 (2,3)|157 (6,2)|1,3 (2,9)|
-|**MA01a**|150 (5,9)|140,4 (5,5)|70 (2,8)|55 (2,2)|158 (6,2)|1,1 (2,4)|
-|**MA02a**|186 (7,3)|176,4 (6,9)|75 (3,0)|59 (2,3)|175 (6,9)|1,6 (3,5)|
-|**MA03a**|238,5 (9,4)|226 (8,9)|90 (3,5)|69 (2,7)|200 (7,9)|3,0 (6,6)|
-|**MA04a**|292 (11,5)|272,4 (10,7)|125 (4,9)|97 (3,8)|244,5 (9,6)|6,0 (13,2)|
-|**MA05a**|335 (13,2)|315 (12,4)|165 (6,5)|140 (5,5)|248 (9,8)|9,4 (20,7)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Taille du boîtier de protection</strong></th><th colspan="4"><strong>Puissance [kW (hp)]</strong></th><th rowspan="2" colspan="2"><strong>B</strong><br><strong>b</strong></th></tr>
+<tr><td><strong>1 x 200-240 V</strong></td><td><strong>3 x 380-480 V</strong></td><td><strong>3 x 200-240 V</strong></td><td><strong>1 x 100-120 V</strong></td></tr>
+<tr><td><strong>MA01c</strong></td><td>0,37-0,75 (0,5-1,0)</td><td>–</td><td>–</td><td>0,37 (0,5)</td><td colspan="2"></td></tr>
+<tr><td><strong>MA02c</strong></td><td>1,5 (2,0)</td><td>–</td><td>–</td><td>1,1 (1,5)</td><td colspan="2"></td></tr>
+<tr><td><strong>MA01a</strong></td><td>–</td><td>0,37-1,5 (0,5-2,0)</td><td>0,37-0,75 (0,5-1,0)</td><td>–</td><td colspan="2"><strong>a A</strong></td></tr>
+<tr><td><strong>MA02a</strong></td><td>2,2 (3,0)</td><td>2,2-4,0 (3,0-5,5)</td><td>1,5 (2,0)</td><td>–</td><td colspan="2"></td></tr>
+<tr><td><strong>MA03a</strong></td><td>–</td><td>5,5-7,5 (7,5-10)</td><td>2,2-3,7 (3,0-5,0)</td><td>–</td><td colspan="2"></td></tr>
+<tr><td><strong>MA04a</strong></td><td>–</td><td>11-15 (15-20)</td><td>5,5-7,5 (7,5-10)</td><td>–</td><td colspan="2"></td></tr>
+<tr><td><strong>MA05a</strong></td><td>–</td><td>18,5-22 (22-30)</td><td>11 (15)</td><td>–</td><td colspan="2"><strong>C</strong></td></tr>
+<tr><td rowspan="2"><strong>Taille du boîtier de protection</strong></td><td colspan="2"><strong>Hauteur</strong><br><strong>[mm (po)]</strong></td><td colspan="2"><strong>Largeur</strong><br><strong>[mm (po)]</strong></td><td><strong>Profondeur <sup>1]</sup> [mm (po)]</strong></td><td><strong>Poids</strong></td></tr>
+<tr><td><strong>A</strong></td><td><strong>a</strong></td><td><strong>B</strong></td><td><strong>b</strong></td><td><strong>C</strong></td><td><strong>[kg (lb)]</strong></td></tr>
+<tr><td><strong>MA01c</strong></td><td>150 (5,9)</td><td>140,4 (5,5)</td><td>70 (2,8)</td><td>55 (2,2)</td><td>143 (5,6)</td><td>1,0 (2,4)</td></tr>
+<tr><td><strong>MA02c</strong></td><td>176 (6,9)</td><td>150,5 (5,9)</td><td>75 (3,0)</td><td>59 (2,3)</td><td>157 (6,2)</td><td>1,3 (2,9)</td></tr>
+<tr><td><strong>MA01a</strong></td><td>150 (5,9)</td><td>140,4 (5,5)</td><td>70 (2,8)</td><td>55 (2,2)</td><td>158 (6,2)</td><td>1,1 (2,4)</td></tr>
+<tr><td><strong>MA02a</strong></td><td>186 (7,3)</td><td>176,4 (6,9)</td><td>75 (3,0)</td><td>59 (2,3)</td><td>175 (6,9)</td><td>1,6 (3,5)</td></tr>
+<tr><td><strong>MA03a</strong></td><td>238,5 (9,4)</td><td>226 (8,9)</td><td>90 (3,5)</td><td>69 (2,7)</td><td>200 (7,9)</td><td>3,0 (6,6)</td></tr>
+<tr><td><strong>MA04a</strong></td><td>292 (11,5)</td><td>272,4 (10,7)</td><td>125 (4,9)</td><td>97 (3,8)</td><td>244,5 (9,6)</td><td>6,0 (13,2)</td></tr>
+<tr><td><strong>MA05a</strong></td><td>335 (13,2)</td><td>315 (12,4)</td><td>165 (6,5)</td><td>140 (5,5)</td><td>248 (9,8)</td><td>9,4 (20,7)</td></tr>
+</table>
+</div>
 
 1] Le potentiomètre sur le panneau de commande local dépasse de 6,5 mm (0,26 po) du variateur.
 

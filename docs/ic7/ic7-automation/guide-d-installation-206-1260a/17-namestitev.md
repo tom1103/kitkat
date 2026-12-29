@@ -144,19 +144,22 @@ Obstajata dve vrsti preizkusov zagona, odvisno od tega, ali je parameter STO nas
 
 Tabela **1: Preizkus parametriranja za funkcionalnost STO**
 
-|**Vrsta preizkusa**|**Koraki parametriranja**<br>**X**|
-|---|---|
-|M/A|Vklopite napajanje frekvenčnega pretvornika.|
-|M/A|Preverite, da ni prisotnih varnostnih napak.|
-|M/A|Zaženite motor.|
-|M/A|Ne da bi prekinili napajalno omrežje, z varnostno napravo odstranite napajanje 24 V DC na obeh<br>vhodnih sponkah STO.|
-|M/A|Preverite, da motor deluje v prostem teku. Ta postopek lahko traja nekaj časa.|
-|M/A|Preverite, ali je na zaslonu ali v zapisu dogodkov prikazano, da je funkcija STO aktivirana.|
-|M/A|Če uporabljate povratno zvezo STO, preverite, ali je funkcija STO aktivirana, tako da preverite sta-<br>nje povratne zveze STO.|
-|M/A|Ponovno priključite 24 V DC napajanje na obe STO vhodni sponki.|
-|M/–|Preverite, da motor ostane v prostem teku in da vsi priključeni releji ostanejo aktivirani.|
-|M/–|Pošljite signal za ponastavitev prek komunikacijskega vodila, digitalnega V/I ali krmilne plošče.|
-|M/A|Preverite, da se motor zažene in deluje v prvotnem območju hitrosti.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Vrsta preizkusa</strong></th><th><strong>Koraki parametriranja</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Vklopite napajanje frekvenčnega pretvornika.</td><td></td></tr>
+<tr><td>M/A</td><td>Preverite, da ni prisotnih varnostnih napak.</td><td></td></tr>
+<tr><td>M/A</td><td>Zaženite motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Ne da bi prekinili napajalno omrežje, z varnostno napravo odstranite napajanje 24 V DC na obeh vhodnih sponkah STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Preverite, da motor deluje v prostem teku. Ta postopek lahko traja nekaj časa.</td><td></td></tr>
+<tr><td>M/A</td><td>Preverite, ali je na zaslonu ali v zapisu dogodkov prikazano, da je funkcija STO aktivirana.</td><td></td></tr>
+<tr><td>M/A</td><td>Če uporabljate povratno zvezo STO, preverite, ali je funkcija STO aktivirana, tako da preverite sta-nje povratne zveze STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Ponovno priključite 24 V DC napajanje na obe STO vhodni sponki.</td><td></td></tr>
+<tr><td>M/–</td><td>Preverite, da motor ostane v prostem teku in da vsi priključeni releji ostanejo aktivirani.</td><td></td></tr>
+<tr><td>M/–</td><td>Pošljite signal za ponastavitev prek komunikacijskega vodila, digitalnega V/I ali krmilne plošče.</td><td></td></tr>
+<tr><td>M/A</td><td>Preverite, da se motor zažene in deluje v prvotnem območju hitrosti.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Izgube moči in učinkovitost
 

@@ -43,6 +43,4 @@ VLT Frequency Converters, 0.25–90 kW A2–A5, B1–B4, C1–C4 (FC 102/FC 103/
 10-doc
 11-doc
 12-illustrations-abbildungen-illustrations-illustrazioni-afbeel
-13-blank-page
-14-blank-page
 ```

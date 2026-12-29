@@ -2,20 +2,23 @@
 
 ## 5.1 Abbreviations
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|BMS|Building management system|
-|CIP™|Common industrial protocol|
-|DHCP|Dynamic host configuration protocol|
-|EMC|Electromagnetic compatibility|
-|IP|Internet protocol|
-|LCP|Local control panel|
-|LED|Light-emitting diode|
-|MAR|Major recoverable fail|
-|MAU|Major unrecoverable fail|
-|PC|Personal computer|
-|PLC|Programmable logic controller|
-|TCP|Transmission control protocol|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>BMS</td><td>Building management system</td></tr>
+<tr><td>CIP™</td><td>Common industrial protocol</td></tr>
+<tr><td>DHCP</td><td>Dynamic host configuration protocol</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>MAR</td><td>Major recoverable fail</td></tr>
+<tr><td>MAU</td><td>Major unrecoverable fail</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>TCP</td><td>Transmission control protocol</td></tr>
+</table>
+</div>
 
 ## 5.2 Conventions
 

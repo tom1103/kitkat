@@ -34,73 +34,101 @@ Lorsque le variateur de fréquence est en mode État, les messages d'état sont 
 
 Les Tableau 7.1 à Tableau 7.3 décrivent les messages d'état affichés.
 
-|Arrêt|Le variateur de fréquence ne réagit à aucun<br>signal de commande jusqu'à ce que l'on<br>appuie sur [Auto On] ou [Hand On].|
-|---|---|
-|Auto On|Le variateur de fréquence peut être<br>commandé via les bornes de commande ou<br>via la communication série.|
-|Hand On|Commander le variateur de fréquence via les<br>touches de navigation sur le LCP. Les ordres<br>d'arrêt, les réinitialisations, l'inversion, le<br>freinage par injection de courant continu et<br>d'autres signaux appliqués aux bornes de<br>commande peuvent annuler la commande<br>locale.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Arrêt</td><td>Le variateur de fréquence ne réagit à aucun signal de commande jusqu'à ce que l'on appuie sur [Auto On] ou [Hand On].</td></tr>
+<tr><td>Auto On</td><td>Le variateur de fréquence peut être commandé via les bornes de commande ou via la communication série.</td></tr>
+<tr><td>Hand On</td><td>Commander le variateur de fréquence via les touches de navigation sur le LCP. Les ordres d'arrêt, les réinitialisations, l'inversion, le freinage par injection de courant continu et d'autres signaux appliqués aux bornes de commande peuvent annuler la commande locale.</td></tr>
+</table>
+</div>
 
 **Tableau 7.1 Mode d'exploitation**
 
-|À distance|La référence de vitesse est donnée par des|
-|---|---|
-||signaux externes, la communication série ou|
-||des références prédéfinies internes.|
-|Local|Le variateur de fréquence utilise les valeurs de|
-||référence ou de contrôle [Hand On] du LCP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>À distance</td><td>La référence de vitesse est donnée par des signaux externes, la communication série ou des références prédéﬁnies internes.</td></tr>
+<tr><td>Local</td><td>Le variateur de fréquence utilise les valeurs de référence ou de contrôle [Hand On] du LCP.</td></tr>
+</table>
+</div>
 
 **Tableau 7.2 Type référence**
 
-|Frein CA|[2] Frein CAest sélectionné au|
-|---|---|
-||paramétre 2-10 Brake Function. Le frein CA|
-||surmagnétise le moteur pour obtenir un|
-||ralentissement contrôlé.|
-|Fin AMA OK|L'AMA a été réalisée avec succès.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Frein CA</td><td>[2] Frein CA est sélectionné au<br>paramétre 2-10 Brake Function. Le frein CA surmagnétise le moteur pour obtenir un ralentissement contrôlé.</td></tr>
+<tr><td>Fin AMA OK</td><td>L'AMA a été réalisée avec succès.</td></tr>
+</table>
+</div>
 
 <span id="page-44"></span>
 
-|AMA prêt|L'AMA est prête à commencer. Appuyer sur<br>[Hand On] pour démarrer.|Gel sortie|La référence distante est active et maintient la<br>vitesse actuelle.|
-|---|---|---|---|
-|AMA active|<br>Le processus d'AMA est en cours.||**•** <sup>[20] Gel sortie est sélectionné comme</sup>|
-|Freinage|Le hacheur de freinage est en fonctionnement.<br>L'énergie génératrice est absorbée par la<br>résistance de freinage.||fonction d'une entrée digitale (groupe de<br>paramètres 5-1* Entrées digitales). La borne<br>correspondante est active. La commande|
-|Freinage max.|Le hacheur de freinage est en fonctionnement.<br>La limite de puissance pour la résistance de<br>freinage définie auparamétre 2-12 Brake Power<br>||de vitesse n'est possible que via les<br>options de borne[21] Accélérationet[22]<br>Décélération.|
-||Limit (kW)est atteinte.||**•** <sup>La rampe de maintien est activée via la</sup>|
-|Roue libre|**•** <sup>La roue libre a été sélectionnée comme</sup><br>'||communication série.|
-||fonction dune entrée digitale (groupe de<br>paramètres 5-1* Entrées digitales). La borne<br>correspondante n'est pas raccordée.|Demande de gel|Un ordre de gel sortie a été donné, mais le<br>moteur reste arrêté jusqu'à la réception d'un<br>signal d'autorisation de marche.|
-||**•** <sup>Roue libre activée via la communication</sup><br>série.|Réf. Gel|[19] Gel référenceest choisi comme fonction<br>pour une entrée digitale (groupe de paramètres|
-|Décélération|[1] Décélération ctrléea été sélectionné au par.||5-1* Entrées digitales). La borne correspondante|
-|ctrlée|paramétre 14-10 Mains Failure.<br>**•** <sup>La tension secteur est inférieure à la valeur</sup><br>réglée auparamétre 14-11 Mains Voltage at<br>Mains Faulten cas de panne du secteur.||est active. Le variateur de fréquence enregistre<br>la référence effective. Le changement de<br>référence n'est possible que via les options de<br>borne[21] Accélérationet[22] Décélération.|
-||**•** <sup>Le variateur de fréquence fait décélérer le</sup><br>moteur à l'aide d'une rampe de décélé-<br>ration contrôlée.|Demande de<br>jogging|Un ordre de jogging a été donné, mais le<br>moteur reste arrêté jusqu'à la réception d'un<br>signal d'autorisation de marche via une entrée<br>digitale.|
-|Courant haut|Le courant de sortie du variateur de fréquence<br>est au-dessus de la limite réglée au<br>paramétre 4-51 Warning Current High.|Jogging|Le moteur fonctionne selon la programmation<br>duparamétre 3-19 Jog Speed [RPM].<br>**•** <sup>[14] Jogging a été sélectionné comme</sup>|
-|Courant bas|Le courant de sortie du variateur de fréquence<br>est au-dessous de la limite réglée au<br>paramétre 4-52 Warning Speed Low.||fonction pour une entrée digitale (groupe<br>de paramètres 5-1* Entrées digitales). La<br>borne correspondante (p. ex. borne 29) est|
-|Maintien CC|[1] Maintien CCest sélectionné au||active.|
-||paramétre 1-80 Function at Stopet un ordre<br>d'arrêt est actif. Le moteur est maintenu par<br>un courant CC réglé auparamétre 2-00 DC<br>Hold/Preheat Current.||**•** <sup>La fonction Jogging est activée via la</sup><br>communication série.<br>**•** <sup>La fonction Jogging est sélectionnée en</sup><br>|
-|Arrêt inj.CC|Le moteur est maintenu par un courant CC<br>(paramétre 2-01 DC Brake Current) pendant un<br>temps spécifié (paramétre 2-02 DC Braking||tant que réaction pour une fonction de<br>surveillance (p. ex. Pas de signal). La<br>fonction de surveillance est active.|
-||Time).<br>**•** <sup>La vitesse d'application du frein CC est</sup><br>atteinte auparamétre 2-03 DC Brake Cut In<br>Speed [RPM]et un ordre d'arrêt est actif.<br>**•** <sup>[5] Frein NF-CC est sélectionné comme</sup><br>fonction pour une entrée digitale (groupe|Test moteur|Auparamétre 1-80 Function at Stop, l'option[2]<br>Test moteurest sélectionnée. Un ordre d'arrêt<br>est actif. Pour s'assurer qu'un moteur est<br>connecté au variateur de fréquence, un<br>courant de test permanent est appliqué au<br>moteur.|
-||de paramètres 5-1* Entrées digitales). La<br>borne correspondante n'est pas active.<br>**•** <sup>Le frein CC est activé via la communication</sup><br>série.|Ctrl surtens.|Le contrôle de surtension est activé au<br>paramétre 2-17 Over-voltage Control,[2] Activé.<br>Le moteur raccordé fournit une énergie<br>génératrice au variateur de fréquence. Le<br>contrôle de surtension ajuste le rapport V/Hz|
-|Sign.retour ht|La somme de tous les retours actifs est<br>supérieure à la limite des retours définie au<br>paramétre 4-57 Warning Feedback High.||<br>pour faire tourner le moteur en mode contrôlé<br>et pour empêcher le variateur de fréquence<br>de disjoncter.|
-|Sign.retour bs|La somme de tous les retours actifs est<br>inférieure à la limite des retours définie au<br>paramétre 4-56 Warning Feedback Low.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>AMA prêt</td><td>L'AMA est prête à commencer. Appuyer sur [Hand On] pour démarrer.</td></tr>
+<tr><td>AMA active</td><td>Le processus d'AMA est en cours.</td></tr>
+<tr><td>Freinage</td><td>Le hacheur de freinage est en fonctionnement. L'énergie génératrice est absorbée par la résistance de freinage.</td></tr>
+<tr><td>Freinage max.</td><td>Le hacheur de freinage est en fonctionnement. La limite de puissance pour la résistance de freinage déﬁnie au paramétre 2-12 Brake Power Limit (kW) est atteinte.</td></tr>
+<tr><td>Roue libre</td><td><strong>•</strong> <sup>La roue libre a été sélectionnée comme</sup> fonction d'une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante n'est pas raccordée.<br><strong>•</strong> <sup>Roue libre activée via la communication</sup> série.</td></tr>
+<tr><td>Décélération ctrlée</td><td>[1] Décélération ctrlée a été sélectionné au par. paramétre 14-10 Mains Failure.<br><strong>•</strong> <sup>La tension secteur est inférieure à la valeur</sup> réglée au paramétre 14-11 Mains Voltage at Mains Fault en cas de panne du secteur.<br><strong>•</strong> <sup>Le variateur de fréquence fait décélérer le</sup> moteur à l'aide d'une rampe de décélé-ration contrôlée.</td></tr>
+<tr><td>Courant haut</td><td>Le courant de sortie du variateur de fréquence est au-dessus de la limite réglée au<br>paramétre 4-51 Warning Current High.</td></tr>
+<tr><td>Courant bas</td><td>Le courant de sortie du variateur de fréquence est au-dessous de la limite réglée au paramétre 4-52 Warning Speed Low.</td></tr>
+<tr><td>Maintien CC</td><td>[1] Maintien CC est sélectionné au<br>paramétre 1-80 Function at Stop et un ordre d'arrêt est actif. Le moteur est maintenu par un courant CC réglé au paramétre 2-00 DC Hold/Preheat Current.</td></tr>
+<tr><td>Arrêt inj.CC</td><td>Le moteur est maintenu par un courant CC (paramétre 2-01 DC Brake Current) pendant un temps spéciﬁé (paramétre 2-02 DC Braking Time).<br><strong>•</strong> <sup>La vitesse d'application du frein CC est</sup> atteinte au paramétre 2-03 DC Brake Cut In Speed [RPM] et un ordre d'arrêt est actif.<br><strong>•</strong> <sup>[5] Frein NF-CC est sélectionné comme</sup> fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante n'est pas active.<br><strong>•</strong> <sup>Le frein CC est activé via la communication</sup> série.</td></tr>
+<tr><td>Sign.retour ht</td><td>La somme de tous les retours actifs est supérieure à la limite des retours déﬁnie au paramétre 4-57 Warning Feedback High.</td></tr>
+<tr><td>Sign.retour bs</td><td>La somme de tous les retours actifs est inférieure à la limite des retours déﬁnie au paramétre 4-56 Warning Feedback Low.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Gel sortie</td><td>La référence distante est active et maintient la vitesse actuelle.<br><strong>•</strong> <sup>[20] Gel sortie est sélectionné comme</sup> fonction d'une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante est active. La commande de vitesse n'est possible que via les options de borne [21] Accélération et [22] Décélération.<br><strong>•</strong> <sup>La rampe de maintien est activée via la</sup> communication série.</td></tr>
+<tr><td>Demande de gel</td><td>Un ordre de gel sortie a été donné, mais le moteur reste arrêté jusqu'à la réception d'un signal d'autorisation de marche.</td></tr>
+<tr><td>Réf. Gel</td><td>[19] Gel référence est choisi comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante est active. Le variateur de fréquence enregistre la référence eﬀective. Le changement de référence n'est possible que via les options de borne [21] Accélération et [22] Décélération.</td></tr>
+<tr><td>Demande de jogging</td><td>Un ordre de jogging a été donné, mais le moteur reste arrêté jusqu'à la réception d'un signal d'autorisation de marche via une entrée digitale.</td></tr>
+<tr><td>Jogging</td><td>Le moteur fonctionne selon la programmation du paramétre 3-19 Jog Speed [RPM].<br><strong>•</strong> <sup>[14] Jogging a été sélectionné comme</sup> fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante (p. ex. borne 29) est active.<br><strong>•</strong> <sup>La fonction Jogging est activée via la</sup> communication série.<br><strong>•</strong> <sup>La fonction Jogging est sélectionnée en</sup> tant que réaction pour une fonction de surveillance (p. ex. Pas de signal). La fonction de surveillance est active.</td></tr>
+<tr><td>Test moteur</td><td>Au paramétre 1-80 Function at Stop, l'option [2] Test moteur est sélectionnée. Un ordre d'arrêt est actif. Pour s'assurer qu'un moteur est connecté au variateur de fréquence, un courant de test permanent est appliqué au moteur.</td></tr>
+<tr><td>Ctrl surtens.</td><td>Le contrôle de surtension est activé au paramétre 2-17 Over-voltage Control, [2] Activé. Le moteur raccordé fournit une énergie génératrice au variateur de fréquence. Le contrôle de surtension ajuste le rapport V/Hz pour faire tourner le moteur en mode contrôlé et pour empêcher le variateur de fréquence de disjoncter.</td></tr>
+</table>
+</div>
 
 <span id="page-45"></span>
 
-|Pas tension|(Uniquement sur les variateurs de fréquence<br>avec alimentation 24 V externe installée).<br>L'alimentation secteur du variateur de<br>fréquence a été coupée et la carte de<br>commande est alimentée par l'alimentation 24<br>V externe.||En attente<br>Retard démar.|En mode Auto On, le variateur de fréquence<br>démarre le moteur avec un signal de<br>démarrage via une entrée digitale ou la<br>communication série.<br>Au paramétre 1-71 Start Delay , une tempori-<br>sation pour le démarrage est déﬁnie. Un ordre|
-|---|---|---|---|---|
-|Mode protect.|Le mode de protection est actif. L'unité a<br>détecté un état critique (surcourant ou<br>surtension).<br>**•** Pour éviter un déclenchement, la<br>**•** Si cela est possible, le mode de protection<br>**•** Le mode de protection peut être restreint|fréquence de commutation est réduite à 4<br>kHz.<br>se termine après environ 10 s.<br>au paramétre 14-26 Trip Delay at Inverter<br>Fault .|Démar. av./ar.<br>Arrêt|de démarrage est activé et le moteur démarre<br>une fois que la temporisation de démarrage<br>expire.<br>[12] Marche sens hor. et [13] Marche sens<br>antihor. ont été sélectionnés comme options<br>de deux entrées digitales diﬀérentes ( groupe<br>de paramètres 5-1* Entrées digitales ). Le moteur<br>démarre en avant ou en arrière selon la borne<br>qui est activée.<br>Le variateur de fréquence a reçu un ordre<br>d'arrêt par le biais du LCP, d'une entrée<br>digitale ou de la communication série.|
-|Arrêt rapide|Le moteur décélère en utilisant le<br>paramétre 3-81 Quick Stop Ramp Time .<br>**•** [4] Arrêt rapide NF est choisi comme<br>**•** La fonction d'arrêt rapide a été activée via|fonction d'une entrée digitale ( groupe de<br>paramètres 5-1* Entrée digitales ). La borne<br>correspondante n'est pas active.<br>la communication série.|Arrêt<br>Alarme<br>verrouillée|Une alarme s'est produite et le moteur est<br>arrêté. Une fois que la cause de l'alarme a été<br>éliminée, le variateur de fréquence peut être<br>réinitialisé manuellement en appuyant sur la<br>touche [Reset] ou à distance via les bornes de<br>commande ou la communication série.<br>Une alarme s'est produite et le moteur est<br>arrêté. Une fois que la cause de l'alarme a été<br>éliminée, le variateur de fréquence doit être|
-|Marche rampe|Le moteur accélère/décélère à l'aide de la<br>rampe d'accélération/décélération active. La<br>référence, une valeur limite ou un arrêt n'a pas<br>encore été atteint.|||éteint puis rallumé. Le variateur de fréquence<br>peut être réinitialisé manuellement en<br>appuyant sur la touche [Reset] ou à distance<br>via les bornes de commande ou la communi-|
-|Réf. haute|La somme de toutes les références actives est<br>supérieure à la limite de référence déﬁnie au<br>paramétre 4-55 Warning Reference High .||**Tableau 7.3 État d'exploitation**|cation série.|
-|Réf. basse|La somme de toutes les références actives est<br>inférieure à la limite de référence déﬁnie au<br>paramétre 4-54 Warning Reference Low .||**AVIS!**<br>**En mode auto/distant, le variateur de fréquence**||
-|F.sur réf|Le variateur de fréquence fonctionne dans la<br>plage de référence. La valeur du signal de||**nécessite des ordres externes pour réaliser les fonctions.**||
-|Demande de fct|retour correspond à la valeur de consigne.<br>Un ordre de démarrage a été donné, mais le<br>moteur reste arrêté jusqu'à la réception d'un<br>signal d'autorisation de marche via une entrée||7.3 Types d'avertissement et d'alarme<br>**Avertissements**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Pas tension</td><td>(Uniquement sur les variateurs de fréquence avec alimentation 24 V externe installée). L'alimentation secteur du variateur de fréquence a été coupée et la carte de commande est alimentée par l'alimentation 24 V externe.</td></tr>
+<tr><td>Mode protect.</td><td>Le mode de protection est actif. L'unité a détecté un état critique (surcourant ou surtension).<br><strong>•</strong> <sup>Pour éviter un déclenchement, la</sup> fréquence de commutation est réduite à 4 kHz.<br><strong>•</strong> <sup>Si cela est possible, le mode de protection</sup> se termine après environ 10 s.<br><strong>•</strong> <sup>Le mode de protection peut être restreint</sup> au paramétre 14-26 Trip Delay at Inverter Fault.</td></tr>
+<tr><td>Arrêt rapide</td><td>Le moteur décélère en utilisant le<br>paramétre 3-81 Quick Stop Ramp Time.<br><strong>•</strong> <sup>[4] Arrêt rapide NF est choisi comme</sup> fonction d'une entrée digitale (groupe de paramètres 5-1* Entrée digitales). La borne correspondante n'est pas active.<br><strong>•</strong> <sup>La fonction d'arrêt rapide a été activée via</sup> la communication série.</td></tr>
+<tr><td>Marche rampe</td><td>Le moteur accélère/décélère à l'aide de la rampe d'accélération/décélération active. La référence, une valeur limite ou un arrêt n'a pas encore été atteint.</td></tr>
+<tr><td>Réf. haute</td><td>La somme de toutes les références actives est supérieure à la limite de référence déﬁnie au paramétre 4-55 Warning Reference High.</td></tr>
+<tr><td>Réf. basse</td><td>La somme de toutes les références actives est inférieure à la limite de référence déﬁnie au paramétre 4-54 Warning Reference Low.</td></tr>
+<tr><td>F.sur réf</td><td>Le variateur de fréquence fonctionne dans la plage de référence. La valeur du signal de retour correspond à la valeur de consigne.</td></tr>
+<tr><td>Demande de fct</td><td>Un ordre de démarrage a été donné, mais le moteur reste arrêté jusqu'à la réception d'un signal d'autorisation de marche via une entrée digitale.</td></tr>
+<tr><td>Fonctionne</td><td>Le variateur de fréquence fait tourner le moteur.</td></tr>
+<tr><td>Mode veille</td><td>La fonction d'économie d'énergie est activée. Le moteur s'est arrêté mais il redémarre automatiquement lorsque nécessaire.</td></tr>
+<tr><td>Vit. haute</td><td>La vitesse du moteur est supérieure à la valeur réglée au paramétre 4-53 Warning Speed High.</td></tr>
+<tr><td>Vit. basse</td><td>La vitesse du moteur est inférieure à la valeur réglée au paramétre 4-52 Warning Speed Low.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>En attente</td><td>En mode Auto On, le variateur de fréquence démarre le moteur avec un signal de démarrage via une entrée digitale ou la communication série.</td></tr>
+<tr><td>Retard démar.</td><td>Au paramétre 1-71 Start Delay, une tempori-sation pour le démarrage est déﬁnie. Un ordre de démarrage est activé et le moteur démarre une fois que la temporisation de démarrage expire.</td></tr>
+<tr><td>Démar. av./ar.</td><td>[12] Marche sens hor. et [13] Marche sens antihor. ont été sélectionnés comme options de deux entrées digitales diﬀérentes (groupe de paramètres 5-1* Entrées digitales). Le moteur démarre en avant ou en arrière selon la borne qui est activée.</td></tr>
+<tr><td>Arrêt</td><td>Le variateur de fréquence a reçu un ordre d'arrêt par le biais du LCP, d'une entrée digitale ou de la communication série.</td></tr>
+<tr><td>Arrêt</td><td>Une alarme s'est produite et le moteur est arrêté. Une fois que la cause de l'alarme a été éliminée, le variateur de fréquence peut être réinitialisé manuellement en appuyant sur la touche [Reset] ou à distance via les bornes de commande ou la communication série.</td></tr>
+<tr><td>Alarme verrouillée</td><td>Une alarme s'est produite et le moteur est arrêté. Une fois que la cause de l'alarme a été éliminée, le variateur de fréquence doit être éteint puis rallumé. Le variateur de fréquence peut être réinitialisé manuellement en appuyant sur la touche [Reset] ou à distance via les bornes de commande ou la communi-cation série.</td></tr>
+</table>
+</div>
 
 Un avertissement est émis lorsqu'une situation d'alarme est imminente ou lorsqu'une condition de fonctionnement anormale est présente. Un avertissement s'efface de luimême lorsque la condition anormale est supprimée.
 
-||digitale.||||
-|---|---|---|---|---|
-|Fonctionne|Le variateur de fréquence fait tourner le<br>moteur.||||
-|Mode veille|La fonction d'économie d'énergie est activée.<br>Le moteur s'est arrêté mais il redémarre<br>automatiquement lorsque nécessaire.||**Alarmes**<br>Une alarme signale une erreur qui nécessite une attention||
-|Vit. haute|La vitesse du moteur est supérieure à la valeur<br>réglée au paramétre 4-53 Warning Speed High .||particulière immédiatement. La panne déclenche toujours<br>un arrêt ou une alarme verrouillée. Réinitialiser le système||
-|Vit. basse|La vitesse du moteur est inférieure à la valeur<br>réglée au paramétre 4-52 Warning Speed Low .||après une alarme.<br>**Arrêt**||
+||digitale.||
+|---|---|---|
+|Fonctionne|Le variateur de fréquence fait tourner le<br>moteur.||
+|Mode veille|La fonction d'économie d'énergie est activée.<br>Le moteur s'est arrêté mais il redémarre<br>automatiquement lorsque nécessaire.|**Alarmes**<br>Une alarme signale une erreur qui nécessite une attention|
+|Vit. haute|La vitesse du moteur est supérieure à la valeur<br>réglée au paramétre 4-53 Warning Speed High .|particulière immédiatement. La panne déclenche toujours<br>un arrêt ou une alarme verrouillée. Réinitialiser le système|
+|Vit. basse|La vitesse du moteur est inférieure à la valeur<br>réglée au paramétre 4-52 Warning Speed Low .|après une alarme.<br>**Arrêt**|
 
 Une alarme est émise lorsque le variateur de fréquence est déclenché, c'est-à-dire lorsque le variateur suspend son fonctionnement pour éviter toute détérioration du système. Le moteur tourne en roue libre jusqu'à l'arrêt. La logique du variateur de fréquence continue à fonctionner
 
@@ -504,75 +532,85 @@ Lorsqu'une erreur interne se produit, un numéro de code défini dans le Tableau
 
 Contacter le fournisseur Danfoss ou le service technique de Danfoss, si nécessaire. Noter le numéro de code pour faciliter le dépannage ultérieur.
 
-|**Numéro**|**Texte**|
-|---|---|
-|0|Impossible d'initialiser le port série. Contacter le<br>fournisseur Danfoss ou le service technique<br>Danfoss.|
-|256–258|Données EEPROM de puissance incorrectes ou<br>obsolètes.|
-|512|Les données EEPROM de la carte de commande<br>sont incorrectes ou obsolètes.|
-|513|Temporisation de communication lecture données<br>EEPROM.|
-|514|Temporisation de communication lecture données<br>EEPROM.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Texte</strong></th></tr>
+<tr><td>0</td><td>Impossible d'initialiser le port série. Contacter le fournisseur Danfoss ou le service technique Danfoss.</td></tr>
+<tr><td>256–258</td><td>Données EEPROM de puissance incorrectes ou obsolètes.</td></tr>
+<tr><td>512</td><td>Les données EEPROM de la carte de commande sont incorrectes ou obsolètes.</td></tr>
+<tr><td>513</td><td>Temporisation de communication lecture données EEPROM.</td></tr>
+<tr><td>514</td><td>Temporisation de communication lecture données EEPROM.</td></tr>
+</table>
+</div>
 
-|**Numéro**<br>515|**Texte**<br>Le contrôle orienté application ne peut pas<br>reconnaître les données EEPROM.|
-|---|---|
-|516|Impossible d'écrire sur l'EEPROM en raison d'un<br>ordre d'écriture en cours.|
-|517|Ordre d'écriture sous temporisation.|
-|518|Erreur d'EEPROM.|
-|519|Données de code à barres manquantes ou non<br>valides dans l'EEPROM.|
-|783|Valeur du paramètre hors limites min./max.|
-|1024–1279|Échec de l'envoi du télégramme CAN.|
-|1281|Temporisation clignotante du processeur de signal<br>numérique.|
-|1282|Incompatibilité de version du logiciel de micro<br>puissance.|
-|1283|Incompatibilité de version des données EEPROM<br>de puissance.|
-|1284|Impossible de lire la version logicielle du<br>processeur de signal numérique.|
-|1299|Logiciel option A trop ancien.|
-|1300|Logiciel option B trop ancien.|
-|1301|Logiciel option C0 trop ancien.|
-|1302|Logiciel option C1 trop ancien.|
-|1315|Logiciel option A non pris en charge (non<br>autorisé).|
-|1316|Logiciel option B non pris en charge (non<br>autorisé).|
-|1317|Logiciel option C0 non pris en charge (non<br>autorisé).|
-|1318|Logiciel option C1 non pris en charge (non<br>autorisé).|
-|1379|Pas de réponse de l'option A lors du calcul de la<br>version plateforme.|
-|1380|Pas de réponse de l'option B lors du calcul de la<br>version plateforme.|
-|1381|Pas de réponse de l'option C0 lors du calcul de la<br>version plateforme.|
-|1382|Pas de réponse de l'option C1 lors du calcul de la<br>version plateforme.|
-|1536|Enregistrement d'une exception dans le contrôle<br>orienté application. Inscription d'informations de<br>débogage dans le LCP.|
-|1792|Chien de garde DSP actif. Débogage des données<br>partie puissance, transfert incorrect des données<br>de contrôle orienté moteur.|
-|2049|Redémarrage des données de puissance.|
-|2064–2072|H081x : l'option de l'emplacement x a redémarré.|
-|2080–2088|<br>H082x : l'option de l'emplacement x a émis une<br>demande d'attente de mise sous tension.|
-|2096–2104|H983x : l'option de l'emplacement x a émis une|
-||demande d'attente légale de mise sous tension.|
-|2304|Impossible de lire des données de l'EEPROM de<br>puissance.|
-|2305<br>2314|Absence version logicielle unité alim.<br>Absence de données de l'unité alim.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Texte</strong></th></tr>
+<tr><td>515</td><td>Le contrôle orienté application ne peut pas reconnaître les données EEPROM.</td></tr>
+<tr><td>516</td><td>Impossible d'écrire sur l'EEPROM en raison d'un ordre d'écriture en cours.</td></tr>
+<tr><td>517</td><td>Ordre d'écriture sous temporisation.</td></tr>
+<tr><td>518</td><td>Erreur d'EEPROM.</td></tr>
+<tr><td>519</td><td>Données de code à barres manquantes ou non valides dans l'EEPROM.</td></tr>
+<tr><td>783</td><td>Valeur du paramètre hors limites min./max.</td></tr>
+<tr><td>1024–1279</td><td>Échec de l'envoi du télégramme CAN.</td></tr>
+<tr><td>1281</td><td>Temporisation clignotante du processeur de signal numérique.</td></tr>
+<tr><td>1282</td><td>Incompatibilité de version du logiciel de micro puissance.</td></tr>
+<tr><td>1283</td><td>Incompatibilité de version des données EEPROM de puissance.</td></tr>
+<tr><td>1284</td><td>Impossible de lire la version logicielle du processeur de signal numérique.</td></tr>
+<tr><td>1299</td><td>Logiciel option A trop ancien.</td></tr>
+<tr><td>1300</td><td>Logiciel option B trop ancien.</td></tr>
+<tr><td>1301</td><td>Logiciel option C0 trop ancien.</td></tr>
+<tr><td>1302</td><td>Logiciel option C1 trop ancien.</td></tr>
+<tr><td>1315</td><td>Logiciel option A non pris en charge (non autorisé).</td></tr>
+<tr><td>1316</td><td>Logiciel option B non pris en charge (non autorisé).</td></tr>
+<tr><td>1317</td><td>Logiciel option C0 non pris en charge (non autorisé).</td></tr>
+<tr><td>1318</td><td>Logiciel option C1 non pris en charge (non autorisé).</td></tr>
+<tr><td>1379</td><td>Pas de réponse de l'option A lors du calcul de la version plateforme.</td></tr>
+<tr><td>1380</td><td>Pas de réponse de l'option B lors du calcul de la version plateforme.</td></tr>
+<tr><td>1381</td><td>Pas de réponse de l'option C0 lors du calcul de la version plateforme.</td></tr>
+<tr><td>1382</td><td>Pas de réponse de l'option C1 lors du calcul de la version plateforme.</td></tr>
+<tr><td>1536</td><td>Enregistrement d'une exception dans le contrôle orienté application. Inscription d'informations de débogage dans le LCP.</td></tr>
+<tr><td>1792</td><td>Chien de garde DSP actif. Débogage des données partie puissance, transfert incorrect des données de contrôle orienté moteur.</td></tr>
+<tr><td>2049</td><td>Redémarrage des données de puissance.</td></tr>
+<tr><td>2064–2072</td><td>H081x : l'option de l'emplacement x a redémarré.</td></tr>
+<tr><td>2080–2088</td><td>H082x : l'option de l'emplacement x a émis une demande d'attente de mise sous tension.</td></tr>
+<tr><td>2096–2104</td><td>H983x : l'option de l'emplacement x a émis une demande d'attente légale de mise sous tension.</td></tr>
+<tr><td>2304</td><td>Impossible de lire des données de l'EEPROM de puissance.</td></tr>
+<tr><td>2305</td><td>Absence version logicielle unité alim.</td></tr>
+<tr><td>2314</td><td>Absence de données de l'unité alim.</td></tr>
+</table>
+</div>
 
 <span id="page-51"></span>
 
-|**Numéro**|**Texte**|
-|---|---|
-|2315|Absence version logicielle unité alim.|
-|2316|Absence Io_statepage (page d'état E/S) de l'unité<br>alim.|
-|2324|La configuration de la carte de puissance est<br>déterminée comme étant incorrecte à la mise sous<br>tension.|
-|2325|Une carte de puissance a cessé de communiquer<br>lors de l'application de l'alimentation principale.|
-|2326|La configuration de la carte de puissance est<br>déterminée comme étant incorrecte après le délai<br>d'enregistrement des cartes de puissance.|
-|2327|Le nombre d'emplacements de cartes de puissance<br>enregistrés comme présents est trop élevé.|
-|2330|Les informations de puissance entre les cartes ne<br>sont pas cohérentes|
-|2561|Aucune communication de DSP vers ATACD.|
-|2562|Aucune communication de ATACD vers DSP (état<br>en cours de fonctionnement).|
-|2816|Dépassement de pile du module de carte de<br>commande.|
-|2817|Tâches lentes du programmateur.|
-|2818|Tâches rapides.|
-|2819|Fil paramètre.|
-|2820|Dépassement de pile LCP.|
-|2821|Dépassement port série.|
-|2822|Dépassement port USB.|
-|2836|cfListMempool trop petit.|
-|3072–5122|Valeur de paramètre hors limites.|
-|5123|Option A : matériel incompatible avec celui de la<br>carte de commande|
-|5124|Option B : matériel incompatible avec celui de la<br>carte de commande|
-|5125|Option C0 : matériel incompatible avec celui de la<br>carte de commande|
-|5126|Option C1 : matériel incompatible avec celui de la<br>carte de commande|
-|5376–6231|Mémoire insuff.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Texte</strong></th></tr>
+<tr><td>2315</td><td>Absence version logicielle unité alim.</td></tr>
+<tr><td>2316</td><td>Absence Io_statepage (page d'état E/S) de l'unité alim.</td></tr>
+<tr><td>2324</td><td>La conﬁguration de la carte de puissance est déterminée comme étant incorrecte à la mise sous tension.</td></tr>
+<tr><td>2325</td><td>Une carte de puissance a cessé de communiquer lors de l'application de l'alimentation principale.</td></tr>
+<tr><td>2326</td><td>La conﬁguration de la carte de puissance est déterminée comme étant incorrecte après le délai d'enregistrement des cartes de puissance.</td></tr>
+<tr><td>2327</td><td>Le nombre d'emplacements de cartes de puissance enregistrés comme présents est trop élevé.</td></tr>
+<tr><td>2330</td><td>Les informations de puissance entre les cartes ne sont pas cohérentes</td></tr>
+<tr><td>2561</td><td>Aucune communication de DSP vers ATACD.</td></tr>
+<tr><td>2562</td><td>Aucune communication de ATACD vers DSP (état en cours de fonctionnement).</td></tr>
+<tr><td>2816</td><td>Dépassement de pile du module de carte de commande.</td></tr>
+<tr><td>2817</td><td>Tâches lentes du programmateur.</td></tr>
+<tr><td>2818</td><td>Tâches rapides.</td></tr>
+<tr><td>2819</td><td>Fil paramètre.</td></tr>
+<tr><td>2820</td><td>Dépassement de pile LCP.</td></tr>
+<tr><td>2821</td><td>Dépassement port série.</td></tr>
+<tr><td>2822</td><td>Dépassement port USB.</td></tr>
+<tr><td>2836</td><td>cfListMempool trop petit.</td></tr>
+<tr><td>3072–5122</td><td>Valeur de paramètre hors limites.</td></tr>
+<tr><td>5123</td><td>Option A : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5124</td><td>Option B : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5125</td><td>Option C0 : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5126</td><td>Option C1 : matériel incompatible avec celui de la carte de commande</td></tr>
+<tr><td>5376–6231</td><td>Mémoire insuﬀ.</td></tr>
+</table>
+</div>
 
 **Tableau 7.4 Numéros de code des erreurs internes**
 
@@ -861,36 +899,40 @@ La carte de puissance ou d'autres composants ont été remplacés et le code de 
 
 <span id="page-55"></span>
 
-|**Symptôme**|**Cause possible**<br>|**Test**<br>i|**Solution**<br>|
-|---|---|---|---|
-||Limite de rotation du moteur|Vérifier que leparamétre 4-10 Motor Speed<br>Directionest correctement programmé.|Programmer les réglages corrects.|
-|Moteur<br>tournant dans<br>le mauvais<br>|Signal d'inversion actif|Vérifier si un ordre d'inversion est<br>programmé pour la borne augroupe de<br>paramètres 5-1* Entrées digitales.|Désactiver le signal d'inversion.|
-|sens|Connexion des phases moteur<br>incorrecte|–|Voir lechapitre 5.5 Contrôle de la rotation<br>du moteur.|
-|Moteur|Les limites de fréquence sont<br>mal réglées.|Vérifier les limites de sortie aux<br>paramétre 4-13 Motor Speed High Limit<br>[RPM],paramétre 4-14 Motor Speed High<br>Limit [Hz]etparamétre 4-19 Max Output<br>Freuenc|Programmer les bonnes limites.|
-|n'atteignant<br>pas la vitesse<br>maximale|Le signal d'entrée de référence<br>est mal mis à l'échelle.|qy.<br>Vérifier la mise à l'échelle du signal d'entrée<br>de référence dans legroupe de paramètres<br>6-0* Mode E/S ana.et legroupe de<br>paramètres 3-1* Consignes.Vérifier les<br>limites de référence dans legroupe de<br>paramètres 3-0* Limites de réf.|Programmer les réglages corrects.|
-|Vitesse du<br>moteur<br>instable|Réglages des paramètres<br>éventuellement incorrects|<br>Vérifier les réglages de tous les paramètres<br>du moteur, y compris tous les réglages de<br>compensation du moteur. Pour le fonction-<br>nement en boucle fermée, contrôler les<br>réglages PID.|Vérifier les réglages dugroupe de<br>paramètres 1-6-* Proc.dépend. charge. Pour<br>le fonctionnement en boucle fermée,<br>contrôler les réglages dugroupe de<br>paramètres 20-0* Retour.|
-|Le moteur<br>tourne de<br>façon<br>irrégulière|Surmagnétisation possible|Rechercher les réglages incorrects du<br>moteur dans tous les paramètres du<br>moteur.|Vérifier les réglages du moteur dans les<br>groupes de paramètres 1-2* Données moteur,<br>1-3* Données av. moteuret1-5* Proc.indép.<br>charge.|
-|Le moteur ne<br>freine pas|Éventuels réglages incorrects au<br>niveau des paramètres de<br>freinage Rampes de décélé-<br>ration possiblement trop<br>courtes.|Vérifier les paramètres de freinage. Vérifier<br>les réglages du temps de rampe.|Vérifier lesgroupes de paramètres 2-0*<br>Frein-CCet3-0* Limites de réf.|
-||Court-circuit phase à phase|Court-circuit entre phases du moteur ou du<br>panneau. Rechercher de possibles courts-<br>circuits sur les phases du moteur et du<br>panneau.|Éliminer les courts-circuits détectés.|
-|Fusibles<br>d'alimentation<br>ouverts ou<br>déclen-<br>chement du<br>disjoncteur|Surcharge moteur|Le moteur est en surcharge pour l'appli-<br>cation.|Effectuer un test de démarrage et vérifier<br>que le courant du moteur figure dans les<br>spécifications. Si le courant du moteur<br>dépasse le courant de pleine charge de la<br>plaque signalétique, le moteur ne peut<br>fonctionner qu'avec une charge réduite.<br>Examiner les spécifications pour l'appli-<br>cation.|
-||Connexions desserrées|Procéder à une vérification avant le<br>démarrage pour rechercher les éventuelles<br>connexions desserrées.|Serrer les connexions desserrées.|
-|Déséquilibre<br>du courant|Problème lié à l'alimentation<br>secteur (voir la description de<br>l'alarme 4, Perte de phase<br>secteur).|<br>Décaler les fils de l'alimentation d'entrée<br>d'une position sur le variateur de<br>fréquence : A sur B, B sur C, C sur A.|Si le déséquilibre de la colonne suit le fil, il<br>s'agit d'un problème de puissance.<br>Contrôler l'alimentation secteur.|
-|secteur<br>supérieur à<br>3 %|Problème lié au variateur de<br>fréquence|Décaler les fils de l'alimentation d'entrée<br>d'une position sur le variateur de<br>fréquence : A sur B, B sur C, C sur A.|Si le déséquilibre de colonne reste sur la<br>même borne d'entrée, il s'agit d'un<br>problème dans l'unité. Contacter le<br>fournisseur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Symptôme</strong></th><th><strong>Cause possible</strong></th><th><strong>Test</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td rowspan="3">Moteur tournant dans le mauvais sens</td><td>Limite de rotation du moteur</td><td>Vériﬁer que le paramétre 4-10 Motor Speed Direction est correctement programmé.</td><td>Programmer les réglages corrects.</td></tr>
+<tr><td>Signal d'inversion actif</td><td>Vériﬁer si un ordre d'inversion est programmé pour la borne au groupe de paramètres 5-1* Entrées digitales.</td><td>Désactiver le signal d'inversion.</td></tr>
+<tr><td>Connexion des phases moteur incorrecte</td><td>–</td><td>Voir le chapitre 5.5 Contrôle de la rotation du moteur.</td></tr>
+<tr><td rowspan="2">Moteur n'atteignant pas la vitesse maximale</td><td>Les limites de fréquence sont mal réglées.</td><td>Vériﬁer les limites de sortie aux<br>paramétre 4-13 Motor Speed High Limit [RPM], paramétre 4-14 Motor Speed High Limit [Hz] et paramétre 4-19 Max Output Frequency.</td><td>Programmer les bonnes limites.</td></tr>
+<tr><td>Le signal d'entrée de référence est mal mis à l'échelle.</td><td>Vériﬁer la mise à l'échelle du signal d'entrée de référence dans le groupe de paramètres 6-0* Mode E/S ana. et le groupe de paramètres 3-1* Consignes. Vériﬁer les limites de référence dans le groupe de paramètres 3-0* Limites de réf.</td><td>Programmer les réglages corrects.</td></tr>
+<tr><td>Vitesse du moteur instable</td><td>Réglages des paramètres éventuellement incorrects</td><td>Vériﬁer les réglages de tous les paramètres du moteur, y compris tous les réglages de compensation du moteur. Pour le fonction-nement en boucle fermée, contrôler les réglages PID.</td><td>Vériﬁer les réglages du groupe de paramètres 1-6-* Proc.dépend. charge. Pour le fonctionnement en boucle fermée, contrôler les réglages du groupe de paramètres 20-0* Retour.</td></tr>
+<tr><td>Le moteur tourne de façon irrégulière</td><td>Surmagnétisation possible</td><td>Rechercher les réglages incorrects du moteur dans tous les paramètres du moteur.</td><td>Vériﬁer les réglages du moteur dans les groupes de paramètres 1-2* Données moteur, 1-3* Données av. moteur et 1-5* Proc.indép. charge.</td></tr>
+<tr><td>Le moteur ne freine pas</td><td>Éventuels réglages incorrects au niveau des paramètres de freinage Rampes de décélé-ration possiblement trop courtes.</td><td>Vériﬁer les paramètres de freinage. Vériﬁer les réglages du temps de rampe.</td><td>Vériﬁer les groupes de paramètres 2-0* Frein-CC et 3-0* Limites de réf.</td></tr>
+<tr><td rowspan="3">Fusibles d'alimentation ouverts ou déclen-chement du disjoncteur</td><td>Court-circuit phase à phase</td><td>Court-circuit entre phases du moteur ou du panneau. Rechercher de possibles courts-circuits sur les phases du moteur et du panneau.</td><td>Éliminer les courts-circuits détectés.</td></tr>
+<tr><td>Surcharge moteur</td><td>Le moteur est en surcharge pour l'appli-cation.</td><td>Eﬀectuer un test de démarrage et vériﬁer que le courant du moteur ﬁgure dans les spéciﬁcations. Si le courant du moteur dépasse le courant de pleine charge de la plaque signalétique, le moteur ne peut fonctionner qu'avec une charge réduite. Examiner les spéciﬁcations pour l'appli-cation.</td></tr>
+<tr><td>Connexions desserrées</td><td>Procéder à une vériﬁcation avant le démarrage pour rechercher les éventuelles connexions desserrées.</td><td>Serrer les connexions desserrées.</td></tr>
+<tr><td rowspan="2">Déséquilibre du courant secteur supérieur à<br>3 %</td><td>Problème lié à l'alimentation secteur (voir la description de l'alarme 4, Perte de phase secteur).</td><td>Décaler les ﬁls de l'alimentation d'entrée d'une position sur le variateur de fréquence : A sur B, B sur C, C sur A.</td><td>Si le déséquilibre de la colonne suit le ﬁl, il s'agit d'un problème de puissance. Contrôler l'alimentation secteur.</td></tr>
+<tr><td>Problème lié au variateur de fréquence</td><td>Décaler les ﬁls de l'alimentation d'entrée d'une position sur le variateur de fréquence : A sur B, B sur C, C sur A.</td><td>Si le déséquilibre de colonne reste sur la même borne d'entrée, il s'agit d'un problème dans l'unité. Contacter le fournisseur.</td></tr>
+</table>
+</div>
 
 <span id="page-56"></span>
 
-|**Symptôme**|**Cause possible**|**Test**|**Solution**|
-|---|---|---|---|
-|Déséquilibre<br>du courant du<br>|Problème avec le moteur ou le<br>câblage du moteur|Décaler les câbles du moteur de sortie<br>d'une position : U sur V, V sur W, W sur U.|Si le déséquilibre de la colonne suit le fil,<br>le problème se trouve dans le moteur ou<br>le câblage du moteur. Vérifier le moteur et<br>le câblage du moteur.|
-|moteur<br>supérieur à<br>3 %|Problème lié au variateur de<br>fréquence|Décaler les câbles du moteur de sortie<br>d'une position : U sur V, V sur W, W sur U.|Si le déséquilibre de colonne reste sur la<br>même borne de sortie, il s'agit d'un<br>problème dans le variateur de fréquence.<br>Contacter le fournisseur Danfoss.|
-|Problèmes<br>d'accélération<br>du variateur<br>de fréquence|Les données du moteur n'ont<br>pas été correctement saisies.|Si des avertissements ou des alarmes se<br>produisent, voir lechapitre 7.4 Liste des<br>avertissements et alarmes.<br>Vérifier que les données du moteur ont été<br>correctement saisies.|Augmenter le temps de rampe d'accélé-<br>ration auparamétre 3-41 Ramp 1 Ramp Up<br>Time. Augmenter la limite de courant au<br>paramétre 4-18 Current Limit. Augmenter la<br>limite de couple auparamétre 4-16 Torque<br>Limit Motor Mode.|
-|Problèmes de<br>décélération<br>du variateur<br>de fréquence|Les données du moteur n'ont<br>pas été correctement saisies|Si des avertissements ou des alarmes se<br>produisent, voir lechapitre 7.4 Liste des<br>avertissements et alarmes.<br>Vérifier que les données du moteur ont été<br>correctement saisies.|Augmenter le temps de rampe de décélé-<br>ration auparamétre 3-42 Ramp 1 Ramp<br>Down Time. Activer le contrôle de<br>surtension auparamétre 2-17 Over-voltage<br>Control.|
-||Résonances|Fréquences critiques de bipasse à l'aide des<br>paramètres dugroupe 4-6* Bipasse vit.|Vérifier si le bruit et/ou la vibration ont été<br>réduits à une limite acceptable.|
-|||Désactiver la surmodulation au||
-|Bruit||paramétre 14-03 Overmodulation.||
-|acoustique ou||Modifier le type de modulation et la||
-|vibration||fréquence dans legroupe de paramètres<br>14-0* Commut. onduleur.||
-|||Augmenter l'atténuation des résonances au<br>paramétre 1-64 Resonance Damping.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Symptôme</strong></th><th><strong>Cause possible</strong></th><th><strong>Test</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td rowspan="2">Déséquilibre du courant du moteur supérieur à<br>3 %</td><td>Problème avec le moteur ou le câblage du moteur</td><td>Décaler les câbles du moteur de sortie d'une position : U sur V, V sur W, W sur U.</td><td>Si le déséquilibre de la colonne suit le ﬁl, le problème se trouve dans le moteur ou le câblage du moteur. Vériﬁer le moteur et le câblage du moteur.</td></tr>
+<tr><td>Problème lié au variateur de fréquence</td><td>Décaler les câbles du moteur de sortie d'une position : U sur V, V sur W, W sur U.</td><td>Si le déséquilibre de colonne reste sur la même borne de sortie, il s'agit d'un problème dans le variateur de fréquence. Contacter le fournisseur Danfoss.</td></tr>
+<tr><td>Problèmes d'accélération du variateur de fréquence</td><td>Les données du moteur n'ont pas été correctement saisies.</td><td>Si des avertissements ou des alarmes se produisent, voir le chapitre 7.4 Liste des avertissements et alarmes.<br>Vériﬁer que les données du moteur ont été correctement saisies.</td><td>Augmenter le temps de rampe d'accélé-ration au paramétre 3-41 Ramp 1 Ramp Up Time. Augmenter la limite de courant au paramétre 4-18 Current Limit. Augmenter la limite de couple au paramétre 4-16 Torque Limit Motor Mode.</td></tr>
+<tr><td>Problèmes de décélération du variateur de fréquence</td><td>Les données du moteur n'ont pas été correctement saisies</td><td>Si des avertissements ou des alarmes se produisent, voir le chapitre 7.4 Liste des avertissements et alarmes.<br>Vériﬁer que les données du moteur ont été correctement saisies.</td><td>Augmenter le temps de rampe de décélé-ration au paramétre 3-42 Ramp 1 Ramp Down Time. Activer le contrôle de surtension au paramétre 2-17 Over-voltage Control.</td></tr>
+<tr><td rowspan="4">Bruit acoustique ou vibration</td><td rowspan="4">Résonances</td><td>Fréquences critiques de bipasse à l'aide des paramètres du groupe 4-6* Bipasse vit.</td><td rowspan="4">Vériﬁer si le bruit et/ou la vibration ont été réduits à une limite acceptable.</td></tr>
+<tr><td>Désactiver la surmodulation au<br>paramétre 14-03 Overmodulation.</td></tr>
+<tr><td>Modiﬁer le type de modulation et la fréquence dans le groupe de paramètres 14-0* Commut. onduleur.</td></tr>
+<tr><td>Augmenter l'atténuation des résonances au paramétre 1-64 Resonance Damping.</td></tr>
+</table>
+</div>
 
 **Tableau 7.5 Dépannage**
 

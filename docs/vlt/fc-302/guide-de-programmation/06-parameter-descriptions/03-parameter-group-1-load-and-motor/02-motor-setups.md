@@ -40,13 +40,16 @@ Flux control mode is the preferred control principle for optimum shaft performan
 
 **Table 11: Recommendations for Flux Applications**
 
-|**Application**|**Settings**|
-|---|---|
-|Low-inertia applications|Keep calculated values.|
-|High-inertia applications|Parameter1-66 Min. Current at Low Speed. Increase current<br>to a value between default and maximum depending on the<br>application. Set ramp times matching in the application. Too<br>fast ramp up causes an overcurrent or overtorque. Too fast ramp<br>down causes an overvoltage trip.|
-|High load at low speed|Parameter1-66 Min. Current at Low Speed. Increase current<br>to a value between default and maximum depending on the<br>application.|
-|No-load application|Adjust parameter1-18 Min. Current at No Loadto achieve a<br>smoother motor operation by reducing torque ripple and vibra-<br>tion.|
-|Flux sensorless control principle only|Adjust parameter1-53 Model Shift Frquency.<br>Example 1: If the motor oscillates at 5 Hz, and dynamic per-<br>formance is required at 15 Hz, set parameter1-53 Model Shift<br>Frquencyto 10 Hz.<br>Example 2: If the application involves dynamic load changes at<br>low speed, reduce parameter1-53 Model Shift Frequency. Observe<br>the motor behavior to make sure that the model shift frequency<br>is not reduced too much. Symptoms of inappropriate model shift<br>frequency are oscillations or drive tripping.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Settings</strong></th></tr>
+<tr><td>Low-inertia applications</td><td>Keep calculated values.</td></tr>
+<tr><td>High-inertia applications</td><td>Parameter 1-66 Min. Current at Low Speed. Increase current<br>to a value between default and maximum depending on the application. Set ramp times matching in the application. Too<br>fast ramp up causes an overcurrent or overtorque. Too fast ramp down causes an overvoltage trip.</td></tr>
+<tr><td>High load at low speed</td><td>Parameter 1-66 Min. Current at Low Speed. Increase current<br>to a value between default and maximum depending on the application.</td></tr>
+<tr><td>No-load application</td><td>Adjust parameter 1-18 Min. Current at No Load to achieve a smoother motor operation by reducing torque ripple and vibra-tion.</td></tr>
+<tr><td>Flux sensorless control principle only</td><td>Adjust parameter 1-53 Model Shift Frquency.<br>Example 1: If the motor oscillates at 5 Hz, and dynamic per-formance is required at 15 Hz, set parameter 1-53 Model Shift Frquency to 10 Hz.<br>Example 2: If the application involves dynamic load changes at low speed, reduce parameter 1-53 Model Shift Frequency. Observe the motor behavior to make sure that the model shift frequency is not reduced too much. Symptoms of inappropriate model shift frequency are oscillations or drive tripping.</td></tr>
+</table>
+</div>
 
 ## 6.3.2.2 PM Motor Setup
 
@@ -130,12 +133,15 @@ Start the motor at nominal speed. If the application does not run well, check th
 
 **Table 12: Recommendations for Various Applications**
 
-|**Application**|**Settings**|
-|---|---|
-|Low-inertia applications<br>ILoad/IMotor<5|Increase parameter1-17 Voltage Filter Time Const.by factor 5–10.<br>Reduce parameter1-14 Damping Gain.<br>Reduce parameter1-66 Min. Current at Low Speed(<100%).|
-|Low-inertia applications 50>ILoad/IMotor>5|Keep the default values.|
-|High-inertia applications ILoad/IMotor>50|Increase parameter1-14 Damping Gain, parameter1-15 Low<br>Speed Filter Time Const., and parameter1-16 High Speed Filter<br>Time Const.|
-|High load at low speed <30% (rated speed)|Increase parameter1-17 Voltage Filter Time Const. Increase<br>parameter1-66 Min. Current at Low Speedto adjust the starting<br>torque. 100% current provides nominal torque as starting torque.<br>This parameter is independent of parameter30-20 High Starting<br>Torque Time [s]and parameter30-21 High Starting Torque Current<br>[%]). Working at a current level higher than 100% for a prolonged<br>time can cause the motor to overheat.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Settings</strong></th></tr>
+<tr><td>Low-inertia applications<br>ILoad/IMotor&lt;5</td><td>Increase parameter 1-17 Voltage Filter Time Const. by factor 5–10. Reduce parameter 1-14 Damping Gain.<br>Reduce parameter 1-66 Min. Current at Low Speed (&lt;100%).</td></tr>
+<tr><td>Low-inertia applications 50&gt;ILoad/IMotor&gt;5</td><td>Keep the default values.</td></tr>
+<tr><td>High-inertia applications ILoad/IMotor&gt;50</td><td>Increase parameter 1-14 Damping Gain, parameter 1-15 Low Speed Filter Time Const., and parameter 1-16 High Speed Filter Time Const.</td></tr>
+<tr><td>High load at low speed &lt;30% (rated speed)</td><td>Increase parameter 1-17 Voltage Filter Time Const. Increase parameter 1-66 Min. Current at Low Speed to adjust the starting torque. 100% current provides nominal torque as starting torque. This parameter is independent of parameter 30-20 High Starting Torque Time [s] and parameter 30-21 High Starting Torque Current [%]). Working at a current level higher than 100% for a prolonged time can cause the motor to overheat.</td></tr>
+</table>
+</div>
 
 If the motor starts oscillating at a certain speed, increase parameter 1-14 Damping Gain. Increase the value in small steps. Depending on the motor, this parameter can be set to 10–100% higher than the default value.
 
@@ -195,11 +201,14 @@ Start the motor at nominal speed. If the application does not run well, check th
 
 **Table 13: Recommendations for Various Applications**
 
-|**Application**|**Settings**|
-|---|---|
-|Low-inertia applications<br>ILoad/IMotor<5|Increase parameter1-17 Voltage Filter Time Const.by factor 5–10.<br>Reduce parameter1-14 Damping Gain.<br>Reduce parameter1-66 Min. Current at Low Speed(<100%).|
-|Low-inertia applications 50>ILoad/IMotor>5|Keep the default values.|
-|High-inertia applications ILoad/IMotor>50|Increase parameter1-14 Damping Gain, parameter1-15 Low<br>Speed Filter Time Const., and parameter1-16 High Speed Filter<br>Time Const.|
-|High load at low speed <30% (rated speed)|Increase parameter1-17 Voltage Filter Time Const. Increase<br>parameter1-66 Min. Current at Low Speedto adjust the starting<br>torque. 100% current provides nominal torque as starting torque.<br>This parameter is independent of parameter30-20 High Starting<br>Torque Time [s]and parameter30-21 High Starting Torque Current<br>[%]). Working at a current level higher than 100% for a prolonged<br>time can cause the motor to overheat.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Settings</strong></th></tr>
+<tr><td>Low-inertia applications<br>ILoad/IMotor&lt;5</td><td>Increase parameter 1-17 Voltage Filter Time Const. by factor 5–10. Reduce parameter 1-14 Damping Gain.<br>Reduce parameter 1-66 Min. Current at Low Speed (&lt;100%).</td></tr>
+<tr><td>Low-inertia applications 50&gt;ILoad/IMotor&gt;5</td><td>Keep the default values.</td></tr>
+<tr><td>High-inertia applications ILoad/IMotor&gt;50</td><td>Increase parameter 1-14 Damping Gain, parameter 1-15 Low Speed Filter Time Const., and parameter 1-16 High Speed Filter Time Const.</td></tr>
+<tr><td>High load at low speed &lt;30% (rated speed)</td><td>Increase parameter 1-17 Voltage Filter Time Const. Increase parameter 1-66 Min. Current at Low Speed to adjust the starting torque. 100% current provides nominal torque as starting torque. This parameter is independent of parameter 30-20 High Starting Torque Time [s] and parameter 30-21 High Starting Torque Current [%]). Working at a current level higher than 100% for a prolonged time can cause the motor to overheat.</td></tr>
+</table>
+</div>
 
 If the motor starts oscillating at a certain speed, increase parameter 1-14 Damping Gain. Increase the value in small steps. Depending on the motor, this parameter can be set to 10–100% higher than the default value.

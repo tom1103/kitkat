@@ -102,17 +102,20 @@ Bit 3: No function.
 
 **The bits 00 and 02 in instance 20 are identical with bits 00 and 02 in the more extensive instance 21.**
 
-|**Bit**|**Instance 20**||**Instance 21**||
-|---|---|---|---|---|
-||**Bit = 0**|**Bit = 1**|**Bit = 0**|**Bit = 1**|
-|00|Stop|Run Fwd|Stop|Run Fwd|
-|01|–|–|Stop|Run Rev|
-|02|No function|Fault reset|No function|Fault reset|
-|03|–|–|–|–|
-|04|–|–|–|–|
-|05|–|–|–|Net Ctrl|
-|06|–|–|–|Net Ref|
-|07–15|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th colspan="2"><strong>Instance 20</strong></th><th colspan="2"><strong>Instance 21</strong></th></tr>
+<tr><td><strong>Bit = 0</strong></td><td><strong>Bit = 1</strong></td><td><strong>Bit = 0</strong></td><td><strong>Bit = 1</strong></td></tr>
+<tr><td>00</td><td>Stop</td><td>Run Fwd</td><td>Stop</td><td>Run Fwd</td></tr>
+<tr><td>01</td><td>–</td><td>–</td><td>Stop</td><td>Run Rev</td></tr>
+<tr><td>02</td><td>No function</td><td>Fault reset</td><td>No function</td><td>Fault reset</td></tr>
+<tr><td>03</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>04</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>05</td><td>–</td><td>–</td><td>–</td><td>Net Ctrl</td></tr>
+<tr><td>06</td><td>–</td><td>–</td><td>–</td><td>Net Ref</td></tr>
+<tr><td>07–15</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 Bit 4: No function.
 
@@ -174,18 +177,21 @@ Bit 6 = 1: The reference comes from the DeviceNet.
 
 **The bits 00 and 02 in instance 70 are identical with bits 00 and 02 in the more extensive instance 71.**
 
-|**Bit**|**Instance 70**||**Instance 71**||
-|---|---|---|---|---|
-||**Bit = 0**|**Bit = 1**|**Bit = 0**|**Bit = 1**|
-|00|–|Fault|–|Fault|
-|01|–|–|–|Warning|
-|02|–|Running 1<br>Fwd|–|Running 1<br>Fwd|
-|03|–|–|–|Running 2<br>Rev.|
-|04|–|–|–|Ready|
-|05|–|–|–|Control<br>from Net|
-|06|–|–|–|Reference<br>from Net|
-|07|–|–|–|At<br>reference|
-|08–15|–|–|State attribute||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th colspan="2"><strong>Instance 70</strong></th><th colspan="2"><strong>Instance 71</strong></th></tr>
+<tr><td><strong>Bit = 0</strong></td><td><strong>Bit = 1</strong></td><td><strong>Bit = 0</strong></td><td><strong>Bit = 1</strong></td></tr>
+<tr><td>00</td><td>–</td><td>Fault</td><td>–</td><td>Fault</td></tr>
+<tr><td>01</td><td>–</td><td>–</td><td>–</td><td>Warning</td></tr>
+<tr><td>02</td><td>–</td><td>Running 1 Fwd</td><td>–</td><td>Running 1 Fwd</td></tr>
+<tr><td>03</td><td>–</td><td>–</td><td>–</td><td>Running 2 Rev.</td></tr>
+<tr><td>04</td><td>–</td><td>–</td><td>–</td><td>Ready</td></tr>
+<tr><td>05</td><td>–</td><td>–</td><td>–</td><td>Control from Net</td></tr>
+<tr><td>06</td><td>–</td><td>–</td><td>–</td><td>Reference from Net</td></tr>
+<tr><td>07</td><td>–</td><td>–</td><td>–</td><td>At reference</td></tr>
+<tr><td>08–15</td><td>–</td><td>–</td><td colspan="2">State attribute</td></tr>
+</table>
+</div>
 
 **Table 4.3 Bits in Instances 70 and 71**
 
@@ -278,24 +284,27 @@ To select FC protocol in the control word, set parameter 8-10 Control Word Profi
 
 **Illustration 4.8 Control Words in Instances 100, 101, and 102**
 
-|**Bit**|**Bit value = 0**|**Bit value = 1**|
-|---|---|---|
-|00|Reference value|External selection lsb|
-|01|Reference value|External selection msb|
-|02|DC brake|Ramp|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold output frequency|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|No function|Jog|
-|09|Ramp 1|Ramp 2|
-|10|Data invalid|Data valid|
-|11|No function|Relay 01 active|
-|12|No function|Relay 04 active|
-|13|Parameter set-up|Selection lsb|
-|14|Parameter set-up|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value = 0</strong></th><th><strong>Bit value = 1</strong></th></tr>
+<tr><td>00</td><td>Reference value</td><td>External selection lsb</td></tr>
+<tr><td>01</td><td>Reference value</td><td>External selection msb</td></tr>
+<tr><td>02</td><td>DC brake</td><td>Ramp</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold output frequency</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>No function</td><td>Jog</td></tr>
+<tr><td>09</td><td>Ramp 1</td><td>Ramp 2</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Relay 01 active</td></tr>
+<tr><td>12</td><td>No function</td><td>Relay 04 active</td></tr>
+<tr><td>13</td><td>Parameter set-up</td><td>Selection lsb</td></tr>
+<tr><td>14</td><td>Parameter set-up</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 **Table 4.5 Bits in Instances 100, 101, and 102**
 
@@ -303,14 +312,15 @@ To select FC protocol in the control word, set parameter 8-10 Control Word Profi
 
 Bits 00 and 01: Select between the 4 reference values, which are pre-programmed in parameter 3-10 Preset Reference according to Table 4.6.
 
-|**Programmed**|**Parameter**|**Bit 01**|**Bit 00**|
-|---|---|---|---|
-|**reference**||||
-|**value**||||
-|1|3-10 [0]|0|0|
-|2|3-10 [1]|0|1|
-|3|3-10 [2]|1|0|
-|4|3-10 [3]|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Programmed reference value</strong></th><th><strong>Parameter</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 00</strong></th></tr>
+<tr><td>1</td><td>3-10 [0]</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>3-10 [1]</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>3-10 [2]</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>3-10 [3]</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Table 4.6 Reference Values**
 
@@ -396,12 +406,15 @@ Bit 12 = 0: Relay 04 is not activated. Bit 12 = 1: Relay 04 is activated, provid
 
 Bits 13 and 14 are used to select from the 4 menu set-ups according to Table 4.7.
 
-|**Set-up**|**Bit 14**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|0|1|
-|3|1|0|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Set-up</strong></th><th><strong>Bit 14</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Table 4.7 Menu Set-up**
 
@@ -423,24 +436,27 @@ Bit 15 = 0: No reversing. Bit 15 = 1: Reversing.
 
 **Illustration 4.9 Status Words in Instances 150/151/152**
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|No error|Error (no trip)|
-|05|Reserved|–|
-|06|No error|Trip lock|
-|07|No warning|Warning|
-|08|Speed reference|Speed = reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit ok|
-|11|No operation|In operation|
-|12|Drive ok|Stopped, auto start|
-|13|Voltage ok|Voltage exceeded|
-|14|Torque ok|Torque exceeded|
-|15|Timer ok|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>No error</td><td>Error (no trip)</td></tr>
+<tr><td>05</td><td>Reserved</td><td>–</td></tr>
+<tr><td>06</td><td>No error</td><td>Trip lock</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed reference</td><td>Speed = reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit ok</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive ok</td><td>Stopped, auto start</td></tr>
+<tr><td>13</td><td>Voltage ok</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque ok</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Timer ok</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 #### Bit 07, No warning/warning
 
@@ -524,9 +540,12 @@ Bit 06 = 0: The frequency converter is not in fault mode. Bit 06 = 1: The freque
 
 The frequency reference value is transmitted to the frequency converter in the form of a 16-bit word. The value is transmitted as a whole number (-32767 to +32767). Negative figures are formatted by 2’s complement.
 
-|Master⇒slave|16 bit|
-|---|---|
-|CTW|Speed reference RPM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Master ⇒ slave</td><td>16 bit</td></tr>
+<tr><td>CTW</td><td>Speed reference RPM</td></tr>
+</table>
+</div>
 
 **Table 4.9 Speed Reference Value**
 
@@ -540,9 +559,12 @@ Parameter 3-00 Reference Range = 1 [- refMAX ⇒ + refMAX] -16384 (C000 hex) ⇒
 
 The value of the actual output frequency of the frequency converter is transmitted in the form of a 16-bit word. The value is transmitted as a whole number (-32767 to +32767). Negative figures are formed by 2’s complement.
 
-|Slave⇒master|16 bit|
-|---|---|
-|STW|Actual reference RPM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Slave ⇒ master</td><td>16 bit</td></tr>
+<tr><td>STW</td><td>Actual reference RPM</td></tr>
+</table>
+</div>
 
 **Table 4.10 Actual Output Frequency**
 

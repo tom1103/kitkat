@@ -10,41 +10,50 @@ L’installation de fusibles du côté de l’alimentation permet de s’assurer
 
 ## Fusibles recommandés pour D1h–D8h
 
-|**Modèle**|**Référence Bussmann**|
-|---|---|
-|N55K|170M2620|
-|N75K|170M2621|
-|N90K|170M4015|
-|N110|170M4015|
-|N150|170M4016|
-|N160|170M4018|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Référence Bussmann</strong></th></tr>
+<tr><td>N55K</td><td>170M2620</td></tr>
+<tr><td>N75K</td><td>170M2621</td></tr>
+<tr><td>N90K</td><td>170M4015</td></tr>
+<tr><td>N110</td><td>170M4015</td></tr>
+<tr><td>N150</td><td>170M4016</td></tr>
+<tr><td>N160</td><td>170M4018</td></tr>
+</table>
+</div>
 
 **Tableau 10.7 Options de fusible semi-conducteur/de ligne pour D1h-D8h, 200-240 V**
 
-|**Modèle**|**Référence Bussmann**|
-|---|---|
-|N90K|170M2619|
-|N110|170M2620|
-|N132|170M2621|
-|N160|170M4015|
-|N200|170M4016|
-|N250|170M4018|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Référence Bussmann</strong></th></tr>
+<tr><td>N90K</td><td>170M2619</td></tr>
+<tr><td>N110</td><td>170M2620</td></tr>
+<tr><td>N132</td><td>170M2621</td></tr>
+<tr><td>N160</td><td>170M4015</td></tr>
+<tr><td>N200</td><td>170M4016</td></tr>
+<tr><td>N250</td><td>170M4018</td></tr>
+</table>
+</div>
 
 **Tableau 10.8 Options de fusible semi-conducteur/de ligne pour D1h-D8h, 380-480 V**
 
 <span id="page-118"></span>
 
-|**Modèle**|**Référence Bussmann**|
-|---|---|
-|N55K|170M2616|
-|N75K|170M2619|
-|N90K|170M2619|
-|N110|170M2619|
-|N132|170M2619|
-|N160|170M4015|
-|N200|170M4015|
-|N250|170M4015|
-|N315|170M4015|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Référence Bussmann</strong></th></tr>
+<tr><td>N55K</td><td>170M2616</td></tr>
+<tr><td>N75K</td><td>170M2619</td></tr>
+<tr><td>N90K</td><td>170M2619</td></tr>
+<tr><td>N110</td><td>170M2619</td></tr>
+<tr><td>N132</td><td>170M2619</td></tr>
+<tr><td>N160</td><td>170M4015</td></tr>
+<tr><td>N200</td><td>170M4015</td></tr>
+<tr><td>N250</td><td>170M4015</td></tr>
+<tr><td>N315</td><td>170M4015</td></tr>
+</table>
+</div>
 
 **Tableau 10.9 Options de fusible semi-conducteur/de ligne pour D1h-D8h, 525-690 V**
 
@@ -52,25 +61,31 @@ L’installation de fusibles du côté de l’alimentation permet de s’assurer
 
 Il est recommandé d’utiliser des fusibles de type aR pour les boîtiers D3h-D4h. Voir le Tableau 10.10.
 
-|**Modèle**|**200-240 V**|**380-480 V**|**525-690 V**|
-|---|---|---|---|
-|N45K|ar-350|–|–|
-|N55K|ar-400|–|ar-160|
-|N75K|ar-500|–|ar-315|
-|N90K|ar-500|ar-315|ar-315|
-|N110|ar-630|ar-350|ar-315|
-|N132|–|ar-400|ar-315|
-|N150|ar-800|–|–|
-|N160|–|ar-500|ar-550|
-|N200|–|ar-630|ar-550|
-|N250|–|ar-800|ar-550|
-|N315|–|–|ar-550|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>200-240 V</strong></th><th><strong>380-480 V</strong></th><th><strong>525-690 V</strong></th></tr>
+<tr><td>N45K</td><td>ar-350</td><td>–</td><td>–</td></tr>
+<tr><td>N55K</td><td>ar-400</td><td>–</td><td>ar-160</td></tr>
+<tr><td>N75K</td><td>ar-500</td><td>–</td><td>ar-315</td></tr>
+<tr><td>N90K</td><td>ar-500</td><td>ar-315</td><td>ar-315</td></tr>
+<tr><td>N110</td><td>ar-630</td><td>ar-350</td><td>ar-315</td></tr>
+<tr><td>N132</td><td>–</td><td>ar-400</td><td>ar-315</td></tr>
+<tr><td>N150</td><td>ar-800</td><td>–</td><td>–</td></tr>
+<tr><td>N160</td><td>–</td><td>ar-500</td><td>ar-550</td></tr>
+<tr><td>N200</td><td>–</td><td>ar-630</td><td>ar-550</td></tr>
+<tr><td>N250</td><td>–</td><td>ar-800</td><td>ar-550</td></tr>
+<tr><td>N315</td><td>–</td><td>–</td><td>ar-550</td></tr>
+</table>
+</div>
 
 **Tableau 10.10 Tailles de fusible semi-conducteur/de ligne pour D3h-D4h**
 
-|**Bussmann**|**Calibre**|
-|---|---|
-|LPJ-21/2SP|2,5 A, 600 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bussmann</strong></th><th><strong>Calibre</strong></th></tr>
+<tr><td>LPJ-21/2SP</td><td>2,5 A, 600 V</td></tr>
+</table>
+</div>
 
 **Tableau 10.11 Recommandation de fusible d’appareil de chauffage pour D1h–D8h**
 
@@ -84,10 +99,13 @@ Si le variateur comporte uniquement un sectionneur secteur, le SCCR est de 100 0
 
 Si le variateur comporte uniquement un disjoncteur, le SCCR dépend de la tension. Se reporter au Tableau 10.15.
 
-|**Taille de boîtier**|**≤ 600 V CEI/UL**|
-|---|---|
-|D5h|100 000 A<sup>1)</sup>|
-|D7h|100 000 A<sup>2)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>≤ 600 V CEI/UL</strong></th></tr>
+<tr><td>D5h</td><td>100 000 A<sup>1)</sup></td></tr>
+<tr><td>D7h</td><td>100 000 A<sup>2)</sup></td></tr>
+</table>
+</div>
 
 **Tableau 10.12 Variateurs D5h et D7h fournis uniquement avec un sectionneur**
 
@@ -95,12 +113,14 @@ Si le variateur comporte uniquement un disjoncteur, le SCCR dépend de la tensio
 
 2) Avec un fusible de classe J de protection de la dérivation en amont d’un calibre maximal de 800 A.
 
-|**Taille de boîtier**|**415 V**|**480 V**|**600 V**|**690 V**|
-|---|---|---|---|---|
-||**CEI**<sup>**1)**</sup>|**UL**<sup>**2)**</sup>|**UL**<sup>**2)**</sup>|**CEI**<sup>**1)**</sup>|
-|D6h|100 000 A|100 000 A|100 000 A|100 000 A|
-|D8h (sauf modèle N315 380-480 V)|100 000 A|100 000 A|100 000 A|100 000 A|
-|D8h (modèle N315 380-480 V uniquement)|100 000 A|Contacter Danfoss|Non applicable|Non applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>415 V CEI<sup>1)</sup></strong></th><th><strong>480 V</strong><br><strong>UL<sup>2)</sup></strong></th><th><strong>600 V</strong><br><strong>UL<sup>2)</sup></strong></th><th><strong>690 V</strong><br><strong>CEI<sup>1)</sup></strong></th></tr>
+<tr><td>D6h</td><td>100 000 A</td><td>100 000 A</td><td>100 000 A</td><td>100 000 A</td></tr>
+<tr><td>D8h (sauf modèle N315 380-480 V)</td><td>100 000 A</td><td>100 000 A</td><td>100 000 A</td><td>100 000 A</td></tr>
+<tr><td>D8h (modèle N315 380-480 V uniquement)</td><td>100 000 A</td><td>Contacter Danfoss</td><td>Non applicable</td><td>Non applicable</td></tr>
+</table>
+</div>
 
 **Tableau 10.13 Variateurs D6h et D8h fournis uniquement avec un contacteur**
 
@@ -110,12 +130,14 @@ Si le variateur comporte uniquement un disjoncteur, le SCCR dépend de la tensio
 
 <span id="page-120"></span>
 
-|**Taille de boîtier**|**415 V**|**480 V**|**600 V**|
-|---|---|---|---|
-||**CEI**<sup>**1)**</sup>|**UL**<sup>**2)**</sup>|**UL**<sup>**2)**</sup>|
-|D6h|100 000 A|100 000 A|100 000 A|
-|D8h (sauf modèle N315 380-480 V)|100 000 A|100 000 A|100 000 A|
-|D8h (modèle N315 380-480 V uniquement)|100 000 A|Contacter Danfoss|Non applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>415 V CEI<sup>1)</sup></strong></th><th><strong>480 V</strong><br><strong>UL<sup>2)</sup></strong></th><th><strong>600 V</strong><br><strong>UL<sup>2)</sup></strong></th></tr>
+<tr><td>D6h</td><td>100 000 A</td><td>100 000 A</td><td>100 000 A</td></tr>
+<tr><td>D8h (sauf modèle N315 380-480 V)</td><td>100 000 A</td><td>100 000 A</td><td>100 000 A</td></tr>
+<tr><td>D8h (modèle N315 380-480 V uniquement)</td><td>100 000 A</td><td>Contacter Danfoss</td><td>Non applicable</td></tr>
+</table>
+</div>
 
 **Tableau 10.14 Variateurs D6h et D8h fournis avec un sectionneur et un contacteur**
 
@@ -123,9 +145,12 @@ Si le variateur comporte uniquement un disjoncteur, le SCCR dépend de la tensio
 
 2) Avec fusibles de classe J externes en amont – Taille de fusible maximale pour les D6h : 450 A ; taille de fusible maximale pour les D8h : 600 A.
 
-|**Boîtier**|**415 V**|**480 V**|**600 V**|**690 V**|
-|---|---|---|---|---|
-|D6h|120 000 A|100 000 A|65 000 A|70 000 A|
-|D8h|100 000 A|100 000 A|42 000 A|30 000 A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>415 V</strong></th><th><strong>480 V</strong></th><th><strong>600 V</strong></th><th><strong>690 V</strong></th></tr>
+<tr><td>D6h</td><td>120 000 A</td><td>100 000 A</td><td>65 000 A</td><td>70 000 A</td></tr>
+<tr><td>D8h</td><td>100 000 A</td><td>100 000 A</td><td>42 000 A</td><td>30 000 A</td></tr>
+</table>
+</div>
 
 **Tableau 10.15 D6h et D8h fournis avec disjoncteur**

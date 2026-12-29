@@ -8,54 +8,60 @@ Un filtre de sortie se choisit en fonction du courant nominal du moteur. Tous le
 
 Pour un aperçu clair, le Tableau 4.1 Sélection du filtre indique quel filtre sinus convient à un variateur de fréquence donné. Cette sélection s'appuie sur une surcharge de 160 % pendant une minute toutes les 10 minutes et n'est fournie qu'à titre indicatif.
 
-|||Alimentation|secteur 3 x 240|à 500 V||||
-|---|---|---|---|---|---|---|---|
-|Courant filtre|Fréquence de<br>|Fréquence de sortie max.|Numéro de<br>d|Numéro de<br>d|Taille du|Variateur de fréquence||
-|nominal à 50 Hz|commutation<br>minimale [kHz]|[Hz] avec déclassement|coe<br>IP20|coe<br>IP00|200-240V|380-440V|441-500V|
-|2,5|5|120|130B2439|130B2404|PK25-PK37|PK37-PK75|PK37-PK75|
-|4,5|5|120|130B2441|130B2406|PK55|P1K1-P1K5|P1K1-P1K5|
-|8|5|120|130B2443|130B2408|PK75-P1K5|P2K2-P3K0|P2K2-P3K0|
-|10|5|120|130B2444|130B2409||P4K0|P4K0|
-|17|5|120|130B2446|130B2411|P2K2-P4K0|P5K5-P7K5|P5K5-P7K5|
-|24|4|100|130B2447|130B2412|P5K5|P11K|P11K|
-|38|4|100|130B2448|130B2413|P7K5|P15K-P18K|P15K-P18K|
-|48|4|100|130B2307|130B2281|P11K|P22K|P22K|
-|62|3|100|130B2308|130B2282|P15K|P30K|P30K|
-|75|3|100|130B2309|130B2283|P18K|P37K|P37K|
-|115|3|100|130B3181|130B3179|P22K-P30K|P45K-P55K|P55K-P75K|
-|180|3|100|130B3183|130B3182|P37K-P45K|P75K-P90K|P90K-P110|
-|260|3|100|130B3185|130B3184||P110-P132|P132|
-|410|3|100|130B3187|130B3186||P160-P200|P160-P200|
-|510|3|100|130B3189|130B3188||P250|P250|
-|660|2|70|130B3192|130B3191||P315-P355|P315-P355|
-|800|2|70|130B3194|130B3193||P400|P400-P450|
-|1020|2|70|2 x 130B3189|2 x 130B3188||P450-P500|P500-P560|
-|1320|2|70|2 x 130B3192|2 x 130B3191||P560-P630|P630-P710|
-|1530|2|70|3 x 130B3189|3 x 130B3188||P710-P800|P800|
-|1980|2|70|3 x 130B9192|3 x 130B3191|||P1M0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="8">Alimentation secteur 3 x 240 à 500 V</td></tr>
+<tr><td rowspan="2">Courant filtre nominal à 50 Hz</td><td rowspan="2">Fréquence de commutation minimale [kHz]</td><td rowspan="2">Fréquence de sortie max. [Hz] avec déclassement</td><td rowspan="2">Numéro de code IP20</td><td rowspan="2">Numéro de code IP00</td><td colspan="3">Taille du Variateur de fréquence</td></tr>
+<tr><td>200-240V</td><td>380-440V</td><td>441-500V</td></tr>
+<tr><td>2,5</td><td>5</td><td>120</td><td>130B2439</td><td>130B2404</td><td>PK25-PK37</td><td>PK37-PK75</td><td>PK37-PK75</td></tr>
+<tr><td>4,5</td><td>5</td><td>120</td><td>130B2441</td><td>130B2406</td><td>PK55</td><td>P1K1-P1K5</td><td>P1K1-P1K5</td></tr>
+<tr><td>8</td><td>5</td><td>120</td><td>130B2443</td><td>130B2408</td><td>PK75-P1K5</td><td>P2K2-P3K0</td><td>P2K2-P3K0</td></tr>
+<tr><td>10</td><td>5</td><td>120</td><td>130B2444</td><td>130B2409</td><td></td><td>P4K0</td><td>P4K0</td></tr>
+<tr><td>17</td><td>5</td><td>120</td><td>130B2446</td><td>130B2411</td><td>P2K2-P4K0</td><td>P5K5-P7K5</td><td>P5K5-P7K5</td></tr>
+<tr><td>24</td><td>4</td><td>100</td><td>130B2447</td><td>130B2412</td><td>P5K5</td><td>P11K</td><td>P11K</td></tr>
+<tr><td>38</td><td>4</td><td>100</td><td>130B2448</td><td>130B2413</td><td>P7K5</td><td>P15K-P18K</td><td>P15K-P18K</td></tr>
+<tr><td>48</td><td>4</td><td>100</td><td>130B2307</td><td>130B2281</td><td>P11K</td><td>P22K</td><td>P22K</td></tr>
+<tr><td>62</td><td>3</td><td>100</td><td>130B2308</td><td>130B2282</td><td>P15K</td><td>P30K</td><td>P30K</td></tr>
+<tr><td>75</td><td>3</td><td>100</td><td>130B2309</td><td>130B2283</td><td>P18K</td><td>P37K</td><td>P37K</td></tr>
+<tr><td>115</td><td>3</td><td>100</td><td>130B3181</td><td>130B3179</td><td>P22K-P30K</td><td>P45K-P55K</td><td>P55K-P75K</td></tr>
+<tr><td>180</td><td>3</td><td>100</td><td>130B3183</td><td>130B3182</td><td>P37K-P45K</td><td>P75K-P90K</td><td>P90K-P110</td></tr>
+<tr><td>260</td><td>3</td><td>100</td><td>130B3185</td><td>130B3184</td><td></td><td>P110-P132</td><td>P132</td></tr>
+<tr><td>410</td><td>3</td><td>100</td><td>130B3187</td><td>130B3186</td><td></td><td>P160-P200</td><td>P160-P200</td></tr>
+<tr><td>510</td><td>3</td><td>100</td><td>130B3189</td><td>130B3188</td><td></td><td>P250</td><td>P250</td></tr>
+<tr><td>660</td><td>2</td><td>70</td><td>130B3192</td><td>130B3191</td><td></td><td>P315-P355</td><td>P315-P355</td></tr>
+<tr><td>800</td><td>2</td><td>70</td><td>130B3194</td><td>130B3193</td><td></td><td>P400</td><td>P400-P450</td></tr>
+<tr><td>1020</td><td>2</td><td>70</td><td>2 x 130B3189</td><td>2 x 130B3188</td><td></td><td>P450-P500</td><td>P500-P560</td></tr>
+<tr><td>1320</td><td>2</td><td>70</td><td>2 x 130B3192</td><td>2 x 130B3191</td><td></td><td>P560-P630</td><td>P630-P710</td></tr>
+<tr><td>1530</td><td>2</td><td>70</td><td>3 x 130B3189</td><td>3 x 130B3188</td><td></td><td>P710-P800</td><td>P800</td></tr>
+<tr><td>1980</td><td>2</td><td>70</td><td>3 x 130B9192</td><td>3 x 130B3191</td><td></td><td></td><td>P1M0</td></tr>
+</table>
+</div>
 
 Tableau 4.1 Sélection du filtre
 
 <span id="page-19"></span>
 
-|Alimentation secteur 3 x 525 à 600/69||0 V|||||
-|---|---|---|---|---|---|---|
-|Courant filtre<br>|Fréquence de<br>commutation|Fréquence de sortie max.<br>|Numéro de code<br>|Numéro de code<br>|Taille du Variate<br>fréquence|ur de|
-|nominal à 50 Hz|minimale [kHz]|[Hz] avec déclassement|IP20|IP00|525-600V|525-690V|
-|13|2|70|130B3196|130B3195|PK75-P7K5||
-|28|2|100|130B4113|130B4112|P11K-P18K||
-|45|2|100|130B4115|130B4114|P22K-P30K|P37K|
-|76|2|100|130B4117|130B4116|P37K-P45K|P45K-P55K|
-|115|2|100|130B4119|130B4118|P55K-P75K|P75K-P90K|
-|165|2|70|130B4124|130B4121||P110-P132|
-|260|2|100|130B4126|130B4125||P160-P200|
-|303|2|70|130B4151|130B4129||P250|
-|430|1,5|60|130B4153|130B4152||P315-P400|
-|530|1,5|100|130B4155|130B4154||P500|
-|660|1,5|100|130B4157|130B4156||P560-P630|
-|868|1,5|60|2 x 130B4153|2 x 130B4152||P710|
-|1060|1,5|100|2 x 130B4155|2 x 130B4154||P800-P900|
-|1590|1,5|60|3 x 130B4155|3 x 130B4154||P1M0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="7">Alimentation secteur 3 x 525 à 600/690 V</td></tr>
+<tr><td rowspan="2">Courant filtre nominal à 50 Hz</td><td rowspan="2">Fréquence de commutation minimale [kHz]</td><td rowspan="2">Fréquence de sortie max. [Hz] avec déclassement</td><td rowspan="2">Numéro de code IP20</td><td rowspan="2">Numéro de code IP00</td><td colspan="2">Taille du Variateur de fréquence</td></tr>
+<tr><td>525-600V</td><td>525-690V</td></tr>
+<tr><td>13</td><td>2</td><td>70</td><td>130B3196</td><td>130B3195</td><td>PK75-P7K5</td><td></td></tr>
+<tr><td>28</td><td>2</td><td>100</td><td>130B4113</td><td>130B4112</td><td>P11K-P18K</td><td></td></tr>
+<tr><td>45</td><td>2</td><td>100</td><td>130B4115</td><td>130B4114</td><td>P22K-P30K</td><td>P37K</td></tr>
+<tr><td>76</td><td>2</td><td>100</td><td>130B4117</td><td>130B4116</td><td>P37K-P45K</td><td>P45K-P55K</td></tr>
+<tr><td>115</td><td>2</td><td>100</td><td>130B4119</td><td>130B4118</td><td>P55K-P75K</td><td>P75K-P90K</td></tr>
+<tr><td>165</td><td>2</td><td>70</td><td>130B4124</td><td>130B4121</td><td></td><td>P110-P132</td></tr>
+<tr><td>260</td><td>2</td><td>100</td><td>130B4126</td><td>130B4125</td><td></td><td>P160-P200</td></tr>
+<tr><td>303</td><td>2</td><td>70</td><td>130B4151</td><td>130B4129</td><td></td><td>P250</td></tr>
+<tr><td>430</td><td>1,5</td><td>60</td><td>130B4153</td><td>130B4152</td><td></td><td>P315-P400</td></tr>
+<tr><td>530</td><td>1,5</td><td>100</td><td>130B4155</td><td>130B4154</td><td></td><td>P500</td></tr>
+<tr><td>660</td><td>1,5</td><td>100</td><td>130B4157</td><td>130B4156</td><td></td><td>P560-P630</td></tr>
+<tr><td>868</td><td>1,5</td><td>60</td><td>2 x 130B4153</td><td>2 x 130B4152</td><td></td><td>P710</td></tr>
+<tr><td>1060</td><td>1,5</td><td>100</td><td>2 x 130B4155</td><td>2 x 130B4154</td><td></td><td>P800-P900</td></tr>
+<tr><td>1590</td><td>1,5</td><td>60</td><td>3 x 130B4155</td><td>3 x 130B4154</td><td></td><td>P1M0</td></tr>
+</table>
+</div>
 
 Tableau 4.2 Sélection du filtre
 
@@ -81,13 +87,16 @@ Dans des conditions de fonctionnement normales, la température est inférieure 
 
 #ATTENTION
 
-|Longu<br>eur de|Châssi<br>|s A et<br>B|Châssis C||Châssis D||Châssis E et F||
-|---|---|---|---|---|---|---|---|---|
-|câble<br>[m]|T5|T7|T5|T7|T5|T7|T5|T7|
-|50|2|4|2|2|2|4|2|2|
-|100|4|4|2|4|4|4|2|4|
-|150|4|6|4|4|4|4|4|4|
-|300|4|6|4|4|4|6|4|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="2">Longu eur de câble [m]</td><td colspan="2">Châssis A et B</td><td colspan="2">Châssis C</td><td colspan="2">Châssis D</td><td colspan="2">Châssis E et F</td></tr>
+<tr><td>T5</td><td>T7</td><td>T5</td><td>T7</td><td>T5</td><td>T7</td><td>T5</td><td>T7</td></tr>
+<tr><td>50</td><td>2</td><td>4</td><td>2</td><td>2</td><td>2</td><td>4</td><td>2</td><td>2</td></tr>
+<tr><td>100</td><td>4</td><td>4</td><td>2</td><td>4</td><td>4</td><td>4</td><td>2</td><td>4</td></tr>
+<tr><td>150</td><td>4</td><td>6</td><td>4</td><td>4</td><td>4</td><td>4</td><td>4</td><td>4</td></tr>
+<tr><td>300</td><td>4</td><td>6</td><td>4</td><td>4</td><td>4</td><td>6</td><td>4</td><td>4</td></tr>
+</table>
+</div>
 
 Vérifier la température du noyau lors de la mise en service. Une température supérieure à 70 °C indique une saturation des noyaux. Dans ce cas, ajouter d'autres noyaux. Si les noyaux saturent, cela signifie que la capacitance des câbles est trop importante à cause des éléments suivants : câble trop long, câbles parallèles trop nombreux, câble présentant une capacitance élevée.
 
@@ -103,13 +112,16 @@ Lorsque des câbles parallèles sont utilisés, la longueur totale du câble doi
 
 Les numéros de code des kits de noyaux (2 noyaux/ conditionnement) sont indiqués dans le tableau suivant.
 
-|Taille<br>de<br>châssis|N° de<br>code<br>Danfoss|Dim<br>[mm|ensio<br>]|ns du|noyau||Poids|Dimensions<br>de<br>l'emballage|
-|---|---|---|---|---|---|---|---|---|
-|du VLT||W|w|H|h|d|[kg]|[mm]|
-|A et B|130B3257|60|43|40|25|22|0,25|130 x 100 x<br>70|
-|C|130B3258|102|69|61|28|37|1,6|190 x 100 x<br>70|
-|D|130B3259|189|143|126|80|37|2,45|235 x 190 x<br>140|
-|E et F|130B3260|305|249|147|95|37|4,55|290 x 260 x<br>110|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="2">Taille de châssis du VLT</td><td rowspan="2">N° de code Danfoss</td><td colspan="5">Dimensions du noyau [mm]</td><td>Poids</td><td>Dimensions de l'emballage</td></tr>
+<tr><td>W</td><td>w</td><td>H</td><td>h</td><td>d</td><td>[kg]</td><td>[mm]</td></tr>
+<tr><td>A et B</td><td>130B3257</td><td>60</td><td>43</td><td>40</td><td>25</td><td>22</td><td>0,25</td><td>130 x 100 x 70</td></tr>
+<tr><td>C</td><td>130B3258</td><td>102</td><td>69</td><td>61</td><td>28</td><td>37</td><td>1,6</td><td>190 x 100 x 70</td></tr>
+<tr><td>D</td><td>130B3259</td><td>189</td><td>143</td><td>126</td><td>80</td><td>37</td><td>2,45</td><td>235 x 190 x 140</td></tr>
+<tr><td>E et F</td><td>130B3260</td><td>305</td><td>249</td><td>147</td><td>95</td><td>37</td><td>4,55</td><td>290 x 260 x 110</td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
@@ -259,85 +271,98 @@ Les numéros de code des kits de noyaux (2 noyaux/ conditionnement) sont indiqu�
 
 Plaque de protection par mise à la terre (PE) pour les filtres à montage mural IP00 et IP20. Le sac d'accessoires comprend également toutes les vis et fixations de câble nécessaires.
 
-|Filtres sinus à|montage mural|'|
-|---|---|---|
-|IP00|IP20|Sac daccessoires|
-|130B2404|130B2439||
-|130B2406|130B2441||
-|130B2408|130B2443|130B0385|
-|130B2409|130B2444||
-|130B2411|130B2446||
-|130B2412|130B2447||
-|130B2413|130B2448|130B0386|
-|130B2341|130B2321||
-|130B2281|130B2307||
-|130B2282|130B2308|130B0387|
-|130B2283|130B2309||
-|130B2835|130B2836|130B4175|
-|130B2838|130B2839|130B4176|
-|130B2841|130B2842|130B4177|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Filtres sinus à montage mural</td><td rowspan="2">Sac d'accessoires</td></tr>
+<tr><td>IP00</td><td>IP20</td></tr>
+<tr><td>130B2404</td><td>130B2439</td><td rowspan="5">130B0385</td></tr>
+<tr><td>130B2406</td><td>130B2441</td></tr>
+<tr><td>130B2408</td><td>130B2443</td></tr>
+<tr><td>130B2409</td><td>130B2444</td></tr>
+<tr><td>130B2411</td><td>130B2446</td></tr>
+<tr><td>130B2412</td><td>130B2447</td><td rowspan="3">130B0386</td></tr>
+<tr><td>130B2413</td><td>130B2448</td></tr>
+<tr><td>130B2341</td><td>130B2321</td></tr>
+<tr><td>130B2281</td><td>130B2307</td><td rowspan="3">130B0387</td></tr>
+<tr><td>130B2282</td><td>130B2308</td></tr>
+<tr><td>130B2283</td><td>130B2309</td></tr>
+<tr><td>130B2835</td><td>130B2836</td><td>130B4175</td></tr>
+<tr><td>130B2838</td><td>130B2839</td><td>130B4176</td></tr>
+<tr><td>130B2841</td><td>130B2842</td><td>130B4177</td></tr>
+</table>
+</div>
 
-|Courant nominal du filtre<br>(200-380/460/600/690 V)<br>[A]|Numéro de code du<br>filtre|Sac d'acces-<br>soires|
-|---|---|---|
-|44/40/32/27|130B2835<br>130B2836|130B4175|
-|90/80/58/54|130B2838<br>130B2839|130B4176|
-|106/105/94/86|130B2841<br>130B2842|130B4176|
-|177/160/131/108|130B2844<br>130B2845|130B4127|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Courant nominal du filtre (200-380/460/600/690 V) [A]</td><td>Numéro de code du filtre</td><td>Sac d'acces-soires</td></tr>
+<tr><td>44/40/32/27</td><td>130B2835 130B2836</td><td>130B4175</td></tr>
+<tr><td>90/80/58/54</td><td>130B2838 130B2839</td><td>130B4176</td></tr>
+<tr><td>106/105/94/86</td><td>130B2841 130B2842</td><td>130B4176</td></tr>
+<tr><td>177/160/131/108</td><td>130B2844 130B2845</td><td>130B4127</td></tr>
+</table>
+</div>
 
-|Tension|Courant|IP|N° de code<br>Danfoss|Forme en<br>L|
-|---|---|---|---|---|
-||13|00|130B3195|---|
-||13|20|130B3196|---|
-||28|00|130B4112|---|
-||28|20|130B4113|---|
-||45|00|130B4114|---|
-||45|20|130B4115|---|
-||76|00|130B4116|---|
-||76|23|130B4117|---|
-||115|00|130B4118|---|
-||115|23|130B4119|---|
-||165|00|130B4121|130B3137|
-|690|165|23|130B4124|130B3137|
-||260|00|130B4125|130B3137|
-||260|23|130B4126|130B3137|
-||360|00|130B4129|130B3138|
-||360|23|130B4151|130B3138|
-||430|00|130B4152|130B3138|
-||430|23|130B4153|130B3138|
-||530|00|130B4154|130B3138|
-||530|23|130B4155|130B3138|
-||660|00|130B4156|130B3139|
-||660|23|130B4157|130B3139|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Tension</td><td>Courant</td><td>IP</td><td>N° de code Danfoss</td><td>Forme en L</td></tr>
+<tr><td rowspan="22">690</td><td>13</td><td>00</td><td>130B3195</td><td>---</td></tr>
+<tr><td>13</td><td>20</td><td>130B3196</td><td>---</td></tr>
+<tr><td>28</td><td>00</td><td>130B4112</td><td>---</td></tr>
+<tr><td>28</td><td>20</td><td>130B4113</td><td>---</td></tr>
+<tr><td>45</td><td>00</td><td>130B4114</td><td>---</td></tr>
+<tr><td>45</td><td>20</td><td>130B4115</td><td>---</td></tr>
+<tr><td>76</td><td>00</td><td>130B4116</td><td>---</td></tr>
+<tr><td>76</td><td>23</td><td>130B4117</td><td>---</td></tr>
+<tr><td>115</td><td>00</td><td>130B4118</td><td>---</td></tr>
+<tr><td>115</td><td>23</td><td>130B4119</td><td>---</td></tr>
+<tr><td>165</td><td>00</td><td>130B4121</td><td>130B3137</td></tr>
+<tr><td>165</td><td>23</td><td>130B4124</td><td>130B3137</td></tr>
+<tr><td>260</td><td>00</td><td>130B4125</td><td>130B3137</td></tr>
+<tr><td>260</td><td>23</td><td>130B4126</td><td>130B3137</td></tr>
+<tr><td>360</td><td>00</td><td>130B4129</td><td>130B3138</td></tr>
+<tr><td>360</td><td>23</td><td>130B4151</td><td>130B3138</td></tr>
+<tr><td>430</td><td>00</td><td>130B4152</td><td>130B3138</td></tr>
+<tr><td>430</td><td>23</td><td>130B4153</td><td>130B3138</td></tr>
+<tr><td>530</td><td>00</td><td>130B4154</td><td>130B3138</td></tr>
+<tr><td>530</td><td>23</td><td>130B4155</td><td>130B3138</td></tr>
+<tr><td>660</td><td>00</td><td>130B4156</td><td>130B3139</td></tr>
+<tr><td>660</td><td>23</td><td>130B4157</td><td>130B3139</td></tr>
+</table>
+</div>
 
 ### 4.3.2 Presse-étoupes pour filtres à montage au sol
 
-|Courant nominal du filtre|Numéro de code|Pièce de rechange|
-|---|---|---|
-|(200-380/460/600/690 V)|du filtre|n°|
-|[A]|||
-|315/303/242/192|130B2848||
-|480/443/344/290|130B2850|B|
-|658/590/500/450|130B2852|1304178|
-|880/780/630/630|130B2854||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Courant nominal du filtre (200-380/460/600/690 V) [A]</td><td>Numéro de code du filtre</td><td>Pièce de rechange n°</td></tr>
+<tr><td>315/303/242/192</td><td>130B2848</td><td rowspan="4">130B4178</td></tr>
+<tr><td>480/443/344/290</td><td>130B2850</td></tr>
+<tr><td>658/590/500/450</td><td>130B2852</td></tr>
+<tr><td>880/780/630/630</td><td>130B2854</td></tr>
+</table>
+</div>
 
 Accessoires – Forme en L
 
-|Tension<br>Courant||IP|N° de code<br>Danfoss|Forme en<br>L|
-|---|---|---|---|---|
-||115|00|130B3179|---|
-||115|23|130B3181|---|
-||180|00|130B3182|---|
-||180|23|130B3183|---|
-||260|00|130B3184|130B3137|
-||260|23|130B3185|130B3137|
-||410|00|130B3186|130B3138|
-|500<br>|410|23|130B3187|130B3138|
-||510|00|130B3188|130B3138|
-||510|23|130B3189|130B3138|
-||660|00|130B3191|130B3139|
-||660|23|130B3192|130B3139|
-||800|00|130B3193|130B3139|
-||800|23|130B3194|130B3139|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Tension</td><td>Courant</td><td>IP</td><td>N° de code Danfoss</td><td>Forme en L</td></tr>
+<tr><td rowspan="14">500</td><td>115</td><td>00</td><td>130B3179</td><td>---</td></tr>
+<tr><td>115</td><td>23</td><td>130B3181</td><td>---</td></tr>
+<tr><td>180</td><td>00</td><td>130B3182</td><td>---</td></tr>
+<tr><td>180</td><td>23</td><td>130B3183</td><td>---</td></tr>
+<tr><td>260</td><td>00</td><td>130B3184</td><td>130B3137</td></tr>
+<tr><td>260</td><td>23</td><td>130B3185</td><td>130B3137</td></tr>
+<tr><td>410</td><td>00</td><td>130B3186</td><td>130B3138</td></tr>
+<tr><td>410</td><td>23</td><td>130B3187</td><td>130B3138</td></tr>
+<tr><td>510</td><td>00</td><td>130B3188</td><td>130B3138</td></tr>
+<tr><td>510</td><td>23</td><td>130B3189</td><td>130B3138</td></tr>
+<tr><td>660</td><td>00</td><td>130B3191</td><td>130B3139</td></tr>
+<tr><td>660</td><td>23</td><td>130B3192</td><td>130B3139</td></tr>
+<tr><td>800</td><td>00</td><td>130B3193</td><td>130B3139</td></tr>
+<tr><td>800</td><td>23</td><td>130B3194</td><td>130B3139</td></tr>
+</table>
+</div>
 
 ![](_img/p0028-12.png){width=308px}
 
@@ -345,80 +370,84 @@ Accessoires – Forme en L
 
 ### 4.3.3 Kits de bornes
 
-|Tension|Courant|IP|N° de code<br>Danfoss|Pièces de<br>rechange|
-|---|---|---|---|---|
-||115|00|130B3179|-|
-||115|23|130B3181|130B4178|
-||180|00|130B3182|-|
-||180|23|130B3183|130B4178|
-||260|00|130B3184|-|
-||260|23|130B3185|130B4178|
-|500|410|00|130B3186|-|
-||410|23|130B3187|130B4178|
-||510|00|130B3188|-|
-||510|23|130B3189|130B4178|
-||660|00|130B3191|-|
-||660|23|130B3192|130B4178|
-||800|00|130B3193|-|
-||800|23|130B3194|130B4178|
-||13|00|130B3195|130B4175|
-||13|20|130B3196|130B4175|
-||28|00|130B4112|130B4175|
-||28|20|130B4113|130B4175|
-||45|00|130B4114|130B4176|
-||45|20|130B4115|130B4176|
-||76|00|130B4116|-|
-||76|23|130B4117|130B4178|
-||115|00|130B4118|-|
-||115|23|130B4119|130B4178|
-|690|165|00|130B4121|-|
-||165|23|130B4124|130B4178|
-||260|00|130B4125|-|
-||260|23|130B4126|130B4178|
-||360|00|130B4129|-|
-||360|23|130B4151|130B4178|
-||430|00|130B4152|-|
-||430|23|130B4153|130B4178|
-||530|00|130B4154|-|
-||530|23|130B4155|130B4178|
-||660|00|130B4156|-|
-||660|23|130B4157|130B4178|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Tension</td><td>Courant</td><td>IP</td><td>N° de code Danfoss</td><td>Pièces de rechange</td></tr>
+<tr><td rowspan="14">500</td><td>115</td><td>00</td><td>130B3179</td><td>-</td></tr>
+<tr><td>115</td><td>23</td><td>130B3181</td><td>130B4178</td></tr>
+<tr><td>180</td><td>00</td><td>130B3182</td><td>-</td></tr>
+<tr><td>180</td><td>23</td><td>130B3183</td><td>130B4178</td></tr>
+<tr><td>260</td><td>00</td><td>130B3184</td><td>-</td></tr>
+<tr><td>260</td><td>23</td><td>130B3185</td><td>130B4178</td></tr>
+<tr><td>410</td><td>00</td><td>130B3186</td><td>-</td></tr>
+<tr><td>410</td><td>23</td><td>130B3187</td><td>130B4178</td></tr>
+<tr><td>510</td><td>00</td><td>130B3188</td><td>-</td></tr>
+<tr><td>510</td><td>23</td><td>130B3189</td><td>130B4178</td></tr>
+<tr><td>660</td><td>00</td><td>130B3191</td><td>-</td></tr>
+<tr><td>660</td><td>23</td><td>130B3192</td><td>130B4178</td></tr>
+<tr><td>800</td><td>00</td><td>130B3193</td><td>-</td></tr>
+<tr><td>800</td><td>23</td><td>130B3194</td><td>130B4178</td></tr>
+<tr><td rowspan="22">690</td><td>13</td><td>00</td><td>130B3195</td><td>130B4175</td></tr>
+<tr><td>13</td><td>20</td><td>130B3196</td><td>130B4175</td></tr>
+<tr><td>28</td><td>00</td><td>130B4112</td><td>130B4175</td></tr>
+<tr><td>28</td><td>20</td><td>130B4113</td><td>130B4175</td></tr>
+<tr><td>45</td><td>00</td><td>130B4114</td><td>130B4176</td></tr>
+<tr><td>45</td><td>20</td><td>130B4115</td><td>130B4176</td></tr>
+<tr><td>76</td><td>00</td><td>130B4116</td><td>-</td></tr>
+<tr><td>76</td><td>23</td><td>130B4117</td><td>130B4178</td></tr>
+<tr><td>115</td><td>00</td><td>130B4118</td><td>-</td></tr>
+<tr><td>115</td><td>23</td><td>130B4119</td><td>130B4178</td></tr>
+<tr><td>165</td><td>00</td><td>130B4121</td><td>-</td></tr>
+<tr><td>165</td><td>23</td><td>130B4124</td><td>130B4178</td></tr>
+<tr><td>260</td><td>00</td><td>130B4125</td><td>-</td></tr>
+<tr><td>260</td><td>23</td><td>130B4126</td><td>130B4178</td></tr>
+<tr><td>360</td><td>00</td><td>130B4129</td><td>-</td></tr>
+<tr><td>360</td><td>23</td><td>130B4151</td><td>130B4178</td></tr>
+<tr><td>430</td><td>00</td><td>130B4152</td><td>-</td></tr>
+<tr><td>430</td><td>23</td><td>130B4153</td><td>130B4178</td></tr>
+<tr><td>530</td><td>00</td><td>130B4154</td><td>-</td></tr>
+<tr><td>530</td><td>23</td><td>130B4155</td><td>130B4178</td></tr>
+<tr><td>660</td><td>00</td><td>130B4156</td><td>-</td></tr>
+<tr><td>660</td><td>23</td><td>130B4157</td><td>130B4178</td></tr>
+</table>
+</div>
 
 <span id="page-30"></span>
 
 ## 4.4 Filtres sinus
 
-|Caractéristiques techniques||
-|---|---|
-|Tension nominale|3 x 200-500 V et 500-690 V CA|
-|Courant nominal à 50 Hz|jusqu'à 800 A (500 V) et 660 A (690 V). Le courant nominal du châssis F est atteint par la<br>mise enparallèle des filtres (un filtrepar module d'onduleur).|
-|Déclassement de la fréquence du moteur||
-|50 Hz|Inominal|
-|60 Hz|0,94 x Inominal|
-|100Hz|0,75 x Inominal|
-|Fréquence de commutation minimale|fréquence de commutation nominale des FC 102, 202 ou 302 x 0,80|
-|Fréquence de commutation max.|8 kHz|
-|Capacité de surcharge|160 %pendant 60 secondes toutes les 10 minutes|
-|Niveau deprotection|IP00, IP20 à montage mural, IP23 à montage au sol|
-|Température ambiante|-10°à +45°C|
-|Température de stockage|-25°à +60°C|
-|Température de transport|-25°à +70°C|
-|Température ambiante maximale (avec déclas-<br>sement)|55°C|
-|Altitude maximale sans déclassement|1000 m|
-|Altitude maximale avec déclassement|4000 m|
-|Déclassement en altitude|5 %/1000 m|
-|MTBF|1481842 h|
-|FIT|1,5 10<sup>6</sup>/h|
-|Tolérance de l'inductance|±10%|
-|Degré depollution EN 61800-5-1|II|
-|Catégorie de surtension EN 61800-5-1|III|
-|Conditions environnementalespendant la charge|3K3|
-|Conditions environnementales pendant le||
-|stockage|1K3|
-|Conditions environnementales pendant le||
-|transport|2K3|
-|Niveau sonore|< variateur de fréquence|
-|Approbations|CE (EN 61558, VDE 0570), RoHS, cULus fichier E219022 (en attente)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Caractéristiques techniques</td></tr>
+<tr><td>Tension nominale</td><td>3 x 200-500 V et 500-690 V CA</td></tr>
+<tr><td>Courant nominal à 50 Hz</td><td>jusqu'à 800 A (500 V) et 660 A (690 V). Le courant nominal du châssis F est atteint par la mise en parallèle des filtres (un filtre par module d'onduleur).</td></tr>
+<tr><td>Déclassement de la fréquence du moteur</td><td></td></tr>
+<tr><td>50 Hz</td><td>Inominal</td></tr>
+<tr><td>60 Hz</td><td>0,94 x Inominal</td></tr>
+<tr><td>100Hz</td><td>0,75 x Inominal</td></tr>
+<tr><td>Fréquence de commutation minimale</td><td>fréquence de commutation nominale des FC 102, 202 ou 302 x 0,80</td></tr>
+<tr><td>Fréquence de commutation max.</td><td>8 kHz</td></tr>
+<tr><td>Capacité de surcharge</td><td>160 % pendant 60 secondes toutes les 10 minutes</td></tr>
+<tr><td>Niveau de protection</td><td>IP00, IP20 à montage mural, IP23 à montage au sol</td></tr>
+<tr><td>Température ambiante</td><td>-10 ° à +45 °C</td></tr>
+<tr><td>Température de stockage</td><td>-25 ° à +60 °C</td></tr>
+<tr><td>Température de transport</td><td>-25 ° à +70 °C</td></tr>
+<tr><td>Température ambiante maximale (avec déclas-sement)</td><td>55 °C</td></tr>
+<tr><td>Altitude maximale sans déclassement</td><td>1000 m</td></tr>
+<tr><td>Altitude maximale avec déclassement</td><td>4000 m</td></tr>
+<tr><td>Déclassement en altitude</td><td>5 %/1000 m</td></tr>
+<tr><td>MTBF</td><td>1481842 h</td></tr>
+<tr><td>FIT</td><td>1,5 10<sup>6</sup>/h</td></tr>
+<tr><td>Tolérance de l'inductance</td><td>± 10%</td></tr>
+<tr><td>Degré de pollution EN 61800-5-1</td><td>II</td></tr>
+<tr><td>Catégorie de surtension EN 61800-5-1</td><td>III</td></tr>
+<tr><td>Conditions environnementales pendant la charge</td><td>3K3</td></tr>
+<tr><td>Conditions environnementales pendant le stockage</td><td>1K3</td></tr>
+<tr><td>Conditions environnementales pendant le transport</td><td>2K3</td></tr>
+<tr><td>Niveau sonore</td><td>&lt; variateur de fréquence</td></tr>
+<tr><td>Approbations</td><td>CE (EN 61558, VDE 0570), RoHS, cULus fichier E219022 (en attente)</td></tr>
+</table>
+</div>
 
 La chute de tension dans la bobine d'induction peut être calculée à l'aide de la formule suivante :
 
@@ -434,39 +463,38 @@ Illustration 4.1 Schéma du filtre
 
 ### 4.4.1 Filtres dU/dt
 
-|Caractéristiques techniques||
-|---|---|
-|Tension nominale|3 x 200-690 V|
-|Courant nominal à 50 Hz|jusqu'à 880 A. Le courant nominal du châssis F est atteint par la mise en parallèle des filtres (un filtre<br>par module d'onduleur).|
-|Déclassement de la fréquence du||
-|moteur||
-|50 Hz|Inominal|
-|60 Hz|0,94 x Inominal|
-|100 Hz|0,75 x Inominal|
-|Fréquence de commutation minimale|pas de limite|
-|Fréquence de commutation max.|Fréquence de commutation nominale des FC 102, 202 ou 302|
-|Capacité de surcharge|160 %pendant 60 secondes toutes les 10 minutes|
-|Niveau de protection|IP00, IP20 pour le montage mural, IP23 pour le montage au sol. IP21/NEMA 1 disponible pour un<br>montage mural avec des kits séparés.|
-|Température ambiante|-10°à +45°C|
-|Température de stockage|-25°à +60°C|
-|Température de transport|-25°à +70°C|
-|Température ambiante maximale (avec<br>déclassement) Altitude maximale sans|55°C|
-|déclassement||
-|Altitude maximale sans déclassement|1000 m|
-|Altitude maximale avec déclassement|4000 m|
-|Déclassement en altitude|5 %/1000 m|
-|MTBF|1481842 h|
-|FIT|1,5 10<sup>6</sup>/ h|
-|Tolérance de l'inductance|±10%|
-|Degré depollution EN 61800-5-1|II|
-|Catégorie de surtension EN 61800-5-1|III|
-|Conditions environnementales pendant|3K3|
-|la charge||
-|Conditions environnementales pendant<br>le stockage|1K3|
-|Conditions environnementales pendant|2K3|
-|le transport||
-|Niveau sonore|< variateur de fréquence|
-|Approbations|CE (EN61558, VDE 0570), RoHS, cULus fichier E219022 (en attente)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Caractéristiques techniques</td></tr>
+<tr><td>Tension nominale</td><td>3 x 200-690 V</td></tr>
+<tr><td>Courant nominal à 50 Hz</td><td>jusqu'à 880 A. Le courant nominal du châssis F est atteint par la mise en parallèle des filtres (un filtre par module d'onduleur).</td></tr>
+<tr><td>Déclassement de la fréquence du moteur</td><td></td></tr>
+<tr><td>50 Hz</td><td>Inominal</td></tr>
+<tr><td>60 Hz</td><td>0,94 x Inominal</td></tr>
+<tr><td>100 Hz</td><td>0,75 x Inominal</td></tr>
+<tr><td>Fréquence de commutation minimale</td><td>pas de limite</td></tr>
+<tr><td>Fréquence de commutation max.</td><td>Fréquence de commutation nominale des FC 102, 202 ou 302</td></tr>
+<tr><td>Capacité de surcharge</td><td>160 % pendant 60 secondes toutes les 10 minutes</td></tr>
+<tr><td>Niveau de protection</td><td>IP00, IP20 pour le montage mural, IP23 pour le montage au sol. IP21/NEMA 1 disponible pour un montage mural avec des kits séparés.</td></tr>
+<tr><td>Température ambiante</td><td>-10 ° à +45 °C</td></tr>
+<tr><td>Température de stockage</td><td>-25 ° à +60 °C</td></tr>
+<tr><td>Température de transport</td><td>-25 ° à +70 °C</td></tr>
+<tr><td>Température ambiante maximale (avec déclassement) Altitude maximale sans déclassement</td><td>55 °C</td></tr>
+<tr><td>Altitude maximale sans déclassement</td><td>1000 m</td></tr>
+<tr><td>Altitude maximale avec déclassement</td><td>4000 m</td></tr>
+<tr><td>Déclassement en altitude</td><td>5 %/1000 m</td></tr>
+<tr><td>MTBF</td><td>1481842 h</td></tr>
+<tr><td>FIT</td><td>1,5 10<sup>6</sup> / h</td></tr>
+<tr><td>Tolérance de l'inductance</td><td>± 10%</td></tr>
+<tr><td>Degré de pollution EN 61800-5-1</td><td>II</td></tr>
+<tr><td>Catégorie de surtension EN 61800-5-1</td><td>III</td></tr>
+<tr><td>Conditions environnementales pendant la charge</td><td>3K3</td></tr>
+<tr><td>Conditions environnementales pendant le stockage</td><td>1K3</td></tr>
+<tr><td>Conditions environnementales pendant le transport</td><td>2K3</td></tr>
+<tr><td>Niveau sonore</td><td>&lt; variateur de fréquence</td></tr>
+<tr><td>Approbations</td><td>CE (EN61558, VDE 0570), RoHS, cULus fichier E219022 (en attente)</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
@@ -474,16 +502,19 @@ Illustration 4.1 Schéma du filtre
 
 Spécifications techniques
 
-|Tension nominale|3 x 200-500 V CA|
-|---|---|
-|Courant nominal I¬N à 50 Hz|10 - 17 A|
-|Fréquence moteur|0-60 Hz sans déclassement, 100/120 Hz avec déclassement (voir les courbes de déclassement ci-<br>dessous)|
-|Température ambiante|-25°à 45°C en montage côte à côte, sans déclassement (voir les courbes de déclassement ci-dessous)|
-|Fréquence de commutation min.|fmin 5 kHz|
-|Fréquence de commutation max.|fmax 16 kHz|
-|Capacité de surcharge|160 %pendant 60 secondes toutes les 10 minutes|
-|Niveau deprotection|IP20|
-|Homologation|CE, RoHS|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Tension nominale</td><td>3 x 200-500 V CA</td></tr>
+<tr><td>Courant nominal I¬N à 50 Hz</td><td>10 - 17 A</td></tr>
+<tr><td>Fréquence moteur</td><td>0-60 Hz sans déclassement, 100/120 Hz avec déclassement (voir les courbes de déclassement ci-dessous)</td></tr>
+<tr><td>Température ambiante</td><td>-25 ° à 45 °C en montage côte à côte, sans déclassement (voir les courbes de déclassement ci-dessous)</td></tr>
+<tr><td>Fréquence de commutation min.</td><td>fmin 5 kHz</td></tr>
+<tr><td>Fréquence de commutation max.</td><td>fmax 16 kHz</td></tr>
+<tr><td>Capacité de surcharge</td><td>160 % pendant 60 secondes toutes les 10 minutes</td></tr>
+<tr><td>Niveau de protection</td><td>IP20</td></tr>
+<tr><td>Homologation</td><td>CE, RoHS</td></tr>
+</table>
+</div>
 
 Illustration 4.2 Déclassement en température
 

@@ -12,9 +12,12 @@
 
 ## Caractéristiques de couple
 
-|Couple de démarrage (couple constant)|Maximum 150 % pendant 60 s<sup>1), 2)</sup>|
-|---|---|
-|Surcouple (couple constant)|Maximum 150 % pendant 60 s<sup>1), 2)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Couple de démarrage (couple constant)</td><td>Maximum 150 % pendant 60 s<sup>1), 2)</sup></td></tr>
+<tr><td>Surcouple (couple constant)</td><td>Maximum 150 % pendant 60 s<sup>1), 2)</sup></td></tr>
+</table>
+</div>
 
 1) Le pourcentage se réfère au courant nominal du variateur.
 

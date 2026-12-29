@@ -57,19 +57,18 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 ## 12.2 Configurations de câblage pour la référence de vitesse analogique
 
-||||**Param**<br>|**ètres**<br>|
-|---|---|---|---|---|
-|FC||.11|**Fonction**|**Réglage**|
-|||e30bb926|Paramétre 6-10<br>Terminal 53<br>Low Voltage|0,07 V*|
-|+10 V<br>A IN|50<br>53|+|Paramétre 6-11<br>Terminal 53|10 V*|
-|A IN|54||High Voltage||
-|COM|55||Paramétre 6-14|0 tr/min|
-|A OUT|42|0 – 10 V<br>-|Terminal 53||
-|COM<br>U - I|39||Low Ref./Feedb.<br>Value||
-||||Paramétre 6-15<br>Terminal 53|1 500 tr/min|
-|A53|||High Ref./Feedb.<br>Value||
-||||* = valeur par défaut||
-||||**Remarques/com**|**mentaires :**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="7">FC e30bb926.11 +10 V 50<br>+<br>A IN 53<br>A IN 54<br>COM 55<br>-<br>A OUT 42<br>0 – 10 V COM 39<br>U - I<br>A53</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramétre 6-10 Terminal 53 Low Voltage</td><td>0,07 V*</td></tr>
+<tr><td>Paramétre 6-11 Terminal 53 High Voltage</td><td>10 V*</td></tr>
+<tr><td>Paramétre 6-14 Terminal 53 Low Ref./Feedb. Value</td><td>0 tr/min</td></tr>
+<tr><td>Paramétre 6-15 Terminal 53 High Ref./Feedb. Value</td><td>1 500 tr/min</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong></td></tr>
+</table>
+</div>
 
 **12 12**
 

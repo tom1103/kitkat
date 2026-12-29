@@ -78,30 +78,33 @@ La documentation technique de Danfoss est aussi disponible en ligne à l'adresse
 
 ### 2.1.6 Abréviations
 
-|Abréviation|Définition|
-|---|---|
-|API|Actual Packet Interval (intervalle effectif entre<br>lespaquets)|
-|CC|Carte de commande|
-|CTW|Mot contrôle|
-|DCP|Protocole de découverte et de configuration|
-|DHCP|Dynamic Host Configuration Protocol<br>(protocole de configuration dynamique<br>d'hôte)|
-|CEM|Compatibilité électromagnétique|
-|E/S|Entrées et sorties|
-|IP|Internet Protocol (protocole Internet)|
-|PDO|Process Data Object (objet de données<br>process)|
-|LCP|Panneau de commande local|
-|LED|Diode électroluminescente|
-|LSB|Least Significant Bit (bit depoids faible)|
-|MAV|Valeur effectiveprincipale (sortie réelle)|
-|MSB|Most Significant Bit (bit depoids fort)|
-|MRV|Valeur de référenceprincipale|
-|N/A|Non applicable|
-|PC|Ordinateurpersonnel|
-|PCD|Données de contrôle deprocess|
-|PLC|Contrôleur logiqueprogrammable|
-|PNU|Numéro duparamètre|
-|REF|Référence (= MRV)|
-|SDO|Service Data Object (objet de données<br>service)|
-|STW|Mot d'état|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Abréviation</td><td>Définition</td></tr>
+<tr><td>API</td><td>Actual Packet Interval (intervalle effectif entre les paquets)</td></tr>
+<tr><td>CC</td><td>Carte de commande</td></tr>
+<tr><td>CTW</td><td>Mot contrôle</td></tr>
+<tr><td>DCP</td><td>Protocole de découverte et de configuration</td></tr>
+<tr><td>DHCP</td><td>Dynamic Host Configuration Protocol (protocole de configuration dynamique d'hôte)</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>E/S</td><td>Entrées et sorties</td></tr>
+<tr><td>IP</td><td>Internet Protocol (protocole Internet)</td></tr>
+<tr><td>PDO</td><td>Process Data Object (objet de données process)</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>LED</td><td>Diode électroluminescente</td></tr>
+<tr><td>LSB</td><td>Least Significant Bit (bit de poids faible)</td></tr>
+<tr><td>MAV</td><td>Valeur effective principale (sortie réelle)</td></tr>
+<tr><td>MSB</td><td>Most Significant Bit (bit de poids fort)</td></tr>
+<tr><td>MRV</td><td>Valeur de référence principale</td></tr>
+<tr><td>N/A</td><td>Non applicable</td></tr>
+<tr><td>PC</td><td>Ordinateur personnel</td></tr>
+<tr><td>PCD</td><td>Données de contrôle de process</td></tr>
+<tr><td>PLC</td><td>Contrôleur logique programmable</td></tr>
+<tr><td>PNU</td><td>Numéro du paramètre</td></tr>
+<tr><td>REF</td><td>Référence (= MRV)</td></tr>
+<tr><td>SDO</td><td>Service Data Object (objet de données service)</td></tr>
+<tr><td>STW</td><td>Mot d'état</td></tr>
+</table>
+</div>
 
 <span id="page-7"></span>

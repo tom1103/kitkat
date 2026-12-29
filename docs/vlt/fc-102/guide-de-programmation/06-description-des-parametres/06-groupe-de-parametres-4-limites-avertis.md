@@ -6,9 +6,12 @@ Définir les limites de couple, courant et vitesse du moteur ainsi que la réact
 
 #### 4-10 Sens de rotation du moteur
 
-|Valeur par défaut :|[2] Les deux sens|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[2] Les deux sens</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-139"></span>
 
@@ -22,36 +25,47 @@ Ce paramètre ne peut pas être réglé lorsque le moteur est en marche.
 
 Sélectionner les sens de vitesse du moteur souhaités. Utiliser ce paramètre pour éviter une inversion non souhaitée. Lorsque le paramètre 1-00 Mode Config. est réglé sur [3] Process, le paramètre 4-10 Sens de rotation du moteur est réglé sur [0] Sens horaire par défaut. Le réglage du paramètre 4-10 Sens de rotation du moteur ne limite pas les options du paramètre 4-13 Vit.mot., limite supér. [tr/ min].
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Sens horaire|La référence est réglée sur la rotation en sens horaire. L’entrée|
-|||d’inversion (borne 19 par défaut) doit être ouverte.|
-|[2]*|Les deux sens|Permet au moteur de tourner dans les deux sens.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Sens horaire</td><td>La référence est réglée sur la rotation en sens horaire. L’entrée d’inversion (borne 19 par défaut) doit être ouverte.</td></tr>
+<tr><td>[2]*</td><td>Les deux sens</td><td>Permet au moteur de tourner dans les deux sens.</td></tr>
+</table>
+</div>
 
 #### 4-11 Vit. mot., limite infér. [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à réglage dans par.<br>4-13 tr/min|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à réglage dans par. 4-13 tr/min</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la limite minimale pour la vitesse du moteur. Cette limite peut être réglée pour correspondre à la vitesse minimale du moteur recommandée par le fabricant. La limite inférieure de la vitesse du moteur ne doit pas dépasser la vitesse définie dans le paramètre 4-13 Vit.mot., limite supér. [tr/min].
 
 #### 4-12 Vitesse moteur limite basse [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à réglage dans par.<br>4-14 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à réglage dans par. 4-14 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la limite minimale pour la vitesse du moteur. La vitesse moteur limite basse peut être réglée pour correspondre à la fréquence de sortie minimale de l’arbre moteur. La limite basse de vitesse du moteur ne doit pas dépasser le réglage du paramètre 4-14 Vitesse moteur limite haute [Hz].
 
 #### 4-13 Vit. mot., limite supér. [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, réglage dans par. 4-11 à<br>60000 tr/min|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, réglage dans par. 4-11 à 60000 tr/min</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-140"></span>
 
@@ -59,19 +73,25 @@ Saisir la limite maximale pour la vitesse du moteur. Cette limite peut être ré
 
 4-14 Vitesse moteur limite haute [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, réglage dans par. 4-12 à<br>réglage dans par. 4-19|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, réglage dans par. 4-12 à réglage dans par. 4-19</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la limite maximale pour la vitesse du moteur en Hz. Le paramètre 4-14 Vitesse moteur limite haute [Hz] peut être réglé pour correspondre à la vitesse maximale du moteur recommandée par le fabricant. La limite haute de vitesse du moteur doit dépasser la valeur du paramètre 4-12 Vitesse moteur limite basse [Hz]. La fréquence de sortie ne doit pas dépasser 10 % de la fréquence de commutation (paramètre 14-01 Fréq. commut.).
 
 #### 4-16 Mode moteur limite couple
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 1000,0 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 1000,0 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -89,10 +109,13 @@ Cette fonction limite le couple sur l’arbre afin de protéger l’installation
 
 #### 4-17 Mode générateur limite couple
 
-|Valeur par défaut :|100 %|Type de paramètre :|Plage, 0 à 1000,0 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 %</td><td>Type de paramètre :</td><td>Plage, 0 à 1000,0 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Cette fonction limite le couple sur l’arbre afin de protéger l’installation mécanique.
 
@@ -100,10 +123,13 @@ Cette fonction limite le couple sur l’arbre afin de protéger l’installation
 
 #### 4-18 Limite courant
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 1,0 à 1000,0 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1,0 à 1000,0 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -113,10 +139,13 @@ Il s’agit d’une véritable fonction de limite de courant qui continue de s�
 
 #### 4-19 Frq.sort.lim.hte
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 1 à 590 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1 à 590 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -132,21 +161,25 @@ Applique une limite ultime sur la fréquence de sortie afin d’améliorer la s�
 
 #### 4-46 Motor Protection Current Limit
 
-|Valeur par défaut :|0 A|Type de paramètre :|Plage, 0 à 10000,00 A|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 A</td><td>Type de paramètre :</td><td>Plage, 0 à 10000,00 A</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Régler le courant du moteur de pointe auquel le variateur désactive le PWM pour protéger le moteur.
 
 #### 4-47 Motor Protection Reaction Time
 
-|Valeur par défaut :|10 us|Type de paramètre :|Plage, 0,1 à 100 us|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-7|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 us</td><td>Type de paramètre :</td><td>Plage, 0,1 à 100 us</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-7</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 ![](../_img/p0141-19.png){width=720px}
 
@@ -156,21 +189,26 @@ Durée maximale pendant laquelle le courant de pointe du moteur peut dépasser l
 
 #### 4-49 Motor Check Time Interval
 
-|Valeur par défaut :|[0] As fast as possible|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] As fast as possible</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’intervalle de temps pendant lequel les connexions entre le moteur et le variateur sont vérifiées lorsque le moteur est arrêté. Le contrôle du moteur est effectué à un intervalle spécifié, sauf si le moteur est démarré entre-temps.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|As fast as possible|La constante de temps du moteur (x10) est utilisée comme|
-|||intervalle de temps pour vérifier le moteur.|
-|[5]|Every 1 hour||
-|[10]|Every 2 hours||
-|[15]|Every 12 hours||
-|[20]|Every 24 hours||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>As fast as possible</td><td>La constante de temps du moteur (x10) est utilisée comme intervalle de temps pour vérifier le moteur.</td></tr>
+<tr><td>[5]</td><td>Every 1 hour</td><td></td></tr>
+<tr><td>[10]</td><td>Every 2 hours</td><td></td></tr>
+<tr><td>[15]</td><td>Every 12 hours</td><td></td></tr>
+<tr><td>[20]</td><td>Every 24 hours</td><td></td></tr>
+</table>
+</div>
 
 ## 6.6.3 4-5* Rég.Avertis.
 
@@ -182,10 +220,13 @@ Utiliser ces paramètres pour ajuster les limites d’avertissement pour le cour
 
 #### 4-50 Avertis. courant bas
 
-|Valeur par défaut :|0 A|Type de paramètre :|Plage, 0 à réglage au par. 4-51|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 A</td><td>Type de paramètre :</td><td>Plage, 0 à réglage au par. 4-51</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur IBAS. Lorsque le courant du moteur tombe en dessous de cette limite, _Courant bas_ apparaît. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29, ainsi qu’à la sortie relais 01 ou 02.
 
@@ -193,120 +234,151 @@ Saisir la valeur IBAS. Lorsque le courant du moteur tombe en dessous de cette li
 
 #### 4-51 Avertis. courant haut
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, réglage dans par. 4-50 à<br>réglage dans par. 16-37|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, réglage dans par. 4-50 à réglage dans par. 16-37</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur IHAUT. Lorsque le courant du moteur dépasse cette limite, _Courant haut_ apparaît. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29.
 
 #### 4-52 Avertis. vitesse basse
 
-|Valeur par défaut :|0 tr/min|Type de paramètre :|Plage, 0 à réglage au par.<br>4-53 tr/min|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 tr/min</td><td>Type de paramètre :</td><td>Plage, 0 à réglage au par.<br>4-53 tr/min</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur nBAS. Lorsque la vitesse du moteur dépasse cette limite, _Vit. basse_ apparaît. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29, ainsi qu’à la sortie relais 01 ou 02.
 
 #### 4-53 Avertis. vitesse haute
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, réglage au par. 4-52 à<br>60000 tr/min|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, réglage au par. 4-52 à 60000 tr/min</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur nHAUT. Lorsque la vitesse du moteur dépasse cette valeur, _Vit. haute_ apparaît. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29, ainsi qu’à la sortie relais 01 ou 02.
 
 #### 4-54 Avertis. référence basse
 
-|Valeur par défaut :|-999999,999|Type de paramètre :|Plage, -999999,999-réglage<br>dans par. 4-55|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>-999999,999</td><td>Type de paramètre :</td><td>Plage, -999999,999-réglage dans par. 4-55</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la limite inférieure de référence. Lorsque la référence réelle chute au-dessous de cette limite, l’affichage indique Réfbasse. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29, ainsi qu’à la sortie relais 01 ou 02.
 
 #### 4-55 Avertis. référence haute
 
-|Valeur par défaut :|999999,999|Type de paramètre :|Plage, réglage dans par. 4-54 à|
-|---|---|---|---|
-||||999999.999|
-|Process :|Tous les process|Indice de conversion :|-3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>999999,999</td><td>Type de paramètre :</td><td>Plage, réglage dans par. 4-54 à 999999.999</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+</table>
+</div>
 
 <span id="page-144"></span>
 
-|Type de données :<br>Int32|Changement pendant|Vrai|
-|---|---|---|
-||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la limite de référence supérieure. Lorsque la référence réelle dépasse cette limite, l’affichage indique Réfhaute. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29, ainsi qu’à la sortie relais 01 ou 02.
 
 #### 4-56 Avertis.retour bas
 
-|Valeur par défaut :|-999999,99ProcessCtrlUnit|Type de paramètre :|Plage, -999999,999<br>WarningFeedbackHigh à<br>réglage dans par. 4-57|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>-999999,99ProcessCtrlUnit</td><td>Type de paramètre :</td><td>Plage, -999999,999 WarningFeedbackHigh à réglage dans par. 4-57</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la limite inférieure du signal de retour. Lorsque le signal de retour descend en dessous de cette limite, l’affichage indique Retourbas. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29, ainsi qu’à la sortie relais 01 ou 02.
 
 #### 4-57 Avertis.retour haut
 
-|Valeur par défaut :|999999,99 ProcessCtrlUnit|Type de paramètre :|Plage, par. 4-56 à 999999.999<br>ProcessCtrlUnit|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>999999,99 ProcessCtrlUnit</td><td>Type de paramètre :</td><td>Plage, par. 4-56 à 999999.999 ProcessCtrlUnit</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la limite supérieure du signal de retour. Lorsque le signal de retour dépasse cette limite, l’affichage indique Retourhaut. Il est possible de programmer les sorties pour obtenir un signal d’état à la borne 27 ou 29, ainsi qu’à la sortie relais 01 ou 02.
 
 #### 4-58 Surv. phase mot.
 
-|Valeur par défaut :|–|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>–</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 La fonction détecte l’absence de phase moteur lorsque le moteur tourne. Affiche les alarmes 30, 31, 32 en cas d’absence de phase moteur. Activer cette fonction pour protéger l’application et le moteur contre les dysfonctionnements en cas d’absence de phase moteur.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactivé|Le variateur n’émet pas d’alarme d’absence de phase moteur.|
-|[1]|Alarme 100 ms|Le variateur effectue une analyse pendant 100 ms pour détecter<br>l’absence de phase moteur. En cas de détection d’absence<br>de phase moteur, le variateur s’arrête. Cette sélection est|
-|||recommandée lorsque le moteur fonctionne à une vitesse|
-|||supérieure ou égale à 10 Hz.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td>Le variateur n’émet pas d’alarme d’absence de phase moteur.</td></tr>
+<tr><td>[1]</td><td>Alarme 100 ms</td><td>Le variateur effectue une analyse pendant 100 ms pour détecter l’absence de phase moteur. En cas de détection d’absence<br>de phase moteur, le variateur s’arrête. Cette sélection est recommandée lorsque le moteur fonctionne à une vitesse supérieure ou égale à 10 Hz.</td></tr>
+</table>
+</div>
 
 <span id="page-145"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[2]|Alarme 1000 ms|Le variateur effectue une analyse pendant 1 000 ms pour détecter<br>l’absence de phase moteur. En cas de détection d’absence<br>de phase moteur, le variateur s’arrête. Cette sélection est<br>recommandée lorsque le moteur fonctionne à une vitesse lente<br>supérieure ou égale à 1 Hz.|
-|[5]|Motor check|**REMARQUE**|
-|||Le moteur reprend automatiquement son fonctionnement<br>lorsque le moteur est reconnecté.|
-|||Cette option permet de déconnecter le moteur à l’aide d’un<br>interrupteur secteur sans émettre d’alarme. Le variateur passe<br>en roue libre et reprend automatiquement le fonctionnement<br>lorsque le moteur est rebranché.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Alarme 1000 ms</td><td>Le variateur effectue une analyse pendant 1 000 ms pour détecter l’absence de phase moteur. En cas de détection d’absence<br>de phase moteur, le variateur s’arrête. Cette sélection est recommandée lorsque le moteur fonctionne à une vitesse lente supérieure ou égale à 1 Hz.</td></tr>
+<tr><td>[5]</td><td>Motor check</td><td><strong>REMARQUE</strong><br>Le moteur reprend automatiquement son fonctionnement lorsque le moteur est reconnecté.<br>Cette option permet de déconnecter le moteur à l’aide d’un interrupteur secteur sans émettre d’alarme. Le variateur passe<br>en roue libre et reprend automatiquement le fonctionnement lorsque le moteur est rebranché.</td></tr>
+</table>
+</div>
 
 Le tableau suivant détaille la détection de la fonction d’absence de phase moteur pour différents principes de contrôle du moteur :
 
 **Tableau 18: Absence de phase moteur pour différents principes de contrôle du moteur**
 
-|**Option**|**Fonction Absence**<br>**de phase moteur**|**U/f**|**VVC+**|**Flux boucle ouverte**|**Flux boucle fermée**|
-|---|---|---|---|---|---|
-|[0]|Désactivé|Pas de fonction||||
-|[1]|Alarme 100 ms|Détecte 1 phase<br>manquante|Détecte 1 phase<br>manquante|Détecte 1-3 phases|Détecte 1-3 phases|
-|[2]|Alarme 1000 ms|Détecte 1 phase<br>manquante|Détecte 1 phase<br>manquante|Détecte 1 phase<br>manquante|N/A|
-|[3]|Trip 100 ms 3-phase<br>limit|N/A<sup>(1)</sup>|||Détecte 1-3 phases|
-|[5]|Motor check (service<br>switch)|Roue libre si le mote<br>reconnecté.|ur est déconnecté ou|démarrage automatique lorsque le moteur est||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Fonction Absence de phase moteur</strong></th><th><strong>U/f</strong></th><th><strong>VVC+</strong></th><th><strong>Flux boucle ouverte</strong></th><th><strong>Flux boucle fermée</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td colspan="4">Pas de fonction</td></tr>
+<tr><td>[1]</td><td>Alarme 100 ms</td><td>Détecte 1 phase manquante</td><td>Détecte 1 phase manquante</td><td>Détecte 1-3 phases</td><td>Détecte 1-3 phases</td></tr>
+<tr><td>[2]</td><td>Alarme 1000 ms</td><td>Détecte 1 phase manquante</td><td>Détecte 1 phase manquante</td><td>Détecte 1 phase manquante</td><td>N/A</td></tr>
+<tr><td>[3]</td><td>Trip 100 ms 3-phase limit</td><td colspan="3">N/A<sup>(1)</sup></td><td>Détecte 1-3 phases</td></tr>
+<tr><td>[5]</td><td>Motor check (service switch)</td><td colspan="4">Roue libre si le moteur est déconnecté ou démarrage automatique lorsque le moteur est reconnecté.</td></tr>
+</table>
+</div>
 
 _1) Lorsque le paramètre 4-59 Motor Check at Start est réglé sur_ [1] Actif _, la détection triphasée est activée pour le contrôle moteur U/f et VVC+._
 
 #### 4-59 Motor Check at Start
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -316,23 +388,25 @@ Cette fonction détecte l’absence de phase moteur avant chaque démarrage. Aff
 
 <span id="page-146"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif|**ATTENTION**|
-|||RISQUE D’ENDOMMAGEMENT DU MOTEUR|
-|||L’utilisation de cette option peut causer des dommages au<br>moteur.|
-|||Le variateur n’émet pas d’alarme d’absence de phase moteur.|
-|[1]|Actif|Avant chaque démarrage, le variateur vérifie si les trois phases<br>moteur sont présentes. Le contrôle s’effectue sans mouvement de<br>l’arbre. La fonction permet également une détection triphasée en<br>mode U/f et VVC+. Voir la description dans leparamètre 4-58 Surv.<br>phase mot.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td><strong>ATTENTION</strong><br>RISQUE D’ENDOMMAGEMENT DU MOTEUR<br>L’utilisation de cette option peut causer des dommages au moteur.<br>Le variateur n’émet pas d’alarme d’absence de phase moteur.</td></tr>
+<tr><td>[1]</td><td>Actif</td><td>Avant chaque démarrage, le variateur vérifie si les trois phases moteur sont présentes. Le contrôle s’effectue sans mouvement de l’arbre. La fonction permet également une détection triphasée en mode U/f et VVC+. Voir la description dans le paramètre 4-58 Surv. phase mot.</td></tr>
+</table>
+</div>
 
 Le tableau suivant détaille le contrôle du moteur au démarrage pour différents principes de contrôle du moteur :
 
 **Tableau 19: Contrôle du moteur au démarrage pour différents principes de contrôle du moteur**
 
-|**Option**|**Motor Check At**|**U/f**|**VVC+**|**Flux boucle ouverte**|**Flux boucle fermée**|
-|---|---|---|---|---|---|
-||**Start**|||||
-|[0]|Inactif|Pas de fonction.|N/A|||
-|[1]|Actif|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Motor Check At Start</strong></th><th><strong>U/f</strong></th><th><strong>VVC+</strong></th><th><strong>Flux boucle ouverte</strong></th><th><strong>Flux boucle fermée</strong></th></tr>
+<tr><td>[0]</td><td>Inactif</td><td>Pas de fonction.</td><td rowspan="2" colspan="3">N/A</td></tr>
+<tr><td>[1]</td><td>Actif</td><td></td></tr>
+</table>
+</div>
 
 ## 6.6.4 4-6* Bipasse vit.
 
@@ -340,19 +414,25 @@ Sur certains systèmes, il faut éviter certaines fréquences ou vitesses de sor
 
 #### 4-60 Bipasse vitesse de [tr/mn]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à réglage dans par.<br>4-13 tr/min, tableau [4]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à réglage dans par. 4-13 tr/min, tableau [4]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Certains systèmes imposent de ne pas utiliser certaines fréquences de sortie afin d’éviter des problèmes de résonance dans le système. Saisir les limites inférieures des fréquences à éviter.
 
 #### 4-61 Bipasse vitesse de [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à réglage dans par.<br>4-14 Hz, tableau [4]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à réglage dans par. 4-14 Hz, tableau [4]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sur certains systèmes, il faut éviter certaines fréquences ou vitesses de sortie afin de limiter les problèmes de résonance. Saisir les limites inférieures des fréquences à éviter.
 
@@ -360,31 +440,45 @@ Sur certains systèmes, il faut éviter certaines fréquences ou vitesses de sor
 
 #### 4-62 Bipasse vitesse à [tr:mn]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à réglage dans par.<br>4-13 tr/min, tableau [4]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à réglage dans par. 4-13 tr/min, tableau [4]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Certains systèmes imposent de ne pas utiliser certaines fréquences de sortie afin d’éviter des problèmes de résonance dans le système. Saisir les limites supérieures des fréquences à éviter.
 
 #### 4-63 Bipasse vitesse à [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à réglage dans par.<br>4-14 Hz, tableau [4]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à réglage dans par. 4-14 Hz, tableau [4]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sur certains systèmes, il faut éviter certaines fréquences ou vitesses de sortie afin de limiter les problèmes de résonance. Saisir les limites supérieures des fréquences à éviter.
 
 #### 4-64 Régl. bipasse semi-auto
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]*|Inactif|Pas de fonction.||
-|[1]|Activé|Démarre le process de bipas<br>programmation des fréquen<br>dans le système.|se semi-automatique qui facilite la<br>ces à ignorer suite à des résonances|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td>Pas de fonction.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Démarre le process de bipasse semi-automatique qui facilite la programmation des fréquences à ignorer suite à des résonances dans le système.</td></tr>
+</table>
+</div>
 
 ## 6.6.5 Réglage de vitesse de bipasse semi-automatique
 

@@ -92,37 +92,45 @@ The frame designation can have this format, for example: **IM10** .
 
 **Table 4: Description of the Frame Designation**
 
-|**Code**|**Description**|
-|---|---|
-|I|**Function**<br>N = Non-regenerative front-end<br>I = Inverter<br>A = Active front-end/Grid converter|
-|M|**Mechanical variant**<br>M = System module|
-||R = System module with integration unit|
-|10|**Size**<br>10<br>11|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>I</td><td><strong>Function</strong><br>N = Non-regenerative front-end<br>I = Inverter<br>A = Active front-end/Grid converter</td></tr>
+<tr><td>M</td><td><strong>Mechanical variant</strong><br>M = System module<br>R = System module with integration unit</td></tr>
+<tr><td>10</td><td><strong>Size</strong><br>10<br>11</td></tr>
+</table>
+</div>
 
 ## 4.5 Weights of the System Modules
 
 **Table 5: Weights of the System Modules**
 
-|**Frame**|**No integra-**<br>**tion unit**<br>**[kg (lb)]**|**Short inte-**<br>**gration**<br>**unit with-**<br>**out filter,**<br>**+AE01 [kg**<br>**(lb)]**|**Short inte-**<br>**gration**<br>**unit with**<br>**CM filter,**<br>**+AEC1 [kg**<br>**(lb)]**|**Standard**<br>**integration**<br>**unit with-**<br>**out filter,**<br>**+AE10 [kg**<br>**(lb)]**|**Standard**<br>**integration**<br>**unit with**<br>**dU/dt Fil-**<br>**ter, +AEU1**<br>**[kg (lb)]**|**Standard**<br>**integration**<br>**unit with**<br>**dU/dt and**<br>**CM filter,**<br>**+AEU2 [kg**<br>**(lb)]**|**Standard**<br>**integration**<br>**unit with**<br>**CM filter,**<br>**+AEC2 [kg**<br>**(lb)]**|**IP00 [kg**<br>**(lb)]**|**IP00 with**<br>**an IP54**<br>**cooling**<br>**channel**<br>**[kg (lb)]**|
-|---|---|---|---|---|---|---|---|---|---|
-|AM10/<br>IM10|65<br>(143.3)|–<sup>(1)</sup>|–|–|–|–|–|–|–|
-|AM11/<br>IM11|75<br>(165.3)|–|–|–|–|–|–|–|–|
-|IR10|–|92<br>(202.8)|101<br>(222.7)|95<br>(209.4)|140<br>(308.6)|145<br>(319.7)|109<br>(240.3)|–|–|
-|IR11|–|102<br>(224.9)|119<br>(262.4)|110<br>(242.5)|185<br>(407.9)|194<br>(427.7)|127<br>(280.0)|–|–|
-|AR10|–|72<br>(158.7)|–|78<br>(172.0)|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>No integra-tion unit [kg (lb)]</strong></th><th><strong>Short inte-gration unit with-out filter, +AE01 [kg (lb)]</strong></th><th><strong>Short inte-gration unit with CM filter, +AEC1 [kg (lb)]</strong></th><th><strong>Standard integration unit with-out filter, +AE10 [kg (lb)]</strong></th><th><strong>Standard integration unit with dU/dt Fil-ter, +AEU1 [kg (lb)]</strong></th><th><strong>Standard integration unit with dU/dt and CM filter, +AEU2 [kg (lb)]</strong></th><th><strong>Standard integration unit with CM filter, +AEC2 [kg (lb)]</strong></th><th><strong>IP00 [kg (lb)]</strong></th><th><strong>IP00 with an IP54 cooling channel [kg (lb)]</strong></th></tr>
+<tr><td>AM10/IM10</td><td>65<br>(143.3)</td><td>–<sup>(1)</sup></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>AM11/IM11</td><td>75<br>(165.3)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>IR10</td><td>–</td><td>92<br>(202.8)</td><td>101<br>(222.7)</td><td>95<br>(209.4)</td><td>140<br>(308.6)</td><td>145<br>(319.7)</td><td>109<br>(240.3)</td><td>–</td><td>–</td></tr>
+<tr><td>IR11</td><td>–</td><td>102<br>(224.9)</td><td>119<br>(262.4)</td><td>110<br>(242.5)</td><td>185<br>(407.9)</td><td>194<br>(427.7)</td><td>127<br>(280.0)</td><td>–</td><td>–</td></tr>
+<tr><td>AR10</td><td>–</td><td>72<br>(158.7)</td><td>–</td><td>78<br>(172.0)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
 **Table 5: Weights of the System Modules -** (continued)
 
-|**Frame**|**No integra-**<br>**tion unit**<br>**[kg (lb)]**|**Short inte-**<br>**gration**<br>**unit with-**<br>**out filter,**<br>**+AE01 [kg**<br>**(lb)]**|**Short inte-**<br>**gration**<br>**unit with**<br>**CM filter,**<br>**+AEC1 [kg**<br>**(lb)]**|**Standard**<br>**integration**<br>**unit with-**<br>**out filter,**<br>**+AE10 [kg**<br>**(lb)]**|**Standard**<br>**integration**<br>**unit with**<br>**dU/dt Fil-**<br>**ter, +AEU1**<br>**[kg (lb)]**|**Standard**<br>**integration**<br>**unit with**<br>**dU/dt and**<br>**CM filter,**<br>**+AEU2 [kg**<br>**(lb)]**|**Standard**<br>**integration**<br>**unit with**<br>**CM filter,**<br>**+AEC2 [kg**<br>**(lb)]**|**IP00 [kg**<br>**(lb)]**|**IP00 with**<br>**an IP54**<br>**cooling**<br>**channel**<br>**[kg (lb)]**|
-|---|---|---|---|---|---|---|---|---|---|
-|AR11|–|82<br>(180.8)|–|88<br>(194.0)|–|–|–|–|–|
-|NR11<br>+AE01 &<br>+AE10|–|128–137<br>(282–302)<br>(2)(2)|–|154–162<br>(340–357)<br>(2)|–|–|–|–|–|
-|LCL Filter,<br>LCL10|–|–|–|–|–|–|–|221<br>(487.2)|251<br>(553.4)|
-|LCL Filter,<br>LCL11|–|–|–|–|–|–|–|290<br>(639.3)|349<br>(769.4)|
-|LCL Filter,<br>LCL11W|–|–|–|–|–|–|–|–|329 (725.3)|
-|LC11W|–|–|–|–|–|–|–|–|260 (573.2)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>No integra-tion unit [kg (lb)]</strong></th><th><strong>Short inte-gration unit with-out filter, +AE01 [kg (lb)]</strong></th><th><strong>Short inte-gration unit with CM filter, +AEC1 [kg (lb)]</strong></th><th><strong>Standard integration unit with-out filter, +AE10 [kg (lb)]</strong></th><th><strong>Standard integration unit with dU/dt Fil-ter, +AEU1 [kg (lb)]</strong></th><th><strong>Standard integration unit with dU/dt and CM filter, +AEU2 [kg (lb)]</strong></th><th><strong>Standard integration unit with CM filter, +AEC2 [kg (lb)]</strong></th><th><strong>IP00 [kg (lb)]</strong></th><th><strong>IP00 with an IP54 cooling channel [kg (lb)]</strong></th></tr>
+<tr><td>AR11</td><td>–</td><td>82<br>(180.8)</td><td>–</td><td>88<br>(194.0)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>NR11 +AE01 &amp; +AE10</td><td>–</td><td>128–137 (282–302) (2)(2)</td><td>–</td><td>154–162 (340–357) (2)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>LCL Filter, LCL10</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>221<br>(487.2)</td><td>251<br>(553.4)</td></tr>
+<tr><td>LCL Filter, LCL11</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>290<br>(639.3)</td><td>349<br>(769.4)</td></tr>
+<tr><td>LCL Filter, LCL11W</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>329 (725.3)</td></tr>
+<tr><td>LC11W</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>260 (573.2)</td></tr>
+</table>
+</div>
 
 _1) The symbol – in this table means that the value is not applicable._
 
@@ -192,25 +200,29 @@ The model code of the system module can have this format, for example:
 
 **Table 6: Description of the Model Code for System Modules**
 
-|**Code**|**Description**|
-|---|---|
-|iC7-60|**Product group**|
-|SA|**Product category**|
-||SA = system module, air-cooled|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>iC7-60</td><td><strong>Product group</strong></td></tr>
+<tr><td>SA</td><td><strong>Product category</strong><br>SA = system module, air-cooled</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
 **Table 6: Description of the Model Code for System Modules -** (continued)
 
-|**Code**|**Description**|
-|---|---|
-|3A|**Product type**<br>3N = 3~ non-regenerative NFE<br>3A = 3~ regenerative AFE<br>3H = 3~ low-harmonic AFE<br>GC = Grid converter module<br>IN = Inverter module|
-|05|**Voltage rating**<br>05 = 380–500 V AC<br>07 = 525–690 V AC|
-|-816A|**Current rating**<br>-03A0 = 3 A<br>-816A = 816 A<br>-3000 = 3000 A<br>etc.|
-|E00|**Protection rating**<br>E00 = IP00/Open Type|
-|F3|**EMC category**<br>F3 = C3<br>F4 = C4|
-|+XXXX|**Options**|
-||See 4.10<br>Options<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3A</td><td><strong>Product type</strong><br>3N = 3~ non-regenerative NFE<br>3A = 3~ regenerative AFE<br>3H = 3~ low-harmonic AFE<br>GC = Grid converter module<br>IN = Inverter module</td></tr>
+<tr><td>05</td><td><strong>Voltage rating</strong><br>05 = 380–500 V AC<br>07 = 525–690 V AC</td></tr>
+<tr><td>-816A</td><td><strong>Current rating</strong><br>-03A0 = 3 A<br>-816A = 816 A<br>-3000 = 3000 A<br>etc.</td></tr>
+<tr><td>E00</td><td><strong>Protection rating</strong><br>E00 = IP00/Open Type</td></tr>
+<tr><td>F3</td><td><strong>EMC category</strong><br>F3 = C3<br>F4 = C4</td></tr>
+<tr><td>+XXXX</td><td><strong>Options</strong><br>See 4.10 Options.</td></tr>
+</table>
+</div>
 
 The model code of the LCL Filter can have this format, for example:
 
@@ -218,31 +230,30 @@ The model code of the LCL Filter can have this format, for example:
 
 **Table 7: Description of the Model Code for the LCL Filter**
 
-|**Code**|**Description**|
-|---|---|
-|OF7Z3|**Product series**<br>OF7Z1 = LC Filter<br>OF7Z3 = LCL Filter|
-|M|**Product target**|
-||M = System modules|
-|AF|**Cooling method**<br>AN = Natural air|
-||AF = Forced air|
-||LC = Liquid-cooled|
-|07|**Voltage rating**|
-||05 = 380–500 V AC|
-||07 = 525–690 V AC|
-||37 = 380–690 V AC|
-||12 = 0–1200 V DC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>OF7Z3</td><td><strong>Product series</strong><br>OF7Z1 = LC Filter<br>OF7Z3 = LCL Filter</td></tr>
+<tr><td>M</td><td><strong>Product target</strong><br>M = System modules</td></tr>
+<tr><td>AF</td><td><strong>Cooling method</strong><br>AN = Natural air<br>AF = Forced air<br>LC = Liquid-cooled</td></tr>
+<tr><td>07</td><td><strong>Voltage rating</strong><br>05 = 380–500 V AC<br>07 = 525–690 V AC<br>37 = 380–690 V AC<br>12 = 0–1200 V DC</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>
 
 **Table 7: Description of the Model Code for the LCL Filter -** (continued)
 
-|**Code**|**Description**|
-|---|---|
-|-380A|**Current rating**<br>-380A = 380 A<br>-416A = 416 A<br>-1640 = 1640 A|
-|-A1|**Thermal protection**<br>-A1 = AuxBus thermal protection<br>-TA = Thermal switch and AuxBus|
-|-E00|**Protection rating**<br>E00 = IP00/Open Type<br>C54 = Channel IP54|
-|-F3|**EMC category**<br>F3 = C3<br>F4 = C4|
-|+XXXX|**Options**<br>–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>-380A</td><td><strong>Current rating</strong><br>-380A = 380 A<br>-416A = 416 A<br>-1640 = 1640 A</td></tr>
+<tr><td>-A1</td><td><strong>Thermal protection</strong><br>-A1 = AuxBus thermal protection<br>-TA = Thermal switch and AuxBus</td></tr>
+<tr><td>-E00</td><td><strong>Protection rating</strong><br>E00 = IP00/Open Type<br>C54 = Channel IP54</td></tr>
+<tr><td>-F3</td><td><strong>EMC category</strong><br>F3 = C3<br>F4 = C4</td></tr>
+<tr><td>+XXXX</td><td><strong>Options</strong><br>–</td></tr>
+</table>
+</div>
 
 ## 4.10 Options
 
@@ -250,62 +261,68 @@ NOTE: A valid model code can only be created by using the product configurators,
 
 **Table 8: Options for the System Modules**
 
-|**Option group**|**Plus code**|**Description**|
-|---|---|---|
-|Extension, integration unit|+AEXX|None|
-||+AE01|Short integration unit without filter|
-||+AEC1|Short integration unit with CM filter|
-||+AE10|Standard integration unit without filter|
-||+AEU1|Standard integration unit with dU/dt filter|
-||+AEU2|Standard integration unit with dU/dt and CM filter|
-||+AEC2|Standard integration unit with CM filter|
-|Extra environmental protection|+AGCX|Coated boards|
-|Mains input device|+AJXX|None|
-||+AJFX|AC fuses|
-|DC fuses & devices|+AKXX|None|
-||+AKFX|DC fuses|
-|Communication interface, X1/X2|+BAEL|Ethernet port, no protocol|
-||+BAPR|PROFINET RT OS7PR|
-||+BAMT|Modbus TCP OS7MT|
-||+BAIP|EtherNet/IP OS7IP|
-|Communication interface, X0|+BBEL|Ethernet port, no protocol|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option group</strong></th><th><strong>Plus code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="7">Extension, integration unit</td><td>+AEXX</td><td>None</td></tr>
+<tr><td>+AE01</td><td>Short integration unit without filter</td></tr>
+<tr><td>+AEC1</td><td>Short integration unit with CM filter</td></tr>
+<tr><td>+AE10</td><td>Standard integration unit without filter</td></tr>
+<tr><td>+AEU1</td><td>Standard integration unit with dU/dt filter</td></tr>
+<tr><td>+AEU2</td><td>Standard integration unit with dU/dt and CM filter</td></tr>
+<tr><td>+AEC2</td><td>Standard integration unit with CM filter</td></tr>
+<tr><td>Extra environmental protection</td><td>+AGCX</td><td>Coated boards</td></tr>
+<tr><td rowspan="2">Mains input device</td><td>+AJXX</td><td>None</td></tr>
+<tr><td>+AJFX</td><td>AC fuses</td></tr>
+<tr><td rowspan="2">DC fuses &amp; devices</td><td>+AKXX</td><td>None</td></tr>
+<tr><td>+AKFX</td><td>DC fuses</td></tr>
+<tr><td rowspan="4">Communication interface, X1/X2</td><td>+BAEL</td><td>Ethernet port, no protocol</td></tr>
+<tr><td>+BAPR</td><td>PROFINET RT OS7PR</td></tr>
+<tr><td>+BAMT</td><td>Modbus TCP OS7MT</td></tr>
+<tr><td>+BAIP</td><td>EtherNet/IP OS7IP</td></tr>
+<tr><td>Communication interface, X0</td><td>+BBEL</td><td>Ethernet port, no protocol</td></tr>
+</table>
+</div>
 
 <span id="page-26"></span>
 
 **Table 8: Options for the System Modules -** (continued)
 
-|**Option group**|**Plus code**|**Description**|
-|---|---|---|
-|Standard I/O|+BDXX|None|
-||+BDC1|I/O and Relay Option OC7C1|
-||+BD00|None, without mounting plate|
-|Functional Safety|+BEXX|None, not upgradable|
-||+BEF2|STO, SS1-t|
-|Control panel|+BFXX|None|
-||+BF20|Control Panel 2.8 OPX20|
-|Control panel mounting type|+BGXX|None|
-||+BGK1|Flush mount, IP55/UL Type 21|
-|Control panel cable length|+BHXX|None|
-||+BH15|1.5 m (5 ft)|
-||+BH25|2.5 m (8 ft)|
-||+BH50|5.0 m (16 ft)|
-||+BHA0|10.0 m (32 ft)|
-|Control unit cable length|+BKXX|None|
-||+BK03|0.3 m (1 ft), fiber|
-||+BK05|0.5 m (1 ft), fiber|
-||+BK15|1.5 m (5 ft), fiber|
-||+BK25|2.5 m (8 ft), fiber|
-||+BK50|5.0 m (16 ft), fiber|
-||+BK75|7.5 m (24 ft), fiber|
-||+BKA0|10.0 m (32 ft), fiber|
-||+BKA5|15.0 m (50 ft), fiber|
-|Star coupler board cable length|+BLXX|None|
-||+BL15|1.5 m (5 ft), fiber|
-||+BL25|2.5 m (8 ft), fiber|
-||+BL50|5.0 m (16 ft), fiber|
-||+BL75|7.5 m (24 ft), fiber|
-||+BLA0|10.0 m (32 ft), fiber|
-||+BLA5|15.0 m (50 ft), fiber|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option group</strong></th><th><strong>Plus code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="3">Standard I/O</td><td>+BDXX</td><td>None</td></tr>
+<tr><td>+BDC1</td><td>I/O and Relay Option OC7C1</td></tr>
+<tr><td>+BD00</td><td>None, without mounting plate</td></tr>
+<tr><td rowspan="2">Functional Safety</td><td>+BEXX</td><td>None, not upgradable</td></tr>
+<tr><td>+BEF2</td><td>STO, SS1-t</td></tr>
+<tr><td rowspan="2">Control panel</td><td>+BFXX</td><td>None</td></tr>
+<tr><td>+BF20</td><td>Control Panel 2.8 OPX20</td></tr>
+<tr><td rowspan="2">Control panel mounting type</td><td>+BGXX</td><td>None</td></tr>
+<tr><td>+BGK1</td><td>Flush mount, IP55/UL Type 21</td></tr>
+<tr><td rowspan="5">Control panel cable length</td><td>+BHXX</td><td>None</td></tr>
+<tr><td>+BH15</td><td>1.5 m (5 ft)</td></tr>
+<tr><td>+BH25</td><td>2.5 m (8 ft)</td></tr>
+<tr><td>+BH50</td><td>5.0 m (16 ft)</td></tr>
+<tr><td>+BHA0</td><td>10.0 m (32 ft)</td></tr>
+<tr><td rowspan="9">Control unit cable length</td><td>+BKXX</td><td>None</td></tr>
+<tr><td>+BK03</td><td>0.3 m (1 ft), fiber</td></tr>
+<tr><td>+BK05</td><td>0.5 m (1 ft), fiber</td></tr>
+<tr><td>+BK15</td><td>1.5 m (5 ft), fiber</td></tr>
+<tr><td>+BK25</td><td>2.5 m (8 ft), fiber</td></tr>
+<tr><td>+BK50</td><td>5.0 m (16 ft), fiber</td></tr>
+<tr><td>+BK75</td><td>7.5 m (24 ft), fiber</td></tr>
+<tr><td>+BKA0</td><td>10.0 m (32 ft), fiber</td></tr>
+<tr><td>+BKA5</td><td>15.0 m (50 ft), fiber</td></tr>
+<tr><td rowspan="7">Star coupler board cable length</td><td>+BLXX</td><td>None</td></tr>
+<tr><td>+BL15</td><td>1.5 m (5 ft), fiber</td></tr>
+<tr><td>+BL25</td><td>2.5 m (8 ft), fiber</td></tr>
+<tr><td>+BL50</td><td>5.0 m (16 ft), fiber</td></tr>
+<tr><td>+BL75</td><td>7.5 m (24 ft), fiber</td></tr>
+<tr><td>+BLA0</td><td>10.0 m (32 ft), fiber</td></tr>
+<tr><td>+BLA5</td><td>15.0 m (50 ft), fiber</td></tr>
+</table>
+</div>
 
 <span id="page-27"></span>
 
@@ -313,62 +330,71 @@ iC7 Series Air-cooled System Modules > Design Guide > Overview of the iC7 Series
 
 **Table 8: Options for the System Modules -** (continued)
 
-|**Option group**|**Plus code**|**Description**|
-|---|---|---|
-|Control options|+C_XX|None, without mounting plate|
-||+C_X0|None|
-||+C_T0|Temperature Measurement OC7T0|
-||+C_C0|General Purpose I/O OC7C0|
-||+C_C1|I/O and Relay Option OC7C1|
-||+C_R0|Relay Option OC7R0|
-||+C_M0|Encoder/Resolver Option OC7M0|
-||+C_V0|Voltage Measurement Option OC7V0|
-||+C_F3|RS485 Communication OC7F3|
-|Technical documentation|+EGXX|No manuals|
-||+EGIN|Installation guide|
-|Documentation language|+EHXX|Multi-language|
-||+EHEN|English|
-|Language pack|+EL01|Global|
-|Shipping package|+TACB|Cardboard box package|
-||+TASE|Sea container package|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option group</strong></th><th><strong>Plus code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="9">Control options</td><td>+C_XX</td><td>None, without mounting plate</td></tr>
+<tr><td>+C_X0</td><td>None</td></tr>
+<tr><td>+C_T0</td><td>Temperature Measurement OC7T0</td></tr>
+<tr><td>+C_C0</td><td>General Purpose I/O OC7C0</td></tr>
+<tr><td>+C_C1</td><td>I/O and Relay Option OC7C1</td></tr>
+<tr><td>+C_R0</td><td>Relay Option OC7R0</td></tr>
+<tr><td>+C_M0</td><td>Encoder/Resolver Option OC7M0</td></tr>
+<tr><td>+C_V0</td><td>Voltage Measurement Option OC7V0</td></tr>
+<tr><td>+C_F3</td><td>RS485 Communication OC7F3</td></tr>
+<tr><td rowspan="2">Technical documentation</td><td>+EGXX</td><td>No manuals</td></tr>
+<tr><td>+EGIN</td><td>Installation guide</td></tr>
+<tr><td rowspan="2">Documentation language</td><td>+EHXX</td><td>Multi-language</td></tr>
+<tr><td>+EHEN</td><td>English</td></tr>
+<tr><td>Language pack</td><td>+EL01</td><td>Global</td></tr>
+<tr><td rowspan="2">Shipping package</td><td>+TACB</td><td>Cardboard box package</td></tr>
+<tr><td>+TASE</td><td>Sea container package</td></tr>
+</table>
+</div>
 
 ## 4.11 Accessories
 
 **Table 9: Accessories for the system modules**
 
-|**Accessory**|**Description**|**Code number**|
-|---|---|---|
-|iC7 AFE/GC pre-charging unit 10 IEC|Pre-charging unit size 10 according to IEC for iC7 air- and liquid-<br>cooled system modules|181B5990|
-|iC7 AFE/GC pre-charging unit 20 IEC|Pre-charging unit size 20 according to IEC for iC7 air- and liquid-<br>cooled system modules|181B5991|
-|iC7 AFE/GC pre-charging unit 30 IEC|Pre-charging unit size 30 according to IEC for iC7 air- and liquid-<br>cooled system modules|181B5992|
-|iC7 AFE/GC pre-charging unit 10 UL|Pre-charging unit size 10 according to UL for iC7 air- and liquid-<br>cooled system modules|181B6065|
-|iC7 AFE/GC pre-charging unit 20 UL|Pre-charging unit size 20 according to UL for iC7 air- and liquid-<br>cooled system modules|181B6066|
-|iC7 AFE/GC pre-charging unit 30 UL|Pre-charging unit size 30 according to UL for iC7 air- and liquid-<br>cooled system modules|181B6067|
-|iC7 optical fiber cable 0.3 m|Optical fiber cable (0.3 m) for control unit and star coupler board|181B6068|
-|iC7 optical fiber cable 1.5 m|Optical fiber cable (1.5 m) for control unit and star coupler board|181B6069|
-|iC7 optical fiber cable 2.5 m|Optical fiber cable (2.5 m) for control unit and star coupler board|181B6070|
-|iC7 optical fiber cable 5 m|Optical fiber cable (5 m) for control unit and star coupler board|181B6071|
-|iC7 optical fiber cable 7.5 m|Optical fiber cable (7.5 m) for control unit and star coupler board|181B6072|
-|iC7 optical fiber cable 10 m|Optical fiber cable (10 m) for control unit and star coupler board|181B6073|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Accessory</strong></th><th><strong>Description</strong></th><th><strong>Code number</strong></th></tr>
+<tr><td>iC7 AFE/GC pre-charging unit 10 IEC</td><td>Pre-charging unit size 10 according to IEC for iC7 air- and liquid-cooled system modules</td><td>181B5990</td></tr>
+<tr><td>iC7 AFE/GC pre-charging unit 20 IEC</td><td>Pre-charging unit size 20 according to IEC for iC7 air- and liquid-cooled system modules</td><td>181B5991</td></tr>
+<tr><td>iC7 AFE/GC pre-charging unit 30 IEC</td><td>Pre-charging unit size 30 according to IEC for iC7 air- and liquid-cooled system modules</td><td>181B5992</td></tr>
+<tr><td>iC7 AFE/GC pre-charging unit 10 UL</td><td>Pre-charging unit size 10 according to UL for iC7 air- and liquid-cooled system modules</td><td>181B6065</td></tr>
+<tr><td>iC7 AFE/GC pre-charging unit 20 UL</td><td>Pre-charging unit size 20 according to UL for iC7 air- and liquid-cooled system modules</td><td>181B6066</td></tr>
+<tr><td>iC7 AFE/GC pre-charging unit 30 UL</td><td>Pre-charging unit size 30 according to UL for iC7 air- and liquid-cooled system modules</td><td>181B6067</td></tr>
+<tr><td>iC7 optical fiber cable 0.3 m</td><td>Optical fiber cable (0.3 m) for control unit and star coupler board</td><td>181B6068</td></tr>
+<tr><td>iC7 optical fiber cable 1.5 m</td><td>Optical fiber cable (1.5 m) for control unit and star coupler board</td><td>181B6069</td></tr>
+<tr><td>iC7 optical fiber cable 2.5 m</td><td>Optical fiber cable (2.5 m) for control unit and star coupler board</td><td>181B6070</td></tr>
+<tr><td>iC7 optical fiber cable 5 m</td><td>Optical fiber cable (5 m) for control unit and star coupler board</td><td>181B6071</td></tr>
+<tr><td>iC7 optical fiber cable 7.5 m</td><td>Optical fiber cable (7.5 m) for control unit and star coupler board</td><td>181B6072</td></tr>
+<tr><td>iC7 optical fiber cable 10 m</td><td>Optical fiber cable (10 m) for control unit and star coupler board</td><td>181B6073</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
 **Table 9: Accessories for the system modules -** (continued)
 
-|**Accessory**|**Description**|**Code number**|
-|---|---|---|
-|iC7 optical fiber cable 15 m|Optical fiber cable (15 m) for control unit and star coupler board|181B6074|
-|iC7 control panel cable 1.5 m|Cable for connecting control panel to system module (1.5 m)|181B6075|
-|iC7 control panel cable 2.5 m|Cable for connecting control panel to system module (2.5 m)|181B6076|
-|iC7 control panel cable 5 m|Cable for connecting control panel to system module (5 m)|181B6077|
-|iC7 control panel cable 10 m|Cable for connecting control panel to system module (10 m)|181B6078|
-|iC7 upper cooling duct 285 mm|Upper cooling duct (285 mm) for air-cooled system module with<br>integration unit|181B6079|
-|iC7 upper cooling duct 485 mm|Upper cooling duct (485 mm) for air-cooled system module with<br>integration unit|181B6080|
-|iC7 AC SM mounting brackets 400 mm|Mounting brackets (400 mm) for air-cooled system modules with<br>integration unit|181B6081|
-|iC7 AC SM mounting brackets 600 mm|Mounting brackets (600 mm) for air-cooled system modules with<br>integration unit|181B6082|
-|iC7 AC SM mounting brackets 800 mm|Mounting brackets (800 mm) for air-cooled system modules with<br>integration unit|181B6083|
-|iC7 Push-in G1/2 with 13 mm ferrules 10<br>pcs|Push-in liquid connector G1/2 with 13 mm ferrules 10 pcs|181B6096|
-|iC7 13 mm ferrules 20 pcs|13 mm ferrules 20 pcs|181B6097|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Accessory</strong></th><th><strong>Description</strong></th><th><strong>Code number</strong></th></tr>
+<tr><td>iC7 optical fiber cable 15 m</td><td>Optical fiber cable (15 m) for control unit and star coupler board</td><td>181B6074</td></tr>
+<tr><td>iC7 control panel cable 1.5 m</td><td>Cable for connecting control panel to system module (1.5 m)</td><td>181B6075</td></tr>
+<tr><td>iC7 control panel cable 2.5 m</td><td>Cable for connecting control panel to system module (2.5 m)</td><td>181B6076</td></tr>
+<tr><td>iC7 control panel cable 5 m</td><td>Cable for connecting control panel to system module (5 m)</td><td>181B6077</td></tr>
+<tr><td>iC7 control panel cable 10 m</td><td>Cable for connecting control panel to system module (10 m)</td><td>181B6078</td></tr>
+<tr><td>iC7 upper cooling duct 285 mm</td><td>Upper cooling duct (285 mm) for air-cooled system module with integration unit</td><td>181B6079</td></tr>
+<tr><td>iC7 upper cooling duct 485 mm</td><td>Upper cooling duct (485 mm) for air-cooled system module with integration unit</td><td>181B6080</td></tr>
+<tr><td>iC7 AC SM mounting brackets 400 mm</td><td>Mounting brackets (400 mm) for air-cooled system modules with integration unit</td><td>181B6081</td></tr>
+<tr><td>iC7 AC SM mounting brackets 600 mm</td><td>Mounting brackets (600 mm) for air-cooled system modules with integration unit</td><td>181B6082</td></tr>
+<tr><td>iC7 AC SM mounting brackets 800 mm</td><td>Mounting brackets (800 mm) for air-cooled system modules with integration unit</td><td>181B6083</td></tr>
+<tr><td>iC7 Push-in G1/2 with 13 mm ferrules 10 pcs</td><td>Push-in liquid connector G1/2 with 13 mm ferrules 10 pcs</td><td>181B6096</td></tr>
+<tr><td>iC7 13 mm ferrules 20 pcs</td><td>13 mm ferrules 20 pcs</td><td>181B6097</td></tr>
+</table>
+</div>
 
 ## 4.12 Labels on the System Module
 
@@ -464,8 +490,11 @@ The product label gives information about the product.
 
 <span id="page-31"></span>
 
-|9|Frame designation|10|Weight|
-|---|---|---|---|
-|11|2D code accessible with a Datamatrix ECC 200 compatible<br>barcode reader|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>9</td><td>Frame designation</td><td>10</td><td>Weight</td></tr>
+<tr><td>11</td><td>2D code accessible with a Datamatrix ECC 200 compatible barcode reader</td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>

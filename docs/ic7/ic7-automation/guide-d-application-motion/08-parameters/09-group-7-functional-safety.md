@@ -16,10 +16,13 @@ Shows the functional safety status word.
 
 <span id="page-359"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|4024|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4024</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## 8.9.3 Group 7.2 Basic Settings
 
@@ -27,10 +30,13 @@ Shows the functional safety status word.
 
 Select the input for acknowledging a safe startup.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9922|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9922</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -38,10 +44,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the input for acknowledging a safe I/O failure.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9921|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9921</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -67,26 +76,35 @@ Select the response and the restart behavior of the drive when safe torque off (
 
 <span id="page-360"></span>
 
-|**Default Value:**|14 (Fault)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9910|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>14 (Fault)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9910</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|15|Warning|The drive issues a warning.|
-|14|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>15</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>14</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 7.3.2 Safe Torque Off Output
 
 Select an output for signaling the activation of Safe Torque Off.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9911|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9911</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -94,10 +112,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the input for acknowledging Safe Torque Off.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9920|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9920</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -115,29 +136,41 @@ Set the STO function to restart automatically by setting the value of parameter 
 
 Select the response if there is a Safe Stop 1 event (Only available with safety module).
 
-|**Default Value:**|0 (No response)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9901|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No response)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9901</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0360-20.png){width=701px}
 
 <span id="page-361"></span>
 
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The drive detects that Safe Stop is activated, but relies on external<br>action to stop. If no action is taken, a fault is generated.|
-|1|Stop with Safe Ramp|The drive detects that Safe Stop is activated and ramps down<br>using the configured ramp. If unsuccessful, a fault is generated.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The drive detects that Safe Stop is activated, but relies on external action to stop. If no action is taken, a fault is generated.</td></tr>
+<tr><td>1</td><td>Stop with Safe Ramp</td><td>The drive detects that Safe Stop is activated and ramps down using the configured ramp. If unsuccessful, a fault is generated.</td></tr>
+</table>
+</div>
 
 #### P 7.4.3 Safe Deceleration Ramp
 
 Set Deceleration Ramp if there is a Safe Stop event (Only available with safety module).
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|9900|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9900</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>

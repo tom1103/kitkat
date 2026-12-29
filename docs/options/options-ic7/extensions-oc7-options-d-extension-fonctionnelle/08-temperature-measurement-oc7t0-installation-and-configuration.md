@@ -36,45 +36,53 @@ l If the connection type is 4-wire, the accuracy is ±0.5 °C for the full tempe
 
 **Table 61: Pin Assignment and Function for Temperature Measurement OC7T0**
 
-|**Terminal**|**Signal**|**Technical information**|
-|---|---|---|
-|1|Return 1|Temperature sensor input 1, -50…200 °C, accuracy ±1 °C|
-|2|Source 1||
-|3|Sensor 1 -||
-|4|Sensor 1 +||
-|5|Return 2|Temperature sensor input 2, -50…200 °C, accuracy ±1 °C|
-|6|Source 2||
-|7|Sensor 2 -||
-|8|Sensor 2 +||
-|9|Return 3|Temperature sensor input 3, -50…200 °C, accuracy ±1 °C|
-|10|Source 3||
-|11|Sensor 3 -||
-|12|Sensor 3 +||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Signal</strong></th><th><strong>Technical information</strong></th></tr>
+<tr><td>1</td><td>Return 1</td><td rowspan="4">Temperature sensor input 1, -50…200 °C, accuracy ±1 °C</td></tr>
+<tr><td>2</td><td>Source 1</td></tr>
+<tr><td>3</td><td>Sensor 1 -</td></tr>
+<tr><td>4</td><td>Sensor 1 +</td></tr>
+<tr><td>5</td><td>Return 2</td><td rowspan="4">Temperature sensor input 2, -50…200 °C, accuracy ±1 °C</td></tr>
+<tr><td>6</td><td>Source 2</td></tr>
+<tr><td>7</td><td>Sensor 2 -</td></tr>
+<tr><td>8</td><td>Sensor 2 +</td></tr>
+<tr><td>9</td><td>Return 3</td><td rowspan="4">Temperature sensor input 3, -50…200 °C, accuracy ±1 °C</td></tr>
+<tr><td>10</td><td>Source 3</td></tr>
+<tr><td>11</td><td>Sensor 3 -</td></tr>
+<tr><td>12</td><td>Sensor 3 +</td></tr>
+</table>
+</div>
 
 <span id="page-90"></span>
 
 **Table 61: Pin Assignment and Function for Temperature Measurement OC7T0 -** (continued)
 
-|**Terminal**|**Signal**|**Technical information**|
-|---|---|---|
-|13|Return 4|Temperature sensor input 4, -50…200 °C, accuracy ±1 °C|
-|14|Source 4||
-|15|Sensor 4 -||
-|16|Sensor 4 +||
-|17|Return 5|Temperature sensor input 5, -50…200 °C, accuracy ±1 °C|
-|18|Source 5||
-|19|Sensor 5-||
-|20|Sensor 5+||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Signal</strong></th><th><strong>Technical information</strong></th></tr>
+<tr><td>13</td><td>Return 4</td><td rowspan="4">Temperature sensor input 4, -50…200 °C, accuracy ±1 °C</td></tr>
+<tr><td>14</td><td>Source 4</td></tr>
+<tr><td>15</td><td>Sensor 4 -</td></tr>
+<tr><td>16</td><td>Sensor 4 +</td></tr>
+<tr><td>17</td><td>Return 5</td><td rowspan="4">Temperature sensor input 5, -50…200 °C, accuracy ±1 °C</td></tr>
+<tr><td>18</td><td>Source 5</td></tr>
+<tr><td>19</td><td>Sensor 5-</td></tr>
+<tr><td>20</td><td>Sensor 5+</td></tr>
+</table>
+</div>
 
 ## 8.3 Specifications
 
 **Table 62: Cable Specifications for Temperature Measurement OC7T0**
 
-|**Cable type**|**Cross section [mm2 (AWG)]**|**Minimum stripping length [mm (in)]**|
-|---|---|---|
-|Flexible/rigid wire without cable end|0.2–1.5 (26–16)|10 (0.4)|
-|sleeves|||
-|Flexible wire with cable end sleeves with<br>collar|0.2–0.75 (26–18)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Cable type</strong></th><th><strong>Cross section [mm2 (AWG)]</strong></th><th><strong>Minimum stripping length [mm (in)]</strong></th></tr>
+<tr><td>Flexible/rigid wire without cable end sleeves</td><td>0.2–1.5 (26–16)</td><td rowspan="2">10 (0.4)</td></tr>
+<tr><td>Flexible wire with cable end sleeves with collar</td><td>0.2–0.75 (26–18)</td></tr>
+</table>
+</div>
 
 ## 8.4 Setup and Connection Examples
 
@@ -104,9 +112,12 @@ For better EMC protection, use shielded cables, and connect the cable shield to 
 
 **Description:** Shows the measured temperature of the terminal.
 
-|**Default Value:**NA|**Parameter Type:**Range (-1000 — 1000)|**Parameter Number:**4040|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> NA</td><td><strong>Parameter Type:</strong> Range (-1000 — 1000)</td><td><strong>Parameter Number:</strong> 4040</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 ##### P 9.3.3 T8 Temperature Value
 
@@ -114,33 +125,45 @@ For better EMC protection, use shielded cables, and connect the cable shield to 
 
 <span id="page-92"></span>
 
-|**Default Value:**NA|**Parameter Type:**Range (-1000 — 1000)|**Parameter Number:**4041|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> NA</td><td><strong>Parameter Type:</strong> Range (-1000 — 1000)</td><td><strong>Parameter Number:</strong> 4041</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 ##### P 9.3.4 T12 Temperature Value
 
 **Description:** Shows the measured temperature of the terminal.
 
-|**Default Value:**NA|**Parameter Type:**Range (-1000 — 1000)|**Parameter Number:**4042|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> NA</td><td><strong>Parameter Type:</strong> Range (-1000 — 1000)</td><td><strong>Parameter Number:</strong> 4042</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 P 9.3.5 T16 Temperature Value
 
 **Description:** Shows the measured temperature of the terminal.
 
-|**Default Value:**NA|**Parameter Type:**Range (-1000 — 1000)|**Parameter Number:**4043|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> NA</td><td><strong>Parameter Type:</strong> Range (-1000 — 1000)</td><td><strong>Parameter Number:</strong> 4043</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 ##### P 9.3.6 T20 Temperature Value
 
 **Description:** Shows the measured temperature of the terminal.
 
-|**Default Value:**NA|**Parameter Type:**Range (-1000 — 1000)|**Parameter Number:**4044|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> NA</td><td><strong>Parameter Type:</strong> Range (-1000 — 1000)</td><td><strong>Parameter Number:</strong> 4044</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 ### 8.5.2 Input T4 (Menu Index 9.4.1)
 
@@ -148,86 +171,113 @@ P 9.3.5 T16 Temperature Value
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:**0 [Inactive]|**Parameter Type:**Selection|**Parameter Number:**4045|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [Inactive]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4045</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive||
-|7|Temperature input|Configures the terminal as temperature<br>sensor input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td></td></tr>
+<tr><td>7</td><td>Temperature input</td><td>Configures the terminal as temperature sensor input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.1.2 T4 Connection Type
 
 **Description:** Select the connection type for the sensor.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4046|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4046</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|2|2-wire|2-wire connection to sensor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>2</td><td>2-wire</td><td>2-wire connection to sensor.</td></tr>
+</table>
+</div>
 
 ![](_img/p0092-22.png){width=701px}
 
 <span id="page-93"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|3|3-wire|3-wire connection to sensor.|
-|4|4-wire|4-wire connection to sensor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>3</td><td>3-wire</td><td>3-wire connection to sensor.</td></tr>
+<tr><td>4</td><td>4-wire</td><td>4-wire connection to sensor.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.1.3 T4 Temperature Sensor Type
 
 **Description:** Select which type of temperature sensor is connected to the terminal.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4047|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4047</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|1|Pt100|Pt100 temperature sensor connected.|
-|2|2xPt100|2 x Pt100 temperature sensors connected.|
-|3|3xPt100|3 x Pt100 temperature sensors connected.|
-|4|Pt1000|Pt1000 temperature sensor connected.|
-|5|Ni1000Tk5000|Ni1000Tk5000 temperature sensor<br>connected.|
-|6|Ni1000Tk6180|Ni1000Tk6180 temperature sensor<br>connected.|
-|7|KTY84-1x0|KTY84-1x0 temperature sensor connected.|
-|8|KTY84-151|KTY84-151 temperature sensor connected.|
-|9|KTY84-152|KTY84-152 temperature sensor connected.|
-|10|KTY81/82-1x0|KTY81/82-1x0 temperature sensor<br>connected.|
-|11|KTY81/82-121|KTY81/82-121 temperature sensor<br>connected.|
-|12|KTY81/82-122|KTY81/82-122 temperature sensor<br>connected.|
-|13|KTY81/82-151|KTY81/82-151 temperature sensor<br>connected.|
-|14|KTY81/82-152|KTY81/82-152 temperature sensor<br>connected.|
-|15|KTY81/82-2x0|KTY81/82-2x0 temperature sensor<br>connected.|
-|16|KTY81/82-221|KTY81/82-221 temperature sensor<br>connected.|
-|17|KTY81/82-222|KTY81/82-222 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>1</td><td>Pt100</td><td>Pt100 temperature sensor connected.</td></tr>
+<tr><td>2</td><td>2xPt100</td><td>2 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>3</td><td>3xPt100</td><td>3 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>4</td><td>Pt1000</td><td>Pt1000 temperature sensor connected.</td></tr>
+<tr><td>5</td><td>Ni1000Tk5000</td><td>Ni1000Tk5000 temperature sensor connected.</td></tr>
+<tr><td>6</td><td>Ni1000Tk6180</td><td>Ni1000Tk6180 temperature sensor connected.</td></tr>
+<tr><td>7</td><td>KTY84-1x0</td><td>KTY84-1x0 temperature sensor connected.</td></tr>
+<tr><td>8</td><td>KTY84-151</td><td>KTY84-151 temperature sensor connected.</td></tr>
+<tr><td>9</td><td>KTY84-152</td><td>KTY84-152 temperature sensor connected.</td></tr>
+<tr><td>10</td><td>KTY81/82-1x0</td><td>KTY81/82-1x0 temperature sensor connected.</td></tr>
+<tr><td>11</td><td>KTY81/82-121</td><td>KTY81/82-121 temperature sensor connected.</td></tr>
+<tr><td>12</td><td>KTY81/82-122</td><td>KTY81/82-122 temperature sensor connected.</td></tr>
+<tr><td>13</td><td>KTY81/82-151</td><td>KTY81/82-151 temperature sensor connected.</td></tr>
+<tr><td>14</td><td>KTY81/82-152</td><td>KTY81/82-152 temperature sensor connected.</td></tr>
+<tr><td>15</td><td>KTY81/82-2x0</td><td>KTY81/82-2x0 temperature sensor connected.</td></tr>
+<tr><td>16</td><td>KTY81/82-221</td><td>KTY81/82-221 temperature sensor connected.</td></tr>
+<tr><td>17</td><td>KTY81/82-222</td><td>KTY81/82-222 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 <span id="page-94"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|18|KTY81/82-251|KTY81/82-251 temperature sensor<br>connected.|
-|19|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>18</td><td>KTY81/82-251</td><td>KTY81/82-251 temperature sensor connected.</td></tr>
+<tr><td>19</td><td>KTY81/82-252</td><td>KTY81/82-252 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.1.4 T4 Offset
 
 **Description:** Set the offset of the temperature measured.
 
-|**Default Value:**0|**Parameter Type:**Range (-50 — 50)|**Parameter Number:**4048|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (-50 — 50)</td><td><strong>Parameter Number:</strong> 4048</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.5.3 Input T8 (Menu Index 9.4.2)
 
@@ -235,34 +285,45 @@ P 9.4.2.1 T8 Terminal Mode
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:**0 [Inactive]|**Parameter Type:**Selection|**Parameter Number:**4049|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [Inactive]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4049</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive||
-|7|Temperature input|Configures the terminal as temperature|
-|||sensor input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td></td></tr>
+<tr><td>7</td><td>Temperature input</td><td>Configures the terminal as temperature sensor input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.2.2 T8 Connection Type
 
 **Description:** Select the connection type for the sensor.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4050|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4050</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|2|2-wire|2-wire connection to sensor.|
-|3|3-wire|3-wire connection to sensor.|
-|4|4-wire|4-wire connection to sensor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>2</td><td>2-wire</td><td>2-wire connection to sensor.</td></tr>
+<tr><td>3</td><td>3-wire</td><td>3-wire connection to sensor.</td></tr>
+<tr><td>4</td><td>4-wire</td><td>4-wire connection to sensor.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.2.3 T8 Temperature Sensor Type
 
@@ -272,36 +333,42 @@ The following are the selections for the parameter.
 
 <span id="page-95"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|1|Pt100|Pt100 temperature sensor connected.|
-|2|2xPt100|2 x Pt100 temperature sensors connected.|
-|3|3xPt100|3 x Pt100 temperature sensors connected.|
-|4|Pt1000|Pt1000 temperature sensor connected.|
-|5|Ni1000Tk5000|Ni1000Tk5000 temperature sensor<br>connected.|
-|6|Ni1000Tk6180|Ni1000Tk6180 temperature sensor<br>connected.|
-|7|KTY84-1x0|KTY84-1x0 temperature sensor connected.|
-|8|KTY84-151|KTY84-151 temperature sensor connected.|
-|9|KTY84-152|KTY84-152 temperature sensor connected.|
-|10|KTY81/82-1x0|KTY81/82-1x0 temperature sensor<br>connected.|
-|11|KTY81/82-121|KTY81/82-121 temperature sensor<br>connected.|
-|12|KTY81/82-122|KTY81/82-122 temperature sensor<br>connected.|
-|13|KTY81/82-151|KTY81/82-151 temperature sensor<br>connected.|
-|14|KTY81/82-152|KTY81/82-152 temperature sensor<br>connected.|
-|15|KTY81/82-2x0|KTY81/82-2x0 temperature sensor<br>connected.|
-|16|KTY81/82-221|KTY81/82-221 temperature sensor<br>connected.|
-|17|KTY81/82-222|KTY81/82-222 temperature sensor<br>connected.|
-|18|KTY81/82-251|KTY81/82-251 temperature sensor<br>connected.|
-|19|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>1</td><td>Pt100</td><td>Pt100 temperature sensor connected.</td></tr>
+<tr><td>2</td><td>2xPt100</td><td>2 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>3</td><td>3xPt100</td><td>3 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>4</td><td>Pt1000</td><td>Pt1000 temperature sensor connected.</td></tr>
+<tr><td>5</td><td>Ni1000Tk5000</td><td>Ni1000Tk5000 temperature sensor connected.</td></tr>
+<tr><td>6</td><td>Ni1000Tk6180</td><td>Ni1000Tk6180 temperature sensor connected.</td></tr>
+<tr><td>7</td><td>KTY84-1x0</td><td>KTY84-1x0 temperature sensor connected.</td></tr>
+<tr><td>8</td><td>KTY84-151</td><td>KTY84-151 temperature sensor connected.</td></tr>
+<tr><td>9</td><td>KTY84-152</td><td>KTY84-152 temperature sensor connected.</td></tr>
+<tr><td>10</td><td>KTY81/82-1x0</td><td>KTY81/82-1x0 temperature sensor connected.</td></tr>
+<tr><td>11</td><td>KTY81/82-121</td><td>KTY81/82-121 temperature sensor connected.</td></tr>
+<tr><td>12</td><td>KTY81/82-122</td><td>KTY81/82-122 temperature sensor connected.</td></tr>
+<tr><td>13</td><td>KTY81/82-151</td><td>KTY81/82-151 temperature sensor connected.</td></tr>
+<tr><td>14</td><td>KTY81/82-152</td><td>KTY81/82-152 temperature sensor connected.</td></tr>
+<tr><td>15</td><td>KTY81/82-2x0</td><td>KTY81/82-2x0 temperature sensor connected.</td></tr>
+<tr><td>16</td><td>KTY81/82-221</td><td>KTY81/82-221 temperature sensor connected.</td></tr>
+<tr><td>17</td><td>KTY81/82-222</td><td>KTY81/82-222 temperature sensor connected.</td></tr>
+<tr><td>18</td><td>KTY81/82-251</td><td>KTY81/82-251 temperature sensor connected.</td></tr>
+<tr><td>19</td><td>KTY81/82-252</td><td>KTY81/82-252 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.2.4 T8 Offset
 
 **Description:** Set the offset of the temperature measured.
 
-|**Default Value:** 0|**Parameter Type:** Range (-50 — 50)|**Parameter Number:** 4052|
-|---|---|---|
-|**Unit:** °C|**Data Type:** REAL|**Access Type:** Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (-50 — 50)</td><td><strong>Parameter Number:</strong> 4052</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-96"></span>
 
@@ -311,79 +378,103 @@ The following are the selections for the parameter.
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:** 0 [Inactive]|**Parameter Type:** Selection|**Parameter Number:** 4053|
-|---|---|---|
-|**Unit:** -|**Data Type:** UINT|**Access Type:** Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [Inactive]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4053</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive||
-|7|Temperature input|Configures the terminal as temperature<br>sensor input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td></td></tr>
+<tr><td>7</td><td>Temperature input</td><td>Configures the terminal as temperature sensor input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.3.2 T12 Connection Type
 
 **Description:** Select the connection type for the sensor.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4054|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4054</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|2|2-wire|2-wire connection to sensor.|
-|3|3-wire|3-wire connection to sensor.|
-|4|4-wire|4-wire connection to sensor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>2</td><td>2-wire</td><td>2-wire connection to sensor.</td></tr>
+<tr><td>3</td><td>3-wire</td><td>3-wire connection to sensor.</td></tr>
+<tr><td>4</td><td>4-wire</td><td>4-wire connection to sensor.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.3.3 T12 Temperature Sensor Type
 
 **Description:** Select which type of temperature sensor is connected to the terminal.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4055|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4055</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|1|Pt100|Pt100 temperature sensor connected.|
-|2|2xPt100|2 x Pt100 temperature sensors connected.|
-|3|3xPt100|3 x Pt100 temperature sensors connected.|
-|4|Pt1000|Pt1000 temperature sensor connected.|
-|5|Ni1000Tk5000|Ni1000Tk5000 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>1</td><td>Pt100</td><td>Pt100 temperature sensor connected.</td></tr>
+<tr><td>2</td><td>2xPt100</td><td>2 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>3</td><td>3xPt100</td><td>3 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>4</td><td>Pt1000</td><td>Pt1000 temperature sensor connected.</td></tr>
+<tr><td>5</td><td>Ni1000Tk5000</td><td>Ni1000Tk5000 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 <span id="page-97"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|6|Ni1000Tk6180|Ni1000Tk6180 temperature sensor<br>connected.|
-|7|KTY84-1x0|KTY84-1x0 temperature sensor connected.|
-|8|KTY84-151|KTY84-151 temperature sensor connected.|
-|9|KTY84-152|KTY84-152 temperature sensor connected.|
-|10|KTY81/82-1x0|KTY81/82-1x0 temperature sensor<br>connected.|
-|11|KTY81/82-121|KTY81/82-121 temperature sensor<br>connected.|
-|12|KTY81/82-122|KTY81/82-122 temperature sensor<br>connected.|
-|13|KTY81/82-151|KTY81/82-151 temperature sensor<br>connected.|
-|14|KTY81/82-152|KTY81/82-152 temperature sensor<br>connected.|
-|15|KTY81/82-2x0|KTY81/82-2x0 temperature sensor<br>connected.|
-|16|KTY81/82-221|KTY81/82-221 temperature sensor<br>connected.|
-|17|KTY81/82-222|KTY81/82-222 temperature sensor<br>connected.|
-|18|KTY81/82-251|KTY81/82-251 temperature sensor<br>connected.|
-|19|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>6</td><td>Ni1000Tk6180</td><td>Ni1000Tk6180 temperature sensor connected.</td></tr>
+<tr><td>7</td><td>KTY84-1x0</td><td>KTY84-1x0 temperature sensor connected.</td></tr>
+<tr><td>8</td><td>KTY84-151</td><td>KTY84-151 temperature sensor connected.</td></tr>
+<tr><td>9</td><td>KTY84-152</td><td>KTY84-152 temperature sensor connected.</td></tr>
+<tr><td>10</td><td>KTY81/82-1x0</td><td>KTY81/82-1x0 temperature sensor connected.</td></tr>
+<tr><td>11</td><td>KTY81/82-121</td><td>KTY81/82-121 temperature sensor connected.</td></tr>
+<tr><td>12</td><td>KTY81/82-122</td><td>KTY81/82-122 temperature sensor connected.</td></tr>
+<tr><td>13</td><td>KTY81/82-151</td><td>KTY81/82-151 temperature sensor connected.</td></tr>
+<tr><td>14</td><td>KTY81/82-152</td><td>KTY81/82-152 temperature sensor connected.</td></tr>
+<tr><td>15</td><td>KTY81/82-2x0</td><td>KTY81/82-2x0 temperature sensor connected.</td></tr>
+<tr><td>16</td><td>KTY81/82-221</td><td>KTY81/82-221 temperature sensor connected.</td></tr>
+<tr><td>17</td><td>KTY81/82-222</td><td>KTY81/82-222 temperature sensor connected.</td></tr>
+<tr><td>18</td><td>KTY81/82-251</td><td>KTY81/82-251 temperature sensor connected.</td></tr>
+<tr><td>19</td><td>KTY81/82-252</td><td>KTY81/82-252 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.3.4 T12 Offset
 
 **Description:** Set the offset of the temperature measured.
 
-|**Default Value:**0|**Parameter Type:**Range (-50 — 50)|**Parameter Number:**4056|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (-50 — 50)</td><td><strong>Parameter Number:</strong> 4056</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.5.5 Input T16 (Menu Index 9.4.4)
 
@@ -391,82 +482,105 @@ The following are the selections for the parameter.
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:**0 [Inactive]|**Parameter Type:**Selection|**Parameter Number:**2298|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [Inactive]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 2298</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-98"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive||
-|7|Temperature input|Configures the terminal as temperature|
-|||sensor input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td></td></tr>
+<tr><td>7</td><td>Temperature input</td><td>Configures the terminal as temperature sensor input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.4.2 T16 Connection Type
 
 **Description:** Select the connection type for the sensor.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4058|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4058</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|2|2-wire|2-wire connection to sensor.|
-|3|3-wire|3-wire connection to sensor.|
-|4|4-wire|4-wire connection to sensor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>2</td><td>2-wire</td><td>2-wire connection to sensor.</td></tr>
+<tr><td>3</td><td>3-wire</td><td>3-wire connection to sensor.</td></tr>
+<tr><td>4</td><td>4-wire</td><td>4-wire connection to sensor.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.4.3 T16 Temperature Sensor Type
 
 **Description:** Select which type of temperature sensor is connected to the terminal.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4059|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4059</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|1|Pt100|Pt100 temperature sensor connected.|
-|2|2xPt100|2 x Pt100 temperature sensors connected.|
-|3|3xPt100|3 x Pt100 temperature sensors connected.|
-|4|Pt1000|Pt1000 temperature sensor connected.|
-|5|Ni1000Tk5000|Ni1000Tk5000 temperature sensor<br>connected.|
-|6|Ni1000Tk6180|Ni1000Tk6180 temperature sensor<br>connected.|
-|7|KTY84-1x0|KTY84-1x0 temperature sensor connected.|
-|8|KTY84-151|KTY84-151 temperature sensor connected.|
-|9|KTY84-152|KTY84-152 temperature sensor connected.|
-|10|KTY81/82-1x0|KTY81/82-1x0 temperature sensor<br>connected.|
-|11|KTY81/82-121|KTY81/82-121 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>1</td><td>Pt100</td><td>Pt100 temperature sensor connected.</td></tr>
+<tr><td>2</td><td>2xPt100</td><td>2 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>3</td><td>3xPt100</td><td>3 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>4</td><td>Pt1000</td><td>Pt1000 temperature sensor connected.</td></tr>
+<tr><td>5</td><td>Ni1000Tk5000</td><td>Ni1000Tk5000 temperature sensor connected.</td></tr>
+<tr><td>6</td><td>Ni1000Tk6180</td><td>Ni1000Tk6180 temperature sensor connected.</td></tr>
+<tr><td>7</td><td>KTY84-1x0</td><td>KTY84-1x0 temperature sensor connected.</td></tr>
+<tr><td>8</td><td>KTY84-151</td><td>KTY84-151 temperature sensor connected.</td></tr>
+<tr><td>9</td><td>KTY84-152</td><td>KTY84-152 temperature sensor connected.</td></tr>
+<tr><td>10</td><td>KTY81/82-1x0</td><td>KTY81/82-1x0 temperature sensor connected.</td></tr>
+<tr><td>11</td><td>KTY81/82-121</td><td>KTY81/82-121 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 ![](_img/p0098-12.png){width=701px}
 
 <span id="page-99"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|12|KTY81/82-122|KTY81/82-122 temperature sensor<br>connected.|
-|13|KTY81/82-151|KTY81/82-151 temperature sensor<br>connected.|
-|14|KTY81/82-152|KTY81/82-152 temperature sensor<br>connected.|
-|15|KTY81/82-2x0|KTY81/82-2x0 temperature sensor<br>connected.|
-|16|KTY81/82-221|KTY81/82-221 temperature sensor<br>connected.|
-|17|KTY81/82-222|KTY81/82-222 temperature sensor<br>connected.|
-|18|KTY81/82-251|KTY81/82-251 temperature sensor<br>connected.|
-|19|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>12</td><td>KTY81/82-122</td><td>KTY81/82-122 temperature sensor connected.</td></tr>
+<tr><td>13</td><td>KTY81/82-151</td><td>KTY81/82-151 temperature sensor connected.</td></tr>
+<tr><td>14</td><td>KTY81/82-152</td><td>KTY81/82-152 temperature sensor connected.</td></tr>
+<tr><td>15</td><td>KTY81/82-2x0</td><td>KTY81/82-2x0 temperature sensor connected.</td></tr>
+<tr><td>16</td><td>KTY81/82-221</td><td>KTY81/82-221 temperature sensor connected.</td></tr>
+<tr><td>17</td><td>KTY81/82-222</td><td>KTY81/82-222 temperature sensor connected.</td></tr>
+<tr><td>18</td><td>KTY81/82-251</td><td>KTY81/82-251 temperature sensor connected.</td></tr>
+<tr><td>19</td><td>KTY81/82-252</td><td>KTY81/82-252 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.4.4 T16 Offset
 
 **Description:** Set the offset of the temperature measured.
 
-|**Default Value:**0|**Parameter Type:**Range (-50 — 50)|**Parameter Number:**4060|
-|---|---|---|
-|**Unit:**°C|**Data Type:**REAL|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (-50 — 50)</td><td><strong>Parameter Number:</strong> 4060</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.5.6 Input T20 (Menu Index 9.4.5)
 
@@ -474,64 +588,82 @@ The following are the selections for the parameter.
 
 **Description:** Select the mode for the terminal.
 
-|**Default Value:** 0 [Inactive]|**Parameter Type:** Selection|**Parameter Number:** 4017|
-|---|---|---|
-|**Unit:** -|**Data Type:** UINT|**Access Type:** Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [Inactive]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4017</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive||
-|7|Temperature input|Configures the terminal as temperature<br>sensor input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td></td></tr>
+<tr><td>7</td><td>Temperature input</td><td>Configures the terminal as temperature sensor input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.5.2 T20 Connection Type
 
 **Description:** Select the connection type for the sensor.
 
-|**Default Value:** 0 [No sensor]|**Parameter Type:** Selection|**Parameter Number:** 4062|
-|---|---|---|
-|**Unit:** -|**Data Type:** UINT|**Access Type:** Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4062</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-100"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|2|2-wire|2-wire connection to sensor.|
-|3|3-wire|3-wire connection to sensor.|
-|4|4-wire|4-wire connection to sensor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>2</td><td>2-wire</td><td>2-wire connection to sensor.</td></tr>
+<tr><td>3</td><td>3-wire</td><td>3-wire connection to sensor.</td></tr>
+<tr><td>4</td><td>4-wire</td><td>4-wire connection to sensor.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.5.3 T20 Temperature Sensor Type
 
 **Description:** Select which type of temperature sensor is connected to the terminal.
 
-|**Default Value:**0 [No sensor]|**Parameter Type:**Selection|**Parameter Number:**4063|
-|---|---|---|
-|**Unit:**-|**Data Type:**UINT|**Access Type:**Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0 [No sensor]</td><td><strong>Parameter Type:</strong> Selection</td><td><strong>Parameter Number:</strong> 4063</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UINT</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No sensor|No sensor selected.|
-|1|Pt100|Pt100 temperature sensor connected.|
-|2|2xPt100|2 x Pt100 temperature sensors connected.|
-|3|3xPt100|3 x Pt100 temperature sensors connected.|
-|4|Pt1000|Pt1000 temperature sensor connected.|
-|5|Ni1000Tk5000|Ni1000Tk5000 temperature sensor<br>connected.|
-|6|Ni1000Tk6180|Ni1000Tk6180 temperature sensor<br>connected.|
-|7|KTY84-1x0|KTY84-1x0 temperature sensor connected.|
-|8|KTY84-151|KTY84-151 temperature sensor connected.|
-|9|KTY84-152|KTY84-152 temperature sensor connected.|
-|10|KTY81/82-1x0|KTY81/82-1x0 temperature sensor<br>connected.|
-|11|KTY81/82-121|KTY81/82-121 temperature sensor<br>connected.|
-|12|KTY81/82-122|KTY81/82-122 temperature sensor<br>connected.|
-|13|KTY81/82-151|KTY81/82-151 temperature sensor<br>connected.|
-|14|KTY81/82-152|KTY81/82-152 temperature sensor<br>connected.|
-|15|KTY81/82-2x0|KTY81/82-2x0 temperature sensor<br>connected.|
-|16|KTY81/82-221|KTY81/82-221 temperature sensor<br>connected.|
-|17|KTY81/82-222|KTY81/82-222 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No sensor</td><td>No sensor selected.</td></tr>
+<tr><td>1</td><td>Pt100</td><td>Pt100 temperature sensor connected.</td></tr>
+<tr><td>2</td><td>2xPt100</td><td>2 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>3</td><td>3xPt100</td><td>3 x Pt100 temperature sensors connected.</td></tr>
+<tr><td>4</td><td>Pt1000</td><td>Pt1000 temperature sensor connected.</td></tr>
+<tr><td>5</td><td>Ni1000Tk5000</td><td>Ni1000Tk5000 temperature sensor connected.</td></tr>
+<tr><td>6</td><td>Ni1000Tk6180</td><td>Ni1000Tk6180 temperature sensor connected.</td></tr>
+<tr><td>7</td><td>KTY84-1x0</td><td>KTY84-1x0 temperature sensor connected.</td></tr>
+<tr><td>8</td><td>KTY84-151</td><td>KTY84-151 temperature sensor connected.</td></tr>
+<tr><td>9</td><td>KTY84-152</td><td>KTY84-152 temperature sensor connected.</td></tr>
+<tr><td>10</td><td>KTY81/82-1x0</td><td>KTY81/82-1x0 temperature sensor connected.</td></tr>
+<tr><td>11</td><td>KTY81/82-121</td><td>KTY81/82-121 temperature sensor connected.</td></tr>
+<tr><td>12</td><td>KTY81/82-122</td><td>KTY81/82-122 temperature sensor connected.</td></tr>
+<tr><td>13</td><td>KTY81/82-151</td><td>KTY81/82-151 temperature sensor connected.</td></tr>
+<tr><td>14</td><td>KTY81/82-152</td><td>KTY81/82-152 temperature sensor connected.</td></tr>
+<tr><td>15</td><td>KTY81/82-2x0</td><td>KTY81/82-2x0 temperature sensor connected.</td></tr>
+<tr><td>16</td><td>KTY81/82-221</td><td>KTY81/82-221 temperature sensor connected.</td></tr>
+<tr><td>17</td><td>KTY81/82-222</td><td>KTY81/82-222 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 ![](_img/p0100-07.png){width=701px}
 
@@ -539,17 +671,23 @@ The following are the selections for the parameter.
 
 Functional Extension Options > Operating Guide > Temperature Measurement OC7T0 Installation and Configuration
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|18|KTY81/82-251|KTY81/82-251 temperature sensor<br>connected.|
-|19|KTY81/82-252|KTY81/82-252 temperature sensor<br>connected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>18</td><td>KTY81/82-251</td><td>KTY81/82-251 temperature sensor connected.</td></tr>
+<tr><td>19</td><td>KTY81/82-252</td><td>KTY81/82-252 temperature sensor connected.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.5.4 T20 Offset
 
 **Description:** Set the offset of the temperature measured.
 
-|**Default Value:** 0|**Parameter Type:** Range (-50 — 50)|**Parameter Number:** 4064|
-|---|---|---|
-|**Unit:** °C|**Data Type:** REAL|**Access Type:** Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (-50 — 50)</td><td><strong>Parameter Number:</strong> 4064</td></tr>
+<tr><td><strong>Unit:</strong> °C</td><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong> Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-102"></span>

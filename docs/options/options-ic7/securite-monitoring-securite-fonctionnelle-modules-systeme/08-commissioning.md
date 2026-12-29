@@ -68,66 +68,77 @@ Before the commissioning test:
 
 **Table 19: Commissioning Checklist for System Modules**
 
-|**Check type**|**Task**|**Approved**|
-|---|---|---|
-|Mechanical installation|Check that the units have been installed according to the documentation<br>included in the shipment.|☐|
-||Check that the operating conditions are within the allowed range.|☐|
-||Check that the packaging materials and tools have been removed from the<br>installation area.|☐|
-|Electrical installation|Check that the appropriate supply (input power) fuses are installed.|☐|
-||24 V DC power supply is properly connected and secured with strain relief,<br>and the polarity of the supply voltage connection is correct.|☐|
-||I/O wiring is appropriately clamped, marked, tightened, and protected.|☐|
-|Functional safety commissioning|Check that the system is in an operational state when the safety function is<br>required.|☐|
-||Make sure that the acknowledgment method has been configured appro-<br>priately for the application (for example, manual or automatic acknowledg-<br>ment).|☐|
-||Activate the safety function by requesting it.|☐|
-||Verify that the system functions as desired.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Check type</strong></th><th><strong>Task</strong></th><th><strong>Approved</strong></th></tr>
+<tr><td rowspan="3">Mechanical installation</td><td>Check that the units have been installed according to the documentation included in the shipment.</td><td>☐</td></tr>
+<tr><td>Check that the operating conditions are within the allowed range.</td><td>☐</td></tr>
+<tr><td>Check that the packaging materials and tools have been removed from the installation area.</td><td>☐</td></tr>
+<tr><td rowspan="3">Electrical installation</td><td>Check that the appropriate supply (input power) fuses are installed.</td><td>☐</td></tr>
+<tr><td>24 V DC power supply is properly connected and secured with strain relief, and the polarity of the supply voltage connection is correct.</td><td>☐</td></tr>
+<tr><td>I/O wiring is appropriately clamped, marked, tightened, and protected.</td><td>☐</td></tr>
+<tr><td rowspan="4">Functional safety commissioning</td><td>Check that the system is in an operational state when the safety function is required.</td><td>☐</td></tr>
+<tr><td>Make sure that the acknowledgment method has been configured appro-priately for the application (for example, manual or automatic acknowledg-ment).</td><td>☐</td></tr>
+<tr><td>Activate the safety function by requesting it.</td><td>☐</td></tr>
+<tr><td>Verify that the system functions as desired.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 8.4 Commissioning Test for Safety Function STO
 
 **Table 20: Commissioning Test for STO**
 
-|**Test procedure**||**Approved**|
-|---|---|---|
-|1|Power on the INU.|☐|
-|2|Make sure that the other STO function parameters are configured correctly.|☐|
-|3|Check that no safety faults are present.|☐|
-|4|Make sure that the motor runs and stops freely.|☐|
-|5|Remove the 24 V DC voltage supply to STO input terminals using the safety device while the system mod-<br>ule drives the motor (that is, the mains supply is not interrupted).|☐|
-|6|Make sure that the drive STO is activated immediately after the STO request.|☐|
-|7|If STO feedback is used, check the state of the STO feedback to verify that STO is activated. See Figure<br>5<br>.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Test procedure</strong></th><th><strong>Approved</strong></th></tr>
+<tr><td>1</td><td>Power on the INU.</td><td>☐</td></tr>
+<tr><td>2</td><td>Make sure that the other STO function parameters are configured correctly.</td><td>☐</td></tr>
+<tr><td>3</td><td>Check that no safety faults are present.</td><td>☐</td></tr>
+<tr><td>4</td><td>Make sure that the motor runs and stops freely.</td><td>☐</td></tr>
+<tr><td>5</td><td>Remove the 24 V DC voltage supply to STO input terminals using the safety device while the system mod-ule drives the motor (that is, the mains supply is not interrupted).</td><td>☐</td></tr>
+<tr><td>6</td><td>Make sure that the drive STO is activated immediately after the STO request.</td><td>☐</td></tr>
+<tr><td>7</td><td>If STO feedback is used, check the state of the STO feedback to verify that STO is activated. See Figure 5.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
 **Table 20: Commissioning Test for STO -** (continued)
 
-|**Test procedure**||**Approved**|
-|---|---|---|
-|8|Verify that the motor coasts.<br>It may take a long time for the motor to stop.|☐|
-|9|If a control panel is mounted, check ifSTO activatedis shown on the control panel.|☐|
-||If the control panel is not mounted, check ifSTO activatedis listed in the event log.||
-|10|Reapply 24 V DC to STO inputs.|☐|
-|11|**If the fault is configured to direct restart**: By deactivating the fault, the motor becomes operational and<br>runs within the original speed range.<br>**If automatic acknowledgment is not used**: Set an acknowledgment (for example, with an acknowledg-<br>ment button).|☐|
-||The acknowledgment is configured in the safety parameters.||
-|12|Check that there are no unwanted errors in the drive.|☐|
-|13|Ensure that the motor becomes operational and runs within the original speed range.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Test procedure</strong></th><th><strong>Approved</strong></th></tr>
+<tr><td>8</td><td>Verify that the motor coasts.<br>It may take a long time for the motor to stop.</td><td>☐</td></tr>
+<tr><td rowspan="2">9</td><td>If a control panel is mounted, check if STO activated is shown on the control panel.</td><td rowspan="2">☐</td></tr>
+<tr><td>If the control panel is not mounted, check if STO activated is listed in the event log.</td></tr>
+<tr><td>10</td><td>Reapply 24 V DC to STO inputs.</td><td>☐</td></tr>
+<tr><td>11</td><td><strong>If the fault is configured to direct restart</strong>: By deactivating the fault, the motor becomes operational and runs within the original speed range.<br><strong>If automatic acknowledgment is not used</strong>: Set an acknowledgment (for example, with an acknowledg-ment button).<br>The acknowledgment is configured in the safety parameters.</td><td>☐</td></tr>
+<tr><td>12</td><td>Check that there are no unwanted errors in the drive.</td><td>☐</td></tr>
+<tr><td>13</td><td>Ensure that the motor becomes operational and runs within the original speed range.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 8.5 Commissioning Test for Safety Function Safe Stop 1 Time-controlled (SS1-t)
 
 **Table 21: Commissioning Test for STO Applications using Safe Stop 1 Time-controlled (SS1-t)**
 
-|**Test procedure**||**Approved**|
-|---|---|---|
-|1|Power on the INU.|☐|
-|2|Make sure that the SS1-t function parameters are configured correctly.|☐|
-|3|Check that no safety faults are present.||
-|4|Make sure that the motor runs and stops freely.|☐|
-|5|Request the SS1-t function by de-energizing the inputs assigned to it.|☐|
-|6|Verify that the motor ramps down according to the configured maximum time.<br>The configured time is also shown in the commissioning report.|☐|
-|7|If a control panel is mounted, check ifSTO activatedis shown on the control panel.|☐|
-||If the control panel is not mounted, check ifSTO activatedis listed in the event log.||
-|8|If STO feedback is used, check the state of the STO feedback to verify that STO is activated. See Figure<br>5<br>.|☐|
-|9|Energize the inputs that are assigned to the STO function, or deactivate the STO request via fieldbus.|☐|
-|10|**If the fault is configured to direct restart**: By deactivating the fault the motor becomes operational and<br>runs within the original speed range.<br>**If automatic acknowledgment is not used**: Set an acknowledgment (for example, with an acknowledg-<br>ment button).<br>The acknowledgment is configured in safety parameters.|☐|
-|11|Ensure that the motor becomes operational and runs within the original speed range.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Test procedure</strong></th><th><strong>Approved</strong></th></tr>
+<tr><td>1</td><td>Power on the INU.</td><td>☐</td></tr>
+<tr><td>2</td><td>Make sure that the SS1-t function parameters are configured correctly.</td><td>☐</td></tr>
+<tr><td>3</td><td>Check that no safety faults are present.</td><td></td></tr>
+<tr><td>4</td><td>Make sure that the motor runs and stops freely.</td><td>☐</td></tr>
+<tr><td>5</td><td>Request the SS1-t function by de-energizing the inputs assigned to it.</td><td>☐</td></tr>
+<tr><td>6</td><td>Verify that the motor ramps down according to the configured maximum time.<br>The configured time is also shown in the commissioning report.</td><td>☐</td></tr>
+<tr><td rowspan="2">7</td><td>If a control panel is mounted, check if STO activated is shown on the control panel.</td><td rowspan="2">☐</td></tr>
+<tr><td>If the control panel is not mounted, check if STO activated is listed in the event log.</td></tr>
+<tr><td>8</td><td>If STO feedback is used, check the state of the STO feedback to verify that STO is activated. See Figure 5.</td><td>☐</td></tr>
+<tr><td>9</td><td>Energize the inputs that are assigned to the STO function, or deactivate the STO request via fieldbus.</td><td>☐</td></tr>
+<tr><td>10</td><td><strong>If the fault is configured to direct restart</strong>: By deactivating the fault the motor becomes operational and runs within the original speed range.<br><strong>If automatic acknowledgment is not used</strong>: Set an acknowledgment (for example, with an acknowledg-ment button).<br>The acknowledgment is configured in safety parameters.</td><td>☐</td></tr>
+<tr><td>11</td><td>Ensure that the motor becomes operational and runs within the original speed range.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 8.6 Validating and Generating a Commissioning Report
 

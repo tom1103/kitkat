@@ -50,12 +50,15 @@ Indicates information considered important, but not hazard-related (for example,
 
 <span id="page-6"></span>
 
-|ISO warning symbol for general warnings|
-|---|
-|ISO warning symbol for hot surfaces and burn hazard|
-|ISO warning symbol for high voltage and electric shock|
-|Symbol for indicating the required discharge time of the capacitors in the product.|
-|ISO action symbol for referring to the instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>ISO warning symbol for general warnings</td></tr>
+<tr><td></td><td>ISO warning symbol for hot surfaces and burn hazard</td></tr>
+<tr><td></td><td>ISO warning symbol for high voltage and electric shock</td></tr>
+<tr><td></td><td>Symbol for indicating the required discharge time of the capacitors in the product.</td></tr>
+<tr><td></td><td>ISO action symbol for referring to the instructions</td></tr>
+</table>
+</div>
 
 ## 1.4 Qualified Personnel
 
@@ -135,40 +138,46 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations**
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|ACD|Address Conflict Detection|
-|BOOL|Boolean|
-|CTW|Control word|
-|DCP|Discovery and configuration protocol|
-|DHCP|Dynamic host configuration protocol|
-|EMC|Electromagnetic compatibility|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>ACD</td><td>Address Conflict Detection</td></tr>
+<tr><td>BOOL</td><td>Boolean</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>DCP</td><td>Discovery and configuration protocol</td></tr>
+<tr><td>DHCP</td><td>Dynamic host configuration protocol</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 
 **Table 1: Abbreviations -** (continued)
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|I/O|Input/Output|
-|IP|Internet protocol|
-|CP|Control panel|
-|LED|Light-emitting diode|
-|LLDP|Link layer discovery protocol|
-|LSB|Least significant bit|
-|MAV|Main actual value|
-|MEI|Modbus encapsulated interface|
-|MRV|Main reference value|
-|MSB|Most significant bit|
-|PC|Personal computer|
-|PCD|Process channel data|
-|PLC|Programmable logic controller|
-|PNU|Parameter number|
-|PPO|Process parameter object|
-|REF|Reference|
-|SNMP|Simple network management protocol|
-|STW|Status word|
-|VLAN|Virtual LAN|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>I/O</td><td>Input/Output</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>CP</td><td>Control panel</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>LLDP</td><td>Link layer discovery protocol</td></tr>
+<tr><td>LSB</td><td>Least significant bit</td></tr>
+<tr><td>MAV</td><td>Main actual value</td></tr>
+<tr><td>MEI</td><td>Modbus encapsulated interface</td></tr>
+<tr><td>MRV</td><td>Main reference value</td></tr>
+<tr><td>MSB</td><td>Most significant bit</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PCD</td><td>Process channel data</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>PNU</td><td>Parameter number</td></tr>
+<tr><td>PPO</td><td>Process parameter object</td></tr>
+<tr><td>REF</td><td>Reference</td></tr>
+<tr><td>SNMP</td><td>Simple network management protocol</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+<tr><td>VLAN</td><td>Virtual LAN</td></tr>
+</table>
+</div>
 
 ## 1.7 Trademarks
 
@@ -184,9 +193,12 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ456329149698, version 0201|Updated to include the Active Front End application.|
-|AQ456329149698, version 0101|Initial version.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ456329149698, version 0201</td><td>Updated to include the Active Front End application.</td></tr>
+<tr><td>AQ456329149698, version 0101</td><td>Initial version.</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>

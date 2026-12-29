@@ -6,10 +6,13 @@
 
 Select an output to indicate that the unit is in ready mode.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>205|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>205</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.1.2 Run Output
 
@@ -17,10 +20,13 @@ Select an output to indicate that the unit is in ready mode.
 
 Select an output to indicate that the unit is in run mode.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>206|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>206</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -28,10 +34,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output to indicate that the unit is on reference.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|207|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>207</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -39,10 +48,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output to indicate that a fault has occurred.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>208|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>208</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -50,10 +62,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output to indicate that a warning has occurred.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>209|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>209</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -61,10 +76,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output to indicate that the motor is disconnected. Motor check must be enabled in disconnected motor response.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>216|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>216</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-315"></span>
 
@@ -76,49 +94,60 @@ Select an output to indicate that the motor is disconnected. Motor check must be
 
 Select a signal for the analog output with custom scaling.
 
-|**Default Value:**|0 (None)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2380|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (None)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2380</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|None|Nothing selected.|
-|2950|Heat Sink Temperature|Shows the temperature of the power unit heat sink.|
-|9044|DC-link Voltage|Shows the actual DC-link voltage.|
-|9000|Motor Current|Shows the actual motor current.|
-|9005|Motor Voltage|Shows the actual motor voltage.|
-|9009|Motor Torque|Shows the actual motor torque.|
-|9008|Motor Shaft Power|Shows the actual power at the motor shaft.|
-|9011|Motor Speed|Shows the actual motor speed.|
-|9015|Output Frequency|Shows the output frequency.|
-|1718|Speed Reference||
-|729|Actual Position|Shows the actual position in position units.|
-|737|Actual Position Error|Shows the position error (difference between actual position and<br>demanded position).|
-|881|Touch Probe 1 Recorded Position|Shows the recorded actual position at the latest touch probe 1<br>event.|
-|882|Touch Probe 1 Counter|Shows the number of detected touch probe 1 events since the<br>counter was reset.|
-|894|Touch Probe 2 Recorded Position|Shows the recorded actual position at the latest touch probe 2<br>event.|
-|895|Touch Probe 2 Counter|Shows the number of detected touch probe 2 events since the<br>counter was reset.|
-|896|Touch Probe Distance|Shows the distance between the events at source B and source A.|
-|||The value is updated at the event of source B.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>None</td><td>Nothing selected.</td></tr>
+<tr><td>2950</td><td>Heat Sink Temperature</td><td>Shows the temperature of the power unit heat sink.</td></tr>
+<tr><td>9044</td><td>DC-link Voltage</td><td>Shows the actual DC-link voltage.</td></tr>
+<tr><td>9000</td><td>Motor Current</td><td>Shows the actual motor current.</td></tr>
+<tr><td>9005</td><td>Motor Voltage</td><td>Shows the actual motor voltage.</td></tr>
+<tr><td>9009</td><td>Motor Torque</td><td>Shows the actual motor torque.</td></tr>
+<tr><td>9008</td><td>Motor Shaft Power</td><td>Shows the actual power at the motor shaft.</td></tr>
+<tr><td>9011</td><td>Motor Speed</td><td>Shows the actual motor speed.</td></tr>
+<tr><td>9015</td><td>Output Frequency</td><td>Shows the output frequency.</td></tr>
+<tr><td>1718</td><td>Speed Reference</td><td></td></tr>
+<tr><td>729</td><td>Actual Position</td><td>Shows the actual position in position units.</td></tr>
+<tr><td>737</td><td>Actual Position Error</td><td>Shows the position error (difference between actual position and demanded position).</td></tr>
+<tr><td>881</td><td>Touch Probe 1 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 1 event.</td></tr>
+<tr><td>882</td><td>Touch Probe 1 Counter</td><td>Shows the number of detected touch probe 1 events since the counter was reset.</td></tr>
+<tr><td>894</td><td>Touch Probe 2 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 2 event.</td></tr>
+<tr><td>895</td><td>Touch Probe 2 Counter</td><td>Shows the number of detected touch probe 2 events since the counter was reset.</td></tr>
+<tr><td>896</td><td>Touch Probe Distance</td><td>Shows the distance between the events at source B and source A. The value is updated at the event of source B.</td></tr>
+</table>
+</div>
 
 <span id="page-316"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|897|Distance Measurement Counter|Shows a continuous counter which is incremented with each<br>event of a distance calculation. The counter starts from 0 and<br>wraps around when exceeding 65535. The counter is reset to 0<br>when a source selection is set to Disabled.|
-|9013|Superimposed Actual Distance|Shows the actual covered distance of an active superimposed<br>movement. The value is reset a every start of a superimposed<br>movement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>897</td><td>Distance Measurement Counter</td><td>Shows a continuous counter which is incremented with each event of a distance calculation. The counter starts from 0 and wraps around when exceeding 65535. The counter is reset to 0 when a source selection is set to Disabled.</td></tr>
+<tr><td>9013</td><td>Superimposed Actual Distance</td><td>Shows the actual covered distance of an active superimposed movement. The value is reset a every start of a superimposed movement.</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.1.2 Analog Signal 1 Terminal Output
 
 Select an output for analog signal 1.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>2381|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2381</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -126,28 +155,37 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the minimum value used for the scaling of analog signal 1.
 
-|**Default Value:**|-1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|---|
-|**Parameter Number:**|2382|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>-1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2382</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.1.4 Analog Signal 1 Scale Maximum
 
 Set the maximum value used for the scaling of analog signal 1.
 
-|**Default Value:**|1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|---|
-|**Parameter Number:**|2383|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2383</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.1.5 Analog Signal 1 Filter time
 
 Set the filter time for the scaling of analog signal 1.
 
-|**Default Value:**|0.005|**Parameter Type:**|Range (0 — 50)|
-|---|---|---|---|
-|**Parameter Number:**|2384|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.005</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2384</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.20.2.2 Group 5.26.5.2 Scalable Analog Signal 2
 
@@ -155,49 +193,61 @@ Set the filter time for the scaling of analog signal 1.
 
 Select a signal for the analog output with custom scaling.
 
-|**Default Value:**<br>0 (None)|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>2385|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (None)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2385</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0316-19.png){width=701px}
 
 <span id="page-317"></span>
 
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|None|Nothing selected.||
-|2950|Heat Sink Temperature|Shows the temperature of the power unit heat sink.||
-|9044|DC-link Voltage|Shows the actual DC-link voltage.||
-|9000|Motor Current|Shows the actual motor current.||
-|9005|Motor Voltage|Shows the actual motor voltage.||
-|9009|Motor Torque|Shows the actual motor torque.||
-|9008|Motor Shaft Power|Shows the actual power at the motor shaft.||
-|9011|Motor Speed|Shows the actual motor speed.||
-|9015|Output Frequency|Shows the output frequency.||
-|1718|Speed Reference|||
-|729|Actual Position|Shows the actual position in position units.||
-|737|Actual Position Error|Shows the position error (difference between actual position and<br>demanded position).||
-|881|Touch Probe 1 Recorded Position|Shows the recorded actual position at the latest touch probe 1<br>event.||
-|882|Touch Probe 1 Counter|Shows the number of detected touch probe 1 events since the<br>counter was reset.||
-|894|Touch Probe 2 Recorded Position|Shows the recorded actual position at the latest touch probe 2<br>event.||
-|895|Touch Probe 2 Counter|Shows the number of detected touch probe 2 events since the<br>counter was reset.||
-|896|Touch Probe Distance|Shows the distance between the events at source B and source A.<br>The value is updated at the event of source B.||
-|897|Distance Measurement Counter|Shows a continuous counter which is incremented with each<br>event of a distance calculation. The counter starts from 0 and<br>wraps around when exceeding 65535. The counter is reset to 0<br>when a source selection is set to Disabled.||
-|9013|Superimposed Actual Distance|Shows the actual covered distance of an active superimposed<br>movement. The value is reset a every start of a superimposed<br>movement.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>None</td><td>Nothing selected.</td></tr>
+<tr><td>2950</td><td>Heat Sink Temperature</td><td>Shows the temperature of the power unit heat sink.</td></tr>
+<tr><td>9044</td><td>DC-link Voltage</td><td>Shows the actual DC-link voltage.</td></tr>
+<tr><td>9000</td><td>Motor Current</td><td>Shows the actual motor current.</td></tr>
+<tr><td>9005</td><td>Motor Voltage</td><td>Shows the actual motor voltage.</td></tr>
+<tr><td>9009</td><td>Motor Torque</td><td>Shows the actual motor torque.</td></tr>
+<tr><td>9008</td><td>Motor Shaft Power</td><td>Shows the actual power at the motor shaft.</td></tr>
+<tr><td>9011</td><td>Motor Speed</td><td>Shows the actual motor speed.</td></tr>
+<tr><td>9015</td><td>Output Frequency</td><td>Shows the output frequency.</td></tr>
+<tr><td>1718</td><td>Speed Reference</td><td></td></tr>
+<tr><td>729</td><td>Actual Position</td><td>Shows the actual position in position units.</td></tr>
+<tr><td>737</td><td>Actual Position Error</td><td>Shows the position error (difference between actual position and demanded position).</td></tr>
+<tr><td>881</td><td>Touch Probe 1 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 1 event.</td></tr>
+<tr><td>882</td><td>Touch Probe 1 Counter</td><td>Shows the number of detected touch probe 1 events since the counter was reset.</td></tr>
+<tr><td>894</td><td>Touch Probe 2 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 2 event.</td></tr>
+<tr><td>895</td><td>Touch Probe 2 Counter</td><td>Shows the number of detected touch probe 2 events since the counter was reset.</td></tr>
+<tr><td>896</td><td>Touch Probe Distance</td><td>Shows the distance between the events at source B and source A. The value is updated at the event of source B.</td></tr>
+<tr><td>897</td><td>Distance Measurement Counter</td><td>Shows a continuous counter which is incremented with each event of a distance calculation. The counter starts from 0 and wraps around when exceeding 65535. The counter is reset to 0 when a source selection is set to Disabled.</td></tr>
+<tr><td>9013</td><td>Superimposed Actual Distance</td><td>Shows the actual covered distance of an active superimposed movement. The value is reset a every start of a superimposed movement.</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.2.2 Analog Signal 2 Terminal Output
 
 Select an output for analog signal 2.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>2386|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2386</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-318"></span>
 
@@ -205,28 +255,37 @@ Select an output for analog signal 2.
 
 Set the minimum value used for the scaling of analog signal 2.
 
-|**Default Value:**|-1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|---|
-|**Parameter Number:**|2387|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>-1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2387</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.2.4 Analog Signal 2 Scale Maximum
 
 Set the maximum value used for the scaling of analog signal 2.
 
-|**Default Value:**|1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|---|
-|**Parameter Number:**|2388|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2388</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.2.5 Analog Signal 2 Filter time
 
 Set the filter time for the scaling of analog signal 2.
 
-|**Default Value:**|0.005|**Parameter Type:**|Range (0 — 50)|
-|---|---|---|---|
-|**Parameter Number:**|2389|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.005</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2389</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.20.2.3 Group 5.26.5.3 Scalable Analog Signal 3
 
@@ -234,50 +293,62 @@ Set the filter time for the scaling of analog signal 2.
 
 Select a signal for the analog output with custom scaling.
 
-|**Default Value:**|0 (None)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2390|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (None)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2390</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|None|Nothing selected.|
-|2950|Heat Sink Temperature|Shows the temperature of the power unit heat sink.|
-|9044|DC-link Voltage|Shows the actual DC-link voltage.|
-|9000|Motor Current|Shows the actual motor current.|
-|9005|Motor Voltage|Shows the actual motor voltage.|
-|9009|Motor Torque|Shows the actual motor torque.|
-|9008|Motor Shaft Power|Shows the actual power at the motor shaft.|
-|9011|Motor Speed|Shows the actual motor speed.|
-|9015|Output Frequency|Shows the output frequency.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>None</td><td>Nothing selected.</td></tr>
+<tr><td>2950</td><td>Heat Sink Temperature</td><td>Shows the temperature of the power unit heat sink.</td></tr>
+<tr><td>9044</td><td>DC-link Voltage</td><td>Shows the actual DC-link voltage.</td></tr>
+<tr><td>9000</td><td>Motor Current</td><td>Shows the actual motor current.</td></tr>
+<tr><td>9005</td><td>Motor Voltage</td><td>Shows the actual motor voltage.</td></tr>
+<tr><td>9009</td><td>Motor Torque</td><td>Shows the actual motor torque.</td></tr>
+<tr><td>9008</td><td>Motor Shaft Power</td><td>Shows the actual power at the motor shaft.</td></tr>
+<tr><td>9011</td><td>Motor Speed</td><td>Shows the actual motor speed.</td></tr>
+<tr><td>9015</td><td>Output Frequency</td><td>Shows the output frequency.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0318-17.png){width=701px}
 
 <span id="page-319"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1718|Speed Reference||
-|729|Actual Position|Shows the actual position in position units.|
-|737|Actual Position Error|Shows the position error (difference between actual position and<br>demanded position).|
-|881|Touch Probe 1 Recorded Position|Shows the recorded actual position at the latest touch probe 1<br>event.|
-|882|Touch Probe 1 Counter|Shows the number of detected touch probe 1 events since the<br>counter was reset.|
-|894|Touch Probe 2 Recorded Position|Shows the recorded actual position at the latest touch probe 2<br>event.|
-|895|Touch Probe 2 Counter|Shows the number of detected touch probe 2 events since the<br>counter was reset.|
-|896|Touch Probe Distance|Shows the distance between the events at source B and source A.<br>The value is updated at the event of source B.|
-|897|Distance Measurement Counter|Shows a continuous counter which is incremented with each<br>event of a distance calculation. The counter starts from 0 and<br>wraps around when exceeding 65535. The counter is reset to 0<br>when a source selection is set to Disabled.|
-|9013|Superimposed Actual Distance|Shows the actual covered distance of an active superimposed<br>movement. The value is reset a every start of a superimposed<br>movement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1718</td><td>Speed Reference</td><td></td></tr>
+<tr><td>729</td><td>Actual Position</td><td>Shows the actual position in position units.</td></tr>
+<tr><td>737</td><td>Actual Position Error</td><td>Shows the position error (difference between actual position and demanded position).</td></tr>
+<tr><td>881</td><td>Touch Probe 1 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 1 event.</td></tr>
+<tr><td>882</td><td>Touch Probe 1 Counter</td><td>Shows the number of detected touch probe 1 events since the counter was reset.</td></tr>
+<tr><td>894</td><td>Touch Probe 2 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 2 event.</td></tr>
+<tr><td>895</td><td>Touch Probe 2 Counter</td><td>Shows the number of detected touch probe 2 events since the counter was reset.</td></tr>
+<tr><td>896</td><td>Touch Probe Distance</td><td>Shows the distance between the events at source B and source A. The value is updated at the event of source B.</td></tr>
+<tr><td>897</td><td>Distance Measurement Counter</td><td>Shows a continuous counter which is incremented with each event of a distance calculation. The counter starts from 0 and wraps around when exceeding 65535. The counter is reset to 0 when a source selection is set to Disabled.</td></tr>
+<tr><td>9013</td><td>Superimposed Actual Distance</td><td>Shows the actual covered distance of an active superimposed movement. The value is reset a every start of a superimposed movement.</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.3.2 Analog Signal 3 Terminal Output
 
 Select an output for analog signal 3.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>2391|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2391</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -285,34 +356,46 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the minimum value used for the scaling of analog signal 3.
 
-|**Default Value:**|-1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|---|
-|**Parameter Number:**|2392|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>-1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2392</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.3.4 Analog Signal 3 Scale Maximum
 
 Set the maximum value used for the scaling of analog signal 3.
 
-|**Default Value:**<br>1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|
-|**Parameter Number:**<br>2393|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2393</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0319-12.png){width=720px}
 
 <span id="page-320"></span>
 
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.3.5 Analog Signal 3 Filter time
 
 Set the filter time for the scaling of analog signal 3.
 
-|**Default Value:**|0.005|**Parameter Type:**|Range (0 — 50)|
-|---|---|---|---|
-|**Parameter Number:**|2394|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.005</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2394</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.20.2.4 Group 5.26.5.4 Scalable Analog Signal 4
 
@@ -320,50 +403,62 @@ Set the filter time for the scaling of analog signal 3.
 
 Select a signal for the analog output with custom scaling.
 
-|**Default Value:**|0 (None)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2395|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (None)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2395</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|None|Nothing selected.|
-|2950|Heat Sink Temperature|Shows the temperature of the power unit heat sink.|
-|9044|DC-link Voltage|Shows the actual DC-link voltage.|
-|9000|Motor Current|Shows the actual motor current.|
-|9005|Motor Voltage|Shows the actual motor voltage.|
-|9009|Motor Torque|Shows the actual motor torque.|
-|9008|Motor Shaft Power|Shows the actual power at the motor shaft.|
-|9011|Motor Speed|Shows the actual motor speed.|
-|9015|Output Frequency|Shows the output frequency.|
-|1718|Speed Reference||
-|729|Actual Position|Shows the actual position in position units.|
-|737|Actual Position Error|Shows the position error (difference between actual position and<br>demanded position).|
-|881|Touch Probe 1 Recorded Position|Shows the recorded actual position at the latest touch probe 1<br>event.|
-|882|Touch Probe 1 Counter|Shows the number of detected touch probe 1 events since the<br>counter was reset.|
-|894|Touch Probe 2 Recorded Position|Shows the recorded actual position at the latest touch probe 2<br>event.|
-|895|Touch Probe 2 Counter|Shows the number of detected touch probe 2 events since the<br>counter was reset.|
-|896|Touch Probe Distance|Shows the distance between the events at source B and source A.<br>The value is updated at the event of source B.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>None</td><td>Nothing selected.</td></tr>
+<tr><td>2950</td><td>Heat Sink Temperature</td><td>Shows the temperature of the power unit heat sink.</td></tr>
+<tr><td>9044</td><td>DC-link Voltage</td><td>Shows the actual DC-link voltage.</td></tr>
+<tr><td>9000</td><td>Motor Current</td><td>Shows the actual motor current.</td></tr>
+<tr><td>9005</td><td>Motor Voltage</td><td>Shows the actual motor voltage.</td></tr>
+<tr><td>9009</td><td>Motor Torque</td><td>Shows the actual motor torque.</td></tr>
+<tr><td>9008</td><td>Motor Shaft Power</td><td>Shows the actual power at the motor shaft.</td></tr>
+<tr><td>9011</td><td>Motor Speed</td><td>Shows the actual motor speed.</td></tr>
+<tr><td>9015</td><td>Output Frequency</td><td>Shows the output frequency.</td></tr>
+<tr><td>1718</td><td>Speed Reference</td><td></td></tr>
+<tr><td>729</td><td>Actual Position</td><td>Shows the actual position in position units.</td></tr>
+<tr><td>737</td><td>Actual Position Error</td><td>Shows the position error (difference between actual position and demanded position).</td></tr>
+<tr><td>881</td><td>Touch Probe 1 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 1 event.</td></tr>
+<tr><td>882</td><td>Touch Probe 1 Counter</td><td>Shows the number of detected touch probe 1 events since the counter was reset.</td></tr>
+<tr><td>894</td><td>Touch Probe 2 Recorded Position</td><td>Shows the recorded actual position at the latest touch probe 2 event.</td></tr>
+<tr><td>895</td><td>Touch Probe 2 Counter</td><td>Shows the number of detected touch probe 2 events since the counter was reset.</td></tr>
+<tr><td>896</td><td>Touch Probe Distance</td><td>Shows the distance between the events at source B and source A. The value is updated at the event of source B.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0320-10.png){width=701px}
 
 <span id="page-321"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|897|Distance Measurement Counter|Shows a continuous counter which is incremented with each<br>event of a distance calculation. The counter starts from 0 and<br>wraps around when exceeding 65535. The counter is reset to 0<br>when a source selection is set to Disabled.|
-|9013|Superimposed Actual Distance|Shows the actual covered distance of an active superimposed<br>movement. The value is reset a every start of a superimposed<br>movement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>897</td><td>Distance Measurement Counter</td><td>Shows a continuous counter which is incremented with each event of a distance calculation. The counter starts from 0 and wraps around when exceeding 65535. The counter is reset to 0 when a source selection is set to Disabled.</td></tr>
+<tr><td>9013</td><td>Superimposed Actual Distance</td><td>Shows the actual covered distance of an active superimposed movement. The value is reset a every start of a superimposed movement.</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.4.2 Analog Signal 4 Terminal Output
 
 Select an output for analog signal 4.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2396|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2396</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -371,25 +466,34 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the minimum value used for the scaling of analog signal 4.
 
-|**Default Value:**|-1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|---|
-|**Parameter Number:**|2397|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>-1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2397</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.4.4 Analog Signal 4 Scale Maximum
 
 Set the maximum value used for the scaling of analog signal 4.
 
-|**Default Value:**|1500|**Parameter Type:**|Range (-30000 — 30000)|
-|---|---|---|---|
-|**Parameter Number:**|2398|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1500</td><td><strong>Parameter Type:</strong></td><td>Range (-30000 — 30000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2398</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.26.5.4.5 Analog Signal 4 Filter time
 
 Set the filter time for the scaling of analog signal 4.
 
-|**Default Value:**|0.005|**Parameter Type:**|Range (0 — 50)|
-|---|---|---|---|
-|**Parameter Number:**|2399|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.005</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2399</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>

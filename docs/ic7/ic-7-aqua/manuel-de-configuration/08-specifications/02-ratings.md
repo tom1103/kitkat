@@ -20,12 +20,15 @@ The input current ratings (ILO-in and IHO1-in) are RMS values. The fundamental i
 
 **Table 7: Abbreviations Used in the Rating Tables**
 
-|**Abbreviation**|**Long form**|**Description**|
-|---|---|---|
-|I[X]-in<br>(1)(1)|Input current|Rated continuous input current at the selected overload capability|
-|I[X]<br>(1)|Rated output current|Rated continuous output current of the selected overload capabil-<br>ity|
-|I[X]-OL<br>(1)|Overload current|Overload current (1 minute) available for the selected overload ca-<br>pability|
-|Ptyp|Typical power|Typical motor power|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Long form</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>I[X]-in(1)(1)</td><td>Input current</td><td>Rated continuous input current at the selected overload capability</td></tr>
+<tr><td>I[X](1)</td><td>Rated output current</td><td>Rated continuous output current of the selected overload capabil-ity</td></tr>
+<tr><td>I[X]-OL(1)</td><td>Overload current</td><td>Overload current (1 minute) available for the selected overload ca-pability</td></tr>
+<tr><td>Ptyp</td><td>Typical power</td><td>Typical motor power</td></tr>
+</table>
+</div>
 
 _1) In the ratings tables, [X] is replaced with the relevant overload type abbreviation:_
 
@@ -51,11 +54,14 @@ When selecting the frequency converter, pay attention to both the supply voltage
 
 **Table 8: Operational Voltage Ranges**
 
-|**Supply voltage**|**Mains voltage in model code**|**Unit voltage class setting**|**Voltage range**<sup>(1)</sup>|
-|---|---|---|---|
-|380–480 V|04|Low|380–414 V|
-|||Medium|415–440 V|
-|||High|441–480 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Supply voltage</strong></th><th><strong>Mains voltage in model code</strong></th><th><strong>Unit voltage class setting</strong></th><th><strong>Voltage range</strong><sup>(1)</sup></th></tr>
+<tr><td rowspan="3">380–480 V</td><td rowspan="3">04</td><td>Low</td><td>380–414 V</td></tr>
+<tr><td>Medium</td><td>415–440 V</td></tr>
+<tr><td>High</td><td>441–480 V</td></tr>
+</table>
+</div>
 
 _1) Voltage range is selected in parameter_ 2.2.1.1 Unit Voltage Class _, and should be selected according to supply voltage._
 
@@ -65,32 +71,35 @@ _1) Voltage range is selected in parameter_ 2.2.1.1 Unit Voltage Class _, and sh
 
 **Table 9: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V)**
 
-|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
-|3N04-01A3|1.3|1.3|1.4|0.37|1.0|0.9|1.4|0.25|FA02, FK03, FB03|
-|3N04-01A8|1.7|1.8|2|0.55|1.3|1.3|2.0|0.37|FA02, FK03, FB03|
-|3N04-02A4|2.1|2.4|2.6|0.75|1.7|1.8|2.7|0.55|FA02, FK03, FB03|
-|3N04-03A0|2.6|3|3.3|1.1|2.0|2.4|3.6|0.75|FA02, FK03, FB03|
-|3N04-04A0|3.4|4|4.4|1.5|2.6|3|4.5|1.1|FA02, FK03, FB03|
-|3N04-05A6|4.8|5.6|6.2|2.2|3.4|4|6|1.5|FA02, FK03, FB03|
-|3N04-07A2|6.4|7.2|7.9|3|4.8|5.6|8.4|2.2|FA02, FK03, FB03|
-|3N04-09A2|8.3|9.2|10.1|4|6.4|7.2|10.8|3|FA02, FK03, FB03|
-|3N04-09A4|8.3|9.4|10.3|4|6.4|7.2|10.8|3|FA02, FK03, FB03|
-|3N04-12A5|11.2|12.5|13.8|5.5|8.3|9.2|13.8|4|FA02, FK03, FB03|
-|3N04-16A0|15.1|16|17.6|7.5|11.2|12.5|18.8|5.5|FA02, FK03, FB03|
-|3N04-24A0|21.7|24|26.4|11|15|16|24|7.5|FA04, FK03, FB03|
-|3N04-31A0|29.2|31|34.1|15|21.7|24|36|11|FA04, FK05, FB05|
-|3N04-38A0|35.7|38|41.8|18.5|29.1|31|46.5|15|FA04, FK05, FB05|
-|3N04-43A0|42.2|43|47.3|22|35.7|38|57|18.5|FA05, FK05, FB05|
-|3N04-44A0|42.2|44|48.4|22|35.7|38|57|18.5|FA05, FK05, FB05|
-|3N04-61A0|55.8|61|67|30|41.3|43|69|22|Fx06|
-|3N04-73A0|69.7|73|80|37|56.9|61|92|30|Fx06|
-|3N04-90A0|82|90|99|45|67.8|73|110|37|Fx07|
-|3N04-106A|102|106|117|55|83.6|90|135|45|Fx07|
-|3N04-147A|138|147|162|75|102|106|159|55|Fx08|
-|3N04-170A|166|170|187|90|139|147|221|75|Fx08|
-|3N04-206A|198|206|227|110|164|170|255|90|Fx09|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td></tr>
+<tr><td>3N04-01A3</td><td>1.3</td><td>1.3</td><td>1.4</td><td>0.37</td><td>1.0</td><td>0.9</td><td>1.4</td><td>0.25</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-01A8</td><td>1.7</td><td>1.8</td><td>2</td><td>0.55</td><td>1.3</td><td>1.3</td><td>2.0</td><td>0.37</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-02A4</td><td>2.1</td><td>2.4</td><td>2.6</td><td>0.75</td><td>1.7</td><td>1.8</td><td>2.7</td><td>0.55</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-03A0</td><td>2.6</td><td>3</td><td>3.3</td><td>1.1</td><td>2.0</td><td>2.4</td><td>3.6</td><td>0.75</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-04A0</td><td>3.4</td><td>4</td><td>4.4</td><td>1.5</td><td>2.6</td><td>3</td><td>4.5</td><td>1.1</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-05A6</td><td>4.8</td><td>5.6</td><td>6.2</td><td>2.2</td><td>3.4</td><td>4</td><td>6</td><td>1.5</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-07A2</td><td>6.4</td><td>7.2</td><td>7.9</td><td>3</td><td>4.8</td><td>5.6</td><td>8.4</td><td>2.2</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-09A2</td><td>8.3</td><td>9.2</td><td>10.1</td><td>4</td><td>6.4</td><td>7.2</td><td>10.8</td><td>3</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-09A4</td><td>8.3</td><td>9.4</td><td>10.3</td><td>4</td><td>6.4</td><td>7.2</td><td>10.8</td><td>3</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-12A5</td><td>11.2</td><td>12.5</td><td>13.8</td><td>5.5</td><td>8.3</td><td>9.2</td><td>13.8</td><td>4</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-16A0</td><td>15.1</td><td>16</td><td>17.6</td><td>7.5</td><td>11.2</td><td>12.5</td><td>18.8</td><td>5.5</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-24A0</td><td>21.7</td><td>24</td><td>26.4</td><td>11</td><td>15</td><td>16</td><td>24</td><td>7.5</td><td>FA04, FK03, FB03</td></tr>
+<tr><td>3N04-31A0</td><td>29.2</td><td>31</td><td>34.1</td><td>15</td><td>21.7</td><td>24</td><td>36</td><td>11</td><td>FA04, FK05, FB05</td></tr>
+<tr><td>3N04-38A0</td><td>35.7</td><td>38</td><td>41.8</td><td>18.5</td><td>29.1</td><td>31</td><td>46.5</td><td>15</td><td>FA04, FK05, FB05</td></tr>
+<tr><td>3N04-43A0</td><td>42.2</td><td>43</td><td>47.3</td><td>22</td><td>35.7</td><td>38</td><td>57</td><td>18.5</td><td>FA05, FK05, FB05</td></tr>
+<tr><td>3N04-44A0</td><td>42.2</td><td>44</td><td>48.4</td><td>22</td><td>35.7</td><td>38</td><td>57</td><td>18.5</td><td>FA05, FK05, FB05</td></tr>
+<tr><td>3N04-61A0</td><td>55.8</td><td>61</td><td>67</td><td>30</td><td>41.3</td><td>43</td><td>69</td><td>22</td><td>Fx06</td></tr>
+<tr><td>3N04-73A0</td><td>69.7</td><td>73</td><td>80</td><td>37</td><td>56.9</td><td>61</td><td>92</td><td>30</td><td>Fx06</td></tr>
+<tr><td>3N04-90A0</td><td>82</td><td>90</td><td>99</td><td>45</td><td>67.8</td><td>73</td><td>110</td><td>37</td><td>Fx07</td></tr>
+<tr><td>3N04-106A</td><td>102</td><td>106</td><td>117</td><td>55</td><td>83.6</td><td>90</td><td>135</td><td>45</td><td>Fx07</td></tr>
+<tr><td>3N04-147A</td><td>138</td><td>147</td><td>162</td><td>75</td><td>102</td><td>106</td><td>159</td><td>55</td><td>Fx08</td></tr>
+<tr><td>3N04-170A</td><td>166</td><td>170</td><td>187</td><td>90</td><td>139</td><td>147</td><td>221</td><td>75</td><td>Fx08</td></tr>
+<tr><td>3N04-206A</td><td>198</td><td>206</td><td>227</td><td>110</td><td>164</td><td>170</td><td>255</td><td>90</td><td>Fx09</td></tr>
+</table>
+</div>
 
 ![](../_img/p0043-10.png){width=720px}
 
@@ -98,23 +107,25 @@ _1) Voltage range is selected in parameter_ 2.2.1.1 Unit Voltage Class _, and sh
 
 **Table 9: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V) -** (continued)
 
-|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|**code**<sup>(1)</sup>||||||||||
-||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
-|3N04-245A|236|245|270|132|198|206|309|110|Fx09|
-|3N04-302A|291|302|332|160|236|245|368|132|Fx09|
-|3N04-385A|371|385|424|200|291|302|453|160|Fx09|
-|3N04-395A|380|395|435|200|291|302|453|160|Fx10|
-|3N04-480A|462|480|528|250|371|385|578|200|Fx10|
-|3N04-588A|566|588|647|315|462|480|720|250|Fx10|
-|3N04-658A|633|658|724|355|566|588|882|315|Fx11|
-|3N04-736A|709|736|810|400|633|658|987|355|Fx11|
-|3N04-799A|769|799|879|450|669|695|1043|400|Fx11|
-|3N04-893A|860|893|982|500|769|799|1199|450|Fx12|
-|3N04-1000|963|1000|1100|560|847|880|1320|500|Fx12|
-|3N04-1120|1078|1120|1232|630|963|1000|1500|560|Fx12|
-|3N04-1260|1200|1260|1386|710|1059|1100|1650|630|Fx12|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td></tr>
+<tr><td>3N04-245A</td><td>236</td><td>245</td><td>270</td><td>132</td><td>198</td><td>206</td><td>309</td><td>110</td><td>Fx09</td></tr>
+<tr><td>3N04-302A</td><td>291</td><td>302</td><td>332</td><td>160</td><td>236</td><td>245</td><td>368</td><td>132</td><td>Fx09</td></tr>
+<tr><td>3N04-385A</td><td>371</td><td>385</td><td>424</td><td>200</td><td>291</td><td>302</td><td>453</td><td>160</td><td>Fx09</td></tr>
+<tr><td>3N04-395A</td><td>380</td><td>395</td><td>435</td><td>200</td><td>291</td><td>302</td><td>453</td><td>160</td><td>Fx10</td></tr>
+<tr><td>3N04-480A</td><td>462</td><td>480</td><td>528</td><td>250</td><td>371</td><td>385</td><td>578</td><td>200</td><td>Fx10</td></tr>
+<tr><td>3N04-588A</td><td>566</td><td>588</td><td>647</td><td>315</td><td>462</td><td>480</td><td>720</td><td>250</td><td>Fx10</td></tr>
+<tr><td>3N04-658A</td><td>633</td><td>658</td><td>724</td><td>355</td><td>566</td><td>588</td><td>882</td><td>315</td><td>Fx11</td></tr>
+<tr><td>3N04-736A</td><td>709</td><td>736</td><td>810</td><td>400</td><td>633</td><td>658</td><td>987</td><td>355</td><td>Fx11</td></tr>
+<tr><td>3N04-799A</td><td>769</td><td>799</td><td>879</td><td>450</td><td>669</td><td>695</td><td>1043</td><td>400</td><td>Fx11</td></tr>
+<tr><td>3N04-893A</td><td>860</td><td>893</td><td>982</td><td>500</td><td>769</td><td>799</td><td>1199</td><td>450</td><td>Fx12</td></tr>
+<tr><td>3N04-1000</td><td>963</td><td>1000</td><td>1100</td><td>560</td><td>847</td><td>880</td><td>1320</td><td>500</td><td>Fx12</td></tr>
+<tr><td>3N04-1120</td><td>1078</td><td>1120</td><td>1232</td><td>630</td><td>963</td><td>1000</td><td>1500</td><td>560</td><td>Fx12</td></tr>
+<tr><td>3N04-1260</td><td>1200</td><td>1260</td><td>1386</td><td>710</td><td>1059</td><td>1100</td><td>1650</td><td>630</td><td>Fx12</td></tr>
+</table>
+</div>
 
 _1) The product code consists of the product type, mains voltage, and current rating codes of the model code. For more information. see 12.2.1 Overview._
 
@@ -122,24 +133,27 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 10: Current and Power Rating 415–440 V AC – Voltage Class: Medium (Ptyp in kW at 415 V)**
 
-|**Product**|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
-|3N04-01A3|1.2|1.2|1.3|0.37|1.0|0.8|1.2|0.25|FA02, FK03, FB03|
-|3N04-01A8|1.6|1.6|1.8|0.55|1.2|1.2|1.8|0.37|FA02, FK03, FB03|
-|3N04-02A4|2|2.1|2.3|0.75|1.6|1.6|2.4|0.55|FA02, FK03, FB03|
-|3N04-03A0|2.4|2.7|3|1.1|2.0|2.1|3.2|0.75|FA02, FK03, FB03|
-|3N04-04A0|3.1|3.4|3.7|1.5|2.4|2.7|4.1|1.1|FA02, FK03, FB03|
-|3N04-05A6|4.4|4.8|5.3|2.2|3.1|3.4|5.1|1.5|FA02, FK03, FB03|
-|3N04-07A2|5.8|6.3|6.9|3|4.4|4.8|7.2|2.2|FA02, FK03, FB03|
-|3N04-09A2<br>3N04-09A4|7.6|8.2|9|4|5.8|6.3|9.5|3|FA02, FK03, FB03|
-|3N04-12A5|10.3|11|12.1|5.5|7.6|8.2|12.3|4|FA02, FK03, FB03|
-|3N04-16A0|13.8|14.5|16|7.5|10.3|11|16.5|5.5|FA02, FK03, FB03|
-|3N04-24A0|19.8|21|23.1|11|13.7|14.5|21.8|7.5|FA04, FK03, FB03|
-|3N04-31A0|26.6|27|29.7|15|19.8|21|31.5|11|FA04, FK05, FB05|
-|3N04-38A0|32.6|34|37.4|18.5|26.6|27|40.5|15|FA04, FK05, FB05|
-|3N04-43A0<br>3N04-44A0|38.5|40|44|22|32.6|34|51|18.5|FA05, FK05, FB05|
-|3N04-61A0|51.4|55|61|30|38.1|40|60|22|Fx06|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td></tr>
+<tr><td>3N04-01A3</td><td>1.2</td><td>1.2</td><td>1.3</td><td>0.37</td><td>1.0</td><td>0.8</td><td>1.2</td><td>0.25</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-01A8</td><td>1.6</td><td>1.6</td><td>1.8</td><td>0.55</td><td>1.2</td><td>1.2</td><td>1.8</td><td>0.37</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-02A4</td><td>2</td><td>2.1</td><td>2.3</td><td>0.75</td><td>1.6</td><td>1.6</td><td>2.4</td><td>0.55</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-03A0</td><td>2.4</td><td>2.7</td><td>3</td><td>1.1</td><td>2.0</td><td>2.1</td><td>3.2</td><td>0.75</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-04A0</td><td>3.1</td><td>3.4</td><td>3.7</td><td>1.5</td><td>2.4</td><td>2.7</td><td>4.1</td><td>1.1</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-05A6</td><td>4.4</td><td>4.8</td><td>5.3</td><td>2.2</td><td>3.1</td><td>3.4</td><td>5.1</td><td>1.5</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-07A2</td><td>5.8</td><td>6.3</td><td>6.9</td><td>3</td><td>4.4</td><td>4.8</td><td>7.2</td><td>2.2</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-09A2 3N04-09A4</td><td>7.6</td><td>8.2</td><td>9</td><td>4</td><td>5.8</td><td>6.3</td><td>9.5</td><td>3</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-12A5</td><td>10.3</td><td>11</td><td>12.1</td><td>5.5</td><td>7.6</td><td>8.2</td><td>12.3</td><td>4</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-16A0</td><td>13.8</td><td>14.5</td><td>16</td><td>7.5</td><td>10.3</td><td>11</td><td>16.5</td><td>5.5</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-24A0</td><td>19.8</td><td>21</td><td>23.1</td><td>11</td><td>13.7</td><td>14.5</td><td>21.8</td><td>7.5</td><td>FA04, FK03, FB03</td></tr>
+<tr><td>3N04-31A0</td><td>26.6</td><td>27</td><td>29.7</td><td>15</td><td>19.8</td><td>21</td><td>31.5</td><td>11</td><td>FA04, FK05, FB05</td></tr>
+<tr><td>3N04-38A0</td><td>32.6</td><td>34</td><td>37.4</td><td>18.5</td><td>26.6</td><td>27</td><td>40.5</td><td>15</td><td>FA04, FK05, FB05</td></tr>
+<tr><td>3N04-43A0 3N04-44A0</td><td>38.5</td><td>40</td><td>44</td><td>22</td><td>32.6</td><td>34</td><td>51</td><td>18.5</td><td>FA05, FK05, FB05</td></tr>
+<tr><td>3N04-61A0</td><td>51.4</td><td>55</td><td>61</td><td>30</td><td>38.1</td><td>40</td><td>60</td><td>22</td><td>Fx06</td></tr>
+</table>
+</div>
 
 ![](../_img/p0044-07.png){width=701px}
 
@@ -147,28 +161,31 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 10: Current and Power Rating 415–440 V AC – Voltage Class: Medium (Ptyp in kW at 415 V) -** (continued)
 
-|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
-|3N04-73A0|63.7|66|73|37|52|55|83|30|Fx06|
-|3N04-90A0|75.5|81|89|45|62.5|66|99|37|Fx07|
-|3N04-106A|93.7|96|106|55|77|81|122|45|Fx07|
-|3N04-147A|127|133|146|75|93.7|96|144|55|Fx08|
-|3N04-170A|152|156|172|90|127|133|200|75|Fx08|
-|3N04-206A|189|196|216|110|160|166|249|90|Fx09|
-|3N04-245A|231|240|264|132|189|196|294|110|Fx09|
-|3N04-302A|291|302|332|160|231|240|360|132|Fx09|
-|3N04-385A|350|364|400|200|291|302|453|160|Fx09|
-|3N04-395A|350|364|400|200|291|302|453|160|Fx10|
-|3N04-480A|439|456|502|250|350|364|546|200|Fx10|
-|3N04-588A|501|520|572|315|439|456|684|250|Fx10|
-|3N04-658A|568|590|649|355|501|520|780|315|Fx11|
-|3N04-736A|633|658|724|400|568|590|885|355|Fx11|
-|3N04-799A|703|730|803|450|629|653|980|400|Fx11|
-|3N04-893A|755|784|862|500|674|700|1050|450|Fx12|
-|3N04-1000|863|896|986|560|755|784|1176|500|Fx12|
-|3N04-1120|990|1028|1131|630|850|896|1344|560|Fx12|
-|3N04-1260|1107|1150|1265|710|990|1028|1542|630|Fx12|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td></tr>
+<tr><td>3N04-73A0</td><td>63.7</td><td>66</td><td>73</td><td>37</td><td>52</td><td>55</td><td>83</td><td>30</td><td>Fx06</td></tr>
+<tr><td>3N04-90A0</td><td>75.5</td><td>81</td><td>89</td><td>45</td><td>62.5</td><td>66</td><td>99</td><td>37</td><td>Fx07</td></tr>
+<tr><td>3N04-106A</td><td>93.7</td><td>96</td><td>106</td><td>55</td><td>77</td><td>81</td><td>122</td><td>45</td><td>Fx07</td></tr>
+<tr><td>3N04-147A</td><td>127</td><td>133</td><td>146</td><td>75</td><td>93.7</td><td>96</td><td>144</td><td>55</td><td>Fx08</td></tr>
+<tr><td>3N04-170A</td><td>152</td><td>156</td><td>172</td><td>90</td><td>127</td><td>133</td><td>200</td><td>75</td><td>Fx08</td></tr>
+<tr><td>3N04-206A</td><td>189</td><td>196</td><td>216</td><td>110</td><td>160</td><td>166</td><td>249</td><td>90</td><td>Fx09</td></tr>
+<tr><td>3N04-245A</td><td>231</td><td>240</td><td>264</td><td>132</td><td>189</td><td>196</td><td>294</td><td>110</td><td>Fx09</td></tr>
+<tr><td>3N04-302A</td><td>291</td><td>302</td><td>332</td><td>160</td><td>231</td><td>240</td><td>360</td><td>132</td><td>Fx09</td></tr>
+<tr><td>3N04-385A</td><td>350</td><td>364</td><td>400</td><td>200</td><td>291</td><td>302</td><td>453</td><td>160</td><td>Fx09</td></tr>
+<tr><td>3N04-395A</td><td>350</td><td>364</td><td>400</td><td>200</td><td>291</td><td>302</td><td>453</td><td>160</td><td>Fx10</td></tr>
+<tr><td>3N04-480A</td><td>439</td><td>456</td><td>502</td><td>250</td><td>350</td><td>364</td><td>546</td><td>200</td><td>Fx10</td></tr>
+<tr><td>3N04-588A</td><td>501</td><td>520</td><td>572</td><td>315</td><td>439</td><td>456</td><td>684</td><td>250</td><td>Fx10</td></tr>
+<tr><td>3N04-658A</td><td>568</td><td>590</td><td>649</td><td>355</td><td>501</td><td>520</td><td>780</td><td>315</td><td>Fx11</td></tr>
+<tr><td>3N04-736A</td><td>633</td><td>658</td><td>724</td><td>400</td><td>568</td><td>590</td><td>885</td><td>355</td><td>Fx11</td></tr>
+<tr><td>3N04-799A</td><td>703</td><td>730</td><td>803</td><td>450</td><td>629</td><td>653</td><td>980</td><td>400</td><td>Fx11</td></tr>
+<tr><td>3N04-893A</td><td>755</td><td>784</td><td>862</td><td>500</td><td>674</td><td>700</td><td>1050</td><td>450</td><td>Fx12</td></tr>
+<tr><td>3N04-1000</td><td>863</td><td>896</td><td>986</td><td>560</td><td>755</td><td>784</td><td>1176</td><td>500</td><td>Fx12</td></tr>
+<tr><td>3N04-1120</td><td>990</td><td>1028</td><td>1131</td><td>630</td><td>850</td><td>896</td><td>1344</td><td>560</td><td>Fx12</td></tr>
+<tr><td>3N04-1260</td><td>1107</td><td>1150</td><td>1265</td><td>710</td><td>990</td><td>1028</td><td>1542</td><td>630</td><td>Fx12</td></tr>
+</table>
+</div>
 
 _1) The product code consists of the product type, mains voltage, and current rating codes of the model code. For more information, see 12.2.1 Overview._
 
@@ -176,52 +193,57 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 11: Current and Power Rating 441–480 V AC – Voltage Class: High (Ptyp in HP at 460 V)**
 
-|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|**code**<sup>(1)</sup>||||||||||
-||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [HP]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [HP]**||
-|3N04-01A3|1.2|1.2|1.3|0.5|0.9|0.8|1.2|0.33|FA02, FK03, FB03|
-|3N04-01A8|1.5|1.6|1.8|0.75|1.1|1.2|1.8|0.5|FA02, FK03, FB03|
-|3N04-02A4|1.9|2.1|2.3|1|1.5|1.6|2.4|0.75|FA02, FK03, FB03|
-|3N04-03A0|2.2|2.7|3.0|1.5|1.9|2.1|3.2|1|FA02, FK03, FB03|
-|3N04-04A0|2.9|3.4|3.7|2|2.2|2.7|4.1|1.5|FA02, FK03, FB03|
-|3N04-05A6|4.1|4.8|5.3|3|2.9|3.4|5.1|2|FA02, FK03, FB03|
-|3N04-07A2|5.5|6.3|6.9|4|4.1|4.8|7.2|3|FA02, FK03, FB03|
-|3N04-09A2<br>3N04-09A4|7.2|8.2|9.0|5|5.5|6.3|9.5|4|FA02, FK03, FB03|
-|3N04-12A5|9.7|11.0|12.1|7.5|7.2|8.2|12.3|5|FA02, FK03, FB03|
-|3N04-16A0|13.0|14.5|16.0|10|9.7|11.0|16.5|7.5|FA02, FK03, FB03|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td></tr>
+<tr><td>3N04-01A3</td><td>1.2</td><td>1.2</td><td>1.3</td><td>0.5</td><td>0.9</td><td>0.8</td><td>1.2</td><td>0.33</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-01A8</td><td>1.5</td><td>1.6</td><td>1.8</td><td>0.75</td><td>1.1</td><td>1.2</td><td>1.8</td><td>0.5</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-02A4</td><td>1.9</td><td>2.1</td><td>2.3</td><td>1</td><td>1.5</td><td>1.6</td><td>2.4</td><td>0.75</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-03A0</td><td>2.2</td><td>2.7</td><td>3.0</td><td>1.5</td><td>1.9</td><td>2.1</td><td>3.2</td><td>1</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-04A0</td><td>2.9</td><td>3.4</td><td>3.7</td><td>2</td><td>2.2</td><td>2.7</td><td>4.1</td><td>1.5</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-05A6</td><td>4.1</td><td>4.8</td><td>5.3</td><td>3</td><td>2.9</td><td>3.4</td><td>5.1</td><td>2</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-07A2</td><td>5.5</td><td>6.3</td><td>6.9</td><td>4</td><td>4.1</td><td>4.8</td><td>7.2</td><td>3</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-09A2 3N04-09A4</td><td>7.2</td><td>8.2</td><td>9.0</td><td>5</td><td>5.5</td><td>6.3</td><td>9.5</td><td>4</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-12A5</td><td>9.7</td><td>11.0</td><td>12.1</td><td>7.5</td><td>7.2</td><td>8.2</td><td>12.3</td><td>5</td><td>FA02, FK03, FB03</td></tr>
+<tr><td>3N04-16A0</td><td>13.0</td><td>14.5</td><td>16.0</td><td>10</td><td>9.7</td><td>11.0</td><td>16.5</td><td>7.5</td><td>FA02, FK03, FB03</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
 **Table 11: Current and Power Rating 441–480 V AC – Voltage Class: High (Ptyp in HP at 460 V) -** (continued)
 
-|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [HP]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [HP]**||
-|3N04-24A0|18.6|21|23.1|15|12.9|14.5|21.8|10|FA04, FK03, FB03|
-|3N04-31A0|25.1|27|29.7|20|18.6|21|31.5|15|FA04, FK05, FB05|
-|3N04-38A0|30.7|34|37.4|25|25.1|27|40.5|20|FA04, FK05, FB05|
-|3N04-43A0<br>3N04-44A0|36.3|40|44|30|30.7|34|51|25|FA05, FK05, FB05|
-|3N04-61A0|49.4|55|61|40|36.5|40|60|30|Fx06|
-|3N04-73A0|61.2|66|73|50|49.9|55|83|40|Fx06|
-|3N04-90A0|71.9|81|89|60|59.4|66|99|50|Fx07|
-|3N04-106A|90.0|96|106|75|73.9|81|122|60|Fx07|
-|3N04-147A|123|133|146|100|90.8|96|144|75|Fx08|
-|3N04-170A|147|156|172|125|123|133|200|100|Fx08|
-|3N04-206A|189|196|216|150|160|166|249|125|Fx09|
-|3N04-245A|231|240|264|200|189|196|294|150|Fx09|
-|3N04-302A|291|302|332|250|231|240|360|200|Fx09|
-|3N04-385A|350|364|400|300|291|302|453|250|Fx09|
-|3N04-395A|350|364|400|300|291|302|453|250|Fx10|
-|3N04-480A|439|456|502|350|350|364|546|300|Fx10|
-|3N04-588A|501|520|572|450|439|456|684|350|Fx10|
-|3N04-658A|568|590|649|500|501|520|780|450|Fx11|
-|3N04-736A|633|658|724|550|568|590|885|500|Fx11|
-|3N04-799A|703|730|803|600|629|653|980|550|Fx11|
-|3N04-893A|755|784|862|650|674|700|1050|550|Fx12|
-|3N04-1000|863|896|986|750|755|784|1176|650|Fx12|
-|3N04-1120|990|1028|1131|850|863|896|1344|750|Fx12|
-|3N04-1260|1107|1150|1265|950|990|1028|1542|850|Fx12|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td></tr>
+<tr><td>3N04-24A0</td><td>18.6</td><td>21</td><td>23.1</td><td>15</td><td>12.9</td><td>14.5</td><td>21.8</td><td>10</td><td>FA04, FK03, FB03</td></tr>
+<tr><td>3N04-31A0</td><td>25.1</td><td>27</td><td>29.7</td><td>20</td><td>18.6</td><td>21</td><td>31.5</td><td>15</td><td>FA04, FK05, FB05</td></tr>
+<tr><td>3N04-38A0</td><td>30.7</td><td>34</td><td>37.4</td><td>25</td><td>25.1</td><td>27</td><td>40.5</td><td>20</td><td>FA04, FK05, FB05</td></tr>
+<tr><td>3N04-43A0 3N04-44A0</td><td>36.3</td><td>40</td><td>44</td><td>30</td><td>30.7</td><td>34</td><td>51</td><td>25</td><td>FA05, FK05, FB05</td></tr>
+<tr><td>3N04-61A0</td><td>49.4</td><td>55</td><td>61</td><td>40</td><td>36.5</td><td>40</td><td>60</td><td>30</td><td>Fx06</td></tr>
+<tr><td>3N04-73A0</td><td>61.2</td><td>66</td><td>73</td><td>50</td><td>49.9</td><td>55</td><td>83</td><td>40</td><td>Fx06</td></tr>
+<tr><td>3N04-90A0</td><td>71.9</td><td>81</td><td>89</td><td>60</td><td>59.4</td><td>66</td><td>99</td><td>50</td><td>Fx07</td></tr>
+<tr><td>3N04-106A</td><td>90.0</td><td>96</td><td>106</td><td>75</td><td>73.9</td><td>81</td><td>122</td><td>60</td><td>Fx07</td></tr>
+<tr><td>3N04-147A</td><td>123</td><td>133</td><td>146</td><td>100</td><td>90.8</td><td>96</td><td>144</td><td>75</td><td>Fx08</td></tr>
+<tr><td>3N04-170A</td><td>147</td><td>156</td><td>172</td><td>125</td><td>123</td><td>133</td><td>200</td><td>100</td><td>Fx08</td></tr>
+<tr><td>3N04-206A</td><td>189</td><td>196</td><td>216</td><td>150</td><td>160</td><td>166</td><td>249</td><td>125</td><td>Fx09</td></tr>
+<tr><td>3N04-245A</td><td>231</td><td>240</td><td>264</td><td>200</td><td>189</td><td>196</td><td>294</td><td>150</td><td>Fx09</td></tr>
+<tr><td>3N04-302A</td><td>291</td><td>302</td><td>332</td><td>250</td><td>231</td><td>240</td><td>360</td><td>200</td><td>Fx09</td></tr>
+<tr><td>3N04-385A</td><td>350</td><td>364</td><td>400</td><td>300</td><td>291</td><td>302</td><td>453</td><td>250</td><td>Fx09</td></tr>
+<tr><td>3N04-395A</td><td>350</td><td>364</td><td>400</td><td>300</td><td>291</td><td>302</td><td>453</td><td>250</td><td>Fx10</td></tr>
+<tr><td>3N04-480A</td><td>439</td><td>456</td><td>502</td><td>350</td><td>350</td><td>364</td><td>546</td><td>300</td><td>Fx10</td></tr>
+<tr><td>3N04-588A</td><td>501</td><td>520</td><td>572</td><td>450</td><td>439</td><td>456</td><td>684</td><td>350</td><td>Fx10</td></tr>
+<tr><td>3N04-658A</td><td>568</td><td>590</td><td>649</td><td>500</td><td>501</td><td>520</td><td>780</td><td>450</td><td>Fx11</td></tr>
+<tr><td>3N04-736A</td><td>633</td><td>658</td><td>724</td><td>550</td><td>568</td><td>590</td><td>885</td><td>500</td><td>Fx11</td></tr>
+<tr><td>3N04-799A</td><td>703</td><td>730</td><td>803</td><td>600</td><td>629</td><td>653</td><td>980</td><td>550</td><td>Fx11</td></tr>
+<tr><td>3N04-893A</td><td>755</td><td>784</td><td>862</td><td>650</td><td>674</td><td>700</td><td>1050</td><td>550</td><td>Fx12</td></tr>
+<tr><td>3N04-1000</td><td>863</td><td>896</td><td>986</td><td>750</td><td>755</td><td>784</td><td>1176</td><td>650</td><td>Fx12</td></tr>
+<tr><td>3N04-1120</td><td>990</td><td>1028</td><td>1131</td><td>850</td><td>863</td><td>896</td><td>1344</td><td>750</td><td>Fx12</td></tr>
+<tr><td>3N04-1260</td><td>1107</td><td>1150</td><td>1265</td><td>950</td><td>990</td><td>1028</td><td>1542</td><td>850</td><td>Fx12</td></tr>
+</table>
+</div>
 
 _1) The product code consists of the product type, mains voltage, and current rating codes of the model code. For more information, see 12.2.1 Overview._
 
@@ -231,11 +253,15 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 12: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V)**
 
-|**Product**<br>**code**<sup>(1)</sup>|**Low overl**<br>**ILO-in [A]**|**oad**<br>**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**High overl**<br>**IHO1-in [A]**|**oad**<br>**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**|**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|3H04-43A0|37|43|47|22|31|38|57|18.5|Fx07|
-|3H04-61A0|50|61|67|30|37|43|65|22|Fx07|
-|3H04-73A0|62|73|80|37|50|61|92|30|Fx07|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td></tr>
+<tr><td>3H04-43A0</td><td>37</td><td>43</td><td>47</td><td>22</td><td>31</td><td>38</td><td>57</td><td>18.5</td><td>Fx07</td></tr>
+<tr><td>3H04-61A0</td><td>50</td><td>61</td><td>67</td><td>30</td><td>37</td><td>43</td><td>65</td><td>22</td><td>Fx07</td></tr>
+<tr><td>3H04-73A0</td><td>62</td><td>73</td><td>80</td><td>37</td><td>50</td><td>61</td><td>92</td><td>30</td><td>Fx07</td></tr>
+</table>
+</div>
 
 ![](../_img/p0046-08.png){width=701px}
 
@@ -243,16 +269,19 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 12: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V) -** (continued)
 
-|**Product**<br>|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-|**code**<sup>(1)</sup>|**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
-|3H04-90A0|76|90|99|45|62|73|110|37|Fx07|
-|3H04-106A|92|106|117|55|76|90|135|45|Fx07|
-|3H04-147A|121|147|162|75|88|106|159|55|Fx10b|
-|3H04-170A|145|170|187|90|121|147|221|75|Fx10b|
-|3H04-206A|177|206|227|110|145|170|255|90|Fx10b|
-|3H04-245A|212|245|270|132|177|206|309|110|Fx10b|
-|3H04-302A|257|302|332|160|212|245|368|132|Fx10b|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong><sup>(1)</sup></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td></tr>
+<tr><td>3H04-90A0</td><td>76</td><td>90</td><td>99</td><td>45</td><td>62</td><td>73</td><td>110</td><td>37</td><td>Fx07</td></tr>
+<tr><td>3H04-106A</td><td>92</td><td>106</td><td>117</td><td>55</td><td>76</td><td>90</td><td>135</td><td>45</td><td>Fx07</td></tr>
+<tr><td>3H04-147A</td><td>121</td><td>147</td><td>162</td><td>75</td><td>88</td><td>106</td><td>159</td><td>55</td><td>Fx10b</td></tr>
+<tr><td>3H04-170A</td><td>145</td><td>170</td><td>187</td><td>90</td><td>121</td><td>147</td><td>221</td><td>75</td><td>Fx10b</td></tr>
+<tr><td>3H04-206A</td><td>177</td><td>206</td><td>227</td><td>110</td><td>145</td><td>170</td><td>255</td><td>90</td><td>Fx10b</td></tr>
+<tr><td>3H04-245A</td><td>212</td><td>245</td><td>270</td><td>132</td><td>177</td><td>206</td><td>309</td><td>110</td><td>Fx10b</td></tr>
+<tr><td>3H04-302A</td><td>257</td><td>302</td><td>332</td><td>160</td><td>212</td><td>245</td><td>368</td><td>132</td><td>Fx10b</td></tr>
+</table>
+</div>
 
 _1) The product code consists of the product type, mains voltage, and current rating codes of the model code. For more information, see 12.2.1 Overview._
 
@@ -260,19 +289,22 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 13: Current and Power Rating 415–440 V AC – Voltage Class: Medium (Ptyp in kW at 415 V)**
 
-|**Product code**|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [kW]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [kW]**||
-|3H04-43A0|35|40|44|22|28|34|51|18.5|Fx07|
-|3H04-61A0|48|55|61|30|35|40|60|22|Fx07|
-|3H04-73A0|59|66|73|37|48|55|83|30|Fx07|
-|3H04-90A0|72|81|89|45|56|66|99|37|Fx07|
-|3H04-106A|88|96|106|55|72|81|122|45|Fx07|
-|3H04-147A|121|132|145|75|84|96|144|55|Fx10b|
-|3H04-170A|145|166|183|90|121|132|198|75|Fx10b|
-|3H04-206A|177|196|216|110|145|166|249|90|Fx10b|
-|3H04-245A|212|240|264|132|177|206|309|110|Fx10b|
-|3H04-302A|257|295|325|160|212|245|368|132|Fx10b|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [kW]</strong></td></tr>
+<tr><td>3H04-43A0</td><td>35</td><td>40</td><td>44</td><td>22</td><td>28</td><td>34</td><td>51</td><td>18.5</td><td>Fx07</td></tr>
+<tr><td>3H04-61A0</td><td>48</td><td>55</td><td>61</td><td>30</td><td>35</td><td>40</td><td>60</td><td>22</td><td>Fx07</td></tr>
+<tr><td>3H04-73A0</td><td>59</td><td>66</td><td>73</td><td>37</td><td>48</td><td>55</td><td>83</td><td>30</td><td>Fx07</td></tr>
+<tr><td>3H04-90A0</td><td>72</td><td>81</td><td>89</td><td>45</td><td>56</td><td>66</td><td>99</td><td>37</td><td>Fx07</td></tr>
+<tr><td>3H04-106A</td><td>88</td><td>96</td><td>106</td><td>55</td><td>72</td><td>81</td><td>122</td><td>45</td><td>Fx07</td></tr>
+<tr><td>3H04-147A</td><td>121</td><td>132</td><td>145</td><td>75</td><td>84</td><td>96</td><td>144</td><td>55</td><td>Fx10b</td></tr>
+<tr><td>3H04-170A</td><td>145</td><td>166</td><td>183</td><td>90</td><td>121</td><td>132</td><td>198</td><td>75</td><td>Fx10b</td></tr>
+<tr><td>3H04-206A</td><td>177</td><td>196</td><td>216</td><td>110</td><td>145</td><td>166</td><td>249</td><td>90</td><td>Fx10b</td></tr>
+<tr><td>3H04-245A</td><td>212</td><td>240</td><td>264</td><td>132</td><td>177</td><td>206</td><td>309</td><td>110</td><td>Fx10b</td></tr>
+<tr><td>3H04-302A</td><td>257</td><td>295</td><td>325</td><td>160</td><td>212</td><td>245</td><td>368</td><td>132</td><td>Fx10b</td></tr>
+</table>
+</div>
 
 _1) The product code consists of the product type, mains voltage, and current rating codes of the model code. For more information, see 12.2.1 Overview._
 
@@ -280,16 +312,19 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 14: Current and Power Rating 441–480 V AC – Voltage Class: High (Ptyp in HP at 460 V)**
 
-|**Product code**|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [HP]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [HP]**||
-|3H04-43A0|30|40|44|30|25|34|51|25|Fx07|
-|3H04-61A0|41|55|61|40|30|40|60|30|Fx07|
-|3H04-73A0|50|66|73|50|41|55|83|40|Fx07|
-|3H04-90A0|61|81|89|60|50|66|99|50|Fx07|
-|3H04-106A|75|96|106|75|61|81|106|60|Fx07|
-|3H04-147A|101|132|145|100|75|96|144|75|Fx10b|
-|3H04-170A|125|166|183|125|101|132|198|100|Fx10b|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td></tr>
+<tr><td>3H04-43A0</td><td>30</td><td>40</td><td>44</td><td>30</td><td>25</td><td>34</td><td>51</td><td>25</td><td>Fx07</td></tr>
+<tr><td>3H04-61A0</td><td>41</td><td>55</td><td>61</td><td>40</td><td>30</td><td>40</td><td>60</td><td>30</td><td>Fx07</td></tr>
+<tr><td>3H04-73A0</td><td>50</td><td>66</td><td>73</td><td>50</td><td>41</td><td>55</td><td>83</td><td>40</td><td>Fx07</td></tr>
+<tr><td>3H04-90A0</td><td>61</td><td>81</td><td>89</td><td>60</td><td>50</td><td>66</td><td>99</td><td>50</td><td>Fx07</td></tr>
+<tr><td>3H04-106A</td><td>75</td><td>96</td><td>106</td><td>75</td><td>61</td><td>81</td><td>106</td><td>60</td><td>Fx07</td></tr>
+<tr><td>3H04-147A</td><td>101</td><td>132</td><td>145</td><td>100</td><td>75</td><td>96</td><td>144</td><td>75</td><td>Fx10b</td></tr>
+<tr><td>3H04-170A</td><td>125</td><td>166</td><td>183</td><td>125</td><td>101</td><td>132</td><td>198</td><td>100</td><td>Fx10b</td></tr>
+</table>
+</div>
 
 ![](../_img/p0047-11.png){width=720px}
 
@@ -297,11 +332,14 @@ _1) The product code consists of the product type, mains voltage, and current ra
 
 **Table 14: Current and Power Rating 441–480 V AC – Voltage Class: High (Ptyp in HP at 460 V) -** (continued)
 
-|**Product code**|**Low overload**||||**High overload**||||**Frame**|
-|---|---|---|---|---|---|---|---|---|---|
-||**ILO-in [A]**|**IL [A]**|**IL-OL [A]**|**Ptyp [HP]**|**IHO1-in [A]**|**IHO1 [A]**|**IHO1-OL [A]**|**Ptyp [HP]**||
-|3H04-206A|150|196|216|150|125|166|249|125|Fx10b|
-|3H04-245A|200|240|264|200|150|206|309|150|Fx10b|
-|3H04-302A|251|295|325|250|200|245|368|200|Fx10b|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Product code</strong></th><th colspan="4"><strong>Low overload</strong></th><th colspan="4"><strong>High overload</strong></th><th rowspan="2"><strong>Frame</strong></th></tr>
+<tr><td><strong>ILO-in [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IL-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td><td><strong>IHO1-in [A]</strong></td><td><strong>IHO1 [A]</strong></td><td><strong>IHO1-OL [A]</strong></td><td><strong>Ptyp [HP]</strong></td></tr>
+<tr><td>3H04-206A</td><td>150</td><td>196</td><td>216</td><td>150</td><td>125</td><td>166</td><td>249</td><td>125</td><td>Fx10b</td></tr>
+<tr><td>3H04-245A</td><td>200</td><td>240</td><td>264</td><td>200</td><td>150</td><td>206</td><td>309</td><td>150</td><td>Fx10b</td></tr>
+<tr><td>3H04-302A</td><td>251</td><td>295</td><td>325</td><td>250</td><td>200</td><td>245</td><td>368</td><td>200</td><td>Fx10b</td></tr>
+</table>
+</div>
 
 _1) The product code consists of the product type, mains voltage, and current rating codes of the model code. For more information, see 12.2.1 Overview._

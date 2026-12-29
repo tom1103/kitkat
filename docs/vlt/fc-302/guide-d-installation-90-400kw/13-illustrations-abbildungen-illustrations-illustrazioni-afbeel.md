@@ -10,104 +10,73 @@
 
 <span id="page-97"></span>
 
-|3||A|9.11|
-|---|---|---|---|
-||||bb08|
-|||T/C:**FC-302** **N110**T5 E54H...|e30|
-||||C|
-|||D<br>B||
-|||IN: 3x**380–500V**<br>||
-|**FC-10**<br>A|**2 / FC-103 / FC-202**|||
-|B|C|D|IEC<br>UL|
-|200–240 V|D1h / D3h / D5h /D6h|N55K|170M2620<br>170M2620|
-|||N75K|170M2621<br>170M2621|
-||D2h / D4h / D7h /D8h|N90K|170M4015 / 170M4016<br>170M4015 / 170M4016|
-|||N110|170M4015 / 170M4016<br>170M4015 / 170M4016|
-|||N150|170M4016<br>170M4016|
-|||N160|170M4018<br>170M4018|
-|380–480 V|D1h / D3h / D5h /D6h|N110|170M2619<br><br>170M2619|
-|||N132<br>N160|170M2621<br>170M2620<br>170M2621<br>170M2620|
-||D2h / D4h / D7h /D8h|N200|170M4015 / 170M4016<br><br>170M4015 / 170M4016|
-|||N250<br>N315|170M4016<br>170M4018<br>170M4016<br>170M4018|
-|525–690 V|D1h / D3h / D5h /D6h|N75K<br>|170M2616<br><br>170M2616<br>|
-|||N90K<br>N110|170M2619<br>170M2619<br>170M2619<br>170M2619|
-|||N132|170M2619<br><br>170M2619|
-|||N160<br>|170M2619<br><br>170M2619|
-||D2h / D4h / D7h /D8h|N250<br>N200|170M4015<br>170M4015<br>170M4015<br>170M4015|
-|||N315|170M4015<br>170M4015|
-|||N400|170M4015<br>170M4015|
-|**FC-30**<br>A|**2**|||
-|200–240 V|D1h / D3h / D5h /D6h|N45K|170M2620<br>170M2620|
-|||N55K|170M2621<br>170M2621|
-||D2h / D4h / D7h /D8h|N75K|170M4015 / 170M4016<br>170M4015 / 170M4016|
-|||N90K<br>|170M4015/170M4016<br><br>170M4015 / 170M4016|
-|||N110|170M4016<br>170M4016|
-|||N150|170M4018<br>170M4018|
-|380–500 V|D1h / D3h / D5h /D6h|N90K|170M2619<br>170M2619|
-|||N110|170M2620<br>170M2620|
-|||N132<br>|170M2621<br> <br>170M2621<br>|
-||D2h / D4h / D7h /D8h|N160|170M4015 / 170M4016<br>170M4015 / 170M4016|
-|||N200<br>|170M4016<br><br>170M4016<br>|
-|||N250|170M4018<br>170M4018|
-|525–690 V|D1h / D3h / D5h /D6h|N55K<br>|170M2616<br><br>170M2616<br>|
-|||N75K|170M2619<br>170M2619|
-|||N90K|170M2619<br>170M2619|
-|||N110|170M2619<br>170M2619|
-|||N132<br>|170M2619<br><br>170M2619|
-||D2h / D4h / D7h /D8h|N160|170M4015<br>170M4015|
-|||N200<br>|170M4015<br>170M4015<br>170M4015<br>170M4015|
-|||N250<br>N315|170M4015<br><br>170M4015|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>3</td><td>A<br>T/C: <strong>FC-302 N110</strong> T5 E54H...<br>D<br>B<br>IN: 3x <strong>380–500V</strong></td><td></td><td>e30bb089.11C</td></tr>
+<tr><td>A <strong>FC-102 / FC-103 / FC-202</strong></td><td></td><td></td><td></td></tr>
+<tr><td>B C</td><td>D</td><td>IEC</td><td>UL</td></tr>
+<tr><td>200–240 V D1h / D3h / D5h /D6h D2h / D4h / D7h /D8h 380–480 V D1h / D3h / D5h /D6h D2h / D4h / D7h /D8h 525–690 V D1h / D3h / D5h /D6h D2h / D4h / D7h /D8h</td><td>N55K<br>N75K<br>N90K<br>N110<br>N150<br>N160<br>N110<br>N132<br>N160<br>N200<br>N250<br>N315<br>N75K<br>N90K<br>N110<br>N132<br>N160<br>N200<br>N250<br>N315<br>N400</td><td>170M2620 170M2621 170M4015 / 170M4016 170M4015 / 170M4016 170M4016 170M4018 170M2619 170M2620 170M2621 170M4015 / 170M4016 170M4016 170M4018 170M2616 170M2619 170M2619 170M2619 170M2619 170M4015 170M4015 170M4015 170M4015</td><td>170M2620 170M2621 170M4015 / 170M4016 170M4015 / 170M4016 170M4016 170M4018 170M2619 170M2620 170M2621 170M4015 / 170M4016 170M4016 170M4018 170M2616 170M2619 170M2619 170M2619 170M2619 170M4015 170M4015 170M4015 170M4015</td></tr>
+<tr><td>A <strong>FC-302</strong></td><td></td><td></td><td></td></tr>
+<tr><td>200–240 V D1h / D3h / D5h /D6h D2h / D4h / D7h /D8h 380–500 V D1h / D3h / D5h /D6h D2h / D4h / D7h /D8h 525–690 V D1h / D3h / D5h /D6h D2h / D4h / D7h /D8h</td><td>N45K<br>N55K<br>N75K<br>N90K<br>N110<br>N150<br>N90K<br>N110<br>N132<br>N160<br>N200<br>N250<br>N55K<br>N75K<br>N90K<br>N110<br>N132<br>N160<br>N200<br>N250<br>N315</td><td>170M2620 170M2621 170M4015 / 170M4016 170M4015 / 170M4016 170M4016 170M4018 170M2619 170M2620 170M2621 170M4015 / 170M4016 170M4016 170M4018 170M2616 170M2619 170M2619 170M2619 170M2619 170M4015 170M4015 170M4015 170M4015</td><td>170M2620 170M2621 170M4015 / 170M4016 170M4015 / 170M4016 170M4016 170M4018 170M2619 170M2620 170M2621 170M4015 / 170M4016 170M4016 170M4018 170M2616 170M2619 170M2619 170M2619 170M2619 170M4015 170M4015 170M4015 170M4015</td></tr>
+</table>
+</div>
 
 <span id="page-98"></span>
 
 ![](_img/p0098-01.png){width=682px}
 
-|**FC-10**<br>A|**2 / FC-103 / FC-202**||||||
-|---|---|---|---|---|---|---|
-|B|C|D|L1/L2/L3|U/V/W|-DC/+DC|R+/R-|
-|200–240 V|D1h / D3h / D5h /D6h|N55K|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N75K|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-||D2h / D4h / D7h /D8h|N90K|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N110|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N150|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N160|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|380–480 V|D1h / D3h / D5h /D6h|N110|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N132|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-|||N160|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95(2 x 3/0)|
-||D2h / D4h / D7h /D8h|N200|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|||N250|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N315|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|525–690 V|D1h / D3h / D5h /D6h|N75K|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N90K|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N110|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-|||N132|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-|||N160|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-||D2h / D4h / D7h /D8h|N200|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|||N250|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N315|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|||N400|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|A <sup>**FC-30**</sup>|<sup>**2**</sup>||||||
-|200–240 V|D1h / D3h / D5h /D6h|N45K|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N55K|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-||D2h / D4h / D7h /D8h|N75K|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N90K|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N110|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N150|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|380–500 V|D1h / D4h / D5h /D6h|N90K|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N110|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-|||N132|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95(2 x 3/0)|
-||D2h / D4h / D7h /D8h|N160|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|||N200|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N250|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|525–690 V|D1h / D3h / D5h /D6h|N55K|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N75K|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|||N90K|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-|||N110|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-|||N132|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|2 x 95(2 x 3/0)|
-||D2h / D4h / D7h /D8h|N160|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|||N200|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|
-|||N250|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185(2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|||N315|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>B</td><td>C</td><td>D</td><td>L1/L2/L3</td><td>U/V/W</td><td>-DC/+DC</td><td>R+/R-</td></tr>
+<tr><td rowspan="6">200–240 V</td><td rowspan="2">D1h / D3h / D5h /D6h</td><td>N55K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N75K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td rowspan="4">D2h / D4h / D7h /D8h</td><td>N90K</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N110</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N150</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N160</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td rowspan="6">380–480 V</td><td rowspan="3">D1h / D3h / D5h /D6h</td><td>N110</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N132</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N160</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td rowspan="3">D2h / D4h / D7h /D8h</td><td>N200</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N250</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N315</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td rowspan="9">525–690 V</td><td rowspan="5">D1h / D3h / D5h /D6h</td><td>N75K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N90K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N110</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N132</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N160</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td rowspan="4">D2h / D4h / D7h /D8h</td><td>N200</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N250</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N315</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N400</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="6">200–240 V</td><td rowspan="2">D1h / D3h / D5h /D6h</td><td>N45K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N55K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td rowspan="4">D2h / D4h / D7h /D8h</td><td>N75K</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N90K</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N110</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N150</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td rowspan="6">380–500 V</td><td rowspan="3">D1h / D4h / D5h /D6h</td><td>N90K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N110</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N132</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td rowspan="3">D2h / D4h / D7h /D8h</td><td>N160</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N200</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N250</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td rowspan="9">525–690 V</td><td rowspan="5">D1h / D3h / D5h /D6h</td><td>N55K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N75K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N90K</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N110</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>N132</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td rowspan="4">D2h / D4h / D7h /D8h</td><td>N160</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N200</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N250</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>N315</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+</table>
+</div>
 
 <span id="page-99"></span>
 
@@ -137,14 +106,17 @@
 
 ![](_img/p0102-01.png){width=254px}
 
-||A|A1|A2|B|B1|B2|C|C1|D||
-|---|---|---|---|---|---|---|---|---|---|---|
-|D1h|844 (33.2)|25 (1.0)|20 (0.8)|180 (7.1)|33 (1.3)|–|200 (7.9)|63 (2.5)|225 (8.9)|4 x M10|
-|D2h|1051 (41.4)|25 (1.0)|20 (0.8)|280 (7.1)|33 (1.3)|–|271 (10.7)|75 (2.9)|225 (8.9)|4 x M10|
-|D3h|844 (33.2)|25 (1.0)|20 (0.8)|180 (7.1)|33 (1.3)|–|200 (7.9)|25 (1.0)|225 (8.9)|4 x M10|
-|D4h|1051 (41.4)|25 (1.0)|20 (0.8)|280 (11.0)|33 (1.3)|–|271 (10.7)|40 (1.6)|225 (8.9)|4 x M10|
-|D5h|1276 (50.2)|25 (1.0)|20 (0.8)|180 (7.1)|33 (1.3)|33 (1.3)|200 (7.9)|64 (2.5)|225 (8.9)|4 x M10|
-|D6h|1615 (63.6)|25 (1.0)|20 (0.8)|280 (11.0)|33 (1.3)|33 (1.3)|271 (10.7)|40 (1.6)|225 (8.9)|4 x M10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>A</td><td>A1</td><td>A2</td><td>B</td><td>B1</td><td>B2</td><td>C</td><td>C1</td><td>D</td><td></td></tr>
+<tr><td>D1h</td><td>844 (33.2)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>180 (7.1)</td><td>33 (1.3)</td><td>–</td><td>200 (7.9)</td><td>63 (2.5)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>D2h</td><td>1051 (41.4)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>280 (7.1)</td><td>33 (1.3)</td><td>–</td><td>271 (10.7)</td><td>75 (2.9)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>D3h</td><td>844 (33.2)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>180 (7.1)</td><td>33 (1.3)</td><td>–</td><td>200 (7.9)</td><td>25 (1.0)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>D4h</td><td>1051 (41.4)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>280 (11.0)</td><td>33 (1.3)</td><td>–</td><td>271 (10.7)</td><td>40 (1.6)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>D5h</td><td>1276 (50.2)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>180 (7.1)</td><td>33 (1.3)</td><td>33 (1.3)</td><td>200 (7.9)</td><td>64 (2.5)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>D6h</td><td>1615 (63.6)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>280 (11.0)</td><td>33 (1.3)</td><td>33 (1.3)</td><td>271 (10.7)</td><td>40 (1.6)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+</table>
+</div>
 
 [mm (in)]
 

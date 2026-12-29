@@ -44,19 +44,25 @@ To remove the maintenance request, the notification must be acknowledged by clic
 
 Shows the current status of the preventive maintenance services. Bit 0 represents item 1, bit 1 represents item 2, and so on.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|7042|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7042</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 6.8.1.2 Preventive Maintenance acknowledge word
 
 Acknowledge a preventive maintenance service request. To acknowledge request 1, set bit 0, for request 2, set bit 1, and so on. The bits are automatically reset.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|7043|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7043</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.8.7.3 Maintenance Request Notification and Acknowledging by Fieldbus
 
@@ -64,57 +70,69 @@ Preventive maintenance triggers and maintenance interval parameters can be set v
 
 **Table 106: Fieldbus Trigger Parameters**
 
-|**Parameter name**|**Parameter number**|
-|---|---|
-|Preventive Maintenance Trigger 1|7002|
-|Preventive Maintenance Trigger 2|7026|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>Preventive Maintenance Trigger 1</td><td>7002</td></tr>
+<tr><td>Preventive Maintenance Trigger 2</td><td>7026</td></tr>
+</table>
+</div>
 
 <span id="page-356"></span>
 
 **Table 106: Fieldbus Trigger Parameters -** (continued)
 
-|**Parameter name**|**Parameter number**|
-|---|---|
-|Preventive Maintenance Trigger 3|7013|
-|Preventive Maintenance Trigger 4|7014|
-|Preventive Maintenance Trigger 5|7029|
-|Preventive Maintenance Trigger 6|7031|
-|Preventive Maintenance Trigger 7|7032|
-|Preventive Maintenance Trigger 8|7033|
-|Preventive Maintenance Trigger 9|7034|
-|Preventive Maintenance Trigger 10|7035|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>Preventive Maintenance Trigger 3</td><td>7013</td></tr>
+<tr><td>Preventive Maintenance Trigger 4</td><td>7014</td></tr>
+<tr><td>Preventive Maintenance Trigger 5</td><td>7029</td></tr>
+<tr><td>Preventive Maintenance Trigger 6</td><td>7031</td></tr>
+<tr><td>Preventive Maintenance Trigger 7</td><td>7032</td></tr>
+<tr><td>Preventive Maintenance Trigger 8</td><td>7033</td></tr>
+<tr><td>Preventive Maintenance Trigger 9</td><td>7034</td></tr>
+<tr><td>Preventive Maintenance Trigger 10</td><td>7035</td></tr>
+</table>
+</div>
 
 **Table 107: Fieldbus Maintenance Interval Parameters**
 
-|**Parameter name**|**Parameter number**|
-|---|---|
-|Preventive Maintenance Interval 1|7003|
-|Preventive Maintenance Interval 2|7025|
-|Preventive Maintenance Interval 3|7017|
-|Preventive Maintenance Interval 4|7018|
-|Preventive Maintenance Interval 5|7019|
-|Preventive Maintenance Interval 6|7037|
-|Preventive Maintenance Interval 7|7038|
-|Preventive Maintenance Interval 8|7039|
-|Preventive Maintenance Interval 9|7040|
-|Preventive Maintenance Interval 10|7041|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>Preventive Maintenance Interval 1</td><td>7003</td></tr>
+<tr><td>Preventive Maintenance Interval 2</td><td>7025</td></tr>
+<tr><td>Preventive Maintenance Interval 3</td><td>7017</td></tr>
+<tr><td>Preventive Maintenance Interval 4</td><td>7018</td></tr>
+<tr><td>Preventive Maintenance Interval 5</td><td>7019</td></tr>
+<tr><td>Preventive Maintenance Interval 6</td><td>7037</td></tr>
+<tr><td>Preventive Maintenance Interval 7</td><td>7038</td></tr>
+<tr><td>Preventive Maintenance Interval 8</td><td>7039</td></tr>
+<tr><td>Preventive Maintenance Interval 9</td><td>7040</td></tr>
+<tr><td>Preventive Maintenance Interval 10</td><td>7041</td></tr>
+</table>
+</div>
 
 The maintenance request can also be read via the fieldbus with the Preventive Maintenance Status Word (No. 7042) parameter. The bits of the word represent each of the 10 maintenance items.
 
 **Table 108: Preventive Maintenance Status Word Parameter**
 
-|**Bit**|**Description**|
-|---|---|
-|0|Service request item 1|
-|1|Service request item 2|
-|2|Service request item 3|
-|3|Service request item 4|
-|4|Service request item 5|
-|5|Service request item 6|
-|6|Service request item 7|
-|7|Service request item 8|
-|8|Service request item 9|
-|9|Service request item 10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Service request item 1</td></tr>
+<tr><td>1</td><td>Service request item 2</td></tr>
+<tr><td>2</td><td>Service request item 3</td></tr>
+<tr><td>3</td><td>Service request item 4</td></tr>
+<tr><td>4</td><td>Service request item 5</td></tr>
+<tr><td>5</td><td>Service request item 6</td></tr>
+<tr><td>6</td><td>Service request item 7</td></tr>
+<tr><td>7</td><td>Service request item 8</td></tr>
+<tr><td>8</td><td>Service request item 9</td></tr>
+<tr><td>9</td><td>Service request item 10</td></tr>
+</table>
+</div>
 
 <span id="page-357"></span>
 

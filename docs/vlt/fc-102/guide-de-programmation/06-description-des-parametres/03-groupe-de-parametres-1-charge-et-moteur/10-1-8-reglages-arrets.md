@@ -2,11 +2,13 @@
 
 ### 1-80 Fonction à l’arrêt
 
-|Valeur par défaut :|[0] Roue libre|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Roue libre</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la fonction du variateur après une commande d’arrêt ou après décélération de la vitesse jusqu’aux réglages effectués dans le paramètre 1-81 Vit. min. pour fonct. à l’arrêt [tr/min]. Les sélections disponibles dépendent du paramètre 1-10 Construction moteur :
 
@@ -24,19 +26,25 @@ Sélectionner la fonction du variateur après une commande d’arrêt ou après 
 
    - ¢ [0] Roue libre
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Roue libre|Laisse le moteur en fonctionnement libre. Le moteur est<br>déconnecté du variateur.|
-|[1]|Maint./préch.mot. CC|Applique au moteur un courant de maintien CC (voir leparamètre<br>2-00 I maintien/préchauff.CC).|
-|[2]|Test moteur, avertis.|Le variateur émet un avertissement s’il manque une ou plusieurs<br>phases moteur.|
-|[6]|Test moteur, alarme|Le variateur émet une alarme s’il manque une ou plusieurs phases<br>moteur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Roue libre</td><td>Laisse le moteur en fonctionnement libre. Le moteur est déconnecté du variateur.</td></tr>
+<tr><td>[1]</td><td>Maint./préch.mot. CC</td><td>Applique au moteur un courant de maintien CC (voir le paramètre 2-00 I maintien/préchauff.CC).</td></tr>
+<tr><td>[2]</td><td>Test moteur, avertis.</td><td>Le variateur émet un avertissement s’il manque une ou plusieurs phases moteur.</td></tr>
+<tr><td>[6]</td><td>Test moteur, alarme</td><td>Le variateur émet une alarme s’il manque une ou plusieurs phases moteur.</td></tr>
+</table>
+</div>
 
 ### 1-81 Vit. min. pour fonct. à l’arrêt [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 600 tr/min|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 600 tr/min</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la vitesse à laquelle le paramètre 1-80 Fonction à l’arrêt doit être activé.
 
@@ -44,10 +52,13 @@ Régler la vitesse à laquelle le paramètre 1-80 Fonction à l’arrêt doit ê
 
 ### 1-82 Vit. min. pour fonct. à l’arrêt [Hz]
 
-|Défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 20,0 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 20,0 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la fréquence de sortie à laquelle le paramètre 1-80 Fonction à l’arrêt est activé.
 
@@ -67,10 +78,13 @@ L’arrêt n’est pas actif en cas d’utilisation d’une commande d’arrêt 
 
 ### 1-86 Arrêt vit. basse [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à paramètre 4-13<br>Vit.mot., limite supér. [tr/min]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à paramètre 4-13 Vit.mot., limite supér. [tr/min]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -80,16 +94,20 @@ Saisir la limite basse correspondant à la vitesse du moteur à laquelle le vari
 
 ### 1-87 Arrêt vit. basse [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 àparamètre 4-14|
-|---|---|---|---|
-||||Vitesse moteur limite haute [Hz]|
-|Process :|Tous les process|Indice de conversion :|-1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à paramètre 4-14 Vitesse moteur limite haute [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+</table>
+</div>
 
 <span id="page-113"></span>
 
-|Type de données :<br>Uint16|Changement pendant|Vrai|
-|---|---|---|
-||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 

@@ -4,115 +4,140 @@
 
 Indique la vitesse du moteur réelle.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|9011|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9011</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.3 Fréquence de sortie
 
 Affiche la fréquence de sortie.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|9015|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9015</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.4 Vitesse de retour
 
 Indique la vitesse de retour.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-10000 à 10000)|
-|---|---|---|---|
-|**Numéro de**|9007|**Unité :**|tr/min|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (-10000 à 10000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9007</td><td><strong>Unité :</strong></td><td>tr/min</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.5 Angle électrique du retour
 
 Indique l’angle du capteur de retour dans le domaine électrique. Sa valeur est nécessaire pour le réglage manuel du décalage de l’angle de retour.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 360)|
-|---|---|---|---|
-|**Numéro de**|9016|**Unité :**|°|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 360)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9016</td><td><strong>Unité :</strong></td><td>°</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.6 Erreur vitesse
 
 Affiche la différence entre la référence de vitesse après la rampe et la vitesse du moteur.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|4023|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4023</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.7 Référence de vitesse
 
 Indique la référence de vitesse.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-2000 à 2000)|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (-2000 à 2000)</td></tr>
+</table>
+</div>
 
 <span id="page-185"></span>
 
-|**Numéro de**|1718|**Unité :**|Hz|
-|---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1718</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.8 Référence de vitesse avant rampe
 
 Affiche la valeur de la référence de vitesse avant le générateur de rampe.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (-2000 à 2000)|
-|---|---|---|---|
-|**Numéro de**|6049|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (-2000 à 2000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>6049</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.9 Référence de vitesse après rampe
 
 Affiche la valeur de la référence de vitesse après le générateur de rampe.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|6150|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>6150</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.10 Référence de vitesse finale
 
 Affiche la valeur de la référence de vitesse avant de l’envoyer au contrôleur de vitesse.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|6151|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>6151</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.11 Référence de vitesse du panneau de commande
 
 Affiche la valeur de la référence de vitesse donnée par le panneau de commande.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|6153|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>6153</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.12 Sortie absolue fréquence de sortie
 
 Sélectionner une borne de sortie pour la fréquence de sortie mise à l’échelle entre 0 Hz et les vitesses limites positives en Hz.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>2300|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2300</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 <span id="page-186"></span>
 
@@ -122,11 +147,13 @@ Sélectionner une borne de sortie pour la fréquence de sortie mise à l’éche
 
 Sélectionner une borne de sortie pour la référence de vitesse absolue, échelonnée entre 0 et la limite de vitesse positive.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>2304|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2304</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 **REMARQUE :** Les listes de sélection avec entrées et/ou sorties se composent du nom de l’option matérielle et des numéros des bornes. Par exemple, le numéro de borne 13 de l’E/S de base est appelé Basic I/O T13 dans la liste de sélection.
 
@@ -134,11 +161,13 @@ Sélectionner une borne de sortie pour la référence de vitesse absolue, échel
 
 Sélectionner une borne de sortie pour la fréquence de sortie mise à l’échelle entre la vitesse limite minimale et la vitesse limite positive en Hz.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|2308|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2308</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 **REMARQUE :** Les listes de sélection avec entrées et/ou sorties se composent du nom de l’option matérielle et des numéros des bornes. Par exemple, le numéro de borne 13 de l’E/S de base est appelé Basic I/O T13 dans la liste de sélection.
 
@@ -146,21 +175,25 @@ Sélectionner une borne de sortie pour la fréquence de sortie mise à l’éche
 
 Indique la vitesse du statisme.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 2000)|
-|---|---|---|---|
-|**Numéro de**|674|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 2000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>674</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.17 Référence de vitesse logique
 
 Indique la référence de vitesse logique.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|21110|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>21110</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../../../_img/p0186-17.png){width=701px}
 

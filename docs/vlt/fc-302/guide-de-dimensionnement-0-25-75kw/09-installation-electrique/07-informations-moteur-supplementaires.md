@@ -74,21 +74,24 @@ Le contrôle de la rotation du moteur peut être effectué à l'aide du par. 1-2
 
 ### Installation électrique Manuel de configuration
 
-|**Types de**<br>**protection**|**Puissance [kW]**|**Tension [V]**|**1 câble [m]**|**2 câbles [m]**|**3 câbles [m]**|**4 câbles [m]**|
-|---|---|---|---|---|---|---|
-|||400|150|45|8|6|
-|A1, A2, A4, A5|0.37-0.75|500|150|7|4|3|
-|A2, A4, A5|1.1-1.5|400|150|45|20|8|
-|||500|150|45|5|4|
-|||400|150|45|20|11|
-|A2, A4, A5|2,2-4|500|150|45|20|6|
-|||400|150|45|20|11|
-|A3, A4, A5|5.5-7.5|500|150|45|20|11|
-|B1, B2, B3, B4,||400|150|75|50|37|
-|C1, C2, C3, C4|11-75|500|150|75|50|37|
-|A3|1.1-7.5|525-690|100|50|33|25|
-|B4|11-30|525-690|150|75|50|37|
-|C3|37-45|525-690|150|75|50|37|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Types de protection</strong></th><th><strong>Puissance [kW]</strong></th><th><strong>Tension [V]</strong></th><th><strong>1 câble [m]</strong></th><th><strong>2 câbles [m]</strong></th><th><strong>3 câbles [m]</strong></th><th><strong>4 câbles [m]</strong></th></tr>
+<tr><td rowspan="2">A1, A2, A4, A5</td><td rowspan="2">0.37-0.75</td><td>400</td><td>150</td><td>45</td><td>8</td><td>6</td></tr>
+<tr><td>500</td><td>150</td><td>7</td><td>4</td><td>3</td></tr>
+<tr><td rowspan="2">A2, A4, A5</td><td rowspan="2">1.1-1.5</td><td>400</td><td>150</td><td>45</td><td>20</td><td>8</td></tr>
+<tr><td>500</td><td>150</td><td>45</td><td>5</td><td>4</td></tr>
+<tr><td rowspan="2">A2, A4, A5</td><td rowspan="2">2,2-4</td><td>400</td><td>150</td><td>45</td><td>20</td><td>11</td></tr>
+<tr><td>500</td><td>150</td><td>45</td><td>20</td><td>6</td></tr>
+<tr><td rowspan="2">A3, A4, A5</td><td rowspan="2">5.5-7.5</td><td>400</td><td>150</td><td>45</td><td>20</td><td>11</td></tr>
+<tr><td>500</td><td>150</td><td>45</td><td>20</td><td>11</td></tr>
+<tr><td rowspan="2">B1, B2, B3, B4, C1, C2, C3, C4</td><td rowspan="2">11-75</td><td>400</td><td>150</td><td>75</td><td>50</td><td>37</td></tr>
+<tr><td>500</td><td>150</td><td>75</td><td>50</td><td>37</td></tr>
+<tr><td>A3</td><td>1.1-7.5</td><td>525-690</td><td>100</td><td>50</td><td>33</td><td>25</td></tr>
+<tr><td>B4</td><td>11-30</td><td>525-690</td><td>150</td><td>75</td><td>50</td><td>37</td></tr>
+<tr><td>C3</td><td>37-45</td><td>525-690</td><td>150</td><td>75</td><td>50</td><td>37</td></tr>
+</table>
+</div>
 
 **Tableau 9.19 Longueur de câble max. pour chaque câble parallèle**
 

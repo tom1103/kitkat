@@ -46,21 +46,24 @@ Tension d’alimentation et plage de puissance 3 x 380-500 V CA 0,37-710 kW
 
 ![](_img/p0001-16.png){width=445px}
 
-|**Caractéristiques**|**Avantages**|
-|---|---|
-|Montage compact côte à côte|Gain d’espace et réduction des coûts d’installation|
-|Le canal de refroidissement isolé réduit<br>l’espace d’installation nécessaire|Réduction de l’espace nécessaire et de la charge<br>de climatisation|
-|Grâce aux options intégrées telles que les<br>extensions fonctionnelles, les filtres de mode<br>commun, les fusibles et les sectionneurs,<br>aucun dispositif externe supplémentaire<br>n’est nécessaire|Économies de temps et d’argent lors de<br>l’installation|
-|Installation simplifiée grâce à des bornes<br>de commande enfichables, à des bornes<br>d’alimentation enfichables et à des ventilateurs<br>remplaçables|Gagnez du temps et économisez de l’argent lors<br>de l’installation et de l’entretien|
-|Design robuste, disponibilité et qualité élevées|Fiable dans les applications à usage intensif|
-|Concept modulaire|Flexibilité maximale|
-|Synchronisation et positionnement intégrés<br>dans l’application Motion|Activation facile à l’aide du code de la licence|
-|OPC UA|Communication sécurisée, intégration aisée<br>et gestion des actifs sur l’ensemble de votre<br>parc installé|
-|Blocs et fonctions logiques faciles à utiliser<br>et puissants|Flexibilité inégalée au-delà du paramétrage|
-|Conformité à la norme CEI 61800-5-1 Édition 3|Conformité de sécurité tournée vers l’avenir<br>répondant aux futures exigences CE|
-|Option ATEX intégrée pour moteurs Ex d et Ex de|Le variateur fournit une protection thermique aux<br>moteurs installés dans un environnement explosif,<br>sans appareils externes|
-|Cybersécurité industrielle certifiée<br>(CEI 62443-4-2 SL2)|Meilleure sécurité de sa catégorie et certification<br>simplifiée du système|
-|Redondance du contrôleur PROFINET S2<br>intégrée au variateur|Disponibilité accrue grâce au basculement<br>de secours fluide du contrôleur et à l’absence<br>de matériel supplémentaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Caractéristiques</strong></th><th><strong>Avantages</strong></th></tr>
+<tr><td>Montage compact côte à côte</td><td>Gain d’espace et réduction des coûts d’installation</td></tr>
+<tr><td>Le canal de refroidissement isolé réduit<br>l’espace d’installation nécessaire</td><td>Réduction de l’espace nécessaire et de la charge de climatisation</td></tr>
+<tr><td>Grâce aux options intégrées telles que les extensions fonctionnelles, les ﬁltres de mode commun, les fusibles et les sectionneurs,<br>aucun dispositif externe supplémentaire<br>n’est nécessaire</td><td>Économies de temps et d’argent lors de l’installation</td></tr>
+<tr><td>Installation simpliﬁée grâce à des bornes<br>de commande enﬁchables, à des bornes d’alimentation enﬁchables et à des ventilateurs remplaçables</td><td>Gagnez du temps et économisez de l’argent lors de l’installation et de l’entretien</td></tr>
+<tr><td>Design robuste, disponibilité et qualité élevées</td><td>Fiable dans les applications à usage intensif</td></tr>
+<tr><td>Concept modulaire</td><td>Flexibilité maximale</td></tr>
+<tr><td>Synchronisation et positionnement intégrés dans l’application Motion</td><td>Activation facile à l’aide du code de la licence</td></tr>
+<tr><td>OPC UA</td><td>Communication sécurisée, intégration aisée<br>et gestion des actifs sur l’ensemble de votre<br>parc installé</td></tr>
+<tr><td>Blocs et fonctions logiques faciles à utiliser<br>et puissants</td><td>Flexibilité inégalée au-delà du paramétrage</td></tr>
+<tr><td>Conformité à la norme CEI 61800-5-1 Édition 3</td><td>Conformité de sécurité tournée vers l’avenir répondant aux futures exigences CE</td></tr>
+<tr><td>Option ATEX intégrée pour moteurs Ex d et Ex de</td><td>Le variateur fournit une protection thermique aux moteurs installés dans un environnement explosif, sans appareils externes</td></tr>
+<tr><td>Cybersécurité industrielle certiﬁée<br>(CEI 62443-4-2 SL2)</td><td>Meilleure sécurité de sa catégorie et certiﬁcation simpliﬁée du système</td></tr>
+<tr><td>Redondance du contrôleur PROFINET S2 intégrée au variateur</td><td>Disponibilité accrue grâce au basculement<br>de secours ﬂuide du contrôleur et à l’absence<br>de matériel supplémentaire</td></tr>
+</table>
+</div>
 
 <span id="page-2"></span>
 
@@ -88,27 +91,30 @@ Tension d’alimentation et plage de puissance 3 x 380-500 V CA 0,37-710 kW
 |Substances chimiquement actives<br>(CEI 60721-3-3:2019, ISO 9223:2012)|–  C3 (P1) – Corrosivité moyenne<br>– Non tropicalisé (3C2)<sup>3]</sup><br>–  C4 (P2) – Corrosivité élevée (3C3)<sup>3]</sup><br>– Tropicalisé dans protection<br>IP54/IP55/UL Type 12 ou pour<br>IP20/UL Type ouvert et IP21/UL<br>Type 1 en respectant les directives<br>d’installation.|
 |Chocs et vibrations<br>(CEI 60721-3-3:2019)|3M12|
 
-|**E/S de sécurité fonctionnelle**||
-|---|---|
-|STO et SS1-t|Double canal, avec isolation<br>galvanique|
-|Retour STO et SS1-t|Canal unique,<br>avec isolationgalvanique|
-|**Alimentation externe**||
-|Valeur nominale|24 V/2 A|
-|**E/S de base**||
-|Entrées digitales|4+2<sup>4]</sup>|
-|– Logique|NPN/PNP sélectionnable – 0/24 V|
-|– Entrée codeur/impulsions|0-110 kHz|
-|Sorties digitales|2<sup>3]</sup>|
-|– Logique|NPN/PNP sélectionnable – 0/24 V|
-|– Sortie impulsions|0-100 kHz|
-|Entrées analogiques|2|
-|– Mode tension|0-10 V ou ±10 V, mise à l’échelle<br>possible|
-|– Mode courant|0/4-20 mA|
-|Sortie analogique|0/4-20 mA|
-|Sortie relais|2|
-|– Fonction|NO/NC|
-|– Valeur nominale|250 V CA 2 A,24 V CC 2 A|
-|Sortie analogique|0/4-20 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>E/S de sécurité fonctionnelle</strong></th><th></th></tr>
+<tr><td>STO et SS1-t</td><td>Double canal, avec isolation galvanique</td></tr>
+<tr><td>Retour STO et SS1-t</td><td>Canal unique,<br>avec isolation galvanique</td></tr>
+<tr><td><strong>Alimentation externe</strong></td><td></td></tr>
+<tr><td>Valeur nominale</td><td>24 V/2 A</td></tr>
+<tr><td><strong>E/S de base</strong></td><td></td></tr>
+<tr><td>Entrées digitales</td><td>4+2 <sup>4]</sup></td></tr>
+<tr><td>– Logique</td><td>NPN/PNP sélectionnable – 0/24 V</td></tr>
+<tr><td>– Entrée codeur/impulsions</td><td>0-110 kHz</td></tr>
+<tr><td>Sorties digitales</td><td>2 <sup>3]</sup></td></tr>
+<tr><td>– Logique</td><td>NPN/PNP sélectionnable – 0/24 V</td></tr>
+<tr><td>– Sortie impulsions</td><td>0-100 kHz</td></tr>
+<tr><td>Entrées analogiques</td><td>2</td></tr>
+<tr><td>– Mode tension</td><td>0-10 V ou ±10 V, mise à l’échelle possible</td></tr>
+<tr><td>– Mode courant</td><td>0/4-20 mA</td></tr>
+<tr><td>Sortie analogique</td><td>0/4-20 mA</td></tr>
+<tr><td>Sortie relais</td><td>2</td></tr>
+<tr><td>– Fonction</td><td>NO/NC</td></tr>
+<tr><td>– Valeur nominale</td><td>250 V CA 2 A, 24 V CC 2 A</td></tr>
+<tr><td>Sortie analogique</td><td>0/4-20 mA</td></tr>
+</table>
+</div>
 
 - 1]  Des fréquences de sortie plus élevées sont possibles. Contactez Danfoss pour tout conseil.
 
@@ -142,17 +148,23 @@ Exemple
 
 ### Dimensions et poids
 
-|**Classe**<br>**protect**|**de**<br>**ion**|||**IP20**|||**IP21**|**IP20**|**IP21**|**IP20**|**IP21**|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Châssis**||**FA02a**|**FA03a**|**FA04a**|**FA05a**|**FA06**|**FK06**|**FA07**|**FK07**|**FA08**|**FK08**|
-|[mm]|Largeur|90|114|130|165|200|209|230|239|255|267|
-||Hauteur|270|270|399|399|555|671|600|770|743|980|
-||Profondeur|221|221|262|269|294|303|308|327|368|367|
-|[kg]|Poids|4,7|5,7|11,6|14,1|26|28|35|38|55|62|
-|[in]|Largeur|3,5|4,5|5,1|6,5|7,9|8,2|9,1|9,4|10,0|267|
-||Hauteur|10,6|10,6|15,7|15,7|21,9|26,4|23,6|30,3|29,3|980|
-||Profondeur|8,7|8,7|10,3|10,6|11,6|11,9|12,1|12,9|14,0|367|
-|[lb]|Poids|10,4|12,6|25,6|31,1|57|61|77|84|121|62|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Classe de</strong><br><strong>protection</strong></th><th></th><th></th><th><strong>IP20</strong></th><th></th><th></th><th><strong>IP21</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>FA02a</strong></td><td><strong>FA03a</strong></td><td><strong>FA04a</strong></td><td><strong>FA05a</strong></td><td><strong>FA06</strong></td><td><strong>FK06</strong></td><td><strong>FA07</strong></td><td><strong>FK07</strong></td><td><strong>FA08</strong></td><td><strong>FK08</strong></td></tr>
+<tr><td>[mm] Largeur</td><td>90</td><td>114</td><td>130</td><td>165</td><td>200</td><td>209</td><td>230</td><td>239</td><td>255</td><td>267</td></tr>
+<tr><td>Hauteur</td><td>270</td><td>270</td><td>399</td><td>399</td><td>555</td><td>671</td><td>600</td><td>770</td><td>743</td><td>980</td></tr>
+<tr><td>Profondeur</td><td>221</td><td>221</td><td>262</td><td>269</td><td>294</td><td>303</td><td>308</td><td>327</td><td>368</td><td>367</td></tr>
+<tr><td>[kg] Poids</td><td>4,7</td><td>5,7</td><td>11,6</td><td>14,1</td><td>26</td><td>28</td><td>35</td><td>38</td><td>55</td><td>62</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[in]</td><td>Largeur Hauteur Profondeur</td><td>3,5<br>10,6<br>8,7</td><td>4,5<br>10,6<br>8,7</td><td>5,1<br>15,7<br>10,3</td><td>6,5<br>15,7<br>10,6</td><td>7,9<br>21,9<br>11,6</td><td>8,2<br>26,4<br>11,9</td><td>9,1<br>23,6<br>12,1</td><td>9,4<br>30,3<br>12,9</td><td>10,0<br>29,3<br>14,0</td><td>267 980 367</td></tr>
+<tr><td>[lb]</td><td>Poids</td><td>10,4</td><td>12,6</td><td>25,6</td><td>31,1</td><td>57</td><td>61</td><td>77</td><td>84</td><td>121</td><td>62</td></tr>
+</table>
+</div>
 
 Châssis FA02b à FA05b : Ajoutez 26 mm (1 po) à la profondeur. Les dimensions extérieures comprennent la bride de montage, sans les plaques de blindage CEM. Le poids est le poids maximum.
 

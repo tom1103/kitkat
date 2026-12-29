@@ -24,10 +24,12 @@ This guide is regularly reviewed and updated. All suggestions for improvement ar
 
 The original language of this guide is in English.
 
-|**Version**|**Remarks**|**Software Version**|
-|---|---|---|
-|AU275636650261, version 33|Update to new software version including|FC 301/FC 302: 10.00|
-||cybersecurity|IMC: 49.10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th><th><strong>Software Version</strong></th></tr>
+<tr><td>AU275636650261, version 33</td><td>Update to new software version including cybersecurity</td><td>FC 301/FC 302: 10.00<br>IMC: 49.10</td></tr>
+</table>
+</div>
 
 ## 1.4 Type Approvals and Certifications
 

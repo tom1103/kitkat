@@ -31,37 +31,43 @@ Illustration 9.4 État LED S/E - Scintillement vert
 
 Illustration 9.5 État LED S/E - Vert continu
 
-|Type de<br>cligno-<br>tement de<br>la LED|État de l'option POWERLINK|Description|
-|---|---|---|
-|Hors tension<br>ou état<br>initial|NMT_GS,<br>NMT_GS_INITIALISATION,<br>NMT_CS_NOT_ACTIVE|Pas de puissance<br>fournie au<br>variateur ou initia-<br>lisation|
-|Scintil-<br>lement vert|Mode Ethernet de base|L'interface<br>POWERLINK est en<br>mode Ethernet de<br>base|
-|Vert continu||L'interface<br>POWERLINK est en<br>état opérationnel|
-|Cligno-<br>tement vert|NMT_CS_Stopped|Le PLC est arrêté<br>le réseau|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de cligno-tement de la LED</td><td>État de l'option POWERLINK</td><td>Description</td></tr>
+<tr><td>Hors tension ou état initial</td><td>NMT_GS, NMT_GS_INITIALISATION, NMT_CS_NOT_ACTIVE</td><td>Pas de puissance fournie au variateur ou initia-lisation</td></tr>
+<tr><td>Scintil-lement vert</td><td>Mode Ethernet de base</td><td>L'interface POWERLINK est en mode Ethernet de base</td></tr>
+<tr><td>Vert continu</td><td></td><td>L'interface POWERLINK est en état opérationnel</td></tr>
+<tr><td>Cligno-tement vert</td><td>NMT_CS_Stopped</td><td>Le PLC est arrêté le réseau</td></tr>
+</table>
+</div>
 
 <span id="page-54"></span>
 
-|Type de<br>cligno-<br>tement de<br>la LED|État de l'option POWERLINK|Description|
-|---|---|---|
-|Cligno-|NMT_CS_PRE_OPERATIONAL_1|L'interface|
-|tement vert<br>par groupes<br>de un||POWERLINK est en<br>état 1 du mode<br>préopérationnel|
-|Cligno-<br>tement<br>rouge/vert|NMT_CS_PRE_OPERATIONAL_1|Communication<br>avec le PLC<br>perdue|
-|Cligno-|NMT_CS_PRE_OPERATIONAL_2|L'interface|
-|tement vert<br>par groupes<br>de deux||POWERLINK est en<br>état 2 du mode<br>préopérationnel|
-|Cligno-|NMT_CS_READY_TO_OPERATE|L'interface|
-|tement vert<br>par groupes<br>de trois||POWERLINK est|
-|Cligno-<br>tement<br>jaune|Commandement clignotante|Identification du<br>nœud activée<br>depuis le MCT10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de cligno-tement de la LED</td><td>État de l'option POWERLINK</td><td>Description</td></tr>
+<tr><td>Cligno-tement vert par groupes de un</td><td>NMT_CS_PRE_OPERATIONAL_1</td><td>L'interface POWERLINK est en état 1 du mode préopérationnel</td></tr>
+<tr><td>Cligno-tement rouge/vert</td><td>NMT_CS_PRE_OPERATIONAL_1</td><td>Communication avec le PLC perdue</td></tr>
+<tr><td>Cligno-tement vert par groupes de deux</td><td>NMT_CS_PRE_OPERATIONAL_2</td><td>L'interface POWERLINK est en état 2 du mode préopérationnel</td></tr>
+<tr><td>Cligno-tement vert par groupes de trois</td><td>NMT_CS_READY_TO_OPERATE</td><td>L'interface POWERLINK est</td></tr>
+<tr><td>Cligno-tement jaune</td><td>Commandement clignotante</td><td>Identification du nœud activée depuis le MCT10</td></tr>
+</table>
+</div>
 
 Tableau 9.2 Éclairage de la LED S/E
 
 Illustration 9.12 État de la LED L/C - Hors tension ou abs. de liaison
 
-|Type de<br>clignotement<br>de la LED|État de l'option<br>POWERLINK|Description|
-|---|---|---|
-|Hors tension<br>ou abs. de<br>liaison|NMT_GS,<br>NMT_GS_INITIALISATION,<br>NMT_CS_NOT_ACTIVE|Pas de puissance<br>fournie au variateur ou<br>initialisation|
-|Liaison|NMT_GS_INITIALISATION|Uniquement indiqué<br>une fois, à la mise sous<br>tension|
-|Mise sous<br>tension|Divers états|Liaison établie|
-|Collision|||
-|Cligno-<br>tement jaune|Commandement<br>clignotante|Identification du nœud<br>activée depuis le<br>Logiciel de<br>programmation MCT<br>10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de clignotement de la LED</td><td>État de l'option POWERLINK</td><td>Description</td></tr>
+<tr><td>Hors tension ou abs. de liaison</td><td>NMT_GS, NMT_GS_INITIALISATION, NMT_CS_NOT_ACTIVE</td><td>Pas de puissance fournie au variateur ou initialisation</td></tr>
+<tr><td>Liaison</td><td>NMT_GS_INITIALISATION</td><td>Uniquement indiqué une fois, à la mise sous tension</td></tr>
+<tr><td>Mise sous tension</td><td>Divers états</td><td>Liaison établie</td></tr>
+<tr><td>Collision</td><td></td><td></td></tr>
+<tr><td>Cligno-tement jaune</td><td>Commandement clignotante</td><td>Identification du nœud activée depuis le Logiciel de programmation MCT 10</td></tr>
+</table>
+</div>
 
 Tableau 9.3 Éclairage de la LED L/C
 
@@ -130,34 +136,43 @@ Si [0] Entrée dig. est sélectionné, les bornes contrôlent les fonctions de r
 
 Les fonctions Roue libre, Arrêt rapide et Freinage par injection de courant continu sont actives en cas de logique 0.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|0|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 9.5 [0] Entrée dig.
 
 Si [1] Communication série est sélectionné, les commandes sont activées seulement si elles sont transmises par la communication série.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 9.6 [1] Communication série
 
 Si [2] Digital et bus est sélectionné, les deux signaux doivent être activés pour exécuter la fonction.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|0|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 9.7 [2] Digital et bus
 
@@ -165,12 +180,15 @@ Tableau 9.7 [2] Digital et bus
 
 Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la fonction.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 9.8 [3] Digital ou bus
 
@@ -178,32 +196,41 @@ Effet du mode de contrôle sur la fonction des par. 8-53 Sélect.dém. et 8-54 S
 
 Si [0] Entrée dig. est sélectionné, les bornes contrôlent les fonctions de démarrage et d'inversion.
 
-|Borne|Bit 06/15|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Arrêt/Sens anti-horaire|
-|1|0|Démarrage/Sens horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 06/15</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 Tableau 9.9 [0] Entrée dig.
 
 Si [1] Communication série est sélectionné, les commandes sont activées seulement si elles sont transmises par la communication série.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Démarrage/Sens horaire|
-|1|0|Arrêt/Sens anti-horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la fonction.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Démarrage/Sens horaire|
-|1|0|Démarrage/Sens horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 Tableau 9.12 [3] Digital ou bus
 
@@ -211,25 +238,28 @@ Effet du mode de contrôle sur la fonction des par. 8-55 Sélect.proc. et 8-56 S
 
 Si [0] Entrée dig. est sélectionné, les bornes contrôlent les fonctions de process et de référence prédéfinie.
 
-|Borne||Bit 00/|01, 13/14|Fonction|
-|---|---|---|---|---|
-|Msb|Lsb|Msb|Lsb|Réf.prédéfinie N°process|
-|0|0|0|0|1|
-|0|0|0|1|1|
-|0|0|1|0|1|
-|0|0|1|1|1|
-|0|1|0|0|2|
-|0|1|0|1|2|
-|0|1|1|0|2|
-|0|1|1|1|2|
-|1|0|0|0|3|
-|1|0|0|1|3|
-|1|0|1|0|3|
-|1|0|1|1|3|
-|1|1|0|0|4|
-|1|1|0|1|4|
-|1|1|1|0|4|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Borne</td><td colspan="2">Bit 00/01, 13/14</td><td>Fonction</td></tr>
+<tr><td>Msb</td><td>Lsb</td><td>Msb</td><td>Lsb</td><td>Réf. prédéfinie N° process</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 Tableau 9.13 [0] Entrée dig.
 
@@ -237,12 +267,15 @@ Tableau 9.10 [1] Communication série
 
 Si [2] Digital et bus est sélectionné, les deux signaux doivent être activés pour exécuter la fonction.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Arrêt/Sens anti-horaire|
-|1|0|Arrêt/Sens anti-horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 Tableau 9.11 [2] Digital et bus
 
@@ -256,48 +289,54 @@ Tableau 9.14 [1] Communication série
 
 Si [2] Digital et bus est sélectionné, les deux signaux doivent être activés pour exécuter la fonction.
 
-|Borne||Bit 00/|01, 13/14|Fonction|
-|---|---|---|---|---|
-|Msb|Lsb|Msb|Lsb|Réf.prédéfinie N°process|
-|0|0|0|0|1|
-|0|0|0|1|1|
-|0|0|1|0|1|
-|0|0|1|1|1|
-|0|1|0|0|1|
-|0|1|0|1|2|
-|0|1|1|0|1|
-|0|1|1|1|2|
-|1|0|0|0|1|
-|1|0|0|1|1|
-|1|0|1|0|3|
-|1|0|1|1|3|
-|1|1|0|0|1|
-|1|1|0|1|2|
-|1|1|1|0|3|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Borne</td><td colspan="2">Bit 00/01, 13/14</td><td>Fonction</td></tr>
+<tr><td>Msb</td><td>Lsb</td><td>Msb</td><td>Lsb</td><td>Réf. prédéfinie N° process</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 Tableau 9.15 [2] Digital et bus
 
 Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la fonction.
 
-|Borne||Bit 00/|01, 13/14|Fonction|
-|---|---|---|---|---|
-|Msb|Lsb|Msb|Lsb|Réf.prédéfinie, N°process|
-|0|0|0|0|1|
-|0|0|0|1|2|
-|0|0|1|0|3|
-|0|0|1|1|4|
-|0|1|0|0|2|
-|0|1|0|1|2|
-|0|1|1|0|4|
-|0|1|1|1|4|
-|1|0|0|0|3|
-|1|0|0|1|4|
-|1|0|1|0|3|
-|1|0|1|1|4|
-|1|1|0|0|4|
-|1|1|0|1|4|
-|1|1|1|0|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Borne</td><td colspan="2">Bit 00/01, 13/14</td><td>Fonction</td></tr>
+<tr><td>Msb</td><td>Lsb</td><td>Msb</td><td>Lsb</td><td>Réf. prédéfinie, N° process</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+</table>
+</div>
 
 Tableau 9.16 [3] Digital ou bus
 
@@ -361,24 +400,27 @@ Tableau 9.17 Bits de mot d'alarme
 
 <span id="page-60"></span>
 
-|Bit (Hex)|Impulsion démarrage (16-84 Impulsion démarrage)|
-|---|---|
-|00000001|Paramétrage ok|
-|00000002|Configuration ok|
-|00000004|Mode d'effacement actif|
-|00000008|Recherche vitesse de transmission|
-|00000010|Attente deparamétrage|
-|00000020|Attente de configuration|
-|00000040|Dans l'échange de données|
-|00000080|Inutilisé|
-|00000100|Inutilisé|
-|00000200|Inutilisé|
-|00000400|Inutilisé|
-|00000800|MCL2/1 connecté|
-|00001000|MCL2/2 connecté|
-|00002000|MCL2/3 connecté|
-|00004000|Transport de données actif|
-|00008000|Inutilisé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit (Hex)</td><td>Impulsion démarrage (16-84 Impulsion démarrage)</td></tr>
+<tr><td>00000001</td><td>Paramétrage ok</td></tr>
+<tr><td>00000002</td><td>Configuration ok</td></tr>
+<tr><td>00000004</td><td>Mode d'effacement actif</td></tr>
+<tr><td>00000008</td><td>Recherche vitesse de transmission</td></tr>
+<tr><td>00000010</td><td>Attente de paramétrage</td></tr>
+<tr><td>00000020</td><td>Attente de configuration</td></tr>
+<tr><td>00000040</td><td>Dans l'échange de données</td></tr>
+<tr><td>00000080</td><td>Inutilisé</td></tr>
+<tr><td>00000100</td><td>Inutilisé</td></tr>
+<tr><td>00000200</td><td>Inutilisé</td></tr>
+<tr><td>00000400</td><td>Inutilisé</td></tr>
+<tr><td>00000800</td><td>MCL2/1 connecté</td></tr>
+<tr><td>00001000</td><td>MCL2/2 connecté</td></tr>
+<tr><td>00002000</td><td>MCL2/3 connecté</td></tr>
+<tr><td>00004000</td><td>Transport de données actif</td></tr>
+<tr><td>00008000</td><td>Inutilisé</td></tr>
+</table>
+</div>
 
 Tableau 9.19 Bits de mot d'état
 

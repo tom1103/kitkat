@@ -68,18 +68,21 @@ The lower part of the cable clamp fixes the cable to the plate and provides stra
 
 **Table 2: Control Board Connections**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X1|Ethernet port (used for fieldbus)|RJ45|
-|X2|Ethernet port (used for fieldbus)|RJ45|
-|X0|Ethernet port (used for the PC tool)|RJ45|
-|Micro SD|microSD card|Micro SD|
-|X62|24 V DC supply|2 x 3 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|X33 for inverter module|STO terminal|1 x 10 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|Option bus|Option bus (internal connection)|Custom|
-|X80|Fiber optic link to power unit or star coupler board|LC-duplex|
-|X9|Control panel terminal|iX Industrial|
-|RTC battery|RTC battery|Battery type:<br><br>Panasonic BR1632A (3 V +125 °C)<br><br>Jauch Quartz CR1632 (246335) (3 V, +85 °C)<br><br>Renata Batteries CR1632 (3 V, +85 °C)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X1</td><td>Ethernet port (used for fieldbus)</td><td>RJ45</td></tr>
+<tr><td>X2</td><td>Ethernet port (used for fieldbus)</td><td>RJ45</td></tr>
+<tr><td>X0</td><td>Ethernet port (used for the PC tool)</td><td>RJ45</td></tr>
+<tr><td>Micro SD</td><td>microSD card</td><td>Micro SD</td></tr>
+<tr><td>X62</td><td>24 V DC supply</td><td>2 x 3 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>X33 for inverter module</td><td>STO terminal</td><td>1 x 10 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>Option bus</td><td>Option bus (internal connection)</td><td>Custom</td></tr>
+<tr><td>X80</td><td>Fiber optic link to power unit or star coupler board</td><td>LC-duplex</td></tr>
+<tr><td>X9</td><td>Control panel terminal</td><td>iX Industrial</td></tr>
+<tr><td>RTC battery</td><td>RTC battery</td><td>Battery type:<br>• Panasonic BR1632A (3 V +125 °C)<br>• Jauch Quartz CR1632 (246335) (3 V, +85 °C)<br>• Renata Batteries CR1632 (3 V, +85 °C)</td></tr>
+</table>
+</div>
 
 <span id="page-42"></span>
 
@@ -93,18 +96,21 @@ The lower part of the cable clamp fixes the cable to the plate and provides stra
 
 **Table 3: STO Terminal Signals (X33) for the Inverter Module**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|41A<sup>(1)(1)</sup>|24 V|+ 24 V DC Output|
-|41B<sup>(1)</sup>|24 V|+ 24 V DC Output|
-|42|S.INA+|+ Safe Input Channel A|
-|43|S.INB+|+ Safe Input Channel B|
-|44|S.FB+|+ STO Feedback|
-|45A<sup>(1)</sup>|GND|0 V/GND|
-|45B<sup>(1)</sup>|GND|0 V/GND|
-|46|S.INA-|- Safe Input Channel A|
-|47|S.INB-|- Safe Input Channel B|
-|48|S.FB-|- STO Feedback|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>41A<sup>(1)(1)</sup></td><td>24 V</td><td>+ 24 V DC Output</td></tr>
+<tr><td>41B<sup>(1)</sup></td><td>24 V</td><td>+ 24 V DC Output</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ Safe Input Channel A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ Safe Input Channel B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ STO Feedback</td></tr>
+<tr><td>45A<sup>(1)</sup></td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>45B<sup>(1)</sup></td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>46</td><td>S.INA-</td><td>- Safe Input Channel A</td></tr>
+<tr><td>47</td><td>S.INB-</td><td>- Safe Input Channel B</td></tr>
+<tr><td>48</td><td>S.FB-</td><td>- STO Feedback</td></tr>
+</table>
+</div>
 
 _1) Terminals 41A, 41B, 45A, and 45B have double pins to make connections easier._
 
@@ -112,16 +118,17 @@ _1) Terminals 41A, 41B, 45A, and 45B have double pins to make connections easier
 
 **Table 4: 24 V DC Supply Signals (X62)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|101|+24 V input|Internal +24 V DC, 60 W control supply|
-|102|GND|Power supply ground|
-|61|+24 V external input|External +24 V DC control supply, maximum 10 A.|
-|||Must be fuse-protected.|
-|||Possible to daisy chain for multiple controllers.|
-|62|GND|Power supply ground|
-|63|+24 V output|+24 V DC output for daisy chain, only available when the +24 V DC external input control<br>supply is used.|
-|64|GND|Power supply ground|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>101</td><td>+24 V input</td><td>Internal +24 V DC, 60 W control supply</td></tr>
+<tr><td>102</td><td>GND</td><td>Power supply ground</td></tr>
+<tr><td>61</td><td>+24 V external input</td><td>External +24 V DC control supply, maximum 10 A.<br>Must be fuse-protected.<br>Possible to daisy chain for multiple controllers.</td></tr>
+<tr><td>62</td><td>GND</td><td>Power supply ground</td></tr>
+<tr><td>63</td><td>+24 V output</td><td>+24 V DC output for daisy chain, only available when the +24 V DC external input control supply is used.</td></tr>
+<tr><td>64</td><td>GND</td><td>Power supply ground</td></tr>
+</table>
+</div>
 
 For the circuit diagrams of the control unit, see the product-specific design guide.
 
@@ -145,19 +152,25 @@ The star coupler board can be installed next to the control unit. The star coupl
 
 **Table 5: Star Coupler Board Connections**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X7|Ethernet port|RJ45|
-|X65|24 V DC supply|2 x spring force connector 2.5 mm<sup>2</sup>|
-|X90|Fiber optic link to control board|LC-duplex|
-|X301–X316|Fiber optic link to power unit|LC-duplex|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X7</td><td>Ethernet port</td><td>RJ45</td></tr>
+<tr><td>X65</td><td>24 V DC supply</td><td>2 x spring force connector 2.5 mm<sup>2</sup></td></tr>
+<tr><td>X90</td><td>Fiber optic link to control board</td><td>LC-duplex</td></tr>
+<tr><td>X301–X316</td><td>Fiber optic link to power unit</td><td>LC-duplex</td></tr>
+</table>
+</div>
 
 **Table 6: 24 V DC Supply Signals (X65)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|61|+24 V external input|External +24 V DC star coupler supply, maximum 10 A. Must be fuse-protected.|
-|62|GND|Power supply ground|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>61</td><td>+24 V external input</td><td>External +24 V DC star coupler supply, maximum 10 A. Must be fuse-protected.</td></tr>
+<tr><td>62</td><td>GND</td><td>Power supply ground</td></tr>
+</table>
+</div>
 
 <span id="page-45"></span>
 
@@ -169,87 +182,100 @@ The star coupler board can be installed next to the control unit. The star coupl
 
 **Table 7: I/O and Relay Option (OC7C1) Signals**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X13|I/O terminal|2 x 11 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|X51|Thermistor input|1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup>|
-|X101|Relay 1|1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup>|
-|X102|Relay 2|1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup>|
-|X103|Relay 3|1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X13</td><td>I/O terminal</td><td>2 x 11 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>X51</td><td>Thermistor input</td><td>1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X101</td><td>Relay 1</td><td>1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X102</td><td>Relay 2</td><td>1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X103</td><td>Relay 3</td><td>1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+</table>
+</div>
 
 **Table 8: I/O Terminal Signals (X13)**
 
-|**Terminal**|**Function**|
-|---|---|
-|11|+24 Vout|
-|12|+24 Vout|
-|13|DI 1|
-|14|DI 2|
-|15|DI 3|
-|16|DI 4|
-|17|DI 5|
-|18|DI 6|
-|19|DGND|
-|20|DGND|
-|21|DO 1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>11</td><td>+24 Vout</td></tr>
+<tr><td>12</td><td>+24 Vout</td></tr>
+<tr><td>13</td><td>DI 1</td></tr>
+<tr><td>14</td><td>DI 2</td></tr>
+<tr><td>15</td><td>DI 3</td></tr>
+<tr><td>16</td><td>DI 4</td></tr>
+<tr><td>17</td><td>DI 5</td></tr>
+<tr><td>18</td><td>DI 6</td></tr>
+<tr><td>19</td><td>DGND</td></tr>
+<tr><td>20</td><td>DGND</td></tr>
+<tr><td>21</td><td>DO 1</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
 **Table 8: I/O Terminal Signals (X13) -** (continued)
 
-|**Terminal**|**Function**|
-|---|---|
-|22|DO 2|
-|23|GND|
-|24|GND|
-|31|AO 1|
-|32|+10 V ref.|
-|33|AI 1|
-|34|AI 2|
-|35|GND|
-|36|GND|
-|37|GND|
-|38|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>22</td><td>DO 2</td></tr>
+<tr><td>23</td><td>GND</td></tr>
+<tr><td>24</td><td>GND</td></tr>
+<tr><td>31</td><td>AO 1</td></tr>
+<tr><td>32</td><td>+10 V ref.</td></tr>
+<tr><td>33</td><td>AI 1</td></tr>
+<tr><td>34</td><td>AI 2</td></tr>
+<tr><td>35</td><td>GND</td></tr>
+<tr><td>36</td><td>GND</td></tr>
+<tr><td>37</td><td>GND</td></tr>
+<tr><td>38</td><td>GND</td></tr>
+</table>
+</div>
 
 **Table 9: Thermistor Input Signals (X51)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|71|TI+|Thermistor input, galvanically isolated. Rtrip= 4 kΩ|
-|72|TI-||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>71</td><td>TI+</td><td rowspan="2">Thermistor input, galvanically isolated. Rtrip = 4 kΩ</td></tr>
+<tr><td>72</td><td>TI-</td></tr>
+</table>
+</div>
 
 **Table 10: Relay 1 Signals (X101)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|1|COM|Configurable relay output.|
-|2|NO|Switching capacity:|
-|3|NC|<br>24 V DC/8 A<br><br>250 V AC/8 A|
-|||<br>125 V DC/0.4 A|
-|||Minimum switching load: 5 V/10 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>COM</td><td rowspan="3">Configurable relay output.<br>Switching capacity:<br>• 24 V DC/8 A<br>• 250 V AC/8 A<br>• 125 V DC/0.4 A<br>Minimum switching load: 5 V/10 mA</td></tr>
+<tr><td>2</td><td>NO</td></tr>
+<tr><td>3</td><td>NC</td></tr>
+</table>
+</div>
 
 **Table 11: Relay 2 Signals (X102)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|4|COM|Configurable relay output.|
-|5|NO|Switching capacity:|
-|6|NC|<br>24 V DC/8 A<br><br>250 V AC/8 A|
-|||<br>125 V DC/0.4 A|
-|||Minimum switching load: 5 V/10 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>4</td><td>COM</td><td rowspan="3">Configurable relay output.<br>Switching capacity:<br>• 24 V DC/8 A<br>• 250 V AC/8 A<br>• 125 V DC/0.4 A<br>Minimum switching load: 5 V/10 mA</td></tr>
+<tr><td>5</td><td>NO</td></tr>
+<tr><td>6</td><td>NC</td></tr>
+</table>
+</div>
 
 <span id="page-47"></span>
 
 **Table 12: Relay 3 Signals (X103)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|7|COM|Configurable relay output.|
-|8|NO|Switching capacity:|
-|||<br>24 V DC/8 A|
-|||<br>250 V AC/8 A|
-|||<br>125 V DC/0.4 A|
-|||Minimum switching load: 5 V/10 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>7</td><td>COM</td><td rowspan="2">Configurable relay output.<br>Switching capacity:<br>• 24 V DC/8 A<br>• 250 V AC/8 A<br>• 125 V DC/0.4 A<br>Minimum switching load: 5 V/10 mA</td></tr>
+<tr><td>8</td><td>NO</td></tr>
+</table>
+</div>
 
 ## 4.9 Connecting the Control Panel
 

@@ -18,9 +18,12 @@ Le manuel de configuration fournit des informations techniques qui permettent de
 
 Ce manuel est régulièrement révisé et mis à jour. Toutes les suggestions d'amélioration sont les bienvenues. Le Tableau 1.1 indique la version du document et la version logicielle correspondante.
 
-|**Édition**|**Remarques**|**Version logicielle**|
-|---|---|---|
-|MG38C2xx|Ajout de contenu D1h-D8h|8.03|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Édition</strong></th><th><strong>Remarques</strong></th><th><strong>Version logicielle</strong></th></tr>
+<tr><td>MG38C2xx</td><td>Ajout de contenu D1h-D8h</td><td>8.03</td></tr>
+</table>
+</div>
 
 VLT<sup>®</sup> est une marque déposée.
 

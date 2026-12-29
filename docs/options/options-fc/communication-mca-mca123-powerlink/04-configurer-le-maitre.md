@@ -4,15 +4,14 @@
 
 Pour configurer un maître POWERLINK, l'outil de configuration a besoin d'un fichier XDD pour chaque type d'esclave sur le réseau. Le fichier XDD est un fichier texte contenant les données de process de communication nécessaires pour un esclave. Télécharger le fichier XDD pour les variateurs de fréquence de série FC à l'adresse [www.danfoss.com/BusinessAreas/DrivesSolutions/.](http://www.danfoss.com/BusinessAreas/DrivesSolutions/)
 
-|15-61 Version|Fichier|
-|---|---|
-|logicielle option||
-|1.02|FC 301 : 0x0200008D_FC301_01.xdd|
-||FC 302 : 0x0200008D_FC302_01.xdd|
-|1.12|FC 301 : 0x0200008D_FC301_08.xdd|
-||FC 302 : 0x0200008D_FC302_08.xdd|
-||FCD 302 : FCD 302 :|
-||0x0200008D_FCD302_08.xdd|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>15-61 Version logicielle option</td><td>Fichier</td></tr>
+<tr><td>1.02</td><td>FC 301 : 0x0200008D_FC301_01.xdd<br>FC 302 : 0x0200008D_FC302_01.xdd</td></tr>
+<tr><td rowspan="2">1.12</td><td>FC 301 : 0x0200008D_FC301_08.xdd<br>FC 302 : 0x0200008D_FC302_08.xdd</td></tr>
+<tr><td>FCD 302 : FCD 302 : 0x0200008D_FCD302_08.xdd</td></tr>
+</table>
+</div>
 
 Tableau 4.1 Fichier XDD par version logicielle POWERLINK
 

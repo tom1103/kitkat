@@ -36,29 +36,38 @@ Reference sources are selected for each operation mode separately. Operation mod
 
 Shows the control place that is currently controlling the drive.
 
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|113|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>113</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|PC control|The drive is controlled by a software tool.|
-|1|Local Control|The drive is controlled by a connected control panel.|
-|2|Fieldbus control|The drive is controlled via a fieldbus.|
-|3|I/O control|The drive is controlled via I/O.|
-|4|Combined control|The drive is controlled via a combination of I/O and fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>PC control</td><td>The drive is controlled by a software tool.</td></tr>
+<tr><td>1</td><td>Local Control</td><td>The drive is controlled by a connected control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus control</td><td>The drive is controlled via a fieldbus.</td></tr>
+<tr><td>3</td><td>I/O control</td><td>The drive is controlled via I/O.</td></tr>
+<tr><td>4</td><td>Combined control</td><td>The drive is controlled via a combination of I/O and fieldbus.</td></tr>
+</table>
+</div>
 
 ### P 5.5.1.2 Control Panel Active Output
 
 Select an output terminal for indicating that the drive is controlled by a connected control panel.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>5178|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5178</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-203"></span>
 
@@ -66,10 +75,13 @@ Select an output terminal for indicating that the drive is controlled by a conne
 
 Select an output terminal for indicating that the drive is in fieldbus control.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>5197|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5197</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -77,10 +89,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output terminal for indicating that the drive is in I/O control.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>5177|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5177</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -88,10 +103,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output terminal for indicating that the drive is in combined control.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4727|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4727</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -101,62 +119,83 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the control place. The control places allows multiple definitions of basic commands and reference selections.
 
-|**Default Value:**|4 (Combined control)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|114|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>4 (Combined control)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>114</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-204"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Local Control|The drive is controlled by a connected control panel.|
-|2|Fieldbus control|The drive is controlled via a fieldbus.|
-|3|I/O control|The drive is controlled via I/O.|
-|4|Combined control|The drive is controlled via a combination of I/O and fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Local Control</td><td>The drive is controlled by a connected control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus control</td><td>The drive is controlled via a fieldbus.</td></tr>
+<tr><td>3</td><td>I/O control</td><td>The drive is controlled via I/O.</td></tr>
+<tr><td>4</td><td>Combined control</td><td>The drive is controlled via a combination of I/O and fieldbus.</td></tr>
+</table>
+</div>
 
 ### P 5.5.2.7 Control Place Independent Reset
 
 Enable faults to be reset from all sources - Fieldbus, I/O and Control Panel.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|109|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>109</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.5.2.9 Alternative Control Place Selection
 
 Select the alternative control place. The alternative control place can be triggered via a digital input terminal.
 
-|**Default Value:**|4 (Combined control)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|115|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>4 (Combined control)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>115</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Local Control|The drive is controlled by a connected control panel.|
-|2|Fieldbus control|The drive is controlled via a fieldbus.|
-|3|I/O control|The drive is controlled via I/O.|
-|4|Combined control|The drive is controlled via a combination of I/O and fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Local Control</td><td>The drive is controlled by a connected control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus control</td><td>The drive is controlled via a fieldbus.</td></tr>
+<tr><td>3</td><td>I/O control</td><td>The drive is controlled via I/O.</td></tr>
+<tr><td>4</td><td>Combined control</td><td>The drive is controlled via a combination of I/O and fieldbus.</td></tr>
+</table>
+</div>
 
 ### P 5.5.2.10 Alternative Control Place Input
 
 Select the digital input terminal for activating the alternative control place.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>111|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>111</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-205"></span>
 
@@ -166,91 +205,124 @@ Select the digital input terminal for activating the alternative control place.
 
 Select whether the control panel stop button always stops the drive, regardless of the selected control place. Pressing the stop button also puts the control panel in control of the drive.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|106|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>106</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.5.3.2 Control Panel Mode
 
 Select restrictions to local control by the control panel.
 
-|**Default Value:**|0 (Allow Control Panel)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|107|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Allow Control Panel)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>107</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Allow Control Panel|Local control from the control panel is enabled.|
-|1|Deny Control Panel Start|Start from the control panel is disabled.|
-|2|Deny Control Panel|Local control from the control panel is disabled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Allow Control Panel</td><td>Local control from the control panel is enabled.</td></tr>
+<tr><td>1</td><td>Deny Control Panel Start</td><td>Start from the control panel is disabled.</td></tr>
+<tr><td>2</td><td>Deny Control Panel</td><td>Local control from the control panel is disabled.</td></tr>
+</table>
+</div>
 
 ### P 5.5.3.3 Continue Operation in Control Panel
 
 When enabled, drive will maintain its running state, when changing to local control.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|108|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>108</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.5.3.4 Control Panel Stop Button Action
 
 Select the action of the stop button in the control panel. Selecting 'Stop, Hold to Coast' will stop and coast if the stop button is pressed for 2 s.
 
-|**Default Value:**<br>2 (Stop, Hold to Coast)|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2 (Stop, Hold to Coast)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-206"></span>
 
-|**Parameter Number:**|110|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>110</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Stop|Push stop button to stop the motor.||
-|1|Coast Stop|Push stop button to coast the motor.||
-|2|Stop, Hold to Coast|Push stop button to stop. If pressed for 2 s, motor coasts.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Stop</td><td>Push stop button to stop the motor.</td></tr>
+<tr><td>1</td><td>Coast Stop</td><td>Push stop button to coast the motor.</td></tr>
+<tr><td>2</td><td>Stop, Hold to Coast</td><td>Push stop button to stop. If pressed for 2 s, motor coasts.</td></tr>
+</table>
+</div>
 
 ### P 5.5.3.10 Control Panel Speed Reference Source
 
 Select the speed reference sources for when the drive is in local control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|2 (Fieldbus reference)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1912|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2 (Fieldbus reference)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1912</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Control Panel reference|Use the reference from the control panel.|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Control Panel reference</td><td>Use the reference from the control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -258,28 +330,37 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the torque reference sources for when the drive is in local control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|2 (Fieldbus reference)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1925|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2 (Fieldbus reference)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1925</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Control Panel reference|Use the reference from the control panel.|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Control Panel reference</td><td>Use the reference from the control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0206-14.png){width=701px}
 
 <span id="page-207"></span>
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -287,21 +368,27 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the position reference sources for when the drive operates in local control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|2 (Fieldbus reference)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1948|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2 (Fieldbus reference)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1948</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Control Panel reference|Use the reference from the control panel.|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Control Panel reference</td><td>Use the reference from the control panel.</td></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -311,27 +398,36 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the speed reference sources for when the drive operates in fieldbus control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|548|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1914|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>548</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1914</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0207-15.png){width=720px}
 
 <span id="page-208"></span>
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -339,20 +435,26 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the torque reference sources for when the drive operates in fieldbus control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|548|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1928|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>548</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1928</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -360,20 +462,26 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the position reference sources for when the drive operates in fieldbus control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|548|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1944|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>548</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1944</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 <span id="page-209"></span>
 
@@ -385,10 +493,13 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the digital input for the start command.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>200|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>200</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -396,10 +507,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the digital input for the start command in the backward direction.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>210|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>210</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -407,10 +521,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the digital input for the inverted stop command. Command is inverted to ensure stop in case of broken wire.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|201|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>210</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -418,10 +535,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the digital input for the inverted coast command. Command is inverted to ensure coast in case of broken wire.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>202|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>202</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.5.5.5 Reversing Input
 
@@ -429,10 +549,13 @@ Select the digital input for the inverted coast command. Command is inverted to 
 
 Select the digital input for inverting the reference signal. The reverse command does not provide a start signal.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>204|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>204</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -440,10 +563,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the digital input for resetting faults.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>203|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>203</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -451,38 +577,49 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the mode of the start signal. State High Start, will generate a start command as long as terminal is activated. Rising Edge Start, will generate a start command as long as terminal is activated, but if overruled by a deactivating command, like stop or coast, it requires a new rising flank to restart. High Pulse Start, will generate a start command on rising flank, that remains active until a deactivating command like stop or coast is given.
 
-|**Default Value:**|0 (State High Start)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|211|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (State High Start)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>211</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|State High Start|Start command remains as long as input is true.|
-|1|Rising Edge Start|Start command is set when input becomes true and remains<br>latched until a stop command is given.|
-|2|High Pulse Start|Start command is set when input becomes true and remains|
-|||latched until stop command is given.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>State High Start</td><td>Start command remains as long as input is true.</td></tr>
+<tr><td>1</td><td>Rising Edge Start</td><td>Start command is set when input becomes true and remains latched until a stop command is given.</td></tr>
+<tr><td>2</td><td>High Pulse Start</td><td>Start command is set when input becomes true and remains latched until stop command is given.</td></tr>
+</table>
+</div>
 
 ### P 5.5.5.10 I/O Speed Reference Source
 
 Select the speed reference sources for when the drive operates in I/O control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|552|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1913|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>552</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1913</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-211"></span>
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -490,20 +627,26 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the torque reference sources for when the drive operates in I/O control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|552|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1927|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>552</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1927</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -511,27 +654,36 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the position reference sources for when the drive operates in I/O control. Define multiple entries for combining several sources into 1 reference value.
 
-|**Default Value:**|544|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1947|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>544</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1947</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0211-14.png){width=720px}
 
 <span id="page-212"></span>
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -541,10 +693,13 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the inputs for starting in the forward direction when operating in combined control.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4722|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4722</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -552,10 +707,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the inputs for starting in the forward direction when operating in combined control.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>4742|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4742</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -563,30 +721,42 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the combination logic for the start command of combined control.
 
-|**Default Value:**|3 (OR)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1933|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3 (OR)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1933</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|AND|Logically AND source 1 and 2.|
-|3|OR|Logically OR source 1 and 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>AND</td><td>Logically AND source 1 and 2.</td></tr>
+<tr><td>3</td><td>OR</td><td>Logically OR source 1 and 2.</td></tr>
+</table>
+</div>
 
 ### P 5.5.6.4 Combined Start Backward Input A
 
 Select the inputs for starting in the backward direction when operating in combined control.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-213"></span>
 
-|**Parameter Number:**|4725|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>4725</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -594,10 +764,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the inputs for starting in the backward direction when operating in combined control.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4745|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4745</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -605,26 +778,35 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the combination logic for the start-backward command of combined control.
 
-|**Default Value:**|3 (OR)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1934|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3 (OR)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1934</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|AND|Logically AND source 1 and 2.|
-|3|OR|Logically OR source 1 and 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>AND</td><td>Logically AND source 1 and 2.</td></tr>
+<tr><td>3</td><td>OR</td><td>Logically OR source 1 and 2.</td></tr>
+</table>
+</div>
 
 ### P 5.5.6.7 Combined Stop Inverse Input
 
 Select the inputs for stopping when operating in combined control. False means the drive is stopped. Command is inverted to ensure stop in case of broken wire.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>4723|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4723</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -632,16 +814,22 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the inputs for coasting when operating in combined control. False means the drive is coasted. Command is inverted to ensure coast in case of broken wire.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>4724|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4724</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0213-19.png){width=720px}
 
 <span id="page-214"></span>
 
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see
 
@@ -651,10 +839,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the inputs for coasting when operating in combined control. False means the drive is coasted. Command is inverted to ensure coast in case of broken wire.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>4744|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4744</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -662,10 +853,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the inputs for inverting the reference signal when operating in combined control. The reverse command does not provide a start signal.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>4730|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4730</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -673,10 +867,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the inputs for resetting faults when operating in combined control.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>4731|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4731</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -684,10 +881,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the inputs for resetting faults when operating in combined control.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>4751|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4751</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-215"></span>
 
@@ -695,54 +895,71 @@ Select the inputs for resetting faults when operating in combined control.
 
 Select the mode of the start signal. State High Start, will generate a start command as long as terminal is activated. Rising Edge Start, will generate a start command as long as terminal is activated, but if overruled by a deactivating command, like stop or coast, it requires a new rising flank to restart. High Pulse Start, will generate a start command on rising flank, that remains active until a deactivating command like stop or coast is given.
 
-|**Default Value:**|0 (State High Start)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4726|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (State High Start)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4726</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|State High Start|Start command remains as long as input is true.|
-|1|Rising Edge Start|Start command is set when input becomes true and remains<br>latched until a stop command is given.|
-|2|High Pulse Start|Start command is set when input becomes true and remains|
-|||latched until stop command is given.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>State High Start</td><td>Start command remains as long as input is true.</td></tr>
+<tr><td>1</td><td>Rising Edge Start</td><td>Start command is set when input becomes true and remains latched until a stop command is given.</td></tr>
+<tr><td>2</td><td>High Pulse Start</td><td>Start command is set when input becomes true and remains latched until stop command is given.</td></tr>
+</table>
+</div>
 
 ### P 5.5.6.16 Fieldbus CTW Feature Bits
 
 Enables non-control-place-dependent control word bits to be active in combined control place. In combined control place, commands like Start, Reset and Coast are always used from fieldbus control word. Feature specific bits, like Q-Stop, Jog and Preset selection, can optionally be disabled with this setting.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4627|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4627</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.5.6.20 Cmb. Speed Reference Source
 
 Select the speed reference sources for when the drive operates in combined control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|556|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1915|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>556</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1915</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-216"></span>
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -750,20 +967,26 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the torque reference sources for when the drive operates in combined control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|556|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1929|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>556</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1929</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.
 
@@ -771,26 +994,35 @@ Each bit represents a reference source, and the value represented by the selecte
 
 Select the position reference sources for when the drive operates in combined control. Select multiple sources to summarize them into 1 reference value.
 
-|**Default Value:**|548|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1976|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>548</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1976</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0216-14.png){width=701px}
 
 <span id="page-217"></span>
 
-|**Bit Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|5|Preset reference|Use reference from the preset reference.|
-|9|Logic Reference|Use reference from Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+<tr><td>9</td><td>Logic Reference</td><td>Use reference from Logic.</td></tr>
+</table>
+</div>
 
 Each bit represents a reference source, and the value represented by the selected bits is used when reading or writing the parameter by fieldbus. An example with Fieldbus Reference (bit 2), Preset Reference (bit 5) and Logic Reference (bit 9) selected: Bin 0000 0010 0010 0100 = Hex 224.

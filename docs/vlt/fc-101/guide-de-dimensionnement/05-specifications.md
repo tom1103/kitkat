@@ -8,25 +8,28 @@
 
 **Table 10: Mains Supply 3x200–240 V AC and 3x200Y/115–240Y/139 V AC, 0.25–7.5 kW (0.33–10 hp), Enclosure Sizes H1–H4**
 
-|**Drive**|**PK25**|**PK37**|**PK75**|**P1K5**|**P2K2**|**P3K7**|**P5K5**|**P7K5**|
-|---|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|0.25|0.37|0.75|1.5|2.2|3.7|5.5|7.5|
-|Typical shaft output [hp]|0.33|0.5|1.0|2.0|3.0|5.0|7.5|10|
-|IP20/Open type|H1|H1|H1|H1|H2|H3|H4|H4|
-|Maximum cable size in termi-<br>nals (mains, motor) [m<sup>2</sup>(AWG)]|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|16 (6)|16 (6)|
-|**Output current 40 °C (104 °F) ambient temperature**|||||||||
-|Continuous (3x200–240 V) [A]|1.5|2.2|4.2|6.8|9.6|15.2|22|28|
-|Intermittent (3x200–240 V) [A]|17|24|46|75|106|167|242|308|
-|<br>**Maximum input current**|.|.|.|.|.|.|.|.|
-|Continuous (3x200–240 V) [A]|1.1|1.6|2.8|5.6|8.6/7.2|14.1/12|21.0/18|28.3/24|
-|Intermittent (3x200–240 V) [A]|1.2|1.8|3.1|6.2|9.5/7.9|15.5/13.2|23.1/19.8|31.1/26.4|
-|Maximum mains fuses|See 7.5.5<br>R|ecommendat|ion of Fuses|and Circuit Breakers<br>.|||||
-|Estimated power loss [W], Best<br>case/typical<sup>(1)</sup>|12/14|15/18|21/26|48/60|80/102|97/120|182/204|229/268|
-|Weight enclosure protection<br>rating IP20/Open type [kg (lb)]|2.0 (4.4)|2.0 (4.4)|2.0 (4.4)|2.1 (4.6)|3.4 (7.5)|4.5 (9.9)|7.9 (17.4)|7.9 (17.4)|
-|Efficiency [%], best case/typi-<br>cal<sup>(2)</sup>|97/96.5|97.3/96.8|98/97.6|97.6/97|97.1/96.3|97.9/97.4|97.3/97|98.5/97.1|
-|**Output current 50 °C (122 °F) ambient temperature**|||||||||
-|Continuous (3x200–240 V) [A]|1.5|1.9|3.5|6.8|9.6|13|19.8|23|
-|Intermittent (3x200–240 V) [A]|1.7|2.1|3.9|7.5|10.6|14.3|21.8|25.3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>PK25</strong></th><th><strong>PK37</strong></th><th><strong>PK75</strong></th><th><strong>P1K5</strong></th><th><strong>P2K2</strong></th><th><strong>P3K7</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>0.25</td><td>0.37</td><td>0.75</td><td>1.5</td><td>2.2</td><td>3.7</td><td>5.5</td><td>7.5</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>0.33</td><td>0.5</td><td>1.0</td><td>2.0</td><td>3.0</td><td>5.0</td><td>7.5</td><td>10</td></tr>
+<tr><td>IP20/Open type</td><td>H1</td><td>H1</td><td>H1</td><td>H1</td><td>H2</td><td>H3</td><td>H4</td><td>H4</td></tr>
+<tr><td>Maximum cable size in termi-nals (mains, motor) [m<sup>2</sup> (AWG)]</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>16 (6)</td><td>16 (6)</td></tr>
+<tr><td colspan="9"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x200–240 V) [A]</td><td>1.5</td><td>2.2</td><td>4.2</td><td>6.8</td><td>9.6</td><td>15.2</td><td>22</td><td>28</td></tr>
+<tr><td>Intermittent (3x200–240 V) [A]</td><td>1.7</td><td>2.4</td><td>4.6</td><td>7.5</td><td>10.6</td><td>16.7</td><td>24.2</td><td>30.8</td></tr>
+<tr><td colspan="9"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous (3x200–240 V) [A]</td><td>1.1</td><td>1.6</td><td>2.8</td><td>5.6</td><td>8.6/7.2</td><td>14.1/12</td><td>21.0/18</td><td>28.3/24</td></tr>
+<tr><td>Intermittent (3x200–240 V) [A]</td><td>1.2</td><td>1.8</td><td>3.1</td><td>6.2</td><td>9.5/7.9</td><td>15.5/13.2</td><td>23.1/19.8</td><td>31.1/26.4</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="8">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], Best case/typical<sup>(1)</sup></td><td>12/14</td><td>15/18</td><td>21/26</td><td>48/60</td><td>80/102</td><td>97/120</td><td>182/204</td><td>229/268</td></tr>
+<tr><td>Weight enclosure protection rating IP20/Open type [kg (lb)]</td><td>2.0 (4.4)</td><td>2.0 (4.4)</td><td>2.0 (4.4)</td><td>2.1 (4.6)</td><td>3.4 (7.5)</td><td>4.5 (9.9)</td><td>7.9 (17.4)</td><td>7.9 (17.4)</td></tr>
+<tr><td>Efficiency [%], best case/typi-cal<sup>(2)</sup></td><td>97/96.5</td><td>97.3/96.8</td><td>98/97.6</td><td>97.6/97</td><td>97.1/96.3</td><td>97.9/97.4</td><td>97.3/97</td><td>98.5/97.1</td></tr>
+<tr><td colspan="9"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x200–240 V) [A]</td><td>1.5</td><td>1.9</td><td>3.5</td><td>6.8</td><td>9.6</td><td>13</td><td>19.8</td><td>23</td></tr>
+<tr><td>Intermittent (3x200–240 V) [A]</td><td>1.7</td><td>2.1</td><td>3.9</td><td>7.5</td><td>10.6</td><td>14.3</td><td>21.8</td><td>25.3</td></tr>
+</table>
+</div>
 
 _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power [consumptions are included. For power loss data according to EN 50598-2, refer to Efficiency Calculator in Danfoss MyDrive® Energy website.](https://energy.mydrive.danfoss.com/introduction?lang=en)_
 
@@ -34,32 +37,38 @@ _2) [Efficiency measured at nominal current. For energy efficiency class, see ch
 
 **Table 11: Mains Supply 3x200–240 V AC and 3x200Y/115–240Y/139 V AC, 11–45 kW (15–60 hp), Enclosure Sizes H5–H8**
 
-|**Drive**|**P11K**|**P15K**|**P18K**|**P22K**|**P30K**|**P37K**|**P45K**|
-|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|11|15|18.5|22|30|37|45|
-|Typical shaft output [hp]|15|20|25|30|40|50|60|
-|IP20/Open type|H5|H6|H6|H7|H7|H8|H8|
-|Maximum cable size in terminals<br>(mains, motor) [m<sup>2</sup>(AWG)]|16 (6)|35 (2)|35 (2)|50 (1)|50 (1)|95 (0)|120 (4/0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th><th><strong>P18K</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>11</td><td>15</td><td>18.5</td><td>22</td><td>30</td><td>37</td><td>45</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>15</td><td>20</td><td>25</td><td>30</td><td>40</td><td>50</td><td>60</td></tr>
+<tr><td>IP20/Open type</td><td>H5</td><td>H6</td><td>H6</td><td>H7</td><td>H7</td><td>H8</td><td>H8</td></tr>
+<tr><td>Maximum cable size in terminals (mains, motor) [m<sup>2</sup> (AWG)]</td><td>16 (6)</td><td>35 (2)</td><td>35 (2)</td><td>50 (1)</td><td>50 (1)</td><td>95 (0)</td><td>120 (4/0)</td></tr>
+</table>
+</div>
 
 ![](_img/p0027-11.png){width=703px}
 
 <span id="page-28"></span>
 
-|**Drive**|**P11K**|**P15K**|**P18K**|**P22K**|**P30K**|**P37K**|**P45K**|
-|---|---|---|---|---|---|---|---|
-|**Output current 40 °C (104 °F) ambient temperature**||||||||
-|Continuous (3x200–240 V) [A]|42|59.4|74.8|88|115|143|170|
-|Intermittent (3x200–240 V) [A]|46.2|65.3|82.3|96.8|126.5|157.3|187|
-|**Maximum input current**||||||||
-|Continuous 3x200–240 V) [A]|41/38.2|52.7|65|76|103.7|127.9|153|
-|Intermittent (3x200–240 V) [A]|45.1/42|58|71.5|83.7|114.1|140.7|168.3|
-|Maximum mains fuses|See 7.5.5<br>Re|commendatio|n of Fuses and|Circuit Breakers<br>.||||
-|Estimated power loss [W], Best<br>case/typical<sup>(1)</sup>|369/386|512|697|879|1149|1390|1500|
-|Weight enclosure protection rat-<br>ing IP20/Open type [kg (lb)]|9.5 (20.9)|24.5 (54)|24.5 (54)|36 (79.4)|36 (79.4)|51 (112.4)|51 (112.4)|
-|Efficiency [%], best case/typical<sup>(2)</sup>|97.2/97.1|97|97.1|96.8|97.1|97.1|97.3|
-|**Output current 50 °C (122 °F) ambient temperature**||||||||
-|Continuous (3x200–240 V) [A]|33|41.6|52.4|61.6|80.5|100.1|119|
-|Intermittent (3x200–240 V) [A]|36.3|45.8|57.6|67.8|88.6|110.1|130.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th><th><strong>P18K</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th></tr>
+<tr><td colspan="8"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x200–240 V) [A]</td><td>42</td><td>59.4</td><td>74.8</td><td>88</td><td>115</td><td>143</td><td>170</td></tr>
+<tr><td>Intermittent (3x200–240 V) [A]</td><td>46.2</td><td>65.3</td><td>82.3</td><td>96.8</td><td>126.5</td><td>157.3</td><td>187</td></tr>
+<tr><td colspan="8"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous 3x200–240 V) [A]</td><td>41/38.2</td><td>52.7</td><td>65</td><td>76</td><td>103.7</td><td>127.9</td><td>153</td></tr>
+<tr><td>Intermittent (3x200–240 V) [A]</td><td>45.1/42</td><td>58</td><td>71.5</td><td>83.7</td><td>114.1</td><td>140.7</td><td>168.3</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="7">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], Best case/typical<sup>(1)</sup></td><td>369/386</td><td>512</td><td>697</td><td>879</td><td>1149</td><td>1390</td><td>1500</td></tr>
+<tr><td>Weight enclosure protection rat-ing IP20/Open type [kg (lb)]</td><td>9.5 (20.9)</td><td>24.5 (54)</td><td>24.5 (54)</td><td>36 (79.4)</td><td>36 (79.4)</td><td>51 (112.4)</td><td>51 (112.4)</td></tr>
+<tr><td>Efficiency [%], best case/typical<sup>(2)</sup></td><td>97.2/97.1</td><td>97</td><td>97.1</td><td>96.8</td><td>97.1</td><td>97.1</td><td>97.3</td></tr>
+<tr><td colspan="8"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x200–240 V) [A]</td><td>33</td><td>41.6</td><td>52.4</td><td>61.6</td><td>80.5</td><td>100.1</td><td>119</td></tr>
+<tr><td>Intermittent (3x200–240 V) [A]</td><td>36.3</td><td>45.8</td><td>57.6</td><td>67.8</td><td>88.6</td><td>110.1</td><td>130.9</td></tr>
+</table>
+</div>
 
 _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power_
 
@@ -73,39 +82,45 @@ _2) [Efficiency measured at nominal current. For energy efficiency class, see ch
 
 **Table 12: Mains Supply 3x380–480 V AC and 3x380Y/220–480Y/277 V AC, 0.37–15 kW (0.5–20 hp), Enclosure Sizes H1–H4**
 
-|**Drive**|**PK37**|**PK75**|**P1K5**|**P2K2**|**P3K0**|**P4K0**|**P5K5**|**P7K5**|**P11K**|**P15K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|0.37|0.75|1.5|2.2|3.0|4.0|5.5|7.5|11|15|
-|Typical shaft output [hp]|0.5|1.0|2.0|3.0|4.0|5.0|7.5|10|15|20|
-|IP20/Open type|H1|H1|H1|H2|H2|H2|H3|H3|H4|H4|
-|Maximum cable size in<br>terminals (mains, motor)<br>[mm<sup>2</sup>(AWG)]|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|16 (6)|16 (6)|
-|**Output current 40 °C (104**|**°F) ambient temperature**||||||||||
-|Continuous (3x380–<br>440 V)[A]|1.2|2.2|3.7|5.3|7.2|9.0|12|15.5|23|31|
-|Intermittent (3x380–<br>440 V) [A]|1.3|2.4|4.1|5.8|7.9|9.9|13.2|17.1|25.3|34|
-|Continuous (3x441–<br>480 V) [A]|1.1|2.1|3.4|4.8|6.3|8.2|11|14|21|27|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>PK37</strong></th><th><strong>PK75</strong></th><th><strong>P1K5</strong></th><th><strong>P2K2</strong></th><th><strong>P3K0</strong></th><th><strong>P4K0</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>0.37</td><td>0.75</td><td>1.5</td><td>2.2</td><td>3.0</td><td>4.0</td><td>5.5</td><td>7.5</td><td>11</td><td>15</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>0.5</td><td>1.0</td><td>2.0</td><td>3.0</td><td>4.0</td><td>5.0</td><td>7.5</td><td>10</td><td>15</td><td>20</td></tr>
+<tr><td>IP20/Open type</td><td>H1</td><td>H1</td><td>H1</td><td>H2</td><td>H2</td><td>H2</td><td>H3</td><td>H3</td><td>H4</td><td>H4</td></tr>
+<tr><td>Maximum cable size in terminals (mains, motor) [mm<sup>2</sup> (AWG)]</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>16 (6)</td><td>16 (6)</td></tr>
+<tr><td colspan="11"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x380–<br>440 V)[A]</td><td>1.2</td><td>2.2</td><td>3.7</td><td>5.3</td><td>7.2</td><td>9.0</td><td>12</td><td>15.5</td><td>23</td><td>31</td></tr>
+<tr><td>Intermittent (3x380– 440 V) [A]</td><td>1.3</td><td>2.4</td><td>4.1</td><td>5.8</td><td>7.9</td><td>9.9</td><td>13.2</td><td>17.1</td><td>25.3</td><td>34</td></tr>
+<tr><td>Continuous (3x441–<br>480 V) [A]</td><td>1.1</td><td>2.1</td><td>3.4</td><td>4.8</td><td>6.3</td><td>8.2</td><td>11</td><td>14</td><td>21</td><td>27</td></tr>
+</table>
+</div>
 
 ![](_img/p0028-10.png){width=703px}
 
 <span id="page-29"></span>
 
-|**Drive**|**PK37**|**PK75**|**P1K5**|**P2K2**|**P3K0**|**P4K0**|**P5K5**|**P7K5**|**P11K**|**P15K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Intermittent (3x441–|1.2|2.3|3.7|5.3|6.9|9.0|12.1|15.4|23.1|29.7|
-|480 V) [A]|||||||||||
-|**Maximum input current**|||||||||||
-|Continuous (3x380–<br>440 V) [A]|1.2|2.1|3.5|4.7|6.3|8.3|11.2|15.1|22.1|29.9|
-|Intermittent (3x380–<br>440 V) [A]|1.3|2.3|3.9|5.2|6.9|9.1|12.3|16.6|24.3|32.9|
-|Continuous (3x441–<br>480 V) [A]|1.0|1.8|2.9|3.9|5.3|6.8|9.4|12.6|18.4|24.7|
-|Intermittent (3x441–<br>480 V) [A]|1.1|2.0|3.2|4.3|5.8|7.5|10.3|13.9|20.2|27.2|
-|Maximum mains fuses|See 7.5.5<br>|Recommendation of Fuses and Circuit Breakers<br>.|||||||||
-|Estimated power loss<br>[W], best case/typical<sup>(1)</sup>|13/15|16/21|46/57|46/58|66/83|95/118|104/131|159/198|248/274|353/379|
-|Weight enclosure pro-<br>tection rating IP20/Open<br>type [kg (lb)]|2.0 (4.4)|2.0 (4.4)|2.1 (4.6)|3.3 (7.3)|3.3 (7.3)|3.4 (7.5)|4.3 (9.5)|4.5 (9.9)|7.9<br>(17.4)|7.9<br>(17.4)|
-|Efficiency [%], best case/<br>typical<sup>(2)</sup>|97.8/97.<br>3|98/97.6|97.7/97.<br>2|98.3/97.<br>9|98.2/97.<br>8|98/97.6|98.4/98|98.2/97.<br>8|98.1/97.<br>9|98/97.8|
-|**Output current 50 °C (122**|**°F) ambient temperature**||||||||||
-|Continuous (3x380–<br>440 V) [A]|1.04|1.93|3.7|4.85|6.3|8.4|10.9|14|20.9|28|
-|Intermittent (3x380–<br>440 V) [A]|1.1|2.1|4.07|5.4|6.9|9.2|12|15.4|23|30.8|
-|Continuous (3x441–<br>480 V) [A]|1.0|1.8|3.4|4.4|5.5|7.5|10|12.6|19.1|24|
-|Intermittent (3x441–<br>480 V) [A]|1.1|2.0|3.7|4.8|6.1|8.3|11|13.9|21|26.4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>PK37</strong></th><th><strong>PK75</strong></th><th><strong>P1K5</strong></th><th><strong>P2K2</strong></th><th><strong>P3K0</strong></th><th><strong>P4K0</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th></tr>
+<tr><td>Intermittent (3x441– 480 V) [A]</td><td>1.2</td><td>2.3</td><td>3.7</td><td>5.3</td><td>6.9</td><td>9.0</td><td>12.1</td><td>15.4</td><td>23.1</td><td>29.7</td></tr>
+<tr><td colspan="11"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous (3x380–<br>440 V) [A]</td><td>1.2</td><td>2.1</td><td>3.5</td><td>4.7</td><td>6.3</td><td>8.3</td><td>11.2</td><td>15.1</td><td>22.1</td><td>29.9</td></tr>
+<tr><td>Intermittent (3x380– 440 V) [A]</td><td>1.3</td><td>2.3</td><td>3.9</td><td>5.2</td><td>6.9</td><td>9.1</td><td>12.3</td><td>16.6</td><td>24.3</td><td>32.9</td></tr>
+<tr><td>Continuous (3x441–<br>480 V) [A]</td><td>1.0</td><td>1.8</td><td>2.9</td><td>3.9</td><td>5.3</td><td>6.8</td><td>9.4</td><td>12.6</td><td>18.4</td><td>24.7</td></tr>
+<tr><td>Intermittent (3x441– 480 V) [A]</td><td>1.1</td><td>2.0</td><td>3.2</td><td>4.3</td><td>5.8</td><td>7.5</td><td>10.3</td><td>13.9</td><td>20.2</td><td>27.2</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="10">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], best case/typical <sup>(1)</sup></td><td>13/15</td><td>16/21</td><td>46/57</td><td>46/58</td><td>66/83</td><td>95/118</td><td>104/131</td><td>159/198</td><td>248/274</td><td>353/379</td></tr>
+<tr><td>Weight enclosure pro-tection rating IP20/Open type [kg (lb)]</td><td>2.0 (4.4)</td><td>2.0 (4.4)</td><td>2.1 (4.6)</td><td>3.3 (7.3)</td><td>3.3 (7.3)</td><td>3.4 (7.5)</td><td>4.3 (9.5)</td><td>4.5 (9.9)</td><td>7.9 (17.4)</td><td>7.9 (17.4)</td></tr>
+<tr><td>Efficiency [%], best case/</td><td>97.8/97.</td><td>98/97.6</td><td>97.7/97.</td><td>98.3/97.</td><td>98.2/97.</td><td>98/97.6</td><td>98.4/98</td><td>98.2/97.</td><td>98.1/97.</td><td>98/97.8</td></tr>
+<tr><td>typical<sup>(2)</sup></td><td>3</td><td></td><td>2</td><td>9</td><td>8</td><td></td><td></td><td>8</td><td>9</td><td></td></tr>
+<tr><td colspan="11"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x380–<br>440 V) [A]</td><td>1.04</td><td>1.93</td><td>3.7</td><td>4.85</td><td>6.3</td><td>8.4</td><td>10.9</td><td>14</td><td>20.9</td><td>28</td></tr>
+<tr><td>Intermittent (3x380– 440 V) [A]</td><td>1.1</td><td>2.1</td><td>4.07</td><td>5.4</td><td>6.9</td><td>9.2</td><td>12</td><td>15.4</td><td>23</td><td>30.8</td></tr>
+<tr><td>Continuous (3x441–<br>480 V) [A]</td><td>1.0</td><td>1.8</td><td>3.4</td><td>4.4</td><td>5.5</td><td>7.5</td><td>10</td><td>12.6</td><td>19.1</td><td>24</td></tr>
+<tr><td>Intermittent (3x441– 480 V) [A]</td><td>1.1</td><td>2.0</td><td>3.7</td><td>4.8</td><td>6.1</td><td>8.3</td><td>11</td><td>13.9</td><td>21</td><td>26.4</td></tr>
+</table>
+</div>
 
 _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power [consumptions are included. For power loss data according to EN 50598-2, refer to Efficiency Calculator in Danfoss MyDrive® Energy website.](https://energy.mydrive.danfoss.com/introduction?lang=en)_
 
@@ -113,36 +128,42 @@ _2) Typical: under rated condition. Best case: the optimal condition is adopt, s
 
 **Table 13: Mains Supply 3x380–480 V AC and 3x380Y/220–480Y/277 V AC, 18.5–90 kW (25–125 hp), Enclosure Sizes H5–H8**
 
-|**Drive**|**P18K**|**P22K**|**P30K**|**P37K**|**P45K**|**P55K**|**P75K**|**P90K**|
-|---|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|18.5|22|30|37|45|55|75|90|
-|Typical shaft output [hp]|25|30|40|50|60|70|100|125|
-|IP20/Open type|H5|H5|H6|H6|H6|H7|H7|H8|
-|Maximum cable size in ter-<br>minals (mains, motor) [mm<sup>2</sup><br>(AWG)]|16 (6)|16 (6)|35 (2)|35 (2)|35 (2)|50 (1)|95 (0)|120<br>(250 MCM)|
-|**Output current 40 °C (104 °F) ambient temperature**|||||||||
-|Continuous (3x380–440 V) [A]|37|42.5|61|73|90|106|147|177|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P18K</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th><th><strong>P55K</strong></th><th><strong>P75K</strong></th><th><strong>P90K</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>18.5</td><td>22</td><td>30</td><td>37</td><td>45</td><td>55</td><td>75</td><td>90</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>25</td><td>30</td><td>40</td><td>50</td><td>60</td><td>70</td><td>100</td><td>125</td></tr>
+<tr><td>IP20/Open type</td><td>H5</td><td>H5</td><td>H6</td><td>H6</td><td>H6</td><td>H7</td><td>H7</td><td>H8</td></tr>
+<tr><td>Maximum cable size in ter-minals (mains, motor) [mm<sup>2</sup> (AWG)]</td><td>16 (6)</td><td>16 (6)</td><td>35 (2)</td><td>35 (2)</td><td>35 (2)</td><td>50 (1)</td><td>95 (0)</td><td>120<br>(250 MCM)</td></tr>
+<tr><td colspan="9"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x380–440 V) [A]</td><td>37</td><td>42.5</td><td>61</td><td>73</td><td>90</td><td>106</td><td>147</td><td>177</td></tr>
+</table>
+</div>
 
 <span id="page-30"></span>
 
-|**Drive**|**P18K**|**P22K**|**P30K**|**P37K**|**P45K**|**P55K**|**P75K**|**P90K**|
-|---|---|---|---|---|---|---|---|---|
-|Intermittent (3x380–440 V) [A]|40.7|46.8|67.1|80.3|99|116|161|194|
-|Continuous (3x441–480 V) [A]|34|40|52|65|80|105|130|160|
-|Intermittent (3x441–480 V) [A]|37.4|44|57.2|71.5|88|115|143|176|
-|**Maximum input current**|||||||||
-|Continuous (3x380–440 V) [A]|35.2|41.5|57|70|84|103|140|166|
-|Intermittent (3x380–440 V) [A]|38.7|45.7|62.7|77|92.4|113|154|182|
-|Continuous (3x441–480 V) [A]|29.3|34.6|49.2|60.6|72.5|88.6|120.9|142.7|
-|Intermittent (3x441–480 V) [A]|32.2|38.1|54.1|66.7|79.8|97.5|132.9|157|
-|Maximum mains fuses|See 7.5.5<br>R|ecommendat|ion of Fuses|and Circuit Breakers<br>.|||||
-|Estimated power loss [W],<br>best case/typical<sup>(1)</sup>|412/456|475/523|733|922|1067|1133|1733|2141|
-|Weight enclosure protection<br>rating IP20/Open type [kg (lb)]|9.5 (20.9)|9.5 (20.9)|24.5 (54)|24.5 (54)|24.5 (54)|36 (79.4)|36 (79.4)|51 (112.4)|
-|Efficiency [%], best case/typi-<br>cal<sup>(2)</sup>|98.1/97.9|98.1/97.9|97.8|97.7|98|98.2|97.8|97.9|
-|**Output current 50 °C (122 °F) ambient temperature**|||||||||
-|Continuous (3x380–440 V) [A]|34.1|38|48.8|58.4|72|74.2|102.9|123.9|
-|Intermittent (3x380–440 V) [A]|37.5|41.8|53.7|64.2|79.2|81.6|113.2|136.3|
-|Continuous (3x441–480 V) [A]|31.3|35|41.6|52|64|73.5|91|112|
-|Intermittent (3x441–480 V) [A]|34.4|38.5|45.8|57.2|70.4|80.9|100.1|123.2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P18K</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th><th><strong>P55K</strong></th><th><strong>P75K</strong></th><th><strong>P90K</strong></th></tr>
+<tr><td>Intermittent (3x380–440 V) [A]</td><td>40.7</td><td>46.8</td><td>67.1</td><td>80.3</td><td>99</td><td>116</td><td>161</td><td>194</td></tr>
+<tr><td>Continuous (3x441–480 V) [A]</td><td>34</td><td>40</td><td>52</td><td>65</td><td>80</td><td>105</td><td>130</td><td>160</td></tr>
+<tr><td>Intermittent (3x441–480 V) [A]</td><td>37.4</td><td>44</td><td>57.2</td><td>71.5</td><td>88</td><td>115</td><td>143</td><td>176</td></tr>
+<tr><td colspan="9"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous (3x380–440 V) [A]</td><td>35.2</td><td>41.5</td><td>57</td><td>70</td><td>84</td><td>103</td><td>140</td><td>166</td></tr>
+<tr><td>Intermittent (3x380–440 V) [A]</td><td>38.7</td><td>45.7</td><td>62.7</td><td>77</td><td>92.4</td><td>113</td><td>154</td><td>182</td></tr>
+<tr><td>Continuous (3x441–480 V) [A]</td><td>29.3</td><td>34.6</td><td>49.2</td><td>60.6</td><td>72.5</td><td>88.6</td><td>120.9</td><td>142.7</td></tr>
+<tr><td>Intermittent (3x441–480 V) [A]</td><td>32.2</td><td>38.1</td><td>54.1</td><td>66.7</td><td>79.8</td><td>97.5</td><td>132.9</td><td>157</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="8">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], best case/typical<sup>(1)</sup></td><td>412/456</td><td>475/523</td><td>733</td><td>922</td><td>1067</td><td>1133</td><td>1733</td><td>2141</td></tr>
+<tr><td>Weight enclosure protection rating IP20/Open type [kg (lb)]</td><td>9.5 (20.9)</td><td>9.5 (20.9)</td><td>24.5 (54)</td><td>24.5 (54)</td><td>24.5 (54)</td><td>36 (79.4)</td><td>36 (79.4)</td><td>51 (112.4)</td></tr>
+<tr><td>Efficiency [%], best case/typi-cal<sup>(2)</sup></td><td>98.1/97.9</td><td>98.1/97.9</td><td>97.8</td><td>97.7</td><td>98</td><td>98.2</td><td>97.8</td><td>97.9</td></tr>
+<tr><td colspan="9"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x380–440 V) [A]</td><td>34.1</td><td>38</td><td>48.8</td><td>58.4</td><td>72</td><td>74.2</td><td>102.9</td><td>123.9</td></tr>
+<tr><td>Intermittent (3x380–440 V) [A]</td><td>37.5</td><td>41.8</td><td>53.7</td><td>64.2</td><td>79.2</td><td>81.6</td><td>113.2</td><td>136.3</td></tr>
+<tr><td>Continuous (3x441–480 V) [A]</td><td>31.3</td><td>35</td><td>41.6</td><td>52</td><td>64</td><td>73.5</td><td>91</td><td>112</td></tr>
+<tr><td>Intermittent (3x441–480 V) [A]</td><td>34.4</td><td>38.5</td><td>45.8</td><td>57.2</td><td>70.4</td><td>80.9</td><td>100.1</td><td>123.2</td></tr>
+</table>
+</div>
 
 _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power [consumptions are included. For power loss data according to EN 50598-2, refer to Efficiency Calculator in Danfoss MyDrive® Energy website.](https://energy.mydrive.danfoss.com/introduction?lang=en)_
 
@@ -152,38 +173,45 @@ _1) Applies for dimensioning of drive cooling. If the switching frequency is hig
 
 **Table 14: Mains Supply 3x380–480 V AC, 0.75–18.5 kW (1.0–25 hp), Enclosure Sizes I2–I4**
 
-|**Drive**|**PK75**|**P1K5**|**P2K2**|**P3K0**|**P4KO**|**P5K5**|**P7K5**|**P11K**|**P15K**|**P18K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|0.75|1.5|2.2|3.0|4.0|5.5|7.5|11|15|18.5|
-|Typical shaft output [hp]|1.0|2.0|3.0|4.0|5.0|7.5|10|15|20|25|
-|Protection rating IP54|I2|I2|I2|I2|I2|I3|I3|I4|I4|I4|
-|Maximum cable size in<br>terminals (mains, motor)<br>[mm<sup>2</sup>(AWG)]|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|16 (6)|16 (6)|16 (6)|
-|**Output current 40 °C (104**|**°F) ambient temperature**||||||||||
-|Continuous (3x380–<br>440 V) [A]|2.2|3.7|5.3|7.2|9.0|12|15.5|23|31|37|
-|Intermittent (3x380–<br>440 V) [A]|2.4|4.1|5.8|7.9|9.9|13.2|17.1|25.3|34|40.7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>PK75</strong></th><th><strong>P1K5</strong></th><th><strong>P2K2</strong></th><th><strong>P3K0</strong></th><th><strong>P4KO</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th><th><strong>P18K</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>0.75</td><td>1.5</td><td>2.2</td><td>3.0</td><td>4.0</td><td>5.5</td><td>7.5</td><td>11</td><td>15</td><td>18.5</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>1.0</td><td>2.0</td><td>3.0</td><td>4.0</td><td>5.0</td><td>7.5</td><td>10</td><td>15</td><td>20</td><td>25</td></tr>
+<tr><td>Protection rating IP54</td><td>I2</td><td>I2</td><td>I2</td><td>I2</td><td>I2</td><td>I3</td><td>I3</td><td>I4</td><td>I4</td><td>I4</td></tr>
+<tr><td>Maximum cable size in terminals (mains, motor) [mm<sup>2</sup> (AWG)]</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>16 (6)</td><td>16 (6)</td><td>16 (6)</td></tr>
+<tr><td colspan="11"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x380–<br>440 V) [A]</td><td>2.2</td><td>3.7</td><td>5.3</td><td>7.2</td><td>9.0</td><td>12</td><td>15.5</td><td>23</td><td>31</td><td>37</td></tr>
+<tr><td>Intermittent (3x380– 440 V) [A]</td><td>2.4</td><td>4.1</td><td>5.8</td><td>7.9</td><td>9.9</td><td>13.2</td><td>17.1</td><td>25.3</td><td>34</td><td>40.7</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
 **Table 14: Mains Supply 3x380–480 V AC, 0.75–18.5 kW (1.0–25 hp), Enclosure Sizes I2–I4 - (continued)**
 
-|**Drive**<br>Continuous (3x441–<br>480 V) [A]|**PK75**<br>2.1|**P1K5**<br>3.4|**P2K2**<br>4.8|**P3K0**<br>6.3|**P4KO**<br>8.2|**P5K5**<br>11|**P7K5**<br>14|**P11K**<br>21|**P15K**<br>27|**P18K**<br>34|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Intermittent (3x441–|2.3|3.7|5.3|6.9|9.0|12.1|15.4|23.1|29.7|37.4|
-|480 V) [A]|||||||||||
-|**Maximum input current**|||||||||||
-|Continuous (3x380–<br>440 V) [A]|2.1|3.5|4.7|6.3|8.3|11.2|15.1|22.1|29.9|35.2|
-|Intermittent (3x380–<br>440 V) [A]|2.3|3.9|5.2|6.9|9.1|12.3|16.6|24.3|32.9|38.7|
-|Continuous (3x441–<br>480 V) [A]|1.8|2.9|3.9|5.3|6.8|9.4|12.6|18.4|24.7|29.3|
-|Intermittent (3x441–|2.0|3.2|4.3|5.8|7.5|10.3|13.9|20.2|27.2|32.2|
-|480 V) [A]|||||||||||
-|Maximum mains fuses|See 7.5.5<br>|Recommendation of Fuses and Circuit Breakers<br>.|||||||||
-|Estimated power loss<br>[W], best case/typical<sup>(1)</sup>|21/16|46/57|46/58|66/83|95/118|104/131|159/198|248/274|353/379|412/456|
-|Weight enclosure protec-<br>tion rating IP54 [kg (lb)]|5.3<br>(11.7)|5.3<br>(11.7)|5.3<br>(11.7)|5.3<br>(11.7)|5.3<br>(11.7)|7.2<br>(15.9)|7.2<br>(15.9)|13.8<br>(30.4)|13.8<br>(30.4)|13.8<br>(30.4)|
-|Efficiency [%], best case/<br>typical<sup>(2)</sup>|98/97.6|97.7/97.<br>2|98.3/97.<br>9|98.2/97.<br>8|98/97.6|98.4/98|98.2/97.<br>8|98.1/97.<br>9|98/97.8|98.1/97.<br>9|
-|**Output current 50 °C (122**<br>Continuous (3x380–<br>440 V) [A]|**°F) ambie**<br>1.93|**nt temper**<br>3.7|**ature**<br>4.85|6.3|7.5|10.9|14|20.9|28|33|
-|Intermittent (3x380–<br>440 V) [A]|2.1|4.07|5.4|6.9|9.2|12|15.4|23|30.8|36.3|
-|Continuous (3x441–<br>480 V) [A]|1.8|3.4|4.4|5.5|6.8|10|12.6|19.1|24|30|
-|Intermittent (3x441–<br>480 V) [A]|2.0|3.7|4.8|6.1|8.3|11|13.9|21|26.4|33|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>PK75</strong></th><th><strong>P1K5</strong></th><th><strong>P2K2</strong></th><th><strong>P3K0</strong></th><th><strong>P4KO</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th><th><strong>P18K</strong></th></tr>
+<tr><td>Continuous (3x441–<br>480 V) [A]</td><td>2.1</td><td>3.4</td><td>4.8</td><td>6.3</td><td>8.2</td><td>11</td><td>14</td><td>21</td><td>27</td><td>34</td></tr>
+<tr><td>Intermittent (3x441– 480 V) [A]</td><td>2.3</td><td>3.7</td><td>5.3</td><td>6.9</td><td>9.0</td><td>12.1</td><td>15.4</td><td>23.1</td><td>29.7</td><td>37.4</td></tr>
+<tr><td colspan="11"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous (3x380–<br>440 V) [A]</td><td>2.1</td><td>3.5</td><td>4.7</td><td>6.3</td><td>8.3</td><td>11.2</td><td>15.1</td><td>22.1</td><td>29.9</td><td>35.2</td></tr>
+<tr><td>Intermittent (3x380– 440 V) [A]</td><td>2.3</td><td>3.9</td><td>5.2</td><td>6.9</td><td>9.1</td><td>12.3</td><td>16.6</td><td>24.3</td><td>32.9</td><td>38.7</td></tr>
+<tr><td>Continuous (3x441–<br>480 V) [A]</td><td>1.8</td><td>2.9</td><td>3.9</td><td>5.3</td><td>6.8</td><td>9.4</td><td>12.6</td><td>18.4</td><td>24.7</td><td>29.3</td></tr>
+<tr><td>Intermittent (3x441– 480 V) [A]</td><td>2.0</td><td>3.2</td><td>4.3</td><td>5.8</td><td>7.5</td><td>10.3</td><td>13.9</td><td>20.2</td><td>27.2</td><td>32.2</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="10">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], best case/typical<sup>(1)</sup></td><td>21/16</td><td>46/57</td><td>46/58</td><td>66/83</td><td>95/118</td><td>104/131</td><td>159/198</td><td>248/274</td><td>353/379</td><td>412/456</td></tr>
+<tr><td>Weight enclosure protec-tion rating IP54 [kg (lb)]</td><td>5.3 (11.7)</td><td>5.3 (11.7)</td><td>5.3 (11.7)</td><td>5.3 (11.7)</td><td>5.3 (11.7)</td><td>7.2 (15.9)</td><td>7.2 (15.9)</td><td>13.8 (30.4)</td><td>13.8 (30.4)</td><td>13.8 (30.4)</td></tr>
+<tr><td>Efficiency [%], best case/</td><td>98/97.6</td><td>97.7/97.</td><td>98.3/97.</td><td>98.2/97.</td><td>98/97.6</td><td>98.4/98</td><td>98.2/97.</td><td>98.1/97.</td><td>98/97.8</td><td>98.1/97.</td></tr>
+<tr><td>typical<sup>(2)</sup></td><td></td><td>2</td><td>9</td><td>8</td><td></td><td></td><td>8</td><td>9</td><td></td><td>9</td></tr>
+<tr><td colspan="11"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x380–<br>440 V) [A]</td><td>1.93</td><td>3.7</td><td>4.85</td><td>6.3</td><td>7.5</td><td>10.9</td><td>14</td><td>20.9</td><td>28</td><td>33</td></tr>
+<tr><td>Intermittent (3x380– 440 V) [A]</td><td>2.1</td><td>4.07</td><td>5.4</td><td>6.9</td><td>9.2</td><td>12</td><td>15.4</td><td>23</td><td>30.8</td><td>36.3</td></tr>
+<tr><td>Continuous (3x441–<br>480 V) [A]</td><td>1.8</td><td>3.4</td><td>4.4</td><td>5.5</td><td>6.8</td><td>10</td><td>12.6</td><td>19.1</td><td>24</td><td>30</td></tr>
+<tr><td>Intermittent (3x441– 480 V) [A]</td><td>2.0</td><td>3.7</td><td>4.8</td><td>6.1</td><td>8.3</td><td>11</td><td>13.9</td><td>21</td><td>26.4</td><td>33</td></tr>
+</table>
+</div>
 
 _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power [consumptions are included. For power loss data according to EN 50598-2, refer to Efficiency Calculator in Danfoss MyDrive® Energy website.](https://energy.mydrive.danfoss.com/introduction?lang=en)_
 
@@ -191,39 +219,44 @@ _2) [Efficiency measured at nominal current. For energy efficiency class, see ch
 
 **Table 15: Mains Supply 3x380–480 V AC, 22–90 kW (30–125 hp), Enclosure Sizes I6–I8**
 
-|**Drive**|**P22K**|**P30K**|**P37K**|**P45K**|**P55K**|**P75K**|**P90K**|
-|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|22|30|37|45|55|75|90|
-|Typical shaft output [hp]|30|40|50|60|70|100|125|
-|Protection rating IP54|I6|I6|I6|I7|I7|I8|I8|
-|Maximum cable size in terminals<br>|35 (2)|35 (2)|35 (2)|50 (1)|50 (1)|95 (3/0)|120 (4/0)|
-|(mains, motor) [mm<sup>2</sup>(AWG)]||||||||
-|**Output current 40 °C (104 °F) ambient temperature**||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th><th><strong>P55K</strong></th><th><strong>P75K</strong></th><th><strong>P90K</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>22</td><td>30</td><td>37</td><td>45</td><td>55</td><td>75</td><td>90</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>30</td><td>40</td><td>50</td><td>60</td><td>70</td><td>100</td><td>125</td></tr>
+<tr><td>Protection rating IP54</td><td>I6</td><td>I6</td><td>I6</td><td>I7</td><td>I7</td><td>I8</td><td>I8</td></tr>
+<tr><td>Maximum cable size in terminals (mains, motor) [mm<sup>2</sup> (AWG)]</td><td>35 (2)</td><td>35 (2)</td><td>35 (2)</td><td>50 (1)</td><td>50 (1)</td><td>95 (3/0)</td><td>120 (4/0)</td></tr>
+<tr><td colspan="8"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
 **Table 15: Mains Supply 3x380–480 V AC, 22–90 kW (30–125 hp), Enclosure Sizes I6–I8 - (continued)**
 
-|**Drive**|**P22K**|**P30K**|**P37K**|**P45K**|**P55K**|**P75K**|**P90K**|
-|---|---|---|---|---|---|---|---|
-|Continuous (3x380–440 V) [A]|44|61|73|90|106|147|177|
-|Intermittent (3x380–440 V) [A]|48.4|67.1|80.3|99|116.6|161.7|194.7|
-|Continuous (3x441–480 V) [A]|40|52|65|80|105|130|160|
-|Intermittent (3x441–480 V) [A]|44|57.2|71.5|88|115.5|143|176|
-|**Maximum input current**||||||||
-|Continuous (3x380–440 V) [A]|41.8|57|70.3|84.2|102.9|140.3|165.6|
-|Intermittent (3x380–440 V) [A]|46|62.7|77.4|92.6|113.1|154.3|182.2|
-|Continuous (3x441–480 V) [A]|36|49.2|60.6|72.5|88.6|120.9|142.7|
-|Intermittent (3x441–480 V) [A]|39.6|54.1|66.7|79.8|97.5|132.9|157|
-|Maximum mains fuses||See7.5|.5<br>Recommendation of Fuses||and Circuit Breakers<br>.|||
-|Estimated power loss [W], best<br>case/typical<sup>(1)</sup>|496|734|995|840|1099|1520|1781|
-|Weight enclosure protection rat-<br>ing IP54 [kg (lb)]|27 (59.5)|27 (59.5)|27 (59.5)|45 (99.2)|45 (99.2)|65 (143.3)|65 (143.3)|
-|Efficiency [%], best case/typical<sup>(2)</sup>|98|97.8|97.6|98.3|98.2|98.1|98.3|
-|**Output current 50 °C (122 °F) ambient temperature**||||||||
-|Continuous (3x380–440 V) [A]|35.2|48.8|58.4|63|74.2|102.9|123.9|
-|Intermittent (3x380–440 V) [A]|38.7|53.9|64.2|69.3|81.6|113.2|136.3|
-|Continuous (3x441–480 V) [A]|32|41.6|52|56|73.5|91|112|
-|Intermittent (3x441–480 V) [A]|35.2|45.8|57.2|61.6|80.9|100.1|123.2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th><th><strong>P55K</strong></th><th><strong>P75K</strong></th><th><strong>P90K</strong></th></tr>
+<tr><td>Continuous (3x380–440 V) [A]</td><td>44</td><td>61</td><td>73</td><td>90</td><td>106</td><td>147</td><td>177</td></tr>
+<tr><td>Intermittent (3x380–440 V) [A]</td><td>48.4</td><td>67.1</td><td>80.3</td><td>99</td><td>116.6</td><td>161.7</td><td>194.7</td></tr>
+<tr><td>Continuous (3x441–480 V) [A]</td><td>40</td><td>52</td><td>65</td><td>80</td><td>105</td><td>130</td><td>160</td></tr>
+<tr><td>Intermittent (3x441–480 V) [A]</td><td>44</td><td>57.2</td><td>71.5</td><td>88</td><td>115.5</td><td>143</td><td>176</td></tr>
+<tr><td colspan="8"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous (3x380–440 V) [A]</td><td>41.8</td><td>57</td><td>70.3</td><td>84.2</td><td>102.9</td><td>140.3</td><td>165.6</td></tr>
+<tr><td>Intermittent (3x380–440 V) [A]</td><td>46</td><td>62.7</td><td>77.4</td><td>92.6</td><td>113.1</td><td>154.3</td><td>182.2</td></tr>
+<tr><td>Continuous (3x441–480 V) [A]</td><td>36</td><td>49.2</td><td>60.6</td><td>72.5</td><td>88.6</td><td>120.9</td><td>142.7</td></tr>
+<tr><td>Intermittent (3x441–480 V) [A]</td><td>39.6</td><td>54.1</td><td>66.7</td><td>79.8</td><td>97.5</td><td>132.9</td><td>157</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="7">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], best case/typical<sup>(1)</sup></td><td>496</td><td>734</td><td>995</td><td>840</td><td>1099</td><td>1520</td><td>1781</td></tr>
+<tr><td>Weight enclosure protection rat-ing IP54 [kg (lb)]</td><td>27 (59.5)</td><td>27 (59.5)</td><td>27 (59.5)</td><td>45 (99.2)</td><td>45 (99.2)</td><td>65 (143.3)</td><td>65 (143.3)</td></tr>
+<tr><td>Efficiency [%], best case/typical<sup>(2)</sup></td><td>98</td><td>97.8</td><td>97.6</td><td>98.3</td><td>98.2</td><td>98.1</td><td>98.3</td></tr>
+<tr><td colspan="8"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x380–440 V) [A]</td><td>35.2</td><td>48.8</td><td>58.4</td><td>63</td><td>74.2</td><td>102.9</td><td>123.9</td></tr>
+<tr><td>Intermittent (3x380–440 V) [A]</td><td>38.7</td><td>53.9</td><td>64.2</td><td>69.3</td><td>81.6</td><td>113.2</td><td>136.3</td></tr>
+<tr><td>Continuous (3x441–480 V) [A]</td><td>32</td><td>41.6</td><td>52</td><td>56</td><td>73.5</td><td>91</td><td>112</td></tr>
+<tr><td>Intermittent (3x441–480 V) [A]</td><td>35.2</td><td>45.8</td><td>57.2</td><td>61.6</td><td>80.9</td><td>100.1</td><td>123.2</td></tr>
+</table>
+</div>
 
 _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power [consumptions are included. For power loss data according to EN 50598-2, refer to Efficiency Calculator in Danfoss MyDrive® Energy website.](https://energy.mydrive.danfoss.com/introduction?lang=en)_
 
@@ -235,38 +268,44 @@ _2) [Efficiency measured at nominal current. For energy efficiency class, see ch
 
 **Table 16: Mains Supply 3x525–600 V AC, 2.2–15 kW (3.0–20 hp), Enclosure Sizes H9–H10**
 
-|**Drive**|**P2K2**|**P3K0**|**P3K7**|**P5K5**|**P7K5**|**P11K**|**P15K**|
-|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|2.2|3.0|3.7|5.5|7.5|11|15|
-|Typical shaft output [hp]|3.0|4.0|5.0|7.5|10|15|20|
-|IP20/Open type|H9|H9|H9|H9|H9|H10|H10|
-|Maximum cable size in terminals<br>(mains, motor) [mm<sup>2</sup>(AWG)]|4 (10)|4 (10)|4 (10)|4 (10)|4 (10)|10 (8)|10 (8)|
-|**Output current 40 °C (104 °F) ambient temperature**||||||||
-|Continuous (3x525–550 V) [A]|4.1|5.2|6.4|9.5|11.5|19|23|
-|Intermittent (3x525–550 V) [A]|4.5|5.7|7.0|10.5|12.7|20.9|25.3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P2K2</strong></th><th><strong>P3K0</strong></th><th><strong>P3K7</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>2.2</td><td>3.0</td><td>3.7</td><td>5.5</td><td>7.5</td><td>11</td><td>15</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>3.0</td><td>4.0</td><td>5.0</td><td>7.5</td><td>10</td><td>15</td><td>20</td></tr>
+<tr><td>IP20/Open type</td><td>H9</td><td>H9</td><td>H9</td><td>H9</td><td>H9</td><td>H10</td><td>H10</td></tr>
+<tr><td>Maximum cable size in terminals (mains, motor) [mm<sup>2</sup> (AWG)]</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>4 (10)</td><td>10 (8)</td><td>10 (8)</td></tr>
+<tr><td colspan="8"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x525–550 V) [A]</td><td>4.1</td><td>5.2</td><td>6.4</td><td>9.5</td><td>11.5</td><td>19</td><td>23</td></tr>
+<tr><td>Intermittent (3x525–550 V) [A]</td><td>4.5</td><td>5.7</td><td>7.0</td><td>10.5</td><td>12.7</td><td>20.9</td><td>25.3</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
 **Table 16: Mains Supply 3x525–600 V AC, 2.2–15 kW (3.0–20 hp), Enclosure Sizes H9–H10 - (continued)**
 
-|**Drive**|**P2K2**|**P3K0**|**P3K7**|**P5K5**|**P7K5**|**P11K**|**P15K**|
-|---|---|---|---|---|---|---|---|
-|Continuous (3x551–600 V) [A]|3.9|4.9|6.1|9.0|11|18|22|
-|Intermittent (3x551–600 V) [A]|4.3|5.4|6.7|9.9|12.1|19.8|24.2|
-|**Maximum input current**||||||||
-|Continuous (3x525–550 V) [A]|3.7|5.1|5.0|8.7|11.9|16.5|22.5|
-|Intermittent (3x525–550 V) [A]|4.1|5.6|6.5|9.6|13.1|18.2|24.8|
-|Continuous (3x551–600 V) [A]|3.5|4.8|5.6|8.3|11.4|15.7|21.4|
-|Intermittent (3x551–600 V) [A]|3.9|5.3|6.2|9.2|12.5|17.3|23.6|
-|Maximum mains fuses|See 7.5.5<br>Re|commendatio|n of Fuses and|Circuit Breakers<br>.||||
-|Estimated power loss [W], best<br>case/typical<sup>(1)</sup>|65|90|110|132|180|216|294|
-|Weight enclosure protection rating<br>IP20/Open type [kg (lb)]|6.6 (14.6)|6.6 (14.6)|6.6 (14.6)|6.6 (14.6)|6.6 (14.6)|11.5 (25.3)|11.5 (25.3)|
-|Efficiency [%], best case/typical<sup>(2)</sup>|97.9|97|97.9|98.1|98.1|98.4|98.4|
-|**Output current 50 °C (122 °F) ambient temperature**||||||||
-|Continuous (3x525–550 V) [A]|2.9|3.6|4.5|6.7|8.1|13.3|16.1|
-|Intermittent (3x525–550 V) [A]|3.2|4.0|4.9|7.4|8.9|14.6|17.7|
-|Continuous (3x551–600 V) [A]|2.7|3.4|4.3|6.3|7.7|12.6|15.4|
-|Intermittent (3x551–600 V) [A]|3.0|3.7|4.7|6.9|8.5|13.9|16.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P2K2</strong></th><th><strong>P3K0</strong></th><th><strong>P3K7</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th><th><strong>P11K</strong></th><th><strong>P15K</strong></th></tr>
+<tr><td>Continuous (3x551–600 V) [A]</td><td>3.9</td><td>4.9</td><td>6.1</td><td>9.0</td><td>11</td><td>18</td><td>22</td></tr>
+<tr><td>Intermittent (3x551–600 V) [A]</td><td>4.3</td><td>5.4</td><td>6.7</td><td>9.9</td><td>12.1</td><td>19.8</td><td>24.2</td></tr>
+<tr><td colspan="8"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous (3x525–550 V) [A]</td><td>3.7</td><td>5.1</td><td>5.0</td><td>8.7</td><td>11.9</td><td>16.5</td><td>22.5</td></tr>
+<tr><td>Intermittent (3x525–550 V) [A]</td><td>4.1</td><td>5.6</td><td>6.5</td><td>9.6</td><td>13.1</td><td>18.2</td><td>24.8</td></tr>
+<tr><td>Continuous (3x551–600 V) [A]</td><td>3.5</td><td>4.8</td><td>5.6</td><td>8.3</td><td>11.4</td><td>15.7</td><td>21.4</td></tr>
+<tr><td>Intermittent (3x551–600 V) [A]</td><td>3.9</td><td>5.3</td><td>6.2</td><td>9.2</td><td>12.5</td><td>17.3</td><td>23.6</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="7">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], best case/typical<sup>(1)</sup></td><td>65</td><td>90</td><td>110</td><td>132</td><td>180</td><td>216</td><td>294</td></tr>
+<tr><td>Weight enclosure protection rating IP20/Open type [kg (lb)]</td><td>6.6 (14.6)</td><td>6.6 (14.6)</td><td>6.6 (14.6)</td><td>6.6 (14.6)</td><td>6.6 (14.6)</td><td>11.5 (25.3)</td><td>11.5 (25.3)</td></tr>
+<tr><td>Efficiency [%], best case/typical<sup>(2)</sup></td><td>97.9</td><td>97</td><td>97.9</td><td>98.1</td><td>98.1</td><td>98.4</td><td>98.4</td></tr>
+<tr><td colspan="8"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x525–550 V) [A]</td><td>2.9</td><td>3.6</td><td>4.5</td><td>6.7</td><td>8.1</td><td>13.3</td><td>16.1</td></tr>
+<tr><td>Intermittent (3x525–550 V) [A]</td><td>3.2</td><td>4.0</td><td>4.9</td><td>7.4</td><td>8.9</td><td>14.6</td><td>17.7</td></tr>
+<tr><td>Continuous (3x551–600 V) [A]</td><td>2.7</td><td>3.4</td><td>4.3</td><td>6.3</td><td>7.7</td><td>12.6</td><td>15.4</td></tr>
+<tr><td>Intermittent (3x551–600 V) [A]</td><td>3.0</td><td>3.7</td><td>4.7</td><td>6.9</td><td>8.5</td><td>13.9</td><td>16.9</td></tr>
+</table>
+</div>
 
 _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power [consumptions are included. For power loss data according to EN 50598-2, refer to Efficiency Calculator in Danfoss MyDrive® Energy website.](https://energy.mydrive.danfoss.com/introduction?lang=en)_
 
@@ -274,38 +313,44 @@ _2) [Efficiency measured at nominal current. For energy efficiency class, see ch
 
 **Table 17: Mains Supply 3x525–600 V AC, 18.5–90 kW (25–125 hp), Enclosure Sizes H6–H8**
 
-|**Drive**|**P18K**|**P22K**|**P30K**|**P37K**|**P45K**|**P55K**|**P75K**|**P90K**|
-|---|---|---|---|---|---|---|---|---|
-|Typical shaft output [kW]|18.5|22|30|37|45|55|75|90|
-|Typical shaft output [hp]|25|30|40|50|60|70|100|125|
-|IP20/Open type|H6|H6|H6|H7|H7|H7|H8|H8|
-|Maximum cable size in terminals<br>(mains, motor) [mm<sup>2</sup>(AWG)]|35 (2)|35 (2)|35 (2)|50 (1)|50 (1)|50 (1)|95 (0)|120 (4/0)|
-|**Output current 40 °C (104 °F) ambient temperature**|||||||||
-|Continuous (3x525–550 V) [A]|28|36|43|54|65|87|105|137|
-|Intermittent (3x525–550 V) [A]|30.8|39.6|47.3|59.4|71.5|95.7|115.5|150.7|
-|Continuous (3x551–600 V) [A]|27|34|41|52|62|83|100|131|
-|Intermittent (3x551–600 V) [A]|29.7|37.4|45.1|57.2|68.2|91.3|110|144.1|
-|**Maximum input current**|||||||||
-|Continuous (3x525–550 V) [A]|27|33.1|45.1|54.7|66.5|81.3|109|130.9|
-|Intermittent (3x525–550 V) [A]|29.7|36.4|49.6|60.1|73.1|89.4|119.9|143.9|
-|Continuous (3x551–600 V) [A]|25.7|31.5|42.9|52|63.3|77.4|103.8|124.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P18K</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th><th><strong>P55K</strong></th><th><strong>P75K</strong></th><th><strong>P90K</strong></th></tr>
+<tr><td>Typical shaft output [kW]</td><td>18.5</td><td>22</td><td>30</td><td>37</td><td>45</td><td>55</td><td>75</td><td>90</td></tr>
+<tr><td>Typical shaft output [hp]</td><td>25</td><td>30</td><td>40</td><td>50</td><td>60</td><td>70</td><td>100</td><td>125</td></tr>
+<tr><td>IP20/Open type</td><td>H6</td><td>H6</td><td>H6</td><td>H7</td><td>H7</td><td>H7</td><td>H8</td><td>H8</td></tr>
+<tr><td>Maximum cable size in terminals (mains, motor) [mm<sup>2</sup> (AWG)]</td><td>35 (2)</td><td>35 (2)</td><td>35 (2)</td><td>50 (1)</td><td>50 (1)</td><td>50 (1)</td><td>95 (0)</td><td>120 (4/0)</td></tr>
+<tr><td colspan="9"><strong>Output current 40 °C (104 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x525–550 V) [A]</td><td>28</td><td>36</td><td>43</td><td>54</td><td>65</td><td>87</td><td>105</td><td>137</td></tr>
+<tr><td>Intermittent (3x525–550 V) [A]</td><td>30.8</td><td>39.6</td><td>47.3</td><td>59.4</td><td>71.5</td><td>95.7</td><td>115.5</td><td>150.7</td></tr>
+<tr><td>Continuous (3x551–600 V) [A]</td><td>27</td><td>34</td><td>41</td><td>52</td><td>62</td><td>83</td><td>100</td><td>131</td></tr>
+<tr><td>Intermittent (3x551–600 V) [A]</td><td>29.7</td><td>37.4</td><td>45.1</td><td>57.2</td><td>68.2</td><td>91.3</td><td>110</td><td>144.1</td></tr>
+<tr><td colspan="9"><strong>Maximum input current</strong></td></tr>
+<tr><td>Continuous (3x525–550 V) [A]</td><td>27</td><td>33.1</td><td>45.1</td><td>54.7</td><td>66.5</td><td>81.3</td><td>109</td><td>130.9</td></tr>
+<tr><td>Intermittent (3x525–550 V) [A]</td><td>29.7</td><td>36.4</td><td>49.6</td><td>60.1</td><td>73.1</td><td>89.4</td><td>119.9</td><td>143.9</td></tr>
+<tr><td>Continuous (3x551–600 V) [A]</td><td>25.7</td><td>31.5</td><td>42.9</td><td>52</td><td>63.3</td><td>77.4</td><td>103.8</td><td>124.5</td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 
 **Table 17: Mains Supply 3x525–600 V AC, 18.5–90 kW (25–125 hp), Enclosure Sizes H6–H8 - (continued)**
 
-|**Drive**|**P18K**|**P22K**|**P30K**|**P37K**|**P45K**|**P55K**|**P75K**|**P90K**|
-|---|---|---|---|---|---|---|---|---|
-|Intermittent (3x551–600 V) [A]|28.3|34.6|47.2|57.2|69.6|85.1|114.2|137|
-|Maximum mains fuses|See 7.5.5<br>R|ecommenda|tion of Fuses|and Circuit|Breakers<br>.||||
-|Estimated power loss [W], best<br>case/typical<sup>(1)</sup>|385|458|542|597|727|1092|1380|1658|
-|Weight enclosure protection rat-<br>ing IP20/Open type [kg (lb)]|24.5 (54)|24.5 (54)|24.5 (54)|36 (79.3)|36 (79.3)|36 (79.3)|51 (112.4)|51 (112.4)|
-|Efficiency [%], best case/typical<sup>(2)</sup>|98.4|98.4|98.5|98.5|98.7|98.5|98.5|98.5|
-|**Output current 50 °C (122 °F) ambient temperature**|||||||||
-|Continuous (3x525–550 V) [A]|19.6|25.2|30.1|37.8|45.5|60.9|73.5|95.9|
-|Intermittent (3x525–550 V) [A]|21.6|27.7|33.1|41.6|50|67|80.9|105.5|
-|Continuous (3x551–600 V) [A]|18.9|23.8|28.7|36.4|43.3|58.1|70|91.7|
-|Intermittent (3x551–600 V) [A]|20.8|26.2|31.6|40|47.7|63.9|77|100.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>P18K</strong></th><th><strong>P22K</strong></th><th><strong>P30K</strong></th><th><strong>P37K</strong></th><th><strong>P45K</strong></th><th><strong>P55K</strong></th><th><strong>P75K</strong></th><th><strong>P90K</strong></th></tr>
+<tr><td>Intermittent (3x551–600 V) [A]</td><td>28.3</td><td>34.6</td><td>47.2</td><td>57.2</td><td>69.6</td><td>85.1</td><td>114.2</td><td>137</td></tr>
+<tr><td>Maximum mains fuses</td><td colspan="8">See 7.5.5 Recommendation of Fuses and Circuit Breakers.</td></tr>
+<tr><td>Estimated power loss [W], best case/typical <sup>(1)</sup></td><td>385</td><td>458</td><td>542</td><td>597</td><td>727</td><td>1092</td><td>1380</td><td>1658</td></tr>
+<tr><td>Weight enclosure protection rat-ing IP20/Open type [kg (lb)]</td><td>24.5 (54)</td><td>24.5 (54)</td><td>24.5 (54)</td><td>36 (79.3)</td><td>36 (79.3)</td><td>36 (79.3)</td><td>51 (112.4)</td><td>51 (112.4)</td></tr>
+<tr><td>Efficiency [%], best case/typical<sup>(2)</sup></td><td>98.4</td><td>98.4</td><td>98.5</td><td>98.5</td><td>98.7</td><td>98.5</td><td>98.5</td><td>98.5</td></tr>
+<tr><td colspan="9"><strong>Output current 50 °C (122 °F) ambient temperature</strong></td></tr>
+<tr><td>Continuous (3x525–550 V) [A]</td><td>19.6</td><td>25.2</td><td>30.1</td><td>37.8</td><td>45.5</td><td>60.9</td><td>73.5</td><td>95.9</td></tr>
+<tr><td>Intermittent (3x525–550 V) [A]</td><td>21.6</td><td>27.7</td><td>33.1</td><td>41.6</td><td>50</td><td>67</td><td>80.9</td><td>105.5</td></tr>
+<tr><td>Continuous (3x551–600 V) [A]</td><td>18.9</td><td>23.8</td><td>28.7</td><td>36.4</td><td>43.3</td><td>58.1</td><td>70</td><td>91.7</td></tr>
+<tr><td>Intermittent (3x551–600 V) [A]</td><td>20.8</td><td>26.2</td><td>31.6</td><td>40</td><td>47.7</td><td>63.9</td><td>77</td><td>100.9</td></tr>
+</table>
+</div>
 
 - _1) Applies for dimensioning of drive cooling. If the switching frequency is higher than the default setting, the power losses may increase. LCP and typical control card power [consumptions are included. For power loss data according to EN 50598-2, refer to Efficiency Calculator in Danfoss MyDrive® Energy website.](https://energy.mydrive.danfoss.com/introduction?lang=en)_
 
@@ -394,17 +439,20 @@ Number of analog inputs
 
 <span id="page-36"></span>
 
-|Terminal number|53, 54|
-|---|---|
-|Terminal 53 mode|Parameter16-61 Terminal 53 Setting: 1 = voltage, 0 = current|
-|Terminal 54 mode|Parameter16-63 Terminal 54 Setting: 1 = voltage, 0 = current|
-|Voltage level|0–10 V|
-|Input resistance, Ri|Approximately 10 kΩ|
-|Maximum voltage|20 V|
-|Current level|0/4–20 mA (scaleable)|
-|Input resistance, Ri|<500 Ω|
-|Maximum current|29 mA|
-|Resolution for analog inputs|10 bit|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Terminal number</td><td>53, 54</td></tr>
+<tr><td>Terminal 53 mode</td><td>Parameter 16-61 Terminal 53 Setting: 1 = voltage, 0 = current</td></tr>
+<tr><td>Terminal 54 mode</td><td>Parameter 16-63 Terminal 54 Setting: 1 = voltage, 0 = current</td></tr>
+<tr><td>Voltage level</td><td>0–10 V</td></tr>
+<tr><td>Input resistance, Ri</td><td>Approximately 10 kΩ</td></tr>
+<tr><td>Maximum voltage</td><td>20 V</td></tr>
+<tr><td>Current level</td><td>0/4–20 mA (scaleable)</td></tr>
+<tr><td>Input resistance, Ri</td><td>&lt;500 Ω</td></tr>
+<tr><td>Maximum current</td><td>29 mA</td></tr>
+<tr><td>Resolution for analog inputs</td><td>10 bit</td></tr>
+</table>
+</div>
 
 ### 5.2.7 Analog Outputs
 
@@ -421,13 +469,13 @@ _1) Terminals 42 and 45 can also be programmed as digital outputs._
 
 ### 5.2.8 Digital Output
 
-|Number of digital outputs||||2|
-|---|---|---|---|---|
-|**Terminals 42 and 45**|||||
-|Terminals number|||42, 45 (1)||
-|Voltage level at digital output|||17 V||
-|Maximum output current at digital output|||20 mA||
-|Maximum load at digital output|||1 kΩ||
+|Number of digital outputs||2|
+|---|---|---|
+|**Terminals 42 and 45**|||
+|Terminals number|42, 45 (1)||
+|Voltage level at digital output|17 V||
+|Maximum output current at digital output|20 mA||
+|Maximum load at digital output|1 kΩ||
 
 _1) Terminals 42 and 45 can also be programmed as analog output._
 
@@ -498,24 +546,28 @@ _3) UL applications 300 V AC 2 A._
 
 ### 5.2.13 Ambient Conditions
 
-|Enclosure protection rating|IP20/Open type, IP54|
-|---|---|
-|Enclosure kit available|IP21, TYPE 1|
-|Vibration test|1.0 g|
-|Maximum relative humidity|5–95% (IEC 60721-3-3; Class 3K3 (non-condensing)) during opera-<br>tion|
-|Aggressive environment (IEC 60721-3-3), coated (standard) enclo-<br>sure sizes H1–H5|Class 3C3|
-|Aggressive environment (IEC 60721-3-3), non-coated enclosure<br>sizes H6–H10|Class 3C2|
-|Aggressive environment (IEC 60721-3-3), coated (optional) enclo-<br>sure sizes H6–H10|Class 3C3|
-|Aggressive environment (IEC 60721-3-3), non-coated enclosure<br>sizes I2–I8|Class 3C2|
-|Test method according to IEC 60068-2-43 H2S (10 days)||
-|Ambient temperature|See maximum output current at 40/50 °C (104/122 °F) in_chapter_<br>_Electrical Data_.|
-|Minimum ambient temperature during full-scale operation|0 °C (32 °F)|
-|Minimum ambient temperature at reduced performance, enclo-<br>sure sizes H1–H5 and I2–I4|-20 °C (-4 °F)|
-|Minimum ambient temperature at reduced performance, enclo-<br>sure sizes H6–H10 and I6–I8|-10 °C (14 °F)|
-|Temperature during storage/transport|-30 to +65/70 °C (-22 to +149/158°F)|
-|Maximum altitude above sea level without derating|1000 m (3281 ft)|
-|Maximum altitude above sea level with derating|3000 m (9843 ft)|
-|Energy efficiency class<sup>(1)</sup>|IE2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>5.2.13 <strong>Ambient Conditions</strong></td><td></td></tr>
+<tr><td>Enclosure protection rating</td><td>IP20/Open type, IP54</td></tr>
+<tr><td>Enclosure kit available</td><td>IP21, TYPE 1</td></tr>
+<tr><td>Vibration test</td><td>1.0 g</td></tr>
+<tr><td>Maximum relative humidity</td><td>5–95% (IEC 60721-3-3; Class 3K3 (non-condensing)) during opera-tion</td></tr>
+<tr><td>Aggressive environment (IEC 60721-3-3), coated (standard) enclo-sure sizes H1–H5</td><td>Class 3C3</td></tr>
+<tr><td>Aggressive environment (IEC 60721-3-3), non-coated enclosure sizes H6–H10</td><td>Class 3C2</td></tr>
+<tr><td>Aggressive environment (IEC 60721-3-3), coated (optional) enclo-sure sizes H6–H10</td><td>Class 3C3</td></tr>
+<tr><td>Aggressive environment (IEC 60721-3-3), non-coated enclosure sizes I2–I8</td><td>Class 3C2</td></tr>
+<tr><td>Test method according to IEC 60068-2-43 H2S (10 days)</td><td></td></tr>
+<tr><td>Ambient temperature</td><td>See maximum output current at 40/50 °C (104/122 °F) in chapter Electrical Data.</td></tr>
+<tr><td>Minimum ambient temperature during full-scale operation</td><td>0 °C (32 °F)</td></tr>
+<tr><td>Minimum ambient temperature at reduced performance, enclo-sure sizes H1–H5 and I2–I4</td><td>-20 °C (-4 °F)</td></tr>
+<tr><td>Minimum ambient temperature at reduced performance, enclo-sure sizes H6–H10 and I6–I8</td><td>-10 °C (14 °F)</td></tr>
+<tr><td>Temperature during storage/transport</td><td>-30 to +65/70 °C (-22 to +149/158°F)</td></tr>
+<tr><td>Maximum altitude above sea level without derating</td><td>1000 m (3281 ft)</td></tr>
+<tr><td>Maximum altitude above sea level with derating</td><td>3000 m (9843 ft)</td></tr>
+<tr><td>Energy efficiency class <sup>(1)</sup></td><td>IE2</td></tr>
+</table>
+</div>
 
 _1) Determined according to EN 50598-2 at:_
 
@@ -533,24 +585,27 @@ _1) Determined according to EN 50598-2 at:_
 
 **Table 18: Shipping Dimensions**
 
-|**Enclosure**<br>|**Power [kW (hp)**|**]**||**Protection**<br>|**Maximum**<br>|**Height**|**Width**|**Depth**|
-|---|---|---|---|---|---|---|---|---|
-|**size**|**3x200–240 V**|**3x380–480 V**|**3x525–600 V**|**rating**|**weight**<br>**[kg (lb)]**|**[mm (in)]**|**[mm (in)]**|**[mm (in)]**|
-|**H1**|0.25–1.5<br>(0.33–2.0)|0.37–1.5<br>(0.5–2.0)|–|IP20/Open<br>type|2.1 (4.6)|265 (10.4)|230 (9.1)|135 (5.3)|
-|**H2**|2.2 (3.0)|2.2–4.0<br>(3.0–5.5)|–|IP20/Open<br>type|3.4 (7.5)|300 (11.8)|265 (10.4)|155 (6.1)|
-|**H3**|3.7 (5.0)|5.5–7.5<br>(7.5–10)|–|IP20/Open<br>type|4.5 (9.9)|280 (11)|155 (6.1)|320 (12.6)|
-|**H4**|5.5–7.5<br>(7.5–10)|11–15<br>(15–20)|–|IP20/Open<br>type|7.9 (17.4)|380 (15)|200 (7.9)|315 (12.4)|
-|**H5**|11 (15)|18.5–22<br>(25–30)|–|IP20/Open<br>type|9.5 (20.9)|395 (15.6)|233 (9.2)|380 (15)|
-|**H6**|15–18.5<br>(20–25)|30–45<br>(40–60)|18.5–30<br>(25–40)|IP20/Open<br>type|24.5 (54)|850 (33.5)|370 (15.6)|460 (18.1)|
-|**H7**|22–30<br>(30–40)|55–75<br>(75–100)|37–55<br>(50–75)|IP20/Open<br>type|36 (79.4)|850 (33.5)|410 (16.1)|540 (21.3)|
-|**H8**|37–45<br>(50–60)|90 (125)|75–90<br>(100–125)|IP20/Open<br>type|51 (112.4)|850 (33.5)|490 (19.3)|490 (19.3)|
-|**H9**|–|–|2.2–7.5<br>(3.0–10)|IP20/Open<br>type|6.6 (14.6)|380 (15)|290 (11.4)|200 (7.9)|
-|**H10**|–|–|11–15<br>(15–20)|IP20/Open<br>type|11.5 (25.4)|500 (19.7)|330 (13)|350 (13.8)|
-|**I2**|–|0.75–4.0<br>(1.0–5.0)|–|IP54|6.1 (13.4)|310 (12.2)|205 (8.1)|435 (17.1)|
-|**I3**|–|5.5–7.5<br>(7.5–10)|–|IP54|7.8 (17.2)|325 (12.8)|230 (9.1)|480 (18.9)|
-|**I4**|–|11–18.5<br>(15–25)|–|IP54|13.8 (30.4)|390 (15.4)|295 (11.6)|635 (25)|
-|**I6**|–|22–37<br>(30–50)|–|IP54|28.3 (62.4)|850 (33.5)|370 (15.6)|460 (18.1)|
-|**I7**|–|45–55<br>(60–70)|–|IP54|41.5 (91.5)|850 (33.5)|410 (16.1)|540 (21.3)|
-|**I8**|–|75–90<br>(100–125)|–|IP54|60.5 (133.4)|950 (37.4)|490 (19.3)|490 (19.3)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Enclosure size</strong></th><th colspan="3"><strong>Power [kW (hp)]</strong></th><th rowspan="2"><strong>Protection rating</strong></th><th rowspan="2"><strong>Maximum weight</strong><br><strong>[kg (lb)]</strong></th><th rowspan="2"><strong>Height [mm (in)]</strong></th><th rowspan="2"><strong>Width</strong><br><strong>[mm (in)]</strong></th><th rowspan="2"><strong>Depth [mm (in)]</strong></th></tr>
+<tr><td><strong>3x200–240 V</strong></td><td><strong>3x380–480 V</strong></td><td><strong>3x525–600 V</strong></td></tr>
+<tr><td><strong>H1</strong></td><td>0.25–1.5 (0.33–2.0)</td><td>0.37–1.5 (0.5–2.0)</td><td>–</td><td>IP20/Open type</td><td>2.1 (4.6)</td><td>265 (10.4)</td><td>230 (9.1)</td><td>135 (5.3)</td></tr>
+<tr><td><strong>H2</strong></td><td>2.2 (3.0)</td><td>2.2–4.0 (3.0–5.5)</td><td>–</td><td>IP20/Open type</td><td>3.4 (7.5)</td><td>300 (11.8)</td><td>265 (10.4)</td><td>155 (6.1)</td></tr>
+<tr><td><strong>H3</strong></td><td>3.7 (5.0)</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>IP20/Open type</td><td>4.5 (9.9)</td><td>280 (11)</td><td>155 (6.1)</td><td>320 (12.6)</td></tr>
+<tr><td><strong>H4</strong></td><td>5.5–7.5 (7.5–10)</td><td>11–15<br>(15–20)</td><td>–</td><td>IP20/Open type</td><td>7.9 (17.4)</td><td>380 (15)</td><td>200 (7.9)</td><td>315 (12.4)</td></tr>
+<tr><td><strong>H5</strong></td><td>11 (15)</td><td>18.5–22 (25–30)</td><td>–</td><td>IP20/Open type</td><td>9.5 (20.9)</td><td>395 (15.6)</td><td>233 (9.2)</td><td>380 (15)</td></tr>
+<tr><td><strong>H6</strong></td><td>15–18.5 (20–25)</td><td>30–45<br>(40–60)</td><td>18.5–30 (25–40)</td><td>IP20/Open type</td><td>24.5 (54)</td><td>850 (33.5)</td><td>370 (15.6)</td><td>460 (18.1)</td></tr>
+<tr><td><strong>H7</strong></td><td>22–30<br>(30–40)</td><td>55–75 (75–100)</td><td>37–55<br>(50–75)</td><td>IP20/Open type</td><td>36 (79.4)</td><td>850 (33.5)</td><td>410 (16.1)</td><td>540 (21.3)</td></tr>
+<tr><td><strong>H8</strong></td><td>37–45<br>(50–60)</td><td>90 (125)</td><td>75–90 (100–125)</td><td>IP20/Open type</td><td>51 (112.4)</td><td>850 (33.5)</td><td>490 (19.3)</td><td>490 (19.3)</td></tr>
+<tr><td><strong>H9</strong></td><td>–</td><td>–</td><td>2.2–7.5 (3.0–10)</td><td>IP20/Open type</td><td>6.6 (14.6)</td><td>380 (15)</td><td>290 (11.4)</td><td>200 (7.9)</td></tr>
+<tr><td><strong>H10</strong></td><td>–</td><td>–</td><td>11–15<br>(15–20)</td><td>IP20/Open type</td><td>11.5 (25.4)</td><td>500 (19.7)</td><td>330 (13)</td><td>350 (13.8)</td></tr>
+<tr><td><strong>I2</strong></td><td>–</td><td>0.75–4.0 (1.0–5.0)</td><td>–</td><td>IP54</td><td>6.1 (13.4)</td><td>310 (12.2)</td><td>205 (8.1)</td><td>435 (17.1)</td></tr>
+<tr><td><strong>I3</strong></td><td>–</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>IP54</td><td>7.8 (17.2)</td><td>325 (12.8)</td><td>230 (9.1)</td><td>480 (18.9)</td></tr>
+<tr><td><strong>I4</strong></td><td>–</td><td>11–18.5 (15–25)</td><td>–</td><td>IP54</td><td>13.8 (30.4)</td><td>390 (15.4)</td><td>295 (11.6)</td><td>635 (25)</td></tr>
+<tr><td><strong>I6</strong></td><td>–</td><td>22–37<br>(30–50)</td><td>–</td><td>IP54</td><td>28.3 (62.4)</td><td>850 (33.5)</td><td>370 (15.6)</td><td>460 (18.1)</td></tr>
+<tr><td><strong>I7</strong></td><td>–</td><td>45–55<br>(60–70)</td><td>–</td><td>IP54</td><td>41.5 (91.5)</td><td>850 (33.5)</td><td>410 (16.1)</td><td>540 (21.3)</td></tr>
+<tr><td><strong>I8</strong></td><td>–</td><td>75–90 (100–125)</td><td>–</td><td>IP54</td><td>60.5 (133.4)</td><td>950 (37.4)</td><td>490 (19.3)</td><td>490 (19.3)</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>

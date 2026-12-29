@@ -4,54 +4,60 @@
 
 **Table 88: Abbreviations and Symbols**
 
-|°C|Degrees Celsius|
-|---|---|
-|°F|Degrees Fahrenheit|
-|A|Ampere/AMP|
-|AC|Alternating current|
-|AWG|American wire gauge|
-|AMA|Automatic motor adaptation|
-|DC|Direct current|
-|D-TYPE|Drive dependent|
-|EMC|Electro-magnetic compatibility|
-|ETR|Electronic thermal relay|
-|fM,N|Nominal motor frequency|
-|g|Gram|
-|Hz|Hertz|
-|hp|Horsepower|
-|ILIM|Current limit|
-|IINV|Rated inverter output current|
-|IM,N|Nominal motor current|
-|IVLT,MAX|Maximum output current|
-|IVLT,N|Rated output current supplied by the drive|
-|kg|Kilogram|
-|kHz|Kilohertz|
-|LCP|Local control panel|
-|m|Meter|
-|mH|Millihenry inductance|
-|mA|Milliampere|
-|ms|Millisecond|
-|min|Minute|
-|MCT|Motion control tool|
-|nF|Nanofarad|
-|Nm|Newton meter|
-|ns|Synchronous motor speed|
-|PM,N|Nominal motor power|
-|PELV|Protective extra low voltage|
-|PCB|Printed circuit board|
-|PM motor|Permanent magnet motor|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>°C</td><td>Degrees Celsius</td></tr>
+<tr><td>°F</td><td>Degrees Fahrenheit</td></tr>
+<tr><td>A</td><td>Ampere/AMP</td></tr>
+<tr><td>AC</td><td>Alternating current</td></tr>
+<tr><td>AWG</td><td>American wire gauge</td></tr>
+<tr><td>AMA</td><td>Automatic motor adaptation</td></tr>
+<tr><td>DC</td><td>Direct current</td></tr>
+<tr><td>D-TYPE</td><td>Drive dependent</td></tr>
+<tr><td>EMC</td><td>Electro-magnetic compatibility</td></tr>
+<tr><td>ETR</td><td>Electronic thermal relay</td></tr>
+<tr><td>fM,N</td><td>Nominal motor frequency</td></tr>
+<tr><td>g</td><td>Gram</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>hp</td><td>Horsepower</td></tr>
+<tr><td>ILIM</td><td>Current limit</td></tr>
+<tr><td>IINV</td><td>Rated inverter output current</td></tr>
+<tr><td>IM,N</td><td>Nominal motor current</td></tr>
+<tr><td>IVLT,MAX</td><td>Maximum output current</td></tr>
+<tr><td>IVLT,N</td><td>Rated output current supplied by the drive</td></tr>
+<tr><td>kg</td><td>Kilogram</td></tr>
+<tr><td>kHz</td><td>Kilohertz</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>m</td><td>Meter</td></tr>
+<tr><td>mH</td><td>Millihenry inductance</td></tr>
+<tr><td>mA</td><td>Milliampere</td></tr>
+<tr><td>ms</td><td>Millisecond</td></tr>
+<tr><td>min</td><td>Minute</td></tr>
+<tr><td>MCT</td><td>Motion control tool</td></tr>
+<tr><td>nF</td><td>Nanofarad</td></tr>
+<tr><td>Nm</td><td>Newton meter</td></tr>
+<tr><td>ns</td><td>Synchronous motor speed</td></tr>
+<tr><td>PM,N</td><td>Nominal motor power</td></tr>
+<tr><td>PELV</td><td>Protective extra low voltage</td></tr>
+<tr><td>PCB</td><td>Printed circuit board</td></tr>
+<tr><td>PM motor</td><td>Permanent magnet motor</td></tr>
+</table>
+</div>
 
 <span id="page-144"></span>
 
 **Table 88: Abbreviations and Symbols - (continued)**
 
-|Regen|Regenerative terminals|
-|---|---|
-|RPM|Revolutions per minute|
-|s|Second|
-|TLIM|Torque limit|
-|UM,N|Nominal motor voltage|
-|V|Volts|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Regen</td><td>Regenerative terminals</td></tr>
+<tr><td>RPM</td><td>Revolutions per minute</td></tr>
+<tr><td>s</td><td>Second</td></tr>
+<tr><td>TLIM</td><td>Torque limit</td></tr>
+<tr><td>UM,N</td><td>Nominal motor voltage</td></tr>
+<tr><td>V</td><td>Volts</td></tr>
+</table>
+</div>
 
 ## 12.2 Definitions
 
@@ -83,9 +89,12 @@ Functions are divided into 2 groups. Functions in group 1 have higher priority t
 
 **Table 89: Function Groups**
 
-|Group 1|Reset, coast stop, reset and coast stop, quick stop, DC brake, stop, and [_Off_].|
-|---|---|
-|Group 2|Start, pulse start, reversing, start reversing, jog, and freeze output.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Group 1</td><td>Reset, coast stop, reset and coast stop, quick stop, DC brake, stop, and [Off].</td></tr>
+<tr><td>Group 2</td><td>Start, pulse start, reversing, start reversing, jog, and freeze output.</td></tr>
+</table>
+</div>
 
 ### 12.2.3 Motor
 

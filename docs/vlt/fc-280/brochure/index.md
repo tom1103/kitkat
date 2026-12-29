@@ -443,17 +443,15 @@ D’autres options et la charge client peuvent accroître les pertes de 30 W max
 
 ###### Dimensions et poids
 
-|**Boîtier IP20**||||**K1**||||**K2**|**K3**|**K4**|**K5**||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||**Monophasé 200-240 V**|0,37|0,55|0,75|1,1|1,|5|2,2|||||
-|**Puissance**<br>**[kW]**|**Triphasé 200-240 V**|0,37|0,55|0,75|1,1|1,|5|2,2|3,7||||
-||**Triphasé 380-480 V**|0,37|0,55|0,75|1,1|1,5|2,2|3<br>4<br>5,5|7,5|11<br>15|18,5|22|
-||**Hauteur A**|||210||||272,5|272,5|320|410||
-|**Dimensions**<br>**[mm]**|**Largeur B**|||75||||90|115|135|150||
-||**Profondeur C**|||168||||168|168|245|245||
-|**Trous de**|**a**|||198||||260|260|297,5|390||
-|**fixation**|**f**|||60||||70|90|105|120||
-|**Poids [kg]**|**IP20**|||2,3|||2,5|3,6|4,1|9,4<br>9,5|12,3<br>|12,5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier IP20</strong></th><th><strong>K1</strong></th><th><strong>K2</strong></th><th><strong>K3</strong></th><th><strong>K4</strong></th><th><strong>K5</strong></th></tr>
+<tr><td><strong>Puissance [kW]</strong></td><td rowspan="4"><strong>Monophasé 200-240 V</strong> 0,37 0,55 0,75 1,1 1,5 <strong>Triphasé 200-240 V</strong> 0,37 0,55 0,75 1,1 1,5 <strong>Triphasé 380-480 V</strong> 0,37 0,55 0,75 1,1 1,5 2,2 <strong>Hauteur A</strong> 210<br><strong>Largeur B</strong> 75<br><strong>Profondeur C</strong> 168<br><strong>a</strong> 198<br><strong>f</strong> 60<br><strong>IP20</strong> 2,3 2,5</td><td rowspan="4">2,2<br>2,2<br>3 4 5,5 272,5<br>90<br>168<br>260<br>70<br>3,6</td><td rowspan="4">3,7 7,5 272,5 115 168 260 90 4,1</td><td rowspan="4">11 15 320 135 245 297,5 105 9,4 9,5</td><td rowspan="4">18,5 22 410 150 245 390 120 12,3 12,5</td></tr>
+<tr><td><strong>Dimensions [mm]</strong></td></tr>
+<tr><td><strong>Trous de ﬁxation</strong></td></tr>
+<tr><td><strong>Poids [kg]</strong></td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>
 

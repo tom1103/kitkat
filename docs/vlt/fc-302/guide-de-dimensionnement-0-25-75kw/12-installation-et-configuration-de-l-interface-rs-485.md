@@ -20,10 +20,13 @@ Terminer chaque segment aux deux extrémités, à l'aide du commutateur de termi
 
 Il est important de disposer d'une mise à la terre de faible impédance du blindage à chaque nœud, y compris à hautes fréquences. Relier alors une grande surface du blindage à la terre, par exemple à l'aide d'un étrier de serrage ou d'un presse-étoupe conducteur. Il peut être nécessaire d'appliquer des câbles d'égalisation de potentiel pour maintenir le même potentiel de terre dans tout le réseau, en particulier dans les installations comportant des câbles longs. Pour éviter toute disparité d'impédance, utiliser toujours le même type de câble dans l'ensemble du réseau. Lors du raccordement d'un moteur au variateur de fréquence, utiliser toujours un câble de moteur blindé.
 
-|**Câble**|**Paire torsadée blindée (STP)**|
-|---|---|
-|Impédance [Ω]|120|
-|Longueur de câble [m]|1 200 max. (y compris les câbles de dérivation)<br>500 max. de station à station|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Câble</strong></th><th><strong>Paire torsadée blindée (STP)</strong></th></tr>
+<tr><td>Impédance [Ω]</td><td>120</td></tr>
+<tr><td>Longueur de câble [m]</td><td>1 200 max. (y compris les câbles de dérivation)<br>500 max. de station à station</td></tr>
+</table>
+</div>
 
 **Tableau 12.1 Câble : spécifications**
 
@@ -95,12 +98,15 @@ Chaque caractère transmis commence par un bit de départ. Ensuite, 8 bits de do
 
 Définir les paramètres suivants pour activer le protocole FC du variateur de fréquence.
 
-|**Numéro duparamètre**|**Réglage**|
-|---|---|
-|8-30 Protocole|FC|
-|8-31 Adresse|1-126|
-|8-32 Vit. Trans.port FC|2400-115200|
-|8-33 Parité/bits arrêt|Parité à nombre pair, 1 bit d'arrêt<br>(défaut)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro du paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>8-30 Protocole</td><td>FC</td></tr>
+<tr><td>8-31 Adresse</td><td>1-126</td></tr>
+<tr><td>8-32 Vit. Trans. port FC</td><td>2400-115200</td></tr>
+<tr><td>8-33 Parité/bits arrêt</td><td>Parité à nombre pair, 1 bit d'arrêt (défaut)</td></tr>
+</table>
+</div>
 
 **Tableau 12.2 Paramètres du protocole FC**
 
@@ -128,11 +134,13 @@ Un octet de contrôle des données (BCC) termine le télégramme.
 
 La longueur du télégramme comprend le nombre d'octets de données auquel s'ajoutent l'octet d'adresse ADR et l'octet de contrôle des données BCC.
 
-|4 octets de données|LGE = 4 + 1 + 1 = 6 octets|
-|---|---|
-|12 octets de données|LGE = 12 + 1 + 1 = 14 octets|
-|Télégrammes contenant des|10<sup>1)</sup>+ n octets|
-|textes||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>4 octets de données</td><td>LGE = 4 + 1 + 1 = 6 octets</td></tr>
+<tr><td>12 octets de données</td><td>LGE = 12 + 1 + 1 = 14 octets</td></tr>
+<tr><td>Télégrammes contenant des textes</td><td>10<sup>1)</sup> + n octets</td></tr>
+</table>
+</div>
 
 **Tableau 12.3 Longueur des télégrammes**
 
@@ -228,32 +236,38 @@ S'il est impossible d'exécuter l'ordre, le suiveur envoie cette réponse :
 
 - et publie le message d'erreur suivant dans la valeur de paramètre (PWE) :
 
-|**PWE bas**<br>**(Hex)**|**Message d'erreur**|
-|---|---|
-|0|Le numéro deparamètre utilisé n'existepas|
-|1|Aucun accès en écriture auparamètre défini|
-|2|La valeur des données dépasse les limites du<br>paramètre|
-|3|L'indice utilisé n'existepas|
-|4|Leparamètre n'estpas de type tableau|
-|5|Le type de données ne correspond pas au<br>paramètre défini|
-|11|La modification des données dans le paramètre<br>défini n'est pas possible dans l'état actuel du<br>variateur de fréquence. Certains paramètres ne<br>peuvent être modifiésqu'avec le moteur à l'arrêt.|
-|82|Aucun accès du bus auparamètre défini|
-|83|La modification des données est impossible car les<br>réglages d'usine ont été sélectionnés|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>PWE bas (Hex)</strong></th><th><strong>Message d'erreur</strong></th></tr>
+<tr><td>0</td><td>Le numéro de paramètre utilisé n'existe pas</td></tr>
+<tr><td>1</td><td>Aucun accès en écriture au paramètre défini</td></tr>
+<tr><td>2</td><td>La valeur des données dépasse les limites du paramètre</td></tr>
+<tr><td>3</td><td>L'indice utilisé n'existe pas</td></tr>
+<tr><td>4</td><td>Le paramètre n'est pas de type tableau</td></tr>
+<tr><td>5</td><td>Le type de données ne correspond pas au paramètre défini</td></tr>
+<tr><td>11</td><td>La modification des données dans le paramètre défini n'est pas possible dans l'état actuel du variateur de fréquence. Certains paramètres ne peuvent être modifiés qu'avec le moteur à l'arrêt.</td></tr>
+<tr><td>82</td><td>Aucun accès du bus au paramètre défini</td></tr>
+<tr><td>83</td><td>La modification des données est impossible car les réglages d'usine ont été sélectionnés</td></tr>
+</table>
+</div>
 
 **Tableau 12.6 Rapports d'erreur des valeurs de paramètre**
 
 ### 12.7.8 Numéro de paramètre (PNU)
 
-|**Bit n**|**°**|||**Ordre deparamètre**|
-|---|---|---|---|---|
-|15|14|13|12||
-|0|0|0|0|Pas d'ordre|
-|0|0|0|1|Lire valeur duparamètre|
-|0|0|1|0|Écrire valeur duparamètre en RAM (mot)|
-|0|0|1|1|Écrire valeur du paramètre en RAM (mot<br>double)|
-|1|1|0|1|Écrire valeur du paramètre en RAM et<br>EEPROM (mot double)|
-|1|1|1|0|Écrire valeur du paramètre en RAM et<br>EEPROM (mot)|
-|1|1|1|1|Lire/écrire texte|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Bit n°</strong></th><th><strong>Ordre de paramètre</strong></th></tr>
+<tr><td>15</td><td>14</td><td>13</td><td>12</td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>Pas d'ordre</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Lire valeur du paramètre</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Écrire valeur du paramètre en RAM (mot)</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>Écrire valeur du paramètre en RAM (mot double)</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>Écrire valeur du paramètre en RAM et EEPROM (mot double)</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>Écrire valeur du paramètre en RAM et EEPROM (mot)</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Lire/écrire texte</td></tr>
+</table>
+</div>
 
 Les bits n° 0 à 11 sont utilisés pour le transfert des numéros de paramètre. La fonction du paramètre concerné est définie dans la description des paramètres dans le Guide de programmation.
 
@@ -263,14 +277,17 @@ L'indice est utilisé avec le numéro de paramètre pour l'accès lecture/écrit
 
 **Tableau 12.4 Ordres de paramètres Maître** ⇒ **Suiveur**
 
-|**Bit n°**||||**Réponse**|
-|---|---|---|---|---|
-|15|14|13|12||
-|0|0|0|0|Pas de réponse|
-|0|0|0|1|Valeur duparamètre transmise (mot)|
-|0|0|1|0|Valeur du paramètre transmise (mot<br>double)|
-|0|1|1|1|Ordre impossible à exécuter|
-|1|1|1|1|Texte transmis|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Bit n°</strong></th><th><strong>Réponse</strong></th></tr>
+<tr><td>15</td><td>14</td><td>13</td><td>12</td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>Pas de réponse</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Valeur du paramètre transmise (mot)</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Valeur du paramètre transmise (mot double)</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>Ordre impossible à exécuter</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Texte transmis</td></tr>
+</table>
+</div>
 
 Seul l'octet de poids faible est utilisé comme un indice.
 
@@ -294,18 +311,21 @@ Afin de pouvoir lire un texte via le bloc PWE, régler l'ordre de paramètre (AK
 
 Non signé signifie que le télégramme ne comporte pas de signe.
 
-|**Types de données**|**Description**|
-|---|---|
-|3|Nombre entier 16 bits|
-|4|Nombre entier 32 bits|
-|5|Non signé 8 bits|
-|6|Non signé 16 bits|
-|7|Non signé 32 bits|
-|9|Séquence de texte|
-|10|Chaîne d'octets|
-|13|Différence de temps|
-|33|Réservé|
-|35|Séquence de bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Types de données</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Nombre entier 16 bits</td></tr>
+<tr><td>4</td><td>Nombre entier 32 bits</td></tr>
+<tr><td>5</td><td>Non signé 8 bits</td></tr>
+<tr><td>6</td><td>Non signé 16 bits</td></tr>
+<tr><td>7</td><td>Non signé 32 bits</td></tr>
+<tr><td>9</td><td>Séquence de texte</td></tr>
+<tr><td>10</td><td>Chaîne d'octets</td></tr>
+<tr><td>13</td><td>Différence de temps</td></tr>
+<tr><td>33</td><td>Réservé</td></tr>
+<tr><td>35</td><td>Séquence de bits</td></tr>
+</table>
+</div>
 
 **Tableau 12.7 Types de données pris en charge**
 
@@ -331,26 +351,29 @@ Certains paramètres contiennent du texte qui peut être écrit via le bus séri
 
 0,00 s ⇒ indice de conversion -2 0 ms ⇒ indice de conversion -3 0,00 ms ⇒ indice de conversion -5
 
-|**Indice de conversion**|**Facteur de conversion**|
-|---|---|
-|100||
-|75||
-|74||
-|67||
-|6|1000000|
-|5|100000|
-|4|10000|
-|3|1000|
-|2|100|
-|1|10|
-|0|1|
-|-1|0,1|
-|-2|0,01|
-|-3|0,001|
-|-4|0,0001|
-|-5|0,00001|
-|-6|0,000001|
-|-7|0,0000001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de conversion</strong></th><th><strong>Facteur de conversion</strong></th></tr>
+<tr><td>100</td><td></td></tr>
+<tr><td>75</td><td></td></tr>
+<tr><td>74</td><td></td></tr>
+<tr><td>67</td><td></td></tr>
+<tr><td>6</td><td>1000000</td></tr>
+<tr><td>5</td><td>100000</td></tr>
+<tr><td>4</td><td>10000</td></tr>
+<tr><td>3</td><td>1000</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0,1</td></tr>
+<tr><td>-2</td><td>0,01</td></tr>
+<tr><td>-3</td><td>0,001</td></tr>
+<tr><td>-4</td><td>0,0001</td></tr>
+<tr><td>-5</td><td>0,00001</td></tr>
+<tr><td>-6</td><td>0,000001</td></tr>
+<tr><td>-7</td><td>0,0000001</td></tr>
+</table>
+</div>
 
 **Tableau 12.8 Tableau de conversion**
 
@@ -358,12 +381,13 @@ Certains paramètres contiennent du texte qui peut être écrit via le bus séri
 
 Le bloc de mots de process est divisé en deux blocs, chacun de 16 bits, qui apparaissent toujours dans l'ordre indiqué.
 
-|**PCD 1**|**PCD 2**|
-|---|---|
-|Télégramme de contrôle (maître⇒mot de|Référence-valeur|
-|contrôle suiveur)||
-|Télégramme de contrôle (suiveur⇒maître)|Fréquence de|
-|mot d'état|sortie actuelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>PCD 1</strong></th><th><strong>PCD 2</strong></th></tr>
+<tr><td>Télégramme de contrôle (maître⇒mot de contrôle suiveur)</td><td>Référence-valeur</td></tr>
+<tr><td>Télégramme de contrôle (suiveur⇒maître) mot d'état</td><td>Fréquence de sortie actuelle</td></tr>
+</table>
+</div>
 
 **Tableau 12.9 Mots de process (PCD)**
 
@@ -481,12 +505,15 @@ La référence du bus est généralement utilisée pour commander la vitesse. Il
 
 Pour activer le Modbus RTU sur le variateur de fréquence, régler les paramètres suivants :
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|8-30 Protocole|Modbus RTU|
-|8-31 Adresse|1-247|
-|8-32 Vit. transmission|2400-115200|
-|8-33 Parité/bits arrêt|Parité à nombre pair, 1 bit d'arrêt<br>(défaut)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>8-30 Protocole</td><td>Modbus RTU</td></tr>
+<tr><td>8-31 Adresse</td><td>1-247</td></tr>
+<tr><td>8-32 Vit. transmission</td><td>2400-115200</td></tr>
+<tr><td>8-33 Parité/bits arrêt</td><td>Parité à nombre pair, 1 bit d'arrêt (défaut)</td></tr>
+</table>
+</div>
 
 **Tableau 12.10 Paramètres du Modbus RTU**
 
@@ -496,27 +523,33 @@ Pour activer le Modbus RTU sur le variateur de fréquence, régler les paramètr
 
 Les contrôleurs sont configurés pour communiquer sur le réseau Modbus à l'aide du mode RTU (terminal distant) ; chaque octet d'un message contient 2 caractères de 4 bits hexadécimaux. Le format de chaque octet est indiqué dans le Tableau 12.11.
 
-|**Bit de**|**Octet de données**|**Arrêt/**|**Arrêt**|
-|---|---|---|---|
-|**déma-**||**parité**||
-|**rrage**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit de déma-rrage</strong></th><th colspan="8"><strong>Octet de données</strong></th><th><strong>Arrêt/parité</strong></th><th><strong>Arrêt</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 **Tableau 12.11 Format de chaque octet**
 
-|Système de<br>codage|Binaire 8 bits, hexadécimal 0-9, A-F. Deux<br>caractères hexadécimaux contenus dans<br>chaque champà 8 bits du message|
-|---|---|
-|Bits par octet|1 bit de démarrage<br>8 bits de données, bit de plus faible poids<br>envoyé en premier<br>1 bit pour parité paire/impaire ; pas de bit<br>en l'absence de parité<br>1 bit d'arrêt si la parité est utilisée ; 2 bits<br>en l'absence deparité|
-|Champ de contrôle<br>d'erreur|Contrôle de redondance cyclique (CRC)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Système de codage</td><td>Binaire 8 bits, hexadécimal 0-9, A-F. Deux caractères hexadécimaux contenus dans chaque champ à 8 bits du message</td></tr>
+<tr><td>Bits par octet</td><td>1 bit de démarrage<br>8 bits de données, bit de plus faible poids envoyé en premier<br>1 bit pour parité paire/impaire ; pas de bit en l'absence de parité<br>1 bit d'arrêt si la parité est utilisée ; 2 bits en l'absence de parité</td></tr>
+<tr><td>Champ de contrôle d'erreur</td><td>Contrôle de redondance cyclique (CRC)</td></tr>
+</table>
+</div>
 
 ### 12.11.2 Structure des messages Modbus RTU
 
 Le dispositif de transmission place un message Modbus RTU dans un cadre avec un début connu et un point final. Cela permet aux dispositifs de réception de commencer au début du message, de lire la portion d'adresse, de déterminer à quel dispositif il s'adresse (ou tous les dispositifs si le message est à diffusion générale) et de reconnaître la fin du message. Les messages partiaux sont détectés et des erreurs apparaissent. Les caractères pour la transmission doivent être au format hexadécimal 00 à FF dans chaque champ. Le variateur de fréquence surveille en permanence le bus du réseau, même pendant les intervalles silencieux. Lorsqu'un variateur de fréquence ou un dispositif reçoit le premier champ (le champ d'adresse), il le décode pour déterminer à quel dispositif le message s'adresse. Les messages du Modbus RTU adressés à zéro sont les messages à diffusion générale. Aucune réponse n'est permise pour les messages à diffusion générale. Une structure de message typique est présentée dans le Tableau 12.12.
 
-|**Démar-**|**Adresse**|**Fonction**|**Données**|**Contrôle**|**Fin**|
-|---|---|---|---|---|---|
-|**rage**||||**CRC**||
-|T1-T2-T3-|8 bits|8 bits|N x 8|16 bits|T1-T2-T3-|
-|T4|||bits||T4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Démar-rage</strong></th><th><strong>Adresse</strong></th><th><strong>Fonction</strong></th><th><strong>Données</strong></th><th><strong>Contrôle CRC</strong></th><th><strong>Fin</strong></th></tr>
+<tr><td>T1-T2-T3-T4</td><td>8 bits</td><td>8 bits</td><td>N x 8 bits</td><td>16 bits</td><td>T1-T2-T3-T4</td></tr>
+</table>
+</div>
 
 **Tableau 12.12 Structure typique des messages du Modbus RTU**
 
@@ -554,80 +587,91 @@ Le champ de données est construit en utilisant des ensembles de deux chiffres h
 
 #### Manuel de configuration
 
-|**Numéro**|**Description**|**Sens du signal**|
-|---|---|---|
-|**de**<br>**bobine**|||
-|1-16|Mot de contrôle du variateur de<br>fréquence|Maître au<br>suiveur|
-|17-32|Référence de vitesse ou de point<br>de consigne du variateur Plage 0x0<br>- 0xFFFF (-200 % ... ~200 %)|Maître au<br>suiveur|
-|33-48|Mot d'état du variateur de<br>fréquence (voir leTableau 12.15)|Du suiveur au<br>maître|
-|49-64|Mode boucle ouverte : fréquence<br>de sortie du variateur de fréquence<br>Mode boucle fermée : signal de<br>retour du variateur de fréquence|Du suiveur au<br>maître|
-|65|Contrôle d'écriture du paramètre<br>(du maître au suiveur)|Maître au<br>suiveur|
-||0<br>=<br>Les modifications de paramètres<br>sont écrites dans la RAM du<br>variateur de fréquence||
-||1<br>=<br>Les modifications de paramètres<br>sont écrites dans la RAM et<br>l'EEPROM du variateur de<br>fréquence||
-|66-65536|Réservé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de bobine</strong></th><th colspan="2"><strong>Description</strong></th><th><strong>Sens du signal</strong></th></tr>
+<tr><td>1-16</td><td colspan="2">Mot de contrôle du variateur de fréquence</td><td>Maître au suiveur</td></tr>
+<tr><td>17-32</td><td colspan="2">Référence de vitesse ou de point de consigne du variateur Plage 0x0 - 0xFFFF (-200 % ... ~200 %)</td><td>Maître au suiveur</td></tr>
+<tr><td>33-48</td><td colspan="2">Mot d'état du variateur de fréquence (voir le Tableau 12.15)</td><td>Du suiveur au maître</td></tr>
+<tr><td>49-64</td><td colspan="2">Mode boucle ouverte : fréquence de sortie du variateur de fréquence Mode boucle fermée : signal de retour du variateur de fréquence</td><td>Du suiveur au maître</td></tr>
+<tr><td rowspan="3">65</td><td colspan="2">Contrôle d'écriture du paramètre (du maître au suiveur)</td><td rowspan="3">Maître au suiveur</td></tr>
+<tr><td>0 =</td><td>Les modifications de paramètres sont écrites dans la RAM du variateur de fréquence</td></tr>
+<tr><td>1 =</td><td>Les modifications de paramètres sont écrites dans la RAM et l'EEPROM du variateur de fréquence</td></tr>
+<tr><td>66-65536</td><td colspan="2">Réservé</td><td></td></tr>
+</table>
+</div>
 
 **Tableau 12.13 Descriptions de la bobine**
 
-|**Bobine**|**0**|**1**|
-|---|---|---|
-|01|Référenceprédéfinie LSB||
-|02|Référenceprédéfinie MSB||
-|03|Freinage CC|Pas de freinage CC|
-|04|Arrêt en roue libre|Pas d'arrêt en roue libre|
-|05|Arrêt rapide|Pas d'arrêt rapide|
-|06|Gel fréquence|Pas degel fréquence|
-|07|Arrêt rampe|Démarrage|
-|08|Pas de reset|Reset|
-|09|Pas dejogging|Jogging|
-|10|Rampe 1|Rampe 2|
-|11|Données non valides|Données valides|
-|12|Relais 1 inactif|Relais 1 actif|
-|13|Relais 2 inactif|Relais 2 actif|
-|14|Process LSB||
-|15|Process MSB||
-|16|Pas d'inversion|Inversion|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bobine</strong></th><th><strong>0</strong></th><th><strong>1</strong></th></tr>
+<tr><td>01</td><td colspan="2">Référence prédéfinie LSB</td></tr>
+<tr><td>02</td><td colspan="2">Référence prédéfinie MSB</td></tr>
+<tr><td>03</td><td>Freinage CC</td><td>Pas de freinage CC</td></tr>
+<tr><td>04</td><td>Arrêt en roue libre</td><td>Pas d'arrêt en roue libre</td></tr>
+<tr><td>05</td><td>Arrêt rapide</td><td>Pas d'arrêt rapide</td></tr>
+<tr><td>06</td><td>Gel fréquence</td><td>Pas de gel fréquence</td></tr>
+<tr><td>07</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>08</td><td>Pas de reset</td><td>Reset</td></tr>
+<tr><td>09</td><td>Pas de jogging</td><td>Jogging</td></tr>
+<tr><td>10</td><td>Rampe 1</td><td>Rampe 2</td></tr>
+<tr><td>11</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>12</td><td>Relais 1 inactif</td><td>Relais 1 actif</td></tr>
+<tr><td>13</td><td>Relais 2 inactif</td><td>Relais 2 actif</td></tr>
+<tr><td>14</td><td colspan="2">Process LSB</td></tr>
+<tr><td>15</td><td colspan="2">Process MSB</td></tr>
+<tr><td>16</td><td>Pas d'inversion</td><td>Inversion</td></tr>
+</table>
+</div>
 
 **Tableau 12.14 Mot de contrôle du variateur de fréquence (Profil FC)**
 
-|**Bobine**|**0**|**1**|
-|---|---|---|
-|33|Commande nonprête|Commandeprête|
-|34|Variateur de fréquence<br>nonprêt|Variateur de fréquence prêt|
-|35|Arrêt en roue libre|Arrêt de sécurité|
-|36|Pas d'alarme|Alarme|
-|37|Non utilisé|Non utilisé|
-|38|Non utilisé|Non utilisé|
-|39|Non utilisé|Non utilisé|
-|40|Absence d'avertissement|Avertissement|
-|41|Pas à référence|À référence|
-|42|Mode Hand|Mode automatique|
-|43|Horsplage de fréq.|Dansplage de fréq.|
-|44|Arrêté|Fonctionne|
-|45|Non utilisé|Non utilisé|
-|46|Pas d'avertis. de tension|Avertissement de tension|
-|47|Pas dans limite de courant|Limite de courant|
-|48|Sans avertis. thermique|Avertis. thermiq.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bobine</strong></th><th><strong>0</strong></th><th><strong>1</strong></th></tr>
+<tr><td>33</td><td>Commande non prête</td><td>Commande prête</td></tr>
+<tr><td>34</td><td>Variateur de fréquence non prêt</td><td>Variateur de fréquence prêt</td></tr>
+<tr><td>35</td><td>Arrêt en roue libre</td><td>Arrêt de sécurité</td></tr>
+<tr><td>36</td><td>Pas d'alarme</td><td>Alarme</td></tr>
+<tr><td>37</td><td>Non utilisé</td><td>Non utilisé</td></tr>
+<tr><td>38</td><td>Non utilisé</td><td>Non utilisé</td></tr>
+<tr><td>39</td><td>Non utilisé</td><td>Non utilisé</td></tr>
+<tr><td>40</td><td>Absence d'avertissement</td><td>Avertissement</td></tr>
+<tr><td>41</td><td>Pas à référence</td><td>À référence</td></tr>
+<tr><td>42</td><td>Mode Hand</td><td>Mode automatique</td></tr>
+<tr><td>43</td><td>Hors plage de fréq.</td><td>Dans plage de fréq.</td></tr>
+<tr><td>44</td><td>Arrêté</td><td>Fonctionne</td></tr>
+<tr><td>45</td><td>Non utilisé</td><td>Non utilisé</td></tr>
+<tr><td>46</td><td>Pas d'avertis. de tension</td><td>Avertissement de tension</td></tr>
+<tr><td>47</td><td>Pas dans limite de courant</td><td>Limite de courant</td></tr>
+<tr><td>48</td><td>Sans avertis. thermique</td><td>Avertis. thermiq.</td></tr>
+</table>
+</div>
 
 **Tableau 12.15 Mot d'état du variateur de fréquence (Profil FC)**
 
-|**Numéro de**<br>**registre**|**Description**|
-|---|---|
-|00001-00006|Réservé|
-|00007|Dernier code d'erreur depuis une interface d'objet<br>de données FC|
-|00008|Réservé|
-|00009|Indice deparamètres*|
-|00010-00990|Groupe de paramètres 000 (paramètres 001 à<br>099)|
-|01000-01990|Groupe de paramètres 100 (paramètres 100 à<br>199)|
-|02000-02990|Groupe de paramètres 200 (paramètres 200 à<br>299)|
-|03000-03990|Groupe de paramètres 300 (paramètres 300 à<br>399)|
-|04000-04990|Groupe de paramètres 400 (paramètres 400 à<br>499)|
-|...|...|
-|49000-49990|Groupe de paramètres 4900 (paramètres 4900 à<br>4999)|
-|50000|Données d'entrée : registre du mot de contrôle<br>du variateur de fréquence (CTW)|
-|50010|Données d'entrée : registre de référence du bus<br>(REF)|
-|...|...|
-|50200|Données de sortie : registre du mot d'état du<br>variateur de fréquence (STW)|
-|50210|Données de sortie : registre de la valeur réelle<br>principale du variateur (MAV)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de registre</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>00001-00006</td><td>Réservé</td></tr>
+<tr><td>00007</td><td>Dernier code d'erreur depuis une interface d'objet de données FC</td></tr>
+<tr><td>00008</td><td>Réservé</td></tr>
+<tr><td>00009</td><td>Indice de paramètres*</td></tr>
+<tr><td>00010-00990</td><td>Groupe de paramètres 000 (paramètres 001 à 099)</td></tr>
+<tr><td>01000-01990</td><td>Groupe de paramètres 100 (paramètres 100 à 199)</td></tr>
+<tr><td>02000-02990</td><td>Groupe de paramètres 200 (paramètres 200 à 299)</td></tr>
+<tr><td>03000-03990</td><td>Groupe de paramètres 300 (paramètres 300 à 399)</td></tr>
+<tr><td>04000-04990</td><td>Groupe de paramètres 400 (paramètres 400 à 499)</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>49000-49990</td><td>Groupe de paramètres 4900 (paramètres 4900 à 4999)</td></tr>
+<tr><td>50000</td><td>Données d'entrée : registre du mot de contrôle du variateur de fréquence (CTW)</td></tr>
+<tr><td>50010</td><td>Données d'entrée : registre de référence du bus (REF)</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>50200</td><td>Données de sortie : registre du mot d'état du variateur de fréquence (STW)</td></tr>
+<tr><td>50210</td><td>Données de sortie : registre de la valeur réelle principale du variateur (MAV)</td></tr>
+</table>
+</div>
 
 **Tableau 12.16 Registres de stockage**
 
@@ -643,17 +687,19 @@ Ce chapitre décrit les codes pouvant être utilisés dans les champs de fonctio
 
 Le Modbus RTU prend en charge l'utilisation des codes de fonction suivants dans le champ de fonction d'un message.
 
-|**Fonction**|**Code de fonction (hex)**|
-|---|---|
-|Lecture bobines|1|
-|Lecture registres de maintien|3|
-|Écriture bobine unique|5|
-|Écriture registre unique|6|
-|Écriture bobines multiples|F|
-|Écriture registres multiples|10|
-|Obtention compteur événement|B|
-|comm.||
-|Rapporter l'ID suiveur|11|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code de fonction (hex)</strong></th></tr>
+<tr><td>Lecture bobines</td><td>1</td></tr>
+<tr><td>Lecture registres de maintien</td><td>3</td></tr>
+<tr><td>Écriture bobine unique</td><td>5</td></tr>
+<tr><td>Écriture registre unique</td><td>6</td></tr>
+<tr><td>Écriture bobines multiples</td><td>F</td></tr>
+<tr><td>Écriture registres multiples</td><td>10</td></tr>
+<tr><td>Obtention compteur événement comm.</td><td>B</td></tr>
+<tr><td>Rapporter l'ID suiveur</td><td>11</td></tr>
+</table>
+</div>
 
 **Tableau 12.17 Codes de fonction**
 
@@ -665,12 +711,15 @@ Le Modbus RTU prend en charge l'utilisation des codes de fonction suivants dans 
 
 Pour plus d'informations sur la structure d'une réponse d'exception, se reporter au chapitre 12.11.5 Champ de fonction.
 
-|**Code**|**Nom**|**Signification**||
-|---|---|---|---|
-|1|Fonction non<br>autorisée|Le code de fonction reçu dans la requête<br>ne correspond pas une action autorisée<br>pour le serveur (ou suiveur). Cela peut<br>venir du fait que le code de fonction n'est<br>applicable qu'à des dispositifs plus récents<br>et n'a pas été implémenté dans l'unité<br>sélectionnée. Cela peut également<br>signifier que le serveur (ou suiveur) est<br>dans un état incorrect pour traiter une<br>demande de ce type, par exemple parce<br>qu'il n'est pas configuré pour renvoyer les<br>valeurs du registre.||
-|2|Adresse de<br>données<br>illégale|L'adresse de données reçue dans la<br>requête n'est pas une adresse autorisée<br>pour le serveur (ou suiveur). Plus spécifi-<br>quement, la combinaison du numéro de<br>référence et de la longueur du transfert<br>n'est pas valide. Pour un contrôleur avec<br>100 registres, une requête avec offset de<br>96 et longueur de 4 peut réussir, une<br>requête avec offset de 96 et longueur de<br>5génère l'exception 02.||
-|3|Valeur de<br>données<br>illégale|Une valeur contenue dans le champ de<br>données de la requête n'est pas autorisée<br>pour le serveur (ou suiveur). Cela signale<br>une erreur dans la structure du reste<br>d'une requête complexe, p. ex. la<br>longueur impliquée est incorrecte. Cela<br>NE signifie PAS spécifiquement qu'un<br>élément de données envoyé pour<br>stockage dans un registre présente une<br>valeur en dehors de l'attente du<br>programme d'application, puisque le<br>protocole Modbus n'a pas connaissance<br>de la signification d'une valeur particulière<br>dans un registreparticulier.|**12**<br>**12**|
-|4|Échec du<br>dispositif<br>suiveur|Une erreur irréparable s'est produite alors<br>que le serveur (ou suiveur) tentait<br>d'effectuer l'action demandée.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Nom</strong></th><th><strong>Signification</strong></th></tr>
+<tr><td>1</td><td>Fonction non autorisée</td><td>Le code de fonction reçu dans la requête ne correspond pas une action autorisée pour le serveur (ou suiveur). Cela peut venir du fait que le code de fonction n'est applicable qu'à des dispositifs plus récents et n'a pas été implémenté dans l'unité sélectionnée. Cela peut également signifier que le serveur (ou suiveur) est dans un état incorrect pour traiter une demande de ce type, par exemple parce qu'il n'est pas configuré pour renvoyer les valeurs du registre.</td></tr>
+<tr><td>2</td><td>Adresse de données illégale</td><td>L'adresse de données reçue dans la requête n'est pas une adresse autorisée pour le serveur (ou suiveur). Plus spécifi-quement, la combinaison du numéro de référence et de la longueur du transfert n'est pas valide. Pour un contrôleur avec 100 registres, une requête avec offset de 96 et longueur de 4 peut réussir, une requête avec offset de 96 et longueur de 5 génère l'exception 02.</td></tr>
+<tr><td>3</td><td>Valeur de données illégale</td><td>Une valeur contenue dans le champ de données de la requête n'est pas autorisée pour le serveur (ou suiveur). Cela signale une erreur dans la structure du reste d'une requête complexe, p. ex. la longueur impliquée est incorrecte. Cela NE signifie PAS spécifiquement qu'un élément de données envoyé pour stockage dans un registre présente une valeur en dehors de l'attente du programme d'application, puisque le protocole Modbus n'a pas connaissance de la signification d'une valeur particulière dans un registre particulier.</td></tr>
+<tr><td>4</td><td>Échec du dispositif suiveur</td><td>Une erreur irréparable s'est produite alors que le serveur (ou suiveur) tentait d'effectuer l'action demandée.</td></tr>
+</table>
+</div>
 
 **Tableau 12.19 Codes d'exceptions Modbus**
 
@@ -736,24 +785,27 @@ Bit 02 = « 1 » mène à la rampe.
 
 #### Bit 03, Roue libre
 
-|**Bit**|**Valeur de bit = 0**|**Valeur de bit = 1**|
-|---|---|---|
-|00|Valeur de référence|Sélection externe lsb|
-|01|Valeur de référence|Sélection externe msb|
-|02|Freinage CC|Rampe|
-|03|Roue libre|Pas de roue libre|
-|04|Arrêt rapide|Rampe|
-|05|Maintien fréquence de<br>sortie|Utiliser rampe|
-|06|Arrêt rampe|Démarrage|
-|07|Pas de fonction|Reset|
-|08|Pas de fonction|Jogging|
-|09|Rampe 1|Rampe 2|
-|10|Données non valides|Données valides|
-|11|Pas de fonction|Relais 01 actif|
-|12|Pas de fonction|Relais 02 actif|
-|13|Configuration des<br>paramètres|Sélection lsb|
-|14|Configuration des<br>paramètres|Sélection msb|
-|15|Pas de fonction|Inverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Valeur de bit = 0</strong></th><th><strong>Valeur de bit = 1</strong></th></tr>
+<tr><td>00</td><td>Valeur de référence</td><td>Sélection externe lsb</td></tr>
+<tr><td>01</td><td>Valeur de référence</td><td>Sélection externe msb</td></tr>
+<tr><td>02</td><td>Freinage CC</td><td>Rampe</td></tr>
+<tr><td>03</td><td>Roue libre</td><td>Pas de roue libre</td></tr>
+<tr><td>04</td><td>Arrêt rapide</td><td>Rampe</td></tr>
+<tr><td>05</td><td>Maintien fréquence de sortie</td><td>Utiliser rampe</td></tr>
+<tr><td>06</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>07</td><td>Pas de fonction</td><td>Reset</td></tr>
+<tr><td>08</td><td>Pas de fonction</td><td>Jogging</td></tr>
+<tr><td>09</td><td>Rampe 1</td><td>Rampe 2</td></tr>
+<tr><td>10</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>11</td><td>Pas de fonction</td><td>Relais 01 actif</td></tr>
+<tr><td>12</td><td>Pas de fonction</td><td>Relais 02 actif</td></tr>
+<tr><td>13</td><td>Configuration des paramètres</td><td>Sélection lsb</td></tr>
+<tr><td>14</td><td>Configuration des paramètres</td><td>Sélection msb</td></tr>
+<tr><td>15</td><td>Pas de fonction</td><td>Inverse</td></tr>
+</table>
+</div>
 
 **Tableau 12.20 Bits du mot de contrôle**
 
@@ -785,13 +837,15 @@ Utiliser les bits 00 et 01 pour choisir entre les quatre valeurs de référence 
 
 - **Entrée digitale (5-10 E.digit.born.18 à 5-15 E.digit.born.33) programmée sur Freinage CC, Arrêt roue libre ou Reset et Arrêt roue libre.**
 
-|**Valeur de réf.**|**Paramètre**|**Bit 01**|**Bit 00**|
-|---|---|---|---|
-|**programmée**||||
-|1|3-10 Réf.prédéfinie[0]|0|0|
-|2|3-10 Réf.prédéfinie[1]|0|1|
-|3|3-10 Réf.prédéfinie[2]|1|0|
-|4|3-10 Réf.prédéfinie[3]|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Valeur de réf. programmée</strong></th><th><strong>Paramètre</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 00</strong></th></tr>
+<tr><td>1</td><td>3-10 Réf.prédéfinie [0]</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>3-10 Réf.prédéfinie [1]</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>3-10 Réf.prédéfinie [2]</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>3-10 Réf.prédéfinie [3]</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Tableau 12.21 Valeurs de référence**
 
@@ -831,12 +885,15 @@ Bit 12 = « 0 » : le relais 04 n'est pas activé. Bit 12 = « 1 » : le relais 
 
 Utiliser les bits 13 et 14 pour choisir entre les quatre process selon le Tableau 12.22
 
-|**Process**|**Bit 14**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|0|1|
-|3|1|0|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Process</strong></th><th><strong>Bit 14</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 Faire une sélection au par. 8-55 Sélect.proc. afin d'établir la liaison entre les bits 13/14 et la fonction correspondante des entrées digitales.
 
@@ -852,24 +909,27 @@ Bit 15 = « 1 » : inversion. Dans le réglage par défaut, l'inversion est rég
 
 *Illustration 12.17 Mot d'état*
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|Commande nonprête|Commandeprête|
-|01|Var.pasprêt|Variateurprêt|
-|02|Roue libre|Activé (démarrage<br>possible)|
-|03|Pas d'erreur|Alarme|
-|04|Pas d'erreur|Erreur (pas de déclen-<br>chement)|
-|05|Réservé|-|
-|06|Pas d'erreur|Alarme verrouillée|
-|07|Absence d'avertissement|Avertissement|
-|08|Vitesse ≠ référence|Vitesse = référence|
-|09|Commande locale|Contrôlepar bus|
-|10|Hors limite fréquence|Limite de fréquence OK|
-|11|Inactif|Fonctionne|
-|12|Variateur OK|Arrêté, démarrage<br>automatique|
-|13|Tension OK|Tension dépassée|
-|14|Couple OK|Couple dépassé|
-|15|Temporisation OK|Temporisation dépassée|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>Commande non prête</td><td>Commande prête</td></tr>
+<tr><td>01</td><td>Var. pas prêt</td><td>Variateur prêt</td></tr>
+<tr><td>02</td><td>Roue libre</td><td>Activé (démarrage possible)</td></tr>
+<tr><td>03</td><td>Pas d'erreur</td><td>Alarme</td></tr>
+<tr><td>04</td><td>Pas d'erreur</td><td>Erreur (pas de déclen-chement)</td></tr>
+<tr><td>05</td><td>Réservé</td><td>-</td></tr>
+<tr><td>06</td><td>Pas d'erreur</td><td>Alarme verrouillée</td></tr>
+<tr><td>07</td><td>Absence d'avertissement</td><td>Avertissement</td></tr>
+<tr><td>08</td><td>Vitesse ≠ référence</td><td>Vitesse = référence</td></tr>
+<tr><td>09</td><td>Commande locale</td><td>Contrôle par bus</td></tr>
+<tr><td>10</td><td>Hors limite fréquence</td><td>Limite de fréquence OK</td></tr>
+<tr><td>11</td><td>Inactif</td><td>Fonctionne</td></tr>
+<tr><td>12</td><td>Variateur OK</td><td>Arrêté, démarrage automatique</td></tr>
+<tr><td>13</td><td>Tension OK</td><td>Tension dépassée</td></tr>
+<tr><td>14</td><td>Couple OK</td><td>Couple dépassé</td></tr>
+<tr><td>15</td><td>Temporisation OK</td><td>Temporisation dépassée</td></tr>
+</table>
+</div>
 
 **Tableau 12.23 Bits de mot d'état**
 
@@ -975,24 +1035,27 @@ La référence et la MAV sont toujours mises à l'échelle de la façon suivante
 
 Le mot de contrôle est utilisé pour envoyer des commandes à un suiveur à partir d'un maître (p. ex. un PC).
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|OFF 1|ON 1|
-|01|OFF 2|ON 2|
-|02|OFF 3|ON 3|
-|03|Roue libre|Pas de roue libre|
-|04|Arrêt rapide|Ramp|
-|05|Maintien fréquence de sortie|Utiliser la rampe|
-|06|Arrêt rampe|Démarrage|
-|07|Pas de fonction|Reset|
-|08|Jog1 OFF|Jog1 ON|
-|09|Jog2 OFF|Jogging2 ON|
-|10|Données non valides|Données valides|
-|11|Pas de fonction|Ralentis.|
-|12|Pas de fonction|Rattrapage|
-|13|Configuration des<br>paramètres|Sélection lsb|
-|14|Configuration des<br>paramètres|Sélection msb|
-|15|Pas de fonction|Inverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>OFF 1</td><td>ON 1</td></tr>
+<tr><td>01</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>02</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>03</td><td>Roue libre</td><td>Pas de roue libre</td></tr>
+<tr><td>04</td><td>Arrêt rapide</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Maintien fréquence de sortie</td><td>Utiliser la rampe</td></tr>
+<tr><td>06</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>07</td><td>Pas de fonction</td><td>Reset</td></tr>
+<tr><td>08</td><td>Jog 1 OFF</td><td>Jog 1 ON</td></tr>
+<tr><td>09</td><td>Jog 2 OFF</td><td>Jogging 2 ON</td></tr>
+<tr><td>10</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>11</td><td>Pas de fonction</td><td>Ralentis.</td></tr>
+<tr><td>12</td><td>Pas de fonction</td><td>Rattrapage</td></tr>
+<tr><td>13</td><td>Configuration des paramètres</td><td>Sélection lsb</td></tr>
+<tr><td>14</td><td>Configuration des paramètres</td><td>Sélection msb</td></tr>
+<tr><td>15</td><td>Pas de fonction</td><td>Inverse</td></tr>
+</table>
+</div>
 
 **Tableau 12.24 Bits du mot de contrôle**
 
@@ -1080,12 +1143,15 @@ Les bits 13 et 14 sont utilisés pour choisir entre les quatre configurations de
 
 Cette fonction n'est possible que lorsque [9] Multi process est sélectionné au par. 0-10 Process actuel. La sélection au par. 8-55 Sélect.proc. détermine comment les bits 13 et 14 sont reliés à la fonction correspondante des entrées digitales. Il est seulement possible de changer le process en cours si les process ont été reliés au par. 0-12 Ce réglage lié à.
 
-|**Process**|**Bit 13**|**Bit 14**|
-|---|---|---|
-|1|0|0|
-|2|1|0|
-|3|0|1|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Process</strong></th><th><strong>Bit 13</strong></th><th><strong>Bit 14</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Tableau 12.25 Sélection de process**
 
@@ -1103,24 +1169,27 @@ Bit 15=« 0 » implique une absence d'inversion. Bit 15 = « 1 » implique une i
 
 Le mot d'état sert à communiquer l'état d'un suiveur à un maître (par exemple un PC).
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|Commande nonprête|Commandeprête|
-|01|Var.pasprêt|Variateurprêt|
-|02|Roue libre|Activé (démarragepossible)|
-|03|Pas d'erreur|Alarme|
-|04|OFF 2|ON 2|
-|05|OFF 3|ON 3|
-|06|Démarragepossible|Démarrage impossible|
-|07|Absence d'avertis-<br>sement|Avertissement|
-|08|Vitesse ≠ référence|Vitesse = référence|
-|09|Commande locale|Contrôlepar bus|
-|10|Hors limite fréquence|Limite de fréquence OK|
-|11|Inactif|Fonctionne|
-|12|Variateur OK|Arrêté, démarrage<br>automatique|
-|13|Tension OK|Tension dépassée|
-|14|Couple OK|Couple dépassé|
-|15|Temporisation OK|Temporisation dépassée|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>Commande non prête</td><td>Commande prête</td></tr>
+<tr><td>01</td><td>Var. pas prêt</td><td>Variateur prêt</td></tr>
+<tr><td>02</td><td>Roue libre</td><td>Activé (démarrage possible)</td></tr>
+<tr><td>03</td><td>Pas d'erreur</td><td>Alarme</td></tr>
+<tr><td>04</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>05</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>06</td><td>Démarrage possible</td><td>Démarrage impossible</td></tr>
+<tr><td>07</td><td>Absence d'avertis-sement</td><td>Avertissement</td></tr>
+<tr><td>08</td><td>Vitesse ≠ référence</td><td>Vitesse = référence</td></tr>
+<tr><td>09</td><td>Commande locale</td><td>Contrôle par bus</td></tr>
+<tr><td>10</td><td>Hors limite fréquence</td><td>Limite de fréquence OK</td></tr>
+<tr><td>11</td><td>Inactif</td><td>Fonctionne</td></tr>
+<tr><td>12</td><td>Variateur OK</td><td>Arrêté, démarrage automatique</td></tr>
+<tr><td>13</td><td>Tension OK</td><td>Tension dépassée</td></tr>
+<tr><td>14</td><td>Couple OK</td><td>Couple dépassé</td></tr>
+<tr><td>15</td><td>Temporisation OK</td><td>Temporisation dépassée</td></tr>
+</table>
+</div>
 
 **Tableau 12.26 Bits de mot d'état**
 

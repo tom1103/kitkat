@@ -12,12 +12,12 @@ Before starting the configuration, check that BACnet is installed in the drive a
 
 **Table 21: BACnet MS/TP License**
 
-|**Protocol**|**Model code**|**Description**|
-|---|---|---|
-|BACnet MS/TP|+BABN|Enables support for BACnet MS/TP|
-|||protocol over serial communication|
-|||(RS-485), allowing integration with|
-|||PLCs, sensors, and other field devices.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protocol</strong></th><th><strong>Model code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>BACnet MS/TP</td><td>+BABN</td><td>Enables support for BACnet MS/TP protocol over serial communication (RS-485), allowing integration with PLCs, sensors, and other field devices.</td></tr>
+</table>
+</div>
 
 2. Make sure that the drive uses the latest software.
 
@@ -35,14 +35,14 @@ IMPORTANT: Back up all parameters before updating drive software.
 
 **Table 22: RS-485 Parameters**
 
-|**Parameter name**|**Value**|**Description**|
-|---|---|---|
-|Port Address|00:247|The address of the device.|
-|Baud Rate|9600 bps|Baud rate setting for the interface.|
-||19200 bps||
-||38400 bps||
-||57600 bps<br>76800 bps<br>115200 bps||
-|Data Frame Settings|8 data bits, no parity, 1 stop bit<br>8 data bits, no parity, 2 stop bits<br>8 data bits, odd parity, 1 stop bit<br>8 data bits, even parity, 2 stop bits|Select8 data bits, no parity, 1 stop bit.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Port Address</td><td>00:247</td><td>The address of the device.</td></tr>
+<tr><td>Baud Rate</td><td>9600 bps<br>19200 bps<br>38400 bps<br>57600 bps<br>76800 bps<br>115200 bps</td><td>Baud rate setting for the interface.</td></tr>
+<tr><td>Data Frame Settings</td><td>8 data bits, no parity, 1 stop bit<br>8 data bits, no parity, 2 stop bits<br>8 data bits, odd parity, 1 stop bit<br>8 data bits, even parity, 2 stop bits</td><td>Select 8 data bits, no parity, 1 stop bit.</td></tr>
+</table>
+</div>
 
 ## 4.3 Configuring BACnet MS/TP Communication
 
@@ -56,13 +56,16 @@ IMPORTANT: Back up all parameters before updating drive software.
 
 **Table 23: BACnet Interface Parameters**
 
-|**Parameter**<br>**index**|**Parameter**<br>**name**|**Parameter**<br>**number**|**Default**<br>**value**|**Minimum**<br>**value**|**Maximum**<br>**value**|**Description**|
-|---|---|---|---|---|---|---|
-|10.3.7.2.1|Device<br>Instance|7100|1|1|4194303|Device instance for BACnet.|
-|10.3.7.2.2|Max<br>Masters|7101|32|0|127|The maximum number of masters that<br>can be configured in the BACnet net-<br>work.|
-|10.3.7.2.3|Max Info<br>Frames|7102|1|1|255|The maximum number of information<br>frames that a BACnet device can send<br>or receive in a single transmission.|
-|10.3.7.2.6|APDU<br>Segment<br>Timeout|7105|5000 ms|3000 ms|10000 ms|Enter the wait time for a device to ac-<br>knowledge the transmitted segment.|
-|10.3.7.2.7|APDU<br>Timeout|7106|6000 ms|5000 ms|65535 ms|Set the time to wait for a device to re-<br>ceive a response after a message is<br>sent.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th><th><strong>Default value</strong></th><th><strong>Minimum value</strong></th><th><strong>Maximum value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>10.3.7.2.1</td><td>Device Instance</td><td>7100</td><td>1</td><td>1</td><td>4194303</td><td>Device instance for BACnet.</td></tr>
+<tr><td>10.3.7.2.2</td><td>Max Masters</td><td>7101</td><td>32</td><td>0</td><td>127</td><td>The maximum number of masters that can be configured in the BACnet net-work.</td></tr>
+<tr><td>10.3.7.2.3</td><td>Max Info Frames</td><td>7102</td><td>1</td><td>1</td><td>255</td><td>The maximum number of information frames that a BACnet device can send or receive in a single transmission.</td></tr>
+<tr><td>10.3.7.2.6</td><td>APDU Segment Timeout</td><td>7105</td><td>5000 ms</td><td>3000 ms</td><td>10000 ms</td><td>Enter the wait time for a device to ac-knowledge the transmitted segment.</td></tr>
+<tr><td>10.3.7.2.7</td><td>APDU Timeout</td><td>7106</td><td>6000 ms</td><td>5000 ms</td><td>65535 ms</td><td>Set the time to wait for a device to re-ceive a response after a message is sent.</td></tr>
+</table>
+</div>
 
 Ü The BMS detects the device. Start Logic and Stop Logic are assigned automatically as Fieldbus Start and Fieldbus Stop if Fieldbus Control is selected as the control place.
 

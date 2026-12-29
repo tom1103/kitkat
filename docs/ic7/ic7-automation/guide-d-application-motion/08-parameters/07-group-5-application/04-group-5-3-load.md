@@ -6,19 +6,25 @@
 
 Shows the status of the inertia estimation routine. 0 = Inactive, 1 = In progress, 2 = Completed successfully, 3 = Completed unsuccessfully.
 
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|666|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>666</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive||
-|1|In progress||
-|2|Completed successfully||
-|3|Completed unsuccessfully||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td></td></tr>
+<tr><td>1</td><td>In progress</td><td></td></tr>
+<tr><td>2</td><td>Completed successfully</td><td></td></tr>
+<tr><td>3</td><td>Completed unsuccessfully</td><td></td></tr>
+</table>
+</div>
 
 ## 8.7.4.2 Group 5.3.2 Inertia
 
@@ -26,18 +32,24 @@ The following are the selections for the parameter.
 
 Set the mode for the intertia estimation.
 
-|**Default Value:**|0 (Off)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|668|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Off)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>668</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Off|The feature is disabled.|
-|1|Without load profile|The next start command intiates a test sequence - Without speed<br>dependent load.|
-|2|With load profile|The next start command initiates a test sequence - With speed<br>dependent load.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Off</td><td>The feature is disabled.</td></tr>
+<tr><td>1</td><td>Without load profile</td><td>The next start command intiates a test sequence - Without speed dependent load.</td></tr>
+<tr><td>2</td><td>With load profile</td><td>The next start command initiates a test sequence - With speed dependent load.</td></tr>
+</table>
+</div>
 
 ### P 5.3.2.2 Inertia Estimation Timeout
 
@@ -45,19 +57,25 @@ Set the time after which an event message is generated if inertia estimation can
 
 <span id="page-199"></span>
 
-|**Default Value:**|900|**Parameter Type:**|Range (120 — 1800)|
-|---|---|---|---|
-|**Parameter Number:**|669|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>900</td><td><strong>Parameter Type:</strong></td><td>Range (120 — 1800)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>669</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.3.2.3 System Inertia
 
 Set the system inertia.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|667|**Unit:**|kgm²|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>667</td><td><strong>Unit:</strong></td><td>kgm²</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.4.3 Group 5.3.3 Torque & AEO
 
@@ -65,36 +83,48 @@ Set the system inertia.
 
 Select the torque characteristics matching the application needs.
 
-|**Default Value:**|0 (Constant torque (CT))|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2809|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Constant torque (CT))</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2809</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Constant torque (CT)|Typically used for applications where high load is present in the<br>full speed range.|
-|1|Variable torque (VT)|Typically used with quadratic loads like fans and centrifugal<br>pumps.|
-|2|Automatic Energy Optimization (AEO)|Motor magnetization is adapted to the current load. This<br>functionality optimizes energy efficiency, but reduces dynamics to<br>torque changes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Constant torque (CT)</td><td>Typically used for applications where high load is present in the full speed range.</td></tr>
+<tr><td>1</td><td>Variable torque (VT)</td><td>Typically used with quadratic loads like fans and centrifugal pumps.</td></tr>
+<tr><td>2</td><td>Automatic Energy Optimization (AEO)</td><td>Motor magnetization is adapted to the current load. This functionality optimizes energy efficiency, but reduces dynamics to torque changes.</td></tr>
+</table>
+</div>
 
 ### P 5.3.3.2 AEO Minimum Speed
 
 Set the speed above which Automatic Energy Optimization (AEO) is active.
 
-|**Default Value:**|10|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|2810|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2810</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.3.3.3 AEO Minimum Magnetization
 
 Set the minimum magnetization current used by Automatic Energy Optimization (AEO).
 
-|**Default Value:**|40|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|2811|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>40</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2811</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 P 5.3.3.4 Variable Torque Zero Speed Magnetization
 
@@ -102,7 +132,10 @@ P 5.3.3.4 Variable Torque Zero Speed Magnetization
 
 Set the magnetization current level at 0 speed. Used in variable torque (VT) setting.
 
-|**Default Value:**|66|**Parameter Type:**|Range (40 — 90)|
-|---|---|---|---|
-|**Parameter Number:**|8020|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>66</td><td><strong>Parameter Type:</strong></td><td>Range (40 — 90)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>8020</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>

@@ -20,15 +20,16 @@ Si des câbles multibrins sont utilisés au cours de l’installation, des embou
 
 **Tableau 32: Bornes d’E/S de sécurité fonctionnelle dans les variateurs de fréquence**
 
-|**Borne X31**|||**Borne X32**|||
-|---|---|---|---|---|---|
-|**Numérotation**|**Nom de la borne**|**Fonctions**|**Numérotation**|**Nom de la borne**|**Fonctions**|
-|41|24 V|+ Sortie 24 V CC|45|GND|0 V/GND|
-|42|S.INA+|+ Entrée de sécurité|46|S.INA-|- Entrée de sécurité|
-|||canal A|||canal A|
-|43|S.INB+|+ Entrée de sécurité|47|S.INB-|- Entrée de sécurité|
-|||canal B|||canal B|
-|44|S.FB+|+ Retour STO|48|S.FB-|- Retour STO|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Borne X31</strong></th><th colspan="3"><strong>Borne X32</strong></th></tr>
+<tr><td><strong>Numérotation</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonctions</strong></td><td><strong>Numérotation</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonctions</strong></td></tr>
+<tr><td>41</td><td>24 V</td><td>+ Sortie 24 V CC</td><td>45</td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ Entrée de sécurité canal A</td><td>46</td><td>S.INA-</td><td>- Entrée de sécurité canal A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ Entrée de sécurité canal B</td><td>47</td><td>S.INB-</td><td>- Entrée de sécurité canal B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ Retour STO</td><td>48</td><td>S.FB-</td><td>- Retour STO</td></tr>
+</table>
+</div>
 
 Le variateur de fréquence est livré sans aucun câble aux bornes d’E/S de sécurité fonctionnelle. Par conséquent, toutes les entrées de sécurité sont mises hors tension et la fonction STO est active dans la configuration par défaut.
 

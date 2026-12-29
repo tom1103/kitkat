@@ -12,24 +12,27 @@ The following example shows how to configure the controller for VLT® PROFINET M
 
 **Table 2: GSDML Files**
 
-|**Drive series**|**Firmware version (parameter 15-61**<br>**Option SW Version**|**GSDML file**|
-|---|---|---|
-|l<br>VLT® HVAC Drive FC 102|1.00–1.99|GSDML-V2.2-Danfoss-FC-20090620.xml|
-|l<br>VLT® Refrigeration Drive FC 103<br>®|2.00–2.15|GSDml-V2.3-Danfoss-FC-20131010.xml|
-|l<br>VLT AQUA Drive FC 202<br>l<br>VLT® AutomationDrive FC 301/FC 301|4.03–5.18|GSDml-V2.31-Danfoss-FC-20160616.xml|
-||6.11–6.21|GSDml-V2.41-Danfoss-FC-20240313.xml|
-||7.01–7.08|GSDml-V2.41-Danfoss-FC-20241121.xml|
-||7.20–7.22|GSDml-V2.45-Danfoss-FC-20260113.xml|
-|l<br>VLT® Decentral Drive FCD 302|1.00–1.99|GSDML-V2.2-Danfoss-FCD-20090620.xml|
-||2.00–2.15|GSDML-V2.3-Danfoss-FCD-20131010.xml|
-||4.03–5.18|GSDML-V2.31-Danfoss-FCD-20160616.xml|
-||7.01–7.08|GSDML-V2.41-Danfoss-FCD-20241121.xml|
-||7.20–7.22|GSDML-V2.2-Danfoss-FCD-20260113.xml|
-|VLT® Midi Drive FC 280|4.03–5.16|GSDML-V2.33-Danfoss-<br>FC280-20240821.xml|
-||7.20–7.22|GSDML-V2.45-Danfoss-<br>FC280-20260113.xml|
-|VLT® AutomationDrive FC 360|4.03–5.16|GSDML-V2.3-Danfoss-FC360-20141220.xml|
-||7.08|GSDML-V2.41-Danfoss-<br>FC360-20241119.xml|
-||7.20–7.22|GSDML-V2.45-Danfoss-<br>FC360-20260113.xml|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive series</strong></th><th><strong>Firmware version (parameter 15-61 Option SW Version</strong></th><th><strong>GSDML file</strong></th></tr>
+<tr><td rowspan="6">• VLT® HVAC Drive FC 102<br>• VLT® Refrigeration Drive FC 103<br>• VLT® AQUA Drive FC 202<br>• VLT® AutomationDrive FC 301/FC 301</td><td>1.00–1.99</td><td>GSDML-V2.2-Danfoss-FC-20090620.xml</td></tr>
+<tr><td>2.00–2.15</td><td>GSDml-V2.3-Danfoss-FC-20131010.xml</td></tr>
+<tr><td>4.03–5.18</td><td>GSDml-V2.31-Danfoss-FC-20160616.xml</td></tr>
+<tr><td>6.11–6.21</td><td>GSDml-V2.41-Danfoss-FC-20240313.xml</td></tr>
+<tr><td>7.01–7.08</td><td>GSDml-V2.41-Danfoss-FC-20241121.xml</td></tr>
+<tr><td>7.20–7.22</td><td>GSDml-V2.45-Danfoss-FC-20260113.xml</td></tr>
+<tr><td rowspan="5">• VLT® Decentral Drive FCD 302</td><td>1.00–1.99</td><td>GSDML-V2.2-Danfoss-FCD-20090620.xml</td></tr>
+<tr><td>2.00–2.15</td><td>GSDML-V2.3-Danfoss-FCD-20131010.xml</td></tr>
+<tr><td>4.03–5.18</td><td>GSDML-V2.31-Danfoss-FCD-20160616.xml</td></tr>
+<tr><td>7.01–7.08</td><td>GSDML-V2.41-Danfoss-FCD-20241121.xml</td></tr>
+<tr><td>7.20–7.22</td><td>GSDML-V2.2-Danfoss-FCD-20260113.xml</td></tr>
+<tr><td rowspan="2">VLT® Midi Drive FC 280</td><td>4.03–5.16</td><td>GSDML-V2.33-Danfoss-FC280-20240821.xml</td></tr>
+<tr><td>7.20–7.22</td><td>GSDML-V2.45-Danfoss-FC280-20260113.xml</td></tr>
+<tr><td rowspan="3">VLT® AutomationDrive FC 360</td><td>4.03–5.16</td><td>GSDML-V2.3-Danfoss-FC360-20141220.xml</td></tr>
+<tr><td>7.08</td><td>GSDML-V2.41-Danfoss-FC360-20241119.xml</td></tr>
+<tr><td>7.20–7.22</td><td>GSDML-V2.45-Danfoss-FC360-20260113.xml</td></tr>
+</table>
+</div>
 
 ### 3.1.2 Importing the GSDML File
 

@@ -8,11 +8,14 @@ Contrairement aux numéros d’événements individuels, les groupes ne sont pas
 
 **Illustration 89: Parties de la notification d’événement dans le panneau de commande**
 
-|**Numéro**|**Explication**|
-|---|---|
-|1|Une icône indiquant le type d’événement.|
-|2|Un numéro de groupe d’événements (hexadécimal).|
-|3|Un numéro d’événement unique.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Explication</strong></th></tr>
+<tr><td>1</td><td>Une icône indiquant le type d’événement.</td></tr>
+<tr><td>2</td><td>Un numéro de groupe d’événements (hexadécimal).</td></tr>
+<tr><td>3</td><td>Un numéro d’événement unique.</td></tr>
+</table>
+</div>
 
 <span id="page-345"></span>
 

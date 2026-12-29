@@ -28,11 +28,13 @@ L’outil de configuration pour PC VLT® Motion Control Tool MCT 10 comporte un 
 
 #### 23-00 Heure activ.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|TimeOfDayWoDate|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDayWoDate</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Règle la période d’activation de l’action souhaitée.
 
@@ -42,11 +44,13 @@ Le variateur ne comporte pas de sauvegarde de la fonction horloge. Le réglage d
 
 #### 23-01 Action activ.
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -56,77 +60,85 @@ Pour les options [32] Déf. sort. dig. A bas– [43] Déf. sort. dig. F haut , v
 
 Définir l’action pendant le temps d’activation. Voir le paramètre 13-52 Action contr. logique avancé pour obtenir une description des options.
 
-|**Option**|**Nom**<br>**Description**|
-|---|---|
-|[0]*|Désactivé|
-|[1]|Aucune action|
-|[2]|Sélect.proc.1|
-|[3]|Sélect.proc.2|
-|[4]|Sélect.proc.3|
-|[5]|Sélect.proc.4|
-|[10]|Réf. prédéf. 0|
-|[11]|Réf. prédéf. 1|
-|[12]|Réf. prédéf. 2|
-|[13]|Réf. prédéf. 3|
-|[14]|Réf. prédéf. 4|
-|[15]|Réf. prédéf. 5|
-|[16]|Réf. prédéf. 6|
-|[17]|Réf. prédéf. 7|
-|[18]|Sélect. Rampe 1|
-|[19]|Sélect. Rampe 2|
-|[22]|Fonctionne|
-|[23]|Fonction sens antihor|
-|[24]|Arrêt|
-|[26]|Dcstop|
-|[27]|Roue libre|
-|[28]|Gel sortie|
-|[29]|Tempo début 0|
-|[30]|Tempo début 1|
-|[31]|Tempo début 2|
-|[32]|Déf. sort. dig. A bas|
-|[33]|Déf. sort. dig. B bas|
-|[34]|Déf. sort. dig. C bas|
-|[35]|Déf. sort. dig. D bas|
-|[36]|Déf. sort. dig. E bas|
-|[37]|Déf. sort. dig. F bas|
-|[38]|Déf. sort. dig. A haut|
-|[39]|Déf. sort. dig. B haut|
-|[40]|Déf. sort. dig. C haut|
-|[41]|Déf. sort. dig. D haut|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Aucune action</td><td></td></tr>
+<tr><td>[2]</td><td>Sélect.proc.1</td><td></td></tr>
+<tr><td>[3]</td><td>Sélect.proc.2</td><td></td></tr>
+<tr><td>[4]</td><td>Sélect.proc.3</td><td></td></tr>
+<tr><td>[5]</td><td>Sélect.proc.4</td><td></td></tr>
+<tr><td>[10]</td><td>Réf. prédéf. 0</td><td></td></tr>
+<tr><td>[11]</td><td>Réf. prédéf. 1</td><td></td></tr>
+<tr><td>[12]</td><td>Réf. prédéf. 2</td><td></td></tr>
+<tr><td>[13]</td><td>Réf. prédéf. 3</td><td></td></tr>
+<tr><td>[14]</td><td>Réf. prédéf. 4</td><td></td></tr>
+<tr><td>[15]</td><td>Réf. prédéf. 5</td><td></td></tr>
+<tr><td>[16]</td><td>Réf. prédéf. 6</td><td></td></tr>
+<tr><td>[17]</td><td>Réf. prédéf. 7</td><td></td></tr>
+<tr><td>[18]</td><td>Sélect. Rampe 1</td><td></td></tr>
+<tr><td>[19]</td><td>Sélect. Rampe 2</td><td></td></tr>
+<tr><td>[22]</td><td>Fonctionne</td><td></td></tr>
+<tr><td>[23]</td><td>Fonction sens antihor</td><td></td></tr>
+<tr><td>[24]</td><td>Arrêt</td><td></td></tr>
+<tr><td>[26]</td><td>Dcstop</td><td></td></tr>
+<tr><td>[27]</td><td>Roue libre</td><td></td></tr>
+<tr><td>[28]</td><td>Gel sortie</td><td></td></tr>
+<tr><td>[29]</td><td>Tempo début 0</td><td></td></tr>
+<tr><td>[30]</td><td>Tempo début 1</td><td></td></tr>
+<tr><td>[31]</td><td>Tempo début 2</td><td></td></tr>
+<tr><td>[32]</td><td>Déf. sort. dig. A bas</td><td></td></tr>
+<tr><td>[33]</td><td>Déf. sort. dig. B bas</td><td></td></tr>
+<tr><td>[34]</td><td>Déf. sort. dig. C bas</td><td></td></tr>
+<tr><td>[35]</td><td>Déf. sort. dig. D bas</td><td></td></tr>
+<tr><td>[36]</td><td>Déf. sort. dig. E bas</td><td></td></tr>
+<tr><td>[37]</td><td>Déf. sort. dig. F bas</td><td></td></tr>
+<tr><td>[38]</td><td>Déf. sort. dig. A haut</td><td></td></tr>
+<tr><td>[39]</td><td>Déf. sort. dig. B haut</td><td></td></tr>
+<tr><td>[40]</td><td>Déf. sort. dig. C haut</td><td></td></tr>
+<tr><td>[41]</td><td>Déf. sort. dig. D haut</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0520-03.png){width=701px}
 
 <span id="page-521"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[42]|Déf. sort. dig. E haut||
-|[43]|Déf. sort. dig. F haut||
-|[60]|Reset compteur A||
-|[61]|Reset compteur B||
-|[62]|Compteur A (augm.)||
-|[63]|Compteur A (dimin.)||
-|[64]|Compteur B (augm.)||
-|[65]|Compteur B (dimin.)||
-|[70]|Dém. Tempo.3||
-|[71]|Dém. Tempo.4||
-|[72]|Dém. Tempo.5||
-|[73]|Dém. Tempo.6||
-|[74]|Dém. Tempo.7||
-|[75]|Start timer 8||
-|[76]|Start timer 9||
-|[80]|Mode veille||
-|[90]|Mode bipa.ECB réglé||
-|[91]|Mode var.ECB réglé||
-|[100]|Réinit. alarmes||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[42]</td><td>Déf. sort. dig. E haut</td><td></td></tr>
+<tr><td>[43]</td><td>Déf. sort. dig. F haut</td><td></td></tr>
+<tr><td>[60]</td><td>Reset compteur A</td><td></td></tr>
+<tr><td>[61]</td><td>Reset compteur B</td><td></td></tr>
+<tr><td>[62]</td><td>Compteur A (augm.)</td><td></td></tr>
+<tr><td>[63]</td><td>Compteur A (dimin.)</td><td></td></tr>
+<tr><td>[64]</td><td>Compteur B (augm.)</td><td></td></tr>
+<tr><td>[65]</td><td>Compteur B (dimin.)</td><td></td></tr>
+<tr><td>[70]</td><td>Dém. Tempo.3</td><td></td></tr>
+<tr><td>[71]</td><td>Dém. Tempo.4</td><td></td></tr>
+<tr><td>[72]</td><td>Dém. Tempo.5</td><td></td></tr>
+<tr><td>[73]</td><td>Dém. Tempo.6</td><td></td></tr>
+<tr><td>[74]</td><td>Dém. Tempo.7</td><td></td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td></td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td></td></tr>
+<tr><td>[80]</td><td>Mode veille</td><td></td></tr>
+<tr><td>[90]</td><td>Mode bipa.ECB réglé</td><td></td></tr>
+<tr><td>[91]</td><td>Mode var.ECB réglé</td><td></td></tr>
+<tr><td>[100]</td><td>Réinit. alarmes</td><td></td></tr>
+</table>
+</div>
 
 #### 23-02 Heure arrêt
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|TimeOfDayWoDate|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDayWoDate</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Règle la période de désactivation de l’action souhaitée.
 
@@ -136,10 +148,13 @@ Le variateur ne comporte pas de sauvegarde de la fonction horloge. Le réglage d
 
 #### 23-03 Action arrêt
 
-|Valeur par défaut :|[1] Aucune action|Type de paramètre :|Option, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Aucune action</td><td>Type de paramètre :</td><td>Option, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 ![](../_img/p0521-09.png){width=720px}
 
@@ -147,75 +162,84 @@ Le variateur ne comporte pas de sauvegarde de la fonction horloge. Le réglage d
 
 Sélectionner l’action au cours de la période d’inactivité. Voir le paramètre 13-52 Action contr. logique avancé pour obtenir une description des options.
 
-|**Option**|**Nom**<br>**Description**|
-|---|---|
-|[1]*|Aucune action|
-|[2]|Sélect.proc.1|
-|[3]|Sélect.proc.2|
-|[4]|Sélect.proc.3|
-|[5]|Sélect.proc.4|
-|[10]|Réf. prédéf. 0|
-|[11]|Réf. prédéf. 1|
-|[12]|Réf. prédéf. 2|
-|[13]|Réf. prédéf. 3|
-|[14]|Réf. prédéf. 4|
-|[15]|Réf. prédéf. 5|
-|[16]|Réf. prédéf. 6|
-|[17]|Réf. prédéf. 7|
-|[18]|Sélect. Rampe 1|
-|[19]|Sélect. Rampe 2|
-|[22]|Fonctionne|
-|[23]|Fonction sens antihor|
-|[24]|Arrêt|
-|[26]|Freinage CC|
-|[27]|Roue libre|
-|[28]|Gel sortie|
-|[29]|Tempo début 0|
-|[30]|Tempo début 1|
-|[31]|Tempo début 2|
-|[32]|Déf. sort. dig. A bas|
-|[33]|Déf. sort. dig. B bas|
-|[34]|Déf. sort. dig. C bas|
-|[35]|Déf. sort. dig. D bas|
-|[36]|Déf. sort. dig. E bas|
-|[37]|Déf. sort. dig. F bas|
-|[38]|Déf. sort. dig. A haut|
-|[39]|Déf. sort. dig. B haut|
-|[40]|Déf. sort. dig. C haut|
-|[41]|Déf. sort. dig. D haut|
-|[42]|Déf. sort. dig. E haut|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Aucune action</td><td></td></tr>
+<tr><td>[2]</td><td>Sélect.proc.1</td><td></td></tr>
+<tr><td>[3]</td><td>Sélect.proc.2</td><td></td></tr>
+<tr><td>[4]</td><td>Sélect.proc.3</td><td></td></tr>
+<tr><td>[5]</td><td>Sélect.proc.4</td><td></td></tr>
+<tr><td>[10]</td><td>Réf. prédéf. 0</td><td></td></tr>
+<tr><td>[11]</td><td>Réf. prédéf. 1</td><td></td></tr>
+<tr><td>[12]</td><td>Réf. prédéf. 2</td><td></td></tr>
+<tr><td>[13]</td><td>Réf. prédéf. 3</td><td></td></tr>
+<tr><td>[14]</td><td>Réf. prédéf. 4</td><td></td></tr>
+<tr><td>[15]</td><td>Réf. prédéf. 5</td><td></td></tr>
+<tr><td>[16]</td><td>Réf. prédéf. 6</td><td></td></tr>
+<tr><td>[17]</td><td>Réf. prédéf. 7</td><td></td></tr>
+<tr><td>[18]</td><td>Sélect. Rampe 1</td><td></td></tr>
+<tr><td>[19]</td><td>Sélect. Rampe 2</td><td></td></tr>
+<tr><td>[22]</td><td>Fonctionne</td><td></td></tr>
+<tr><td>[23]</td><td>Fonction sens antihor</td><td></td></tr>
+<tr><td>[24]</td><td>Arrêt</td><td></td></tr>
+<tr><td>[26]</td><td>Freinage CC</td><td></td></tr>
+<tr><td>[27]</td><td>Roue libre</td><td></td></tr>
+<tr><td>[28]</td><td>Gel sortie</td><td></td></tr>
+<tr><td>[29]</td><td>Tempo début 0</td><td></td></tr>
+<tr><td>[30]</td><td>Tempo début 1</td><td></td></tr>
+<tr><td>[31]</td><td>Tempo début 2</td><td></td></tr>
+<tr><td>[32]</td><td>Déf. sort. dig. A bas</td><td></td></tr>
+<tr><td>[33]</td><td>Déf. sort. dig. B bas</td><td></td></tr>
+<tr><td>[34]</td><td>Déf. sort. dig. C bas</td><td></td></tr>
+<tr><td>[35]</td><td>Déf. sort. dig. D bas</td><td></td></tr>
+<tr><td>[36]</td><td>Déf. sort. dig. E bas</td><td></td></tr>
+<tr><td>[37]</td><td>Déf. sort. dig. F bas</td><td></td></tr>
+<tr><td>[38]</td><td>Déf. sort. dig. A haut</td><td></td></tr>
+<tr><td>[39]</td><td>Déf. sort. dig. B haut</td><td></td></tr>
+<tr><td>[40]</td><td>Déf. sort. dig. C haut</td><td></td></tr>
+<tr><td>[41]</td><td>Déf. sort. dig. D haut</td><td></td></tr>
+<tr><td>[42]</td><td>Déf. sort. dig. E haut</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0522-03.png){width=701px}
 
 <span id="page-523"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[43]|Déf. sort. dig. F haut||
-|[60]|Reset compteur A||
-|[61]|Reset compteur B||
-|[62]|Compteur A (augm.)||
-|[63]|Compteur A (dimin.)||
-|[64]|Compteur B (augm.)||
-|[65]|Compteur B (dimin.)||
-|[70]|Dém. Tempo.3||
-|[71]|Dém. Tempo.4||
-|[72]|Dém. Tempo.5||
-|[73]|Dém. Tempo.6||
-|[74]|Dém. Tempo.7||
-|[75]|Start timer 8||
-|[76]|Start timer 9||
-|[80]|Mode veille||
-|[90]|Mode bipa.ECB réglé||
-|[91]|Mode var.ECB réglé||
-|[100]|Réinit. alarmes||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[43]</td><td>Déf. sort. dig. F haut</td><td></td></tr>
+<tr><td>[60]</td><td>Reset compteur A</td><td></td></tr>
+<tr><td>[61]</td><td>Reset compteur B</td><td></td></tr>
+<tr><td>[62]</td><td>Compteur A (augm.)</td><td></td></tr>
+<tr><td>[63]</td><td>Compteur A (dimin.)</td><td></td></tr>
+<tr><td>[64]</td><td>Compteur B (augm.)</td><td></td></tr>
+<tr><td>[65]</td><td>Compteur B (dimin.)</td><td></td></tr>
+<tr><td>[70]</td><td>Dém. Tempo.3</td><td></td></tr>
+<tr><td>[71]</td><td>Dém. Tempo.4</td><td></td></tr>
+<tr><td>[72]</td><td>Dém. Tempo.5</td><td></td></tr>
+<tr><td>[73]</td><td>Dém. Tempo.6</td><td></td></tr>
+<tr><td>[74]</td><td>Dém. Tempo.7</td><td></td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td></td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td></td></tr>
+<tr><td>[80]</td><td>Mode veille</td><td></td></tr>
+<tr><td>[90]</td><td>Mode bipa.ECB réglé</td><td></td></tr>
+<tr><td>[91]</td><td>Mode var.ECB réglé</td><td></td></tr>
+<tr><td>[100]</td><td>Réinit. alarmes</td><td></td></tr>
+</table>
+</div>
 
 #### 23-04 Tx de fréq.
 
-|Valeur par défaut :|[0] Tous les jours|Type de paramètre :|Option, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Tous les jours</td><td>Type de paramètre :</td><td>Option, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner les jours auxquels s’applique l’action temporisée. Spécifier les jours ouvrables/chômés aux :
 
@@ -225,87 +249,109 @@ Sélectionner les jours auxquels s’applique l’action temporisée. Spécifier
 
 - Paramètre 0-83 Jours d’arrêt supp _._
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Tous les jours||
-|[1]|Jours de fct||
-|[2]|Jours sans fct||
-|[3]|Lundi||
-|[4]|Mardi||
-|[5]|Mercredi||
-|[6]|Jeudi||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Tous les jours</td><td></td></tr>
+<tr><td>[1]</td><td>Jours de fct</td><td></td></tr>
+<tr><td>[2]</td><td>Jours sans fct</td><td></td></tr>
+<tr><td>[3]</td><td>Lundi</td><td></td></tr>
+<tr><td>[4]</td><td>Mardi</td><td></td></tr>
+<tr><td>[5]</td><td>Mercredi</td><td></td></tr>
+<tr><td>[6]</td><td>Jeudi</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0523-09.png){width=720px}
 
 <span id="page-524"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[7]|Vendredi||
-|[8]|Samedi||
-|[9]|Dimanche||
-|[10]|Day 1 of month||
-|[11]|Day 2 of month||
-|[12]|Day 3 of month||
-|[13]|Day 4 of month||
-|[14]|Day 5 of month||
-|[15]|Day 6 of month||
-|[16]|Day 7 of month||
-|[17]|Day 8 of month||
-|[18]|Day 9 of month||
-|[19]|Day 10 of month||
-|[20]|Day 11 of month||
-|[21]|Day 12 of month||
-|[22]|Day 13 of month||
-|[23]|Day 14 of month||
-|[24]|Day 15 of month||
-|[25]|Day 16 of month||
-|[26]|Day 17 of month||
-|[27]|Day 18 of month||
-|[28]|Day 19 of month||
-|[29]|Day 20 of month||
-|[30]|Day 21 of month||
-|[31]|Day 22 of month||
-|[32]|Day 23 of month||
-|[33]|Day 24 of month||
-|[34]|Day 25 of month||
-|[35]|Day 26 of month||
-|[36]|Day 27 of month||
-|[37]|Day 28 of month||
-|[38]|Day 29 of month||
-|[39]|Day 30 of month||
-|[40]|Day 31 of month||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[7]</td><td>Vendredi</td><td></td></tr>
+<tr><td>[8]</td><td>Samedi</td><td></td></tr>
+<tr><td>[9]</td><td>Dimanche</td><td></td></tr>
+<tr><td>[10]</td><td>Day 1 of month</td><td></td></tr>
+<tr><td>[11]</td><td>Day 2 of month</td><td></td></tr>
+<tr><td>[12]</td><td>Day 3 of month</td><td></td></tr>
+<tr><td>[13]</td><td>Day 4 of month</td><td></td></tr>
+<tr><td>[14]</td><td>Day 5 of month</td><td></td></tr>
+<tr><td>[15]</td><td>Day 6 of month</td><td></td></tr>
+<tr><td>[16]</td><td>Day 7 of month</td><td></td></tr>
+<tr><td>[17]</td><td>Day 8 of month</td><td></td></tr>
+<tr><td>[18]</td><td>Day 9 of month</td><td></td></tr>
+<tr><td>[19]</td><td>Day 10 of month</td><td></td></tr>
+<tr><td>[20]</td><td>Day 11 of month</td><td></td></tr>
+<tr><td>[21]</td><td>Day 12 of month</td><td></td></tr>
+<tr><td>[22]</td><td>Day 13 of month</td><td></td></tr>
+<tr><td>[23]</td><td>Day 14 of month</td><td></td></tr>
+<tr><td>[24]</td><td>Day 15 of month</td><td></td></tr>
+<tr><td>[25]</td><td>Day 16 of month</td><td></td></tr>
+<tr><td>[26]</td><td>Day 17 of month</td><td></td></tr>
+<tr><td>[27]</td><td>Day 18 of month</td><td></td></tr>
+<tr><td>[28]</td><td>Day 19 of month</td><td></td></tr>
+<tr><td>[29]</td><td>Day 20 of month</td><td></td></tr>
+<tr><td>[30]</td><td>Day 21 of month</td><td></td></tr>
+<tr><td>[31]</td><td>Day 22 of month</td><td></td></tr>
+<tr><td>[32]</td><td>Day 23 of month</td><td></td></tr>
+<tr><td>[33]</td><td>Day 24 of month</td><td></td></tr>
+<tr><td>[34]</td><td>Day 25 of month</td><td></td></tr>
+<tr><td>[35]</td><td>Day 26 of month</td><td></td></tr>
+<tr><td>[36]</td><td>Day 27 of month</td><td></td></tr>
+<tr><td>[37]</td><td>Day 28 of month</td><td></td></tr>
+<tr><td>[38]</td><td>Day 29 of month</td><td></td></tr>
+<tr><td>[39]</td><td>Day 30 of month</td><td></td></tr>
+<tr><td>[40]</td><td>Day 31 of month</td><td></td></tr>
+</table>
+</div>
 
 23-08 Mode actions tempo
 
-|Valeur par défaut :|[0] Actions tempo auto|Type de paramètre :<br>Option|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Actions tempo auto</td><td>Type de paramètre :</td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-525"></span>
 
-|Process :|2 process|Indice de conversion :|–|
-|---|---|---|---|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Activer et désactiver les actions temporisées automatiques.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Actions tempo auto|Activer les actions temporisées.|
-|[1]|Act° tempo désact.|Désactiver les actions temporisées, fonctionnement normal selon<br>les ordres de commande.|
-|[2]|Actions tjs activées|Désactiver les actions temporisées. Les actions sont toujours<br>activées.|
-|[3]|Actions tjs désact.|Désactiver les actions temporisées. Les actions sont toujours<br>désactivées.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Actions tempo auto</td><td>Activer les actions temporisées.</td></tr>
+<tr><td>[1]</td><td>Act° tempo désact.</td><td>Désactiver les actions temporisées, fonctionnement normal selon les ordres de commande.</td></tr>
+<tr><td>[2]</td><td>Actions tjs activées</td><td>Désactiver les actions temporisées. Les actions sont toujours activées.</td></tr>
+<tr><td>[3]</td><td>Actions tjs désact.</td><td>Désactiver les actions temporisées. Les actions sont toujours désactivées.</td></tr>
+</table>
+</div>
 
 #### 23-09 Réactivation actions tempo
 
-|Valeur par défaut :|[1] Activé|Type de paramètre :<br>Option|
-|---|---|---|
-|Process :|2 process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Vrai|
-|**Option**|**Nom**|**Description**|
-|[0]|Désactivé|Après une mise à jour de :<br>l<br>cycle de puissance<br>l<br>réglage date<br>l<br>heure<br>l<br>bascule entre heure d’été et heure d’hiver<br>l<br>bascule entre mode Hand et mode Auto<br>l<br>bascule entre Actions tjs activées et Actions tjs désact.<br>l<br>changement de process où toutes les actions activées sont<br>passées obligatoirement en actions désactivées jusqu’à la<br>prochaine action activée. Toutes les actions désactivées<br>restent inchangées.|
-|[1]*|Activé|Après une mise à jour de la durée/condition, les actions activées et<br>désactivées sont immédiatement réglées sur la programmation en<br>temps réel des actions activées et désactivées.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td>Après une mise à jour de :<br>• cycle de puissance<br>• réglage date<br>• heure<br>• bascule entre heure d’été et heure d’hiver<br>• bascule entre mode Hand et mode Auto<br>• bascule entre Actions tjs activées et Actions tjs désact.<br>• changement de process où toutes les actions activées sont passées obligatoirement en actions désactivées jusqu’à la prochaine action activée. Toutes les actions désactivées restent inchangées.</td></tr>
+<tr><td>[1]*</td><td>Activé</td><td>Après une mise à jour de la durée/condition, les actions activées et désactivées sont immédiatement réglées sur la programmation en temps réel des actions activées et désactivées.</td></tr>
+</table>
+</div>
 
 <span id="page-526"></span>
 
@@ -347,108 +393,135 @@ Les événements de maintenance préventive sont définis dans un tableau de 20 
 
 #### 23-10 Élément entretenu
 
-|Valeur par défaut :|[1] Paliers moteur|Type de paramètre :|Option, tableau [20]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Paliers moteur</td><td>Type de paramètre :</td><td>Option, tableau [20]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Tableau comportant 20 éléments, affichés sous le numéro de paramètre de l’affichage. Appuyer sur [OK] et passer d’un élément à un autre à l’aide des touches [◄], [►], [▲] et [▼]. Sélectionner l’élément à associer à l’événement de maintenance préventive.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1]*|Paliers moteur||
-|[2]|Paliers ventilateur||
-|[3]|Paliers pompe||
-|[4]|Vanne||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Paliers moteur</td><td></td></tr>
+<tr><td>[2]</td><td>Paliers ventilateur</td><td></td></tr>
+<tr><td>[3]</td><td>Paliers pompe</td><td></td></tr>
+<tr><td>[4]</td><td>Vanne</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-528"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[5]|Transmetteur de pression||
-|[6]|Transmetteur débit||
-|[7]|Transmetteur température||
-|[8]|Joints pompe||
-|[9]|Courroie ventilateur||
-|[10]|Filtre||
-|[11]|Ventilateur refroidiss. variat||
-|[12]|Ctrl santé système||
-|[13]|Garantie||
-|[20]|Texte maintenance 0||
-|[21]|Texte maintenance 1||
-|[22]|Texte maintenance 2||
-|[23]|Texte maintenance 3||
-|[24]|Texte maintenance 4||
-|[25]|Texte maintenance 5||
-|[26]|Service log full||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[5]</td><td>Transmetteur de pression</td><td></td></tr>
+<tr><td>[6]</td><td>Transmetteur débit</td><td></td></tr>
+<tr><td>[7]</td><td>Transmetteur température</td><td></td></tr>
+<tr><td>[8]</td><td>Joints pompe</td><td></td></tr>
+<tr><td>[9]</td><td>Courroie ventilateur</td><td></td></tr>
+<tr><td>[10]</td><td>Filtre</td><td></td></tr>
+<tr><td>[11]</td><td>Ventilateur refroidiss. variat</td><td></td></tr>
+<tr><td>[12]</td><td>Ctrl santé système</td><td></td></tr>
+<tr><td>[13]</td><td>Garantie</td><td></td></tr>
+<tr><td>[20]</td><td>Texte maintenance 0</td><td></td></tr>
+<tr><td>[21]</td><td>Texte maintenance 1</td><td></td></tr>
+<tr><td>[22]</td><td>Texte maintenance 2</td><td></td></tr>
+<tr><td>[23]</td><td>Texte maintenance 3</td><td></td></tr>
+<tr><td>[24]</td><td>Texte maintenance 4</td><td></td></tr>
+<tr><td>[25]</td><td>Texte maintenance 5</td><td></td></tr>
+<tr><td>[26]</td><td>Service log full</td><td></td></tr>
+</table>
+</div>
 
 #### 23-11 Action de mainten.
 
-|Valeur par défaut :|[1] Lubrifier|Type de paramètre :|Option, tableau [20]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Lubrifier</td><td>Type de paramètre :</td><td>Option, tableau [20]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 ##### Sélectionner l’action à associer à l’événement de maintenance préventive.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1]*|Lubrifier||
-|[2]|Nettoyer||
-|[3]|Remplacer||
-|[4]|Inspecter/contrôler||
-|[5]|Réviser||
-|[6]|Renouveler||
-|[7]|Contrôler||
-|[20]|Texte maintenance 0||
-|[21]|Texte maintenance 1||
-|[22]|Texte maintenance 2||
-|[23]|Texte maintenance 3||
-|[24]|Texte maintenance 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Lubrifier</td><td></td></tr>
+<tr><td>[2]</td><td>Nettoyer</td><td></td></tr>
+<tr><td>[3]</td><td>Remplacer</td><td></td></tr>
+<tr><td>[4]</td><td>Inspecter/contrôler</td><td></td></tr>
+<tr><td>[5]</td><td>Réviser</td><td></td></tr>
+<tr><td>[6]</td><td>Renouveler</td><td></td></tr>
+<tr><td>[7]</td><td>Contrôler</td><td></td></tr>
+<tr><td>[20]</td><td>Texte maintenance 0</td><td></td></tr>
+<tr><td>[21]</td><td>Texte maintenance 1</td><td></td></tr>
+<tr><td>[22]</td><td>Texte maintenance 2</td><td></td></tr>
+<tr><td>[23]</td><td>Texte maintenance 3</td><td></td></tr>
+<tr><td>[24]</td><td>Texte maintenance 4</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0528-06.png){width=701px}
 
 <span id="page-529"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[25]|Texte maintenance 5||
-|[28]|Clear logs||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[25]</td><td>Texte maintenance 5</td><td></td></tr>
+<tr><td>[28]</td><td>Clear logs</td><td></td></tr>
+</table>
+</div>
 
 #### 23-12 Base tps maintenance
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option, tableau [20]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option, tableau [20]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Choisir la base de temps à associer à l’événement de maintenance préventive.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé|Désactive l’événement de maintenance préventive.|
-|[1]|Heures fonction.|Indique le nombre d’heures de fonctionnement du moteur. Ces<br>heures ne sont pas réinitialisées à la mise sous tension. Spécifier<br>l’intervalle de temps de maintenance auparamètre 23-13 Temps<br>entre 2 entretiens.|
-|[2]|Heures mises ss tension|Le nombre d’heures de fonctionnement du variateur. Ces<br>heures ne sont pas réinitialisées à la mise sous tension. Spécifier<br>l’intervalle de temps de maintenance auparamètre 23-13 Temps<br>entre 2 entretiens.|
-|[3]|Date & heure|Utilise l’horloge interne. Spécifier la date et l’heure de la prochaine<br>maintenance dans leparamètre 23-14 Date et heure maintenance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td>Désactive l’événement de maintenance préventive.</td></tr>
+<tr><td>[1]</td><td>Heures fonction.</td><td>Indique le nombre d’heures de fonctionnement du moteur. Ces heures ne sont pas réinitialisées à la mise sous tension. Spécifier l’intervalle de temps de maintenance au paramètre 23-13 Temps entre 2 entretiens.</td></tr>
+<tr><td>[2]</td><td>Heures mises ss tension</td><td>Le nombre d’heures de fonctionnement du variateur. Ces<br>heures ne sont pas réinitialisées à la mise sous tension. Spécifier l’intervalle de temps de maintenance au paramètre 23-13 Temps entre 2 entretiens.</td></tr>
+<tr><td>[3]</td><td>Date &amp; heure</td><td>Utilise l’horloge interne. Spécifier la date et l’heure de la prochaine maintenance dans le paramètre 23-14 Date et heure maintenance.</td></tr>
+</table>
+</div>
 
 #### 23-13 Temps entre 2 entretiens
 
-|Valeur par défaut :|1|Type de paramètre :|Plage, 1 à 2147483647, tableau<br>[20]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>1</td><td>Type de paramètre :</td><td>Plage, 1 à 2147483647, tableau [20]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler l’intervalle associé à l’événement actuel de maintenance préventive. Ce paramètre est utilisé uniquement si [1] Heures fonction. ou [2] Heures mises ss tension est sélectionné dans le paramètre 23-12 Base tps maintenance. La temporisation est réinitialisée dans le paramètre 23-15 Reset mot de maintenance.
 
 #### 23-14 Date et heure maintenance
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0, tableau [20]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|TimeOfDay|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [20]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la date et l’heure de la prochaine maintenance si l’événement de maintenance préventive est basé sur ces éléments. Les formats de la date et de l’heure dépendent respectivement des réglages effectués dans le paramètre 0-71 Format date et paramètre 0-72 Format heure.
 
@@ -464,11 +537,13 @@ Lors du montage d’une carte option VLT® Analog I/O option MCB 109, une alimen
 
 #### 23-15 Reset mot de maintenance
 
-|Valeur par défaut :|[0] Pas de reset|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de reset</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -476,18 +551,23 @@ Lorsque les messages sont réinitialisés, l’élément, l’action et la date 
 
 Régler ce paramètre sur [1] Reset pour réinitialiser le mot de maintenance dans le paramètre 16-96 Mot maintenance et réinitialiser le message affiché sur le LCP. Ce paramètre revient à [0] Pas de reset lorsque la touche [OK] est actionnée.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Pas de reset||
-|[1]|Reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de reset</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+</table>
+</div>
 
 #### 23-16 Texte maintenance
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20, tableau [6]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20, tableau [6]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Six textes individuels (Texte maintenance 0 ... Texte maintenance 5) peuvent être écrits pour être utilisés au paramètre 23-10 Élément entretenu ou au paramètre 23-11 Action de mainten. Le texte est écrit conformément aux consignes du paramètre 0-37 Affich. texte 1.
 
@@ -523,11 +603,13 @@ Le contenu des compteurs peut être affiché sous forme de barres sur le LCP. S�
 
 #### 23-50 Résolution enregistreur d’énergie
 
-|Valeur par défaut :|[5] Dernières 24h|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[5] Dernières 24h</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -539,21 +621,27 @@ Sélectionner le type de période pour l’enregistrement de la consommation : [
 
 Les compteurs comprennent les données d’une journée, d’une semaine ou des cinq semaines précédentes jusqu’au moment présent. L’enregistrement commence à la date programmée au paramètre 23-51 Démar. période. Dans tous les cas, la division de la période fait référence aux heures de mise sous tension (durée pendant laquelle le variateur est mis sous tension).
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Heure du jour||
-|[1]|Jour de la semaine||
-|[2]|Jour du mois||
-|[5]*|Dernières 24h||
-|[6]|7 dern. jours||
-|[7]|5 dern.semaines||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Heure du jour</td><td></td></tr>
+<tr><td>[1]</td><td>Jour de la semaine</td><td></td></tr>
+<tr><td>[2]</td><td>Jour du mois</td><td></td></tr>
+<tr><td>[5]*</td><td>Dernières 24h</td><td></td></tr>
+<tr><td>[6]</td><td>7 dern. jours</td><td></td></tr>
+<tr><td>[7]</td><td>5 dern.semaines</td><td></td></tr>
+</table>
+</div>
 
 #### 23-51 Démar. période
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|TimeOfDay|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -563,10 +651,13 @@ Régler la date et l’heure de mise à jour des compteurs par le journal énerg
 
 #### 23-53 Journ.énerg
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967295, tableau<br>[31]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967295, tableau [31]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -588,18 +679,23 @@ Les données de la dernière période sont stockées dans le compteur présentan
 
 #### 23-54 Reset journ.énerg
 
-|Valeur par défaut :|[0] Pas de reset|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de reset</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner [1] Reset pour réinitialiser toutes les valeurs des compteurs associés au journal énergétique mentionnées au paramètre 23-53 Journ.énerg. Après activation de la touche [OK], le réglage de la valeur du paramètre passe automatiquement à [0] Pas de reset.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Pas de reset||
-|[1]|Reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de reset</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+</table>
+</div>
 
 ## 6.23.4 23-6* Tendance
 
@@ -643,10 +739,13 @@ Les compteurs se mettent en route chaque fois que le variateur est mis sous tens
 
 #### 23-60 Variabl.tend.
 
-|Valeur par défaut :|[2] Fréquence [Hz]|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[2] Fréquence [Hz]</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la variable d’exploitation à surveiller pour l’analyse des tendances.
 
@@ -691,10 +790,13 @@ Les limites minimum susmentionnées pour les intervalles sont des limites par d�
 
 #### 23-62 Données bin. tempo.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967295, tableau<br>[10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967295, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Tableau de 10 éléments ([0]-[9] sous le numéro de paramètre de l’affichage). Appuyer sur [OK] et passer d’un élément à l’autre à l’aide des touches [▲] et [▼]. 10 compteurs indiquant la fréquence d’occurrence de la variable d’exploitation surveillée, triés selon les intervalles suivants :
 
@@ -722,11 +824,13 @@ Commence à compter à la date/heure programmées au paramètre 23-63 Démarr.p�
 
 23-63 Démarr.périod.tempo
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|TimeOfDay|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -742,11 +846,13 @@ Régler la date et l’heure auxquelles l’analyse de tendances démarre la mis
 
 #### 23-64 Arrêt périod.tempo
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|TimeOfDay|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -756,44 +862,57 @@ Régler la date et l’heure auxquelles l’analyse de tendances doit arrêter l
 
 #### 23-65 Valeur bin. min.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 100 %, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 100 %, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Tableau de 10 éléments ([0]-[9] sous le numéro de paramètre de l’affichage). Appuyer sur [OK] et passer d’un élément à un autre à l’aide des touches [▲] et [▼]. Régler la limite minimum de chaque intervalle au paramètre 23-61 Données bin. continues et au paramètre 23-62 Données bin. tempo. Exemple : Si [1] counter est sélectionné et que le réglage est modifié de 10 % à 12 %, [0] counter est basé sur l’intervalle 0 à <12 % et [1] counter sur l’intervalle 12 % à <20 %.
 
 #### 23-66 Reset données bin. continues
 
-|Valeur par défaut :|[0] Pas de reset|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uin8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de reset</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uin8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner [1] Reset pour réinitialiser toutes les valeurs des compteurs associés au journal énergétique mentionnées au paramètre 23-61 Données bin. continues. Après activation de la touche [OK], le réglage de la valeur du paramètre passe automatiquement à [0] Pas de reset.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Pas de reset||
-|[1]|Reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de reset</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+</table>
+</div>
 
 23-67 Reset données bin. tempo.
 
-|Valeur par défaut :|[0] Pas de reset|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de reset</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-538"></span>
 
 Sélectionner [1] Reset pour réinitialiser toutes les valeurs des compteurs associés au journal énergétique mentionnées au paramètre 23-62 Données bin. tempo. Après activation de la touche [OK], le réglage de la valeur du paramètre passe automatiquement à [0] Pas de reset.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Pas de reset||
-|[1]|Reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de reset</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+</table>
+</div>
 
 ## 6.23.5 23-8* Compt. récup.
 
@@ -815,62 +934,75 @@ Il est impossible de réinitialiser le compteur d’économies d’énergie, mai
 
 **Tableau 51: Vue d’ensemble des paramètres**
 
-|**Paramètres de définition des réglages**||**Paramètres d’affichage**||
-|---|---|---|---|
-|Puissance nominale du moteur|Paramètre 1-20 Puissance<br>moteur [kW]/1-21 Puissance<br>moteur [CV]|Économies d’énergie|Paramètre 23-83 Éco. d’énergie|
-|Facteur de puissance de réfé-<br>rence en %|Paramètre 23-80 Facteur réf. de<br>puiss.|Puissance réelle|Paramètre 16-10 Puissance<br>moteur [kW]/paramètre 16-11<br>Puissance moteur [CV]|
-|Frais énergétiques par kWh|Paramètre 23-81 Coût de<br>l’énergie|Économies|Paramètre 23-84 Éco. d’échelle|
-|Investissement|Paramètre 23-82 Investissement|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Paramètres de définition des réglages</strong></th><th colspan="2"><strong>Paramètres d’affichage</strong></th></tr>
+<tr><td>Puissance nominale du moteur</td><td>Paramètre 1-20 Puissance moteur [kW]/1-21 Puissance moteur [CV]</td><td>Économies d’énergie</td><td>Paramètre 23-83 Éco. d’énergie</td></tr>
+<tr><td>Facteur de puissance de réfé-rence en %</td><td>Paramètre 23-80 Facteur réf. de puiss.</td><td>Puissance réelle</td><td>Paramètre 16-10 Puissance moteur [kW]/paramètre 16-11 Puissance moteur [CV]</td></tr>
+<tr><td>Frais énergétiques par kWh</td><td>Paramètre 23-81 Coût de l’énergie</td><td>Économies</td><td>Paramètre 23-84 Éco. d’échelle</td></tr>
+<tr><td>Investissement</td><td>Paramètre 23-82 Investissement</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-539"></span>
 
 #### 23-80 Facteur réf. de puiss.
 
-|Valeur par défaut :|100 %|Type de paramètre :|Plage, 0 à 100 %|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 %</td><td>Type de paramètre :</td><td>Plage, 0 à 100 %</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler le pourcentage de la puissance nominale du moteur (réglée au paramètre 1-20 Puissance moteur [kW] ou au paramètre 1-21 Puissance moteur [CV]) qui représente la puissance moyenne produite lors du fonctionnement à vitesse fixe (avant la mise à niveau à la commande de vitesse variable). Choisir une valeur différente de zéro pour amorcer le compteur.
 
 #### 23-81 Coût de l’énergie
 
-|Valeur par défaut :|1|Type de paramètre :|Plage, 0 à 999999,99|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>1</td><td>Type de paramètre :</td><td>Plage, 0 à 999999,99</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Définir le coût réel d’un kWh en devise locale. Si les frais énergétiques sont modifiés ultérieurement, cela aura un impact sur le calcul de toute la période.
 
 #### 23-82 Investissement
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 999999999|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 999999999</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Définir la valeur de l’investissement consacré à la mise à niveau de l’installation avec la commande de vitesse. Utiliser la même devise que celle du paramètre 23-81 Coût de l’énergie.
 
 23-83 Éco. d’énergie
 
-|Valeur par défaut :|0 kWh|Type de paramètre :|Plage, 0 à 0 kWh|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|75|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 kWh</td><td>Type de paramètre :</td><td>Plage, 0 à 0 kWh</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>75</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre permet d’afficher la différence cumulée entre la puissance de référence et la puissance de sortie réelle. Si la puissance du moteur est réglée en CV (paramètre 1-21 Puissance moteur [CV]), la valeur correspondante en kW est utilisée pour les économies d’énergie.
 
 #### 23-84 Éco. d’échelle
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre permet d’afficher le calcul établi selon la formule susmentionnée (en devise locale).
 
@@ -878,11 +1010,13 @@ Ce paramètre permet d’afficher le calcul établi selon la formule susmentionn
 
 #### 23-85 CO2 Conversion Factor
 
-|Valeur par défaut :|500 g|Type de paramètre :|Plage, 0 à 1000 g|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|-3|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>500 g</td><td>Type de paramètre :</td><td>Plage, 0 à 1000 g</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir les émissions de CO2 en grammes pour 1 kWh d’énergie électrique produite. Les valeurs normales d’émission de gaz à effet de serre pour l’ensemble du cycle de vie de différentes sources d’énergie sont les suivantes :
 
@@ -900,10 +1034,12 @@ Pour des valeurs d’émission plus précises dans certaines région, contacter 
 
 #### 23-86 CO2 Reduction
 
-|Valeur par défaut :|0 kg|Type de paramètre :|Plage, 0 à 0 kg|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 kg</td><td>Type de paramètre :</td><td>Plage, 0 à 0 kg</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Indique l’épuisement du CO2 en kg en fonction du facteur de conversion du CO2 (paramètre 23-85 CO2 Conversion Factor) et de l’énergie économisée (paramètre 23-83 Éco. d’énergie).

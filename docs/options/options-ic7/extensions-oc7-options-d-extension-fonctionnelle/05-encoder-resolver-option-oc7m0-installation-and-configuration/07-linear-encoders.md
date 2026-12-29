@@ -14,13 +14,15 @@ A linear encoder can be connected as device 1 or device 2, where device 1 can be
 
 **Table 42: Parameters for Incremental Linear Encoder as Device 1**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.5 Encoder Type for Device 1|Select[1] Linear.|
-|9.8.1 Distance per Motor Revolution for|Set the distance of movement per motor revolution in mm. This is needed for the calcula-|
-|Device 1|tion of the correct speed based on the position feedback.|
-|9.8.4 Incremental Encoder Range for Device|Set the measuring length for the encoder in meters.|
-|1<br>9.8.5 Incremental Pulse Width for Device 1|Set the distance of movement in mm per encoder pulse/signal period.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.5 Encoder Type for Device 1</td><td>Select [1] Linear.</td></tr>
+<tr><td>9.8.1 Distance per Motor Revolution for Device 1</td><td>Set the distance of movement per motor revolution in mm. This is needed for the calcula-tion of the correct speed based on the position feedback.</td></tr>
+<tr><td>9.8.4 Incremental Encoder Range for Device 1</td><td>Set the measuring length for the encoder in meters.</td></tr>
+<tr><td>9.8.5 Incremental Pulse Width for Device 1</td><td>Set the distance of movement in mm per encoder pulse/signal period.</td></tr>
+</table>
+</div>
 
 NOTE: The incremental encoder range is limited to 2<sup>30</sup> encoder pulses according to the formula
 
@@ -28,13 +30,15 @@ NOTE: The incremental encoder range is limited to 2<sup>30</sup> encoder pulses 
 
 **Table 43: Parameters for Absolute Linear Encoder as Device 1**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.5 Encoder Type for Device 1|Select[1] Linear.|
-|9.8.1 Distance per Motor Revolution for|Set the distance of movement per motor revolution in mm. This is needed for the calcula-|
-|Device 1|tion of the correct speed based on the position feedback.|
-|9.8.2 Absolute Encoder Data Length|Set the number of data bits representing the absolute position.|
-|9.8.3 Absolute Encoder Resolution|Set the distance per position step.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.5 Encoder Type for Device 1</td><td>Select [1] Linear.</td></tr>
+<tr><td>9.8.1 Distance per Motor Revolution for Device 1</td><td>Set the distance of movement per motor revolution in mm. This is needed for the calcula-tion of the correct speed based on the position feedback.</td></tr>
+<tr><td>9.8.2 Absolute Encoder Data Length</td><td>Set the number of data bits representing the absolute position.</td></tr>
+<tr><td>9.8.3 Absolute Encoder Resolution</td><td>Set the distance per position step.</td></tr>
+</table>
+</div>
 
 NOTE: If the data length exceeds 32 bits, only the 32 most significant bits are used resulting in reduced resolution.
 
@@ -42,14 +46,16 @@ NOTE: If the data length exceeds 32 bits, only the 32 most significant bits are 
 
 **Table 44: Parameters for Absolute Linear Encoder with Incremental Channel as Device 1**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.5 Encoder Type for Device 1|Select[1] Linear.|
-|9.8.1 Distance per Motor Revolution for|Set the distance of movement per motor revolution in mm. This is needed for the calcula-|
-|Device 1|tion of the correct speed based on the position feedback.|
-|9.8.2 Absolute Encoder Data Length|Set the number of data bits representing the absolute position.|
-|9.8.3 Absolute Encoder Resolution|Set the distance per position step.|
-|9.8.5 Incremental Pulse Width for Device 1|Set the distance of movement in mm per incremental pulse/signal period.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.5 Encoder Type for Device 1</td><td>Select [1] Linear.</td></tr>
+<tr><td>9.8.1 Distance per Motor Revolution for Device 1</td><td>Set the distance of movement per motor revolution in mm. This is needed for the calcula-tion of the correct speed based on the position feedback.</td></tr>
+<tr><td>9.8.2 Absolute Encoder Data Length</td><td>Set the number of data bits representing the absolute position.</td></tr>
+<tr><td>9.8.3 Absolute Encoder Resolution</td><td>Set the distance per position step.</td></tr>
+<tr><td>9.8.5 Incremental Pulse Width for Device 1</td><td>Set the distance of movement in mm per incremental pulse/signal period.</td></tr>
+</table>
+</div>
 
 <span id="page-55"></span>
 
@@ -61,12 +67,14 @@ In this example, the incremental linear encoder as device 2 is connected to trac
 
 **Table 45: Parameters for Incremental Linear Encoder as Device 2**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.8 Encoder Type for Device 2|Select[1] Linear.|
-|9.8.6 Distance per Motor Revolution for|Set the distance of movement per motor revolution in mm. This is needed for the calcula-|
-|Device 2|tion of the correct speed based on the position feedback.|
-|9.8.7 Incremental Encoder Range for Device<br>2|Set the measuring length for the encoder in meters.|
-|9.8.8 Incremental Pulse Width for Device 2|Set the distance of movement in mm per encoder pulse/signal period.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.8 Encoder Type for Device 2</td><td>Select [1] Linear.</td></tr>
+<tr><td>9.8.6 Distance per Motor Revolution for Device 2</td><td>Set the distance of movement per motor revolution in mm. This is needed for the calcula-tion of the correct speed based on the position feedback.</td></tr>
+<tr><td>9.8.7 Incremental Encoder Range for Device 2</td><td>Set the measuring length for the encoder in meters.</td></tr>
+<tr><td>9.8.8 Incremental Pulse Width for Device 2</td><td>Set the distance of movement in mm per encoder pulse/signal period.</td></tr>
+</table>
+</div>
 
 NOTE: The incremental encoder range is limited to 2<sup>30</sup> encoder pulses according to the formula.

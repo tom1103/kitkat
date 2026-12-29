@@ -14,25 +14,31 @@ All wiring related to functional safety must be done on terminal block X33. See 
 
 **Table 18: Functional Safety I/O Terminal (X33) Functions in System Modules**
 
-|**Numbering**|**Terminal name**|**Function**|
-|---|---|---|
-|41A<sup>(1)(1)</sup>|24 V|+ 24 V DC Output|
-|41B<sup>(1)</sup>|24 V|+ 24 V DC Output|
-|42|S.INA+|+ Safe Input Channel A|
-|43|S.INB+|+ Safe Input Channel B|
-|44|S.FB+|+ STO Feedback|
-|45A<sup>(1)</sup>|GND|0 V/GND|
-|45B<sup>(1)</sup>|GND|0 V/GND|
-|46|S.INA-|- Safe Input Channel A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numbering</strong></th><th><strong>Terminal name</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>41A<sup>(1)(1)</sup></td><td>24 V</td><td>+ 24 V DC Output</td></tr>
+<tr><td>41B<sup>(1)</sup></td><td>24 V</td><td>+ 24 V DC Output</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ Safe Input Channel A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ Safe Input Channel B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ STO Feedback</td></tr>
+<tr><td>45A<sup>(1)</sup></td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>45B<sup>(1)</sup></td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>46</td><td>S.INA-</td><td>- Safe Input Channel A</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
 **Table 18: Functional Safety I/O Terminal (X33) Functions in System Modules -** (continued)
 
-|**Numbering**|**Terminal name**|**Function**|
-|---|---|---|
-|47|S.INB-|- Safe Input Channel B|
-|48|S.FB-|- STO Feedback|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numbering</strong></th><th><strong>Terminal name</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>47</td><td>S.INB-</td><td>- Safe Input Channel B</td></tr>
+<tr><td>48</td><td>S.FB-</td><td>- STO Feedback</td></tr>
+</table>
+</div>
 
 _1) Terminals 41A, 41B, 45A, and 45B have double pins to make connections easier._
 

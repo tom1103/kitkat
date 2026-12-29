@@ -2,10 +2,13 @@
 
 ## 3-20 Preset Target
 
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -13,12 +16,13 @@ Set up to 8 target positions. Select from the 8 preset positions using digital i
 
 ## 3-21 Touch Target
 
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Range, -2147483648|
-|---|---|---|---|
-||||- 2147483647|
-||||AbsolutePositionUnit|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Range, -2147483648<br>- 2147483647 AbsolutePositionUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -26,17 +30,22 @@ The value 2147483647 = Latch Only. With Latch Only actual position of touch sens
 
 ## 3-22 Master Scale Numerator
 
-|**Default value:**|1|**Parameter type:**|Range, -2147483648 -|
-|---|---|---|---|
-||||2147483647|
-|**Setup:**|All setups|**Conversion index:**|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Range, -2147483648 -2147483647</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0152-16.png){width=701px}
 
 <span id="page-153"></span>
 
-|**Data type:**<br>Int32|**Change during operation:**<br>True|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -44,11 +53,13 @@ Parameter 3-22 Master Scale Numerator and parameter 3-23 Master Scale Denominato
 
 ## 3-23 Master Scale Denominator
 
-|**Default value:**|1|**Parameter type:**|Range, -2147483648 -|
-|---|---|---|---|
-||||2147483647|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Range, -2147483648 -2147483647</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -56,10 +67,13 @@ Refer to parameter 3-22 Master Scale Numerator.
 
 ## 3-24 Master Lowpass Filter Time
 
-|**Default value:**|20 ms|**Parameter type:**|Range,|1 - 2000 ms|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>20 ms</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 2000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -67,10 +81,13 @@ Enter the time constant for master speed calculation in synchronizing mode.
 
 ## 3-25 Fieldbus Sync. Resolution
 
-|**Default value:**|1048576|**Parameter type:**|Range, 0 - 2147483647|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1048576</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 2147483647</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -78,16 +95,20 @@ Set the resolution of the fieldbus reference in synchronization mode. 0 sets the
 
 ## 3-26 Master Offset
 
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Range, -2147483648|
-|---|---|---|---|
-||||- 2147483647|
-||||AbsolutePositionUnit|
-|**Setup:**|All setups|**Conversion index:**|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Range, -2147483648<br>- 2147483647 AbsolutePositionUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-154"></span>
 
-|**Data type:**<br>Int32|**Change during operation:**<br>True|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -95,10 +116,13 @@ Enter the position offset between the master and the follower in synchronization
 
 ## 3-27 Virtual Master Max Ref
 
-|**Default value:**|50.0 RPS|**Parameter type:**|Range, 0.0 - 590.0 RPS|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>50.0 RPS</td><td><strong>Parameter type:</strong></td><td>Range, 0.0 - 590.0 RPS</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.1X or newer.
 
@@ -106,10 +130,13 @@ Enter the maximum reference for the virtual master. The actual reference is set 
 
 ## 3-28 Master Offset Speed Ref
 
-|**Default value:**|1500 RPM|**Parameter type:**|Range, 0 - 65000 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1500 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 65000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.2X or newer.
 
@@ -117,20 +144,22 @@ Enter the speed reference for changing the master offset in synchronization mode
 
 ## 3-29 Interpolation Time Period
 
-|**Default value:**|Size related|**Parameter type:**|Array [2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the time interval of the cyclic reference for CSV, CSP, or synchronizing. **CSV:** When providing only speed reference. Acceleration/ deceleration is interpolated based on this time interval. **CSP/Synchronizing:** When only providing position reference speed and acceleration/deceleration is interpolated based on this time interval.
 
 <span id="page-155"></span>
 
-|**Index**|**Range**|**Description**|
-|---|---|---|
-|[0], default 1|1–1000|The time period in seconds but actual time|
-|||is scaled by index 1.|
-|[1], default -3|-3–0|The exponent for the time period in index|
-|||0. Actual time = index 0 to the power of|
-|||index 1. Example: Index 0 = 1 and index 1 =|
-|||-3⇒time set in ms.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Range</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0], default 1</td><td>1–1000</td><td>The time period in seconds but actual time is scaled by index 1.</td></tr>
+<tr><td>[1], default -3</td><td>-3–0</td><td>The exponent for the time period in index 0. Actual time = index 0 to the power of index 1. Example: Index 0 = 1 and index 1 = -3 ⇒ time set in ms.</td></tr>
+</table>
+</div>

@@ -4,8 +4,10 @@
 
 Indique la version du logiciel d’application.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|151|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|STRING|**Type d’accès :**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>151</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>STRING</td><td><strong>Type d’accès :</strong></td><td>–</td></tr>
+</table>
+</div>

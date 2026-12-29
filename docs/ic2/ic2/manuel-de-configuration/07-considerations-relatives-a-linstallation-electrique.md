@@ -428,11 +428,14 @@ La fréquence de commutation rapide de la tension de sortie du variateur de fré
 
 **Tableau 53: Atténuation des effets du courant de palier avec des filtres**
 
-|**Type de filtre**||
-|---|---|
-|Filtres dU/dt|Les filtres dU/dt réduisent la vitesse de rotation des impulsions de tension à la sortie du variateur à des vitesses<br>généralement inférieures à 500 V/μs. Cela réduit la contrainte de l’isolation de l’enroulement du moteur. La<br>forme de la tension reste à modulation d’impulsions en durée. Les filtres dU/dt en option protègent également<br>le système d’isolation du moteur et réduisent les courants de palier.|
-|Filtres sinus|Un filtre sinus réduit les courants de palier et les réflexions de tension, ainsi que le bruit du moteur. En cas<br>d’utilisation d’un transformateur de sortie, le filtre sinus élimine les composants haute fréquence susceptibles<br>de solliciter le transformateur. Le filtre sinus permet également d’utiliser des câbles moteur beaucoup plus<br>longs.|
-|Filtres de mode<br>commun|Les filtres de mode commun réduisent les courants de mode commun haute fréquence entre le variateur de fré-<br>quence et le moteur. Les filtres haute fréquence de mode commun sont une bonne solution pour réduire les<br>contraintes des courants de palier, mais l’utilisation de tels filtres n’élimine pas la nécessité d’une installation<br>conforme CEM.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de filtre</strong></th><th></th></tr>
+<tr><td>Filtres dU/dt</td><td>Les filtres dU/dt réduisent la vitesse de rotation des impulsions de tension à la sortie du variateur à des vitesses généralement inférieures à 500 V/μs. Cela réduit la contrainte de l’isolation de l’enroulement du moteur. La forme de la tension reste à modulation d’impulsions en durée. Les filtres dU/dt en option protègent également le système d’isolation du moteur et réduisent les courants de palier.</td></tr>
+<tr><td>Filtres sinus</td><td>Un filtre sinus réduit les courants de palier et les réflexions de tension, ainsi que le bruit du moteur. En cas d’utilisation d’un transformateur de sortie, le filtre sinus élimine les composants haute fréquence susceptibles de solliciter le transformateur. Le filtre sinus permet également d’utiliser des câbles moteur beaucoup plus longs.</td></tr>
+<tr><td>Filtres de mode commun</td><td>Les filtres de mode commun réduisent les courants de mode commun haute fréquence entre le variateur de fré-quence et le moteur. Les filtres haute fréquence de mode commun sont une bonne solution pour réduire les contraintes des courants de palier, mais l’utilisation de tels filtres n’élimine pas la nécessité d’une installation conforme CEM.</td></tr>
+</table>
+</div>
 
 ### 7.7.5 Protection thermique du moteur
 
@@ -560,15 +563,18 @@ Les connexions doivent être serrées au couple correct, voir le tableau suivant
 
 **Tableau 54: Exigences de couple**
 
-|**Taille du boîtier**<br>**de protection**|**Réseau et moteur**<br>**[Nm (po-lb)]**|**Connexion CC [Nm (po-lb)]**|**Frein [Nm (po-lb)]**|**Relais client [Nm**<br>**(po-lb)]**|**Connexion de**<br>**mise à la terre**<br>**[Nm (po-lb)]**|
-|---|---|---|---|---|---|
-|MA01c|0,7 (6,2)|0,7 (6,2)|–|0,5 (4,4)|1,5 (13,3)|
-|MA02c|0,7 (6,2)|0,7 (6,2)|–|0,5 (4,4)|1,5 (13,3)|
-|MA01a|0,7 (6,2)|Réceptacles droits|–|0,5 (4,4)|1,5 (13,3)|
-|MA02a|0,7 (6,2)|Réceptacles droits|–|0,5 (4,4)|1,5 (13,3)|
-|MA03a|0,7 (6,2)|Réceptacles droits|–|0,5 (4,4)|1,5 (13,3)|
-|MA04a|1,2 (10,6)|1,2 (10,6)|1,2 (10,6)|0,5 (4,4)|2,0 (17,7)|
-|MA05a|1,2 (10,6)|1,2 (10,6)|1,2 (10,6)|0,5 (4,4)|2,0 (17,7)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille du boîtier de protection</strong></th><th><strong>Réseau et moteur [Nm (po-lb)]</strong></th><th><strong>Connexion CC [Nm (po-lb)]</strong></th><th><strong>Frein [Nm (po-lb)]</strong></th><th><strong>Relais client [Nm (po-lb)]</strong></th><th><strong>Connexion de mise à la terre [Nm (po-lb)]</strong></th></tr>
+<tr><td>MA01c</td><td>0,7 (6,2)</td><td>0,7 (6,2)</td><td>–</td><td>0,5 (4,4)</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA02c</td><td>0,7 (6,2)</td><td>0,7 (6,2)</td><td>–</td><td>0,5 (4,4)</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA01a</td><td>0,7 (6,2)</td><td>Réceptacles droits</td><td>–</td><td>0,5 (4,4)</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA02a</td><td>0,7 (6,2)</td><td>Réceptacles droits</td><td>–</td><td>0,5 (4,4)</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA03a</td><td>0,7 (6,2)</td><td>Réceptacles droits</td><td>–</td><td>0,5 (4,4)</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA04a</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>0,5 (4,4)</td><td>2,0 (17,7)</td></tr>
+<tr><td>MA05a</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>0,5 (4,4)</td><td>2,0 (17,7)</td></tr>
+</table>
+</div>
 
 ## 7.10 Installation électrique
 
@@ -646,37 +652,43 @@ L1/L L2 L3/N 3 200–240 V AC   / 3 380–480 V AC L1/L L2 L3/N
 
 **Tableau 55: Descriptions des bornes**
 
-|**Borne**|**Paramètre**|**Réglage par défaut**|**Description**|
-|---|---|---|---|
-|**E/S digitales, E/S impulsions**||||
-|12|–|+24 V CC|Tension d’alimentation 24 V CC. Le courant maximum de<br>sortie est 100 mA.|
-|13|Paramètre P 9.4.1.2 E.digit.born.13|[8] Démarrage|Entrée digitale.|
-|14|Paramètre P 9.4.1.3 E.digit.born.14|[10] Inversion|Entrée digitale.|
-|15|Paramètre P 9.4.1.4 E.digit.born.15|[1] Reset|Peut être sélectionné pour une entrée ou une sortie digitale,|
-||Paramètre P 9.4.2.2 S.digit.born.15|[0] Inactif|ou une sortie impulsions. Le réglage par défaut est entrée<br>digitale.|
-||Paramètre P9.4.5.1 Sortie<br>impulsions born.15|[0] Inactif||
-|17|Paramètre P 9.4.1.5 E.digit.born.17|[14] Jogging|Entrée digitale.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td colspan="4"><strong>E/S digitales, E/S impulsions</strong></td></tr>
+<tr><td>12</td><td>–</td><td>+24 V CC</td><td>Tension d’alimentation 24 V CC. Le courant maximum de sortie est 100 mA.</td></tr>
+<tr><td>13</td><td>Paramètre P 9.4.1.2 E.digit.born.13</td><td>[8] Démarrage</td><td>Entrée digitale.</td></tr>
+<tr><td>14</td><td>Paramètre P 9.4.1.3 E.digit.born.14</td><td>[10] Inversion</td><td>Entrée digitale.</td></tr>
+<tr><td rowspan="3">15</td><td>Paramètre P 9.4.1.4 E.digit.born.15</td><td>[1] Reset</td><td rowspan="3">Peut être sélectionné pour une entrée ou une sortie digitale, ou une sortie impulsions. Le réglage par défaut est entrée digitale.</td></tr>
+<tr><td>Paramètre P 9.4.2.2 S.digit.born.15</td><td>[0] Inactif</td></tr>
+<tr><td>Paramètre P9.4.5.1 Sortie impulsions born.15</td><td>[0] Inactif</td></tr>
+<tr><td>17</td><td>Paramètre P 9.4.1.5 E.digit.born.17</td><td>[14] Jogging</td><td>Entrée digitale.</td></tr>
+</table>
+</div>
 
 <span id="page-93"></span>
 
 **Tableau 55: Descriptions des bornes** (suite)
 
-|**Borne**|**Paramètre**|**Réglage par défaut**|**Description**|
-|---|---|---|---|
-|18|Paramètre P 9.4.1.6 E.digit.born.18|[0] Inactif|Entrée digitale, peut également être utilisée pour l’entrée<br>impulsions.|
-|20|–|–|Commune aux entrées digitales et analogiques.|
-|**Entrées/so**|**rties analogiques**|||
-|31|Paramètre P 9.5.1.1 Mode borne 31|[0] 0-20 mA|Sortie analogique programmable. Le signal analogique est<br>de 0-20 mA ou 4-20 mA à un maximum de 500 Ω.|
-|32|–|+10 V CC|Tension d’alimentation analogique de 10 V CC. Un maxi-<br>mum de 25 mA est généralement utilisé pour un potentio-<br>mètre ou une thermistance.|
-|33|Paramètre P 9.5.2.1 Mode borne 33|[1] Mode tension|Entrée analogique. Sélection possible entre mode tension<br>ou courant.|
-|34|Paramètre P 9.5.3.1 Mode borne 34|[1] Mode tension|Entrée analogique. Sélection possible entre mode tension<br>ou courant.|
-|35|–|–|Commune aux entrées digitales et analogiques.|
-|**Communication série**||||
-|61|–|–|Commune pour l’interface RS485.|
-|68 (+)|Groupe de paramètres G10.1<br>Réglages port FC|–|Interface RS485. Un commutateur est fourni pour la résis-<br>tance de la terminaison.|
-|69 (-)|Groupe de paramètres G10.1<br>Réglages port FC|–||
-|**Relais**||||
-|01, 02, 03|Paramètre P 9.4.3.1 Fonction relais|[9] Défaut|Sortie relais forme C. Ces relais se trouvent à différents em-<br>placements en fonction de la configuration du variateur<br>et de sa taille. Utilisable pour une tension CA ou CC et des<br>charges résistives ou inductives.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>18</td><td>Paramètre P 9.4.1.6 E.digit.born.18</td><td>[0] Inactif</td><td>Entrée digitale, peut également être utilisée pour l’entrée impulsions.</td></tr>
+<tr><td>20</td><td>–</td><td>–</td><td>Commune aux entrées digitales et analogiques.</td></tr>
+<tr><td colspan="4"><strong>Entrées/sorties analogiques</strong></td></tr>
+<tr><td>31</td><td>Paramètre P 9.5.1.1 Mode borne 31</td><td>[0] 0-20 mA</td><td>Sortie analogique programmable. Le signal analogique est de 0-20 mA ou 4-20 mA à un maximum de 500 Ω.</td></tr>
+<tr><td>32</td><td>–</td><td>+10 V CC</td><td>Tension d’alimentation analogique de 10 V CC. Un maxi-mum de 25 mA est généralement utilisé pour un potentio-mètre ou une thermistance.</td></tr>
+<tr><td>33</td><td>Paramètre P 9.5.2.1 Mode borne 33</td><td>[1] Mode tension</td><td>Entrée analogique. Sélection possible entre mode tension ou courant.</td></tr>
+<tr><td>34</td><td>Paramètre P 9.5.3.1 Mode borne 34</td><td>[1] Mode tension</td><td>Entrée analogique. Sélection possible entre mode tension ou courant.</td></tr>
+<tr><td>35</td><td>–</td><td>–</td><td>Commune aux entrées digitales et analogiques.</td></tr>
+<tr><td colspan="4"><strong>Communication série</strong></td></tr>
+<tr><td>61</td><td>–</td><td>–</td><td>Commune pour l’interface RS485.</td></tr>
+<tr><td>68 (+)</td><td>Groupe de paramètres G10.1 Réglages port FC</td><td>–</td><td rowspan="2">Interface RS485. Un commutateur est fourni pour la résis-tance de la terminaison.</td></tr>
+<tr><td>69 (-)</td><td>Groupe de paramètres G10.1 Réglages port FC</td><td>–</td></tr>
+<tr><td colspan="4"><strong>Relais</strong></td></tr>
+<tr><td>01, 02, 03</td><td>Paramètre P 9.4.3.1 Fonction relais</td><td>[9] Défaut</td><td>Sortie relais forme C. Ces relais se trouvent à différents em-placements en fonction de la configuration du variateur<br>et de sa taille. Utilisable pour une tension CA ou CC et des charges résistives ou inductives.</td></tr>
+</table>
+</div>
 
 ### 7.10.5 Tailles des fils de commande et longueurs de dénudage
 
@@ -690,17 +702,23 @@ Les connexions s’effectuent en enfonçant un fil solide dans le connecteur. En
 
 **Tableau 56: Dimensionnement des câbles pour la borne d’E/S**
 
-|**Type de câble**|**Section [mm**<sup>**2**</sup>**(AWG)]**|**Longueur de dénudage A [mm (po)]**|
-|---|---|---|
-|Solide|0,2-1,5 (24-16)|8,5-9,5 (0,33-0,37)|
-|Souple avec embout|0,2-1,5 (24-16)|8,5-9,5 (0,33-0,37)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de câble</strong></th><th><strong>Section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Longueur de dénudage A [mm (po)]</strong></th></tr>
+<tr><td>Solide</td><td>0,2-1,5 (24-16)</td><td>8,5-9,5 (0,33-0,37)</td></tr>
+<tr><td>Souple avec embout</td><td>0,2-1,5 (24-16)</td><td>8,5-9,5 (0,33-0,37)</td></tr>
+</table>
+</div>
 
 **Tableau 57: Dimensionnement des câbles pour la borne RS485**
 
-|**Type de câble**|**Section [mm**<sup>**2**</sup>**(AWG)]**|**Longueur de dénudage A [mm (po)]**|
-|---|---|---|
-|Solide|0,25-1,5 (24-16)|5-6 (0,20-0,24)|
-|Souple avec embout|0,25-1,5 (24-16)|5-6 (0,20-0,24)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de câble</strong></th><th><strong>Section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Longueur de dénudage A [mm (po)]</strong></th></tr>
+<tr><td>Solide</td><td>0,25-1,5 (24-16)</td><td>5-6 (0,20-0,24)</td></tr>
+<tr><td>Souple avec embout</td><td>0,25-1,5 (24-16)</td><td>5-6 (0,20-0,24)</td></tr>
+</table>
+</div>
 
 ### 7.10.6 Raccordement du blindage de câble
 
@@ -744,9 +762,12 @@ Pour éviter les parasites CEM sur la communication série, la borne 61 est mise
 
 **Tableau 58: Bornes de raccordement**
 
-|Répartition de la charge|-UDC et +UDC/+BR|
-|---|---|
-|Freinage|-BR et +UDC/+BR|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Répartition de la charge</td><td>-UDC et +UDC/+BR</td></tr>
+<tr><td>Freinage</td><td>-BR et +UDC/+BR</td></tr>
+</table>
+</div>
 
 - Pour les variateurs MA01a, MA02a et MA03a, câble avec connecteur recommandé (Réceptacles et languettes FASTON totalement isolés Ultra-Pod, 521366-2, TE Connectivity).
 

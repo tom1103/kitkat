@@ -6,11 +6,14 @@ Ce guide est régulièrement révisé et mis à jour. Toutes les suggestions d�
 
 L’original de ce guide a été rédigé en anglais.
 
-|**Version**|**Remarques**|**Version logicielle**|
-|---|---|---|
-|M00104, version du document 08|Version générale 5|4.5.*|
-|M00104, version du document 07|Version générale 4|4.3.0|
-|M00104, version du document 06|Version générale 3|4.2.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarques</strong></th><th><strong>Version logicielle</strong></th></tr>
+<tr><td>M00104, version du document 08</td><td>Version générale 5</td><td>4.5.*</td></tr>
+<tr><td>M00104, version du document 07</td><td>Version générale 4</td><td>4.3.0</td></tr>
+<tr><td>M00104, version du document 06</td><td>Version générale 3</td><td>4.2.9</td></tr>
+</table>
+</div>
 
 ## 1.2 Objectif du présent guide d’application
 
@@ -56,10 +59,13 @@ Donne des informations considérées comme importantes, mais ne présentant pas 
 
 Le guide comprend également des symboles ISO pour des avertissements généraux, des avertissements relatifs aux surfaces chaudes et au risque de brûlure, à la haute tension et aux chocs électriques, ainsi que des références aux instructions.
 
-|Symbole d’avertissement ISO pour les avertissements généraux|
-|---|
-|Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure|
-|Symbole d’avertissement ISO pour la haute tension et les chocs électriques|
-|Symbole d’action ISO pour référence aux instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>Symbole d’avertissement ISO pour les avertissements généraux</td></tr>
+<tr><td></td><td>Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure</td></tr>
+<tr><td></td><td>Symbole d’avertissement ISO pour la haute tension et les chocs électriques</td></tr>
+<tr><td></td><td>Symbole d’action ISO pour référence aux instructions</td></tr>
+</table>
+</div>
 
 <span id="page-15"></span>

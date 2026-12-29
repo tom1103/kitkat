@@ -36,38 +36,41 @@ Se reporter au tableau suivant pour comprendre les trois exemples de cette secti
 
 **Tableau 41: Exemple de configuration des déclencheurs, actions et affichages**
 
-|**ID**|**Nom**|**Proc.1**|
-|---|---|---|
-|1390.0|Alert Trigger|[34] Entrée dig. DI19|
-|1390.1|Alert Trigger|[37] Entrée dig. DI32|
-|1390.2|Alert Trigger|[0] Faux|
-|1390.3|Alert Trigger|[0] Faux|
-|1390.4|Alert Trigger|[0] Faux|
-|1390.5|Alert Trigger|[0] Faux|
-|1390.6|Alert Trigger|[0] Faux|
-|1390.7|Alert Trigger|[0] Faux|
-|1390.8|Alert Trigger|[38] Entrée dig. DI33|
-|1390.9|Alert Trigger|[0] Faux|
-|1391.0|Alert Action|[0] Info|
-|1391.1|Alert Action|[1] Avertissement|
-|1391.2|Alert Action|[0] Info|
-|1391.3|Alert Action|[0] Info|
-|1391.4|Alert Action|[0] Info|
-|1391.5|Alert Action|[0] Info|
-|1391.6|Alert Action|[0] Info|
-|1391.7|Alert Action|[0] Info|
-|1391.8|Alert Action|[12] Arrêt|
-|1391.9|Alert Action|[0] Info|
-|1392.0|Alert Text|Dig In 19|
-|1392.1|Alert Text|Dig In 32|
-|1392.2|Alert Text|User Alert|
-|1392.3|Alert Text|User Alert|
-|1392.4|Alert Text|User Alert|
-|1392.5|Alert Text|User Alert|
-|1392.6|Alert Text|User Alert|
-|1392.7|Alert Text|User Alert|
-|1392.8|Alert Text|Dig In 33|
-|1392.9|Alert Text|User Alert|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Nom</strong></th><th><strong>Proc.1</strong></th></tr>
+<tr><td>1390.0</td><td>Alert Trigger</td><td>[34] Entrée dig. DI19</td></tr>
+<tr><td>1390.1</td><td>Alert Trigger</td><td>[37] Entrée dig. DI32</td></tr>
+<tr><td>1390.2</td><td>Alert Trigger</td><td>[0] Faux</td></tr>
+<tr><td>1390.3</td><td>Alert Trigger</td><td>[0] Faux</td></tr>
+<tr><td>1390.4</td><td>Alert Trigger</td><td>[0] Faux</td></tr>
+<tr><td>1390.5</td><td>Alert Trigger</td><td>[0] Faux</td></tr>
+<tr><td>1390.6</td><td>Alert Trigger</td><td>[0] Faux</td></tr>
+<tr><td>1390.7</td><td>Alert Trigger</td><td>[0] Faux</td></tr>
+<tr><td>1390.8</td><td>Alert Trigger</td><td>[38] Entrée dig. DI33</td></tr>
+<tr><td>1390.9</td><td>Alert Trigger</td><td>[0] Faux</td></tr>
+<tr><td>1391.0</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1391.1</td><td>Alert Action</td><td>[1] Avertissement</td></tr>
+<tr><td>1391.2</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1391.3</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1391.4</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1391.5</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1391.6</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1391.7</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1391.8</td><td>Alert Action</td><td>[12] Arrêt</td></tr>
+<tr><td>1391.9</td><td>Alert Action</td><td>[0] Info</td></tr>
+<tr><td>1392.0</td><td>Alert Text</td><td>Dig In 19</td></tr>
+<tr><td>1392.1</td><td>Alert Text</td><td>Dig In 32</td></tr>
+<tr><td>1392.2</td><td>Alert Text</td><td>User Alert</td></tr>
+<tr><td>1392.3</td><td>Alert Text</td><td>User Alert</td></tr>
+<tr><td>1392.4</td><td>Alert Text</td><td>User Alert</td></tr>
+<tr><td>1392.5</td><td>Alert Text</td><td>User Alert</td></tr>
+<tr><td>1392.6</td><td>Alert Text</td><td>User Alert</td></tr>
+<tr><td>1392.7</td><td>Alert Text</td><td>User Alert</td></tr>
+<tr><td>1392.8</td><td>Alert Text</td><td>Dig In 33</td></tr>
+<tr><td>1392.9</td><td>Alert Text</td><td>User Alert</td></tr>
+</table>
+</div>
 
 **Exemple 1 :** Dans le paramètre 13-90 Alarm Trigger, indice [0], DI19 est sélectionné comme déclencheur. La valeur numérique est 0000 0001. L’action correspondante, Info, est définie au paramètre 13-91 Alert Action, indice [0] et est affichée sous forme de 1 hex. au paramètre 13-99 Alert Status Word.
 
@@ -85,93 +88,106 @@ Le paramètre d’action d’un déclencheur actif ne peut pas être modifié. P
 
 ### 13-90 Alert Trigger
 
-|Valeur par défaut :|[0] Faux|Type de paramètre :|Option, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Faux</td><td>Type de paramètre :</td><td>Option, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’événement qui déclenche l’action et le message définis par l’utilisateur.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Faux||
-|[1]|Vrai||
-|[18]|Inversion||
-|[22]|Comparateur 0||
-|[23]|Comparateur 1||
-|[24]|Comparateur 2||
-|[25]|Comparateur 3||
-|[26]|Règle logique 0||
-|[27]|Règle logique 1||
-|[28]|Règle logique 2||
-|[29]|Règle logique 3||
-|[30]|Temporisation 0||
-|[31]|Temporisation 1||
-|[32]|Temporisation 2||
-|[33]|Entrée dig. DI18||
-|[34]|Entrée dig. DI19||
-|[35]|Entrée dig. DI27||
-|[36]|Entrée dig. DI29||
-|[37]|Entrée dig. DI32||
-|[38]|Entrée dig. DI33||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Faux</td><td></td></tr>
+<tr><td>[1]</td><td>Vrai</td><td></td></tr>
+<tr><td>[18]</td><td>Inversion</td><td></td></tr>
+<tr><td>[22]</td><td>Comparateur 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparateur 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparateur 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparateur 3</td><td></td></tr>
+<tr><td>[26]</td><td>Règle logique 0</td><td></td></tr>
+<tr><td>[27]</td><td>Règle logique 1</td><td></td></tr>
+<tr><td>[28]</td><td>Règle logique 2</td><td></td></tr>
+<tr><td>[29]</td><td>Règle logique 3</td><td></td></tr>
+<tr><td>[30]</td><td>Temporisation 0</td><td></td></tr>
+<tr><td>[31]</td><td>Temporisation 1</td><td></td></tr>
+<tr><td>[32]</td><td>Temporisation 2</td><td></td></tr>
+<tr><td>[33]</td><td>Entrée dig. DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Entrée dig. DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Entrée dig. DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Entrée dig. DI29</td><td></td></tr>
+<tr><td>[37]</td><td>Entrée dig. DI32</td><td></td></tr>
+<tr><td>[38]</td><td>Entrée dig. DI33</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-355"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[50]|Comparateur 4||
-|[51]|Comparateur 5||
-|[60]|Règle logique 4||
-|[61]|Règle logique 5||
-|[70]|Temporisation 3||
-|[71]|Temporisation 4||
-|[72]|Temporisation 5||
-|[73]|Temporisation 6||
-|[74]|Temporisation 7||
-|[90]|Mode variateur ECB||
-|[91]|Mode bipasse ECB||
-|[94]|RS Flipflop 0||
-|[95]|RS Flipflop 1||
-|[96]|RS Flipflop 2||
-|[97]|RS Flipflop 3||
-|[98]|RS Flipflop 4||
-|[99]|RS Flipflop 5||
-|[100]|RS Flipflop 6||
-|[101]|RS Flipflop 7||
-|[144]|Pressure 1 low||
-|[145]|Pressure 2 low||
-|[146]|Pressure 3 low||
-|[147]|Pressure 4 low||
-|[148]|Pressure 1 high||
-|[149]|Pressure 2 high||
-|[150]|Pressure 3 high||
-|[151]|Pressure 4 high||
-|[228]|Comparator 6||
-|[229]|Comparator 7||
-|[230]|Comparator 8||
-|[231]|Comparator 9||
-|[232]|Logic Rule 6||
-|[233]|Logic Rule 7||
-|[234]|Logic Rule 8||
-|[235]|Logic Rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[50]</td><td>Comparateur 4</td><td></td></tr>
+<tr><td>[51]</td><td>Comparateur 5</td><td></td></tr>
+<tr><td>[60]</td><td>Règle logique 4</td><td></td></tr>
+<tr><td>[61]</td><td>Règle logique 5</td><td></td></tr>
+<tr><td>[70]</td><td>Temporisation 3</td><td></td></tr>
+<tr><td>[71]</td><td>Temporisation 4</td><td></td></tr>
+<tr><td>[72]</td><td>Temporisation 5</td><td></td></tr>
+<tr><td>[73]</td><td>Temporisation 6</td><td></td></tr>
+<tr><td>[74]</td><td>Temporisation 7</td><td></td></tr>
+<tr><td>[90]</td><td>Mode variateur ECB</td><td></td></tr>
+<tr><td>[91]</td><td>Mode bipasse ECB</td><td></td></tr>
+<tr><td>[94]</td><td>RS Flipflop 0</td><td></td></tr>
+<tr><td>[95]</td><td>RS Flipflop 1</td><td></td></tr>
+<tr><td>[96]</td><td>RS Flipflop 2</td><td></td></tr>
+<tr><td>[97]</td><td>RS Flipflop 3</td><td></td></tr>
+<tr><td>[98]</td><td>RS Flipflop 4</td><td></td></tr>
+<tr><td>[99]</td><td>RS Flipflop 5</td><td></td></tr>
+<tr><td>[100]</td><td>RS Flipflop 6</td><td></td></tr>
+<tr><td>[101]</td><td>RS Flipflop 7</td><td></td></tr>
+<tr><td>[144]</td><td>Pressure 1 low</td><td></td></tr>
+<tr><td>[145]</td><td>Pressure 2 low</td><td></td></tr>
+<tr><td>[146]</td><td>Pressure 3 low</td><td></td></tr>
+<tr><td>[147]</td><td>Pressure 4 low</td><td></td></tr>
+<tr><td>[148]</td><td>Pressure 1 high</td><td></td></tr>
+<tr><td>[149]</td><td>Pressure 2 high</td><td></td></tr>
+<tr><td>[150]</td><td>Pressure 3 high</td><td></td></tr>
+<tr><td>[151]</td><td>Pressure 4 high</td><td></td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td></td></tr>
+<tr><td>[230]</td><td>Comparator 8</td><td></td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td></td></tr>
+<tr><td>[232]</td><td>Logic Rule 6</td><td></td></tr>
+<tr><td>[233]</td><td>Logic Rule 7</td><td></td></tr>
+<tr><td>[234]</td><td>Logic Rule 8</td><td></td></tr>
+<tr><td>[235]</td><td>Logic Rule 9</td><td></td></tr>
+<tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
+<tr><td>[237]</td><td>SL time-out 9</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-356"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[238]|RS Flipflop 8||
-|[239]|RS Flipflop 9||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[238]</td><td>RS Flipflop 8</td><td></td></tr>
+<tr><td>[239]</td><td>RS Flipflop 9</td><td></td></tr>
+</table>
+</div>
 
 ### 13-91 Alert Action
 
-|Valeur par défaut :|[0] Info|Type de paramètre :|Option, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Info</td><td>Type de paramètre :</td><td>Option, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -179,30 +195,36 @@ Pour des raisons de sécurité, ce paramètre ne peut pas être modifié en cas 
 
 Sélectionner l’action que le variateur exécute lorsque l’événement défini au paramètre 13-90 Alert Trigger se produit.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Info||
-|[1]|Avertissement||
-|[2]|Gel sortie||
-|[3]|Freeze output & warn||
-|[4]|Arrêt||
-|[5]|Stop & warning||
-|[6]|Jogging||
-|[7]|Jogging & warning||
-|[8]|Max speed||
-|[9]|Max speed & warn||
-|[10]|Arrêt et alarme||
-|[11]|Stop and trip w manual reset||
-|[12]|Arrêt||
-|[13]|Trip w manual reset||
-|[14]|Alarme verr.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Info</td><td></td></tr>
+<tr><td>[1]</td><td>Avertissement</td><td></td></tr>
+<tr><td>[2]</td><td>Gel sortie</td><td></td></tr>
+<tr><td>[3]</td><td>Freeze output &amp; warn</td><td></td></tr>
+<tr><td>[4]</td><td>Arrêt</td><td></td></tr>
+<tr><td>[5]</td><td>Stop &amp; warning</td><td></td></tr>
+<tr><td>[6]</td><td>Jogging</td><td></td></tr>
+<tr><td>[7]</td><td>Jogging &amp; warning</td><td></td></tr>
+<tr><td>[8]</td><td>Max speed</td><td></td></tr>
+<tr><td>[9]</td><td>Max speed &amp; warn</td><td></td></tr>
+<tr><td>[10]</td><td>Arrêt et alarme</td><td></td></tr>
+<tr><td>[11]</td><td>Stop and trip w manual reset</td><td></td></tr>
+<tr><td>[12]</td><td>Arrêt</td><td></td></tr>
+<tr><td>[13]</td><td>Trip w manual reset</td><td></td></tr>
+<tr><td>[14]</td><td>Alarme verr.</td><td></td></tr>
+</table>
+</div>
 
 ### 13-92 Alert Text
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 20, tableau [10]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 20, tableau [10]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le texte que le variateur affiche à l’écran lorsque l’événement défini au paramètre 13-90 Alert Trigger se produit.
 
@@ -210,27 +232,36 @@ Saisir le texte que le variateur affiche à l’écran lorsque l’événement d
 
 ### 13-97 Alert Alarm Word
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 3FF hex|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 3FF hex</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Affiche le mot d’alarme d’une alarme définie par l’utilisateur en code hexadécimal.
 
 ### 13-98 Alert Warning Word
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 3FF hex|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 3FF hex</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Affiche le mot d’avertissement d’une alarme définie par l’utilisateur en code hexadécimal.
 
 ### 13-99 Alert Status Word
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 3FF hex|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 3FF hex</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Affiche le mot d’état d’une alarme définie par l’utilisateur en code hexadécimal.

@@ -2,10 +2,13 @@
 
 ### 12-00 IP Address Assignment
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type: Uint8**|Change during operation: True|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type: Uint8</strong></td><td>Change during operation: True</td><td></td><td></td></tr>
+</table>
+</div>
 
 Select the method for assigning the IP address.
 
@@ -20,19 +23,25 @@ NOTE: This option is only available in FC 102 and FC 202.
 
 ### 12-01 IP Address
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 4294967295|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|OctStr[4]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4294967295</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>OctStr[4]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Configure the IP address of the option. Read-only if parameter 12-00 IP Address Assignment is set to [1] DHCP, [2] BOOTP, or via DIP switches.
 
 ### 12-02 Subnet Mask
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 4294967295|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|OctStr[4]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4294967295</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>OctStr[4]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Configure the IP subnet mask of the option. Read-only if parameter 12-00 IP Address Assignment is set to [1] DHCP or [2] BOOTP.
 
@@ -40,10 +49,13 @@ Configure the IP subnet mask of the option. Read-only if parameter 12-00 IP Addr
 
 ### 12-03 Default Gateway
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 4294967295|
-|---|---|---|---|
-|**Setup:**|1 setup<sup>(1)(1)</sup>|**Conversion index:**|0|
-|**Data type:**|OctStr[4]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4294967295</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup<sup>(1)(1)</sup></td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>OctStr[4]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 _1) VLT® AQUA Drive FC 202 has 2 setups._
 
@@ -51,10 +63,13 @@ Configure the IP default gateway of the option. Read-only if parameter 12-00 IP 
 
 ### 12-04 DHCP Server
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 2147483647|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|OctStr[4]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 2147483647</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>OctStr[4]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available for VLT® HVAC Drive FC 102 and VLT® AQUA Drive FC 202.
 
@@ -64,10 +79,13 @@ This parameter is read-only. It shows the IP address of the found DHCP or BOOTP 
 
 ### 12-05 Lease Expires
 
-|**Default value:**|Size related|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|TimeDifferenceWithDateIndication|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeDifferenceWithDateIndication</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available for VLT® HVAC Drive FC 102 and VLT® AQUA Drive FC 202.
 
@@ -75,19 +93,25 @@ This parameter is read-only. It shows the lease time for the current DHCP-assign
 
 ### 12-06 Name Servers
 
-|**Default value:**|0|**Parameter type:**|Array [2]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|OctStr[4]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>OctStr[4]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 IP addresses of the domain name servers. Can be automatically assigned when using DHCP.
 
 ### 12-07 Domain Name
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 48|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[48]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 48</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[48]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-88"></span>
 
@@ -95,10 +119,13 @@ Domain name of the attached network. Can be automatically assigned when using DH
 
 ### 12-08 Host Name
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 48|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[48]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 48</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[48]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: The display of the drive only shows the 1st 19 characters, but the remaining characters are stored in the drive.
 
@@ -106,9 +133,12 @@ Logical (given) name of the option.
 
 ### 12-09 Physical Address
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 17|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[17]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 17</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[17]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter is read-only. It shows the physical (MAC) address of the option.

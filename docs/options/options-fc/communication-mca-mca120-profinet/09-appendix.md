@@ -2,15 +2,18 @@
 
 ## 9.1 Abbreviations
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|DCP|Discovery and configuration protocol|
-|EMC|Electromagnetic compatibility|
-|IP|Internet protocol|
-|LCP|Local control panel|
-|LED|Light-emitting diode|
-|PC|Personal computer|
-|PLC|Programmable logic controler|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>DCP</td><td>Discovery and configuration protocol</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PLC</td><td>Programmable logic controler</td></tr>
+</table>
+</div>
 
 ## 9.2 Conventions
 

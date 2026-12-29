@@ -146,19 +146,22 @@ Il existe deux types d’essais de mise en service selon que le paramètre STO e
 
 **Tableau 1: Essai de mise en service de la fonctionnalité STO**
 
-|**Type d’essai**|**Étapes de mise en service**<br>**X**|
-|---|---|
-|M/A|Mettre le variateur de fréquence sous tension.|
-|M/A|Vérifier qu’il n’y a pas de défaut de sécurité.|
-|M/A|Démarrer le moteur.|
-|M/A|Sans interrompre l’alimentation réseau, couper l’alimentation 24 V CC des deux bornes d’entrée<br>STO à l’aide du dispositif de sécurité.|
-|M/A|Vérifier que le moteur tourne en roue libre. Ce processus peut prendre un certain temps.|
-|M/A|Vérifier que STO activé s’affiche sur le panneau de commande ou dans le journal des événe-<br>ments.|
-|M/A|Si le retour STO est utilisé, vérifier que la fonction STO est activée en vérifiant l’état du retour STO.|
-|M/A|Rétablir l’alimentation 24 V CC aux deux bornes d’entrée STO.|
-|M/–|Vérifier que le moteur demeure en état de roue libre et que tous les relais raccordés restent acti-<br>vés.|
-|M/–|Envoyer un signal de reset via le bus de terrain, l’E/S numérique ou le panneau de commande.|
-|M/A|Vérifier que le moteur démarre et tourne dans la plage de vitesse d’origine.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type d’essai</strong></th><th><strong>Étapes de mise en service</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Mettre le variateur de fréquence sous tension.</td><td></td></tr>
+<tr><td>M/A</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td></td></tr>
+<tr><td>M/A</td><td>Démarrer le moteur.</td><td></td></tr>
+<tr><td>M/A</td><td>Sans interrompre l’alimentation réseau, couper l’alimentation 24 V CC des deux bornes d’entrée STO à l’aide du dispositif de sécurité.</td><td></td></tr>
+<tr><td>M/A</td><td>Vérifier que le moteur tourne en roue libre. Ce processus peut prendre un certain temps.</td><td></td></tr>
+<tr><td>M/A</td><td>Vérifier que STO activé s’affiche sur le panneau de commande ou dans le journal des événe-ments.</td><td></td></tr>
+<tr><td>M/A</td><td>Si le retour STO est utilisé, vérifier que la fonction STO est activée en vérifiant l’état du retour STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Rétablir l’alimentation 24 V CC aux deux bornes d’entrée STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Vérifier que le moteur demeure en état de roue libre et que tous les relais raccordés restent acti-vés.</td><td></td></tr>
+<tr><td>M/–</td><td>Envoyer un signal de reset via le bus de terrain, l’E/S numérique ou le panneau de commande.</td><td></td></tr>
+<tr><td>M/A</td><td>Vérifier que le moteur démarre et tourne dans la plage de vitesse d’origine.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Pertes de puissance et efficacité
 

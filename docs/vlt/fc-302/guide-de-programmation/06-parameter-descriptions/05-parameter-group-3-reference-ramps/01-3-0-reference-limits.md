@@ -2,26 +2,35 @@
 
 ### 3-00 Reference Range
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the range of the reference signal and the feedback signal. Signal values can be positive only, or positive and negative. The minimum limit may have a negative value, unless [1] Speed closed loop control or [3] Process is selected in parameter 1-00 Configuration Mode.
 
 <span id="page-140"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Min - Max|Select the range of the reference signal and the feedback signal.<br>Signal values can be positive only, or positive and negative.<br>The minimum limit may have a negative value, unless[1] Speed<br>closed loop controlor[3] Processis selected in parameter1-00<br>Configuration Mode.|
-|[1]|-Max - +Max|For both positive and negative values (both directions, relative to<br>parameter4-10 Motor Speed Direction).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Min - Max</td><td>Select the range of the reference signal and the feedback signal. Signal values can be positive only, or positive and negative.<br>The minimum limit may have a negative value, unless [1] Speed closed loop control or [3] Process is selected in parameter 1-00 Configuration Mode.</td></tr>
+<tr><td>[1]</td><td>-Max - +Max</td><td>For both positive and negative values (both directions, relative to parameter 4-10 Motor Speed Direction).</td></tr>
+</table>
+</div>
 
 ### 3-01 Reference/Feedback Unit
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the unit to be used in process PID control references and feedbacks. Parameter 1-00 Configuration Mode must be either [3] Process or [8] Extended PID Control.
 
@@ -31,45 +40,49 @@ Select the unit to be used in process PID control references and feedbacks. Para
 
 <span id="page-141"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[60]|°C||
-|[70]|mbar||
-|[71]|bar||
-|[72]|Pa||
-|[73]|kPa||
-|[74]|m WG||
-|[80]|kW||
-|[120]|GPM||
-|[121]|gal/s||
-|[122]|gal/min||
-|[123]|gal/h||
-|[124]|CFM||
-|[125]|ft<sup>3</sup>/s||
-|[126]|ft<sup>3</sup>/min||
-|[127]|ft<sup>3</sup>/h||
-|[130]|lb/s||
-|[131]|lb/min||
-|[132]|lb/h||
-|[140]|ft/s||
-|[141]|ft/min||
-|[145]|ft||
-|[150]|lb ft||
-|[160]|°F||
-|[170]|psi||
-|[171]|lb/in<sup>3</sup>||
-|[172]|in WG||
-|[173]|ft WG||
-|[180]|HP||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[60]</td><td>°C</td><td></td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+<tr><td>[80]</td><td>kW</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[126]</td><td>ft<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[127]</td><td>ft<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[130]</td><td>lb/s</td><td></td></tr>
+<tr><td>[131]</td><td>lb/min</td><td></td></tr>
+<tr><td>[132]</td><td>lb/h</td><td></td></tr>
+<tr><td>[140]</td><td>ft/s</td><td></td></tr>
+<tr><td>[141]</td><td>ft/min</td><td></td></tr>
+<tr><td>[145]</td><td>ft</td><td></td></tr>
+<tr><td>[150]</td><td>lb ft</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in<sup>3</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[180]</td><td>HP</td><td></td></tr>
+</table>
+</div>
 
 ### 3-02 Minimum Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, -999999.999|
-|---|---|---|---|
-||||ReferenceFeedbackUnit - par.|
-||||3-03 Maximum Reference|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 ReferenceFeedbackUnit - par. 3-03 Maximum Reference</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-142"></span>
 
@@ -83,11 +96,13 @@ If option [10] Synchronization is selected in parameter 1-00 Configuration Mode,
 
 ### 3-03 Maximum Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.000 - 999999.999|
-|---|---|---|---|
-||||Reference FeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.000 - 999999.999 Reference FeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum reference. The maximum reference is the highest value obtainable by summing all references. The maximum reference unit matches:
 
@@ -99,21 +114,31 @@ If [9] Positioning is selected in parameter 1-00 Configuration Mode, this parame
 
 ### 3-04 Reference Function
 
-|**Default value:**|[0] Sum|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|Sum|Sums both external and preset reference sources.|
-|[1]|External/Preset|Use either the preset or the external reference source. Shift<br>between external and preset via a command or a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Sum</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Sum</td><td>Sums both external and preset reference sources.</td></tr>
+<tr><td>[1]</td><td>External/Preset</td><td>Use either the preset or the external reference source. Shift between external and preset via a command or a digital input.</td></tr>
+</table>
+</div>
 
 ### 3-05 On Reference Window
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 999999.999|
-|---|---|---|---|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 999999.999 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the tolerance window for on-reference or on-target status. Depending on the option selected in parameter 1-00 Configuration Mode, this parameter defines the following:
 
@@ -129,12 +154,13 @@ NOTE: Parameter 3-08 On Target Window is only available in FC 302 with IMC softw
 
 ### 3-06 Minimum Position
 
-|**Default value:**|-100000 AbsolutePositionUnit|**Parameter type:**|Range, -2147483648|
-|---|---|---|---|
-||||- 2147483647|
-||||AbsolutePositionUnit|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>-100000 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Range, -2147483648<br>- 2147483647 AbsolutePositionUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X and newer.
 
@@ -142,12 +168,13 @@ Enter the minimum position. This parameter defines the position range in linear 
 
 ### 3-07 Maximum Position
 
-|**Default value:**|100000 AbsolutePositionUnit|**Parameter type:**|Range, -2147483648|
-|---|---|---|---|
-||||- 2147483647|
-||||AbsolutePositionUnit|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>-100000 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Range, -2147483648<br>- 2147483647 AbsolutePositionUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -161,11 +188,13 @@ The position limit function uses this parameter (parameter 4-73 Position Limit F
 
 ### 3-08 On Target Window
 
-|**Default value:**|5 AbsolutePositionUnit|**Parameter type:**|Range, 0 - 2147483647|
-|---|---|---|---|
-||||AbsolutePositionUnit|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>5 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 2147483647 AbsolutePositionUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -173,16 +202,22 @@ The drive considers the positioning completed and sends the on target signal whe
 
 ### 3-09 On Target Time
 
-|**Default value:**|1 ms|**Parameter type:**|Range,|0 - 60000 ms|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1 ms</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0143-18.png){width=720px}
 
 <span id="page-144"></span>
 
-|**Data type:**<br>Uint16|**Change during operation:**<br>True|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 

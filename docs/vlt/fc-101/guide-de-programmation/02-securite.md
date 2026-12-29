@@ -22,10 +22,13 @@ Donne des informations considérées comme importantes, mais ne présentant pas 
 
 Le guide comprend également des symboles d’avertissement ISO relatifs aux surfaces chaudes et au risque de brûlure, à la haute tension et aux chocs électriques, ainsi que des références aux instructions.
 
-|Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure|
-|---|
-|Symbole d’avertissement ISO pour la haute tension et les chocs électriques|
-|Symbole d’action ISO pour référence aux instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure</td></tr>
+<tr><td></td><td>Symbole d’avertissement ISO pour la haute tension et les chocs électriques</td></tr>
+<tr><td></td><td>Symbole d’action ISO pour référence aux instructions</td></tr>
+</table>
+</div>
 
 ## 2.2 Personnel qualifié
 
@@ -75,14 +78,17 @@ Le non-respect du temps d’attente spécifié après la mise hors tension avant
 
 **Tableau 2: Temps de décharge**
 
-|**Tension [V]**|**Plage de puissance [kW (HP)]**|**Temps d’attente minimum (minutes)**|
-|---|---|---|
-|3x200|0.25–3.7 (0.33–5)|4|
-|3x200|5.5–11 (7–15)|15|
-|3x400|0.37–7.5 (0.5–10)|4|
-|3x400|11–90 (15–125)|15|
-|3x600|2.2–7.5 (3–10)|4|
-|3x600|11–90 (15–125)|15|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension [V]</strong></th><th><strong>Plage de puissance [kW (HP)]</strong></th><th><strong>Temps d’attente minimum (minutes)</strong></th></tr>
+<tr><td>3x200</td><td>0.25–3.7 (0.33–5)</td><td>4</td></tr>
+<tr><td>3x200</td><td>5.5–11 (7–15)</td><td>15</td></tr>
+<tr><td>3x400</td><td>0.37–7.5 (0.5–10)</td><td>4</td></tr>
+<tr><td>3x400</td><td>11–90 (15–125)</td><td>15</td></tr>
+<tr><td>3x600</td><td>2.2–7.5 (3–10)</td><td>4</td></tr>
+<tr><td>3x600</td><td>11–90 (15–125)</td><td>15</td></tr>
+</table>
+</div>
 
 <span id="page-13"></span>
 

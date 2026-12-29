@@ -108,13 +108,16 @@ L’original de ce guide a été rédigé en anglais.
 
 **Tableau 1: Historique des versions**
 
-|**Version**|**Remarques**|
-|---|---|
-|AJ319739940640, version 0601|Ajout d’informations concernant les filtres de mode commun haute fréquence et OPC UA, et mise à<br>jour des informations concernant les filtres sinus et les options d’extension fonctionnelle disponibles.<br>Autres mises à jour mineures dans l’ensemble du guide.|
-|AJ319739940640, version 0501|Mis à jour pour inclure les châssis Fx08.|
-|AJ319739940640, version 0401|Mis à jour pour inclure les châssis Fx09-Fx12.|
-|AJ319739940640, version 0301|Mis à jour pour inclure les châssis Fx06-Fx07.|
-|AJ319739940640, version 0201|Ajout d’informations sur l’écoconception et l’efficacité énergétique.<br>Mises à jour mineures dans l’ensemble du guide.|
-|AJ319739940640, version 0101|Première version.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarques</strong></th></tr>
+<tr><td>AJ319739940640, version 0601</td><td>Ajout d’informations concernant les filtres de mode commun haute fréquence et OPC UA, et mise à jour des informations concernant les filtres sinus et les options d’extension fonctionnelle disponibles. Autres mises à jour mineures dans l’ensemble du guide.</td></tr>
+<tr><td>AJ319739940640, version 0501</td><td>Mis à jour pour inclure les châssis Fx08.</td></tr>
+<tr><td>AJ319739940640, version 0401</td><td>Mis à jour pour inclure les châssis Fx09-Fx12.</td></tr>
+<tr><td>AJ319739940640, version 0301</td><td>Mis à jour pour inclure les châssis Fx06-Fx07.</td></tr>
+<tr><td>AJ319739940640, version 0201</td><td>Ajout d’informations sur l’écoconception et l’efficacité énergétique.<br>Mises à jour mineures dans l’ensemble du guide.</td></tr>
+<tr><td>AJ319739940640, version 0101</td><td>Première version.</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>

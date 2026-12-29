@@ -30,13 +30,16 @@ If the AHF is sized for a specific load, and the motor is changed, recalculate t
 
 **Table 6: Data for Calculation of Filter Size**
 
-|**Data**|**Value**|
-|---|---|
-|System mains voltage (UL)|380 V|
-|Motor nameplate power (PM)|55 kW (75 hp)|
-|Motor efficiency (ηM)|0.96|
-|Drive efficiency (ηFC)|0.97|
-|AHF efficiency (ηAHF) (worst-case estimate)|0.98|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>System mains voltage (UL)</td><td>380 V</td></tr>
+<tr><td>Motor nameplate power (PM)</td><td>55 kW (75 hp)</td></tr>
+<tr><td>Motor efficiency (ηM)</td><td>0.96</td></tr>
+<tr><td>Drive efficiency (ηFC)</td><td>0.97</td></tr>
+<tr><td>AHF efficiency (ηAHF) (worst-case estimate)</td><td>0.98</td></tr>
+</table>
+</div>
 
 Maximum line current (RMS):
 
@@ -60,68 +63,77 @@ l For more information, see <u>4.2.1.2 Terminals for Capacitor Disconnect and Fi
 
 **Table 7: Terminology Used in the Selection Tables**
 
-|**Terms**|**Description**|
-|---|---|
-|Power rating|The power rating of the drive.<br>The power rating is not necessarily the type code power rating, but the actual<br>operating power rating. Changing operation conditions between HO and NO,<br>changes the drive operating conditions.<br>The selection of the VLT® Advanced Harmonic Filter AHF 005/AHF 010 must re-<br>flect the actual operating conditions of the drive.|
-|Input current|The maximum input current ratings of the drive in the specific mains supply<br>voltage range.|
-|Current rating|Filter current rating at nominal load. Current ratings are combined values when<br>paralleling filters.|
-|AHF 005|AHF version with a performance of 5% THDi or better at a system level with<br>nominal load.|
-|AHF 010|AHF version with a performance level of 10% THDi or better at a system level<br>with nominal load.|
-|Code number|AHF code number. The selected AHF must match the actual mains type.|
-|Enclosure size, enclosure protection ratings, and fan<br>concept:|Confirming the fan concepts and reference to mechanical drawings as:<br>l<br>[Enclosure size] IP20 AHF version 3 with internal fan with variable speed.|
-|l<br>[Enclosure size] IP20-V3 if.<br>l<br>[Enclosure size] IP20-V3 ef.|l<br>[Enclosure size] IP20 AHF version 3 with external fan with variable speed.|
-|IP20|Enclosure protection degree IP20. IP21/NEMA 1 upgrade kits are available for all<br>IP20 filters as separate options.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terms</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Power rating</td><td>The power rating of the drive.<br>The power rating is not necessarily the type code power rating, but the actual operating power rating. Changing operation conditions between HO and NO, changes the drive operating conditions.<br>The selection of the VLT® Advanced Harmonic Filter AHF 005/AHF 010 must re-flect the actual operating conditions of the drive.</td></tr>
+<tr><td>Input current</td><td>The maximum input current ratings of the drive in the specific mains supply voltage range.</td></tr>
+<tr><td>Current rating</td><td>Filter current rating at nominal load. Current ratings are combined values when paralleling filters.</td></tr>
+<tr><td>AHF 005</td><td>AHF version with a performance of 5% THDi or better at a system level with nominal load.</td></tr>
+<tr><td>AHF 010</td><td>AHF version with a performance level of 10% THDi or better at a system level with nominal load.</td></tr>
+<tr><td>Code number</td><td>AHF code number. The selected AHF must match the actual mains type.</td></tr>
+<tr><td>Enclosure size, enclosure protection ratings, and fan concept:<br>• [Enclosure size] IP20-V3 if.<br>• [Enclosure size] IP20-V3 ef.</td><td>Confirming the fan concepts and reference to mechanical drawings as:<br>• [Enclosure size] IP20 AHF version 3 with internal fan with variable speed.<br>• [Enclosure size] IP20 AHF version 3 with external fan with variable speed.</td></tr>
+<tr><td>IP20</td><td>Enclosure protection degree IP20. IP21/NEMA 1 upgrade kits are available for all IP20 filters as separate options.</td></tr>
+</table>
+</div>
 
 <span id="page-37"></span>
 
 **Table 8: Frequency Converters with Voltage Classes T4 and T5, Operating at 380–415 V, 50 Hz**
 
-|**Drive values**||**AHF values**|||||
-|---|---|---|---|---|---|---|
-|**Power rating**<br><sup>(1)</sup>|**Input current**<br>|**Current rating**<br>|**Code numbers**<sup>(2)(2)</sup>||**Enclosure type**||
-|**[kW]**<sup>(1)</sup>|**380–440 V [A]**|**[A]**|**AHF 005 IP20**|**AHF 010 IP20**|**AHF 005 IP20**|**AHF 010 IP20**|
-|0.37<br>0.55|1.2<br>1.6||130B1229|130B1027|X1-V3 IP20 if|X1-V3 IP20 if|
-|0.75|2.2||130B1229|130B1027|X1-V3 IP20 if|X1-V3 IP20 if|
-|1.1|2.7|10|||||
-|1.5|3.7||||||
-|2.2<br>3.0|5.0<br>6.5||130B1229|130B1027|X1-V3 IP20 if|X1-V3 IP20 if|
-|4.0|9.0||||||
-|5.5<br>7.5|11.7<br>14.4|14|130B1231|130B1058|X1-V3 IP20 ef|X1-V3 IP20 ef|
-|11|22|22|130B1232|130B1059|X2-V3 IP20 ef|X2-V3 IP20 if|
-|15|29|29|130B1233|130B1089|X2-V3 IP20 ef|X2-V3 IP20 if|
-|18.5|34|34|130B1238|130B1094|X3-V3 IP20 if|X3-V3 IP20 if|
-|22|40|40|130B1239|130B1111|X3-V3 IP20 if|X3-V3 IP20 if|
-|30|55|55|130B1240|130B1176|X3-V3 IP20 if|X3-V3 IP20 if|
-|37|66|66|130B1241|130B1180|X4-V3 IP20 if|X4-V3 IP20 if|
-|45|82|82|130B1247|130B1201|X4-V3 IP20 ef|X4-V3 IP20 ef|
-|55|96|96|130B1248|130B1204|X5-V3 IP20 ef|X5-V3 IP20 ef|
-|75|133|133|130B1249|130B1207|X5-V3 IP20 ef|X5-V3 IP20 ef|
-|90|171|171|130B1250|130B1213|X6-V3 IP20 ef|X6-V3 IP20 if|
-|110|204|204|130B1251|130B1214|X6-V3 IP20 ef|X6-V3 IP20 if|
-|132|251|251|130B1258|130B1215|X7-V3 IP20 if|X7-V3 IP20 if|
-|160|304|304|130B1259|130B1216|X7-V3 IP20 if|X7-V3 IP20 if|
-|–|–|325|130B3152<sup>(3)(3)</sup>|130B3136<sup>(3)</sup>|X8-V3 IP20 if|X7-V3 IP20 if|
-|200|381|381|130B1260|130B1217|X8-V3 IP20 ef|X7-V3 IP20 if|
-|250|463|480|130B1261|130B1228|X8-V3 IP20 ef|X8-V3 IP20 ef|
-|315|590|608|2 x 130B1259|2 x 130B1216|||
-|355|647|650|2 x 130B3152|2 x 130B3136|||
-|400|684|685|130B1259 +<br>130B1260|130B1216 +<br>130B1217|||
-|450|779|762|2 x 130B1260|2 x 130B1217|See individual filters||
-|500|857|861|130B1260 +<br>130B1261|130B1217 +<br>130B1228|||
-|560|964|960|2 x 130B1261|2 x 130B1228|||
-|630|1090|1140|3 x 130B1260|3 x 130B1217|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Drive values</strong></th><th colspan="5"><strong>AHF values</strong></th></tr>
+<tr><td rowspan="2"><strong>Power rating [kW]</strong><sup>(1)(1)</sup></td><td rowspan="2"><strong>Input current 380–440 V [A]</strong></td><td rowspan="2"><strong>Current rating [A]</strong></td><td colspan="2"><strong>Code numbers</strong><sup>(2)(2)</sup></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>0.37</td><td>1.2</td><td rowspan="8">10</td><td rowspan="2">130B1229</td><td rowspan="2">130B1027</td><td rowspan="2">X1-V3 IP20 if</td><td rowspan="2">X1-V3 IP20 if</td></tr>
+<tr><td>0.55</td><td>1.6</td></tr>
+<tr><td>0.75</td><td>2.2</td><td rowspan="2">130B1229</td><td rowspan="2">130B1027</td><td rowspan="2">X1-V3 IP20 if</td><td rowspan="2">X1-V3 IP20 if</td></tr>
+<tr><td>1.1</td><td>2.7</td></tr>
+<tr><td>1.5</td><td>3.7</td><td rowspan="4">130B1229</td><td rowspan="4">130B1027</td><td rowspan="4">X1-V3 IP20 if</td><td rowspan="4">X1-V3 IP20 if</td></tr>
+<tr><td>2.2</td><td>5.0</td></tr>
+<tr><td>3.0</td><td>6.5</td></tr>
+<tr><td>4.0</td><td>9.0</td></tr>
+<tr><td>5.5</td><td>11.7</td><td rowspan="2">14</td><td rowspan="2">130B1231</td><td rowspan="2">130B1058</td><td rowspan="2">X1-V3 IP20 ef</td><td rowspan="2">X1-V3 IP20 ef</td></tr>
+<tr><td>7.5</td><td>14.4</td></tr>
+<tr><td>11</td><td>22</td><td>22</td><td>130B1232</td><td>130B1059</td><td>X2-V3 IP20 ef</td><td>X2-V3 IP20 if</td></tr>
+<tr><td>15</td><td>29</td><td>29</td><td>130B1233</td><td>130B1089</td><td>X2-V3 IP20 ef</td><td>X2-V3 IP20 if</td></tr>
+<tr><td>18.5</td><td>34</td><td>34</td><td>130B1238</td><td>130B1094</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>22</td><td>40</td><td>40</td><td>130B1239</td><td>130B1111</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>30</td><td>55</td><td>55</td><td>130B1240</td><td>130B1176</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>37</td><td>66</td><td>66</td><td>130B1241</td><td>130B1180</td><td>X4-V3 IP20 if</td><td>X4-V3 IP20 if</td></tr>
+<tr><td>45</td><td>82</td><td>82</td><td>130B1247</td><td>130B1201</td><td>X4-V3 IP20 ef</td><td>X4-V3 IP20 ef</td></tr>
+<tr><td>55</td><td>96</td><td>96</td><td>130B1248</td><td>130B1204</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>75</td><td>133</td><td>133</td><td>130B1249</td><td>130B1207</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>90</td><td>171</td><td>171</td><td>130B1250</td><td>130B1213</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 if</td></tr>
+<tr><td>110</td><td>204</td><td>204</td><td>130B1251</td><td>130B1214</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 if</td></tr>
+<tr><td>132</td><td>251</td><td>251</td><td>130B1258</td><td>130B1215</td><td>X7-V3 IP20 if</td><td>X7-V3 IP20 if</td></tr>
+<tr><td>160</td><td>304</td><td>304</td><td>130B1259</td><td>130B1216</td><td>X7-V3 IP20 if</td><td>X7-V3 IP20 if</td></tr>
+<tr><td>–</td><td>–</td><td>325</td><td>130B3152<sup>(3)(3)</sup></td><td>130B3136<sup>(3)</sup></td><td>X8-V3 IP20 if</td><td>X7-V3 IP20 if</td></tr>
+<tr><td>200</td><td>381</td><td>381</td><td>130B1260</td><td>130B1217</td><td>X8-V3 IP20 ef</td><td>X7-V3 IP20 if</td></tr>
+<tr><td>250</td><td>463</td><td>480</td><td>130B1261</td><td>130B1228</td><td>X8-V3 IP20 ef</td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>315</td><td>590</td><td>608</td><td>2 x 130B1259</td><td>2 x 130B1216</td><td rowspan="7" colspan="2">See individual filters</td></tr>
+<tr><td>355</td><td>647</td><td>650</td><td>2 x 130B3152</td><td>2 x 130B3136</td></tr>
+<tr><td>400</td><td>684</td><td>685</td><td>130B1259 + 130B1260</td><td>130B1216 + 130B1217</td></tr>
+<tr><td>450</td><td>779</td><td>762</td><td>2 x 130B1260</td><td>2 x 130B1217</td></tr>
+<tr><td>500</td><td>857</td><td>861</td><td>130B1260 + 130B1261</td><td>130B1217 + 130B1228</td></tr>
+<tr><td>560</td><td>964</td><td>960</td><td>2 x 130B1261</td><td>2 x 130B1228</td></tr>
+<tr><td>630</td><td>1090</td><td>1140</td><td>3 x 130B1260</td><td>3 x 130B1217</td></tr>
+</table>
+</div>
 
 <span id="page-38"></span>
 
-|**Drive values**||**AHF values**|||||
-|---|---|---|---|---|---|---|
-|**Power rating**|**Input current**|**Current rating**|**Code numbers**<sup>(2)(2)</sup>||**Enclosure type**||
-|**[kW]**<sup>(1)(1)</sup>|**380–440 V [A]**|**[A]**|**AHF 005 IP20**|**AHF 010 IP20**|**AHF 005 IP20**|**AHF 010 IP20**|
-|710|1227|1240|2 x 130B1260 +|2 x 130B1217 +|||
-||||130B1261|130B1228|||
-|800|1422|1440|3 x 130B1261|3 x 130B1228|||
-|1000|1675|1720|2 x 130B1260 + 2|2 x 130B1217 + 2|||
-||||x 130B1261|x 130B1228|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Drive values</strong></th><th colspan="5"><strong>AHF values</strong></th></tr>
+<tr><td rowspan="2"><strong>Power rating [kW]</strong><sup>(1)(1)</sup></td><td rowspan="2"><strong>Input current 380–440 V [A]</strong></td><td rowspan="2"><strong>Current rating [A]</strong></td><td colspan="2"><strong>Code numbers</strong><sup>(2)(2)</sup></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>710</td><td>1227</td><td>1240</td><td>2 x 130B1260 + 130B1261</td><td>2 x 130B1217 + 130B1228</td><td rowspan="3" colspan="2"></td></tr>
+<tr><td>800</td><td>1422</td><td>1440</td><td>3 x 130B1261</td><td>3 x 130B1228</td></tr>
+<tr><td>1000</td><td>1675</td><td>1720</td><td>2 x 130B1260 + 2 x 130B1261</td><td>2 x 130B1217 + 2 x 130B1228</td></tr>
+</table>
+</div>
 
 _1) The power rating in the selection table is the actual operating power and not necessarily the type code power rating. Changing operating conditions between HO and NO changes the actual operating conditions and the filter selection must reflect actual operating conditions._
 
@@ -131,54 +143,61 @@ _3) Filters are used as paralleling for 355 kW drive._
 
 **Table 9: Frequency Converters with Voltage Classes T4 and T5, Operating at 380–415 V, 60 Hz**
 
-|**Drive values**||**AHF values**|||||
-|---|---|---|---|---|---|---|
-|**Power rating**<br>|**Input current**|**Current rating**|**Code numbers**<sup>(2)(2)</sup>||**Enclosure type**||
-|**[kW]**<sup>(1)(1)</sup>|**380-440V [A]**|**[A]**|**AHF 005 IP20**|**AHF 010 IP20**|**AHF 005 IP20**|**AHF 010 IP20**|
-|0.37|1.2||||||
-|0.55|1.6||||||
-|0.75|2.2||||||
-|1.1|2.7|10|130B2857|130B2262|X1-V3 IP20 if|X1-V3 IP20 if|
-|1.5|3.7||||||
-|2.2|5.0||||||
-|3.0|6.5||||||
-|4.0|9.0||||||
-|5.5<br>7.5|11.7<br>14.4|14|130B2858|130B2265|X1-V3 IP20 ef|X1-V3 IP20 ef|
-|11|22|22|130B2859|130B2268|X2-V3 IP20 ef|X2-V3 IP20 if|
-|15|29|29|130B2860|130B2294|X2-V3 IP20 ef|X2-V3 IP20 if|
-|18.5|34|34|130B2861|130B2297|X3-V3 IP20 if|X3-V3 IP20 if|
-|22|40|40|130B2862|130B2303|X3-V3 IP20 if|X3-V3 IP20 if|
-|30|55|55|130B2863|130B2445|X3-V3 IP20 if|X3-V3 IP20 if|
-|37|66|66|130B2864|130B2459|X4-V3 IP20 if|X4-V3 IP20 if|
-|45|82|82|130B2865|130B2488|X4-V3 IP20 ef|X4-V3 IP20 ef|
-|55|96|96|130B2866|130B2489|X5-V3 IP20 ef|X5-V3 IP20 ef|
-|75|133|133|130B2867|130B2498|X5-V3 IP20 ef|X5-V3 IP20 ef|
-|90|171|171|130B2868|130B2499|X6-V3 IP20 ef|X6-V3 IP20 if|
-|110|204|204|130B2869|130B2500|X6-V3 IP20 ef|X6-V3 IP20 if|
-|132|251|251|130B2870|130B2700|X7-V3 IP20 if|X7-V3 IP20 if|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Drive values</strong></th><th colspan="5"><strong>AHF values</strong></th></tr>
+<tr><td rowspan="2"><strong>Power rating [kW]</strong><sup>(1)(1)</sup></td><td rowspan="2"><strong>Input current 380-440V [A]</strong></td><td rowspan="2"><strong>Current rating [A]</strong></td><td colspan="2"><strong>Code numbers</strong><sup>(2)(2)</sup></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>0.37</td><td>1.2</td><td rowspan="8">10</td><td rowspan="8">130B2857</td><td rowspan="8">130B2262</td><td rowspan="8">X1-V3 IP20 if</td><td rowspan="8">X1-V3 IP20 if</td></tr>
+<tr><td>0.55</td><td>1.6</td></tr>
+<tr><td>0.75</td><td>2.2</td></tr>
+<tr><td>1.1</td><td>2.7</td></tr>
+<tr><td>1.5</td><td>3.7</td></tr>
+<tr><td>2.2</td><td>5.0</td></tr>
+<tr><td>3.0</td><td>6.5</td></tr>
+<tr><td>4.0</td><td>9.0</td></tr>
+<tr><td>5.5</td><td>11.7</td><td rowspan="2">14</td><td rowspan="2">130B2858</td><td rowspan="2">130B2265</td><td rowspan="2">X1-V3 IP20 ef</td><td rowspan="2">X1-V3 IP20 ef</td></tr>
+<tr><td>7.5</td><td>14.4</td></tr>
+<tr><td>11</td><td>22</td><td>22</td><td>130B2859</td><td>130B2268</td><td>X2-V3 IP20 ef</td><td>X2-V3 IP20 if</td></tr>
+<tr><td>15</td><td>29</td><td>29</td><td>130B2860</td><td>130B2294</td><td>X2-V3 IP20 ef</td><td>X2-V3 IP20 if</td></tr>
+<tr><td>18.5</td><td>34</td><td>34</td><td>130B2861</td><td>130B2297</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>22</td><td>40</td><td>40</td><td>130B2862</td><td>130B2303</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>30</td><td>55</td><td>55</td><td>130B2863</td><td>130B2445</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>37</td><td>66</td><td>66</td><td>130B2864</td><td>130B2459</td><td>X4-V3 IP20 if</td><td>X4-V3 IP20 if</td></tr>
+<tr><td>45</td><td>82</td><td>82</td><td>130B2865</td><td>130B2488</td><td>X4-V3 IP20 ef</td><td>X4-V3 IP20 ef</td></tr>
+<tr><td>55</td><td>96</td><td>96</td><td>130B2866</td><td>130B2489</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>75</td><td>133</td><td>133</td><td>130B2867</td><td>130B2498</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>90</td><td>171</td><td>171</td><td>130B2868</td><td>130B2499</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 if</td></tr>
+<tr><td>110</td><td>204</td><td>204</td><td>130B2869</td><td>130B2500</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 if</td></tr>
+<tr><td>132</td><td>251</td><td>251</td><td>130B2870</td><td>130B2700</td><td>X7-V3 IP20 if</td><td>X7-V3 IP20 if</td></tr>
+</table>
+</div>
 
 ![](_img/p0038-08.png){width=701px}
 
 <span id="page-39"></span>
 
-|**Drive values**||**AHF values**|||||
-|---|---|---|---|---|---|---|
-|**Power rating**<br>|**Input current**|**Current rating**|**Code numbers**<sup>(2)(2)</sup>||**Enclosure type**||
-|**[kW]**<sup>(1)(1)</sup>|**380-440V [A]**|**[A]**|**AHF 005 IP20**|**AHF 010 IP20**|**AHF 005 IP20**|**AHF 010 IP20**|
-|160|304|304|130B2871|130B2819|X8-V3 IP20 if|X7-V3 IP20 if|
-|–|–|325|130B3156<sup>(3)(3)</sup>|130B3154<sup>(3)</sup>|X8-V3 IP20 ef|X7-V3 IP20 ef|
-|200|381|381|130B2872|130B2855|X8-V3 IP20 ef|X7-V3 IP20 ef|
-|250|463|480|130B2873|130B2856|X8-V3 IP20 ef|X8-V3 IP20 ef|
-|315|590|608|2 x 130B2871|2 x 130B2819|||
-|355|647|650|2 x 130B3156|2 x 130B3154|||
-|400|684|685|130B2871 +<br>130B2872|130B2819 +<br>130B2855|||
-|450|779|762|2 x 130B2872|2 x 130B2855|||
-|500|857|861|130B2872 +<br>130B2873|130B2855 +<br>130B2856|See individual filt|rs|
-|560|964|960|2 x 130B2873|2 x 130B2856|||
-|630|1090|1140|3 x 130B2872|3 x 130B2855|||
-|710|1227|1240|2 x 130B2872 +<br>130B2873|2 x 130B2855 +<br>130B2856|||
-|800|1422|1440|3 x 130B2873|3 x 130B2856|||
-|1000|1675|1720|2 x 130B2872 + 2<br>x 130B2873|2 x 130B2855 + 2<br>x 130B2856|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Drive values</strong></th><th colspan="5"><strong>AHF values</strong></th></tr>
+<tr><td rowspan="2"><strong>Power rating [kW]</strong><sup>(1)(1)</sup></td><td rowspan="2"><strong>Input current 380-440V [A]</strong></td><td rowspan="2"><strong>Current rating [A]</strong></td><td colspan="2"><strong>Code numbers</strong><sup>(2)(2)</sup></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>160</td><td>304</td><td>304</td><td>130B2871</td><td>130B2819</td><td>X8-V3 IP20 if</td><td>X7-V3 IP20 if</td></tr>
+<tr><td>–</td><td>–</td><td>325</td><td>130B3156<sup>(3)(3)</sup></td><td>130B3154<sup>(3)</sup></td><td>X8-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>200</td><td>381</td><td>381</td><td>130B2872</td><td>130B2855</td><td>X8-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>250</td><td>463</td><td>480</td><td>130B2873</td><td>130B2856</td><td>X8-V3 IP20 ef</td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>315</td><td>590</td><td>608</td><td>2 x 130B2871</td><td>2 x 130B2819</td><td rowspan="10" colspan="2">See individual filters</td></tr>
+<tr><td>355</td><td>647</td><td>650</td><td>2 x 130B3156</td><td>2 x 130B3154</td></tr>
+<tr><td>400</td><td>684</td><td>685</td><td>130B2871 + 130B2872</td><td>130B2819 + 130B2855</td></tr>
+<tr><td>450</td><td>779</td><td>762</td><td>2 x 130B2872</td><td>2 x 130B2855</td></tr>
+<tr><td>500</td><td>857</td><td>861</td><td>130B2872 + 130B2873</td><td>130B2855 + 130B2856</td></tr>
+<tr><td>560</td><td>964</td><td>960</td><td>2 x 130B2873</td><td>2 x 130B2856</td></tr>
+<tr><td>630</td><td>1090</td><td>1140</td><td>3 x 130B2872</td><td>3 x 130B2855</td></tr>
+<tr><td>710</td><td>1227</td><td>1240</td><td>2 x 130B2872 + 130B2873</td><td>2 x 130B2855 + 130B2856</td></tr>
+<tr><td>800</td><td>1422</td><td>1440</td><td>3 x 130B2873</td><td>3 x 130B2856</td></tr>
+<tr><td>1000</td><td>1675</td><td>1720</td><td>2 x 130B2872 + 2 x 130B2873</td><td>2 x 130B2855 + 2 x 130B2856</td></tr>
+</table>
+</div>
 
 _1) The power ratings in selection table are the actual operating power and not necessarily the type code power rating. Changing operating conditions between HO and NO changes the actual operating conditions and the filter selection must reflect actual operating conditions._
 
@@ -188,59 +207,69 @@ _3) Filters are used as paralleling for 355 kW drive._
 
 **Table 10: Frequency Converters with Voltage Classes T4 and T5, Operating at 440–480 V, 60 Hz**
 
-|**Drive values**|||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|
-|**Power rating**||**Input**<br>**current**<br>**441-500V**|**Current rating [A]**||**Code numbers**||**Enclosure type**||
-|**[kW]**<sup>(1)(1)</sup>|**[HP]**<sup>(2)(2)</sup>|**[A]**|**AHF 005**|**AHF 010**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|0.37|0.50|1.0|||||||
-|0.55|0.75|1.4|||||||
-|0.75|1.0|1.9|||||||
-|1.1<br>1.5|1.5<br>2.0|2.7<br>3.1|10|10|130B1752|130B1482|X1-V3 IP20 if|X1-V3 IP20 if|
-|2.2|3.0|4.3|||||||
-|3.0|4.0|5.7|||||||
-|4.0|5.5|7.4|||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td colspan="2"><strong>Power rating</strong></td><td><strong>Input current 441-500V</strong></td><td colspan="2"><strong>Current rating [A]</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong><sup>(1)(1)</sup></td><td><strong>[HP]</strong> <sup>(2)(2)</sup></td><td><strong>[A]</strong></td><td><strong>AHF 005</strong></td><td><strong>AHF 010</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>0.37</td><td>0.50</td><td>1.0</td><td rowspan="8">10</td><td rowspan="8">10</td><td rowspan="8">130B1752</td><td rowspan="8">130B1482</td><td rowspan="8">X1-V3 IP20 if</td><td rowspan="8">X1-V3 IP20 if</td></tr>
+<tr><td>0.55</td><td>0.75</td><td>1.4</td></tr>
+<tr><td>0.75</td><td>1.0</td><td>1.9</td></tr>
+<tr><td>1.1</td><td>1.5</td><td>2.7</td></tr>
+<tr><td>1.5</td><td>2.0</td><td>3.1</td></tr>
+<tr><td>2.2</td><td>3.0</td><td>4.3</td></tr>
+<tr><td>3.0</td><td>4.0</td><td>5.7</td></tr>
+<tr><td>4.0</td><td>5.5</td><td>7.4</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
-|**Drive values**|||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|
-|**Power rating**||**Input**<br>**current**<br>**441-500V**|**Current rating [A]**||**Code numbers**||**Enclosure type**||
-|**[kW]**<sup>(1)(1)</sup>|**[HP]**<sup>(2)(2)</sup>|**[A]**|**AHF 005**|**AHF 010**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|5.5|7.5|9.9|14|14|130B1753|130B1483|X1-V3 IP20 ef|X1-V3 IP20 ef|
-|7.5|10|13|||||||
-|11|15|19|19|19|130B1754|130B1484|X2-V3 IP20 ef|X2-V3 IP20 if|
-|15|20|25|25|25|130B1755|130B1485|X2-V3 IP20 ef|X2-V3 IP20 if|
-|18.5|25|31|31|31|130B1756|130B1486|X3-V3 IP20 if|X3-V3 IP20 if|
-|22|30|36|36|36|130B1757|130B1487|X3-V3 IP20 if|X3-V3 IP20 if|
-|30|40|47|48|48|130B1758|130B1488|X3-V3 IP20 if|X3-V3 IP20 if|
-|37|50|59|60|60|130B1759|130B1491|X4-V3 IP20 if|X4-V3 IP20 if|
-|45|60|73|73|73|130B1760|130B1492|X4-V3 IP20 ef|X4-V3 IP20 ef|
-|55|75|95|95|95|130B1761|130B1493|X5-V3 IP20 ef|X5-V3 IP20 ef|
-|75|100|118|118|118|130B1762|130B1494|X5-V3 IP20 ef|X5-V3 IP20 ef|
-|90|125|154|154|154|130B1763|130B1495|X6-V3 IP20 ef|X6-V3 IP20 if|
-|110|150|183|183|183|130B1764|130B1496|X6-V3 IP20 ef|X6-V3 IP20 if|
-|132|200|231|231|231|130B1765|130B1497|X7-V3 IP20 if|X7-V3 IP20 if|
-|160|250|291|291|291|130B1766|130B1498|X8-V3 IP20 if|X7-V3 IP20 if|
-|200|300|348|355|355|130B1768|130B1499|X8-V3 IP20 ef|X7-V3 IP20 ef|
-|–|–|–|380|380|130B3167<sup>(3)(3)</sup>|130B3165<sup>(3)</sup>|X8-V3 IP20 ef|X7-V3 IP20 ef|
-|250|350|427|436|436|130B1769|130B1751|X8-V3 IP20 ef|X8-V3 IP20 ef|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td colspan="2"><strong>Power rating</strong></td><td><strong>Input current 441-500V</strong></td><td colspan="2"><strong>Current rating [A]</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong><sup>(1)(1)</sup></td><td><strong>[HP]</strong> <sup>(2)(2)</sup></td><td><strong>[A]</strong></td><td><strong>AHF 005</strong></td><td><strong>AHF 010</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>5.5</td><td>7.5</td><td>9.9</td><td rowspan="2">14</td><td rowspan="2">14</td><td rowspan="2">130B1753</td><td rowspan="2">130B1483</td><td rowspan="2">X1-V3 IP20 ef</td><td rowspan="2">X1-V3 IP20 ef</td></tr>
+<tr><td>7.5</td><td>10</td><td>13</td></tr>
+<tr><td>11</td><td>15</td><td>19</td><td>19</td><td>19</td><td>130B1754</td><td>130B1484</td><td>X2-V3 IP20 ef</td><td>X2-V3 IP20 if</td></tr>
+<tr><td>15</td><td>20</td><td>25</td><td>25</td><td>25</td><td>130B1755</td><td>130B1485</td><td>X2-V3 IP20 ef</td><td>X2-V3 IP20 if</td></tr>
+<tr><td>18.5</td><td>25</td><td>31</td><td>31</td><td>31</td><td>130B1756</td><td>130B1486</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>22</td><td>30</td><td>36</td><td>36</td><td>36</td><td>130B1757</td><td>130B1487</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>30</td><td>40</td><td>47</td><td>48</td><td>48</td><td>130B1758</td><td>130B1488</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>37</td><td>50</td><td>59</td><td>60</td><td>60</td><td>130B1759</td><td>130B1491</td><td>X4-V3 IP20 if</td><td>X4-V3 IP20 if</td></tr>
+<tr><td>45</td><td>60</td><td>73</td><td>73</td><td>73</td><td>130B1760</td><td>130B1492</td><td>X4-V3 IP20 ef</td><td>X4-V3 IP20 ef</td></tr>
+<tr><td>55</td><td>75</td><td>95</td><td>95</td><td>95</td><td>130B1761</td><td>130B1493</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>75</td><td>100</td><td>118</td><td>118</td><td>118</td><td>130B1762</td><td>130B1494</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>90</td><td>125</td><td>154</td><td>154</td><td>154</td><td>130B1763</td><td>130B1495</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 if</td></tr>
+<tr><td>110</td><td>150</td><td>183</td><td>183</td><td>183</td><td>130B1764</td><td>130B1496</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 if</td></tr>
+<tr><td>132</td><td>200</td><td>231</td><td>231</td><td>231</td><td>130B1765</td><td>130B1497</td><td>X7-V3 IP20 if</td><td>X7-V3 IP20 if</td></tr>
+<tr><td>160</td><td>250</td><td>291</td><td>291</td><td>291</td><td>130B1766</td><td>130B1498</td><td>X8-V3 IP20 if</td><td>X7-V3 IP20 if</td></tr>
+<tr><td>200</td><td>300</td><td>348</td><td>355</td><td>355</td><td>130B1768</td><td>130B1499</td><td>X8-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>–</td><td>–</td><td>–</td><td>380</td><td>380</td><td>130B3167<sup>(3)(3)</sup></td><td>130B3165<sup>(3)</sup></td><td>X8-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>250</td><td>350</td><td>427</td><td>436</td><td>436</td><td>130B1769</td><td>130B1751</td><td>X8-V3 IP20 ef</td><td>X8-V3 IP20 ef</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
-|**Drive values**|||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|
-|**Power rating**||**Input**<br>**current**<br>**441-500V**|**Current rating [A]**||**Code numbers**||**Enclosure type**||
-|**[kW]**<sup>(1)(1)</sup>|**[HP]**<sup>(2)(2)</sup>|**[A]**|**AHF 005**|**AHF 010**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|315|450|531|522|522|130B1765 +<br>130B1766|130B1497 +<br>130B1498|||
-|355|500|580|582|582|2 x<br>130B1766|2 x<br>130B1498|||
-|400|550|667|671|671|130B1766 +<br>130B3167|130B1498 +<br>130B3165|||
-|450|600|771|710|710|2 x<br>130B1768|2 x<br>130B1499|||
-|500|650|759|760|760|2 x<br>130B3167|2 x<br>130B3165|||
-|560|750|867|872|872|2 x<br>130B1769|2 x<br>130B1751|See individual filters||
-|630|900|1022|1065|1065|3 x<br>130B1768|3 x<br>130B1499|||
-|710|1000|1129|1140|1140|3 x<br>130B3167|3 x<br>130B3165|||
-|800|1200|1344|1308|1308|3 x<br>130B1769|3 x<br>130B1751|||
-|1000|1350|1490|1582|1582|2 x<br>130B1768<br>+ 2 x<br>130B1769|2 x<br>130B1499<br>+ 2 x<br>130B1751|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td colspan="2"><strong>Power rating</strong></td><td><strong>Input current 441-500V</strong></td><td colspan="2"><strong>Current rating [A]</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong><sup>(1)(1)</sup></td><td><strong>[HP]</strong> <sup>(2)(2)</sup></td><td><strong>[A]</strong></td><td><strong>AHF 005</strong></td><td><strong>AHF 010</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>315</td><td>450</td><td>531</td><td>522</td><td>522</td><td>130B1765 + 130B1766</td><td>130B1497 + 130B1498</td><td rowspan="10" colspan="2">See individual filters</td></tr>
+<tr><td>355</td><td>500</td><td>580</td><td>582</td><td>582</td><td>2 x 130B1766</td><td>2 x 130B1498</td></tr>
+<tr><td>400</td><td>550</td><td>667</td><td>671</td><td>671</td><td>130B1766 + 130B3167</td><td>130B1498 + 130B3165</td></tr>
+<tr><td>450</td><td>600</td><td>771</td><td>710</td><td>710</td><td>2 x 130B1768</td><td>2 x 130B1499</td></tr>
+<tr><td>500</td><td>650</td><td>759</td><td>760</td><td>760</td><td>2 x 130B3167</td><td>2 x 130B3165</td></tr>
+<tr><td>560</td><td>750</td><td>867</td><td>872</td><td>872</td><td>2 x 130B1769</td><td>2 x 130B1751</td></tr>
+<tr><td>630</td><td>900</td><td>1022</td><td>1065</td><td>1065</td><td>3 x 130B1768</td><td>3 x 130B1499</td></tr>
+<tr><td>710</td><td>1000</td><td>1129</td><td>1140</td><td>1140</td><td>3 x 130B3167</td><td>3 x 130B3165</td></tr>
+<tr><td>800</td><td>1200</td><td>1344</td><td>1308</td><td>1308</td><td>3 x 130B1769</td><td>3 x 130B1751</td></tr>
+<tr><td>1000</td><td>1350</td><td>1490</td><td>1582</td><td>1582</td><td>2 x 130B1768<br>+ 2 x 130B1769</td><td>2 x 130B1499<br>+ 2 x 130B1751</td></tr>
+</table>
+</div>
 
 _1) The power ratings in selection table are the actual operating power and not necessarily the type code power rating. Changing operating conditions between HO and NO changes the actual operating conditions and the filter selection must reflect actual operating conditions._
 
@@ -250,54 +279,62 @@ _3) Filters are used as paralleling for 500 kW and 710 kW._
 
 **Table 11: Frequency Converters with Voltage Classes T6 and T7, Operating at 600 V, 60 Hz**
 
-|**Drive values**|||||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Power rating**|||**Input current [A]**||**Current ra**<br>**600 V**|**ting at**|**Code numbers**||**Enclosure**|**type**|
-|**[kW]**<sup>(1)(1)</sup>|**T6 [HP]**<sup>(2)(2)</sup>|**T7 [HP]**<sup>(2)</sup>|**T6 551–**<br>**600 V**|**T7 551–**<br>**600 V**|**AHF 005**<br>**[A]**|**AHF 010**<br>**[A]**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|11|15|10|16|15|15|15|130B5246|130B5212|X3-V3|X3-V3|
-||||||||||IP20 if|IP20 if|
-|15|20|15|20|19,5|20|20|130B5247|130B5213|X3-V3<br>IP20 if|X3-V3<br>IP20 if|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td colspan="3"><strong>Power rating</strong></td><td colspan="2"><strong>Input current [A]</strong></td><td colspan="2"><strong>Current rating at</strong><br><strong>600 V</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong> <sup>(1)(1)</sup></td><td><strong>T6 [HP]</strong><sup>(2)(2)</sup></td><td><strong>T7 [HP]</strong> <sup>(2)</sup></td><td><strong>T6 551– 600 V</strong></td><td><strong>T7 551– 600 V</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>11</td><td>15</td><td>10</td><td>16</td><td>15</td><td>15</td><td>15</td><td>130B5246</td><td>130B5212</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>15</td><td>20</td><td>15</td><td>20</td><td>19,5</td><td>20</td><td>20</td><td>130B5247</td><td>130B5213</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+</table>
+</div>
 
 <span id="page-42"></span>
 
 **Table 11: Frequency Converters with Voltage Classes T6 and T7, Operating at 600 V, 60 Hz -** (continued)
 
-|**Drive values**|||||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Power rating**|||**Input current [A]**||**Current ra**<br>**600 V**|**ting at**|**Code numbers**||**Enclosure**|**type**|
-|**[kW]**<sup>(1)(1)</sup>|**T6 [HP]**<sup>(2)(2)</sup>|**T7 [HP]**<sup>(2)</sup>|**T6 551–**<br>**600 V**|**T7 551–**<br>**600 V**|**AHF 005**<br>**[A]**|**AHF 010**<br>**[A]**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|18,5|25|20|24|24|24|24|130B5248|130B5214|X3-V3<br>IP20 ef|X3-V3<br>IP20 ef|
-|22|30|25|31|29|29|29|130B5249|130B5215|X4-V3<br>IP20 ef|X4-V3<br>IP20 ef|
-|30|40|30|37|36|36|36|130B5250|130B5216|X4-V3<br>IP20 ef|X4-V3<br>IP20 ef|
-|37|50|40|47|49|50|50|130B5251|130B5217|X5-V3<br>IP20 ef|X5-V3<br>IP20 ef|
-|45|60|50|56|59|58|58|130B5252|130B5218|X5-V3<br>IP20 ef|X5-V3<br>IP20 ef|
-|55|75|60|75|74|77|77|130B5253|130B5219|X6-V3<br>IP20 ef|X6-V3<br>IP20 ef|
-|75|100|75|91|85|87|87|130B5254|130B5220|X6-V3<br>IP20 ef|X6-V3<br>IP20 ef|
-|90|125|100|119|106|109|109|130B5255|130B5221|X6-V3<br>IP20 ef|X6-V3<br>IP20 ef|
-|110|–|125|–|124|128|128|130B5256|130B5222|X6-V3<br>IP20 ef|X6-V3<br>IP20 ef|
-|132|–|150|–|151|155|155|130B5257|130B5223|X7-V3<br>IP20 ef|X7-V3<br>IP20 ef|
-|160|–|200|–|189|197|197|130B5258|130B5224|X7-V3<br>IP20 ef|X7-V3<br>IP20 ef|
-|200|–|250|–|234|240|240|130B5259|130B5225|X8-V3<br>IP20 ef|X7-V3<br>IP20 ef|
-|250|–|300|–|286|296|296|130B5260|130B5226|X8-V3<br>IP20 ef|X8-V3<br>IP20 ef|
-|315|–|350|–|339|394|366|2 x<br>130B5258|130B5227||X8-V3<br>IP20 ef|
-|355|–|400|–|366|394|366|2 x<br>130B5258|130B5227||X8-V3<br>IP20 ef|
-|400|–|400|–|395|394|395|2 x<br>130B5258|130B5228||X8-V3<br>IP20 ef|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td colspan="3"><strong>Power rating</strong></td><td colspan="2"><strong>Input current [A]</strong></td><td colspan="2"><strong>Current rating at</strong><br><strong>600 V</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong> <sup>(1)(1)</sup></td><td><strong>T6 [HP]</strong><sup>(2)(2)</sup></td><td><strong>T7 [HP]</strong> <sup>(2)</sup></td><td><strong>T6 551– 600 V</strong></td><td><strong>T7 551– 600 V</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>18,5</td><td>25</td><td>20</td><td>24</td><td>24</td><td>24</td><td>24</td><td>130B5248</td><td>130B5214</td><td>X3-V3 IP20 ef</td><td>X3-V3 IP20 ef</td></tr>
+<tr><td>22</td><td>30</td><td>25</td><td>31</td><td>29</td><td>29</td><td>29</td><td>130B5249</td><td>130B5215</td><td>X4-V3 IP20 ef</td><td>X4-V3 IP20 ef</td></tr>
+<tr><td>30</td><td>40</td><td>30</td><td>37</td><td>36</td><td>36</td><td>36</td><td>130B5250</td><td>130B5216</td><td>X4-V3 IP20 ef</td><td>X4-V3 IP20 ef</td></tr>
+<tr><td>37</td><td>50</td><td>40</td><td>47</td><td>49</td><td>50</td><td>50</td><td>130B5251</td><td>130B5217</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>45</td><td>60</td><td>50</td><td>56</td><td>59</td><td>58</td><td>58</td><td>130B5252</td><td>130B5218</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>55</td><td>75</td><td>60</td><td>75</td><td>74</td><td>77</td><td>77</td><td>130B5253</td><td>130B5219</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>75</td><td>100</td><td>75</td><td>91</td><td>85</td><td>87</td><td>87</td><td>130B5254</td><td>130B5220</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>90</td><td>125</td><td>100</td><td>119</td><td>106</td><td>109</td><td>109</td><td>130B5255</td><td>130B5221</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>110</td><td>–</td><td>125</td><td>–</td><td>124</td><td>128</td><td>128</td><td>130B5256</td><td>130B5222</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>132</td><td>–</td><td>150</td><td>–</td><td>151</td><td>155</td><td>155</td><td>130B5257</td><td>130B5223</td><td>X7-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>160</td><td>–</td><td>200</td><td>–</td><td>189</td><td>197</td><td>197</td><td>130B5258</td><td>130B5224</td><td>X7-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>200</td><td>–</td><td>250</td><td>–</td><td>234</td><td>240</td><td>240</td><td>130B5259</td><td>130B5225</td><td>X8-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>250</td><td>–</td><td>300</td><td>–</td><td>286</td><td>296</td><td>296</td><td>130B5260</td><td>130B5226</td><td>X8-V3 IP20 ef</td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>315</td><td>–</td><td>350</td><td>–</td><td>339</td><td>394</td><td>366</td><td>2 x 130B5258</td><td>130B5227</td><td rowspan="3"></td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>355</td><td>–</td><td>400</td><td>–</td><td>366</td><td>394</td><td>366</td><td>2 x 130B5258</td><td>130B5227</td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>400</td><td>–</td><td>400</td><td>–</td><td>395</td><td>394</td><td>395</td><td>2 x 130B5258</td><td>130B5228</td><td>X8-V3 IP20 ef</td></tr>
+</table>
+</div>
 
 <span id="page-43"></span>
 
 **Table 11: Frequency Converters with Voltage Classes T6 and T7, Operating at 600 V, 60 Hz -** (continued)
 
-|**Drive values**|||||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Power rating**|||**Input current [A]**||**Current ra**<br>**600 V**|**ting at**|**Code numbers**||**Enclosure**|**type**|
-|**[kW]**<sup>(1)(1)</sup>|**T6 [HP]**<sup>(2)(2)</sup>|**T7 [HP]**<sup>(2)</sup>|**T6 551–**<br>**600 V**|**T7 551–**<br>**600 V**|**AHF 005**<br>**[A]**|**AHF 010**<br>**[A]**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|500|–|500|–|482|480|480|2 x<br>130B5259|2 x<br>130B5225|||
-|560|–|550|–|549|592|592|2 x<br>130B5260|2 x<br>130B5226|||
-|630|–|650|–|613|720|732|3 x<br>130B5259|2 x<br>130B5227|||
-|710|–|750|–|711|720|732|3 x<br>130B5259|2 x<br>130B5227|See individual filters||
-|800|–|950|–|828|888|888|3 x<br>130B5260|3 x<br>139B5226|||
-|900|–|1050|–|920|960|960|4 x<br>130B5259|3 x<br>130B5227|||
-|1000|–|1150|–|1032|1184|1098|4 x<br>130B5260|3 x<br>130B5227|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td colspan="3"><strong>Power rating</strong></td><td colspan="2"><strong>Input current [A]</strong></td><td colspan="2"><strong>Current rating at</strong><br><strong>600 V</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong> <sup>(1)(1)</sup></td><td><strong>T6 [HP]</strong><sup>(2)(2)</sup></td><td><strong>T7 [HP]</strong> <sup>(2)</sup></td><td><strong>T6 551– 600 V</strong></td><td><strong>T7 551– 600 V</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>500</td><td>–</td><td>500</td><td>–</td><td>482</td><td>480</td><td>480</td><td>2 x 130B5259</td><td>2 x 130B5225</td><td rowspan="7" colspan="2">See individual filters</td></tr>
+<tr><td>560</td><td>–</td><td>550</td><td>–</td><td>549</td><td>592</td><td>592</td><td>2 x 130B5260</td><td>2 x 130B5226</td></tr>
+<tr><td>630</td><td>–</td><td>650</td><td>–</td><td>613</td><td>720</td><td>732</td><td>3 x 130B5259</td><td>2 x 130B5227</td></tr>
+<tr><td>710</td><td>–</td><td>750</td><td>–</td><td>711</td><td>720</td><td>732</td><td>3 x 130B5259</td><td>2 x 130B5227</td></tr>
+<tr><td>800</td><td>–</td><td>950</td><td>–</td><td>828</td><td>888</td><td>888</td><td>3 x 130B5260</td><td>3 x 139B5226</td></tr>
+<tr><td>900</td><td>–</td><td>1050</td><td>–</td><td>920</td><td>960</td><td>960</td><td>4 x 130B5259</td><td>3 x 130B5227</td></tr>
+<tr><td>1000</td><td>–</td><td>1150</td><td>–</td><td>1032</td><td>1184</td><td>1098</td><td>4 x 130B5260</td><td>3 x 130B5227</td></tr>
+</table>
+</div>
 
 _1) The power ratings in selection table are the actual operating power and not necessarily the type code power rating. Changing operating conditions between HO and NO changes the actual operating conditions and the filter selection must reflect actual operating conditions._
 
@@ -307,43 +344,49 @@ NOTE: In 690 V applications, only filters of identical size shall be configured 
 
 **Table 12: Frequency Converters with Voltage Classes T6 and T7, Operating at 500–690 V, 50 Hz**
 
-|**Drive values**||||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|---|
-|**Power rating**|**Input current [A]**|||**Current rating at 690 V**||**Code numbers**||**Enclosure type**||
-|**[kW]**<sup>(1)(1)</sup>|**T6 525–**<br>**550 V**|**T7 525–**<br>**550 V**|**T7 690 V**|**AHF 005**<br>**[A]**|**AHF 010**<br>**[A]**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|11|17.2|15.0|14.5|15|15|130B5088|130B5280|X3-V3 IP20<br>if|X3-V3 IP20<br>if|
-|15|20.9|19.5|19.5|20|20|130B5089|130B5281|X3-V3 IP20<br>if|X3-V3 IP20<br>if|
-|18.5|25.4|24|24|24|24|130B5090|130B5282|X3-V3 IP20<br>ef|X3-V3 IP20<br>ef|
-|22|32.7|29|29|29|29|130B5092|130B5283|X4-V3 IP20<br>ef|X4-V3 IP20<br>ef|
-|30|39|36|36|36|36|130B5125|130B5284|X4-V3 IP20<br>ef|X4-V3 IP20<br>ef|
-|37|49|49|48|50|50|130B5144|130B5285|X5-V3 IP20<br>ef|X5-V3 IP20<br>ef|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td><strong>Power rating</strong></td><td colspan="3"><strong>Input current [A]</strong></td><td colspan="2"><strong>Current rating at 690 V</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong><sup>(1)(1)</sup></td><td><strong>T6 525– 550 V</strong></td><td><strong>T7 525– 550 V</strong></td><td><strong>T7 690 V</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>11</td><td>17.2</td><td>15.0</td><td>14.5</td><td>15</td><td>15</td><td>130B5088</td><td>130B5280</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>15</td><td>20.9</td><td>19.5</td><td>19.5</td><td>20</td><td>20</td><td>130B5089</td><td>130B5281</td><td>X3-V3 IP20 if</td><td>X3-V3 IP20 if</td></tr>
+<tr><td>18.5</td><td>25.4</td><td>24</td><td>24</td><td>24</td><td>24</td><td>130B5090</td><td>130B5282</td><td>X3-V3 IP20 ef</td><td>X3-V3 IP20 ef</td></tr>
+<tr><td>22</td><td>32.7</td><td>29</td><td>29</td><td>29</td><td>29</td><td>130B5092</td><td>130B5283</td><td>X4-V3 IP20 ef</td><td>X4-V3 IP20 ef</td></tr>
+<tr><td>30</td><td>39</td><td>36</td><td>36</td><td>36</td><td>36</td><td>130B5125</td><td>130B5284</td><td>X4-V3 IP20 ef</td><td>X4-V3 IP20 ef</td></tr>
+<tr><td>37</td><td>49</td><td>49</td><td>48</td><td>50</td><td>50</td><td>130B5144</td><td>130B5285</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+</table>
+</div>
 
 ![](_img/p0043-08.png){width=720px}
 
 <span id="page-44"></span>
 
-|**Drive values**||||**AHF values**||||||
-|---|---|---|---|---|---|---|---|---|---|
-|**Power rating**<br><sup>(1)</sup>|**Input current [A]**|||**Current rating at 690 V**||**Code numbers**||**Enclosure type**||
-|**[kW]**<sup>(1)</sup>|**T6 525–**<br>**550 V**|**T7 525–**<br>**550 V**|**T7 690 V**|**AHF 005**<br>**[A]**|**AHF 010**<br>**[A]**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|**AHF 005**<br>**IP20**|**AHF 010**<br>**IP20**|
-|45|59|59|58|58|58|130B5168|130B5286|X5-V3 IP20<br>ef|X5-V3 IP20<br>ef|
-|55|78.9|77|77|77|77|130B5169|130B5287|X6-V3 IP20<br>ef|X6-V3 IP20<br>ef|
-|75|95.3|89|87|87|87|130B5170|130B5288|X6-V3 IP20<br>ef|X6-V3 IP20<br>ef|
-|90|124.3|110|109|109|109|130B5172|130B5289|X6-V3 IP20<br>ef|X6-V3 IP20<br>ef|
-|110|–|130|128|128|128|130B5195|130B5290|X6-V3 IP20<br>ef|X6-V3 IP20<br>ef|
-|132|–|158|155|155|155|130B5196|130B5291|X7-V3 IP20<br>ef|X7-V3 IP20<br>ef|
-|160|–|198|197|197|197|130B5197|130B5292|X7-V3 IP20<br>ef|X7-V3 IP20<br>ef|
-|200|–|245|240|240|240|130B5198|130B5293|X8-V3 IP20<br>ef|X7-V3 IP20<br>ef|
-|250|–|299|296|296|296|130B5199|130B5294|X8-V3 IP20<br>ef|X8-V3 IP20<br>ef|
-|315|–|355|352|394|366|2 x<br>130B5197|130B5295||X8-V3 IP20<br>ef|
-|355|–|381|366|394|395|2 x<br>130B5197|130B5296||X8-V3 IP20<br>ef|
-|400|–|413|400|480|480|2 x<br>130B5098|2x<br>130B5293|||
-|500|–|504|482|592|592|2 x<br>130B5199|2 x<br>130B5294|||
-|560|–|574|549|592|592|2 x<br>130B5199|2 x<br>130B5294|||
-|630|–|642|613|720|732|3 x<br>130B5198|2 x<br>130B5295|See individual filters||
-|710|–|743|711|788|732|4 x<br>130B5197|2 x<br>130B5295|||
-|800|–|866|828|888|888|3 x<br>130B5199|3 x<br>130B5294|||
-|900|–|962|920|960|1098|4 x<br>130B5198|3 x<br>130B5295|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Drive values</strong></th><th colspan="6"><strong>AHF values</strong></th></tr>
+<tr><td><strong>Power rating</strong></td><td colspan="3"><strong>Input current [A]</strong></td><td colspan="2"><strong>Current rating at 690 V</strong></td><td colspan="2"><strong>Code numbers</strong></td><td colspan="2"><strong>Enclosure type</strong></td></tr>
+<tr><td><strong>[kW]</strong><sup>(1)(1)</sup></td><td><strong>T6 525– 550 V</strong></td><td><strong>T7 525– 550 V</strong></td><td><strong>T7 690 V</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td><td><strong>AHF 005 IP20</strong></td><td><strong>AHF 010 IP20</strong></td></tr>
+<tr><td>45</td><td>59</td><td>59</td><td>58</td><td>58</td><td>58</td><td>130B5168</td><td>130B5286</td><td>X5-V3 IP20 ef</td><td>X5-V3 IP20 ef</td></tr>
+<tr><td>55</td><td>78.9</td><td>77</td><td>77</td><td>77</td><td>77</td><td>130B5169</td><td>130B5287</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>75</td><td>95.3</td><td>89</td><td>87</td><td>87</td><td>87</td><td>130B5170</td><td>130B5288</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>90</td><td>124.3</td><td>110</td><td>109</td><td>109</td><td>109</td><td>130B5172</td><td>130B5289</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>110</td><td>–</td><td>130</td><td>128</td><td>128</td><td>128</td><td>130B5195</td><td>130B5290</td><td>X6-V3 IP20 ef</td><td>X6-V3 IP20 ef</td></tr>
+<tr><td>132</td><td>–</td><td>158</td><td>155</td><td>155</td><td>155</td><td>130B5196</td><td>130B5291</td><td>X7-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>160</td><td>–</td><td>198</td><td>197</td><td>197</td><td>197</td><td>130B5197</td><td>130B5292</td><td>X7-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>200</td><td>–</td><td>245</td><td>240</td><td>240</td><td>240</td><td>130B5198</td><td>130B5293</td><td>X8-V3 IP20 ef</td><td>X7-V3 IP20 ef</td></tr>
+<tr><td>250</td><td>–</td><td>299</td><td>296</td><td>296</td><td>296</td><td>130B5199</td><td>130B5294</td><td>X8-V3 IP20 ef</td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>315</td><td>–</td><td>355</td><td>352</td><td>394</td><td>366</td><td>2 x 130B5197</td><td>130B5295</td><td rowspan="2"></td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>355</td><td>–</td><td>381</td><td>366</td><td>394</td><td>395</td><td>2 x 130B5197</td><td>130B5296</td><td>X8-V3 IP20 ef</td></tr>
+<tr><td>400</td><td>–</td><td>413</td><td>400</td><td>480</td><td>480</td><td>2 x 130B5098</td><td>2x 130B5293</td><td rowspan="7" colspan="2">See individual filters</td></tr>
+<tr><td>500</td><td>–</td><td>504</td><td>482</td><td>592</td><td>592</td><td>2 x 130B5199</td><td>2 x 130B5294</td></tr>
+<tr><td>560</td><td>–</td><td>574</td><td>549</td><td>592</td><td>592</td><td>2 x 130B5199</td><td>2 x 130B5294</td></tr>
+<tr><td>630</td><td>–</td><td>642</td><td>613</td><td>720</td><td>732</td><td>3 x 130B5198</td><td>2 x 130B5295</td></tr>
+<tr><td>710</td><td>–</td><td>743</td><td>711</td><td>788</td><td>732</td><td>4 x 130B5197</td><td>2 x 130B5295</td></tr>
+<tr><td>800</td><td>–</td><td>866</td><td>828</td><td>888</td><td>888</td><td>3 x 130B5199</td><td>3 x 130B5294</td></tr>
+<tr><td>900</td><td>–</td><td>962</td><td>920</td><td>960</td><td>1098</td><td>4 x 130B5198</td><td>3 x 130B5295</td></tr>
+</table>
+</div>
 
 _1) The power ratings in selection table are the actual operating power and not necessarily the type code power rating. Changing operating conditions between HO and NO changes the actual operating conditions and the filter selection must reflect actual operating conditions._
 
@@ -397,32 +440,27 @@ The IP21/NEMA 1 upgrade kits can only be used in combination with AHF revision 3
 
 **Table 13: Selection Table, Upgrade Kit without Built-in Capacitor Disconnect Circuitry**
 
-|**Valid**<br>**380–4**<br>**50 Hz**|**only fo**<br>**15 V**<br>|**r AHF re**<br>**380–4**<br>**60 Hz**|**vision**<br>**15 V**|**03**<br>**AHF**<br>**440–4**<br>**60 Hz**|**type**<br>**80 V**|**600 V**|**60 Hz**|**50**<br>**690 V**|**0–**<br>**50 Hz**|**AHF enclosure type**|**IP21/NEMA 1 Kit wit**<br>**disconnect circuitry**|**hout capacitor**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**||**Description**|**Code number**|
-|**005**|**010**|**005**|**010**|**005**|**010**|**005**|**010**|**005**|**010**||||
-|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**||||
-|10|10|10|10|10|10|–|–|–|–|X1-V3 IP20 if|IP21/NEMA 1 Kit for|175U3274|
-|14|14|14|14|14|14|||||X1-V3 IP20 ef|AHF3 X1||
-|22|22|22|22|19|19|–|–|–|–|X2-V3 IP20 if|IP21/NEMA1 Kit for|175U3275|
-|29|29|29|29|25|25|||||X2-V3 IP20 ef|AHF3 X2||
-|34|34|34|34|31|31|15|15|15|15|X3-V3 IP20 if|IP21/NEMA1 Kit for|175U3276|
-|40|40|40|40|36|36|20|20|20|20|X3-V3 IP20 ef|AHF3 X3||
-|55|55|55|55|48|48|24|24|24|24||||
-|66|66|66|66|60|60|29|29|29|29|X4-V3 IP20 if|IP21/NEMA1 Kit for|175U3277|
-|82|82|82|82|73|73|36|36|36|36|X4-V3 IP20 ef|AHF3 X4||
-|96|96|96|96|95|95|50|50|50|50|X5-V3 IP20 if|IP 21/NEMA1 Kit for|175U3278|
-|133|133|133|133|118|118|58|58|58|58|X5-V3 IP20 ef|AHF3 X5||
-|171|171|171|171|154|154|77|77|77|77|X6-V3 IP20 if|IP21/NEMA1 Kit for|175U3279|
-|204|204|204|204|183|183|87<br>109|87<br>109|87<br>109|87<br>109|X6-V3 IP20 ef|AHF3 X6||
-|||||||128|128|128|128||||
-|251|251|251|251|231|231|155|155|155|155|X7-V3 IP20 if|IP21/NEMA1 Kit for|175U3281|
-|304|304||304||291|197|197|197|197|X7-V3 IP20 ef|AHF3 X7||
-||325||325||355||240||240||||
-||381||381||380||||||||
-|325|480|304|480|291|436|240|296|240|296|X8-V3 IP20 if|IP21/NEMA1 Kit for|175U3282|
-|381||325||355||296|366|296|366|X8-V3 IP20 ef|AHF3 X8||
-|480||381<br>480||380<br>436|||395||395||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="13"><strong>Valid only for AHF revision 03</strong></th></tr>
+<tr><td colspan="10"><strong>AHF type</strong></td><td rowspan="4"><strong>AHF enclosure type</strong></td><td rowspan="3" colspan="2"><strong>IP21/NEMA 1 Kit without capacitor disconnect circuitry</strong></td></tr>
+<tr><td colspan="2"><strong>380–415 V</strong></td><td colspan="2"><strong>380–415 V</strong></td><td colspan="2"><strong>440–480 V</strong></td><td colspan="2"><strong>600 V 60 Hz</strong></td><td colspan="2"><strong>500–</strong></td></tr>
+<tr><td colspan="2"><strong>50 Hz</strong></td><td colspan="2"><strong>60 Hz</strong></td><td colspan="2"><strong>60 Hz</strong></td><td colspan="2"></td><td colspan="2"><strong>690 V 50 Hz</strong></td></tr>
+<tr><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>Description</strong></td><td><strong>Code number</strong></td></tr>
+<tr><td>10 14</td><td>10 14</td><td>10 14</td><td>10 14</td><td>10 14</td><td>10 14</td><td>–</td><td>–</td><td>–</td><td>–</td><td>X1-V3 IP20 if<br>X1-V3 IP20 ef</td><td>IP21/NEMA 1 Kit for AHF3 X1</td><td>175U3274</td></tr>
+<tr><td>22 29</td><td>22 29</td><td>22 29</td><td>22 29</td><td>19 25</td><td>19 25</td><td>–</td><td>–</td><td>–</td><td>–</td><td>X2-V3 IP20 if<br>X2-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X2</td><td>175U3275</td></tr>
+<tr><td>34</td><td>34</td><td>34</td><td>34</td><td>31</td><td>31</td><td>15</td><td>15</td><td>15</td><td>15</td><td>X3-V3 IP20 if</td><td>IP21/NEMA1 Kit for</td><td>175U3276</td></tr>
+<tr><td>40</td><td>40</td><td>40</td><td>40</td><td>36</td><td>36</td><td>20</td><td>20</td><td>20</td><td>20</td><td>X3-V3 IP20 ef</td><td>AHF3 X3</td><td></td></tr>
+<tr><td>55</td><td>55</td><td>55</td><td>55</td><td>48</td><td>48</td><td>24</td><td>24</td><td>24</td><td>24</td><td></td><td></td><td></td></tr>
+<tr><td>66</td><td>66</td><td>66</td><td>66</td><td>60</td><td>60</td><td>29</td><td>29</td><td>29</td><td>29</td><td>X4-V3 IP20 if</td><td>IP21/NEMA1 Kit for</td><td>175U3277</td></tr>
+<tr><td>82</td><td>82</td><td>82</td><td>82</td><td>73</td><td>73</td><td>36</td><td>36</td><td>36</td><td>36</td><td>X4-V3 IP20 ef</td><td>AHF3 X4</td><td></td></tr>
+<tr><td>96</td><td>96</td><td>96</td><td>96</td><td>95</td><td>95</td><td>50</td><td>50</td><td>50</td><td>50</td><td>X5-V3 IP20 if</td><td>IP 21/NEMA1 Kit for</td><td>175U3278</td></tr>
+<tr><td>133</td><td>133</td><td>133</td><td>133</td><td>118</td><td>118</td><td>58</td><td>58</td><td>58</td><td>58</td><td>X5-V3 IP20 ef</td><td>AHF3 X5</td><td></td></tr>
+<tr><td>171 204</td><td>171 204</td><td>171 204</td><td>171 204</td><td>154 183</td><td>154 183</td><td>77 87 109 128</td><td>77 87 109 128</td><td>77 87 109 128</td><td>77 87 109 128</td><td>X6-V3 IP20 if<br>X6-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X6</td><td>175U3279</td></tr>
+<tr><td>251 304</td><td>251 304 325 381</td><td>251</td><td>251 304 325 381</td><td>231</td><td>231 291 355 380</td><td>155 197</td><td>155 197 240</td><td>155 197</td><td>155 197 240</td><td>X7-V3 IP20 if<br>X7-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X7</td><td>175U3281</td></tr>
+<tr><td>325 381 480</td><td>480</td><td>304 325 381 480</td><td>480</td><td>291 355 380 436</td><td>436</td><td>240 296</td><td>296 366 395</td><td>240 296</td><td>296 366 395</td><td>X8-V3 IP20 if<br>X8-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X8</td><td>175U3282</td></tr>
+</table>
+</div>
 
 #### 5.4.1.3 IP21/NEMA 1 Upgrade Kit with Built-in Capacitor Disconnect Circuitry
 
@@ -434,32 +472,28 @@ The IP21/NEMA 1 upgrade kits can only be used in combination with AHF revision 3
 
 **Table 14: Selection Table, Upgrade Kit with Built-in Capacitor Disconnect Circuitry**
 
-|**Valid**|**only for AHF revision**|||**03**<br>**AHF**|**type**|||||**AHF enclosure type**|**IP21/NEMA 1 Kit wit**<br>|**h capacitor dis-**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**380–4**<br>**50 Hz**|**15 V**|**380–4**<br>**60 Hz**|**15 V**|**440–4**<br>**60 Hz**|**80 V**|**600 V**|**60 Hz**|**50**<br>**690 V**|**0–**<br>**50 Hz**||**connect circuitry**||
-|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**|**AHF**||**Description**|**Code number**|
-|**005**|**010**|**005**|**010**|**005**|**010**|**005**|**010**|**005**|**010**||||
-|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**|**[A]**||||
-|10|10|10|10|10|10|–|–|–|–|X1-V3 IP20 if|IP21/NEMA 1 Kit for|175U5903|
-|14|14|14|14|14|14|||||X1-V3 IP20 ef|AHF3 X1 and con-<br>tactor||
-|22|22|22|22|19|19|–|–|–|–|X2-V3 IP20 if|IP21/NEMA1 Kit for|175U5904|
-|29|29|29|29|25|25|||||X2-V3 IP20 ef|AHF3 X2 and con-<br>tactor||
-|34|34|34|34|31|31|15|15|15|15|X3-V3 IP20 if|IP21/NEMA1 Kit for|175U5905|
-|40|40|40|40|36|36|20|20|20|20|X3-V3 IP20 ef|AHF3 X3 and con-||
-|55|55|55|55|48|48|24|24|24|24||tactor||
-|66|66|66|66|60|60|29|29|29|29|X4-V3 IP20 if|IP21/NEMA1 Kit for|175U5906|
-|82|82|82|82|73|73|36|36|36|36|X4-V3 IP20 ef|AHF3 X4 and con-<br>tactor||
-|96|96|96|96|95|95|50|50|50|50|X5-V3 IP20 if|IP 21/NEMA1 Kit for|175U5907|
-|133|133|133|133|118|118|58|58|58|58|X5-V3 IP20 ef|AHF3 X5 and con-<br>tactor||
-|171|171|171|171|154|154|77|77|77|77|X6-V3 IP20 if|IP21/NEMA1 Kit for|175U5908|
-|204|204|204|204|183|183|87<br>109<br>128|87<br>109<br>128|87<br>109<br>128|87<br>109<br>128|X6-V3 IP20 ef|AHF3 X6 and con-<br>tactor||
-|251|251|251|251|231|231|155|155|155|155|X7-V3 IP20 if|IP21/NEMA1 Kit for|175U5909|
-|304|304||304||291|197|197|197|197|X7-V3 IP20 ef|AHF3 X7 and con-||
-||325||325||355||240||240||tactor||
-||381||381||380||||||||
-|325|–|304|–|291|–|240|296|240|240|X8-V3 IP20 if|IP21/NEMA1 Kit for|175U6100|
-|381||325<br>381||355<br>380||296|366|296|296|X8-V3 IP20 ef|AHF3 X8 and con-<br>tactor||
-|480|480|480|480|436|436|–|395|–|395|X8-V3 IP20 if<br>X8-V3 IP20 ef|IP21/NEMA1 Kit for<br>AHF3 X8 and con-<br>tactor|175U6100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="13"><strong>Valid only for AHF revision 03</strong></th></tr>
+<tr><td colspan="10"><strong>AHF type</strong></td><td rowspan="4"><strong>AHF enclosure type</strong></td><td rowspan="3" colspan="2"><strong>IP21/NEMA 1 Kit with capacitor dis-connect circuitry</strong></td></tr>
+<tr><td colspan="2"><strong>380–415 V</strong></td><td colspan="2"><strong>380–415 V</strong></td><td colspan="2"><strong>440–480 V</strong></td><td colspan="2"><strong>600 V 60 Hz</strong></td><td colspan="2"><strong>500–</strong></td></tr>
+<tr><td colspan="2"><strong>50 Hz</strong></td><td colspan="2"><strong>60 Hz</strong></td><td colspan="2"><strong>60 Hz</strong></td><td colspan="2"></td><td colspan="2"><strong>690 V 50 Hz</strong></td></tr>
+<tr><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>AHF 005 [A]</strong></td><td><strong>AHF 010 [A]</strong></td><td><strong>Description</strong></td><td><strong>Code number</strong></td></tr>
+<tr><td>10 14</td><td>10 14</td><td>10 14</td><td>10 14</td><td>10 14</td><td>10 14</td><td>–</td><td>–</td><td>–</td><td>–</td><td>X1-V3 IP20 if<br>X1-V3 IP20 ef</td><td>IP21/NEMA 1 Kit for AHF3 X1 and con-tactor</td><td>175U5903</td></tr>
+<tr><td>22 29</td><td>22 29</td><td>22 29</td><td>22 29</td><td>19 25</td><td>19 25</td><td>–</td><td>–</td><td>–</td><td>–</td><td>X2-V3 IP20 if<br>X2-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X2 and con-tactor</td><td>175U5904</td></tr>
+<tr><td>34</td><td>34</td><td>34</td><td>34</td><td>31</td><td>31</td><td>15</td><td>15</td><td>15</td><td>15</td><td>X3-V3 IP20 if</td><td>IP21/NEMA1 Kit for</td><td>175U5905</td></tr>
+<tr><td>40</td><td>40</td><td>40</td><td>40</td><td>36</td><td>36</td><td>20</td><td>20</td><td>20</td><td>20</td><td>X3-V3 IP20 ef</td><td>AHF3 X3 and con-</td><td></td></tr>
+<tr><td>55</td><td>55</td><td>55</td><td>55</td><td>48</td><td>48</td><td>24</td><td>24</td><td>24</td><td>24</td><td></td><td>tactor</td><td></td></tr>
+<tr><td>66</td><td>66</td><td>66</td><td>66</td><td>60</td><td>60</td><td>29</td><td>29</td><td>29</td><td>29</td><td>X4-V3 IP20 if</td><td>IP21/NEMA1 Kit for</td><td>175U5906</td></tr>
+<tr><td>82</td><td>82</td><td>82</td><td>82</td><td>73</td><td>73</td><td>36</td><td>36</td><td>36</td><td>36</td><td>X4-V3 IP20 ef</td><td>AHF3 X4 and con-tactor</td><td></td></tr>
+<tr><td>96</td><td>96</td><td>96</td><td>96</td><td>95</td><td>95</td><td>50</td><td>50</td><td>50</td><td>50</td><td>X5-V3 IP20 if</td><td>IP 21/NEMA1 Kit for</td><td>175U5907</td></tr>
+<tr><td>133</td><td>133</td><td>133</td><td>133</td><td>118</td><td>118</td><td>58</td><td>58</td><td>58</td><td>58</td><td>X5-V3 IP20 ef</td><td>AHF3 X5 and con-tactor</td><td></td></tr>
+<tr><td>171 204</td><td>171 204</td><td>171 204</td><td>171 204</td><td>154 183</td><td>154 183</td><td>77 87 109 128</td><td>77 87 109 128</td><td>77 87 109 128</td><td>77 87 109 128</td><td>X6-V3 IP20 if<br>X6-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X6 and con-tactor</td><td>175U5908</td></tr>
+<tr><td>251 304</td><td>251 304 325 381</td><td>251</td><td>251 304 325 381</td><td>231</td><td>231 291 355 380</td><td>155 197</td><td>155 197 240</td><td>155 197</td><td>155 197 240</td><td>X7-V3 IP20 if<br>X7-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X7 and con-tactor</td><td>175U5909</td></tr>
+<tr><td>325 381</td><td>–</td><td>304 325 381</td><td>–</td><td>291 355 380</td><td>–</td><td>240 296</td><td>296 366</td><td>240 296</td><td>240 296</td><td>X8-V3 IP20 if<br>X8-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X8 and con-tactor</td><td>175U6100</td></tr>
+<tr><td>480</td><td>480</td><td>480</td><td>480</td><td>436</td><td>436</td><td>–</td><td>395</td><td>–</td><td>395</td><td>X8-V3 IP20 if<br>X8-V3 IP20 ef</td><td>IP21/NEMA1 Kit for AHF3 X8 and con-tactor</td><td>175U6100</td></tr>
+</table>
+</div>
 
 <span id="page-48"></span>
 
@@ -473,13 +507,16 @@ For more details on wiring of capacitor disconnect, refer to 4.2.1.2 <u>Terminal
 
 **Table 15: Control Voltage Setting, IP21/NEMA1 Kit with Contactor**
 
-|**AHF filter type**|**Terminals**|
-|---|---|
-|**Mains voltage AHF [V]**|**Wire connections to transformer**|
-|230|X6–X12|
-|380–415|X6–X13|
-|440–480|X6–X14|
-|500|X6–X14|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>AHF filter type</strong></th><th><strong>Terminals</strong></th></tr>
+<tr><td><strong>Mains voltage AHF [V]</strong></td><td><strong>Wire connections to transformer</strong></td></tr>
+<tr><td>230</td><td>X6–X12</td></tr>
+<tr><td>380–415</td><td>X6–X13</td></tr>
+<tr><td>440–480</td><td>X6–X14</td></tr>
+<tr><td>500</td><td>X6–X14</td></tr>
+</table>
+</div>
 
 <span id="page-49"></span>
 
@@ -487,12 +524,15 @@ VLT® Advanced Harmonic Filter AHF 005/AHF 010 > Design Guide > Selection of Adv
 
 **Table 15: Control Voltage Setting, IP21/NEMA1 Kit with Contactor -** (continued)
 
-|**AHF filter type**|**Terminals**|
-|---|---|
-|**Mains voltage AHF [V]**|**Wire connections to transformer**|
-|525–575|X6–X15|
-|600|X6–X16|
-|690|X6–X17|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>AHF filter type</strong></th><th><strong>Terminals</strong></th></tr>
+<tr><td><strong>Mains voltage AHF [V]</strong></td><td><strong>Wire connections to transformer</strong></td></tr>
+<tr><td>525–575</td><td>X6–X15</td></tr>
+<tr><td>600</td><td>X6–X16</td></tr>
+<tr><td>690</td><td>X6–X17</td></tr>
+</table>
+</div>
 
 ### 5.4.2 Backplate for IP20 and IP21
 
@@ -500,13 +540,16 @@ To avoid false airflow when mounting the filter on rails, order a backplate. For
 
 **Table 16: Selection Table, Backplate**
 
-|**Order number**|**Backplate**|
-|---|---|
-|130B3283|X1|
-|130B3284|X2|
-|130B3285|X3|
-|130B3286|X4|
-|130B3287|X5 and X6|
-|130B3288|X7 and X8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Order number</strong></th><th><strong>Backplate</strong></th></tr>
+<tr><td>130B3283</td><td>X1</td></tr>
+<tr><td>130B3284</td><td>X2</td></tr>
+<tr><td>130B3285</td><td>X3</td></tr>
+<tr><td>130B3286</td><td>X4</td></tr>
+<tr><td>130B3287</td><td>X5 and X6</td></tr>
+<tr><td>130B3288</td><td>X7 and X8</td></tr>
+</table>
+</div>
 
 <span id="page-50"></span>

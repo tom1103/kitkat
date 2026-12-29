@@ -47,27 +47,33 @@ L’Illustration 5.35 présente les connecteurs de variateur amovibles. Les fonc
 
 **Tableau 5.1 Descriptions des bornes de communication série**
 
-||**Bornes d’entrée/sortie digitale**|||
-|---|---|---|---|
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|
-|18|Paramétre 5-10<br>Terminal 18<br>Digital Input|[8]<br>Démarrage|Entrées digitales.|
-|19|Paramétre 5-11<br>Terminal 19<br>Digital Input|[10]<br>Inversion||
-|32|Paramétre 5-14<br>Terminal 32<br>Digital Input|[0] Inactif||
-|33|Paramétre 5-15<br>Terminal 33<br>Digital Input|[0] Inactif||
-|27|Paramétre 5-12<br>Terminal 27<br>Digital Input|[2] Lâchage|Pour entrée ou sortie<br>digitale. Le réglage<br>par défaut est Entrée.|
-|29|Paramétre 5-13<br>Terminal 29<br>Digital Input|[14] Jogging||
-|20|–|–|Borne commune pour<br>les entrées digitales<br>et potentiel de 0 V<br>pour l’alimentation<br>24 V.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Bornes d’entrée/sortie digitale</strong></th></tr>
+<tr><td><strong>Borne</strong></td><td><strong>Paramètre</strong></td><td><strong>Réglage par défaut</strong></td><td><strong>Description</strong></td></tr>
+<tr><td>12, 13</td><td>–</td><td>+24 V CC</td><td>Tension d’alimen-tation 24 V CC des entrées digitales et des transformateurs externes. Le courant de sortie maximal est de 200 mA pour toutes les charges de 24 V.</td></tr>
+<tr><td>18</td><td>Paramétre 5-10 Terminal 18 Digital Input</td><td>[8] Démarrage</td><td rowspan="4">Entrées digitales.</td></tr>
+<tr><td>19</td><td>Paramétre 5-11 Terminal 19 Digital Input</td><td>[10] Inversion</td></tr>
+<tr><td>32</td><td>Paramétre 5-14 Terminal 32 Digital Input</td><td>[0] Inactif</td></tr>
+<tr><td>33</td><td>Paramétre 5-15 Terminal 33 Digital Input</td><td>[0] Inactif</td></tr>
+<tr><td>27</td><td>Paramétre 5-12 Terminal 27 Digital Input</td><td>[2] Lâchage</td><td rowspan="2">Pour entrée ou sortie digitale. Le réglage par défaut est Entrée.</td></tr>
+<tr><td>29</td><td>Paramétre 5-13 Terminal 29 Digital Input</td><td>[14] Jogging</td></tr>
+<tr><td>20</td><td>–</td><td>–</td><td>Borne commune pour les entrées digitales et potentiel de 0 V pour l’alimentation 24 V.</td></tr>
+</table>
+</div>
 
-||**Bornes d’entr**<br>|**ée/sortie ana**<br>|**logique**<br>|
-|---|---|---|---|
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|39|–|–|Commune à la sortie<br>analogique.|
-|42|Paramétre 6-50<br>Terminal 42<br>Output|[0] Inactif|Sortie analogique<br>programmable.<br>0-20 mA ou 4-20 mA<br>à un maximum de<br>500Ω.|
-|50|–|+10 V CC|Tension d’alimen-<br>tation analogique de<br>10 V CC pour un<br>potentiomètre ou une<br>thermistance. 15 mA<br>maximum.|
-|53|Groupe de<br>paramètres 6-1*<br>Entrée ANA 1|Référence|Entrée analogique.<br>Pour tension ou<br>courant. Sélectionner|
-|54|Groupe de<br>paramètres 6-2*<br>Entrée ANA 2|Retour|mA ou V par les<br>commutateurs A53 et<br>A54.|
-|55|–|–|Commun des entrées<br>analogiques|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Bornes d’entrée/sortie analogique</strong></th></tr>
+<tr><td><strong>Borne</strong></td><td><strong>Paramètre</strong></td><td><strong>Réglage par défaut</strong></td><td><strong>Description</strong></td></tr>
+<tr><td>39</td><td>–</td><td>–</td><td>Commune à la sortie analogique.</td></tr>
+<tr><td>42</td><td>Paramétre 6-50 Terminal 42 Output</td><td>[0] Inactif</td><td>Sortie analogique programmable.<br>0-20 mA ou 4-20 mA à un maximum de 500 Ω.</td></tr>
+<tr><td>50</td><td>–</td><td>+10 V CC</td><td>Tension d’alimen-tation analogique de 10 V CC pour un potentiomètre ou une thermistance. 15 mA maximum.</td></tr>
+<tr><td>53</td><td>Groupe de paramètres 6-1* Entrée ANA 1</td><td>Référence</td><td rowspan="2">Entrée analogique. Pour tension ou courant. Sélectionner mA ou V par les commutateurs A53 et A54.</td></tr>
+<tr><td>54</td><td>Groupe de paramètres 6-2* Entrée ANA 2</td><td>Retour</td></tr>
+<tr><td>55</td><td>–</td><td>–</td><td>Commun des entrées analogiques</td></tr>
+</table>
+</div>
 
 **Tableau 5.3 Descriptions des bornes d’entrée/sortie analogique**
 

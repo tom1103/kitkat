@@ -82,39 +82,42 @@ Italicised text indicates:
 
 ## 1.6 Symbols, Abbreviations, and Conventions
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|CAN|Controller area network|
-|CiA|CAN in automation|
-|COB|Communication object|
-|COB-ID|Communication object identifier|
-|CTW|Control word|
-|EDS|Electronic data sheet|
-|EMC|Electromagnetic compatibility|
-|EMCY|Emergency message|
-|I/O|Input/output|
-|LCP|Local control panel|
-|LED|Light emitting diode|
-|LSB|Least significant bit|
-|MAV|Main actual value (actual output)|
-|MRV|Main reference value|
-|MSB|Most significant bit|
-|NMT|Network management|
-|N/A|Not applicable|
-|OD|Object directory|
-|PCD|Process data|
-|PDO|Process data object|
-|PLC|Programmable logic controller|
-|PNU|Parameter number|
-|RPDO|Receive process data object|
-|RPM|Revolutions per minute; unit for the speed of a<br>revolving motor|
-|RTR|Remote transmission request frame|
-|RX|Receive data|
-|STW|Status word|
-|SDO|Service data object|
-|SYNC|Object for synchronisation of process data|
-|TPDO|Transmit process data object|
-|TX|Transmit data|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Deﬁnition</strong></th></tr>
+<tr><td>CAN</td><td>Controller area network</td></tr>
+<tr><td>CiA</td><td>CAN in automation</td></tr>
+<tr><td>COB</td><td>Communication object</td></tr>
+<tr><td>COB-ID</td><td>Communication object identiﬁer</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>EDS</td><td>Electronic data sheet</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>EMCY</td><td>Emergency message</td></tr>
+<tr><td>I/O</td><td>Input/output</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>LED</td><td>Light emitting diode</td></tr>
+<tr><td>LSB</td><td>Least signiﬁcant bit</td></tr>
+<tr><td>MAV</td><td>Main actual value (actual output)</td></tr>
+<tr><td>MRV</td><td>Main reference value</td></tr>
+<tr><td>MSB</td><td>Most signiﬁcant bit</td></tr>
+<tr><td>NMT</td><td>Network management</td></tr>
+<tr><td>N/A</td><td>Not applicable</td></tr>
+<tr><td>OD</td><td>Object directory</td></tr>
+<tr><td>PCD</td><td>Process data</td></tr>
+<tr><td>PDO</td><td>Process data object</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>PNU</td><td>Parameter number</td></tr>
+<tr><td>RPDO</td><td>Receive process data object</td></tr>
+<tr><td>RPM</td><td>Revolutions per minute; unit for the speed of a revolving motor</td></tr>
+<tr><td>RTR</td><td>Remote transmission request frame</td></tr>
+<tr><td>RX</td><td>Receive data</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+<tr><td>SDO</td><td>Service data object</td></tr>
+<tr><td>SYNC</td><td>Object for synchronisation of process data</td></tr>
+<tr><td>TPDO</td><td>Transmit process data object</td></tr>
+<tr><td>TX</td><td>Transmit data</td></tr>
+</table>
+</div>
 
 - Footnote.
 

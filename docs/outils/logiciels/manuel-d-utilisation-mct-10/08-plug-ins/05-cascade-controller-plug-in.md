@@ -62,10 +62,13 @@ Closed loop is the configuration mode of the drive. Enabling or disabling the ch
 
 **Table 6: Closed-loop Checkbox Options**
 
-|**Options**|**Parameter**1-00 Configuration Mode|
-|---|---|
-|Enabled|[1] Closed loop|
-|Disabled|[0] Speed open loop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Options</strong></th><th><strong>Parameter</strong> 1-00 Configuration Mode</th></tr>
+<tr><td>Enabled</td><td>[1] Closed loop</td></tr>
+<tr><td>Disabled</td><td>[0] Speed open loop</td></tr>
+</table>
+</div>
 
 Level control configures the inverse mode of the PID controller. It causes the drive output frequency to increase when the feedback is greater than the setpoint reference. If the checkbox is disabled, the PID is configured to normal control. Digital I/O mode and DI 32 are enabled.
 
@@ -229,50 +232,62 @@ Select basic cascade control to configure:
 
 **Table 7: View and Selection Descriptions**
 
-|**View**|**Description**|
-|---|---|
-|Motor start|The view defines the configuration principle:<br>l<br>Direct on line – each lag pump is cut in directly via a contactor.<br>l<br>Soft starter – must be used for all fixed-speed pumps and can<br>be used to replace traditional contactors. When using soft<br>starters, a delay is added from the staging signal occurs until<br>staging takes place. The delay is required due to the ramp time<br>of the fixed speed pump.|
-|Enable pump cycling|The view defines whether the pump cycling is enabled or not:<br>l<br>Disabled - lag and lead pumps are cut in to have equal hours<br>run for each pump.<br>l<br>Enabled - lag pumps are cut in according to the first-in, last-<br>out principle.|
-|Fixed lead pump|This view defines whether a drive uses a fixed lead pump or not.<br>The lead pumps are connected directly to the relays on the drive<br>control card. This is shown inFigure<br>126<br>. To obtain equal hours of<br>operation within the fixed-speed pumps, the lead pump can be<br>alternated. Timers on the relay outputs monitor the hours run of<br>each pump. When a pump is not operating for a long time, corro-<br>sion may become an issue. When it is configured for alternating<br>lead pump, select Alternation details to set up principles for alter-<br>nation.|
-|Lead pump alternation|This view instructs the drive to change the lead pump so all<br>pumps run for the same period. The following options are avail-<br>able:<br>l<br>Off - no lead pump alternation occurs.<br>l<br>At staging - lead pump alternation occurs at pump staging.<br>l<br>At command - lead pump alternation occurs at explicit<br>commands.<br>l<br>At staging or command - lead pump alternation occurs at<br>pump staging and at explicit commands.|
-|Alternation time interval|In this view, define the time period between automatic alternation<br>of the lead pump:<br>l<br>1–999.9 h - when the time expires, the lead pump alternates.|
-|Alternation time value|This view contains the actual value of the alternation timer.|
-|Alternation predefined time|In this view, set the time to perform an alternation. The time for-<br>mat depends on the settings configured in the drive.|
-|Alternate if load <50%|In this view, define whether the lead pump must be alternated:<br>l<br>Enabled - pump alternation is carried out only if the capacity is<br>equal to or below 50%.|
-|Staging mode at alternation|In this view, configure the staging mode at alternation and deter-<br>mine the time of the variable-speed pump deceleration:<br>l<br>Quick.<br>l<br>Slow.|
-|Delay before cutting in next pump|In this view, set the time between stopping the old lead pump and<br>starting another. Range: 0.1–5.0 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>View</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Motor start</td><td>The view defines the configuration principle:<br>• Direct on line – each lag pump is cut in directly via a contactor.<br>• Soft starter – must be used for all fixed-speed pumps and can be used to replace traditional contactors. When using soft starters, a delay is added from the staging signal occurs until staging takes place. The delay is required due to the ramp time of the fixed speed pump.</td></tr>
+<tr><td>Enable pump cycling</td><td>The view defines whether the pump cycling is enabled or not:<br>• Disabled - lag and lead pumps are cut in to have equal hours run for each pump.<br>• Enabled - lag pumps are cut in according to the first-in, last-out principle.</td></tr>
+<tr><td>Fixed lead pump</td><td>This view defines whether a drive uses a fixed lead pump or not. The lead pumps are connected directly to the relays on the drive control card. This is shown in Figure 126. To obtain equal hours of operation within the fixed-speed pumps, the lead pump can be alternated. Timers on the relay outputs monitor the hours run of each pump. When a pump is not operating for a long time, corro-sion may become an issue. When it is configured for alternating lead pump, select Alternation details to set up principles for alter-nation.</td></tr>
+<tr><td>Lead pump alternation</td><td>This view instructs the drive to change the lead pump so all pumps run for the same period. The following options are avail-able:<br>• Off - no lead pump alternation occurs.<br>• At staging - lead pump alternation occurs at pump staging.<br>• At command - lead pump alternation occurs at explicit commands.<br>• At staging or command - lead pump alternation occurs at pump staging and at explicit commands.</td></tr>
+<tr><td>Alternation time interval</td><td>In this view, define the time period between automatic alternation of the lead pump:<br>• 1–999.9 h - when the time expires, the lead pump alternates.</td></tr>
+<tr><td>Alternation time value</td><td>This view contains the actual value of the alternation timer.</td></tr>
+<tr><td>Alternation predefined time</td><td>In this view, set the time to perform an alternation. The time for-mat depends on the settings configured in the drive.</td></tr>
+<tr><td>Alternate if load &lt;50%</td><td>In this view, define whether the lead pump must be alternated:<br>• Enabled - pump alternation is carried out only if the capacity is equal to or below 50%.</td></tr>
+<tr><td>Staging mode at alternation</td><td>In this view, configure the staging mode at alternation and deter-mine the time of the variable-speed pump deceleration:<br>• Quick.<br>• Slow.</td></tr>
+<tr><td>Delay before cutting in next pump</td><td>In this view, set the time between stopping the old lead pump and starting another. Range: 0.1–5.0 s.</td></tr>
+</table>
+</div>
 
 <span id="page-114"></span>
 
 **Table 7: View and Selection Descriptions -** (continued)
 
-|**View**|**Description**|
-|---|---|
-|Delay before cutting in on mains|Time delay before a fixed-speed pump is staged on according<br>to the normal staging sequence. When it expires, a fixed-speed<br>pump must be staged on according to normal staging. Range:<br>0.1–5.s.|
-|Staging/destaging settings|In this view, configure when to add and remove a stage from a<br>running application. A stage is a representation of a 100% pump.|
-|Staging bandwidth (SBW)|In this view, define the band around the head setpoint and con-<br>figure it as a percentage of the maximum reference. If the actual<br>head exceeds the bandwidth for a specified time and the speed is<br>at motor speed high limit, a stage is added. If the speed is at motor<br>speed low limit, a stage is removed. Range: 1–100%.|
-|Override bandwidth (OBW)|Preserves a stable head in the application. When quick changes<br>in the system demands occur, the override bandwidth must add/<br>remove a stage immediately when the actual exceeds override<br>bandwidth. To avoid unintended staging until the head has set-<br>tled after start, override bandwidth has a delay until the lead<br>pump has reached motor nominal speed or motor speed high<br>limit after a start command. Range: SBW to 100%.|
-|Fixed speed pumps staging bandwidth (FSBW)|Ensures that the cascade controller continues if the drive issues an<br>alarm. Keeping the head on the setpoint requires a frequent stag-<br>ing and destaging. When only fixed–speed pumps are running, a<br>wider bandwidth (FSBW) is used instead of SBW. Range: SBW to<br>OBW.|
-|OBW timer|Avoids frequent staging/destaging. The OBW timer prevents stag-<br>ing a pump until the application pressure is stabilized. Range: 0–<br>300 s.|
-|SBW staging delay|Delay between the feedback signal being below the staging band-<br>width and a lag pump being added. SBW destaging delay is the<br>time between when the feedback signal is above the staging<br>bandwidth and when a lag pump is removed. Range: 0–3000 s.|
-|Ramp-down delay and ramp-up delay|For use with soft starters. The ramp-down delay is for setting the<br>lead pump ramp-down delay before staging a fixed-speed pump<br>on. Ramp-up delay is for setting the lead pump ramp-up delay be-<br>fore a fixed-speed pump is destaged.|
-|Stage- and destage threshold|The percentage of maximum pump speed to stage on and to<br>destage fixed-speed pump. The thresholds must be configured as<br>a percentage of motor speed high limit.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>View</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Delay before cutting in on mains</td><td>Time delay before a fixed-speed pump is staged on according<br>to the normal staging sequence. When it expires, a fixed-speed pump must be staged on according to normal staging. Range: 0.1–5.s.</td></tr>
+<tr><td>Staging/destaging settings</td><td>In this view, configure when to add and remove a stage from a running application. A stage is a representation of a 100% pump.</td></tr>
+<tr><td>Staging bandwidth (SBW)</td><td>In this view, define the band around the head setpoint and con-figure it as a percentage of the maximum reference. If the actual head exceeds the bandwidth for a specified time and the speed is at motor speed high limit, a stage is added. If the speed is at motor speed low limit, a stage is removed. Range: 1–100%.</td></tr>
+<tr><td>Override bandwidth (OBW)</td><td>Preserves a stable head in the application. When quick changes<br>in the system demands occur, the override bandwidth must add/remove a stage immediately when the actual exceeds override bandwidth. To avoid unintended staging until the head has set-tled after start, override bandwidth has a delay until the lead pump has reached motor nominal speed or motor speed high limit after a start command. Range: SBW to 100%.</td></tr>
+<tr><td>Fixed speed pumps staging bandwidth (FSBW)</td><td>Ensures that the cascade controller continues if the drive issues an alarm. Keeping the head on the setpoint requires a frequent stag-ing and destaging. When only fixed–speed pumps are running, a wider bandwidth (FSBW) is used instead of SBW. Range: SBW to OBW.</td></tr>
+<tr><td>OBW timer</td><td>Avoids frequent staging/destaging. The OBW timer prevents stag-ing a pump until the application pressure is stabilized. Range: 0– 300 s.</td></tr>
+<tr><td>SBW staging delay</td><td>Delay between the feedback signal being below the staging band-width and a lag pump being added. SBW destaging delay is the time between when the feedback signal is above the staging bandwidth and when a lag pump is removed. Range: 0–3000 s.</td></tr>
+<tr><td>Ramp-down delay and ramp-up delay</td><td>For use with soft starters. The ramp-down delay is for setting the lead pump ramp-down delay before staging a fixed-speed pump on. Ramp-up delay is for setting the lead pump ramp-up delay be-fore a fixed-speed pump is destaged.</td></tr>
+<tr><td>Stage- and destage threshold</td><td>The percentage of maximum pump speed to stage on and to destage fixed-speed pump. The thresholds must be configured as a percentage of motor speed high limit.</td></tr>
+</table>
+</div>
 
 <span id="page-115"></span>
 
 **Table 7: View and Selection Descriptions -** (continued)
 
-|**View**|**Description**|
-|---|---|
-|Destaging speed|To avoid an overshoot when adding a fixed-speed pump, the<br>variable-speed pump ramps to motor speed low limit. When the<br>variable pump reaches staging speed, the fixed-speed pump is<br>staged on. To avoid an undershoot when removing a fixed-speed<br>pump, the variable-speed pump ramps to motor speed high limit.<br>Available options: RPM or Hz.|
-|Enable staging function|Avoids frequent staging of fixed-speed pumps. Enabling the<br>checkbox starts the stage function timer. Enable destage function<br>ensures that the lowest numbers of pumps are running to save<br>energy and to avoid dead head water circulation in the variable-<br>speed pump. Enabling the checkbox starts the destage function<br>timer.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>View</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Destaging speed</td><td>To avoid an overshoot when adding a fixed-speed pump, the variable-speed pump ramps to motor speed low limit. When the variable pump reaches staging speed, the fixed-speed pump is staged on. To avoid an undershoot when removing a fixed-speed pump, the variable-speed pump ramps to motor speed high limit. Available options: RPM or Hz.</td></tr>
+<tr><td>Enable staging function</td><td>Avoids frequent staging of fixed-speed pumps. Enabling the checkbox starts the stage function timer. Enable destage function ensures that the lowest numbers of pumps are running to save energy and to avoid dead head water circulation in the variable-speed pump. Enabling the checkbox starts the destage function timer.</td></tr>
+</table>
+</div>
 
 **Table 8: Number of Pumps Configurable from the Drop-down List**
 
-|**Function**|**Number of pumps**|
-|---|---|
-|Fixed lead pump|2–3|
-|Alternating lead pump|2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Number of pumps</strong></th></tr>
+<tr><td>Fixed lead pump</td><td>2–3</td></tr>
+<tr><td>Alternating lead pump</td><td>2</td></tr>
+</table>
+</div>
 
 ![](../_img/p0115-05.png){width=278px}
 
@@ -318,20 +333,26 @@ The _System optimizing_ tab provides a simple way to start and stop the cascade 
 
 **Table 9: Description of PID functions**
 
-|**Field**|**Description**|
-|---|---|
-|PID anti-windup|Controls the integration of the PID controller. If the checkbox is<br>enabled, the PID controller stops integrating the error between<br>the feedback and the setpoint reference if it is not possible to ad-<br>just the output frequency of the drive to correct the error. This<br>situation can occur when the drive has reached the minimum or<br>maximum output frequency, or when the drive is stopped. If the<br>checkbox is disabled, the PID controller continues integrating the<br>error between the feedback and setpoint reference, even though<br>the drive cannot adjust its output frequency to correct this error.|
-|PID proportional gain|Adjusts the output of the PID controller of the drive based on the<br>error between the feedback and the setpoint reference. A quick<br>PID controller response is obtained using a large value. If too large,<br>the drive output frequency may become unstable. The value is<br>configurable from 0–10.00.|
-|PID integral time|The duration of integrating the error between the feedback and<br>the setpoint reference to ensure the error approaches 0. Quick<br>speed adjustments are obtained using a short duration. At a too<br>short value, the drive output frequency may become unstable.<br>The time is configurable from 0.01–10000.00 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>PID anti-windup</td><td>Controls the integration of the PID controller. If the checkbox is enabled, the PID controller stops integrating the error between the feedback and the setpoint reference if it is not possible to ad-just the output frequency of the drive to correct the error. This situation can occur when the drive has reached the minimum or maximum output frequency, or when the drive is stopped. If the checkbox is disabled, the PID controller continues integrating the error between the feedback and setpoint reference, even though the drive cannot adjust its output frequency to correct this error.</td></tr>
+<tr><td>PID proportional gain</td><td>Adjusts the output of the PID controller of the drive based on the error between the feedback and the setpoint reference. A quick PID controller response is obtained using a large value. If too large, the drive output frequency may become unstable. The value is configurable from 0–10.00.</td></tr>
+<tr><td>PID integral time</td><td>The duration of integrating the error between the feedback and the setpoint reference to ensure the error approaches 0. Quick speed adjustments are obtained using a short duration. At a too short value, the drive output frequency may become unstable. The time is configurable from 0.01–10000.00 s.</td></tr>
+</table>
+</div>
 
 <span id="page-118"></span>
 
 **Table 9: Description of PID functions -** (continued)
 
-|**Field**|**Description**|
-|---|---|
-|PID differentiation time|The time the differentiator monitors the rate of change of the<br>feedback. If it is quickly changing, it adjusts the output of the PID<br>controller to reduce the rate of change of the feedback. Quick PID<br>controller responses are obtained using a long duration of time.<br>However, at too large values, the drive output frequency may be-<br>come unstable. Differential time is useful in situations where fast<br>responses and precise speed control are required. The time is con-<br>figurable from 0.00–10.00 s.|
-|Terminal 54 Filter Time Constant|A first-order digital low-pass filter constant for suppressing elec-<br>trical noise from terminal 54. A high time constant improves the<br>dampening, but also increases the time delay through the filter.<br>The value can only be adjusted while the drive is stopped. The<br>time constant can be configured from 0.001–10.000 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>PID differentiation time</td><td>The time the differentiator monitors the rate of change of the feedback. If it is quickly changing, it adjusts the output of the PID controller to reduce the rate of change of the feedback. Quick PID controller responses are obtained using a long duration of time. However, at too large values, the drive output frequency may be-come unstable. Differential time is useful in situations where fast responses and precise speed control are required. The time is con-figurable from 0.00–10.00 s.</td></tr>
+<tr><td>Terminal 54 Filter Time Constant</td><td>A first-order digital low-pass filter constant for suppressing elec-trical noise from terminal 54. A high time constant improves the dampening, but also increases the time delay through the filter. The value can only be adjusted while the drive is stopped. The time constant can be configured from 0.001–10.000 s.</td></tr>
+</table>
+</div>
 
 ### 8.5.2.4 The Service Tab
 
@@ -339,27 +360,33 @@ The _Service_ tab provides a simple way to make cascade controller service.
 
 **Table 10: Service Tab Views**
 
-|**View**|**Description**|**Basic cascade controller**|**Extended cascade controller**|
-|---|---|---|---|
-|Cascade status|–|✓|✓|
-|Pump status|Readout of the status for each<br>pump selected with a string,<br>which consists of the pump<br>number and the status of the<br>pump. A readout with 2 pumps<br>could be 1:D 2:O.<br>l<br>1:D – Pump 1 running on<br>drive.<br>l<br>2:O – Pump 2 off.|✓|✓|
-|Lead pump|Shows the actual lead pump in<br>the application. When an alter-<br>nation takes place, the field is<br>updated to reflect the current<br>lead pump.|✓|✓|
-|Manual alternation|Select a new lead pump. The<br>items available from the drop-<br>down list are_Off_for the number<br>of pumps.|✓|￿|
-|Relay status|Select relay status to update the<br>status of the relays. The status<br>can be<br>l<br>On - the relay is activated.<br>l<br>Off - the relay is deactivated.<br>The values can only be updated<br>if the drive is online.|✓|✓|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>View</strong></th><th><strong>Description</strong></th><th><strong>Basic cascade controller</strong></th><th><strong>Extended cascade controller</strong></th></tr>
+<tr><td>Cascade status</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Pump status</td><td>Readout of the status for each pump selected with a string, which consists of the pump number and the status of the pump. A readout with 2 pumps could be 1:D 2:O.<br>• 1:D – Pump 1 running on drive.<br>• 2:O – Pump 2 off.</td><td>✓</td><td>✓</td></tr>
+<tr><td>Lead pump</td><td>Shows the actual lead pump in the application. When an alter-nation takes place, the field is updated to reflect the current lead pump.</td><td>✓</td><td>✓</td></tr>
+<tr><td>Manual alternation</td><td>Select a new lead pump. The items available from the drop-down list are Off for the number of pumps.</td><td>✓</td><td>￿</td></tr>
+<tr><td>Relay status</td><td>Select relay status to update the status of the relays. The status can be<br>• On - the relay is activated.<br>• Off - the relay is deactivated. The values can only be updated if the drive is online.</td><td>✓</td><td>✓</td></tr>
+</table>
+</div>
 
 <span id="page-119"></span>
 
 **Table 10: Service Tab Views -** (continued)
 
-|**View**|**Description**|**Basic cascade controller**|**Extended cascade controller**|
-|---|---|---|---|
-|Relay ON time|Monitors the total hours run of<br>the connected relay. The resolu-<br>tion is in hours run. Reset relay<br>counter resets all relay on-times.<br>It is only available if the drives<br>are connected online.|✓|￿|
-|Pump interlock|Disables a certain pump and is<br>configurable from a checkbox<br>at each pump.|✓|￿|
-|Pump ON time|Monitors the total hours run of<br>the connected pump. The res-<br>olution is in hours run._Reset_<br>clears the hours run of a specific<br>pump.|✓|￿|
-|Current run-time hours|Readout of the total number of<br>hours run for each pump since<br>last reset. The time is used to<br>balance the hours run between<br>pumps.|￿|✓|
-|Pump total lifetime hours|Total hours run for each con-<br>nected pump.|￿|✓|
-|Manual pump control|Readout of the command para-<br>meter that allows manual con-<br>trol of individual pump states.|￿|✓|
-|Reset relay counter|Resets all relay on-times. Only<br>available if the drive is online.|￿|✓|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>View</strong></th><th><strong>Description</strong></th><th><strong>Basic cascade controller</strong></th><th><strong>Extended cascade controller</strong></th></tr>
+<tr><td>Relay ON time</td><td>Monitors the total hours run of the connected relay. The resolu-tion is in hours run. Reset relay counter resets all relay on-times. It is only available if the drives are connected online.</td><td>✓</td><td>￿</td></tr>
+<tr><td>Pump interlock</td><td>Disables a certain pump and is configurable from a checkbox at each pump.</td><td>✓</td><td>￿</td></tr>
+<tr><td>Pump ON time</td><td>Monitors the total hours run of the connected pump. The res-olution is in hours run. Reset clears the hours run of a specific pump.</td><td>✓</td><td>￿</td></tr>
+<tr><td>Current run-time hours</td><td>Readout of the total number of hours run for each pump since last reset. The time is used to balance the hours run between pumps.</td><td>￿</td><td>✓</td></tr>
+<tr><td>Pump total lifetime hours</td><td>Total hours run for each con-nected pump.</td><td>￿</td><td>✓</td></tr>
+<tr><td>Manual pump control</td><td>Readout of the command para-meter that allows manual con-trol of individual pump states.</td><td>￿</td><td>✓</td></tr>
+<tr><td>Reset relay counter</td><td>Resets all relay on-times. Only available if the drive is online.</td><td>￿</td><td>✓</td></tr>
+</table>
+</div>
 
 <span id="page-120"></span>
 
@@ -375,39 +402,45 @@ The _Service_ tab provides a simple way to make cascade controller service.
 
 **Table 11: Status Descriptions**
 
-|**View**|**Status**|**Status description**|
-|---|---|---|
-|Cascade status|Disabled|The cascade controller is disabled.|
-||Emergency|All pumps have been stopped by a coast/<br>coast inverse or an external interlock com-<br>mand applied to the drive.|
-||Off|All pumps have been stopped by a stop<br>command applied to the drive.|
-||In open loop|Configuration mode has been set for open<br>loop. All fixed-speed pumps are stopped,<br>and the variable-speed pump continues to<br>run.|
-||Frozen|Staging/destaging of pumps has been<br>locked and the reference is locked.|
-||Jogging|All fixed-speed pumps are stopped. When<br>stopped, the variable-speed pump runs at<br>jog speed.|
-||Running|A start command is applied to the drive<br>and the cascade controller controls the<br>pumps.|
-||Running FSBW|The drive is tripped and the cascade con-<br>troller controls the fixed-speed pumps<br>based on fixed-speed bandwidth.|
-||Staging|The cascade controller is staging fixed-<br>speed pumps.|
-||Destaging|The cascade controller is destaging fixed-<br>speed pumps.|
-||Alternating|The lead pump alternation selection is<br>different than_Off_and an alternation se-<br>quence is taking place.|
-||Lead not set|No pump is available to be assigned as<br>variable-speed pump.|
-|Pump status|X|Disabled. The pump is interlocked either<br>via pump interlock or signal on a digital in-<br>put programmed for pump interlock in dig-<br>ital inputs.|
-||Off|Stopped by the cascade controller, but not<br>interlocked.|
-||D|Running on drive, regardless of whether<br>the variable-speed pump is connected di-<br>rectly or controlled via a relay in the drive.|
-||R|Running on mains. Fixed-speed pump run-<br>ning.|
-|Relay Status<sup>(1)(1)</sup>|On|The relay is activated.|
-||Off|The relay is deactivated.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>View</strong></th><th><strong>Status</strong></th><th><strong>Status description</strong></th></tr>
+<tr><td rowspan="12">Cascade status</td><td>Disabled</td><td>The cascade controller is disabled.</td></tr>
+<tr><td>Emergency</td><td>All pumps have been stopped by a coast/coast inverse or an external interlock com-mand applied to the drive.</td></tr>
+<tr><td>Off</td><td>All pumps have been stopped by a stop command applied to the drive.</td></tr>
+<tr><td>In open loop</td><td>Configuration mode has been set for open loop. All fixed-speed pumps are stopped, and the variable-speed pump continues to run.</td></tr>
+<tr><td>Frozen</td><td>Staging/destaging of pumps has been locked and the reference is locked.</td></tr>
+<tr><td>Jogging</td><td>All fixed-speed pumps are stopped. When stopped, the variable-speed pump runs at jog speed.</td></tr>
+<tr><td>Running</td><td>A start command is applied to the drive and the cascade controller controls the pumps.</td></tr>
+<tr><td>Running FSBW</td><td>The drive is tripped and the cascade con-troller controls the fixed-speed pumps based on fixed-speed bandwidth.</td></tr>
+<tr><td>Staging</td><td>The cascade controller is staging fixed-speed pumps.</td></tr>
+<tr><td>Destaging</td><td>The cascade controller is destaging fixed-speed pumps.</td></tr>
+<tr><td>Alternating</td><td>The lead pump alternation selection is different than Off and an alternation se-quence is taking place.</td></tr>
+<tr><td>Lead not set</td><td>No pump is available to be assigned as variable-speed pump.</td></tr>
+<tr><td rowspan="4">Pump status</td><td>X</td><td>Disabled. The pump is interlocked either via pump interlock or signal on a digital in-put programmed for pump interlock in dig-ital inputs.</td></tr>
+<tr><td>Off</td><td>Stopped by the cascade controller, but not interlocked.</td></tr>
+<tr><td>D</td><td>Running on drive, regardless of whether the variable-speed pump is connected di-rectly or controlled via a relay in the drive.</td></tr>
+<tr><td>R</td><td>Running on mains. Fixed-speed pump run-ning.</td></tr>
+<tr><td rowspan="2">Relay Status<sup>(1)(1)</sup></td><td>On</td><td>The relay is activated.</td></tr>
+<tr><td>Off</td><td>The relay is deactivated.</td></tr>
+</table>
+</div>
 
 <span id="page-122"></span>
 
 **Table 11: Status Descriptions -** (continued)
 
-|**View**|**Status**|**Status description**|
-|---|---|---|
-|Manual pump control<sup>(2)(2)</sup>|No operation|The function is disabled.|
-||Online|Makes the pump available to the cascade<br>controller.|
-||Alternate On|Forces the selected pump to be the lead<br>pump.|
-||Offline-Off|Turns off the pump and makes the pump<br>unavailable for cascading.|
-||Offline-On|Turns on the pump and makes the pump<br>available for cascading.|
-||Offline-Spin|Initiates a pump spin.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>View</strong></th><th><strong>Status</strong></th><th><strong>Status description</strong></th></tr>
+<tr><td rowspan="6">Manual pump control <sup>(2)(2)</sup></td><td>No operation</td><td>The function is disabled.</td></tr>
+<tr><td>Online</td><td>Makes the pump available to the cascade controller.</td></tr>
+<tr><td>Alternate On</td><td>Forces the selected pump to be the lead pump.</td></tr>
+<tr><td>Offline-Off</td><td>Turns off the pump and makes the pump unavailable for cascading.</td></tr>
+<tr><td>Offline-On</td><td>Turns on the pump and makes the pump available for cascading.</td></tr>
+<tr><td>Offline-Spin</td><td>Initiates a pump spin.</td></tr>
+</table>
+</div>
 
 _1) Only available in basic cascade controller._
 
@@ -487,19 +520,25 @@ Select _Staging/Destaging settings_ to configure when to add and remove a stage 
 
 **Table 12: Staging and Destaging Description**
 
-|**Field**|**Description**|
-|---|---|
-|Normal operating range|The allowed offset from the setpoint before a pump may be<br>added or removed. The system must be outside of the limit for the<br>time specified in_Staging delay_.|
-|Override limit|The allowed offset from the setpoint before a pump is immedi-<br>ately added or removed.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Normal operating range</td><td>The allowed offset from the setpoint before a pump may be added or removed. The system must be outside of the limit for the time specified in Staging delay.</td></tr>
+<tr><td>Override limit</td><td>The allowed offset from the setpoint before a pump is immedi-ately added or removed.</td></tr>
+</table>
+</div>
 
 <span id="page-126"></span>
 
 **Table 12: Staging and Destaging Description -** (continued)
 
-|**Field**|**Description**|
-|---|---|
-|Autotune stage/destage threshold|Optimizes the threshold values during operation. The settings<br>are updated to avoid pressure overshoots and undershoots when<br>staging and destaging.|
-|Autotune stage on/off speeds|Stage on and off speeds are continually autotuned during opera-<br>tion. Settings are optimized to ensure high performance and low<br>energy consumption.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Autotune stage/destage threshold</td><td>Optimizes the threshold values during operation. The settings<br>are updated to avoid pressure overshoots and undershoots when staging and destaging.</td></tr>
+<tr><td>Autotune stage on/off speeds</td><td>Stage on and off speeds are continually autotuned during opera-tion. Settings are optimized to ensure high performance and low energy consumption.</td></tr>
+</table>
+</div>
 
 All supported stages On and Off settings can be configured in RPM or Hz. Select _Example_ to see a configuration example of 3 pumps.
 
@@ -553,11 +592,14 @@ _Mixed Pumps Cascade Mode_ can be configured to:
 
 **Table 13: Mixed Pump Cascade Mode**
 
-|**Mode**|**Description**|
-|---|---|
-|Mixed pump|A mix of variable-speed pumps connected to drives and more<br>fixed-speed pumps.|
-|Unequal size pump|Limited mix of fixed-speed pumps in different sizes.|
-|Mixed pump with alternation|Alternates the drive between 2 pumps along with controlling<br>more fixed-speed pumps.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Mode</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Mixed pump</td><td>A mix of variable-speed pumps connected to drives and more fixed-speed pumps.</td></tr>
+<tr><td>Unequal size pump</td><td>Limited mix of fixed-speed pumps in different sizes.</td></tr>
+<tr><td>Mixed pump with alternation</td><td>Alternates the drive between 2 pumps along with controlling more fixed-speed pumps.</td></tr>
+</table>
+</div>
 
 Select _Pump size_ to configure the fixed pump capacity in the application. All variable-speed pumps are read-only and 100% in capacity.
 

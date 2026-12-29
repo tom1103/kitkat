@@ -30,11 +30,13 @@ Si une alarme affectant la garantie (voir le paramètre 24-09 FM Alarm Handling)
 
 **Tableau 21: Messages affichés en mode incendie**
 
-|**Message**|**Type**|**LCP**|**Message**|**Mot d’avertissement**|**Mot d’état élargi 2**|
-|---|---|---|---|---|---|
-|||||**2**||
-|Fire Mode|État|+|+||+(bit 25)|
-|Fire Mode Limits Exceeded|État|+|+||+(bit 27)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Message</strong></th><th><strong>Type</strong></th><th><strong>LCP</strong></th><th><strong>Message</strong></th><th><strong>Mot d’avertissement 2</strong></th><th><strong>Mot d’état élargi 2</strong></th></tr>
+<tr><td>Fire Mode</td><td>État</td><td>+</td><td>+</td><td></td><td>+(bit 25)</td></tr>
+<tr><td>Fire Mode Limits Exceeded</td><td>État</td><td>+</td><td>+</td><td></td><td>+(bit 27)</td></tr>
+</table>
+</div>
 
 #### Journal
 
@@ -58,46 +60,57 @@ Si la commande [11] Start Reversing est définie sur une borne d’entrée digit
 
 #### 24-00 FM Function
 
-|**Valeur par défaut :**<br>[0] Disabled|**Type de paramètre :**|Option|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Disabled</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-195"></span>
 
-|**Process :**|1 process||**Indice de conversion :**|–|
-|---|---|---|---|---|
-|**Type de données :**|Uint8||**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la fonction à exécuter au passage en mode incendie.
 
-|||**REMARQUE**|||
-|---|---|---|---|---|
-|En mode incendie, les alarmes sont générées ou ignorées selon la sélection faite au paramètre 24-09 FM Alarm Handling .|||||
-|**Option**|**Nom**||**Description**||
-|[0]*|Disabled||La fonction mode incendie n’est pas active.||
-|[1]|Forward with Single-Ref||Dans ce mode, le moteur continue à tourner dans le sens horaire.<br>La référence provient du paramètre 24-05 FM Preset Reference .||
-|[2]|Reverse with Single-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>antihoraire. La référence provient du paramètre 24-05 FM Preset<br>Reference .||
-|[3]|Coast||Quand ce mode est actif, la sortie est désactivée et le moteur peut<br>se mettre en roue libre jusqu’à l’arrêt. Lorsque le paramètre 24-01<br>Fire Mode Configuration est réglé sur [3] Closed Loop , ce mode ne<br>peut pas être sélectionné.||
-|[4]|Fwd/Rev with Single-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>horaire. Lors de la réception d’un signal d’inversion, le moteur<br>fonctionne dans le sens antihoraire. Si le paramètre 24-01 Fire<br>Mode Configuration est réglé sur [3] Closed Loop , le moteur<br>ne peut pas fonctionner dans le sens antihoraire. La référence<br>provient du paramètre 24-05 FM Preset Reference .||
-|[5]|Forward with Multi-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>horaire. La référence provient du paramètre 24-08 Mul FM Preset<br>Reference .||
-|[6]|Reverse with Multi-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>antihoraire. La référence provient du paramètre 24-08 Mul FM<br>Preset Reference .||
-|[7]|Fwd/Rev with Multi-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>horaire. Lors de la réception d’un signal d’inversion, le moteur<br>fonctionne dans le sens antihoraire. Si le paramètre 24-01 Fire<br>Mode Configuration est réglé sur [3] Closed Loop , le moteur<br>ne peut pas fonctionner dans le sens antihoraire. La référence<br>provient du paramètre 24-08 Mul FM Preset Reference .||
+|||**REMARQUE**||
+|---|---|---|---|
+|En mode incendie, les alarmes sont générées ou ignorées selon la sélection faite au paramètre 24-09 FM Alarm Handling .||||
+|**Option**|**Nom**||**Description**|
+|[0]*|Disabled||La fonction mode incendie n’est pas active.|
+|[1]|Forward with Single-Ref||Dans ce mode, le moteur continue à tourner dans le sens horaire.<br>La référence provient du paramètre 24-05 FM Preset Reference .|
+|[2]|Reverse with Single-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>antihoraire. La référence provient du paramètre 24-05 FM Preset<br>Reference .|
+|[3]|Coast||Quand ce mode est actif, la sortie est désactivée et le moteur peut<br>se mettre en roue libre jusqu’à l’arrêt. Lorsque le paramètre 24-01<br>Fire Mode Configuration est réglé sur [3] Closed Loop , ce mode ne<br>peut pas être sélectionné.|
+|[4]|Fwd/Rev with Single-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>horaire. Lors de la réception d’un signal d’inversion, le moteur<br>fonctionne dans le sens antihoraire. Si le paramètre 24-01 Fire<br>Mode Configuration est réglé sur [3] Closed Loop , le moteur<br>ne peut pas fonctionner dans le sens antihoraire. La référence<br>provient du paramètre 24-05 FM Preset Reference .|
+|[5]|Forward with Multi-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>horaire. La référence provient du paramètre 24-08 Mul FM Preset<br>Reference .|
+|[6]|Reverse with Multi-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>antihoraire. La référence provient du paramètre 24-08 Mul FM<br>Preset Reference .|
+|[7]|Fwd/Rev with Multi-Ref||Dans ce mode, le moteur continue à tourner dans le sens<br>horaire. Lors de la réception d’un signal d’inversion, le moteur<br>fonctionne dans le sens antihoraire. Si le paramètre 24-01 Fire<br>Mode Configuration est réglé sur [3] Closed Loop , le moteur<br>ne peut pas fonctionner dans le sens antihoraire. La référence<br>provient du paramètre 24-08 Mul FM Preset Reference .|
 
 #### 24-01 Fire Mode Configuration
 
-|**Valeur par défaut :**|[0] Open Loop|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Open Loop</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner pour utiliser les fonctionnements en boucle ouverte ou fermée.
 
 <span id="page-196"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Open Loop|Sélectionner le fonctionnement en boucle ouverte.|
-|[3]|Process Closed Loop|La vitesse du moteur est déterminée par une référence provenant<br>du régulateur PI intégré qui change la vitesse du moteur dans le<br>cadre d’un processus de contrôle en boucle fermée (une pression<br>ou un débit constant, par exemple). Configurer le régulateur PI<br>dans legroupe de paramètres 20-8* PI Basic Settinget legroupe<br>de paramètres 20-9* PI Controller.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Open Loop</td><td>Sélectionner le fonctionnement en boucle ouverte.</td></tr>
+<tr><td>[3]</td><td>Process Closed Loop</td><td>La vitesse du moteur est déterminée par une référence provenant du régulateur PI intégré qui change la vitesse du moteur dans le cadre d’un processus de contrôle en boucle fermée (une pression ou un débit constant, par exemple). Configurer le régulateur PI dans le groupe de paramètres 20-8* PI Basic Setting et le groupe de paramètres 20-9* PI Controller.</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -105,88 +118,116 @@ Lorsque ce paramètre est réglé sur [3] Process Closed Loop, les commandes _Re
 
 #### 24-03 Fire Mode Min Reference
 
-|**Valeur par défaut :**|Dépend de la taille|**Type de paramètre :**|Plage (-4999.000–4999.000<br>FireModeUnit)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-3|
-|**Type de données :**|Int32|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>Dépend de la taille</td><td><strong>Type de paramètre :</strong></td><td>Plage (-4999.000–4999.000 FireModeUnit)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-3</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 La référence minimale est la valeur minimum pouvant être obtenue en additionnant les références. La valeur et l’unité de la référence minimale correspondent à la configuration du paramètre 1-00 Configuration Mode et à l’unité du paramètre 20-12 Reference/Feedback Unit.
 
 #### 24-04 Fire Mode Max Reference
 
-|**Valeur par défaut :**|Dépend de la taille|**Type de paramètre :**|Plage (-4999.000–4999.000<br>FireModeUnit)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-3|
-|**Type de données :**|Int32|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>Dépend de la taille</td><td><strong>Type de paramètre :</strong></td><td>Plage (-4999.000–4999.000 FireModeUnit)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-3</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 La référence maximale est la valeur maximum pouvant être obtenue en additionnant toutes les références. La valeur et l’unité de la référence maximale correspondent à la configuration du paramètre 1-00 Configuration Mode et à l’unité du paramètre 20-12 Reference/ Feedback Unit.
 
 #### 24-05 FM Preset Reference
 
-|**Valeur par défaut :**|0%|**Type de paramètre :**|Plage (-100–100%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
-|**Type de données :**|Int16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0%</td><td><strong>Type de paramètre :</strong></td><td>Plage (-100–100%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la référence prédéfinie/la consigne requise sous forme de pourcentage de la référence maximale du mode incendie réglée en Hz.
 
 #### 24-06 Fire Mode Reference Source
 
-|**Valeur par défaut :**|[0] No function|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] No function</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-197"></span>
 
-|**Type de données :**<br>Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’entrée à utiliser pour le signal de référence du mode incendie.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]*|No function|
-|[1]|Analog input 53|
-|[2]|Analog input 54|
-|[7]|Pulse input 29|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td></tr>
+<tr><td>[1]</td><td>Analog input 53</td></tr>
+<tr><td>[2]</td><td>Analog input 54</td></tr>
+<tr><td>[7]</td><td>Pulse input 29</td></tr>
+</table>
+</div>
 
 ![](../_img/p0197-04.png){width=364px}
 
 #### 24-07 Fire Mode Feedback Source
 
-|**Valeur par défaut :**|[0] No function|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] No function</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce par. définit quelle entrée du variateur devrait être traitée comme la source du signal de retour.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]*|No function|
-|[1]|Analog input 53|
-|[2]|Analog input 54|
-|[3]|Pulse input 29|
-|[100]|Bus feedback 1|
-|[101]|Bus feedback 2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td></tr>
+<tr><td>[1]</td><td>Analog input 53</td></tr>
+<tr><td>[2]</td><td>Analog input 54</td></tr>
+<tr><td>[3]</td><td>Pulse input 29</td></tr>
+<tr><td>[100]</td><td>Bus feedback 1</td></tr>
+<tr><td>[101]</td><td>Bus feedback 2</td></tr>
+</table>
+</div>
 
 #### 24-08 Mul FM Preset Reference
 
-|**Valeur par défaut :**|0.00%|**Type de paramètre :**|Plage (-100.00–100.00%),<br>tableau [8]|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-2|
-|**Type de données :**|Int16|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.00%</td><td><strong>Type de paramètre :</strong></td><td>Plage (-100.00–100.00%), tableau [8]</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-2</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir réf. prédéfinie multiple/consigne requise pour fct en mode incendie. Pour sélectionner les références dédiées, sélectionner le bit de référence de mode incendie 0/1/2 [190], [191], ou [192] pour les entrées digitales correspondantes dans le groupe de paramètres 5-1* Digital Inputs.
 
 #### 24-09 FM Alarm Handling
 
-|**Valeur par défaut :**|[1] Trip, Crit.Alarms|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] Trip, Crit.Alarms</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Ce par. permet de tester le fct en mode incendie, mais tous les états d’alarme sont activés normalement (reset manuel).
 
@@ -204,21 +245,29 @@ Le réglage du paramètre 14-20 Reset Mode n’est pas pris en compte si le mode
 
 **Tableau 22: Trait.alarm.mode incendie**
 
-|**N° défaut**||**Texte de défaut**|**Alarmes critiques**|**Alarmes affectant la garantie**|
-|---|---|---|---|---|
-|4||Mains Ph. Loss|–|x|
-|7||DC overvolt|x|–|
-|8||DC undervolt|x|–|
-|9||Inverter Overld.|–|x|
-|13||Overcurrent|x|–|
-|14||Earth Fault|x|–|
-|16||Short Circuit|x|–|
-|38||Internal Fault|x|–|
-|69||Pwr. Card Temp|–|x|
-|**Option**|**Nom**||**Description**||
-|[0]|Trip+Reset, Critical Alarms||Si ce mode est sélectionn<br>ignorant la plupart des ala<br>le variateur. Des alarmes c<br>pas être supprimées mais<br>possible (reset automatiq|é, le variateur continue à fonctionner,<br>rmes, même si cela peut endommager<br>ritiques sont des alarmes qui ne peuvent<br>une tentative de redémarrage est<br>ue à l’infini).|
-|[1]*|Trip, Crit|. Alarms|En cas d’alarme critique, l<br>automatiquement (reset|e variateur s’arrête et ne redémarre pas<br>manuel).|
-|[2]|Trip, All|Alarms/Test|Il est possible de tester le<br>tous les états d’alarme so|fonctionnement en mode incendie, mais<br>nt activés normalement (reset manuel).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° défaut</strong></th><th><strong>Texte de défaut</strong></th><th><strong>Alarmes critiques</strong></th><th><strong>Alarmes affectant la garantie</strong></th></tr>
+<tr><td>4</td><td>Mains Ph. Loss</td><td>–</td><td>x</td></tr>
+<tr><td>7</td><td>DC overvolt</td><td>x</td><td>–</td></tr>
+<tr><td>8</td><td>DC undervolt</td><td>x</td><td>–</td></tr>
+<tr><td>9</td><td>Inverter Overld.</td><td>–</td><td>x</td></tr>
+<tr><td>13</td><td>Overcurrent</td><td>x</td><td>–</td></tr>
+<tr><td>14</td><td>Earth Fault</td><td>x</td><td>–</td></tr>
+<tr><td>16</td><td>Short Circuit</td><td>x</td><td>–</td></tr>
+<tr><td>38</td><td>Internal Fault</td><td>x</td><td>–</td></tr>
+<tr><td>69</td><td>Pwr. Card Temp</td><td>–</td><td>x</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Trip+Reset, Critical Alarms</td><td>Si ce mode est sélectionné, le variateur continue à fonctionner, ignorant la plupart des alarmes, même si cela peut endommager le variateur. Des alarmes critiques sont des alarmes qui ne peuvent pas être supprimées mais une tentative de redémarrage est possible (reset automatique à l’infini).</td></tr>
+<tr><td>[1]*</td><td>Trip, Crit. Alarms</td><td>En cas d’alarme critique, le variateur s’arrête et ne redémarre pas automatiquement (reset manuel).</td></tr>
+<tr><td>[2]</td><td>Trip, All Alarms/Test</td><td>Il est possible de tester le fonctionnement en mode incendie, mais tous les états d’alarme sont activés normalement (reset manuel).</td></tr>
+</table>
+</div>
 
 ## 4.18.2 24-1* Drive Bypass
 
@@ -242,25 +291,33 @@ Relever l’état dans le mot d’état élargi 2, bit numéro 24.
 
 #### 24-10 Drive Bypass Function
 
-|**Valeur par défaut :**|[0] Disabled|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Disabled</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Cette fonction permet de désactiver ou d’activer le bipasse variateur en mode incendie.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Disabled|Désactiver la fonction.|
-|[2]|Enabled (Fire Mode only)|Si la temporisation expire avant que les tentatives de reset ne<br>soient terminées, la fonction de bipasse déclenche un arrêt en cas<br>d’alarmes critiques, de roue libre ou de temporisation du bipasse.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>Désactiver la fonction.</td></tr>
+<tr><td>[2]</td><td>Enabled (Fire Mode only)</td><td>Si la temporisation expire avant que les tentatives de reset ne soient terminées, la fonction de bipasse déclenche un arrêt en cas d’alarmes critiques, de roue libre ou de temporisation du bipasse.</td></tr>
+</table>
+</div>
 
 #### 24-11 Drive Bypass Delay Time
 
-|**Valeur par défaut :**|0 s|**Type de paramètre :**|Plage (0–600 s)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 s</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–600 s)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Programmable par incréments de 1 s. Une fois la fonction de bipasse activée selon le réglage du paramètre 24-10 Drive Bypass Function, la temporisation de bipasse commence. Si plusieurs tentatives de redémarrage du variateur ont été définies, la temporisation continue lorsque le variateur essaie de redémarrer. Si le moteur redémarre pendant le délai de temporisation du bipasse, la temporisation est réinitialisée.
 
@@ -276,111 +333,143 @@ Ce groupe de par. comporte des fonct. de détection des situations de charge ins
 
 #### 24-90 Missing Motor Function
 
-|**Valeur par défaut :**|[0] Off|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Off</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’action à effectuer si le courant du moteur descend sous la limite calculée comme une fonction de la fréquence de sortie. La fonction permet de détecter, par exemple, un moteur manquant dans des applications multimoteurs.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]*|Off|
-|[1]|Warning|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td></tr>
+<tr><td>[1]</td><td>Warning</td></tr>
+</table>
+</div>
 
 #### 24-91 Missing Motor Coefficient 1
 
-|**Valeur par défaut :**|0.0000|**Type de paramètre :**|Plage (-10.0000–10.0000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-4|
-|**Type de données :**|Int32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-10.0000–10.0000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-4</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le coefficient cubique de la fonct. détection moteur manquant, multiplié par 1000.
 
 #### 24-92 Missing Motor Coefficient 2
 
-|**Valeur par défaut :**|0.0000|**Type de paramètre :**|Plage (-100.0000–100.0000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-4|
-|**Type de données :**|Int32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-100.0000–100.0000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-4</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le coefficient quadratique de la fonction de détection de moteur manquant, multiplié par 1000.
 
 #### 24-93 Missing Motor Coefficient 3
 
-|**Valeur par défaut :**|0.0000|**Type de paramètre :**|Plage (-100.0000–100.0000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-4|
-|**Type de données :**|Int32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-100.0000–100.0000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-4</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le coefficient linéaire de la fonction de détection de moteur manquant.
 
 #### 24-94 Missing Motor Coefficient 4
 
-|**Valeur par défaut :**|0.000|**Type de paramètre :**|Plage (-500.000–500.000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-500.000–500.000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-3</td></tr>
+</table>
+</div>
 
 <span id="page-201"></span>
 
-|**Type de données :**|Int32|**Changement pendant**<br>**l’exploitation :**|Vrai|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la constante de la fonction de détection de moteur manquant.
 
 #### 24-95 Locked Rotor Function
 
-|**Valeur par défaut :**|[0] Off|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Off</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’action à effectuer si le courant du moteur est supérieur à la limite calculée comme une fonction de la fréquence de sortie. La fonction permet de détecter par exemple un rotor bloqué dans des applications multimoteurs.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]*|Off|
-|[1]|Warning|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td></tr>
+<tr><td>[1]</td><td>Warning</td></tr>
+</table>
+</div>
 
 #### 24-96 Locked Rotor Coefficient 1
 
-|**Valeur par défaut :**|0.0000|**Type de paramètre :**|Plage (-10.0000–10.0000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-4|
-|**Type de données :**|Int32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-10.0000–10.0000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-4</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le coefficient cubique de la fonct. détection rotor verrouillé, multiplié par 1000.
 
 #### 24-97 Locked Rotor Coefficient 2
 
-|**Valeur par défaut :**|0.0000|**Type de paramètre :**|Plage (-100.0000–100.0000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-4|
-|**Type de données :**|Int32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-100.0000–100.0000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-4</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le coefficient quadratique de la fonction de détection de rotor verrouillé, multiplié par 1000.
 
 #### 24-98 Locked Rotor Coefficient 3
 
-|**Valeur par défaut :**|0.0000|**Type de paramètre :**|Plage (-100.0000–100.0000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-4|
-|**Type de données :**|Int32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-100.0000–100.0000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-4</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le coefficient linéaire de la fonction de détection de rotor verrouillé.
 
 #### 24-99 Locked Rotor Coefficient 4
 
-|**Valeur par défaut :**|0.000|**Type de paramètre :**|Plage (-500.000–500.000)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-500.000–500.000)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-3</td></tr>
+</table>
+</div>
 
 <span id="page-202"></span>
 

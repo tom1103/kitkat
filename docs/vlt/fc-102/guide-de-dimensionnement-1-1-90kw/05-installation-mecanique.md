@@ -26,22 +26,27 @@
 
 <span id="page-90"></span>
 
-|**C4**|**37-45**||**75-90**||**75-90**||**20**<br>**Châssis**|660|800|631|370|370|370|330||333|333|||||8,5|17|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**C3**|**22-30**||**45-55**||**45-55**||**20**<br>**Châssis**|550|630|521|308|308|308|270||333|333|||||8,5|17|
-|**C2**|**37-45**||**75-90**||**75-90**<br>|**37-90**|**21/55/66**<br>**Type 1/**<br>**Type 12**|770||739|370|370|370|334||335|335||12|,5|ø19|ø9|9,8|
-|**C1**|**18-30**||**37-55**||**37-55**||**21/55/66**<br>**Type 1/**<br>**Type 12**|680||648|308|308|308|272||310|310||12|,5|ø19|ø9|9,8|
-|**B4**|**15-18**||**22-37**||**22-37**||**20**<br>**Châssis**|520|595|495|230|230|230|200||242|242|||||8,5|15|
-|**B3**|**5,5-11**||**11-18**||**11-18**||**20**<br>**Châssis**|399|420|380|165|205|225|140||249|262||8||12|6,8|7,9|
-|**B2**|**15**||**22-30**||**22-30**<br>|**11-30**|**21/55/66**<br>**Type 1/**<br>**Type 12**|650|-|624|242|242|242|210||260|260||12||ø19|ø9|9|
-|**B1**|**5,5-11**||**11-18**||**11-18**||**21/ 55/66**<br>**Type 1/**<br>**Type 12**|480|-|454|242|242|242|210||260|260||12||ø19|ø9|9|
-|**A5**|**1.1-3.7**||**1.1-7.5**||**1.1-7.5**||**55/66**<br>**Type 12**|420|-|402|242|242|242|215||200|200||82|,5|ø12|ø6,5|9|
-|**A4**|**1.1-2.2**||**1,1-4**||||**55/66**<br>**Type 12**|390|-|401|200|||171||175|175||82|,5|ø12|ø6,5|6|
-||**,7**||**.5**||**.5**||**21**<br>**Type 1**|375|-|350|130|170|190|110||207|222||80|,|ø11|ø5,5|6,5|
-|**A3**|**3-3**||**5.5-**||**1.1-**||**20**<br>**Châssis**|268|374|257|130|170|190|110||205|220||80|,|ø11|ø5,5|6,5|
-|**2**|**2.2**||**.0**||||**21**<br>**Type 1**|375||350|90|130|150|70||207|222||80|,|ø11|ø5,5|9|
-|**A**|**1.1-**||**1.1-**||||**20**<br>**Châssis**|268|374|257|90|130|150|70||205|220||80|,|ø11|ø5,5|9|
-|**Type de protection**|**Puissance**<br>**200-240 V**|**il**<br>|**nomnae**<br>**380-480/500 V**|**[kW]**<br>|**525-600 V**<br>|**525-690 V**|**IP**<br>**NEMA**<br>**Hauteur [mm]**|Hauteur de la plaque<br>arrière<br>A|Hauteur avec plaque de<br>connexion pour câbles de<br>bus de terrain<br>A|Distance entre les trous de<br>fixation<br>a|**Largeur [mm]**<br>Largeur deplaque arrière<br>B|Largeur de plaque arrière<br>avec une option C<br>B|Largeur de plaque arrière<br>avec deux options C<br>B|Distance entre les trous de<br>fixation<br>b|**Profondeur [mm]**|Profondeur sans option<br>A/B<br>C|Avec option A/B<br>C|**Trous de vis [mm]**||c|d|e|f|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>C4</td><td>37-45</td><td>75-90</td><td>75-90</td><td></td><td>20Châssis</td><td></td><td>660</td><td>800</td><td>631</td><td></td><td>370</td><td>370</td><td>370</td><td>330</td><td></td><td>333</td><td>333</td><td rowspan="17">Trous de vis [mm]</td><td></td><td></td><td>8,5</td><td>17</td></tr>
+<tr><td>C3</td><td>22-30</td><td>45-55</td><td>45-55</td><td></td><td>20Châssis</td><td></td><td>550</td><td>630</td><td>521</td><td></td><td>308</td><td>308</td><td>308</td><td>270</td><td></td><td>333</td><td>333</td><td></td><td></td><td>8,5</td><td>17</td></tr>
+<tr><td>C2</td><td>37-45</td><td>75-90</td><td>75-90</td><td>37-90</td><td>21/55/66Type 1/Type 12</td><td></td><td>770</td><td></td><td>739</td><td></td><td>370</td><td>370</td><td>370</td><td>334</td><td></td><td>335</td><td>335</td><td>12,5</td><td>ø19</td><td>ø9</td><td>9,8</td></tr>
+<tr><td>C1</td><td>18-30</td><td>37-55</td><td>37-55</td><td></td><td>21/55/66Type 1/Type 12</td><td></td><td>680</td><td></td><td>648</td><td></td><td>308</td><td>308</td><td>308</td><td>272</td><td></td><td>310</td><td>310</td><td>12,5</td><td>ø19</td><td>ø9</td><td>9,8</td></tr>
+<tr><td>B4</td><td>15-18</td><td>22-37</td><td>22-37</td><td></td><td>20Châssis</td><td></td><td>520</td><td>595</td><td>495</td><td></td><td>230</td><td>230</td><td>230</td><td>200</td><td></td><td>242</td><td>242</td><td></td><td></td><td>8,5</td><td>15</td></tr>
+<tr><td>B3</td><td>5,5-11</td><td>11-18</td><td>11-18</td><td></td><td>20Châssis</td><td></td><td>399</td><td>420</td><td>380</td><td></td><td>165</td><td>205</td><td>225</td><td>140</td><td></td><td>249</td><td>262</td><td>8</td><td>12</td><td>6,8</td><td>7,9</td></tr>
+<tr><td>B2</td><td>15</td><td>22-30</td><td>22-30</td><td>11-30</td><td>21/55/66Type 1/Type 12</td><td></td><td>650</td><td>-</td><td>624</td><td></td><td>242</td><td>242</td><td>242</td><td>210</td><td></td><td>260</td><td>260</td><td>12</td><td>ø19</td><td>ø9</td><td>9</td></tr>
+<tr><td>B1</td><td>5,5-11</td><td>11-18</td><td>11-18</td><td></td><td>21/ 55/66Type 1/Type 12</td><td></td><td>480</td><td>-</td><td>454</td><td></td><td>242</td><td>242</td><td>242</td><td>210</td><td></td><td>260</td><td>260</td><td>12</td><td>ø19</td><td>ø9</td><td>9</td></tr>
+<tr><td>A5</td><td>1.1-3.7</td><td>1.1-7.5</td><td>1.1-7.5</td><td></td><td>55/66Type 12</td><td></td><td>420</td><td>-</td><td>402</td><td></td><td>242</td><td>242</td><td>242</td><td>215</td><td></td><td>200</td><td>200</td><td>8,25</td><td>ø12</td><td>ø6,5</td><td>9</td></tr>
+<tr><td>A4</td><td>1.1-2.2</td><td>1,1-4</td><td></td><td></td><td>55/66Type 12</td><td></td><td>390</td><td>-</td><td>401</td><td></td><td>200</td><td></td><td></td><td>171</td><td></td><td>175</td><td>175</td><td>8,25</td><td>ø12</td><td>ø6,5</td><td>6</td></tr>
+<tr><td rowspan="2">A3</td><td rowspan="2">3-3,7</td><td rowspan="2">5.5-7.5</td><td rowspan="2">1.1-7.5</td><td></td><td>21Type 1</td><td></td><td>375</td><td>-</td><td>350</td><td></td><td>130</td><td>170</td><td>190</td><td>110</td><td></td><td>207</td><td>222</td><td>8,0</td><td>ø11</td><td>ø5,5</td><td>6,5</td></tr>
+<tr><td></td><td>20Châssis</td><td></td><td>268</td><td>374</td><td>257</td><td></td><td>130</td><td>170</td><td>190</td><td>110</td><td></td><td>205</td><td>220</td><td>8,0</td><td>ø11</td><td>ø5,5</td><td>6,5</td></tr>
+<tr><td rowspan="2">A2</td><td rowspan="2">1.1-2.2</td><td rowspan="2">1.1-4.0</td><td rowspan="2"></td><td></td><td>21Type 1</td><td></td><td>375</td><td></td><td>350</td><td></td><td>90</td><td>130</td><td>150</td><td>70</td><td></td><td>207</td><td>222</td><td>8,0</td><td>ø11</td><td>ø5,5</td><td>9</td></tr>
+<tr><td></td><td>20Châssis</td><td></td><td>268</td><td>374</td><td>257</td><td></td><td>90</td><td>130</td><td>150</td><td>70</td><td></td><td>205</td><td>220</td><td>8,0</td><td>ø11</td><td>ø5,5</td><td>9</td></tr>
+<tr><td rowspan="3">Type de protection</td><td rowspan="2">200-240 V</td><td rowspan="2">380-480/500 V</td><td rowspan="2">525-600 V</td><td rowspan="2">525-690 V</td><td rowspan="2"></td><td></td><td>A</td><td>A</td><td>a</td><td></td><td>B</td><td>B</td><td>B</td><td>b</td><td></td><td>C</td><td>C</td><td>c</td><td>d</td><td>e</td><td>f</td></tr>
+<tr><td rowspan="2">Hauteur [mm]</td><td rowspan="2">Hauteur de la plaquearrière</td><td rowspan="2">Hauteur avec plaque deconnexion pour câbles debus de terrain</td><td rowspan="2">Distance entre les trous defixation</td><td rowspan="2">Largeur [mm]</td><td rowspan="2">Largeur de plaque arrière</td><td rowspan="2">Largeur de plaque arrièreavec une option C</td><td rowspan="2">Largeur de plaque arrièreavec deux options C</td><td rowspan="2">Distance entre les trous defixation</td><td rowspan="2">Profondeur [mm]</td><td rowspan="2">Profondeur sans optionA/B</td><td rowspan="2">Avec option A/B</td><td rowspan="2"></td><td rowspan="2"></td><td rowspan="2"></td><td rowspan="2"></td></tr>
+<tr><td>Puissance</td><td>nominale</td><td>[kW]</td><td></td><td>IPNEMA</td></tr>
+</table>
+</div>
 
 <span id="page-91"></span>
 
@@ -113,20 +118,23 @@ Pour des conditions de refroidissement optimales, il faut veiller à ce que l'ai
 
 Pour les protections de montage de types A4, A5, B1, B2, C1 et C2 sur un mur non résistant, le variateur de fréquence doit être livré avec une plaque arrière « 1 » en raison de l'insuffisance d'air de refroidissement sur le dissipateur de chaleur.
 
-|**Protection**|**IP20**|**IP21**|**IP55**|**IP66**|
-|---|---|---|---|---|
-|A2|*|*|-|-|
-|A3|*|*|-|-|
-|A4/A5|-|-|2|2|
-|B1|-|*|2,2|2,2|
-|B2|-|*|2,2|2,2|
-|B3|*|-|-|-|
-|B4|2|-|-|-|
-|C1|-|*|2,2|2,2|
-|C2|-|*|2,2|2,2|
-|C3|2|-|-|-|
-|C4|2|-|-|-|
-|* = aucune<br>- = n'existe|vis à serrer<br>pas||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th><th><strong>IP55</strong></th><th><strong>IP66</strong></th></tr>
+<tr><td>A2</td><td>*</td><td>*</td><td>-</td><td>-</td></tr>
+<tr><td>A3</td><td>*</td><td>*</td><td>-</td><td>-</td></tr>
+<tr><td>A4/A5</td><td>-</td><td>-</td><td>2</td><td>2</td></tr>
+<tr><td>B1</td><td>-</td><td>*</td><td>2,2</td><td>2,2</td></tr>
+<tr><td>B2</td><td>-</td><td>*</td><td>2,2</td><td>2,2</td></tr>
+<tr><td>B3</td><td>*</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>B4</td><td>2</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>C1</td><td>-</td><td>*</td><td>2,2</td><td>2,2</td></tr>
+<tr><td>C2</td><td>-</td><td>*</td><td>2,2</td><td>2,2</td></tr>
+<tr><td>C3</td><td>2</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>C4</td><td>2</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td colspan="5">* = aucune vis à serrer<br>- = n'existe pas</td></tr>
+</table>
+</div>
 
 **Tableau 5.5 Légende de l'Illustration 5.4**
 

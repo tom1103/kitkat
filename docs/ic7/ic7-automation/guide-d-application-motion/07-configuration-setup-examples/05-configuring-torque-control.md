@@ -14,18 +14,22 @@ The procedure is described according to the following wiring diagram.
 
 3. Configure the operation mode for torque control.
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.4.2.16|Operation Mode|Torque control|2500|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.4.2.16</td><td>Operation Mode</td><td>Torque control</td><td>2500</td></tr>
+</table>
+</div>
 
 4. Configure the type of torque reference used for the Advanced Control Place.
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.5.6.2.4|Adv. Torque Reference|Fieldbus reference, Reference 1 input|1929|
-|5.5.6.2.5|Adv. Torque Reference Logic|Sum|1919|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.5.6.2.4</td><td>Adv. Torque Reference</td><td>Fieldbus reference, Reference 1 input</td><td>1929</td></tr>
+<tr><td>5.5.6.2.5</td><td>Adv. Torque Reference Logic</td><td>Sum</td><td>1919</td></tr>
+</table>
+</div>
 
 5. Configure the torque limit settings. The torque limits are active in all operation modes.
 
@@ -33,22 +37,27 @@ The procedure is described according to the following wiring diagram.
 
 - ¢ For simple torque limit settings regardless of what quadrant is used, set the overall maximum allowed torque.
 
-|**Index**|**Parameter name**|**Parameter number**|
-|---|---|---|
-|5.9.2.1|Maximum Torque Limit|1823|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>5.9.2.1</td><td>Maximum Torque Limit</td><td>1823</td></tr>
+</table>
+</div>
 
 - ¢ For more advanced torque limits, set each quadrant individually with the following parameters.
 
 NOTE: If 4 quadrant torque adjustments are needed, the maximum torque limit parameter must be set to the maximum value.
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.9.2.2|Positive Torque Limit|150%|1810|
-|5.9.2.3|Negative Torque Limit|-150%|1811|
-|5.9.2.4|Motoring Torque Limit|100%|1321|
-|5.9.2.5|Regenerative Torque Limit|100%|1323|
-|5.9.2.6|Speed Limit Mode Torque Ctrl.|Pos./Neg. speed limit|2332|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.9.2.2</td><td>Positive Torque Limit</td><td>150%</td><td>1810</td></tr>
+<tr><td>5.9.2.3</td><td>Negative Torque Limit</td><td>-150%</td><td>1811</td></tr>
+<tr><td>5.9.2.4</td><td>Motoring Torque Limit</td><td>100%</td><td>1321</td></tr>
+<tr><td>5.9.2.5</td><td>Regenerative Torque Limit</td><td>100%</td><td>1323</td></tr>
+<tr><td>5.9.2.6</td><td>Speed Limit Mode Torque Ctrl.</td><td>Pos./Neg. speed limit</td><td>2332</td></tr>
+</table>
+</div>
 
 See more information about flexible limit modes in 6.6.9.3 Limits (Menu Index 5.9.2).
 
@@ -60,22 +69,26 @@ See more information about flexible limit modes in 6.6.9.3 Limits (Menu Index 5.
 
 **Table 23: Reference Settings**
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.9.3.1|Torque Reference 1 Input|Basic I/O T33|4534|
-|5.9.3.3|Torque Reference 1 Maximum|100%|4530|
-|5.9.3.4|Torque Reference 1 Minimum|0%|4531|
-|5.9.3.14|Torque Reference Ramp Time|10 s.|2330|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.9.3.1</td><td>Torque Reference 1 Input</td><td>Basic I/O T33</td><td>4534</td></tr>
+<tr><td>5.9.3.3</td><td>Torque Reference 1 Maximum</td><td>100%</td><td>4530</td></tr>
+<tr><td>5.9.3.4</td><td>Torque Reference 1 Minimum</td><td>0%</td><td>4531</td></tr>
+<tr><td>5.9.3.14</td><td>Torque Reference Ramp Time</td><td>10 s.</td><td>2330</td></tr>
+</table>
+</div>
 
 <span id="page-92"></span>
 
 **Table 24: Basic I/O Settings**
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|9.5.2.1|T33 Terminal Mode|Analog input|2020|
-|9.5.2.2|T33 Terminal Type|Voltage|2273|
-|9.5.2.3|T33 Minimum Value|0 V|2272|
-|9.5.2.4|T33 Maximum Value|10 V|2271|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>9.5.2.1</td><td>T33 Terminal Mode</td><td>Analog input</td><td>2020</td></tr>
+<tr><td>9.5.2.2</td><td>T33 Terminal Type</td><td>Voltage</td><td>2273</td></tr>
+<tr><td>9.5.2.3</td><td>T33 Minimum Value</td><td>0 V</td><td>2272</td></tr>
+<tr><td>9.5.2.4</td><td>T33 Maximum Value</td><td>10 V</td><td>2271</td></tr>
+</table>
+</div>

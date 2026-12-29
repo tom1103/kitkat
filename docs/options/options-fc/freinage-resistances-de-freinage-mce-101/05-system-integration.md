@@ -16,13 +16,16 @@ The brake resistor performance depends on the DC-link voltage (Udc). Udc is the 
 
 **Table 8: DC-link Voltage, FC 102**
 
-|**Size [V]**|**Brake active [V DC]**|**High-voltage warning [V DC]**|**Overvoltage alarm [V DC]**|
-|---|---|---|---|
-|3x200–240|390|405|410|
-|3x380–480|778|810|820|
-|3x525–600<sup>(1)(1)</sup>|943|965|975|
-|3x525–600<sup>(2)(2)</sup>|1099|1109|1130|
-|3x525–690|1099|1109|1130|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Size [V]</strong></th><th><strong>Brake active [V DC]</strong></th><th><strong>High-voltage warning [V DC]</strong></th><th><strong>Overvoltage alarm [V DC]</strong></th></tr>
+<tr><td>3x200–240</td><td>390</td><td>405</td><td>410</td></tr>
+<tr><td>3x380–480</td><td>778</td><td>810</td><td>820</td></tr>
+<tr><td>3x525–600<sup>(1)(1)</sup></td><td>943</td><td>965</td><td>975</td></tr>
+<tr><td>3x525–600<sup>(2)(2)</sup></td><td>1099</td><td>1109</td><td>1130</td></tr>
+<tr><td>3x525–690</td><td>1099</td><td>1109</td><td>1130</td></tr>
+</table>
+</div>
 
 _1) Enclosure sizes A, B, and C._
 
@@ -32,13 +35,16 @@ _2) Enclosure sizes D and E._
 
 **Table 9: DC-link Voltage, FC 202**
 
-|**Size [V]**|**Brake active [V DC]**|**High-voltage warning [V DC]**|**Overvoltage alarm [V DC]**|
-|---|---|---|---|
-|3x200–240|390|405|410|
-|3x380–480|778|810|820|
-|3x525–600<sup>(1)(1)</sup>|943|965|975|
-|3x525–600<sup>(2)(2)</sup>|1099|1109|1130|
-|3x525–690|1099|1109|1130|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Size [V]</strong></th><th><strong>Brake active [V DC]</strong></th><th><strong>High-voltage warning [V DC]</strong></th><th><strong>Overvoltage alarm [V DC]</strong></th></tr>
+<tr><td>3x200–240</td><td>390</td><td>405</td><td>410</td></tr>
+<tr><td>3x380–480</td><td>778</td><td>810</td><td>820</td></tr>
+<tr><td>3x525–600<sup>(1)(1)</sup></td><td>943</td><td>965</td><td>975</td></tr>
+<tr><td>3x525–600<sup>(2)(2)</sup></td><td>1099</td><td>1109</td><td>1130</td></tr>
+<tr><td>3x525–690</td><td>1099</td><td>1109</td><td>1130</td></tr>
+</table>
+</div>
 
 _1) Enclosure sizes A, B, and C._
 
@@ -46,12 +52,15 @@ _2) Enclosure sizes D and E._
 
 **Table 10: DC-link Voltage, FC 301**
 
-|**Size [V]**|**Brake active [V DC]**|**High-voltage warning [V DC]**|**Overvoltage alarm [V DC]**|
-|---|---|---|---|
-|3x200–240<sup>(1)(1)</sup>|365|405|410|
-|3x200–240<sup>(2)(2)</sup>|390|405|410|
-|3x380–480<sup>(1)</sup>|728|810|820|
-|3x380–480<sup>(2)</sup>|778|810|820|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Size [V]</strong></th><th><strong>Brake active [V DC]</strong></th><th><strong>High-voltage warning [V DC]</strong></th><th><strong>Overvoltage alarm [V DC]</strong></th></tr>
+<tr><td>3x200–240<sup>(1)(1)</sup></td><td>365</td><td>405</td><td>410</td></tr>
+<tr><td>3x200–240<sup>(2)(2)</sup></td><td>390</td><td>405</td><td>410</td></tr>
+<tr><td>3x380–480<sup>(1)</sup></td><td>728</td><td>810</td><td>820</td></tr>
+<tr><td>3x380–480<sup>(2)</sup></td><td>778</td><td>810</td><td>820</td></tr>
+</table>
+</div>
 
 _1) Enclosure size A._
 
@@ -59,14 +68,17 @@ _2) Enclosure sizes B and C._
 
 **Table 11: DC-link Voltage, FC 302**
 
-|**Size [V]**|**Brake active [V DC]**|**High-voltage warning [V DC]**|**Overvoltage alarm [V DC]**|
-|---|---|---|---|
-|3x200–240|390|405|410|
-|3x380–500<sup>(1)(1)</sup>|810|840|855|
-|3x380–500<sup>(2)(2)</sup>|810|828|855|
-|3x525–600<sup>(1)</sup>|943|965|975|
-|3x525–600<sup>(2)</sup>|1099|1109|1130|
-|3x525–690|1099|1109|1130|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Size [V]</strong></th><th><strong>Brake active [V DC]</strong></th><th><strong>High-voltage warning [V DC]</strong></th><th><strong>Overvoltage alarm [V DC]</strong></th></tr>
+<tr><td>3x200–240</td><td>390</td><td>405</td><td>410</td></tr>
+<tr><td>3x380–500<sup>(1)(1)</sup></td><td>810</td><td>840</td><td>855</td></tr>
+<tr><td>3x380–500<sup>(2)(2)</sup></td><td>810</td><td>828</td><td>855</td></tr>
+<tr><td>3x525–600<sup>(1)</sup></td><td>943</td><td>965</td><td>975</td></tr>
+<tr><td>3x525–600<sup>(2)</sup></td><td>1099</td><td>1109</td><td>1130</td></tr>
+<tr><td>3x525–690</td><td>1099</td><td>1109</td><td>1130</td></tr>
+</table>
+</div>
 
 _1) Enclosure sizes A, B, and C._
 
@@ -74,10 +86,13 @@ _2) Enclosure sizes D and E._
 
 **Table 12: DC-link Voltage, FC 360**
 
-|**Size [V]**|**Brake active [V DC]**|**High-voltage warning [V DC]**|**Overvoltage alarm [V DC]**|
-|---|---|---|---|
-|3x380–480, 0.37–22 kW|700–770<sup>(1)(1)</sup>|800|800|
-|3x380–480, 30–75 kW|–<sup>(2)(2)</sup>|800|800|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Size [V]</strong></th><th><strong>Brake active [V DC]</strong></th><th><strong>High-voltage warning [V DC]</strong></th><th><strong>Overvoltage alarm [V DC]</strong></th></tr>
+<tr><td>3x380–480, 0.37–22 kW</td><td>700–770<sup>(1)(1)</sup></td><td>800</td><td>800</td></tr>
+<tr><td>3x380–480, 30–75 kW</td><td>–<sup>(2)(2)</sup></td><td>800</td><td>800</td></tr>
+</table>
+</div>
 
 _1) Adjustable in parameter_ 2-14 Brake Voltage Reduce _._
 
@@ -85,9 +100,12 @@ _2) No built-in brake option._
 
 **Table 13: DC-link Voltage, FCD 302**
 
-|**Size [V]**|**Brake active [V DC]**|**High-voltage warning [V DC]**|**Overvoltage alarm [V DC]**|
-|---|---|---|---|
-|3x380–480|778|810|820|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Size [V]</strong></th><th><strong>Brake active [V DC]</strong></th><th><strong>High-voltage warning [V DC]</strong></th><th><strong>Overvoltage alarm [V DC]</strong></th></tr>
+<tr><td>3x380–480</td><td>778</td><td>810</td><td>820</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 

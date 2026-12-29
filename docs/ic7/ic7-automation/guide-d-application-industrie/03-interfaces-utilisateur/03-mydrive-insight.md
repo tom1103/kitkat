@@ -136,27 +136,33 @@ Dans un groupe de paramètres spécifique, tous les paramètres associés au gro
 
 **Tableau 12: Tableau de légende**
 
-|**Légende**|**Description**|**Plus d’informations**|
-|---|---|---|
-|1|_Index_|En fonction de l’arborescence du groupe<br>de paramètres, l’indice détermine<br>l’emplacement du paramètre. L’indice n’est<br>pas utilisé comme identificateur unique<br>d’un paramètre.|
-|2|_Name_|Nom du paramètre.|
-|3|Paramètres d’état|État actuel ou valeur actuelle d’un para-<br>mètre. La valeur du paramètre est affichée<br>en gris clair et ne peut pas être modifiée.|
-|4|Selection parameters|Pour voir toutes les sélections disponibles<br>pour le paramètre, cliquer sur la valeur<br>dans le champ_Valeur_.|
-|5|Range parameters|Il est possible de modifier la valeur du para-<br>mètre en fonction des plages définies (va-<br>leurs maximales et minimales).|
-|6|_Value_|La valeur actuelle du paramètre.|
-|7|_Default_|Le réglage d’usine (valeur par défaut) du<br>paramètre.|
-|8|_Min_et_Max_|Le cas échéant, les valeurs minimale et<br>maximale du paramètre sont indiquées<br>dans les champs_Min_et_Max_.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Description</strong></th><th><strong>Plus d’informations</strong></th></tr>
+<tr><td>1</td><td>Index</td><td>En fonction de l’arborescence du groupe de paramètres, l’indice détermine l’emplacement du paramètre. L’indice n’est pas utilisé comme identificateur unique d’un paramètre.</td></tr>
+<tr><td>2</td><td>Name</td><td>Nom du paramètre.</td></tr>
+<tr><td>3</td><td>Paramètres d’état</td><td>État actuel ou valeur actuelle d’un para-mètre. La valeur du paramètre est affichée en gris clair et ne peut pas être modifiée.</td></tr>
+<tr><td>4</td><td>Selection parameters</td><td>Pour voir toutes les sélections disponibles pour le paramètre, cliquer sur la valeur dans le champ Valeur.</td></tr>
+<tr><td>5</td><td>Range parameters</td><td>Il est possible de modifier la valeur du para-mètre en fonction des plages définies (va-leurs maximales et minimales).</td></tr>
+<tr><td>6</td><td>Value</td><td>La valeur actuelle du paramètre.</td></tr>
+<tr><td>7</td><td>Default</td><td>Le réglage d’usine (valeur par défaut) du paramètre.</td></tr>
+<tr><td>8</td><td>Min et Max</td><td>Le cas échéant, les valeurs minimale et maximale du paramètre sont indiquées dans les champs Min et Max.</td></tr>
+</table>
+</div>
 
 <span id="page-53"></span>
 
 **Tableau 12: Tableau de légende - (suite)**
 
-|**Légende**|**Description**|**Plus d’informations**|
-|---|---|---|
-|9|_Unit_|Le cas échéant, l’unité du paramètre est af-<br>fichée dans le champ_Unit_.|
-|10|_Number_|L’identificateur unique de chaque para-<br>mètre. L’identificateur est indépendant<br>et découplé des valeurs d’indice de para-<br>mètre.|
-|11|_Aide_|Cliquez sur le bouton_?_pour voir une des-<br>cription du paramètre. Pour une descrip-<br>tion plus détaillée, voir le chapitre 6 Des-<br>criptions des paramètres.|
-|12|_Favorites (étoile)_|Cliquez sur l’icône_Favorites_pour ajouter le<br>paramètre aux favoris.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Description</strong></th><th><strong>Plus d’informations</strong></th></tr>
+<tr><td>9</td><td>Unit</td><td>Le cas échéant, l’unité du paramètre est af-fichée dans le champ Unit.</td></tr>
+<tr><td>10</td><td>Number</td><td>L’identificateur unique de chaque para-mètre. L’identificateur est indépendant<br>et découplé des valeurs d’indice de para-mètre.</td></tr>
+<tr><td>11</td><td>Aide</td><td>Cliquez sur le bouton ? pour voir une des-cription du paramètre. Pour une descrip-tion plus détaillée, voir le chapitre 6 Des-criptions des paramètres.</td></tr>
+<tr><td>12</td><td>Favorites (étoile)</td><td>Cliquez sur l’icône Favorites pour ajouter le paramètre aux favoris.</td></tr>
+</table>
+</div>
 
 ## 3.3.5 PC Control : Fonctionnement du variateur à l’aide de MyDrive® Insight
 
@@ -234,12 +240,15 @@ Le tableau suivant décrit les éléments de l’interface utilisateur :
 
 **Tableau 13: Champs de réglage du Datalogger**
 
-|**Nom du champ**|**Description du champ**|
-|---|---|
-|Sample time (ms)|Entrez un temps d’échantillonnage en ms. Le temps<br>d’échantillonnage réel dépend de la fréquence de commu-<br>tation. Des réglages de taux d’échantillonnage rapide en-<br>traînent une modification lente des données dans le journal<br>correspondant.|
-|Window time (s)|Définit la taille de la fenêtre de saisie. Saisissez la durée de la<br>fenêtre en secondes.<br>Des taux d’échantillonnage élevés et des temps de capture<br>importants qui entraînent de grands fichiers de capture<br>peuvent être rejetés lorsque la configuration est appliquée.|
-|Storage|Sélectionnez l’emplacement de stockage des fichiers du data-<br>logger. Les sélections disponibles sont :<br>l<br>**RAM**: Les réglages sont stockés dans la RAM du variateur.<br>l<br>**Flash**: Les réglages sont stockés dans la mémoire flash du<br>variateur.<br>l<br>**SD card**: Les données sont stockées sur la carte micro-SD<br>(en option).<br>Les cartes micro-SD prises en charge sont : SD, SDHC ou SDXC<br>qui doivent être formatées pour les systèmes de fichiers<br>FAT32. Le type SDHC est recommandé, car ces cartes sont li-<br>vrées préformatées en FAT32.|
-|Position de déclenchement (s)|Réglez le curseur pour positionner le déclencheur. Si la po-<br>sition de déclenchement est réglée sur 0, l’enregistrement<br>de l’enregistreur de données commence au moment du<br>déclenchement. Si elle est réglée sur une valeur négative,<br>l’enregistrement de l’enregistreur de données commence<br>après le déclenchement. Si elle est réglée sur une valeur posi-<br>tive, l’enregistrement de l’enregistreur de données commence<br>avant le déclenchement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Description du champ</strong></th></tr>
+<tr><td>Sample time (ms)</td><td>Entrez un temps d’échantillonnage en ms. Le temps d’échantillonnage réel dépend de la fréquence de commu-tation. Des réglages de taux d’échantillonnage rapide en-traînent une modification lente des données dans le journal correspondant.</td></tr>
+<tr><td>Window time (s)</td><td>Définit la taille de la fenêtre de saisie. Saisissez la durée de la fenêtre en secondes.<br>Des taux d’échantillonnage élevés et des temps de capture importants qui entraînent de grands fichiers de capture peuvent être rejetés lorsque la configuration est appliquée.</td></tr>
+<tr><td>Storage</td><td>Sélectionnez l’emplacement de stockage des fichiers du data-logger. Les sélections disponibles sont :<br>• <strong>RAM</strong> : Les réglages sont stockés dans la RAM du variateur.<br>• <strong>Flash</strong> : Les réglages sont stockés dans la mémoire flash du variateur.<br>• <strong>SD card</strong> : Les données sont stockées sur la carte micro-SD (en option).<br>Les cartes micro-SD prises en charge sont : SD, SDHC ou SDXC qui doivent être formatées pour les systèmes de fichiers FAT32. Le type SDHC est recommandé, car ces cartes sont li-vrées préformatées en FAT32.</td></tr>
+<tr><td>Position de déclenchement (s)</td><td>Réglez le curseur pour positionner le déclencheur. Si la po-sition de déclenchement est réglée sur 0, l’enregistrement<br>de l’enregistreur de données commence au moment du déclenchement. Si elle est réglée sur une valeur négative, l’enregistrement de l’enregistreur de données commence après le déclenchement. Si elle est réglée sur une valeur posi-tive, l’enregistrement de l’enregistreur de données commence avant le déclenchement.</td></tr>
+</table>
+</div>
 
 <span id="page-57"></span>
 
@@ -247,23 +256,27 @@ Le tableau suivant décrit les éléments de l’interface utilisateur :
 
 **Tableau 13: Champs de réglage du Datalogger - (suite)**
 
-|**Nom du champ**|**Description du champ**|
-|---|---|
-|Type de déclenchement|Voici les types de déclenchement :<br>l<br>**No trigger**(déclenchement manuel uniquement).<br>l<br>**Equal**se déclenche lorsque la valeur de la variable source<br>de déclenchement est égale au niveau 1.<br>l<br>**Not equal**se déclenche lorsque la valeur de la variable<br>source de déclenchement n’est pas égale au niveau 1.<br>l<br>**Greater than**se déclenche lorsque la valeur de la variable<br>source de déclenchement est supérieure au niveau 1.<br>l<br>**Greater than or equal to**se déclenche lorsque la valeur<br>de la variable source de déclenchement est supérieure ou<br>égale au niveau 1.<br>l<br>**Less than**se déclenche lorsque la valeur de la variable<br>source de déclenchement est inférieure au niveau 1.<br>l<br>**Less than or equal to**se déclenche lorsque la valeur de la<br>variable source de déclenchement est inférieure ou égale<br>au niveau 1.<br>l<br>**Rising edge**se déclenche lorsque la valeur de la variable<br>source de déclenchement dépasse le niveau 1. Si la source<br>de déclenchement est déjà supérieure au niveau 1, le<br>déclenchement doit d’abord descendre en dessous du<br>niveau de déclenchement.<br>l<br>**Falling edge**se déclenche lorsque la valeur de la variable<br>source de déclenchement est inférieure au niveau 1. Si la<br>source de déclenchement est déjà en dessous du niveau<br>1, le déclenchement doit d’abord remonter au-dessus du<br>niveau de déclenchement.|
-|Niveau de déclenchement 1|Définit le niveau de déclenchement associé au type de dé-<br>clenchement défini. Ce niveau est utilisé pour tous les types<br>de déclenchement à un niveau. L’entrée dans le champ défi-<br>nit le niveau de déclenchement inférieur pour les types de dé-<br>clenchement à fenêtre, comme dans les limites et hors limites.|
-|File name|Nom du fichier pour l’enregistrement de l’enregistreur de<br>données.|
-|Overwrite|Pour activer ou désactiver la fonction d’écrasement, cliquez<br>sur le bouton_Overwrite_.<br>l<br>**On**: L’écrasement est activé. Un numéro de fichier n’est<br>pas joint au fichier de journal de données. L’enregistreur<br>de données écrase un fichier de journal de données<br>précédent.<br>l<br>**Off**: L’écrasement est désactivé. Un numéro de fichier<br>est joint au fichier de journal. Pour chaque journal de<br>données, le fichier de journal de données est incrémenté<br>et le précédent n’est pas écrasé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Description du champ</strong></th></tr>
+<tr><td>Type de déclenchement</td><td>Voici les types de déclenchement :<br>• <strong>No trigger</strong> (déclenchement manuel uniquement).<br>• <strong>Equal</strong> se déclenche lorsque la valeur de la variable source de déclenchement est égale au niveau 1.<br>• <strong>Not equal</strong> se déclenche lorsque la valeur de la variable source de déclenchement n’est pas égale au niveau 1.<br>• <strong>Greater than</strong> se déclenche lorsque la valeur de la variable source de déclenchement est supérieure au niveau 1.<br>• <strong>Greater than or equal to</strong> se déclenche lorsque la valeur de la variable source de déclenchement est supérieure ou égale au niveau 1.<br>• <strong>Less than</strong> se déclenche lorsque la valeur de la variable source de déclenchement est inférieure au niveau 1.<br>• <strong>Less than or equal to</strong> se déclenche lorsque la valeur de la variable source de déclenchement est inférieure ou égale au niveau 1.<br>• <strong>Rising edge</strong> se déclenche lorsque la valeur de la variable source de déclenchement dépasse le niveau 1. Si la source de déclenchement est déjà supérieure au niveau 1, le déclenchement doit d’abord descendre en dessous du niveau de déclenchement.<br>• <strong>Falling edge</strong> se déclenche lorsque la valeur de la variable source de déclenchement est inférieure au niveau 1. Si la source de déclenchement est déjà en dessous du niveau 1, le déclenchement doit d’abord remonter au-dessus du niveau de déclenchement.</td></tr>
+<tr><td>Niveau de déclenchement 1</td><td>Définit le niveau de déclenchement associé au type de dé-clenchement défini. Ce niveau est utilisé pour tous les types de déclenchement à un niveau. L’entrée dans le champ défi-nit le niveau de déclenchement inférieur pour les types de dé-clenchement à fenêtre, comme dans les limites et hors limites.</td></tr>
+<tr><td>File name</td><td>Nom du fichier pour l’enregistrement de l’enregistreur de données.</td></tr>
+<tr><td>Overwrite</td><td>Pour activer ou désactiver la fonction d’écrasement, cliquez sur le bouton Overwrite.<br>• <strong>On</strong> : L’écrasement est activé. Un numéro de fichier n’est pas joint au fichier de journal de données. L’enregistreur de données écrase un fichier de journal de données précédent.<br>• <strong>Off</strong> : L’écrasement est désactivé. Un numéro de fichier<br>est joint au fichier de journal. Pour chaque journal de données, le fichier de journal de données est incrémenté et le précédent n’est pas écrasé.</td></tr>
+</table>
+</div>
 
 <span id="page-58"></span>
 
 **Tableau 13: Champs de réglage du Datalogger - (suite)**
 
-|**Nom du champ**|**Description du champ**|
-|---|---|
-|Next file number|Le numéro saisi dans ce champ est joint au fichier de jour-<br>nal de données initial. Une entrée dans le champ est utile<br>lorsque des journaux de données précédents sont dispo-<br>nibles dans le variateur. Le numéro est incrémenté automa-<br>tiquement à chaque enregistrement de journal de données<br>lorsque l’entrée dans_Numéro de fichier suivant_est activée.|
-|Trigger mode|Sélectionnez l’un des modes de déclenchement suivants :|
-||l<br>**Single :**Après un enregistrement de journal de données,<br>l’enregistreur de données doit être réarmé avant qu’un<br>autre déclenchement ne soit autorisé.|
-||l<br>**Auto :**Après un enregistrement dans le journal<br>de données, l’enregistreur de données se réarme<br>automatiquement et commence à accepter les<br>déclenchements.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Description du champ</strong></th></tr>
+<tr><td>Next file number</td><td>Le numéro saisi dans ce champ est joint au fichier de jour-<br>nal de données initial. Une entrée dans le champ est utile lorsque des journaux de données précédents sont dispo-nibles dans le variateur. Le numéro est incrémenté automa-tiquement à chaque enregistrement de journal de données lorsque l’entrée dans Numéro de fichier suivant est activée.</td></tr>
+<tr><td>Trigger mode</td><td>Sélectionnez l’un des modes de déclenchement suivants :<br>• <strong>Single :</strong> Après un enregistrement de journal de données, l’enregistreur de données doit être réarmé avant qu’un autre déclenchement ne soit autorisé.<br>• <strong>Auto :</strong> Après un enregistrement dans le journal<br>de données, l’enregistreur de données se réarme automatiquement et commence à accepter les déclenchements.</td></tr>
+</table>
+</div>
 
 <span id="page-59"></span>
 

@@ -76,35 +76,45 @@ Si les entrées digitales 7, 8 ou 9 doivent être activées à l'aide d'une alim
 
 ### 3.1.3 Entrées digitales - borne X30/1-4
 
-|Nombre<br>d'entrées<br>digitales|Niveau de<br>tension|Niveaux de tension|Tolérance|Impédance d'entrée max.|
-|---|---|---|---|---|
-|3|0-24 V CC|Type PNP :<br>Commun = 0 V<br>Niveau logique 0 : entrée < 5 V CC<br>Niveau logique 0 : entrée > 10 V CC<br>Type NPN :<br>Commun = 24 V<br>Niveau logique 0 : entrée > 19 V CC<br>Niveau logique 0 : entrée < 14 V CC|±28 V continu<br>±37 V en 10 s minimum|Environ 5 kΩ|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nombre d'entrées digitales</td><td>Niveau de tension</td><td>Niveaux de tension</td><td>Tolérance</td><td>Impédance d'entrée max.</td></tr>
+<tr><td>3</td><td>0-24 V CC</td><td>Type PNP :<br>Commun = 0 V<br>Niveau logique 0 : entrée &lt; 5 V CC Niveau logique 0 : entrée &gt; 10 V CC<br>Type NPN :<br>Commun = 24 V<br>Niveau logique 0 : entrée &gt; 19 V CC Niveau logique 0 : entrée &lt; 14 V CC</td><td>±28 V continu<br>±37 V en 10 s minimum</td><td>Environ 5 kΩ</td></tr>
+</table>
+</div>
 
 **Tableau 3.1 Paramètres de configuration : 5-16, 5-17 et 5-18**
 
 ### 3.1.4 Entrées de tension analogiques - borne X30/10-12
 
-|Nombre d'entrées de tension|Signal d'entrée standardisé|Tolérance|Résolution|Impédance d'entrée max.|
-|---|---|---|---|---|
-|analogiques|||||
-|2|0-10 V CC|±20 V continu|10 bits|Environ 5 kΩ|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nombre d'entrées de tension analogiques</td><td>Signal d'entrée standardisé</td><td>Tolérance</td><td>Résolution</td><td>Impédance d'entrée max.</td></tr>
+<tr><td>2</td><td>0-10 V CC</td><td>±20 V continu</td><td>10 bits</td><td>Environ 5 kΩ</td></tr>
+</table>
+</div>
 
 **Tableau 3.2 Paramètres de configuration : 6-3*, 6-4* et 16-76**
 
 ### 3.1.5 Sorties digitales - borne X30/5-7
 
-|Nombre de sorties digitales|Niveau de sortie|Tolérance|Impédance max.|
-|---|---|---|---|
-|2|0 ou 2 V CC|±4 V|≥600Ω|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nombre de sorties digitales</td><td>Niveau de sortie</td><td>Tolérance</td><td>Impédance max.</td></tr>
+<tr><td>2</td><td>0 ou 2 V CC</td><td>± 4 V</td><td>≥ 600 Ω</td></tr>
+</table>
+</div>
 
 **Tableau 3.3 Paramètres de configuration : 5-32 et 5-33**
 
 ### 3.1.6 Sorties analogiques - borne X30/5+8
 
-|Nombre de sorties|Niveau du signal de sortie|Tolérance|Impédance max.|
-|---|---|---|---|
-|analogiques||||
-|1|0/4-20 mA|±0,1 mA|< 500Ω|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nombre de sorties analogiques</td><td>Niveau du signal de sortie</td><td>Tolérance</td><td>Impédance max.</td></tr>
+<tr><td>1</td><td>0/4-20 mA</td><td>±0,1 mA</td><td>&lt; 500 Ω</td></tr>
+</table>
+</div>
 
 **Tableau 3.4 Paramètres de configuration : 6-6* et 16-77**
 
@@ -183,10 +193,13 @@ Ajout de l'option MCB 105 :
 
 *Illustration 3.9 Connexion*
 
-|1|NF|
-|---|---|
-|2|Pièce sous tension|
-|3|PELV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>NF</td></tr>
+<tr><td>2</td><td>Pièce sous tension</td></tr>
+<tr><td>3</td><td>PELV</td></tr>
+</table>
+</div>
 
 **Tableau 3.6 Légende de l'Illustration 3.9**
 
@@ -214,14 +227,16 @@ Une alimentation 24 V CC externe peut être installée pour servir d'alimentatio
 
 #### Manuel de configuration
 
-|Plage de tension d'entrée|24 V CC±15 % (max. 37 V<br>en 10 s)|
-|---|---|
-|Courant d'entrée max.|2,2 A|
-|Courant d'entrée moyen pour le|0,9 A|
-|variateur de fréquence||
-|Longueur max. du câble|75 m|
-|Charge capacitive d'entrée|<10 uF|
-|Retard mise sous tension|<0,6 s|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Plage de tension d'entrée</td><td>24 V CC ±15 % (max. 37 V en 10 s)</td></tr>
+<tr><td>Courant d'entrée max.</td><td>2,2 A</td></tr>
+<tr><td>Courant d'entrée moyen pour le variateur de fréquence</td><td>0,9 A</td></tr>
+<tr><td>Longueur max. du câble</td><td>75 m</td></tr>
+<tr><td>Charge capacitive d'entrée</td><td>&lt; 10 uF</td></tr>
+<tr><td>Retard mise sous tension</td><td>&lt; 0,6 s</td></tr>
+</table>
+</div>
 
 **Tableau 3.7 Spécification de l'alimentation 24 V CC externe**
 
@@ -301,14 +316,17 @@ La carte d'E/S analogique doit être utilisée, entre autres, pour :
 
 Groupes de paramètres pour la configuration : 26-0*, 26-1*, 26-2* et 26-3*. Voir aussi le Guide de programmation du VLT<sup>®</sup> HVAC Drive.
 
-|**3 entrées**<br>**analogiques**|Utilisées comme<br>entrée de capteur de<br>température|Utilisées comme<br>entrées de tension|
-|---|---|---|
-|**Plage de**<br>**fonctionnement**|-50 à +150 °C|0-10 V CC|
-|**Résolution**|11 bits|10 bits|
-|**Précision**|-50 °C<br>±1 Kelvin<br>+150 °C<br>±2 Kelvin|0,2 % de l'échelle<br>totale à la<br>température cal.|
-|**Échantillonnage**|3 Hz|2,4 Hz|
-|**Charge max.**|-|±20 V continu|
-|**Impédance**|-|Environ 5 kΩ|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>3 entrées analogiques</strong></td><td>Utilisées comme entrée de capteur de température</td><td>Utilisées comme entrées de tension</td></tr>
+<tr><td><strong>Plage de fonctionnement</strong></td><td>-50 à +150 °C</td><td>0-10 V CC</td></tr>
+<tr><td><strong>Résolution</strong></td><td>11 bits</td><td>10 bits</td></tr>
+<tr><td><strong>Précision</strong></td><td>-50 °C<br>±1 Kelvin<br>+150 °C<br>±2 Kelvin</td><td>0,2 % de l'échelle totale à la température cal.</td></tr>
+<tr><td><strong>Échantillonnage</strong></td><td>3 Hz</td><td>2,4 Hz</td></tr>
+<tr><td><strong>Charge max.</strong></td><td>-</td><td>±20 V continu</td></tr>
+<tr><td><strong>Impédance</strong></td><td>-</td><td>Environ 5 kΩ</td></tr>
+</table>
+</div>
 
 **Tableau 3.8 Entrées analogiques - borne X42/1-6**
 
@@ -462,14 +480,17 @@ N° de code version standard : 130B1172. N° de code version tropicalisée : 130
 
 **Illustration 3.16 Kit LCP comprenant LCP graphique, fixations, câble de 3 m et joint Numéros de code 130B1113**
 
-|**Borne**||**Nom**|**Fonction**|
-|---|---|---|---|
-|1||VDD|Alimentation 24 V CC<br>du capteur 4-20 mA|
-|2||I in|Entrée 4-20 mA|
-|3||GND|Entrée analogique GND|
-|4,|7, 10|Temp1, 2, 3|Entrée température|
-|5,|8, 11|Fil 1, 2, 3|Entrée du 3<sup>ème</sup>fil si des<br>capteurs à 3 fils sont<br>utilisés|
-|6,|9, 12|GND|Entrée temp. GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Nom</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>1</td><td>VDD</td><td>Alimentation 24 V CC du capteur 4-20 mA</td></tr>
+<tr><td>2</td><td>I in</td><td>Entrée 4-20 mA</td></tr>
+<tr><td>3</td><td>GND</td><td>Entrée analogique GND</td></tr>
+<tr><td>4, 7, 10</td><td>Temp 1, 2, 3</td><td>Entrée température</td></tr>
+<tr><td>5, 8, 11</td><td>Fil 1, 2, 3</td><td>Entrée du 3<sup>ème</sup> fil si des capteurs à 3 fils sont utilisés</td></tr>
+<tr><td>6, 9, 12</td><td>GND</td><td>Entrée temp. GND</td></tr>
+</table>
+</div>
 
 ![](_img/p0071-06.png){width=305px}
 
@@ -481,10 +502,13 @@ N° de code version standard : 130B1172. N° de code version tropicalisée : 130
 
 Le LCP peut être déplacé vers l'avant d'une armoire à l'aide du kit de montage externe. La protection est IP66. Les vis de fixation doivent être serrées à un couple max. d'1 Nm.
 
-|**Protection**|**avant, IP66**|
-|---|---|
-|Longueur de câble max. entre et unité|3 m|
-|Norme de communication|RS-485|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection</strong></th><th><strong>avant, IP66</strong></th></tr>
+<tr><td>Longueur de câble max. entre et unité</td><td>3 m</td></tr>
+<tr><td>Norme de communication</td><td>RS-485</td></tr>
+</table>
+</div>
 
 **Tableau 3.11 Caractéristiques techniques**
 
@@ -510,28 +534,31 @@ La protection IP41 top peut s'appliquer à toutes les variantes VLT<sup>®</sup>
 
 ![](_img/p0073-03.png){width=305px}
 
-|**Type de protection**|**Hauteur A**<br>**[mm]**|**Largeur B**<br>**[mm]**|**Profondeur C***<br>**[mm]**|
-|---|---|---|---|
-|A2|372|90|205|
-|A3|372|130|205|
-|B3|475|165|249|
-|B4|670|255|246|
-|C3|755|329|337|
-|C4|950|391|337|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de protection</strong></th><th><strong>Hauteur A [mm]</strong></th><th><strong>Largeur B [mm]</strong></th><th><strong>Profondeur C* [mm]</strong></th></tr>
+<tr><td>A2</td><td>372</td><td>90</td><td>205</td></tr>
+<tr><td>A3</td><td>372</td><td>130</td><td>205</td></tr>
+<tr><td>B3</td><td>475</td><td>165</td><td>249</td></tr>
+<tr><td>B4</td><td>670</td><td>255</td><td>246</td></tr>
+<tr><td>C3</td><td>755</td><td>329</td><td>337</td></tr>
+<tr><td>C4</td><td>950</td><td>391</td><td>337</td></tr>
+</table>
+</div>
 
 **Tableau 3.13 Encombrement**
 
 * Si l'option A/B est utilisée, la profondeur augmente (voir section chapitre 5.1.2 Encombrement pour plus de détails).
 
-||E|D|C|B||A|||130BT620.12|
-|---|---|---|---|---|---|---|---|---|---|
-|**Illustration 3.20 Protection de type A3**|||||||C|||
-|A|Couvercle supérieur|||||||||
-|B|Bord|||||||||
-|C|Base|||||||||
-|D|Couvercle inférieur|||||||||
-|E|Vis|||D||||||
-|**Tableau 3.12 Légende de l' Illustration 3.19 et de l' Illustration 3.20**||||||||F||
+||E|D|C|B|A|||130BT620.12|
+|---|---|---|---|---|---|---|---|---|
+|**Illustration 3.20 Protection de type A3**||||||C|||
+|A|Couvercle supérieur||||||||
+|B|Bord||||||||
+|C|Base||||||||
+|D|Couvercle inférieur||||||||
+|E|Vis|||D|||||
+|**Tableau 3.12 Légende de l' Illustration 3.19 et de l' Illustration 3.20**|||||||F||
 
 Placer le couvercle supérieur comme illustré. Si une option A ou B est utilisée, le bord doit recouvrir l'entrée supérieure. Placer la base C au bas du variateur de fréquence et utiliser les brides présentes dans le sac d'accessoires pour attacher correctement les câbles. Orifices pour presse-étoupe : Taille A2 : 2 x M25 et 3 x M32 Taille A3 : 3 x M25 et 3 x M32
 
@@ -550,14 +577,17 @@ Placer le couvercle supérieur comme illustré. Si une option A ou B est utilis�
 
 **Illustration 3.22 Protections de types B4, C3, C4**
 
-|A|Couvercle supérieur|
-|---|---|
-|B|Bord|
-|C|Base|
-|D|Couvercle inférieur|
-|E|Vis|
-|F|Protection du ventilateur|
-|G|Fixation supérieure|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Couvercle supérieur</td></tr>
+<tr><td>B</td><td>Bord</td></tr>
+<tr><td>C</td><td>Base</td></tr>
+<tr><td>D</td><td>Couvercle inférieur</td></tr>
+<tr><td>E</td><td>Vis</td></tr>
+<tr><td>F</td><td>Protection du ventilateur</td></tr>
+<tr><td>G</td><td>Fixation supérieure</td></tr>
+</table>
+</div>
 
 Lorsqu'un module d'option A et/ou B est utilisé, le bord (B) doit être fixé sur le couvercle supérieur (A).
 

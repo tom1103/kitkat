@@ -4,11 +4,13 @@
 
 Utiliser ce paramètre pour saisir le temps de la rampe de jogging, c.-à-d. le temps de décélération/accélération entre 0 Hz et la fréquence nominale du moteur P 4.2.2.4 Fréquence nominale. S’assurer que le courant de sortie qui en résulte, nécessaire pour le temps de la rampe de jogging donné, ne dépasse pas la limite de courant définie au P 2.7.1 Limite de courant.
 
-|**Valeur par défaut :**|Dépend de la taille|**Type de paramètre :**|Plage (0,01-3600,00)|
-|---|---|---|---|
-|**Numéro de**|380|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|uint32|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>Dépend de la taille</td><td><strong>Type de paramètre :</strong></td><td>Plage (0,01-3600,00)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>380</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>uint32</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0173-11.png){width=682px}
 
@@ -20,8 +22,10 @@ Utiliser ce paramètre pour saisir le temps de la rampe de jogging, c.-à-d. le 
 
 Utiliser ce paramètre pour définir la vitesse de jogging. La vitesse de jogging est la fréquence de sortie fixe à laquelle le variateur de fréquence tourne lorsque la fonction Jogging est activée.
 
-|**Valeur par défaut :**|5,0|**Type de paramètre :**|Plage (0,0-500,0)|
-|---|---|---|---|
-|**Numéro de**|311|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|uint16|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>5,0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0,0-500,0)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>311</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>uint16</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>

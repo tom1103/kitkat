@@ -34,25 +34,35 @@ La configuration des fonctions de sécurité fonctionnelle doit être effectuée
 
 **Tableau 18: Paramètres généraux de sécurité fonctionnelle**
 
-|**Nom du paramètre**<sup>(1)</sup>|**Sélections**|**Valeur par défaut**|**Description**|
-|---|---|---|---|
-|Stable Signal Time (Temps de si-<br>gnal stable) (A)|1 à 5 000 ms|10|Temporisation jusqu’à ce qu’un<br>changement de signal àBassoit<br>détecté comme stable.<br>Ce paramètre spécifie une tem-<br>porisation en plus du temps<br>spécifié pour l’interprétation du<br>signal d’entrée dans le variateur.|
-|Acknowledge input for IO fai-|Non sélectionné|Non sélectionné|Spécifie l’entrée digitale de sé-|
-|lures (Entrée d’acquittement<br>des pannes d’E/S) (B)|Safe Input (X31/X32) (Entrée de<br>sécurité (X31/X32))||curité qui peut être associée à<br>l’acquittement des pannes d’E/<br>S.|
-|Triggering edge for IO failure<br>acknowledge (Front de déclen-<br>chement pour acquitt. pannes<br>E/S) (C)|Rising edge (Front montant)<br>Falling edge (Front descendant)|Rising edge (Front montant)|Spécifie le front pour<br>l’acquittement des pannes d’E/<br>S.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong><sup>(1)</sup></th><th><strong>Sélections</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Stable Signal Time (Temps de si-gnal stable) (A)</td><td>1 à 5 000 ms</td><td>10</td><td>Temporisation jusqu’à ce qu’un changement de signal à Bas soit détecté comme stable.<br>Ce paramètre spécifie une tem-porisation en plus du temps spécifié pour l’interprétation du signal d’entrée dans le variateur.</td></tr>
+<tr><td rowspan="2">Acknowledge input for IO fai-lures (Entrée d’acquittement des pannes d’E/S) (B)</td><td>Non sélectionné</td><td rowspan="2">Non sélectionné</td><td rowspan="2">Spécifie l’entrée digitale de sé-curité qui peut être associée à l’acquittement des pannes d’E/S.</td></tr>
+<tr><td>Safe Input (X31/X32) (Entrée de sécurité (X31/X32))</td></tr>
+<tr><td rowspan="2">Triggering edge for IO failure acknowledge (Front de déclen-chement pour acquitt. pannes E/S) (C)</td><td>Rising edge (Front montant)</td><td rowspan="2">Rising edge (Front montant)</td><td rowspan="2">Spécifie le front pour l’acquittement des pannes d’E/S.</td></tr>
+<tr><td>Falling edge (Front descendant)</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
 **Tableau 18: Paramètres généraux de sécurité fonctionnelle -** (suite)
 
-|**Nom du paramètre**<sup>(1)</sup>|**Sélections**|**Valeur par défaut**|**Description**|
-|---|---|---|---|
-|Restart behavior for release of<br>IO (Comportement de redémar-<br>rage pour libération d’E/S) (D)|Nonsafe Acknowledge required<br>(Acquittement non sécurisé re-<br>quis)<br>Safe Acknowledge required (Ac-<br>quittement sécurisé requis)|Nonsafe Acknowledge required<br>(Acquittement non sécurisé re-<br>quis)|Spécifie le comportement de re-<br>démarrage en cas de panne d’E/<br>S.|
-|Acknowledge input for startup|Non sélectionné|Non sélectionné|Spécifie l’entrée digitale de sé-|
-|(Entrée d’acquittement pour le<br>démarrage) (E)|Safe Input (X33) (Entrée de sé-<br>curité (X33))||curité qui peut être associée à<br>l’acquittement du démarrage.|
-|Triggering edge for startup ack-<br>nowledge (Front de déclenche-<br>ment pour acquitt. redém.) (F)|Rising edge (Front montant)<br>Falling edge (Front descendant)|Rising edge (Front montant)|Spécifie le front pour<br>l’acquittement des pannes d’E/<br>S.|
-|Manual startup acknowledge<br>(Acquittement démarrage ma-<br>nuel) (G)|Direct restart (Redémarrage di-<br>rect)<br>Nonsafe Acknowledge required<br>(Acquittement non sécurisé re-<br>quis)|Direct restart (Redémarrage di-<br>rect)|Spécifie le comportement de re-<br>démarrage pour l’acquittement<br>du démarrage.|
-||Safe Acknowledge required (Ac-<br>quittement sécurisé requis)|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong><sup>(1)</sup></th><th><strong>Sélections</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="2">Restart behavior for release of IO (Comportement de redémar-rage pour libération d’E/S) (D)</td><td>Nonsafe Acknowledge required (Acquittement non sécurisé re-quis)</td><td rowspan="2">Nonsafe Acknowledge required (Acquittement non sécurisé re-quis)</td><td rowspan="2">Spécifie le comportement de re-démarrage en cas de panne d’E/S.</td></tr>
+<tr><td>Safe Acknowledge required (Ac-quittement sécurisé requis)</td></tr>
+<tr><td rowspan="2">Acknowledge input for startup (Entrée d’acquittement pour le démarrage) (E)</td><td>Non sélectionné</td><td rowspan="2">Non sélectionné</td><td rowspan="2">Spécifie l’entrée digitale de sé-curité qui peut être associée à l’acquittement du démarrage.</td></tr>
+<tr><td>Safe Input (X33) (Entrée de sé-curité (X33))</td></tr>
+<tr><td rowspan="2">Triggering edge for startup ack-nowledge (Front de déclenche-ment pour acquitt. redém.) (F)</td><td>Rising edge (Front montant)</td><td rowspan="2">Rising edge (Front montant)</td><td rowspan="2">Spécifie le front pour l’acquittement des pannes d’E/S.</td></tr>
+<tr><td>Falling edge (Front descendant)</td></tr>
+<tr><td rowspan="3">Manual startup acknowledge (Acquittement démarrage ma-nuel) (G)</td><td>Direct restart (Redémarrage di-rect)</td><td rowspan="3">Direct restart (Redémarrage di-rect)</td><td rowspan="3">Spécifie le comportement de re-démarrage pour l’acquittement du démarrage.</td></tr>
+<tr><td>Nonsafe Acknowledge required (Acquittement non sécurisé re-quis)</td></tr>
+<tr><td>Safe Acknowledge required (Ac-quittement sécurisé requis)</td></tr>
+</table>
+</div>
 
 _1) Les paramètres sont identifiés par des lettres dans la section Safety configuration (Configuration de sécurité) de MyDrive® Insight. La lettre est indiquée entre parenthèses après le nom de chaque paramètre dans ce tableau._
 
@@ -60,10 +70,13 @@ _1) Les paramètres sont identifiés par des lettres dans la section Safety conf
 
 **Tableau 19: Paramètres de configuration des pannes**
 
-|**Nom du paramètre**<sup>(1)</sup>|**Sélections**|**Valeur par défaut**|**Description**|
-|---|---|---|---|
-|IO Fault mapping (Mappage des|STO|STO|Mappage de l’instance de dé-|
-|défauts d’E/S) (A)|Première instance de SS1||faut sur l’E/S.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong><sup>(1)</sup></th><th><strong>Sélections</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="2">IO Fault mapping (Mappage des défauts d’E/S) (A)</td><td>STO</td><td rowspan="2">STO</td><td rowspan="2">Mappage de l’instance de dé-faut sur l’E/S.</td></tr>
+<tr><td>Première instance de SS1</td></tr>
+</table>
+</div>
 
 _1) Les paramètres sont identifiés par des lettres dans la section Safety configuration (Configuration de sécurité) de MyDrive® Insight. La lettre est indiquée entre parenthèses après le nom de chaque paramètre dans ce tableau._
 
@@ -71,11 +84,13 @@ _1) Les paramètres sont identifiés par des lettres dans la section Safety conf
 
 **Tableau 20: Paramètres généraux de sécurité fonctionnelle**
 
-|**Nom du paramètre**<sup>(1)</sup>|**Sélections**|**Valeur par défaut**|**Description**|
-|---|---|---|---|
-|Safe fieldbus address (A)|1-65535|1|Adresse de l’appareil dans le<br>sous-système de bus de terrain<br>de sécurité.|
-|Safe fieldbus configuration (B)|FAUX/VRAI|FAUX|Spécifie si le bus de terrain de|
-||(CaseEnablednon cochée/co-<br>chée).|(CaseEnablednon cochée)|sécurité est activé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong><sup>(1)</sup></th><th><strong>Sélections</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Safe fieldbus address (A)</td><td>1-65535</td><td>1</td><td>Adresse de l’appareil dans le sous-système de bus de terrain de sécurité.</td></tr>
+<tr><td>Safe fieldbus configuration (B)</td><td>FAUX/VRAI<br>(Case Enabled non cochée/co-chée).</td><td>FAUX<br>(Case Enabled non cochée)</td><td>Spécifie si le bus de terrain de sécurité est activé.</td></tr>
+</table>
+</div>
 
 _1) Les paramètres sont identifiés par des lettres dans la section Safety configuration de MyDrive® Insight. La lettre est indiquée entre parenthèses après le nom de chaque paramètre dans ce tableau._
 
@@ -101,18 +116,21 @@ Le variateur démarre toujours dans un état de sécurité, qui est supprimé au
 
 **Tableau 21: Paramètres de la fonction STO**
 
-|**Nom du paramètre**<sup>(1)</sup>|**Sélections**|**Valeur par défaut**|**Description**|
-|---|---|---|---|
-|Activation configuration (Confi-<br>guration activation) (A)|De-energized (Function always<br>on) (Hors tension (fonction tou-<br>jours activée))|Safe Input (X31/X32) (Entrée de<br>sécurité (X31/X32))|Spécifie l’entrée digitale de sé-<br>curité qui peut être associée à<br>l’activation de la fonction de sé-|
-||Safe Input (X31/X32) (Entrée de<br>sécurité (X31/X32))||curité.|
-||Energized (Function always off)<br>(Sous tension (fonction toujours<br>désactivée))|||
-|Restart behavior for release of<br>STO (Comportement de redé-|Direct restart (Redémarrage di-<br>rect)|Direct restart (Redémarrage di-<br>rect)|Spécifie le comportement de re-<br>démarrage de la fonction STO.|
-|marrage pour libération de STO)<br>(B)|Nonsafe Acknowledge required<br>(Acquittement non sécurisé re-<br>quis)|||
-||Safe Acknowledge required (Ac-<br>quittement sécurisé requis)|||
-|Digital input assignment for|Non sélectionné|Non sélectionné|Spécifie l’entrée digitale de sé-|
-|STO restart acknowledge (At-<br>tribution d’une entrée digitale<br>pour l’acquitt. de redémarrage<br>STO) (C)|Safe Input (X31/X32) (Entrée de<br>sécurité (X31/X32))||curité qui peut être associée à<br>l’acquittement de redémarrage<br>de la fonction STO.|
-|Triggering edge for STO restart<br>acknowledge (Front de déclen-<br>chement pour acquitt. redém.|Rising edge (Front montant)<br>Falling edge (Front descendant)|Rising edge (Front montant)|Spécifie le changement sur<br>l’entrée digitale de sécurité, qui<br>est associée à l’acquittement du|
-|STO) (D)|||redémarrage de la fonction STO.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong><sup>(1)</sup></th><th><strong>Sélections</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="3">Activation configuration (Confi-guration activation) (A)</td><td>De-energized (Function always on) (Hors tension (fonction tou-jours activée))</td><td rowspan="3">Safe Input (X31/X32) (Entrée de sécurité (X31/X32))</td><td rowspan="3">Spécifie l’entrée digitale de sé-curité qui peut être associée à l’activation de la fonction de sé-curité.</td></tr>
+<tr><td>Safe Input (X31/X32) (Entrée de sécurité (X31/X32))</td></tr>
+<tr><td>Energized (Function always off) (Sous tension (fonction toujours désactivée))</td></tr>
+<tr><td rowspan="3">Restart behavior for release of STO (Comportement de redé-marrage pour libération de STO) (B)</td><td>Direct restart (Redémarrage di-rect)</td><td rowspan="3">Direct restart (Redémarrage di-rect)</td><td rowspan="3">Spécifie le comportement de re-démarrage de la fonction STO.</td></tr>
+<tr><td>Nonsafe Acknowledge required (Acquittement non sécurisé re-quis)</td></tr>
+<tr><td>Safe Acknowledge required (Ac-quittement sécurisé requis)</td></tr>
+<tr><td rowspan="2">Digital input assignment for STO restart acknowledge (At-tribution d’une entrée digitale pour l’acquitt. de redémarrage STO) (C)</td><td>Non sélectionné</td><td rowspan="2">Non sélectionné</td><td rowspan="2">Spécifie l’entrée digitale de sé-curité qui peut être associée à l’acquittement de redémarrage de la fonction STO.</td></tr>
+<tr><td>Safe Input (X31/X32) (Entrée de sécurité (X31/X32))</td></tr>
+<tr><td rowspan="2">Triggering edge for STO restart acknowledge (Front de déclen-chement pour acquitt. redém. STO) (D)</td><td>Rising edge (Front montant)</td><td rowspan="2">Rising edge (Front montant)</td><td rowspan="2">Spécifie le changement sur l’entrée digitale de sécurité, qui est associée à l’acquittement du redémarrage de la fonction STO.</td></tr>
+<tr><td>Falling edge (Front descendant)</td></tr>
+</table>
+</div>
 
 _1) Les paramètres sont identifiés par des lettres dans la section Safety configuration (Configuration de sécurité) de MyDrive® Insight. La lettre est indiquée entre parenthèses après le nom de chaque paramètre dans ce tableau._
 
@@ -142,33 +160,39 @@ Les paramètres sont identifiés par des lettres dans la section _Configuration 
 
 **Tableau 22: Paramètres SS1**
 
-|**Nom du paramètre**|**Sélections**|**Valeur par défaut**|**Description**|
-|---|---|---|---|
-|**Instance SS1 1**||||
-|Activation configuration (Confi-<br>guration activation) (A)|De-energized (Function always<br>on) (Hors tension (fonction tou-<br>jours activée))|Energized (Function always off)<br>(Sous tension (fonction toujours<br>désactivée))|Spécifie l’entrée digitale de sé-<br>curité qui peut être associée à<br>l’activation de la fonction de sé-|
-||Safe Input (X31/X32) (Entrée de<br>sécurité (X31/X32))||curité.|
-||Energized (Function always off)<br>(Sous tension (fonction toujours<br>désactivée))|||
-|Maximum time (Durée maxi-<br>male) (B)|2-3 600 000 ms|2 ms|Durée maximale de la procé-<br>dure d’arrêt.|
-|Delay before monitoring (Tem-<br>porisation avant surveillance)<br>(C)<sup>(1)(1)</sup>|1-60 000 ms|1 ms|Durée pour ignorer la décéléra-<br>tion après l’activation de SS1.|
-|Delay to detect limited state<br>(Temporisation de détection de<br>l’état limité) (D)<sup>(1)</sup>|1-60 000 ms|1 ms|Durée pendant laquelle la vi-<br>tesse doit se trouver dans les li-<br>mites avant l’activation de l’état<br>final (activation anticipée).|
-|Deceleration limit (Limite de dé-<br>célération) (E)<sup>(1)</sup>|1/500 tours/(s*s)|0|Limite de la décélération.<br>a_SS1 = 0 signifie « Pas de sur-<br>veillance de décélération ».|
-|Limit for the Speed (Limite de<br>vitesse) (F)<sup>(1)</sup>|2^-16 tours/s|1|La limite dans laquelle la vitesse<br>est acceptée comme 0.|
-|**Instance SS1 2**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong></th><th><strong>Sélections</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td colspan="4"><strong>Instance SS1 1</strong></td></tr>
+<tr><td rowspan="3">Activation configuration (Confi-guration activation) (A)</td><td>De-energized (Function always on) (Hors tension (fonction tou-jours activée))</td><td rowspan="3">Energized (Function always off) (Sous tension (fonction toujours désactivée))</td><td rowspan="3">Spécifie l’entrée digitale de sé-curité qui peut être associée à l’activation de la fonction de sé-curité.</td></tr>
+<tr><td>Safe Input (X31/X32) (Entrée de sécurité (X31/X32))</td></tr>
+<tr><td>Energized (Function always off) (Sous tension (fonction toujours désactivée))</td></tr>
+<tr><td>Maximum time (Durée maxi-male) (B)</td><td>2-3 600 000 ms</td><td>2 ms</td><td>Durée maximale de la procé-dure d’arrêt.</td></tr>
+<tr><td>Delay before monitoring (Tem-porisation avant surveillance) (C)<sup>(1)(1)</sup></td><td>1-60 000 ms</td><td>1 ms</td><td>Durée pour ignorer la décéléra-tion après l’activation de SS1.</td></tr>
+<tr><td>Delay to detect limited state (Temporisation de détection de l’état limité) (D)<sup>(1)</sup></td><td>1-60 000 ms</td><td>1 ms</td><td>Durée pendant laquelle la vi-tesse doit se trouver dans les li-mites avant l’activation de l’état final (activation anticipée).</td></tr>
+<tr><td>Deceleration limit (Limite de dé-célération) (E)<sup>(1)</sup></td><td>1/500 tours/(s*s)</td><td>0</td><td>Limite de la décélération.<br>a_SS1 = 0 signifie « Pas de sur-veillance de décélération ».</td></tr>
+<tr><td>Limit for the Speed (Limite de vitesse) (F)<sup>(1)</sup></td><td>2^-16 tours/s</td><td>1</td><td>La limite dans laquelle la vitesse est acceptée comme 0.</td></tr>
+<tr><td colspan="4"><strong>Instance SS1 2</strong></td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 
 **Tableau 22: Paramètres SS1 -** (suite)
 
-|**Nom du paramètre**|**Sélections**|**Valeur par défaut**|**Description**|
-|---|---|---|---|
-|Activation configuration (Confi-<br>guration activation) (A)|De-energized (Function always<br>on) (Hors tension (fonction tou-<br>jours activée))|Energized (Function always off)<br>(Sous tension (fonction toujours<br>désactivée))|Spécifie l’entrée digitale de sé-<br>curité qui peut être associée à<br>l’activation de la fonction de sé-|
-||Safe Input (X31/X32) (Entrée de<br>sécurité (X31/X32))||curité.|
-||Energized (Function always off)<br>(Sous tension (fonction toujours<br>désactivée))|||
-|Maximum time (Durée maxi-<br>male) (B)|2-3 600 000 ms|2 ms|Durée maximale de la procé-<br>dure d’arrêt.|
-|Delay before monitoring (Tem-<br>porisation avant surveillance)<br>(C)<sup>(1)</sup>|1-60 000 ms|1 ms|Durée pour ignorer la décéléra-<br>tion après l’activation de SS1.|
-|Delay to detect limited state<br>(Temporisation de détection de<br>l’état limité) (D)<sup>(1)</sup>|1-60 000 ms|1 ms|Durée pendant laquelle la vi-<br>tesse doit se trouver dans les li-<br>mites avant l’activation de l’état<br>final (activation anticipée).|
-|Deceleration limit (Limite de dé-<br>célération) (E)<sup>(1)</sup>|1/500 tours/(s*s)|0|Limite de la décélération.<br>a_SS1 = 0 signifie « Pas de sur-<br>veillance de décélération ».|
-|Limit for the Speed (Limite de<br>vitesse) (F)<sup>(1)</sup>|2^-16 tours/s|1|La limite dans laquelle la vitesse<br>est acceptée comme 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong></th><th><strong>Sélections</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="3">Activation configuration (Confi-guration activation) (A)</td><td>De-energized (Function always on) (Hors tension (fonction tou-jours activée))</td><td rowspan="3">Energized (Function always off) (Sous tension (fonction toujours désactivée))</td><td rowspan="3">Spécifie l’entrée digitale de sé-curité qui peut être associée à l’activation de la fonction de sé-curité.</td></tr>
+<tr><td>Safe Input (X31/X32) (Entrée de sécurité (X31/X32))</td></tr>
+<tr><td>Energized (Function always off) (Sous tension (fonction toujours désactivée))</td></tr>
+<tr><td>Maximum time (Durée maxi-male) (B)</td><td>2-3 600 000 ms</td><td>2 ms</td><td>Durée maximale de la procé-dure d’arrêt.</td></tr>
+<tr><td>Delay before monitoring (Tem-porisation avant surveillance) (C)<sup>(1)</sup></td><td>1-60 000 ms</td><td>1 ms</td><td>Durée pour ignorer la décéléra-tion après l’activation de SS1.</td></tr>
+<tr><td>Delay to detect limited state (Temporisation de détection de l’état limité) (D)<sup>(1)</sup></td><td>1-60 000 ms</td><td>1 ms</td><td>Durée pendant laquelle la vi-tesse doit se trouver dans les li-mites avant l’activation de l’état final (activation anticipée).</td></tr>
+<tr><td>Deceleration limit (Limite de dé-célération) (E)<sup>(1)</sup></td><td>1/500 tours/(s*s)</td><td>0</td><td>Limite de la décélération.<br>a_SS1 = 0 signifie « Pas de sur-veillance de décélération ».</td></tr>
+<tr><td>Limit for the Speed (Limite de vitesse) (F)<sup>(1)</sup></td><td>2^-16 tours/s</td><td>1</td><td>La limite dans laquelle la vitesse est acceptée comme 0.</td></tr>
+</table>
+</div>
 
 _1) Les paramètres C-F ne peuvent pas être configurés pour SS1-t._
 

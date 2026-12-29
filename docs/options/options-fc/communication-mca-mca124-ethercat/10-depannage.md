@@ -42,12 +42,13 @@ Contrôle 4 : quelle est la valeur du paramètre 12-59 ?Le par. 12-59 EtherCAT S
 
 ![](_img/p0046-10.png){width=308px}
 
-|15-61 Version logicielle option|Fichier XML|
-|---|---|
-|1.x|Danfoss_FC_series_ECAT_00|
-||1.XML|
-|1.x ou 2.x|Danfoss_FC_series_ECAT_00|
-||20.XML|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>15-61 Version logicielle option</td><td>Fichier XML</td></tr>
+<tr><td>1.x</td><td>Danfoss_FC_series_ECAT_00 1.XML</td></tr>
+<tr><td>1.x ou 2.x</td><td>Danfoss_FC_series_ECAT_00 20.XML</td></tr>
+</table>
+</div>
 
 Tableau 10.3
 
@@ -73,45 +74,57 @@ Si [0] Entrée dig. est sélectionné, les bornes contrôlent les fonctions de r
 
 Les fonctions Roue libre, Arrêt rapide et Freinage par injection de courant continu sont actives en cas de logique 0.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|0|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 10.4 [0] Entrée dig.
 
 Si [1] Communication série est sélectionné, les commandes sont activées seulement si elles sont transmises par la communication série.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 10.5 [1] Communication série
 
 Si [2] Digital et bus est sélectionné, les deux signaux doivent être activés pour exécuter la fonction.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|0|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 10.6 [2] Digital et bus
 
 Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la fonction.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|0|1|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|0|Roue libre/Freinage par injection<br>de courant continu/Arrêt rapide|
-|1|1|Pas de roue libre/Freinage par<br>injection de courant continu/Arrêt<br>rapide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>0</td><td>1</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>0</td><td>Roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+<tr><td>1</td><td>1</td><td>Pas de roue libre/Freinage par injection de courant continu/Arrêt rapide</td></tr>
+</table>
+</div>
 
 Tableau 10.7 [3] Digital ou bus
 
@@ -119,34 +132,43 @@ Effet du mode de contrôle sur la fonction des par. 8-53 Sélect.dém. et 8-54 S
 
 Si [0] Entrée dig. est sélectionné, les bornes contrôlent les fonctions de démarrage et d'inversion.
 
-|Borne|Bit 06/15|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Arrêt/Sens anti-horaire|
-|1|0|Démarrage/Sens horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 06/15</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 Tableau 10.8 [0] Entrée dig.
 
 Si [1] Communication série est sélectionné, les commandes sont activées seulement si elles sont transmises par la communication série.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Démarrage/Sens horaire|
-|1|0|Arrêt/Sens anti-horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 **Tableau 10.9 [1] Communication série**
 
 Si [2] Digital et bus est sélectionné, les deux signaux doivent être activés pour exécuter la fonction.
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Arrêt/Sens anti-horaire|
-|1|0|Arrêt/Sens anti-horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 Tableau 10.10 [2] Digital et bus
 
@@ -156,12 +178,15 @@ Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la
 
 #### Dépannage
 
-|Borne|Bit 02/03/04|Fonction|
-|---|---|---|
-|0|0|Arrêt/Sens anti-horaire|
-|0|1|Démarrage/Sens horaire|
-|1|0|Démarrage/Sens horaire|
-|1|1|Démarrage/Sens horaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Borne</td><td>Bit 02/03/04</td><td>Fonction</td></tr>
+<tr><td>0</td><td>0</td><td>Arrêt/Sens anti-horaire</td></tr>
+<tr><td>0</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>0</td><td>Démarrage/Sens horaire</td></tr>
+<tr><td>1</td><td>1</td><td>Démarrage/Sens horaire</td></tr>
+</table>
+</div>
 
 Tableau 10.11 [3] Digital ou bus
 
@@ -181,25 +206,28 @@ Tableau 10.13 [1] Communication série
 
 Si [2] Digital et bus est sélectionné, les deux signaux doivent être activés pour exécuter la fonction.
 
-|Borne||Bit 00/|01, 13/14|Fonction|
-|---|---|---|---|---|
-|Msb|Lsb|Msb|Lsb|Réf.prédéfinie, N°process|
-|0|0|0|0|1|
-|0|0|0|1|1|
-|0|0|1|0|1|
-|0|0|1|1|1|
-|0|1|0|0|1|
-|0|1|0|1|2|
-|0|1|1|0|1|
-|0|1|1|1|2|
-|1|0|0|0|1|
-|1|0|0|1|1|
-|1|0|1|0|3|
-|1|0|1|1|3|
-|1|1|0|0|1|
-|1|1|0|1|2|
-|1|1|1|0|3|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Borne</td><td colspan="2">Bit 00/01, 13/14</td><td>Fonction</td></tr>
+<tr><td>Msb</td><td>Lsb</td><td>Msb</td><td>Lsb</td><td>Réf. prédéfinie, N° process</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 Tableau 10.14 [2] Digital et bus
 
@@ -229,94 +257,124 @@ Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la
 
 ### 10.1.5 Mots d'alarme et d'avertissement
 
-||||||00008000<br>00010000<br>00020000||47<br>32<br>33|AMA pas OK<br>Déf zéro signal<br>Erreur interne||50<br>2<br>38|
-|---|---|---|---|---|---|---|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>00008000</td><td>47</td><td>AMA pas OK</td><td>50</td></tr>
+<tr><td>00010000</td><td>32</td><td>Déf zéro signal</td><td>2</td></tr>
+<tr><td>00020000</td><td>33</td><td>Erreur interne</td><td>38</td></tr>
+</table>
+</div>
 
 Les mot d'alarme, mot d'avertissement et mot d'avertissement EtherCAT sont présentés à l'écran au format hexadécimal. En présence de plusieurs avertissements ou alarmes, leur total est affiché. Les mots d'avertissement, d'alarme et d'alarme EtherCAT peuvent également être affichés via le bus série aux par. 16-90 Mot d'alarme, 16-92 Mot avertis. et 12-59 EtherCAT Status.
 
-||||||00040000<br>00080000<br>00100000<br>00200000<br>00400000<br>00800000<br>01000000<br>02000000<br>04000000<br>08000000<br>10000000<br>20000000<br>40000000<br>80000000||34<br>35<br>36<br>37<br>38<br>39<br>24<br>25<br>26<br>27<br>28<br>29<br>30<br>31|Frein surcharge<br>Phase U abs.<br>Phase V abs.<br>Phase W abs.<br>Défaut communication<br>bus<br>Panne alimentation 24 V<br>Défaut secteur<br>Panne alimentation 1,8 V<br>Court-circuit résistance de<br>freinage<br>Panne hacheur de<br>freinage<br>Modif. option<br>Init. variateur<br>Arrêt de sécurité<br>Frein mécanique bas||26<br>30<br>31<br>32<br>34<br>47<br>36<br>48<br>25<br>27<br>67<br>80<br>68<br>63|
-|---|---|---|---|---|---|---|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>00040000</td><td>34</td><td>Frein surcharge</td><td>26</td></tr>
+<tr><td>00080000</td><td>35</td><td>Phase U abs.</td><td>30</td></tr>
+<tr><td>00100000</td><td>36</td><td>Phase V abs.</td><td>31</td></tr>
+<tr><td>00200000</td><td>37</td><td>Phase W abs.</td><td>32</td></tr>
+<tr><td>00400000</td><td>38</td><td>Défaut communication<br>bus</td><td>34</td></tr>
+<tr><td>00800000</td><td>39</td><td>Panne alimentation 24 V</td><td>47</td></tr>
+<tr><td>01000000</td><td>24</td><td>Défaut secteur</td><td>36</td></tr>
+<tr><td>02000000</td><td>25</td><td>Panne alimentation 1,8 V</td><td>48</td></tr>
+<tr><td>04000000</td><td>26</td><td>Court-circuit résistance de freinage</td><td>25</td></tr>
+<tr><td>08000000</td><td>27</td><td>Panne hacheur de<br>freinage</td><td>27</td></tr>
+<tr><td>10000000</td><td>28</td><td>Modif. option</td><td>67</td></tr>
+<tr><td>20000000</td><td>29</td><td>Init. variateur</td><td>80</td></tr>
+<tr><td>40000000</td><td>30</td><td>Arrêt de sécurité</td><td>68</td></tr>
+<tr><td>80000000</td><td>31</td><td>Frein mécanique bas</td><td>63</td></tr>
+</table>
+</div>
 
 Tableau 10.16 FC 301/FC 302
 
 <span id="page-50"></span>
 
-|Bit (Hex)|Bit de<br>diagnostic<br>de l'unité|Mot d'avertissement<br>(16-92 Mot avertis.)|N° alarme|
-|---|---|---|---|
-|00000001|112|Ctrl freinage|28|
-|00000002|113|Surtempérature carte de<br>puissance|29|
-|00000004|114|Défaut de mise à la terre|14|
-|00000008|115|Carte de commande|65|
-|00000010|116|Reset dépas. temps|18|
-|00000020|117|Surcourant|13|
-|00000040|118|Limite de couple|12|
-|00000080|119|Surchauffe therm. mot.|11|
-|00000100|104|Surchauffe mot.|10|
-|00000200|105|Surcharge onduleur|9|
-|00000400|106|Soustension CC|8|
-|00000800|107|Surtension CC|7|
-|00001000|108|Tension CC bus basse|6|
-|00002000|109|Tension DC bus élevée|5|
-|00004000|110|Pertephase secteur|4|
-|00008000|111|Pas de moteur|3|
-|00010000|96|Déf zéro signal|2|
-|00020000|97|10 V bas|1|
-|00040000|98|Frein surcharge|26|
-|00080000|99|Court-circuit résistance de<br>freinage|25|
-|00100000|100|Panne hacheur de freinage|27|
-|00200000|101|Limite Vit.|49|
-|00400000|102|Défaut communication bus|34|
-|00800000|103|Panne alimentation 24 V|47|
-|01000000|88|Défaut secteur|36|
-|02000000|89|Limite de courant|59|
-|04000000|90|Temp. basse|66|
-|08000000|91|Limite tension|64|
-|10000000|92|Perte codeur|61|
-|20000000|93|Limite fréquence de sortie|62|
-|40000000|94|Inutilisé|-|
-|80000000|95|Mot d'avertissement 2<br>(mot d'état élargi)|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit (Hex)</td><td>Bit de diagnostic de l'unité</td><td>Mot d'avertissement (16-92 Mot avertis.)</td><td>N° alarme</td></tr>
+<tr><td>00000001</td><td>112</td><td>Ctrl freinage</td><td>28</td></tr>
+<tr><td>00000002</td><td>113</td><td>Surtempérature carte de puissance</td><td>29</td></tr>
+<tr><td>00000004</td><td>114</td><td>Défaut de mise à la terre</td><td>14</td></tr>
+<tr><td>00000008</td><td>115</td><td>Carte de commande</td><td>65</td></tr>
+<tr><td>00000010</td><td>116</td><td>Reset dépas. temps</td><td>18</td></tr>
+<tr><td>00000020</td><td>117</td><td>Surcourant</td><td>13</td></tr>
+<tr><td>00000040</td><td>118</td><td>Limite de couple</td><td>12</td></tr>
+<tr><td>00000080</td><td>119</td><td>Surchauffe therm. mot.</td><td>11</td></tr>
+<tr><td>00000100</td><td>104</td><td>Surchauffe mot.</td><td>10</td></tr>
+<tr><td>00000200</td><td>105</td><td>Surcharge onduleur</td><td>9</td></tr>
+<tr><td>00000400</td><td>106</td><td>Soustension CC</td><td>8</td></tr>
+<tr><td>00000800</td><td>107</td><td>Surtension CC</td><td>7</td></tr>
+<tr><td>00001000</td><td>108</td><td>Tension CC bus basse</td><td>6</td></tr>
+<tr><td>00002000</td><td>109</td><td>Tension DC bus élevée</td><td>5</td></tr>
+<tr><td>00004000</td><td>110</td><td>Perte phase secteur</td><td>4</td></tr>
+<tr><td>00008000</td><td>111</td><td>Pas de moteur</td><td>3</td></tr>
+<tr><td>00010000</td><td>96</td><td>Déf zéro signal</td><td>2</td></tr>
+<tr><td>00020000</td><td>97</td><td>10 V bas</td><td>1</td></tr>
+<tr><td>00040000</td><td>98</td><td>Frein surcharge</td><td>26</td></tr>
+<tr><td>00080000</td><td>99</td><td>Court-circuit résistance de freinage</td><td>25</td></tr>
+<tr><td>00100000</td><td>100</td><td>Panne hacheur de freinage</td><td>27</td></tr>
+<tr><td>00200000</td><td>101</td><td>Limite Vit.</td><td>49</td></tr>
+<tr><td>00400000</td><td>102</td><td>Défaut communication bus</td><td>34</td></tr>
+<tr><td>00800000</td><td>103</td><td>Panne alimentation 24 V</td><td>47</td></tr>
+<tr><td>01000000</td><td>88</td><td>Défaut secteur</td><td>36</td></tr>
+<tr><td>02000000</td><td>89</td><td>Limite de courant</td><td>59</td></tr>
+<tr><td>04000000</td><td>90</td><td>Temp. basse</td><td>66</td></tr>
+<tr><td>08000000</td><td>91</td><td>Limite tension</td><td>64</td></tr>
+<tr><td>10000000</td><td>92</td><td>Perte codeur</td><td>61</td></tr>
+<tr><td>20000000</td><td>93</td><td>Limite fréquence de sortie</td><td>62</td></tr>
+<tr><td>40000000</td><td>94</td><td>Inutilisé</td><td>-</td></tr>
+<tr><td>80000000</td><td>95</td><td>Mot d'avertissement 2 (mot d'état élargi)</td><td>-</td></tr>
+</table>
+</div>
 
 Tableau 10.17 FC 301/FC 302
 
-|Bit (Hex)|Bit de<br>diagnostic<br>de l'unité|Mot avertis. PROFIBUS (9-53 Mot d'aver-<br>tissement profibus.)|
-|---|---|---|
-|00000001|160|La connexion avec le maître DP n'est<br>pas ok|
-|00000002|161|Inutilisé|
-|00000004|162|Le FDL (couche de liaison de données<br>du bus de terrain) n'estpas ok|
-|00000008|163|Commande d'effacement de données<br>reçue|
-|00000010|164|Valeur effective non actualisée|
-|00000020|165|Recherche vitesse de transmission|
-|00000040|166|Le PROFIBUS ASIC ne transmetpas|
-|00000080|167|L'initialisation du PROFIBUS est<br>incorrecte|
-|00000100|152|Le variateur s'arrête|
-|00000200|153|Erreur CAN interne|
-|00000400|154|Données de configuration erronées en<br>provenance du PLC|
-|00000800|155|ID incorrecte transmisepar le PLC|
-|00001000|156|Une erreur interne s'estproduite|
-|00002000|157|Non configuré|
-|00004000|158|Temporisation active|
-|00008000|159|Avertissement 34 actif|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit (Hex)</td><td>Bit de diagnostic de l'unité</td><td>Mot avertis. PROFIBUS (9-53 Mot d'aver-tissement profibus.)</td></tr>
+<tr><td>00000001</td><td>160</td><td>La connexion avec le maître DP n'est pas ok</td></tr>
+<tr><td>00000002</td><td>161</td><td>Inutilisé</td></tr>
+<tr><td>00000004</td><td>162</td><td>Le FDL (couche de liaison de données du bus de terrain) n'est pas ok</td></tr>
+<tr><td>00000008</td><td>163</td><td>Commande d'effacement de données reçue</td></tr>
+<tr><td>00000010</td><td>164</td><td>Valeur effective non actualisée</td></tr>
+<tr><td>00000020</td><td>165</td><td>Recherche vitesse de transmission</td></tr>
+<tr><td>00000040</td><td>166</td><td>Le PROFIBUS ASIC ne transmet pas</td></tr>
+<tr><td>00000080</td><td>167</td><td>L'initialisation du PROFIBUS est incorrecte</td></tr>
+<tr><td>00000100</td><td>152</td><td>Le variateur s'arrête</td></tr>
+<tr><td>00000200</td><td>153</td><td>Erreur CAN interne</td></tr>
+<tr><td>00000400</td><td>154</td><td>Données de configuration erronées en provenance du PLC</td></tr>
+<tr><td>00000800</td><td>155</td><td>ID incorrecte transmise par le PLC</td></tr>
+<tr><td>00001000</td><td>156</td><td>Une erreur interne s'est produite</td></tr>
+<tr><td>00002000</td><td>157</td><td>Non configuré</td></tr>
+<tr><td>00004000</td><td>158</td><td>Temporisation active</td></tr>
+<tr><td>00008000</td><td>159</td><td>Avertissement 34 actif</td></tr>
+</table>
+</div>
 
 Tableau 10.18 FC 301/FC 302
 
-|Bit (Hex)|Impulsion démarrage (16-84 Impulsion démarrage)|
-|---|---|
-|00000001|Paramétrage ok|
-|00000002|Configuration ok|
-|00000004|Mode d'effacement actif|
-|00000008|Recherche vitesse de transmission|
-|00000010|Attente deparamétrage|
-|00000020|Attente de configuration|
-|00000040|Dans l'échange de données|
-|00000080|Inutilisé|
-|00000100|Inutilisé|
-|00000200|Inutilisé|
-|00000400|Inutilisé|
-|00000800|MCL2/1 connecté|
-|00001000|MCL2/2 connecté|
-|00002000|MCL2/3 connecté|
-|00004000|Transport de données actif|
-|00008000|Inutilisé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit (Hex)</td><td>Impulsion démarrage (16-84 Impulsion démarrage)</td></tr>
+<tr><td>00000001</td><td>Paramétrage ok</td></tr>
+<tr><td>00000002</td><td>Configuration ok</td></tr>
+<tr><td>00000004</td><td>Mode d'effacement actif</td></tr>
+<tr><td>00000008</td><td>Recherche vitesse de transmission</td></tr>
+<tr><td>00000010</td><td>Attente de paramétrage</td></tr>
+<tr><td>00000020</td><td>Attente de configuration</td></tr>
+<tr><td>00000040</td><td>Dans l'échange de données</td></tr>
+<tr><td>00000080</td><td>Inutilisé</td></tr>
+<tr><td>00000100</td><td>Inutilisé</td></tr>
+<tr><td>00000200</td><td>Inutilisé</td></tr>
+<tr><td>00000400</td><td>Inutilisé</td></tr>
+<tr><td>00000800</td><td>MCL2/1 connecté</td></tr>
+<tr><td>00001000</td><td>MCL2/2 connecté</td></tr>
+<tr><td>00002000</td><td>MCL2/3 connecté</td></tr>
+<tr><td>00004000</td><td>Transport de données actif</td></tr>
+<tr><td>00008000</td><td>Inutilisé</td></tr>
+</table>
+</div>
 
 Tableau 10.19 FC 301/FC 302
 

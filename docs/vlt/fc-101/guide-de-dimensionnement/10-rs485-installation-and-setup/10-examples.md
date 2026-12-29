@@ -18,15 +18,18 @@ The query telegram specifies the starting coil and quantity of coils to be read.
 
 **Table 62: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|01 (read coils)|
-|Starting address HI|00|
-|Starting address LO|20 (32 decimals) coil 33|
-|Number of points HI|00|
-|Number of points LO|10 (16 decimals)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>01 (read coils)</td></tr>
+<tr><td>Starting address HI</td><td>00</td></tr>
+<tr><td>Starting address LO</td><td>20 (32 decimals) coil 33</td></tr>
+<tr><td>Number of points HI</td><td>00</td></tr>
+<tr><td>Number of points LO</td><td>10 (16 decimals)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### Response
 
@@ -36,14 +39,17 @@ If the returned coil quantity is not a multiple of 8, the remaining bits in the 
 
 **Table 63: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|01 (read coils)|
-|Byte count|02 (2 bytes of data)|
-|Data (coils 40–33)|07|
-|Data (coils 48–41)|06 (STW = 0607hex)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>01 (read coils)</td></tr>
+<tr><td>Byte count</td><td>02 (2 bytes of data)</td></tr>
+<tr><td>Data (coils 40–33)</td><td>07</td></tr>
+<tr><td>Data (coils 48–41)</td><td>06 (STW = 0607hex)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 **NOTICE**
 
@@ -61,22 +67,28 @@ The query telegram specifies the coil 65 (parameter write control) to be forced.
 
 **Table 64: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|05 (write single coil)|
-|Coil address HI|00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>05 (write single coil)</td></tr>
+<tr><td>Coil address HI</td><td>00</td></tr>
+</table>
+</div>
 
 <span id="page-123"></span>
 
 **Table 64: Query - (continued)**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Coil address LO|40 (64 decimal) Coil 65|
-|Force data HI|FF|
-|Force data LO|00 (FF 00 = ON)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Coil address LO</td><td>40 (64 decimal) Coil 65</td></tr>
+<tr><td>Force data HI</td><td>FF</td></tr>
+<tr><td>Force data LO</td><td>00 (FF 00 = ON)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### Response
 
@@ -84,15 +96,18 @@ The normal response is an echo of the query, returned after the coil state has b
 
 **Table 65: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|05|
-|Force data HI|FF|
-|Force data LO|00|
-|Quantity of coils HI|00|
-|Quantity of coils LO|01|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>05</td></tr>
+<tr><td>Force data HI</td><td>FF</td></tr>
+<tr><td>Force data LO</td><td>00</td></tr>
+<tr><td>Quantity of coils HI</td><td>00</td></tr>
+<tr><td>Quantity of coils LO</td><td>01</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ## 10.10.4 Force/Write Multiple Coils (0F hex)
 
@@ -112,25 +127,31 @@ The query telegram specifies the coils 17–32 (speed setpoint) to be forced.
 
 **Table 66: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|0F (write multiple coils)|
-|Coil address HI|00|
-|Coil address LO|10 (coil address 17)|
-|Quantity of coils HI|00|
-|Quantity of coils LO|10 (16 coils)|
-|Byte count|02|
-|Force data HI (Coils 8–1)|20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>0F (write multiple coils)</td></tr>
+<tr><td>Coil address HI</td><td>00</td></tr>
+<tr><td>Coil address LO</td><td>10 (coil address 17)</td></tr>
+<tr><td>Quantity of coils HI</td><td>00</td></tr>
+<tr><td>Quantity of coils LO</td><td>10 (16 coils)</td></tr>
+<tr><td>Byte count</td><td>02</td></tr>
+<tr><td>Force data HI (Coils 8–1)</td><td>20</td></tr>
+</table>
+</div>
 
 <span id="page-124"></span>
 
 **Table 66: Query - (continued)**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Force data LO (Coils 16–9)|00 (reference = 2000 hex)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Force data LO (Coils 16–9)</td><td>00 (reference = 2000 hex)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### Response
 
@@ -138,15 +159,18 @@ The normal response returns the follower address, function code, starting addres
 
 **Table 67: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|0F (write multiple coils)|
-|Coil address HI|00|
-|Coil address LO|10 (coil address 17)|
-|Quantity of coils HI|00|
-|Quantity of coils LO|10 (16 coils)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>0F (write multiple coils)</td></tr>
+<tr><td>Coil address HI</td><td>00</td></tr>
+<tr><td>Coil address LO</td><td>10 (coil address 17)</td></tr>
+<tr><td>Quantity of coils HI</td><td>00</td></tr>
+<tr><td>Quantity of coils LO</td><td>10 (16 coils)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ## 10.10.5 Read Holding Registers (03 hex)
 
@@ -162,15 +186,18 @@ Example: Read parameter 3-03 Maximum Reference, register 03030.
 
 **Table 68: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|03 (Read holding registers)|
-|Starting address HI|0B (Register address 3029)|
-|Starting address LO|D5 (Register address 3029)|
-|Number of points HI|00|
-|Number of points LO|02 – (parameter3-03 Maximum Referenceis 32 bits long, that is, 2<br>registers)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>03 (Read holding registers)</td></tr>
+<tr><td>Starting address HI</td><td>0B (Register address 3029)</td></tr>
+<tr><td>Starting address LO</td><td>D5 (Register address 3029)</td></tr>
+<tr><td>Number of points HI</td><td>00</td></tr>
+<tr><td>Number of points LO</td><td>02 – (parameter 3-03 Maximum Reference is 32 bits long, that is, 2 registers)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### Response
 
@@ -182,16 +209,19 @@ Example: hex 000088B8 = 35.000 = 35 Hz.
 
 **Table 69: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|03|
-|Byte count|04|
-|Data HI (register 3030)|00|
-|Data LO (register 3030)|16|
-|Data HI (register 3031)|E3|
-|Data LO (register 3031)|60|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>03</td></tr>
+<tr><td>Byte count</td><td>04</td></tr>
+<tr><td>Data HI (register 3030)</td><td>00</td></tr>
+<tr><td>Data LO (register 3030)</td><td>16</td></tr>
+<tr><td>Data HI (register 3031)</td><td>E3</td></tr>
+<tr><td>Data LO (register 3031)</td><td>60</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ## 10.10.6 Preset Single Register (06 hex)
 
@@ -207,15 +237,18 @@ Example: Write to parameter 1-00 Configuration Mode, register 1000.
 
 **Table 70: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|06|
-|Register address HI|03 (register address 999)|
-|Register address LO|E7 (register address 999)|
-|Preset data HI|00|
-|Preset data LO|01|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>06</td></tr>
+<tr><td>Register address HI</td><td>03 (register address 999)</td></tr>
+<tr><td>Register address LO</td><td>E7 (register address 999)</td></tr>
+<tr><td>Preset data HI</td><td>00</td></tr>
+<tr><td>Preset data LO</td><td>01</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### Response
 
@@ -223,15 +256,18 @@ The normal response is an echo of the query, returned after the register content
 
 **Table 71: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|06|
-|Register address HI|03|
-|Register address LO|E7|
-|Preset data HI|00|
-|Preset data LO|01|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>06</td></tr>
+<tr><td>Register address HI</td><td>03</td></tr>
+<tr><td>Register address LO</td><td>E7</td></tr>
+<tr><td>Preset data HI</td><td>00</td></tr>
+<tr><td>Preset data LO</td><td>01</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-126"></span>
 
@@ -247,20 +283,23 @@ The query telegram specifies the register references to be preset. Register addr
 
 **Table 72: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|10|
-|Starting address HI|04|
-|Starting address LO|07|
-|Number of registers HI|00|
-|Number of registers LO|02|
-|Byte count|04|
-|Write data HI (Register 4: 1049)|00|
-|Write data LO (Register 4: 1049)|00|
-|Write data HI (Register 4: 1050)|02|
-|Write data LO (Register 4: 1050)|E2|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>10</td></tr>
+<tr><td>Starting address HI</td><td>04</td></tr>
+<tr><td>Starting address LO</td><td>07</td></tr>
+<tr><td>Number of registers HI</td><td>00</td></tr>
+<tr><td>Number of registers LO</td><td>02</td></tr>
+<tr><td>Byte count</td><td>04</td></tr>
+<tr><td>Write data HI (Register 4: 1049)</td><td>00</td></tr>
+<tr><td>Write data LO (Register 4: 1049)</td><td>00</td></tr>
+<tr><td>Write data HI (Register 4: 1050)</td><td>02</td></tr>
+<tr><td>Write data LO (Register 4: 1050)</td><td>E2</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### Response
 
@@ -268,15 +307,18 @@ The normal response returns the follower address, function code, starting addres
 
 **Table 73: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|10|
-|Starting address HI|04|
-|Starting address LO|19|
-|Number of registers HI|00|
-|Number of registers LO|02|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>10</td></tr>
+<tr><td>Starting address HI</td><td>04</td></tr>
+<tr><td>Starting address LO</td><td>19</td></tr>
+<tr><td>Number of registers HI</td><td>00</td></tr>
+<tr><td>Number of registers LO</td><td>02</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ## 10.10.8 Read/Write Multiple Registers (17 hex)
 
@@ -292,24 +334,27 @@ The query message specifies the starting address and number of holding registers
 
 **Table 74: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|17|
-|Reading starting address HI|0B (Register address 3029)|
-|Reading starting address LO|D5 (Register address 3029)|
-|Quantity to read HI|00|
-|Quantity to read LO|02 (Parameter3-03 Maximum Referenceis 32 bits long, that is, 2<br>registers)|
-|Write starting address HI|04 (Register address 1239)|
-|Write starting address LO|D7 (Register address 1239)|
-|Quantity to write HI|00|
-|Quantity to write LO|02|
-|Write byte count|04|
-|Write registers value HI|00|
-|Write registers value LO|00|
-|Write registers value HI|02|
-|Write registers value LO|OE|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>17</td></tr>
+<tr><td>Reading starting address HI</td><td>0B (Register address 3029)</td></tr>
+<tr><td>Reading starting address LO</td><td>D5 (Register address 3029)</td></tr>
+<tr><td>Quantity to read HI</td><td>00</td></tr>
+<tr><td>Quantity to read LO</td><td>02 (Parameter 3-03 Maximum Reference is 32 bits long, that is, 2 registers)</td></tr>
+<tr><td>Write starting address HI</td><td>04 (Register address 1239)</td></tr>
+<tr><td>Write starting address LO</td><td>D7 (Register address 1239)</td></tr>
+<tr><td>Quantity to write HI</td><td>00</td></tr>
+<tr><td>Quantity to write LO</td><td>02</td></tr>
+<tr><td>Write byte count</td><td>04</td></tr>
+<tr><td>Write registers value HI</td><td>00</td></tr>
+<tr><td>Write registers value LO</td><td>00</td></tr>
+<tr><td>Write registers value HI</td><td>02</td></tr>
+<tr><td>Write registers value LO</td><td>OE</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -317,15 +362,18 @@ The normal response contains the data from the group of registers that were read
 
 **Table 75: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|17|
-|Byte count|04|
-|Read registers value HI|00|
-|Read registers value LO|00|
-|Read registers value HI|C3|
-|Read registers value LO|50|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>17</td></tr>
+<tr><td>Byte count</td><td>04</td></tr>
+<tr><td>Read registers value HI</td><td>00</td></tr>
+<tr><td>Read registers value LO</td><td>00</td></tr>
+<tr><td>Read registers value HI</td><td>C3</td></tr>
+<tr><td>Read registers value LO</td><td>50</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-128"></span>

@@ -26,28 +26,31 @@ The fieldbus indicator LEDs are in the top right corner of the control panel and
 
 **Table 25: Fieldbus Indicator LED Functions**
 
-|**LED label**|**Color**|**Status**|**LED pattern**|**Description**|
-|---|---|---|---|---|
-|ST|Green|Initialization|Off|The device is in state INIT|
-|||Pre-operational|Blinking|The device is in state PRE-<br>OPERATIONAL|
-|||Safe-operational|Single flash|The device is in state SAFE-<br>OPERATIONAL|
-|||Operational|On|The device is in OPER-<br>ATIONAL|
-||Red/Green|Application watchdog time-<br>out|Red double flash in be-<br>tween green|Process data watchdog<br>timeout/EtherCAT watch-<br>dog timeout|
-|||Local error|Red single flash in between<br>green|EtherCAT state has been<br>changed autonomously|
-|||Invalid configuration|Blinking red/green with<br>50% duty cycle.|General configuration error|
-|X0|Green|X0 link activity|Off|No link|
-||||On|Link OK, no data|
-||||Blinking|Link OK, data communica-<br>tion|
-||Orange|X0 link speed|Off|No link or 10 Mbps link|
-||||On|100 Mbps link|
-|X1|Green|-|-|Link/activity status of the IN<br>port (X1)|
-|||Link, but no activity|On|Ethernet link established|
-|||Link and activity|Flickering|Ethernet link established<br>and active|
-|||-|Off|No Ethernet link|
-|X2|Green|-|-|Link/activity status of the<br>OUT port (X2)|
-|||Link, but no activity|On|Ethernet link established|
-|||Link and activity|Flickering|Ethernet link established<br>and active|
-|||-|Off|No Ethernet link|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Color</strong></th><th><strong>Status</strong></th><th><strong>LED pattern</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="7">ST</td><td rowspan="4">Green</td><td>Initialization</td><td>Off</td><td>The device is in state INIT</td></tr>
+<tr><td>Pre-operational</td><td>Blinking</td><td>The device is in state PRE-OPERATIONAL</td></tr>
+<tr><td>Safe-operational</td><td>Single flash</td><td>The device is in state SAFE-OPERATIONAL</td></tr>
+<tr><td>Operational</td><td>On</td><td>The device is in OPER-ATIONAL</td></tr>
+<tr><td rowspan="3">Red/Green</td><td>Application watchdog time-out</td><td>Red double flash in be-tween green</td><td>Process data watchdog timeout/EtherCAT watch-dog timeout</td></tr>
+<tr><td>Local error</td><td>Red single flash in between green</td><td>EtherCAT state has been changed autonomously</td></tr>
+<tr><td>Invalid configuration</td><td>Blinking red/green with 50% duty cycle.</td><td>General configuration error</td></tr>
+<tr><td rowspan="5">X0</td><td rowspan="3">Green</td><td rowspan="3">X0 link activity</td><td>Off</td><td>No link</td></tr>
+<tr><td>On</td><td>Link OK, no data</td></tr>
+<tr><td>Blinking</td><td>Link OK, data communica-tion</td></tr>
+<tr><td rowspan="2">Orange</td><td rowspan="2">X0 link speed</td><td>Off</td><td>No link or 10 Mbps link</td></tr>
+<tr><td>On</td><td>100 Mbps link</td></tr>
+<tr><td rowspan="4">X1</td><td rowspan="4">Green</td><td>-</td><td>-</td><td>Link/activity status of the IN port (X1)</td></tr>
+<tr><td>Link, but no activity</td><td>On</td><td>Ethernet link established</td></tr>
+<tr><td>Link and activity</td><td>Flickering</td><td>Ethernet link established and active</td></tr>
+<tr><td>-</td><td>Off</td><td>No Ethernet link</td></tr>
+<tr><td rowspan="4">X2</td><td rowspan="4">Green</td><td>-</td><td>-</td><td>Link/activity status of the OUT port (X2)</td></tr>
+<tr><td>Link, but no activity</td><td>On</td><td>Ethernet link established</td></tr>
+<tr><td>Link and activity</td><td>Flickering</td><td>Ethernet link established and active</td></tr>
+<tr><td>-</td><td>Off</td><td>No Ethernet link</td></tr>
+</table>
+</div>
 
 <span id="page-42"></span>
 

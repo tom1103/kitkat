@@ -6,11 +6,13 @@ Paramètres de configuration des fonctions DC brake et DC hold.
 
 #### 2-00 DC Hold/Motor Preheat Current
 
-|**Valeur par défaut :**|50%|**Type de paramètre :**|Plage (0–160%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>50%</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–160%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -24,11 +26,13 @@ Définir CC de maintien en % de l’intensité nominale du moteur IM, N au param
 
 #### 2-01 DC Brake Current
 
-|**Valeur par défaut :**|50%|**Type de paramètre :**|Plage (0–150%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>50%</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–150%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -44,30 +48,37 @@ Définir le courant comme un pourcentage du courant nominal du moteur, paramètr
 
 #### 2-02 DC Braking Time
 
-|**Valeur par défaut :**|10.0 s|**Type de paramètre :**|Plage (0.0–60.0 s)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>10.0 s</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.0–60.0 s)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la durée du courant de freinage CC défini au paramètre 2-01 DC Brake Current, une fois activé.
 
 #### 2-04 DC Brake Cut In Speed
 
-|**Valeur par défaut :**|0.0 Hz|**Type de paramètre :**|Plage (0.0–500.0 Hz)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0 Hz</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.0–500.0 Hz)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre permet de régler la vitesse d’enclenchement du frein CC à laquelle le paramètre 2-01 DC Brake Current doit être actif lors d’une commande d’arrêt.
 
 #### 2-06 Parking Current
 
-|**Valeur par défaut :**|100%|**Type de paramètre :**|Plage (0–150%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100%</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–150%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -77,11 +88,13 @@ Définir le courant comme un pourcentage du courant nominal du moteur, paramètr
 
 #### 2-07 Parking Time
 
-|**Valeur par défaut :**|3.0 s|**Type de paramètre :**|Plage (0.1–60.0 s)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>3.0 s</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.1–60.0 s)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -97,38 +110,47 @@ Groupe de paramètres de sélection des réglages de freinage dynamique.
 
 #### 2-10 Brake Function
 
-|**Valeur par défaut :**|[0] Off|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Off</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 ![](../_img/p0068-05.png){width=195px}
 
 Sélectionner méthode dissipation énergie freinage excédentaire.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Off|La résistance de freinage n’est pas active.|
-|[2]|AC brake|Le frein CA est actif.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td>La résistance de freinage n’est pas active.</td></tr>
+<tr><td>[2]</td><td>AC brake</td><td>Le frein CA est actif.</td></tr>
+</table>
+</div>
 
 #### 2-16 AC Brake, Max Current
 
-|**Valeur par défaut :**|100%|**Type de paramètre :**|Plage (0–160%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100%</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–160%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le courant maximal autorisé lors de l’utilisation du frein CA pour éviter une surchauffe des enroulements du moteur.
 
 #### 2-17 Overvoltage Control
 
-|**Valeur par défaut :**|[2] Enabled|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[2] Enabled</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Activer ou non l’OVC pendant la décélération, pour éviter que le variateur ne s’arrête en raison d’une surtension sur le bus CC, provoquée par la puissance génératrice de la charge.
 
@@ -145,9 +167,12 @@ Activer ou non l’OVC pendant la décélération, pour éviter que le variateur
 
 #### 2-19 Overvoltage Gain
 
-|**Valeur par défaut :**|100%|**Type de paramètre :**|Plage (0–2500%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100%</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–2500%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-69"></span>
 

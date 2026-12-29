@@ -423,14 +423,17 @@ Les fusibles recommandés dans le tableau suivant conviennent pour une utilisati
 
 ### 10 Accessoires et pièces détachées
 
-|**Accessoires**|**Code produit**|
-|---|---|
-|VLT® Control Panel LCP 31|132B0200|
-|VLT® Control Panel LCP 32|132B9221|
-|VLT® Mains-Free Interface|132B9222|
-|Convertisseur prise RJ45 LCP|132B0203|
-|Kit de montage pour LCP, comprenant fixations, câble de 3 m etjoint|132B0201|
-|Vis et bouchonspour coffrets de tailles H1-H5|132B5907|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Accessoires</strong></th><th><strong>Code produit</strong></th></tr>
+<tr><td>VLT® Control Panel LCP 31</td><td>132B0200</td></tr>
+<tr><td>VLT® Control Panel LCP 32</td><td>132B9221</td></tr>
+<tr><td>VLT® Mains-Free Interface</td><td>132B9222</td></tr>
+<tr><td>Convertisseur prise RJ45 LCP</td><td>132B0203</td></tr>
+<tr><td>Kit de montage pour LCP, comprenant fixations, câble de 3 m et joint</td><td>132B0201</td></tr>
+<tr><td>Vis et bouchons pour coffrets de tailles H1-H5</td><td>132B5907</td></tr>
+</table>
+</div>
 
 ### 11 Autres ressources
 

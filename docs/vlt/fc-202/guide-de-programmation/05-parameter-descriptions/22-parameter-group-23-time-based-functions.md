@@ -20,10 +20,13 @@ The actions programmed in timed actions are merged with corresponding actions fr
 
 ### 23-00 ON Time
 
-|**Default value:**|Size related|**Parameter type:**|Array [10]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDayWoDate|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDayWoDate</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Sets the ON time for the desired action.
 
@@ -31,98 +34,113 @@ Sets the ON time for the desired action.
 
 ### 23-01 ON Action
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option, Array [10]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option, Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** For options [32] Set digital out A low – [43] Set digital out F high, see also parameter group 5-3* Digital Outputs and parameter group 5-4* Relays.
 
 Select the action during ON time. See parameter 13-52 SL Controller Action for descriptions of the options.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|No action||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>No action</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0486-15.png){width=702px}
 
 <span id="page-487"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Select set-up 1||
-|[3]|Select set-up 2||
-|[4]|Select set-up 3||
-|[5]|Select set-up 4||
-|[10]|Select preset ref 0||
-|[11]|Select preset ref 1||
-|[12]|Select preset ref 2||
-|[13]|Select preset ref 3||
-|[14]|Select preset ref 4||
-|[15]|Select preset ref 5||
-|[16]|Select preset ref 6||
-|[17]|Select preset ref 7||
-|[18]|Select ramp 1||
-|[19]|Select ramp 2||
-|[22]|Run||
-|[23]|Run reverse||
-|[24]|Stop||
-|[26]|Dc brake||
-|[27]|Coast||
-|[28]|Freeze output||
-|[29]|Start timer 0||
-|[30]|Start timer 1||
-|[31]|Start timer 2||
-|[32]|Set digital out A low||
-|[33]|Set digital out B low||
-|[34]|Set digital out C low||
-|[35]|Set digital out D low||
-|[36]|Set digital out E low||
-|[37]|Set digital out F low||
-|[38]|Set digital out A high||
-|[39]|Set digital out B high||
-|[40]|Set digital out C high||
-|[41]|Set digital out D high||
-|[42]|Set digital out E high||
-|[43]|Set digital out F high||
-|[60]|Reset counter A||
-|[61]|Reset counter B||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Select set-up 1</td><td></td></tr>
+<tr><td>[3]</td><td>Select set-up 2</td><td></td></tr>
+<tr><td>[4]</td><td>Select set-up 3</td><td></td></tr>
+<tr><td>[5]</td><td>Select set-up 4</td><td></td></tr>
+<tr><td>[10]</td><td>Select preset ref 0</td><td></td></tr>
+<tr><td>[11]</td><td>Select preset ref 1</td><td></td></tr>
+<tr><td>[12]</td><td>Select preset ref 2</td><td></td></tr>
+<tr><td>[13]</td><td>Select preset ref 3</td><td></td></tr>
+<tr><td>[14]</td><td>Select preset ref 4</td><td></td></tr>
+<tr><td>[15]</td><td>Select preset ref 5</td><td></td></tr>
+<tr><td>[16]</td><td>Select preset ref 6</td><td></td></tr>
+<tr><td>[17]</td><td>Select preset ref 7</td><td></td></tr>
+<tr><td>[18]</td><td>Select ramp 1</td><td></td></tr>
+<tr><td>[19]</td><td>Select ramp 2</td><td></td></tr>
+<tr><td>[22]</td><td>Run</td><td></td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td></td></tr>
+<tr><td>[24]</td><td>Stop</td><td></td></tr>
+<tr><td>[26]</td><td>Dc brake</td><td></td></tr>
+<tr><td>[27]</td><td>Coast</td><td></td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td></td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td></td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td></td></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td></td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td></td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td></td></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td></td></tr>
+<tr><td>[36]</td><td>Set digital out E low</td><td></td></tr>
+<tr><td>[37]</td><td>Set digital out F low</td><td></td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td></td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td></td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td></td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td></td></tr>
+<tr><td>[42]</td><td>Set digital out E high</td><td></td></tr>
+<tr><td>[43]</td><td>Set digital out F high</td><td></td></tr>
+<tr><td>[60]</td><td>Reset counter A</td><td></td></tr>
+<tr><td>[61]</td><td>Reset counter B</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0487-02.png){width=702px}
 
 <span id="page-488"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[62]|Counter A (up)||
-|[63]|Counter A (down)||
-|[64]|Counter B (up)||
-|[65]|Counter B (down)||
-|[70]|Start timer 3||
-|[71]|Start timer 4||
-|[72]|Start timer 5||
-|[73]|Start timer 6||
-|[74]|Start timer 7||
-|[75]|Start timer 8||
-|[76]|Start timer 9||
-|[80]|Sleep mode||
-|[81]|Derag||
-|[82]|Reset derag counter||
-|[90]|Set ECB bypass mode||
-|[91]|Set ECB drive mode||
-|[100]|Reset alarms||
-|[101]|Reset flow totalized volume counter||
-|[102]|Reset flow actual volume counter||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[62]</td><td>Counter A (up)</td><td></td></tr>
+<tr><td>[63]</td><td>Counter A (down)</td><td></td></tr>
+<tr><td>[64]</td><td>Counter B (up)</td><td></td></tr>
+<tr><td>[65]</td><td>Counter B (down)</td><td></td></tr>
+<tr><td>[70]</td><td>Start timer 3</td><td></td></tr>
+<tr><td>[71]</td><td>Start timer 4</td><td></td></tr>
+<tr><td>[72]</td><td>Start timer 5</td><td></td></tr>
+<tr><td>[73]</td><td>Start timer 6</td><td></td></tr>
+<tr><td>[74]</td><td>Start timer 7</td><td></td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td></td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td></td></tr>
+<tr><td>[80]</td><td>Sleep mode</td><td></td></tr>
+<tr><td>[81]</td><td>Derag</td><td></td></tr>
+<tr><td>[82]</td><td>Reset derag counter</td><td></td></tr>
+<tr><td>[90]</td><td>Set ECB bypass mode</td><td></td></tr>
+<tr><td>[91]</td><td>Set ECB drive mode</td><td></td></tr>
+<tr><td>[100]</td><td>Reset alarms</td><td></td></tr>
+<tr><td>[101]</td><td>Reset flow totalized volume counter</td><td></td></tr>
+<tr><td>[102]</td><td>Reset flow actual volume counter</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0488-02.png){width=362px}
 
 ### 23-02 OFF Time
 
-|**Default value:**|Size related|**Parameter type:**|Array [10]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDayWoDate|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDayWoDate</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Sets the OFF time for the desired action.
 
@@ -130,90 +148,102 @@ Sets the OFF time for the desired action.
 
 ### 23-03 OFF Action
 
-|**Default value:**|[1] No action|**Parameter type:**|Option, Array [10]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] No action</td><td><strong>Parameter type:</strong></td><td>Option, Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the action during OFF time. See parameter 13-52 SL Controller Action for descriptions of the options.
 
 <span id="page-489"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]*|No action||
-|[2]|Select set-up 1||
-|[3]|Select set-up 2||
-|[4]|Select set-up 3||
-|[5]|Select set-up 4||
-|[10]|Select preset ref 0||
-|[11]|Select preset ref 1||
-|[12]|Select preset ref 2||
-|[13]|Select preset ref 3||
-|[14]|Select preset ref 4||
-|[15]|Select preset ref 5||
-|[16]|Select preset ref 6||
-|[17]|Select preset ref 7||
-|[18]|Select ramp 1||
-|[19]|Select ramp 2||
-|[22]|Run||
-|[23]|Run reverse||
-|[24]|Stop||
-|[26]|DC brake||
-|[27]|Coast||
-|[28]|Freeze output||
-|[29]|Start timer 0||
-|[30]|Start timer 1||
-|[31]|Start timer 2||
-|[32]|Set digital out A low||
-|[33]|Set digital out B low||
-|[34]|Set digital out C low||
-|[35]|Set digital out D low||
-|[36]|Set digital out E low||
-|[37]|Set digital out F low||
-|[38]|Set digital out A high||
-|[39]|Set digital out B high||
-|[40]|Set digital out C high||
-|[41]|Set digital out D high||
-|[42]|Set digital out E high||
-|[43]|Set digital out F high||
-|[60]|Reset counter A||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>No action</td><td></td></tr>
+<tr><td>[2]</td><td>Select set-up 1</td><td></td></tr>
+<tr><td>[3]</td><td>Select set-up 2</td><td></td></tr>
+<tr><td>[4]</td><td>Select set-up 3</td><td></td></tr>
+<tr><td>[5]</td><td>Select set-up 4</td><td></td></tr>
+<tr><td>[10]</td><td>Select preset ref 0</td><td></td></tr>
+<tr><td>[11]</td><td>Select preset ref 1</td><td></td></tr>
+<tr><td>[12]</td><td>Select preset ref 2</td><td></td></tr>
+<tr><td>[13]</td><td>Select preset ref 3</td><td></td></tr>
+<tr><td>[14]</td><td>Select preset ref 4</td><td></td></tr>
+<tr><td>[15]</td><td>Select preset ref 5</td><td></td></tr>
+<tr><td>[16]</td><td>Select preset ref 6</td><td></td></tr>
+<tr><td>[17]</td><td>Select preset ref 7</td><td></td></tr>
+<tr><td>[18]</td><td>Select ramp 1</td><td></td></tr>
+<tr><td>[19]</td><td>Select ramp 2</td><td></td></tr>
+<tr><td>[22]</td><td>Run</td><td></td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td></td></tr>
+<tr><td>[24]</td><td>Stop</td><td></td></tr>
+<tr><td>[26]</td><td>DC brake</td><td></td></tr>
+<tr><td>[27]</td><td>Coast</td><td></td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td></td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td></td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td></td></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td></td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td></td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td></td></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td></td></tr>
+<tr><td>[36]</td><td>Set digital out E low</td><td></td></tr>
+<tr><td>[37]</td><td>Set digital out F low</td><td></td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td></td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td></td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td></td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td></td></tr>
+<tr><td>[42]</td><td>Set digital out E high</td><td></td></tr>
+<tr><td>[43]</td><td>Set digital out F high</td><td></td></tr>
+<tr><td>[60]</td><td>Reset counter A</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0489-02.png){width=702px}
 
 <span id="page-490"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[61]|Reset counter B||
-|[62]|Counter A (up)||
-|[63]|Counter A (down)||
-|[64]|Counter B (up)||
-|[65]|Counter B (down)||
-|[70]|Start timer 3||
-|[71]|Start timer 4||
-|[72]|Start timer 5||
-|[73]|Start timer 6||
-|[74]|Start timer 7||
-|[75]|Start timer 8||
-|[76]|Start timer 9||
-|[80]|Sleep mode||
-|[81]|Derag||
-|[82]|Reset derag counter||
-|[90]|Set ECB bypass mode||
-|[91]|Set ECB drive mode||
-|[100]|Reset alarms||
-|[101]|Reset flow totalized volume counter||
-|[102]|Reset flow actual colume counter||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[61]</td><td>Reset counter B</td><td></td></tr>
+<tr><td>[62]</td><td>Counter A (up)</td><td></td></tr>
+<tr><td>[63]</td><td>Counter A (down)</td><td></td></tr>
+<tr><td>[64]</td><td>Counter B (up)</td><td></td></tr>
+<tr><td>[65]</td><td>Counter B (down)</td><td></td></tr>
+<tr><td>[70]</td><td>Start timer 3</td><td></td></tr>
+<tr><td>[71]</td><td>Start timer 4</td><td></td></tr>
+<tr><td>[72]</td><td>Start timer 5</td><td></td></tr>
+<tr><td>[73]</td><td>Start timer 6</td><td></td></tr>
+<tr><td>[74]</td><td>Start timer 7</td><td></td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td></td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td></td></tr>
+<tr><td>[80]</td><td>Sleep mode</td><td></td></tr>
+<tr><td>[81]</td><td>Derag</td><td></td></tr>
+<tr><td>[82]</td><td>Reset derag counter</td><td></td></tr>
+<tr><td>[90]</td><td>Set ECB bypass mode</td><td></td></tr>
+<tr><td>[91]</td><td>Set ECB drive mode</td><td></td></tr>
+<tr><td>[100]</td><td>Reset alarms</td><td></td></tr>
+<tr><td>[101]</td><td>Reset flow totalized volume counter</td><td></td></tr>
+<tr><td>[102]</td><td>Reset flow actual colume counter</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0490-02.png){width=362px}
 
 ### 23-04 Occurrence
 
-|**Default value:**|[0] All days|**Parameter type:**|Option, Array [10]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] All days</td><td><strong>Parameter type:</strong></td><td>Option, Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select which days the timed action applies to. Specify working/non-working days in:
 
@@ -223,54 +253,60 @@ Select which days the timed action applies to. Specify working/non-working days 
 
 - Parameter 0-83 Additional Non-Working Days _._
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|All days||
-|[1]|Working days||
-|[2]|Non-working days||
-|[3]|Monday||
-|[4]|Tuesday||
-|[5]|Wednesday||
-|[6]|Thursday||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>All days</td><td></td></tr>
+<tr><td>[1]</td><td>Working days</td><td></td></tr>
+<tr><td>[2]</td><td>Non-working days</td><td></td></tr>
+<tr><td>[3]</td><td>Monday</td><td></td></tr>
+<tr><td>[4]</td><td>Tuesday</td><td></td></tr>
+<tr><td>[5]</td><td>Wednesday</td><td></td></tr>
+<tr><td>[6]</td><td>Thursday</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-491"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[7]|Friday||
-|[8]|Saturday||
-|[9]|Sunday||
-|[10]|Day 1 of month||
-|[11]|Day 2 of month||
-|[12]|Day 3 of month||
-|[13]|Day 4 of month||
-|[14]|Day 5 of month||
-|[15]|Day 6 of month||
-|[16]|Day 7 of month||
-|[17]|Day 8 of month||
-|[18]|Day 9 of month||
-|[19]|Day 10 of month||
-|[20]|Day 11 of month||
-|[21]|Day 12 of month||
-|[22]|Day 13 of month||
-|[23]|Day 14 of month||
-|[24]|Day 15 of month||
-|[25]|Day 16 of month||
-|[26]|Day 17 of month||
-|[27]|Day 18 of month||
-|[28]|Day 19 of month||
-|[29]|Day 20 of month||
-|[30]|Day 21 of month||
-|[31]|Day 22 of month||
-|[32]|Day 23 of month||
-|[33]|Day 24 of month||
-|[34]|Day 25 of month||
-|[35]|Day 26 of month||
-|[36]|Day 27 of month||
-|[37]|Day 28 of month||
-|[38]|Day 29 of month||
-|[39]|Day 30 of month||
-|[40]|Day 31 of month||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[7]</td><td>Friday</td><td></td></tr>
+<tr><td>[8]</td><td>Saturday</td><td></td></tr>
+<tr><td>[9]</td><td>Sunday</td><td></td></tr>
+<tr><td>[10]</td><td>Day 1 of month</td><td></td></tr>
+<tr><td>[11]</td><td>Day 2 of month</td><td></td></tr>
+<tr><td>[12]</td><td>Day 3 of month</td><td></td></tr>
+<tr><td>[13]</td><td>Day 4 of month</td><td></td></tr>
+<tr><td>[14]</td><td>Day 5 of month</td><td></td></tr>
+<tr><td>[15]</td><td>Day 6 of month</td><td></td></tr>
+<tr><td>[16]</td><td>Day 7 of month</td><td></td></tr>
+<tr><td>[17]</td><td>Day 8 of month</td><td></td></tr>
+<tr><td>[18]</td><td>Day 9 of month</td><td></td></tr>
+<tr><td>[19]</td><td>Day 10 of month</td><td></td></tr>
+<tr><td>[20]</td><td>Day 11 of month</td><td></td></tr>
+<tr><td>[21]</td><td>Day 12 of month</td><td></td></tr>
+<tr><td>[22]</td><td>Day 13 of month</td><td></td></tr>
+<tr><td>[23]</td><td>Day 14 of month</td><td></td></tr>
+<tr><td>[24]</td><td>Day 15 of month</td><td></td></tr>
+<tr><td>[25]</td><td>Day 16 of month</td><td></td></tr>
+<tr><td>[26]</td><td>Day 17 of month</td><td></td></tr>
+<tr><td>[27]</td><td>Day 18 of month</td><td></td></tr>
+<tr><td>[28]</td><td>Day 19 of month</td><td></td></tr>
+<tr><td>[29]</td><td>Day 20 of month</td><td></td></tr>
+<tr><td>[30]</td><td>Day 21 of month</td><td></td></tr>
+<tr><td>[31]</td><td>Day 22 of month</td><td></td></tr>
+<tr><td>[32]</td><td>Day 23 of month</td><td></td></tr>
+<tr><td>[33]</td><td>Day 24 of month</td><td></td></tr>
+<tr><td>[34]</td><td>Day 25 of month</td><td></td></tr>
+<tr><td>[35]</td><td>Day 26 of month</td><td></td></tr>
+<tr><td>[36]</td><td>Day 27 of month</td><td></td></tr>
+<tr><td>[37]</td><td>Day 28 of month</td><td></td></tr>
+<tr><td>[38]</td><td>Day 29 of month</td><td></td></tr>
+<tr><td>[39]</td><td>Day 30 of month</td><td></td></tr>
+<tr><td>[40]</td><td>Day 31 of month</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-492"></span>
 
@@ -278,31 +314,43 @@ Select which days the timed action applies to. Specify working/non-working days 
 
 ### 23-08 Timed Actions Mode
 
-|**Default value:**|[0] Timed actions auto|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Timed actions auto</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enable and disable automatic timed actions.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Timed actions auto|Enable timed actions.|
-|[1]|Timed actions disabled|Disable timed actions, normal operation according to control|
-|||commands.|
-|[2]|Constant on actions|Disable timed actions. Constant on actions are activated.|
-|[3]|Constant off actions|Disable timed actions. Constant off actions are activated.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Timed actions auto</td><td>Enable timed actions.</td></tr>
+<tr><td>[1]</td><td>Timed actions disabled</td><td>Disable timed actions, normal operation according to control commands.</td></tr>
+<tr><td>[2]</td><td>Constant on actions</td><td>Disable timed actions. Constant on actions are activated.</td></tr>
+<tr><td>[3]</td><td>Constant off actions</td><td>Disable timed actions. Constant off actions are activated.</td></tr>
+</table>
+</div>
 
 ### 23-09 Timed Actions Reactivation
 
-|**Default value:**|[1] Enabled|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|Disabled|After an update of:<br>l<br>power cycling<br>l<br>setting date<br>l<br>time|
-|||l<br>change of summertime<br>l<br>change of Hand Auto mode<br>l<br>change of Constant On and Off<br>l<br>setup change where all activated ON actions are overridden to<br>OFF actions until passing the next time for an ON action. Any<br>OFF actions remain unchanged.|
-|[1]*|Enabled|After an update of time/condition On and OFF actions are<br>immediately set to the actual time programming of ON and OFF<br>actions.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Enabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>After an update of:<br>• power cycling<br>• setting date<br>• time<br>• change of summertime<br>• change of Hand Auto mode<br>• change of Constant On and Off<br>• setup change where all activated ON actions are overridden to OFF actions until passing the next time for an ON action. Any OFF actions remain unchanged.</td></tr>
+<tr><td>[1]*</td><td>Enabled</td><td>After an update of time/condition On and OFF actions are immediately set to the actual time programming of ON and OFF actions.</td></tr>
+</table>
+</div>
 
 <span id="page-493"></span>
 
@@ -340,102 +388,129 @@ The LCP indicates (with a wrench icon and letter M) when it is time for a preven
 
 ### 23-10 Maintenance Item
 
-|**Default value:**|[1] Motor Bearings|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Motor Bearings</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Array with 20 elements shown below the parameter number in the display. Press [OK] and step between elements with [◄], [►], [▲], and [▼]. Select the item to be associated with the preventive maintenance event.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]*|Motor bearings||
-|[2]|Fan bearings||
-|[3]|Pump bearings||
-|[4]|Valve||
-|[5]|Pressure transmitter||
-|[6]|Flow transmitter||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Motor bearings</td><td></td></tr>
+<tr><td>[2]</td><td>Fan bearings</td><td></td></tr>
+<tr><td>[3]</td><td>Pump bearings</td><td></td></tr>
+<tr><td>[4]</td><td>Valve</td><td></td></tr>
+<tr><td>[5]</td><td>Pressure transmitter</td><td></td></tr>
+<tr><td>[6]</td><td>Flow transmitter</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0494-09.png){width=702px}
 
 <span id="page-495"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[7]|Temperature transm.|||
-|[8]|Pump seals|||
-|[9]|Fan belt|||
-|[10]|Filter|||
-|[11]|Drive cooling fan|||
-|[12]|System health check|||
-|[13]|Warranty|||
-|[20]|Maintenance text 0|||
-|[21]|Maintenance text 1|||
-|[22]|Maintenace text 2|||
-|[23]|Maintenance text 3|||
-|[24]|Maintenance text 4|||
-|[25]|Maintenance text 5|||
-|[26]|Service log full|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[7]</td><td>Temperature transm.</td><td></td></tr>
+<tr><td>[8]</td><td>Pump seals</td><td></td></tr>
+<tr><td>[9]</td><td>Fan belt</td><td></td></tr>
+<tr><td>[10]</td><td>Filter</td><td></td></tr>
+<tr><td>[11]</td><td>Drive cooling fan</td><td></td></tr>
+<tr><td>[12]</td><td>System health check</td><td></td></tr>
+<tr><td>[13]</td><td>Warranty</td><td></td></tr>
+<tr><td>[20]</td><td>Maintenance text 0</td><td></td></tr>
+<tr><td>[21]</td><td>Maintenance text 1</td><td></td></tr>
+<tr><td>[22]</td><td>Maintenace text 2</td><td></td></tr>
+<tr><td>[23]</td><td>Maintenance text 3</td><td></td></tr>
+<tr><td>[24]</td><td>Maintenance text 4</td><td></td></tr>
+<tr><td>[25]</td><td>Maintenance text 5</td><td></td></tr>
+<tr><td>[26]</td><td>Service log full</td><td></td></tr>
+</table>
+</div>
 
 ### 23-11 Maintenance Action
 
-|**Default value:**|[1] Lubricate|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Lubricate</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the action to be associated with the preventive maintenance event.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]*|Lubricate||
-|[2]|Clean||
-|[3]|Replace||
-|[4]|Inspect/check||
-|[5]|Overhaul||
-|[6]|Renew||
-|[7]|Check||
-|[20]|Maintenance text 0||
-|[21]|Maintenance text 1||
-|[22]|Maintenance text 2||
-|[23]|Maintenance text 3||
-|[24]|Maintenance text 4||
-|[25]|Maintenance text 5||
-|[28]|Clear logs||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Lubricate</td><td></td></tr>
+<tr><td>[2]</td><td>Clean</td><td></td></tr>
+<tr><td>[3]</td><td>Replace</td><td></td></tr>
+<tr><td>[4]</td><td>Inspect/check</td><td></td></tr>
+<tr><td>[5]</td><td>Overhaul</td><td></td></tr>
+<tr><td>[6]</td><td>Renew</td><td></td></tr>
+<tr><td>[7]</td><td>Check</td><td></td></tr>
+<tr><td>[20]</td><td>Maintenance text 0</td><td></td></tr>
+<tr><td>[21]</td><td>Maintenance text 1</td><td></td></tr>
+<tr><td>[22]</td><td>Maintenance text 2</td><td></td></tr>
+<tr><td>[23]</td><td>Maintenance text 3</td><td></td></tr>
+<tr><td>[24]</td><td>Maintenance text 4</td><td></td></tr>
+<tr><td>[25]</td><td>Maintenance text 5</td><td></td></tr>
+<tr><td>[28]</td><td>Clear logs</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-496"></span>
 
 ### 23-12 Maintenance Base
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the time base to be associated with the preventive maintenance event.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|Disables the preventive maintenance event.|
-|[1]|Running hours|The number of hours the motor has run. Running hours are not<br>reset at power-on. Specify the maintenance time interval in<br>parameter23-13 Maintenance Interval.|
-|[2]|Operating hours|The number of hours the drive has run. Operating hours are<br>not reset at power-on. Specify the maintenance time interval in<br>parameter23-13 Maintenance Interval.|
-|[3]|Date & time|Uses the internal clock. Specify the date and time of the next<br>maintenance occurrence in parameter23-14 Maintenance Date<br>and Time.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>Disables the preventive maintenance event.</td></tr>
+<tr><td>[1]</td><td>Running hours</td><td>The number of hours the motor has run. Running hours are not reset at power-on. Specify the maintenance time interval in parameter 23-13 Maintenance Interval.</td></tr>
+<tr><td>[2]</td><td>Operating hours</td><td>The number of hours the drive has run. Operating hours are<br>not reset at power-on. Specify the maintenance time interval in parameter 23-13 Maintenance Interval.</td></tr>
+<tr><td>[3]</td><td>Date &amp; time</td><td>Uses the internal clock. Specify the date and time of the next maintenance occurrence in parameter 23-14 Maintenance Date and Time.</td></tr>
+</table>
+</div>
 
 ### 23-13 Maintenance Interval
 
-|**Default value:**|1|**Parameter type:**|Array [20]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the interval associated with the current preventive maintenance event. This parameter is only used if [1] Running Hours or [2] Operating Hours is selected in parameter 23-12 Maintenance Base. The timer is reset in parameter 23-15 Reset Maintenance Word.
 
 ### 23-14 Maintenance Date and Time
 
-|**Default value:**|Size related|**Parameter type:**|Array [20]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|TimeOfDay|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDay</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the date and time for the next maintenance occurrence if the preventive maintenance event is based on date/time. Date format depends on the setting in parameter 0-71 Date Format while the time format depends on the setting in parameter 0-72 Time Format.
 
@@ -445,16 +520,22 @@ Set the date and time for the next maintenance occurrence if the preventive main
 
 ### 23-15 Reset Maintenance Word
 
-|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion inde:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Do not reset</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion inde:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0496-15.png){width=701px}
 
 <span id="page-497"></span>
 
-|**Data type:**<br>Uint8|**Change during operation:**|True|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** When messages are reset, maintenance item, action, and maintenance date/time are not canceled. Parameter 23-12 Maintenance Time Base is set to [0] Disabled.
 
@@ -466,10 +547,13 @@ Set this parameter to [1] Do reset to reset the maintenance word in parameter 16
 |[1]|Do reset||
 |**23-16 Maintenance Text**|||
 
-|**Default value:**|0|**Parameter type:**|Array [6]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[20]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Array [6]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[20]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 6 individual texts (Maintenance Text 0...Maintenance Text 5) can be written for use in either parameter 23-10 Maintenance Item or parameter 23-11 Maintenance Action. The text is written according to the guidelines in parameter 0-37 Display Text 1.
 
@@ -505,37 +589,49 @@ The contents of counters can be shown as bars on the LCP. Select _Quick Menu_ , 
 
 ### 23-50 Energy Log Resolution
 
-|**Default value:**|[5] Last 24 hours|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[5] Last 24 hours</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** The drive has no backup of the clock function. The set date/time resets to default (2000-01-01 00:00) after a power-down unless a real-time clock module with backup is installed. Therefore, the logging is stopped until date/time is readjusted in parameter 0-70 Date and Time. In parameter 0-79 Clock Fault, it is possible to program a warning if the clock has not been set properly, for example, after a power-down.
 
 Select the type of period for logging consumption: [0] Hour of day, [1] Day of week, or [2] Day of month. The counters contain the logging data from the preprogrammed date/time for start (parameter 23-51 Period Start) and the numbers of hours/days as programmed for parameter 23-50 Energy Log Resolution. The logging starts on the date programmed in parameter 23-51 Period Start and continues until 1 day/week/month has passed. The counters contain data for 1 day, 1 week, or 5 weeks back in time and up to the actual time. The logging starts at the date programmed in parameter 23-51 Period Start. In all cases, the period split refers to operating hours (time where the drive is powered up).
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Hour of day||
-|[1]|Day of week||
-|[2]|Day of month||
-|[5]*|Last 24 hours||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Hour of day</td><td></td></tr>
+<tr><td>[1]</td><td>Day of week</td><td></td></tr>
+<tr><td>[2]</td><td>Day of month</td><td></td></tr>
+<tr><td>[5]*</td><td>Last 24 hours</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-499"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[6]|Last 7 days||
-|[7]|Last 5 weeks||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[6]</td><td>Last 7 days</td><td></td></tr>
+<tr><td>[7]</td><td>Last 5 weeks</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0499-02.png){width=362px}
 
 ### 23-51 Period Start
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 0|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDay|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 0</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDay</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** When mounting VLT® Analog I/O Option MCB 109, a battery backup of the date and time is included.
 
@@ -543,10 +639,13 @@ Set the date and time at which the energy log starts updating the counters. Firs
 
 ### 23-53 Energy Log
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [31]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [31]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** All counters are automatically reset when changing the setting in parameter 23-50 Energy Log Resolution. At overflow, the update of the counters stops at maximum value.
 
@@ -564,17 +663,23 @@ Data from the latest period is stored in the counter with the highest index. At 
 
 ### 23-54 Reset Energy Log
 
-|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Do not reset</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select [1] Do reset to reset all values in the energy log counters shown in parameter 23-53 Energy Log. After pressing [ _OK_ ], the setting of the parameter value automatically changes to [0] Do not reset.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Do not reset||
-|[1]|Do reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Do not reset</td><td></td></tr>
+<tr><td>[1]</td><td>Do reset</td><td></td></tr>
+</table>
+</div>
 
 ## 5.22.5 23-6* Trending
 
@@ -616,26 +721,35 @@ The contents of counters can be shown as bars on the LCP. Select _Quick Menu_ �
 
 ### 23-60 Trend Variable
 
-|**Default value:**|[2] Frequency [Hz]|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[2] Frequency [Hz]</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the required operating variable to be monitored for trending.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Power [kW]|Power yielded to the motor. Reference for the relative value is the<br>rated motor power programmed in parameter1-20 Motor Power<br>[kW]or parameter1-21 Motor Power [hp]. The actual value can be<br>read in parameter16-10 Power [kW]or parameter16-11 Power<br>[hp].|
-|[1]|Current [A]|Output current to the motor. Reference for the relative value is the<br>rated motor current in parameter1-24 Motor Current. The actual<br>value can be read in parameter16-14 Motor Current.|
-|[2]*|Frequency [Hz]|Output frequency to the motor. Reference for the relative value<br>is the maximum output frequency programmed in parameter<br>4-14 Motor Speed High Limit [Hz]. The actual value can be read in<br>parameter16-13 Frequency.|
-|[3]|Motor speed [RPM]|Reference for the relative value is the maximum motor speed<br>programmed in parameter4-13 Motor Speed High Limit [RPM].|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Power [kW]</td><td>Power yielded to the motor. Reference for the relative value is the rated motor power programmed in parameter 1-20 Motor Power [kW] or parameter 1-21 Motor Power [hp]. The actual value can be read in parameter 16-10 Power [kW] or parameter 16-11 Power [hp].</td></tr>
+<tr><td>[1]</td><td>Current [A]</td><td>Output current to the motor. Reference for the relative value is the rated motor current in parameter 1-24 Motor Current. The actual value can be read in parameter 16-14 Motor Current.</td></tr>
+<tr><td>[2]*</td><td>Frequency [Hz]</td><td>Output frequency to the motor. Reference for the relative value<br>is the maximum output frequency programmed in parameter 4-14 Motor Speed High Limit [Hz]. The actual value can be read in parameter 16-13 Frequency.</td></tr>
+<tr><td>[3]</td><td>Motor speed [RPM]</td><td>Reference for the relative value is the maximum motor speed programmed in parameter 4-13 Motor Speed High Limit [RPM].</td></tr>
+</table>
+</div>
 
 ### 23-61 Continuous Bin Data
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [10]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Array with 10 elements ([0]–[9] below parameter number in display). Press [ _OK_ ] and step between the elements with [▲] and [▼]. 10 counters with the frequency of occurrence for the operating variable monitored, sorted according to the following intervals:
 
@@ -665,10 +779,13 @@ The above minimum limits for the intervals are the default limits. These can be 
 
 ### 23-62 Timed Bin Data
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [10]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Array with 10 elements ([0]–[9] below parameter number in display). Press [ _OK_ ] and step between the elements with [▲] and [▼]. 10 counters with the frequency of occurrence for the operating variable monitored, sorted according to the following intervals:
 
@@ -696,10 +813,13 @@ Starts to count at the date/time programmed in parameter 23-63 Timed Period Star
 
 ### 23-63 Timed Period Start
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 0|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDay|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 0</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDay</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** The drive has no backup of the clock function. The set date/time resets to default (2000-01-01 00:00) after a power-down unless a real-time clock module with backup is installed. Therefore, the logging is stopped until date/time is readjusted in parameter 0-70 Date and Time. In parameter 0-79 Clock Fault, it is possible to program a warning if the clock has not been set properly, for example, after a power-down.
 
@@ -711,10 +831,13 @@ Set the date and time at which the trending starts the update of the timed bin c
 
 ### 23-64 Timed Period Stop
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 0|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDay|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 0</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDay</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** When mounting VLT® Analog I/O Option MCB 109, a battery backup of the date and time is included.
 
@@ -722,42 +845,57 @@ Set the date and time at which the trend analyses must stop updating the timed b
 
 ### 23-65 Minimum Bin Value
 
-|**Default value:**|Size related|**Parameter type:**|Array [10]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Array with 10 elements ([0]–[9] below parameter number in display). Press [ _OK_ ] and step between the elements with [▲] and [▼]. Set the minimum limit for each interval in parameter 23-61 Continuous Bin Data and parameter 23-62 Timed Bin Data. Example: If selecting [1] counter and changing setting from 10% to 12%, [0] counter is based on the interval 0 to <12% and [1] counter on interval 12 to <20%.
 
 ### 23-66 Reset Continuous Bin Data
 
-|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Do not reset</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select [1] Do reset to reset all values in the energy log counters shown in parameter 23-61 Continuous Bin Data. After pressing [ _OK_ ], the setting of the parameter value automatically changes to [0] Do not reset.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Do not reset||
-|[1]|Do reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Do not reset</td><td></td></tr>
+<tr><td>[1]</td><td>Do reset</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0503-12.png){width=362px}
 
 ### 23-67 Reset Timed Bin Data
 
-|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Do not reset</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select [1] Do reset to reset all values in the energy log counters shown in parameter 23-62 Timed Bin Data. After pressing [ _OK_ ], the setting of the parameter value automatically changes to [0] Do not reset.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Do not reset||
-|[1]|Do reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Do not reset</td><td></td></tr>
+<tr><td>[1]</td><td>Do reset</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-504"></span>
 
@@ -779,70 +917,92 @@ It is not possible to reset the energy savings counter, but the counter can be s
 
 **Table 49: Parameter Overview**
 
-|**Parameter for settings**||**Parameters for readout**||
-|---|---|---|---|
-|Rated motor power|Parameter1-20 Motor Power|Energy savings|Parameter23-83 Energy Savings|
-||[kW]/1-21 Motor Power [hp]|||
-|Power reference factor in %|Parameter23-80 Power|Actual power|Parameter16-10 Power [kW]/|
-||Reference Factor||Parameter16-11 Power [hp]|
-|Energy cost per kWh|Parameter23-81 Energy Cost|Cost savings|Parameter23-84 Cost Savings|
-|Investment|Parameter23-82 Investment|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Parameter for settings</strong></th><th colspan="2"><strong>Parameters for readout</strong></th></tr>
+<tr><td>Rated motor power</td><td>Parameter 1-20 Motor Power [kW]/1-21 Motor Power [hp]</td><td>Energy savings</td><td>Parameter 23-83 Energy Savings</td></tr>
+<tr><td>Power reference factor in %</td><td>Parameter 23-80 Power Reference Factor</td><td>Actual power</td><td>Parameter 16-10 Power [kW]/Parameter 16-11 Power [hp]</td></tr>
+<tr><td>Energy cost per kWh</td><td>Parameter 23-81 Energy Cost</td><td>Cost savings</td><td>Parameter 23-84 Cost Savings</td></tr>
+<tr><td>Investment</td><td>Parameter 23-82 Investment</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 ### 23-80 Power Reference Factor
 
-|**Default value:**|100%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the percentage of the rated motor size (set in parameter 1-20 Motor Power [kW] or parameter 1-21 Motor Power [HP]), which shows the average power yielded at the time running with fixed speed (before upgrade with variable-speed control). Set a value different from 0 to start counting.
 
 ### 23-81 Energy Cost
 
-|**Default value:**<br>1<br>**Parameter type:**<br>Range, 0 - 999999.99|
-|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 999999.99</td></tr>
+</table>
+</div>
 
 <span id="page-505"></span>
 
-|**Setup:**|2 setups|**Conversion index:**|-2|
-|---|---|---|---|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the actual cost for a kWh in local currency. If the energy cost is changed later on, it impacts the calculation for the entire period.
 
 ### 23-82 Investment
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 999999999|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 999999999</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the value of the investment spent on upgrading the plant with speed control. Use the same currency as in parameter 23-81 Energy Cost.
 
 ### 23-83 Energy Savings
 
-|**Default value:**|0 kWh|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|75|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 kWh</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>75</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter allows a readout of the accumulated difference between the reference power and the actual output power. If motor size is set in hp (parameter 1-21 Motor Power [hp]), the equivalent kW value is used for the energy savings.
 
 ### 23-84 Cost Savings
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter allows a readout of the calculation based on the above formula (in local currency).
 
 ### 23-85 CO2 Conversion Factor
 
-|**Default value:**|500g|**Parameter type:**|Range, 0 - 1000 g|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>500g</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000 g</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the CO2 emission in grams per 1 kWh of electrical energy produced. Typical life-cycle greenhouse-gas emission values for different power sources are:
 
@@ -860,9 +1020,12 @@ For more precise emission values in local regions, contact the regional environm
 
 ### 23-86 CO2 Reduction
 
-|**Default value:**|0 kg|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 kg</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+</table>
+</div>
 
 ![](../_img/p0505-23.png){width=701px}
 

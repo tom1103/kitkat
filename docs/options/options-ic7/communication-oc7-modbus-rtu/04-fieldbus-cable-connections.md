@@ -30,24 +30,27 @@ One or more frequency converters can be connected to a control (or master) using
 
 **Table 41: X4 Terminal Functions**
 
-|**Terminal number**|**Name**|**Function**|
-|---|---|---|
-|64|GND|The GND terminal is the isolated ground. This terminal can be used, for example,|
-|||for adding external bias resistors if required.|
-|65|A+|The positive or data+ of the RS-485 bus.|
-|66|Shield|The shield terminal has an RC network connected internally to the ground ter-|
-|||minal.|
-|67|B-|The negative or data- of the RS-485 bus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal number</strong></th><th><strong>Name</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>64</td><td>GND</td><td>The GND terminal is the isolated ground. This terminal can be used, for example, for adding external bias resistors if required.</td></tr>
+<tr><td>65</td><td>A+</td><td>The positive or data+ of the RS-485 bus.</td></tr>
+<tr><td>66</td><td>Shield</td><td>The shield terminal has an RC network connected internally to the ground ter-minal.</td></tr>
+<tr><td>67</td><td>B-</td><td>The negative or data- of the RS-485 bus.</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
 **Table 41: X4 Terminal Functions  -** (continued)
 
-|**Terminal number**|**Name**|**Function**|
-|---|---|---|
-|68|5 V out|5 V out is the output to the isolated 5 V fieldbus supply. This terminal can be|
-|||used, for example, for adding external bias resistors if required.|
-|69|Dir|Dir is the direction pin. It is driven to +5 V whenever data is transmitted out.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal number</strong></th><th><strong>Name</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>68</td><td>5 V out</td><td>5 V out is the output to the isolated 5 V fieldbus supply. This terminal can be used, for example, for adding external bias resistors if required.</td></tr>
+<tr><td>69</td><td>Dir</td><td>Dir is the direction pin. It is driven to +5 V whenever data is transmitted out.</td></tr>
+</table>
+</div>
 
 Observe the following guidelines:
 
@@ -61,14 +64,16 @@ Observe the following guidelines:
 
 **Table 42: Technical Specifications**
 
-|**Function**|**Data**|
-|---|---|
-|Cable type|Shielded twisted pair Cu, 75 °C (167 °F)|
-|Flexible/rigid wire without cable end|0.2–1.5 mm<sup>2</sup>(24–16 AWG)|
-|sleeves||
-|Flexible wire without cable end sleeves|0.2–1.5 mm<sup>2</sup>(24–16 AWG)|
-|Supported baud rates|9600, 19200, 38400, 57600, 76800, 115200|
-|Supported Modbus function codes|See 2.5.3.1<br>Supported Modbus RTU Function Codes<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Cable type</td><td>Shielded twisted pair Cu, 75 °C (167 °F)</td></tr>
+<tr><td>Flexible/rigid wire without cable end sleeves</td><td>0.2–1.5 mm<sup>2</sup> (24–16 AWG)</td></tr>
+<tr><td>Flexible wire without cable end sleeves</td><td>0.2–1.5 mm<sup>2</sup> (24–16 AWG)</td></tr>
+<tr><td>Supported baud rates</td><td>9600, 19200, 38400, 57600, 76800, 115200</td></tr>
+<tr><td>Supported Modbus function codes</td><td>See 2.5.3.1 Supported Modbus RTU Function Codes.</td></tr>
+</table>
+</div>
 
 The recommended maximum Modbus cable length between the device and the controller should not exceed 1200 meters (4000 ft). While the RS-485 specification does not specify cabling, the recommendation is 24 AWG shielded twisted-pair cable with a shunt capacitance of 16 pF/ft and 100 Ω impedance. Another choice is the same cable commonly used in the twisted pair Ethernet cabling. This cable is commonly referred to as a Category 5/5e cable. The cable has a maximum capacitance of 17 pF/ft (14.5 pF/ft typical) and characteristic impedance of 100 Ω.
 

@@ -4,10 +4,13 @@ Les câbles de commande doivent être blindés et le blindage doit être relié 
 
 Pour une mise à la terre correcte des câbles de commande, voir Illustration 10.7.
 
-|**Borne**|**Fonction**|
-|---|---|
-|100, 101|Alimentation auxiliaire S, T|
-|102, 103|Alimentation interne S, T|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>100, 101</td><td>Alimentation auxiliaire S, T</td></tr>
+<tr><td>102, 103</td><td>Alimentation interne S, T</td></tr>
+</table>
+</div>
 
 **Tableau 10.6 Alimentation externe**
 
@@ -87,41 +90,53 @@ L’Illustration 10.11 présente les connecteurs de variateur amovibles. Les fon
 
 ![](../_img/p0168-12.png){width=8px}
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|61|–|–|Filtre RC intégré pour<br>la connexion du<br>blindage de câble en<br>cas de problèmes de<br>CEM.|
-|68 (+)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|Interface RS485. Un<br>commutateur (BUS<br>TER.) est prévu sur la|
-|69 (-)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|carte de commande<br>pour la résistance de<br>terminaison du bus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>61</td><td>–</td><td>–</td><td>Filtre RC intégré pour la connexion du blindage de câble en cas de problèmes de CEM.</td></tr>
+<tr><td>68 (+)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td><td rowspan="2">Interface RS485. Un commutateur (BUS TER.) est prévu sur la carte de commande pour la résistance de terminaison du bus.</td></tr>
+<tr><td>69 (-)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 10.7 Descriptions des bornes de communication série**
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|
-|18|Paramétre 5-10<br>E.digit.born.18|[8]<br>Démarrage|Entrées digitales.|
-|19|Paramétre 5-11<br>E.digit.born.19|[10]<br>Inversion||
-|32|Paramétre 5-14<br>E.digit.born.32|[0] Inactif||
-|33|Paramétre 5-15<br>E.digit.born.33|[0] Inactif||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>12, 13</td><td>–</td><td>+24 V CC</td><td>Tension d’alimen-tation 24 V CC des entrées digitales et des transformateurs externes. Le courant de sortie maximal est de 200 mA pour toutes les charges de 24 V.</td></tr>
+<tr><td>18</td><td>Paramétre 5-10 E.digit.born.18</td><td>[8] Démarrage</td><td rowspan="4">Entrées digitales.</td></tr>
+<tr><td>19</td><td>Paramétre 5-11 E.digit.born.19</td><td>[10] Inversion</td></tr>
+<tr><td>32</td><td>Paramétre 5-14 E.digit.born.32</td><td>[0] Inactif</td></tr>
+<tr><td>33</td><td>Paramétre 5-15 E.digit.born.33</td><td>[0] Inactif</td></tr>
+</table>
+</div>
 
 <span id="page-169"></span>
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|27|Paramétre 5-12<br>E.digit.born.27|[2] Lâchage|Pour entrée ou sortie<br>digitale. Le réglage|
-|29|Paramétre 5-13<br>E.digit.born.29|[14] Jogging|par défaut est Entrée.|
-|20|–|–|Borne commune pour<br>les entrées digitales<br>et potentiel de 0 V<br>pour l’alimentation<br>24 V.|
-|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>n’est pas utilisée, un<br>cavalier est nécessaire<br>entre la borne 12 (ou<br>13) et la borne 37.<br>Cela permet au<br>variateur de<br>fonctionner avec les<br>valeurs de program-<br>mation par défaut.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>27</td><td>Paramétre 5-12 E.digit.born.27</td><td>[2] Lâchage</td><td rowspan="2">Pour entrée ou sortie digitale. Le réglage par défaut est Entrée.</td></tr>
+<tr><td>29</td><td>Paramétre 5-13 E.digit.born.29</td><td>[14] Jogging</td></tr>
+<tr><td>20</td><td>–</td><td>–</td><td>Borne commune pour les entrées digitales et potentiel de 0 V pour l’alimentation 24 V.</td></tr>
+<tr><td>37</td><td>–</td><td>STO</td><td>Lorsque la fonction-nalité STO en option n’est pas utilisée, un cavalier est nécessaire entre la borne 12 (ou 13) et la borne 37. Cela permet au variateur de fonctionner avec les valeurs de program-mation par défaut.</td></tr>
+</table>
+</div>
 
 **Tableau 10.8 Descriptions des bornes d’entrée/sortie digitale**
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|39|–|–|Commune à la sortie<br>analogique.|
-|42|Paramétre 6-50<br>S.born.42|[0] Inactif|Sortie analogique<br>programmable. 0-20<br>mA ou 4-20 mA à un<br>maximum de 500Ω.|
-|50|–|+10 V CC|Tension d’alimen-<br>tation analogique de<br>10 V CC pour un<br>potentiomètre ou une<br>thermistance. 15 mA<br>maximum.|
-|53|Groupe de<br>paramètres 6-1*<br>Entrée ANA 1|Référence|Entrée analogique.<br>Pour tension ou<br>courant. Sélectionner|
-|54|Groupe de<br>paramètres 6-2*<br>Entrée ANA 2|Retour|mA ou V par les<br>commutateurs A53 et<br>A54.|
-|55|–|–|Commun des entrées<br>analogiques|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>39</td><td>–</td><td>–</td><td>Commune à la sortie analogique.</td></tr>
+<tr><td>42</td><td>Paramétre 6-50 S.born.42</td><td>[0] Inactif</td><td>Sortie analogique programmable. 0-20 mA ou 4-20 mA à un maximum de 500 Ω.</td></tr>
+<tr><td>50</td><td>–</td><td>+10 V CC</td><td>Tension d’alimen-tation analogique de 10 V CC pour un potentiomètre ou une thermistance. 15 mA maximum.</td></tr>
+<tr><td>53</td><td>Groupe de paramètres 6-1* Entrée ANA 1</td><td>Référence</td><td rowspan="2">Entrée analogique. Pour tension ou courant. Sélectionner mA ou V par les commutateurs A53 et A54.</td></tr>
+<tr><td>54</td><td>Groupe de paramètres 6-2* Entrée ANA 2</td><td>Retour</td></tr>
+<tr><td>55</td><td>–</td><td>–</td><td>Commun des entrées analogiques</td></tr>
+</table>
+</div>
 
 **Tableau 10.9 Descriptions des bornes d’entrée/sortie analogique**
 
@@ -133,10 +148,13 @@ L’Illustration 10.11 présente les connecteurs de variateur amovibles. Les fon
 
 - Bornes sur un équipement intégré en option. Voir les instructions fournies avec l’équipement optionnel.
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|01, 02, 03|Paramétre 5-40<br>Fonction relais<br>[0]|[0] Inactif|Sortie relais RT. Pour<br>tension CA ou CC et<br>des charges résistives|
-|04, 05, 06|Paramétre 5-40<br>Fonction relais<br>[1]|[0] Inactif|ou inductives.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>01, 02, 03</td><td>Paramétre 5-40 Fonction relais [0]</td><td>[0] Inactif</td><td rowspan="2">Sortie relais RT. Pour tension CA ou CC et des charges résistives ou inductives.</td></tr>
+<tr><td>04, 05, 06</td><td>Paramétre 5-40 Fonction relais [1]</td><td>[0] Inactif</td></tr>
+</table>
+</div>
 
 **Tableau 10.10 Descriptions des bornes de relais**
 

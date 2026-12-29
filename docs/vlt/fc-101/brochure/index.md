@@ -335,125 +335,149 @@ Since FC 101 has UL LZGH2 certification in accordance with UL60335-2-40, UL60335
 
 ## 200 – 240 VAC
 
-|**Enclosure**|**IP20/UL**|**Chassis**||**H1**|||**H2**|**H3**||**H4**|**H5**|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**200 – 240 VAC**|||**PK25**|**PK37**|**PK75**|**P1K**|**5**<br>**P2K2**|**P3K7**|**P5K5**|**P7K5**|**P11K**|
-|**Til Shft Ott**||[kW]|0.25|0.37|0.75|1.5|2.2|3.7|5.5|7.5|11|
-|**ypca a upu**||[HP]|0.33|0.5|1|2|3|5|7.5|10|15|
-|Output Current<br> <br>Continuous||[A]|1.5|2.2|4.2|6.8|9.6|15.2|22|28|42|
-|(3 x 200 – 240 V)<br>Intermittent||[A]|1.7|2.4|4.6|7.5|10.6|16.7|24.2|30.8|46.2|
-|**Max. cable size**<br>Mains, motor||[mm<sup>2</sup>]<br>([AWG])|||4|/10||||16/6||
-|Max. Input Current<br>Continuous||A|1.1|1.6|2.8|5.6|8.8/7.2|14.1/12|21/18|28.3/24|41/38.2|
-|(3 x 200 – 240 V)<br>Intermittent||[]|1.2|1.8|3.1|6.2|9.5/7.9|15.5/13.2|23.1/19.|8<br>31.1/26.|4<br>45.1/42|
-|**Environment**||||||||||||
-|**Estimated power loss at rated max. load<sup>1)</sup>, best case**||W|12|15|21|48|80|97|182|229|369|
-||**typical**|[]|14|18|26|60|182|120|204|268|386|
-|**Weight**||[kg]||2.0||2.1|3.4|4.5||7.9|9.5|
-|**Efficiency [%]**<sup>**2)**</sup>**,  best case**|||97.0|97.3|98.0|97.6|97.1|97.9|97.3|98.5|97.2|
-|**typical**|||96.5|96.8|97.6|97.0|96.3|97.4|97.0|9|7.1|
-|**Enclosure**|||**IP20/UL**|**Chassis**|**H6**||**H7**|||**H8**||
-|**200 – 240 VAC**|||||**P15K**||**P18K**|**P22K**|**P30K**|**P37K**|**P45K**|
-|**l hf**||||[kW]|15.0||18.5|22.0|30.0|37.0|45.0|
-|**Typica Sat Output**||||[HP]|20.0||25.0|30.0|40.0|50.0|60.0|
-|**Output Current**<br>|Continuous|||[A]|59.4||74.8|88.0|115.0|143.0|170.0|
-|(3 x 200 – 240 V)|Intermittent|||[A]|65.3||82.3|96.8|126.5|157.3|187.0|
-|**Max. cable size**<br>Mains, motor||||[mm<sup>2</sup>]<br>([AWG])||35/2||50/1||95/0|120/(4/0)|
-|**Max. Input Current**|Continuous||||52.7||65.0|76.0|103.7|127.9|153.0|
-|<br>(3 x 200 – 240 V)|Intermittent|||[A]|58.0||71.5|83.7|114.1|140.7|168.3|
-|**Environment**||||||||||||
-|**Estimated power loss at rated max. load<sup>1)</sup>, best case**||||[W]|512||697|879|1149|1390|1500|
-|**Weight**||||[kg]||24.5||36.0||51.|0|
-|**Efficiency [%]**<sup>**2)**</sup>**,  best case**|||||97.0||97.1|96.8|97.1|97.1|97.3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Enclosure</strong><br><strong>200 – 240 VAC</strong></th><th colspan="2"><strong>IP20/UL Chassis</strong></th><th colspan="4"><strong>H1</strong></th><th><strong>H2</strong></th><th><strong>H3</strong></th><th colspan="2"><strong>H4</strong></th><th><strong>H5</strong></th></tr>
+<tr><td colspan="2"></td><td><strong>PK25</strong></td><td><strong>PK37</strong></td><td><strong>PK75</strong></td><td><strong>P1K5</strong></td><td><strong>P2K2</strong></td><td><strong>P3K7</strong></td><td><strong>P5K5</strong></td><td><strong>P7K5</strong></td><td><strong>P11K</strong></td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Typical Shaft Output</strong></td><td>[kW]</td><td>0.25</td><td>0.37</td><td>0.75</td><td>1.5</td><td>2.2</td><td>3.7</td><td>5.5</td><td>7.5</td><td>11</td></tr>
+<tr><td>[HP]</td><td>0.33</td><td>0.5</td><td>1</td><td>2</td><td>3</td><td>5</td><td>7.5</td><td>10</td><td>15</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 200 – 240 V)</td><td>Continuous</td><td>[A]</td><td>1.5</td><td>2.2</td><td>4.2</td><td>6.8</td><td>9.6</td><td>15.2</td><td>22</td><td>28</td><td>42</td></tr>
+<tr><td>Intermittent</td><td>[A]</td><td>1.7</td><td>2.4</td><td>4.6</td><td>7.5</td><td>10.6</td><td>16.7</td><td>24.2</td><td>30.8</td><td>46.2</td></tr>
+<tr><td colspan="2"><strong>Max. cable size</strong><br>Mains, motor</td><td>[mm<sup>2</sup>] ([AWG])</td><td colspan="6">4/10</td><td colspan="3">16/6</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 200 – 240 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>1.1</td><td>1.6</td><td>2.8</td><td>5.6</td><td>8.8/7.2</td><td>14.1/12</td><td>21/18</td><td>28.3/24</td><td>41/38.2</td></tr>
+<tr><td>Intermittent</td><td>1.2</td><td>1.8</td><td>3.1</td><td>6.2</td><td>9.5/7.9</td><td>15.5/13.2</td><td>23.1/19.8</td><td>31.1/26.4</td><td>45.1/42</td></tr>
+<tr><td colspan="12"><strong>Environment</strong></td></tr>
+<tr><td colspan="2"><strong>Estimated power loss at rated max. load <sup>1)</sup>, best case</strong></td><td rowspan="2">[W]</td><td>12</td><td>15</td><td>21</td><td>48</td><td>80</td><td>97</td><td>182</td><td>229</td><td>369</td></tr>
+<tr><td colspan="2"><strong>typical</strong></td><td>14</td><td>18</td><td>26</td><td>60</td><td>182</td><td>120</td><td>204</td><td>268</td><td>386</td></tr>
+<tr><td colspan="2"><strong>Weight</strong></td><td>[kg]</td><td colspan="3">2.0</td><td>2.1</td><td>3.4</td><td>4.5</td><td colspan="2">7.9</td><td>9.5</td></tr>
+<tr><td colspan="3"><strong>Eﬃciency [%] <sup>2)</sup>, best case</strong></td><td>97.0</td><td>97.3</td><td>98.0</td><td>97.6</td><td>97.1</td><td>97.9</td><td>97.3</td><td>98.5</td><td>97.2</td></tr>
+<tr><td colspan="3"><strong>typical</strong></td><td>96.5</td><td>96.8</td><td>97.6</td><td>97.0</td><td>96.3</td><td>97.4</td><td>97.0</td><td colspan="2">97.1</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Enclosure</strong><br><strong>200 – 240 VAC</strong></th><th rowspan="2" colspan="2"><strong>IP20/UL Chassis</strong></th><th><strong>H6</strong></th><th colspan="2"><strong>H7</strong></th><th colspan="3"><strong>H8</strong></th></tr>
+<tr><td><strong>P15K</strong></td><td><strong>P18K</strong></td><td><strong>P22K</strong></td><td><strong>P30K</strong></td><td><strong>P37K</strong></td><td><strong>P45K</strong></td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Typical Shaft Output</strong></td><td>[kW]</td><td>15.0</td><td>18.5</td><td>22.0</td><td>30.0</td><td>37.0</td><td>45.0</td></tr>
+<tr><td>[HP]</td><td>20.0</td><td>25.0</td><td>30.0</td><td>40.0</td><td>50.0</td><td>60.0</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 200 – 240 V)</td><td>Continuous</td><td>[A]</td><td>59.4</td><td>74.8</td><td>88.0</td><td>115.0</td><td>143.0</td><td>170.0</td></tr>
+<tr><td>Intermittent</td><td>[A]</td><td>65.3</td><td>82.3</td><td>96.8</td><td>126.5</td><td>157.3</td><td>187.0</td></tr>
+<tr><td colspan="2"><strong>Max. cable size</strong><br>Mains, motor</td><td>[mm<sup>2</sup>] ([AWG])</td><td colspan="2">35/2</td><td colspan="2">50/1</td><td>95/0</td><td>120/(4/0)</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 200 – 240 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>52.7</td><td>65.0</td><td>76.0</td><td>103.7</td><td>127.9</td><td>153.0</td></tr>
+<tr><td>Intermittent</td><td>58.0</td><td>71.5</td><td>83.7</td><td>114.1</td><td>140.7</td><td>168.3</td></tr>
+<tr><td colspan="9"><strong>Environment</strong></td></tr>
+<tr><td colspan="2"><strong>Estimated power loss at rated max. load <sup>1)</sup>, best case</strong></td><td>[W]</td><td>512</td><td>697</td><td>879</td><td>1149</td><td>1390</td><td>1500</td></tr>
+<tr><td colspan="2"><strong>Weight</strong></td><td>[kg]</td><td colspan="2">24.5</td><td colspan="2">36.0</td><td colspan="2">51.0</td></tr>
+<tr><td colspan="3"><strong>Eﬃciency [%] <sup>2)</sup>, best case</strong></td><td>97.0</td><td>97.1</td><td>96.8</td><td>97.1</td><td>97.1</td><td>97.3</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>
 
 ## 380 – 480 VAC
 
-|**Enclosure**<br>|**IP20/UL Chassis<br>IP54**||**NA**|**H1**||**I2**||**H2**|||**H3**<br>**I3**||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**380-480 VAC**|||**PK37**|**PK75**|**P1K5**|**P2K2**|**P**|**3K**|**0**<br>|**P4K0**|**P5K5**|**P7K5**|
-|**Til Shft Ott**||[kW]|0.37|0.75|1.5|2.2||3||4|5.5|7.5|
-|**ypca a upu**||[HP]|0.5|1|2|3||4||5|7.5|10|
-|**Output Current**<br>|Continuous|[A]|1.2|2.2|3.7|5.3||7.2||9.1|12|15.5|
-|(3 x 380-440 V)|Intermittent [1 min. max]||1.3|2.4|4.1|5.8||7.9||9.9|13.2|17.1|
-|**Output Current**<br>|Continuous|[A]|1.1|2.1|3.4|4.8||6.3||8.2|11|14|
-|(3 x 440-480 V)|Intermittent [1 min. max]||1.2|2.3|3.7|5.3||6.9||9.0|12.1|15.4|
-|**Max. cable size**<br>Mains, motor|IP20<br><br>(<br>IP54|[mm<sup>2</sup>]<br>[AWG])|||||4/10||||||
-|**Max. Input Current**|Continuous|[A]|1.2|2.1|3.5|4.7||6.3||8.3|11.2|15.1|
-|(3 x 380-440 V)|Intermittent [1 min. max]||1.3|2.3|3.9|5.2||6.9||9.1|12.3|16.6|
-|**Max. Input Current**|Continuous|[A]|1.0|1.8|2.9|3.9||5.3||6.8|9.4|12.6|
-|(3 x 440-480 V)|Intermittent [1 min. max]||1.1|2|3.2|4.3||5.8||7.5|10.3|13.9|
-|**Environment**|||||||||||||
-|**Estimated power loss**|**at rated max. load**<sup>**1)**</sup>**, best case**|[W]|13|16|46|46||66||95|104|159|
-||**typical**||15|21|57|58||83||118|131|198|
-||IP20||2.|0|2.1||3.3|||3.4|4.3|4.5|
-|**Weight**|IP54|[kg]||||5.3|||||7.2||
-|**Efficiency [%]**<sup>**2)**</sup>**,  best**|**case**||97.8|98.0|97.7|98.3|9|8.2||98.0|98.4|98.2|
-|**typical**|||97.3|97.6|97.2|97.9|9|7.8||97.6|98.0|97.8|
-||**IP20/UL Chassis**|**H**|**4**|**H**|**5**||**H6**||||**H7**|**H8**|
-|**Enclosure**<br>**380-480 VAC**|**IP54**||**I4**|||**I6**||||**I7**|**I**|**8**|
-|||**P11K**|**P15K**|**P18K**|**P22K**|**P30K**|**P37K**||**P45K**|**P55K**|**P75K**|**P90K**|
-||[kW]|11|15|18|22|30|37||45|55|75|90|
-|**Typical Shaft Output**|[HP]|15|20|25|30|40|50||60|75|100|125|
-|**Output Current**|Continuous<br>|23|31|37|42.5|61|73||90|106|147|177|
-|<br>(3 x 380-440 V)|[A]<br>Intermittent [1 min. max]|25.3|34|40.7|46.8|67.1|80.3||99|116|161|194|
-|**Output Current**|Continuous<br>|21|27|34|40|52|65||80|105|130|160|
-|<br>(3 x 440-480 V)|[A]<br>Intermittent [1 min. max]|23.1|29.7|37.4|44|57.2|71.5||88|115|143|176|
-|**Max. cable size**|IP20<br>[mm<sup>2</sup>]||16|/6|||35/2|||50/1|95/0|120/250|
-|Mains, motor|([AWG])<br>IP54||10/7|||35/2|||5|0/1|95/(3/0)|120/(4/0)|
-|**Max. Input Current**|Continuous<br>|22.1|29.9|35.2|41.5|57|70||84|103|140|166|
-|<br>(3 x 380-440 V)|[A]<br>Intermittent [1 min. max]|24.3|32.9|38.7|45.7|62.7|77||92.4|113|154|182|
-|**Max. Input Current**|Continuous<br>|18.4|24.7|29.3|34.6|49-46|61-57||73-68|89-83|121-113|143-133|
-|<br>(3 x 440-480 V)|[A]<br>||||||||||||
-||Intermittent [1 min. max]|20.2|27.2|32.2|38.1|54-50|67-62||80-74|98-91|133-124|157-146|
-|**Environment**|||||||||||||
-|**Estimated power loss**<br> <br>|**at rated max. load**<sup>**1)**</sup>**,**<br>**best case**<br>[W]<br>**typical**|248<br>274|353<br>379|412<br>456|475<br>523|733|922||1067|1133|1733|2141|
-||IP20<br>|7|.9|9.|5||24.5||||36|51|
-|**Weight**|[kg]<br>IP54||13.8|||27||||45|6|5|
-|**Efficiency [%]**<sup>**2)**</sup>**,  best**|**case**|98.1|98.0|98.1|98.1||||||||
-|**typical**||97.9|97.8|97.9|97.9|97.8|97.7||98|98.2|97.8|97.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="3"><strong>Enclosure</strong><br><strong>380-480 VAC</strong></th><th colspan="2"><strong>IP20/UL Chassis</strong></th><th colspan="3"><strong>H1</strong></th><th colspan="3"><strong>H2</strong></th><th colspan="2"><strong>H3</strong></th></tr>
+<tr><td colspan="2"><strong>IP54</strong></td><td><strong>NA</strong></td><td colspan="5"><strong>I2</strong></td><td colspan="2"><strong>I3</strong></td></tr>
+<tr><td colspan="2"></td><td><strong>PK37</strong></td><td><strong>PK75</strong></td><td><strong>P1K5</strong></td><td><strong>P2K2</strong></td><td><strong>P3K0</strong></td><td><strong>P4K0</strong></td><td><strong>P5K5</strong></td><td><strong>P7K5</strong></td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Typical Shaft Output</strong></td><td>[kW]</td><td>0.37</td><td>0.75</td><td>1.5</td><td>2.2</td><td>3</td><td>4</td><td>5.5</td><td>7.5</td></tr>
+<tr><td>[HP]</td><td>0.5</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>7.5</td><td>10</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 380-440 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>1.2</td><td>2.2</td><td>3.7</td><td>5.3</td><td>7.2</td><td>9.1</td><td>12</td><td>15.5</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>1.3</td><td>2.4</td><td>4.1</td><td>5.8</td><td>7.9</td><td>9.9</td><td>13.2</td><td>17.1</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 440-480 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>1.1</td><td>2.1</td><td>3.4</td><td>4.8</td><td>6.3</td><td>8.2</td><td>11</td><td>14</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>1.2</td><td>2.3</td><td>3.7</td><td>5.3</td><td>6.9</td><td>9.0</td><td>12.1</td><td>15.4</td></tr>
+<tr><td rowspan="2"><strong>Max. cable size</strong> Mains, motor</td><td>IP20</td><td rowspan="2">[mm<sup>2</sup>] ([AWG])</td><td rowspan="2" colspan="8">4/10</td></tr>
+<tr><td>IP54</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 380-440 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>1.2</td><td>2.1</td><td>3.5</td><td>4.7</td><td>6.3</td><td>8.3</td><td>11.2</td><td>15.1</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>1.3</td><td>2.3</td><td>3.9</td><td>5.2</td><td>6.9</td><td>9.1</td><td>12.3</td><td>16.6</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 440-480 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>1.0</td><td>1.8</td><td>2.9</td><td>3.9</td><td>5.3</td><td>6.8</td><td>9.4</td><td>12.6</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>1.1</td><td>2</td><td>3.2</td><td>4.3</td><td>5.8</td><td>7.5</td><td>10.3</td><td>13.9</td></tr>
+<tr><td colspan="11"><strong>Environment</strong></td></tr>
+<tr><td colspan="2"><strong>Estimated power loss at rated max. load <sup>1)</sup>, best case</strong></td><td rowspan="2">[W]</td><td>13</td><td>16</td><td>46</td><td>46</td><td>66</td><td>95</td><td>104</td><td>159</td></tr>
+<tr><td colspan="2"><strong>typical</strong></td><td>15</td><td>21</td><td>57</td><td>58</td><td>83</td><td>118</td><td>131</td><td>198</td></tr>
+<tr><td rowspan="2"><strong>Weight</strong></td><td>IP20</td><td rowspan="2">[kg]</td><td colspan="2">2.0</td><td>2.1</td><td colspan="2">3.3</td><td>3.4</td><td>4.3</td><td>4.5</td></tr>
+<tr><td>IP54</td><td></td><td colspan="5">5.3</td><td colspan="2">7.2</td></tr>
+<tr><td colspan="3"><strong>Eﬃciency [%] <sup>2)</sup>, best case</strong></td><td>97.8</td><td>98.0</td><td>97.7</td><td>98.3</td><td>98.2</td><td>98.0</td><td>98.4</td><td>98.2</td></tr>
+<tr><td colspan="3"><strong>typical</strong></td><td>97.3</td><td>97.6</td><td>97.2</td><td>97.9</td><td>97.8</td><td>97.6</td><td>98.0</td><td>97.8</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="3"><strong>Enclosure</strong><br><strong>380-480 VAC</strong></th><th colspan="2"><strong>IP20/UL Chassis</strong></th><th colspan="2"><strong>H4</strong></th><th colspan="2"><strong>H5</strong></th><th colspan="3"><strong>H6</strong></th><th colspan="2"><strong>H7</strong></th><th><strong>H8</strong></th></tr>
+<tr><td colspan="2"><strong>IP54</strong></td><td colspan="3"><strong>I4</strong></td><td colspan="3"><strong>I6</strong></td><td colspan="2"><strong>I7</strong></td><td colspan="2"><strong>I8</strong></td></tr>
+<tr><td colspan="2"></td><td><strong>P11K</strong></td><td><strong>P15K</strong></td><td><strong>P18K</strong></td><td><strong>P22K</strong></td><td><strong>P30K</strong></td><td><strong>P37K</strong></td><td><strong>P45K</strong></td><td><strong>P55K</strong></td><td><strong>P75K</strong></td><td><strong>P90K</strong></td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Typical Shaft Output</strong></td><td>[kW]</td><td>11</td><td>15</td><td>18</td><td>22</td><td>30</td><td>37</td><td>45</td><td>55</td><td>75</td><td>90</td></tr>
+<tr><td>[HP]</td><td>15</td><td>20</td><td>25</td><td>30</td><td>40</td><td>50</td><td>60</td><td>75</td><td>100</td><td>125</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 380-440 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>23</td><td>31</td><td>37</td><td>42.5</td><td>61</td><td>73</td><td>90</td><td>106</td><td>147</td><td>177</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>25.3</td><td>34</td><td>40.7</td><td>46.8</td><td>67.1</td><td>80.3</td><td>99</td><td>116</td><td>161</td><td>194</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 440-480 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>21</td><td>27</td><td>34</td><td>40</td><td>52</td><td>65</td><td>80</td><td>105</td><td>130</td><td>160</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>23.1</td><td>29.7</td><td>37.4</td><td>44</td><td>57.2</td><td>71.5</td><td>88</td><td>115</td><td>143</td><td>176</td></tr>
+<tr><td rowspan="2"><strong>Max. cable size</strong> Mains, motor</td><td>IP20</td><td rowspan="2">[mm<sup>2</sup>] ([AWG])</td><td colspan="4">16/6</td><td colspan="3">35/2</td><td>50/1</td><td>95/0</td><td>120/250</td></tr>
+<tr><td>IP54</td><td colspan="3">10/7</td><td colspan="3">35/2</td><td colspan="2">50/1</td><td>95/(3/0)</td><td>120/(4/0)</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong> (3 x 380-440 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>22.1</td><td>29.9</td><td>35.2</td><td>41.5</td><td>57</td><td>70</td><td>84</td><td>103</td><td>140</td><td>166</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>24.3</td><td>32.9</td><td>38.7</td><td>45.7</td><td>62.7</td><td>77</td><td>92.4</td><td>113</td><td>154</td><td>182</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong> (3 x 440-480 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>18.4</td><td>24.7</td><td>29.3</td><td>34.6</td><td>49-46</td><td>61-57</td><td>73-68</td><td>89-83</td><td>121-113</td><td>143-133</td></tr>
+<tr><td>Intermittent [1 min. max]</td><td>20.2</td><td>27.2</td><td>32.2</td><td>38.1</td><td>54-50</td><td>67-62</td><td>80-74</td><td>98-91</td><td>133-124</td><td>157-146</td></tr>
+<tr><td colspan="13"><strong>Environment</strong></td></tr>
+<tr><td colspan="2"><strong>Estimated power loss at rated max. load <sup>1)</sup>,</strong><br><strong>best case</strong></td><td>[W]</td><td>248</td><td>353</td><td>412</td><td>475</td><td rowspan="2">733</td><td rowspan="2">922</td><td rowspan="2">1067</td><td rowspan="2">1133</td><td rowspan="2">1733</td><td rowspan="2">2141</td></tr>
+<tr><td colspan="2"><strong>typical</strong></td><td></td><td>274</td><td>379</td><td>456</td><td>523</td></tr>
+<tr><td rowspan="2"><strong>Weight</strong></td><td>IP20</td><td rowspan="2">[kg]</td><td colspan="2">7.9</td><td colspan="2">9.5</td><td colspan="3">24.5</td><td colspan="2">36</td><td>51</td></tr>
+<tr><td>IP54</td><td colspan="3">13.8</td><td colspan="3">27</td><td colspan="2">45</td><td colspan="2">65</td></tr>
+<tr><td colspan="2"><strong>Eﬃciency [%] <sup>2)</sup>, best case</strong></td><td></td><td>98.1</td><td>98.0</td><td>98.1</td><td>98.1</td><td rowspan="2">97.8</td><td rowspan="2">97.7</td><td rowspan="2">98</td><td rowspan="2">98.2</td><td rowspan="2">97.8</td><td rowspan="2">97.9</td></tr>
+<tr><td colspan="2"><strong>typical</strong></td><td></td><td>97.9</td><td>97.8</td><td>97.9</td><td>97.9</td></tr>
+</table>
+</div>
 
 <span id="page-10"></span>
 
 ## 525 – 600 VAC
 
-|**Enclosure**|**IP20/U**|**L Chassis**||**H**|**9**||**H**|**10**|**H**|**6**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|**525 – 600 VAC**|||**P2K2**|**P3K0**|**P5K5**|**P7K5**|**P11K**|**P15K**|**P22K**|**P30K**|
-|**il hf**||[kW]|2.2|3.0|5.5|7.5|11.0|15.0|22.0|30.0|
-|**Typca Sat Output**||[HP]|3.0|4.0|7.5|10.0|15.0|20.0|30.0|40.0|
-|**Output Current**|Continuous|A|4.1|5.2|9.5|11.5|19.0|23.0|36.0|43.0|
-|<br>(3 x 525 – 550 V)|Intermittent|[]|4.5|5.7|10.5|12.7|20.9|25.3|39.6|47.3|
-|**Output Current**|Continuous|A|3.9|4.9|9.0|11.0|18.0|22.0|34.0|41.0|
-|<br>(3 x 551 – 600 V)|Intermittent|[]|4.3|5.4|9.9|12.1|19.8|24.2|37.4|45.1|
-|**Max. cable size**<br>Mains, motor||[mm<sup>2</sup>]<br>([AWG])||4/|10||10|/8|35|/2|
-|**Max. Input Current**|Continuous|A|3.7|5.1|8.7|11.9|16.5|22.5|33.1|45.1|
-|<br>(3 x 525 – 550 V)|Intermittent|[]|4.1|5.6|9.6|13.1|18.2|24.8|36.4|49.6|
-|**Max. Input Current**|Continuous||3.5|4.8|8.3|11.4|15.7|21.4|31.5|42.9|
-|<br>(3 x 551 – 600 V)|Intermittent|[A]|3.9|5.3|9.2|12.5|17.3|23.6|34.6|47.2|
-|**Environment**|||||||||||
-|**Estimated power loss at**|**rated max. load**<sup>**1)**</sup>**, best case**|[W]|65|90|132|180|216|294|458|542|
-|**Weight**||[kg]||6|.6||11|.5|24|.5|
-|**Efficiency [%]<sup>2)</sup>,  best case**|||97.9|97|98.1|98.1|98.4|98.4|98.4|98.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Enclosure</strong><br><strong>525 – 600 VAC</strong></th><th colspan="2"><strong>IP20/UL Chassis</strong></th><th colspan="4"><strong>H9</strong></th><th colspan="2"><strong>H10</strong></th><th colspan="2"><strong>H6</strong></th></tr>
+<tr><td colspan="2"></td><td><strong>P2K2</strong></td><td><strong>P3K0</strong></td><td><strong>P5K5</strong></td><td><strong>P7K5</strong></td><td><strong>P11K</strong></td><td><strong>P15K</strong></td><td><strong>P22K</strong></td><td><strong>P30K</strong></td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Typical Shaft Output</strong></td><td>[kW]</td><td>2.2</td><td>3.0</td><td>5.5</td><td>7.5</td><td>11.0</td><td>15.0</td><td>22.0</td><td>30.0</td></tr>
+<tr><td>[HP]</td><td>3.0</td><td>4.0</td><td>7.5</td><td>10.0</td><td>15.0</td><td>20.0</td><td>30.0</td><td>40.0</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 525 – 550 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>4.1</td><td>5.2</td><td>9.5</td><td>11.5</td><td>19.0</td><td>23.0</td><td>36.0</td><td>43.0</td></tr>
+<tr><td>Intermittent</td><td>4.5</td><td>5.7</td><td>10.5</td><td>12.7</td><td>20.9</td><td>25.3</td><td>39.6</td><td>47.3</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 551 – 600 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>3.9</td><td>4.9</td><td>9.0</td><td>11.0</td><td>18.0</td><td>22.0</td><td>34.0</td><td>41.0</td></tr>
+<tr><td>Intermittent</td><td>4.3</td><td>5.4</td><td>9.9</td><td>12.1</td><td>19.8</td><td>24.2</td><td>37.4</td><td>45.1</td></tr>
+<tr><td colspan="2"><strong>Max. cable size</strong><br>Mains, motor</td><td>[mm<sup>2</sup>] ([AWG])</td><td colspan="4">4/10</td><td colspan="2">10/8</td><td colspan="2">35/2</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 525 – 550 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>3.7</td><td>5.1</td><td>8.7</td><td>11.9</td><td>16.5</td><td>22.5</td><td>33.1</td><td>45.1</td></tr>
+<tr><td>Intermittent</td><td>4.1</td><td>5.6</td><td>9.6</td><td>13.1</td><td>18.2</td><td>24.8</td><td>36.4</td><td>49.6</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 551 – 600 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>3.5</td><td>4.8</td><td>8.3</td><td>11.4</td><td>15.7</td><td>21.4</td><td>31.5</td><td>42.9</td></tr>
+<tr><td>Intermittent</td><td>3.9</td><td>5.3</td><td>9.2</td><td>12.5</td><td>17.3</td><td>23.6</td><td>34.6</td><td>47.2</td></tr>
+<tr><td colspan="11"><strong>Environment</strong></td></tr>
+<tr><td colspan="2"><strong>Estimated power loss at rated max. load <sup>1)</sup>, best case</strong></td><td>[W]</td><td>65</td><td>90</td><td>132</td><td>180</td><td>216</td><td>294</td><td>458</td><td>542</td></tr>
+<tr><td colspan="2"><strong>Weight</strong></td><td>[kg]</td><td colspan="4">6.6</td><td colspan="2">11.5</td><td colspan="2">24.5</td></tr>
+<tr><td colspan="3"><strong>Eﬃciency [%] <sup>2)</sup>, best case</strong></td><td>97.9</td><td>97</td><td>98.1</td><td>98.1</td><td>98.4</td><td>98.4</td><td>98.4</td><td>98.5</td></tr>
+</table>
+</div>
 
-|**Enclosure**||**IP20/UL Chassis**|**H**|**7**|**H**|**8**|
-|---|---|---|---|---|---|---|
-|**525 – 600 VAC**|||**P45K**|**P55K**|**P75K**|**P90K**|
-|**Til Shft Ott**||[kW]|45.0|55.0|75.0|90.0|
-|**ypca a upu**||[HP]|60.0|70.0|100.0|125.0|
-|**Output Current**|Continuous|[A]|65.0|87.0|105.0|137.0|
-|(3 x 525 – 550 V)|Intermittent||71.5|95.7|115.5|150.7|
-|**Output Current**|Continuous|[A]|62.0|83.0|100.0|131.0|
-|(3 x 551 – 600 V)|Intermittent||68.2|91.3|110.0|144.1|
-|**Max. cable size**<br>Mains, motor||[mm<sup>2</sup>]<br>([AWG])|50|/1|95/0|120/<br>(4/0)|
-|**Max. Input Current**|Continuous|[A]|66.5|81.3|109.0|130.9|
-|(3 x 525 – 550 V)|Intermittent||73.1|89.4|119.9|143.9|
-|**Max. Input Current**|Continuous|[A]|63.3|77.4|103.8|124.5|
-|(3 x 551 – 600 V)|Intermittent||69.6|85.1|114.2|137.0|
-|**Environment**|||||||
-|**Estimated power loss at rated**|**max. load**<sup>**1)**</sup>**, best case**|[W]|727|1092|1380|1658|
-|**Weight**||[kg]|36|.0|5|1.0|
-|**Efficiency [%]**<sup>**2)**</sup>**,  best case**|||98.7|98.5|98.5|98.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Enclosure</strong></th><th colspan="2"><strong>IP20/UL Chassis</strong></th><th colspan="2"><strong>H7</strong></th><th colspan="2"><strong>H8</strong></th></tr>
+<tr><td><strong>525 – 600 VAC</strong></td><td colspan="2"></td><td><strong>P45K</strong></td><td><strong>P55K</strong></td><td><strong>P75K</strong></td><td><strong>P90K</strong></td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Typical Shaft Output</strong></td><td>[kW]</td><td>45.0</td><td>55.0</td><td>75.0</td><td>90.0</td></tr>
+<tr><td>[HP]</td><td>60.0</td><td>70.0</td><td>100.0</td><td>125.0</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 525 – 550 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>65.0</td><td>87.0</td><td>105.0</td><td>137.0</td></tr>
+<tr><td>Intermittent</td><td>71.5</td><td>95.7</td><td>115.5</td><td>150.7</td></tr>
+<tr><td rowspan="2"><strong>Output Current</strong><br>(3 x 551 – 600 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>62.0</td><td>83.0</td><td>100.0</td><td>131.0</td></tr>
+<tr><td>Intermittent</td><td>68.2</td><td>91.3</td><td>110.0</td><td>144.1</td></tr>
+<tr><td colspan="2"><strong>Max. cable size</strong><br>Mains, motor</td><td>[mm<sup>2</sup>] ([AWG])</td><td colspan="2">50/1</td><td>95/0</td><td>120/(4/0)</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 525 – 550 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>66.5</td><td>81.3</td><td>109.0</td><td>130.9</td></tr>
+<tr><td>Intermittent</td><td>73.1</td><td>89.4</td><td>119.9</td><td>143.9</td></tr>
+<tr><td rowspan="2"><strong>Max. Input Current</strong><br>(3 x 551 – 600 V)</td><td>Continuous</td><td rowspan="2">[A]</td><td>63.3</td><td>77.4</td><td>103.8</td><td>124.5</td></tr>
+<tr><td>Intermittent</td><td>69.6</td><td>85.1</td><td>114.2</td><td>137.0</td></tr>
+<tr><td colspan="7"><strong>Environment</strong></td></tr>
+<tr><td colspan="2"><strong>Estimated power loss at rated max. load <sup>1)</sup>, best case</strong></td><td>[W]</td><td>727</td><td>1092</td><td>1380</td><td>1658</td></tr>
+<tr><td colspan="2"><strong>Weight</strong></td><td>[kg]</td><td colspan="2">36.0</td><td colspan="2">51.0</td></tr>
+<tr><td colspan="3"><strong>Eﬃciency [%] <sup>2)</sup>, best case</strong></td><td>98.7</td><td>98.5</td><td>98.5</td><td>98.5</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
@@ -461,25 +485,28 @@ Since FC 101 has UL LZGH2 certification in accordance with UL60335-2-40, UL60335
 
 ![](_img/p0011-01.png){width=230px}
 
-|||**Power [kW/HP]**||||**Height [mm/inch]**|**Width (W)**<br>|**Depth (D)**<br>|
-|---|---|---|---|---|---|---|---|---|
-|**Frame **|**IP Class**|**3 x 200-240 V**|**3 x 380-480 V**|**3 x 525-600 V**|**H1**|**H2 with decoupling plate**|**[mm/inch]**|**[mm/inch]**|
-|H1|IP20|0.25-1.5 kW/0.3-2 HP|0.37-1.5 kW/0.5-2 HP|-|195/7.7|273/10.7|75/2.9|168/6.6|
-|H2|IP20|2.2 kW/3 HP|2.2-4 kW/3-5.4 HP|-|227/8.9|303/11.9|90/3.5|190/7.5|
-|H3|IP20|3.7 kW/5 HP|5.5-7.5 kW/7.5-10 HP|-|255/10.0|329/13.0|100/3.9|206/8.1|
-|H4|IP20|5.5-7.5 kW/7.5-10 HP|11-15 kW/15-20 HP|-|296/11.7|359/14.1|135/5.3|241/9.5|
-|H5|IP20|11 kW/15 HP|18.5-22 kW/25-30 HP|-|334/13.1|402/15.8|150/5.9|255/10.0|
-|H6|IP20|15-18.5 kW/20-25 HP|30-45 kW/40-60 HP|18.5-30 kW/25-40 HP|518/20.4|595/23.4-635/25.0|239/9.4|242/9.5|
-|H7|IP20|22-30 kW/30-40 HP|55-75 kW/75-100 HP|37-55 kW/50-75 HP|550/21.7|630/24.8-690/27.2|313/12.3|335/13.2|
-|H8|IP20|37-45 kW/50-60 HP|90 kW/125 HP|75-90 kW/100-125 HP|660/26.0|800/31.5|375/14.8|335/13.2|
-|H9|IP20|–|–|2.2-7.5 kW/3-10 HP|372/14.6|374/14.7|130/5.1|205/8.0|
-|H10|IP20|–|–|11-15 kW/15-20 HP|475/18.7|419/16.5|165/6.5|249/9.8|
-|I2|IP54|–|0.75-4 kW/1-5.4 HP|–|332/13.1|–|115/4.5|225/8.8|
-|I3|IP54|–|5.5-7.5 kW/7.5-10 HP|–|368/14.5|–|135/5.3|237/9.3|
-|I4|IP54|–|11-18.5 kW/15-25 HP|–|476/18.7|–|180/7.1|290/11.4|
-|I6|IP54|–|22-37 kW/30-50 HP|–|650/25.6|–|242/9.5|260/10.2|
-|I7|IP54|–|45-55 kW/60-75 HP|–|680/26.8|–|308/12.1|310/12.2|
-|I8|IP54|–|75-90 kW/100-125 HP|–|770/30.3|–|370/14.6|335/13.2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Power [kW/HP]</strong></th><th colspan="2"><strong>Height [mm/inch]</strong></th><th rowspan="2"><strong>Width (W) [mm/inch]</strong></th><th rowspan="2"><strong>Depth (D) [mm/inch]</strong></th></tr>
+<tr><td><strong>Frame</strong></td><td><strong>IP Class</strong></td><td><strong>3 x 200-240 V</strong></td><td><strong>3 x 380-480 V</strong></td><td><strong>3 x 525-600 V</strong></td><td><strong>H1</strong></td><td><strong>H2 with decoupling plate</strong></td></tr>
+<tr><td>H1</td><td>IP20</td><td>0.25-1.5 kW/0.3-2 HP</td><td>0.37-1.5 kW/0.5-2 HP</td><td>-</td><td>195/7.7</td><td>273/10.7</td><td>75/2.9</td><td>168/6.6</td></tr>
+<tr><td>H2</td><td>IP20</td><td>2.2 kW/3 HP</td><td>2.2-4 kW/3-5.4 HP</td><td>-</td><td>227/8.9</td><td>303/11.9</td><td>90/3.5</td><td>190/7.5</td></tr>
+<tr><td>H3</td><td>IP20</td><td>3.7 kW/5 HP</td><td>5.5-7.5 kW/7.5-10 HP</td><td>-</td><td>255/10.0</td><td>329/13.0</td><td>100/3.9</td><td>206/8.1</td></tr>
+<tr><td>H4</td><td>IP20</td><td>5.5-7.5 kW/7.5-10 HP</td><td>11-15 kW/15-20 HP</td><td>-</td><td>296/11.7</td><td>359/14.1</td><td>135/5.3</td><td>241/9.5</td></tr>
+<tr><td>H5</td><td>IP20</td><td>11 kW/15 HP</td><td>18.5-22 kW/25-30 HP</td><td>-</td><td>334/13.1</td><td>402/15.8</td><td>150/5.9</td><td>255/10.0</td></tr>
+<tr><td>H6</td><td>IP20</td><td>15-18.5 kW/20-25 HP</td><td>30-45 kW/40-60 HP</td><td>18.5-30 kW/25-40 HP</td><td>518/20.4</td><td>595/23.4-635/25.0</td><td>239/9.4</td><td>242/9.5</td></tr>
+<tr><td>H7</td><td>IP20</td><td>22-30 kW/30-40 HP</td><td>55-75 kW/75-100 HP</td><td>37-55 kW/50-75 HP</td><td>550/21.7</td><td>630/24.8-690/27.2</td><td>313/12.3</td><td>335/13.2</td></tr>
+<tr><td>H8</td><td>IP20</td><td>37-45 kW/50-60 HP</td><td>90 kW/125 HP</td><td>75-90 kW/100-125 HP</td><td>660/26.0</td><td>800/31.5</td><td>375/14.8</td><td>335/13.2</td></tr>
+<tr><td>H9</td><td>IP20</td><td>–</td><td>–</td><td>2.2-7.5 kW/3-10 HP</td><td>372/14.6</td><td>374/14.7</td><td>130/5.1</td><td>205/8.0</td></tr>
+<tr><td>H10</td><td>IP20</td><td>–</td><td>–</td><td>11-15 kW/15-20 HP</td><td>475/18.7</td><td>419/16.5</td><td>165/6.5</td><td>249/9.8</td></tr>
+<tr><td>I2</td><td>IP54</td><td>–</td><td>0.75-4 kW/1-5.4 HP</td><td>–</td><td>332/13.1</td><td>–</td><td>115/4.5</td><td>225/8.8</td></tr>
+<tr><td>I3</td><td>IP54</td><td>–</td><td>5.5-7.5 kW/7.5-10 HP</td><td>–</td><td>368/14.5</td><td>–</td><td>135/5.3</td><td>237/9.3</td></tr>
+<tr><td>I4</td><td>IP54</td><td>–</td><td>11-18.5 kW/15-25 HP</td><td>–</td><td>476/18.7</td><td>–</td><td>180/7.1</td><td>290/11.4</td></tr>
+<tr><td>I6</td><td>IP54</td><td>–</td><td>22-37 kW/30-50 HP</td><td>–</td><td>650/25.6</td><td>–</td><td>242/9.5</td><td>260/10.2</td></tr>
+<tr><td>I7</td><td>IP54</td><td>–</td><td>45-55 kW/60-75 HP</td><td>–</td><td>680/26.8</td><td>–</td><td>308/12.1</td><td>310/12.2</td></tr>
+<tr><td>I8</td><td>IP54</td><td>–</td><td>75-90 kW/100-125 HP</td><td>–</td><td>770/30.3</td><td>–</td><td>370/14.6</td><td>335/13.2</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>
 
@@ -529,18 +556,21 @@ Use this USB 2.0 based programming interface for PC programming of the drives, w
 
 ![](_img/p0012-22.png){width=68px}
 
-|**Enclosure**|**IP21 kit**|**UL Type 1 kit**|**Decoupling plate**|
-|---|---|---|---|
-|H1|132B0212|132B0222|132B0202|
-|H2|132B0213|132B0223|132B0202|
-|H3|132B0214|132B0224|132B0204|
-|H4|132B0215|132B0225|132B0205|
-|H5|132B0216|132B0226|132B0205|
-|H6|132B0217|132B0217|132B0207|
-|H6|132B0217|132B0227|132B0242|
-|H7|132B0218|132B0218|132B0208|
-|H7|132B0218|132B0218|132B0243|
-|H8|132B0219|132B0219|132B0209|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Enclosure</strong></th><th><strong>IP21 kit</strong></th><th><strong>UL Type 1 kit</strong></th><th><strong>Decoupling plate</strong></th></tr>
+<tr><td>H1</td><td>132B0212</td><td>132B0222</td><td>132B0202</td></tr>
+<tr><td>H2</td><td>132B0213</td><td>132B0223</td><td>132B0202</td></tr>
+<tr><td>H3</td><td>132B0214</td><td>132B0224</td><td>132B0204</td></tr>
+<tr><td>H4</td><td>132B0215</td><td>132B0225</td><td>132B0205</td></tr>
+<tr><td>H5</td><td>132B0216</td><td>132B0226</td><td>132B0205</td></tr>
+<tr><td>H6</td><td>132B0217</td><td>132B0217</td><td>132B0207</td></tr>
+<tr><td>H6</td><td>132B0217</td><td>132B0227</td><td>132B0242</td></tr>
+<tr><td>H7</td><td>132B0218</td><td>132B0218</td><td>132B0208</td></tr>
+<tr><td>H7</td><td>132B0218</td><td>132B0218</td><td>132B0243</td></tr>
+<tr><td>H8</td><td>132B0219</td><td>132B0219</td><td>132B0209</td></tr>
+</table>
+</div>
 
 ![](_img/p0012-24.png){width=107px}
 

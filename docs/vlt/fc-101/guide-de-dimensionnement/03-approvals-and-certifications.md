@@ -22,11 +22,14 @@ Drives with an integrated safety function must comply with the machinery directi
 
 **Table 2: EU Directives Applicable to Drives**
 
-|**EU directive**|**Version**|
-|---|---|
-|Low Voltage Directive|2014/35/EU|
-|EMC Directive|2014/30/EU|
-|ErP Directive|2009/125/EC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>EU directive</strong></th><th><strong>Version</strong></th></tr>
+<tr><td>Low Voltage Directive</td><td>2014/35/EU</td></tr>
+<tr><td>EMC Directive</td><td>2014/30/EU</td></tr>
+<tr><td>ErP Directive</td><td>2009/125/EC</td></tr>
+</table>
+</div>
 
 Declarations of conformity are available on request.
 
@@ -164,39 +167,48 @@ There can be no holes through the enclosure and no conduit knockouts or conduit 
 
 **Table 3: NEMA and IP Number Cross-reference**
 
-|**NEMA and UL**|**IP**|
-|---|---|
-|Chassis|IP00|
-|Protected chassis|IP20|
-|Type 1|IP21|
-|Type 12|IP54|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>NEMA and UL</strong></th><th><strong>IP</strong></th></tr>
+<tr><td>Chassis</td><td>IP00</td></tr>
+<tr><td>Protected chassis</td><td>IP20</td></tr>
+<tr><td>Type 1</td><td>IP21</td></tr>
+<tr><td>Type 12</td><td>IP54</td></tr>
+</table>
+</div>
 
 **Table 4: IP Number Breakdown**
 
-|**1st digit**|**2nd digit**|**Level of protection**|
-|---|---|---|
-|0|–|No protection.|
-|1|–|Protected to 50 mm (2.0 in). No hands would be able to get into the enclosure.|
-|2|–|Protected to 12.5 mm (0.5 in). No fingers would be able to get into the enclosure.|
-|3|–|Protected to 2.5 mm (0.1 in). No tools would be able to get into the enclosure.|
-|4|–|Protected to 1.0 mm (0.04 in). No wires would be able to get into the enclosure.|
-|5|–|Protected against dust – limited entry.|
-|6|–|Protected totally against dust.|
-|–|0|No protection.|
-|–|1|Protected from vertical dripping water.|
-|–|2|Protected from dripping water at 15° angle.|
-|–|3|Protected from water at 60° angle.|
-|–|4|Protected from splashing water.|
-|–|5|Protected from water jets.|
-|–|6|Protected from strong water jets.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>1st digit</strong></th><th><strong>2nd digit</strong></th><th><strong>Level of protection</strong></th></tr>
+<tr><td>0</td><td>–</td><td>No protection.</td></tr>
+<tr><td>1</td><td>–</td><td>Protected to 50 mm (2.0 in). No hands would be able to get into the enclosure.</td></tr>
+<tr><td>2</td><td>–</td><td>Protected to 12.5 mm (0.5 in). No fingers would be able to get into the enclosure.</td></tr>
+<tr><td>3</td><td>–</td><td>Protected to 2.5 mm (0.1 in). No tools would be able to get into the enclosure.</td></tr>
+<tr><td>4</td><td>–</td><td>Protected to 1.0 mm (0.04 in). No wires would be able to get into the enclosure.</td></tr>
+<tr><td>5</td><td>–</td><td>Protected against dust – limited entry.</td></tr>
+<tr><td>6</td><td>–</td><td>Protected totally against dust.</td></tr>
+<tr><td>–</td><td>0</td><td>No protection.</td></tr>
+<tr><td>–</td><td>1</td><td>Protected from vertical dripping water.</td></tr>
+<tr><td>–</td><td>2</td><td>Protected from dripping water at 15° angle.</td></tr>
+<tr><td>–</td><td>3</td><td>Protected from water at 60° angle.</td></tr>
+<tr><td>–</td><td>4</td><td>Protected from splashing water.</td></tr>
+<tr><td>–</td><td>5</td><td>Protected from water jets.</td></tr>
+<tr><td>–</td><td>6</td><td>Protected from strong water jets.</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
 **Table 4: IP Number Breakdown - (continued)**
 
-|**1st digit**|**2nd digit**|**Level of protection**|
-|---|---|---|
-|–|7|Protected from temporary immersion.|
-|–|8|Protected from permanent immersion.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>1st digit</strong></th><th><strong>2nd digit</strong></th><th><strong>Level of protection</strong></th></tr>
+<tr><td>–</td><td>7</td><td>Protected from temporary immersion.</td></tr>
+<tr><td>–</td><td>8</td><td>Protected from permanent immersion.</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>

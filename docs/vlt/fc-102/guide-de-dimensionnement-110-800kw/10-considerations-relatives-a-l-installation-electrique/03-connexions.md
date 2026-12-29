@@ -56,9 +56,12 @@ Lorsque des variateurs sont utilisés avec des filtres sinus pour réduire le br
 
 La connexion du circuit intermédiaire est utilisée pour une alimentation CC de secours, le circuit intermédiaire étant fourni par une source externe.
 
-|**Borne**|**Fonction**|
-|---|---|
-|88, 89|Bus CC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>88, 89</td><td>Bus CC</td></tr>
+</table>
+</div>
 
 **Tableau 10.2 Bornes du bus CC**
 
@@ -68,9 +71,12 @@ La répartition de la charge relie les circuits intermédiaires CC de plusieurs 
 
 La fonction de répartition de la charge nécessite un équipement supplémentaire et implique certaines précautions en matière de sécurité. Consulter Danfoss pour passer une commande et connaître les recommandations en matière d’installation.
 
-|**Borne**|**Fonction**|
-|---|---|
-|88, 89|Répartition de la charge|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>88, 89</td><td>Répartition de la charge</td></tr>
+</table>
+</div>
 
 **Tableau 10.3 Bornes de répartition de la charge**
 
@@ -96,9 +102,12 @@ Lors de la connexion du PC au variateur par un câble USB, Danfoss recommande d�
 
 - Dimensionner la section du câble de la résistance de freinage en fonction du couple de freinage.
 
-|**Borne**|**Fonction**|
-|---|---|
-|81, 82|Bornes de résistance de freinage|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>81, 82</td><td>Bornes de résistance de freinage</td></tr>
+</table>
+</div>
 
 **Tableau 10.4 Bornes de résistance de freinage**
 

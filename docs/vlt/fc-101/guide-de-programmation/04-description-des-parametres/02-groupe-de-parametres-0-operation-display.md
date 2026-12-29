@@ -10,11 +10,13 @@ Groupe de paramètres de définition des réglages de base du variateur.
 
 #### 0-01 Language
 
-|**Valeur par défaut :**|[0] English|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] English</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la langue à utiliser pour l’affichage.
 
@@ -26,33 +28,41 @@ Il est recommandé de sélectionner [0] English pour les régions sauf la Chine.
 
 Seul le LCP 32 prend en charge [10] Chinese.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]*|English|
-|[1]|Deutsch|
-|[2]|Francais|
-|[3]|Dansk|
-|[4]|Espanol|
-|[5]|Italiano|
-|[10]|Chinese|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>English</td></tr>
+<tr><td>[1]</td><td>Deutsch</td></tr>
+<tr><td>[2]</td><td>Francais</td></tr>
+<tr><td>[3]</td><td>Dansk</td></tr>
+<tr><td>[4]</td><td>Espanol</td></tr>
+<tr><td>[5]</td><td>Italiano</td></tr>
+<tr><td>[10]</td><td>Chinese</td></tr>
+</table>
+</div>
 
 <span id="page-37"></span>
 
-|**Option**<br>**Nom**|
-|---|
-|[28]<br>Portuguese|
-|[41]<br>Turkish|
-|[255]<br>Numeric prg.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[28]</td><td>Portuguese</td></tr>
+<tr><td>[41]</td><td>Turkish</td></tr>
+<tr><td>[255]</td><td>Numeric prg.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0037-02.png){width=364px}
 
 #### 0-03 Regional Settings
 
-|**Valeur par défaut :**|[0] International|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Faux|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] International</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Afin de répondre aux besoins de plusieurs réglages par défaut dans différentes régions du monde, le paramètre 0-03 Regional Settings est mis en œuvre dans le variateur. Le choix fait influence le réglage par défaut de la fréquence nominale du moteur.
 
@@ -67,13 +77,16 @@ Afin de répondre aux besoins de plusieurs réglages par défaut dans différent
 
 Sélectionner le mode d’exploitation après la reconnexion du variateur à la tension réseau après une mise hors tension en mode Hand (local).
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Resume|Reprend le fonctionnement du variateur avec la même référence<br>locale et la même condition de démarrage/arrêt (appliquées par<br>les touches [_Hand On_]/[_Off_] du LCP ou un démarrage local via une<br>entrée digitale) qu’avant la mise hors tension.|
-|[1]|Forced stop, ref=old|Utilise la référence sauvegardée [1] pour arrêter le variateur, tout<br>en mémorisant la référence de vitesse locale avant la mise hors<br>tension. Une fois la tension réseau reconnectée et après réception<br>d’une commande de démarrage (en appuyant sur la touche<br>[_Hand On_] ou à l’aide d’une commande de démarrage locale via<br>une entrée digitale), le variateur redémarre et fonctionne à la<br>référence de vitesse conservée en mémoire.|
-|**0-06 GridType**|||
-|**Valeur par défaut :**|Dépend de la taille|**Type de paramètre :**<br>Option|
-|**Process :**|1 process|**Indice de conversion :**<br>–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Resume</td><td>Reprend le fonctionnement du variateur avec la même référence locale et la même condition de démarrage/arrêt (appliquées par les touches [Hand On]/[Off] du LCP ou un démarrage local via une entrée digitale) qu’avant la mise hors tension.</td></tr>
+<tr><td>[1]</td><td>Forced stop, ref=old</td><td>Utilise la référence sauvegardée [1] pour arrêter le variateur, tout en mémorisant la référence de vitesse locale avant la mise hors tension. Une fois la tension réseau reconnectée et après réception d’une commande de démarrage (en appuyant sur la touche [Hand On] ou à l’aide d’une commande de démarrage locale via une entrée digitale), le variateur redémarre et fonctionne à la référence de vitesse conservée en mémoire.</td></tr>
+<tr><td><strong>0-06 GridType</strong></td><td></td><td></td></tr>
+<tr><td><strong>Valeur par défaut :</strong></td><td>Dépend de la taille</td><td><strong>Type de paramètre :</strong> Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong> –</td></tr>
+</table>
+</div>
 
 <span id="page-38"></span>
 
@@ -97,49 +110,57 @@ Delta est une alimentation réseau où le secondaire du transformateur est racco
 
 Les options avec _réseau IT_ et _Delta_ ne sont pas disponibles pour les variantes du variateur en conformité avec CEI/UL61800-5-1.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]|200-240V/50Hz/IT-grid|
-|[1]*|200-240V/50Hz/Delta|
-|[2]|200-240V/50Hz|
-|[10]|380-440V/50Hz/IT-grid|
-|[11]|380-440V/50Hz/Delta|
-|[12]|380-440V/50Hz|
-|[20]|440-480V/50Hz/IT-grid|
-|[21]|440-480V/50Hz/Delta|
-|[22]|440-480V/50Hz|
-|[30]|525-600V/50Hz/IT-grid|
-|[31]|525-600V/50Hz/Delta|
-|[32]|525-600V/50Hz|
-|[100]|200-240V/60Hz/IT-grid|
-|[101]|200-240V/60Hz/Delta|
-|[102]|200-240V/60Hz|
-|[110]|380-440V/60Hz/IT-grid|
-|[111]|380-440V/60Hz/Delta|
-|[112]|380-440V/60Hz|
-|[120]|440-480V/60Hz/IT-grid|
-|[121]|440-480V/60Hz/Delta|
-|[122]|440-480V/60Hz|
-|[130]|525-600V/60Hz/IT-grid|
-|[131]|525-600V/60Hz/Delta|
-|[132]|525-600V/60Hz|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]</td><td>200-240V/50Hz/IT-grid</td></tr>
+<tr><td>[1]*</td><td>200-240V/50Hz/Delta</td></tr>
+<tr><td>[2]</td><td>200-240V/50Hz</td></tr>
+<tr><td>[10]</td><td>380-440V/50Hz/IT-grid</td></tr>
+<tr><td>[11]</td><td>380-440V/50Hz/Delta</td></tr>
+<tr><td>[12]</td><td>380-440V/50Hz</td></tr>
+<tr><td>[20]</td><td>440-480V/50Hz/IT-grid</td></tr>
+<tr><td>[21]</td><td>440-480V/50Hz/Delta</td></tr>
+<tr><td>[22]</td><td>440-480V/50Hz</td></tr>
+<tr><td>[30]</td><td>525-600V/50Hz/IT-grid</td></tr>
+<tr><td>[31]</td><td>525-600V/50Hz/Delta</td></tr>
+<tr><td>[32]</td><td>525-600V/50Hz</td></tr>
+<tr><td>[100]</td><td>200-240V/60Hz/IT-grid</td></tr>
+<tr><td>[101]</td><td>200-240V/60Hz/Delta</td></tr>
+<tr><td>[102]</td><td>200-240V/60Hz</td></tr>
+<tr><td>[110]</td><td>380-440V/60Hz/IT-grid</td></tr>
+<tr><td>[111]</td><td>380-440V/60Hz/Delta</td></tr>
+<tr><td>[112]</td><td>380-440V/60Hz</td></tr>
+<tr><td>[120]</td><td>440-480V/60Hz/IT-grid</td></tr>
+<tr><td>[121]</td><td>440-480V/60Hz/Delta</td></tr>
+<tr><td>[122]</td><td>440-480V/60Hz</td></tr>
+<tr><td>[130]</td><td>525-600V/60Hz/IT-grid</td></tr>
+<tr><td>[131]</td><td>525-600V/60Hz/Delta</td></tr>
+<tr><td>[132]</td><td>525-600V/60Hz</td></tr>
+</table>
+</div>
 
 <span id="page-39"></span>
 
 #### 0-07 Auto DC Braking
 
-|**Valeur par défaut :**|[1] On|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Faux|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] On</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Fonction de protection contre les surtensions en roue libre dans l’environnement de réseau IT. Ce paramètre est actif uniquement lorsque [1] On est sélectionné dans ce paramètre et que les options de réseau IT sont sélectionnées au paramètre 0-06 GridType.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Off|Cette fonction n’est pas active.|
-|[1]*|On|Cette fonction est active.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>Cette fonction n’est pas active.</td></tr>
+<tr><td>[1]*</td><td>On</td><td>Cette fonction est active.</td></tr>
+</table>
+</div>
 
 ## 4.2.3 0-1* Set-up Operations
 
@@ -159,57 +180,72 @@ Pour copier un process vers un autre, utiliser le paramètre 0-51 Set-up Copy. P
 
 #### 0-10 Active Set-up
 
-|**Valeur par défaut :**|[1] Set-up 1|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] Set-up 1</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner le process pour contrôler les fonctions du variateur. Utiliser [9] Multi Setup pour la sélection à distance.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1]*|Set-up 1|Le process 1 est actif.|
-|[2]|Set-up 2|Le process 2 est actif.|
-|[9]|Multi Setup|Utilisé pour les sélections à distance des process via des entrées<br>digitales et le port de communication série. Ce process utilise les|
-|||réglages duparamètre 0-12 Link Setups.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Set-up 1</td><td>Le process 1 est actif.</td></tr>
+<tr><td>[2]</td><td>Set-up 2</td><td>Le process 2 est actif.</td></tr>
+<tr><td>[9]</td><td>Multi Setup</td><td>Utilisé pour les sélections à distance des process via des entrées digitales et le port de communication série. Ce process utilise les réglages du paramètre 0-12 Link Setups.</td></tr>
+</table>
+</div>
 
 #### 0-11 Programming Set-up
 
-|**Valeur par défaut :**<br>[9] Active Set-up|**Type de paramètre :**<br>Option|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[9] Active Set-up</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
-|**Process :**|1 process|**Indice de conversion :**|–|
-|---|---|---|---|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner le process à modifier. Indique que le process est programmé par le LCP lorsque le LCP y accède. Indique que le process est programmé par RS485 lorsque RS485 y accède, et ainsi de suite pour d’autres canaux tels que le bus de terrain ou USB.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1]|Set-up 1|Modifier le process 1.|
-|[2]|Set-up 2|Modifier le process 2.|
-|[9]*|Active Set-up|Modifier les paramètres du process sélectionné via les E/S|
-|||digitales.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]</td><td>Set-up 1</td><td>Modifier le process 1.</td></tr>
+<tr><td>[2]</td><td>Set-up 2</td><td>Modifier le process 2.</td></tr>
+<tr><td>[9]*</td><td>Active Set-up</td><td>Modifier les paramètres du process sélectionné via les E/S digitales.</td></tr>
+</table>
+</div>
 
 #### 0-12 Link Setups
 
-|**Valeur par défaut :**|[20] Linked|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Faux|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[20] Linked</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Si les process ne sont pas liés, il est impossible de passer de l’un à l’autre lorsque le moteur est en marche.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Not linked|Lorsqu’un process différent est sélectionné pour le<br>fonctionnement, le changement de process ne se produit que<br>lorsque le moteur est en roue libre.|
-|[20]*|Linked|Copie les paramètres_not changeable during operation_d’un|
-|||process à l’autre. Il est possible de passer de l’un à l’autre lorsque<br>le moteur est en marche.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Not linked</td><td>Lorsqu’un process différent est sélectionné pour le fonctionnement, le changement de process ne se produit que lorsque le moteur est en roue libre.</td></tr>
+<tr><td>[20]*</td><td>Linked</td><td>Copie les paramètres not changeable during operation d’un process à l’autre. Il est possible de passer de l’un à l’autre lorsque le moteur est en marche.</td></tr>
+</table>
+</div>
 
 ## 4.2.4 0-3* LCP Custom Readout
 
@@ -229,126 +265,149 @@ La relation dépend du type d’unité sélectionné au paramètre 0-30 Custom R
 
 **Tableau 9: Relation de vitesse**
 
-|**Type d’unité**|**Relation de vitesse**|
-|---|---|
-|Sans dimension|Linear|
-|Vitesse||
-|Débit, volume||
-|Débit, masse||
-|Vitesse||
-|Longueur||
-|Température||
-|Pression|Quadratique|
-|Puissance|Cubique|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type d’unité</strong></th><th><strong>Relation de vitesse</strong></th></tr>
+<tr><td>Sans dimension</td><td rowspan="7">Linear</td></tr>
+<tr><td>Vitesse</td></tr>
+<tr><td>Débit, volume</td></tr>
+<tr><td>Débit, masse</td></tr>
+<tr><td>Vitesse</td></tr>
+<tr><td>Longueur</td></tr>
+<tr><td>Température</td></tr>
+<tr><td>Pression</td><td>Quadratique</td></tr>
+<tr><td>Puissance</td><td>Cubique</td></tr>
+</table>
+</div>
 
 #### 0-30 Custom Readout Unit
 
-|**Valeur par défaut :**|[1] %|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] %</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 ![](../_img/p0041-08.png){width=366px}
 
 Régler l’unité à utiliser pour Custom Readout Value.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]|None|
-|[1]*|%|
-|[5]|PPM|
-|[10]|l/Min|
-|[11]|RPM|
-|[12]|Pulse/s|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]</td><td>None</td></tr>
+<tr><td>[1]*</td><td>%</td></tr>
+<tr><td>[5]</td><td>PPM</td></tr>
+<tr><td>[10]</td><td>l/Min</td></tr>
+<tr><td>[11]</td><td>RPM</td></tr>
+<tr><td>[12]</td><td>Pulse/s</td></tr>
+</table>
+</div>
 
 <span id="page-42"></span>
 
-|**Option**<br>**Nom**|
-|---|
-|[20]<br>l/s|
-|[21]<br>l/min|
-|[22]<br>l/h|
-|[23]<br>m3/s|
-|[24]<br>m3/min|
-|[25]<br>m3/h|
-|[30]<br>kg/s|
-|[31]<br>kg/min|
-|[32]<br>kg/h|
-|[33]<br>t/min|
-|[34]<br>t/h|
-|[40]<br>m/s|
-|[41]<br>m/min|
-|[45]<br>m|
-|[60]<br>Degree Celsius|
-|[70]<br>mbar|
-|[71]<br>bar|
-|[72]<br>Pa|
-|[73]<br>kPa|
-|[74]<br>m Wg|
-|[80]<br>kW|
-|[120]<br>GPM|
-|[121]<br>gal/s|
-|[122]<br>gal/min|
-|[123]<br>gal/h|
-|[124]<br>CFM|
-|[127]<br>ft3/h|
-|[140]<br>ft/s|
-|[141]<br>ft/min|
-|[160]<br>Degree Fahr|
-|[170]<br>psi|
-|[171]<br>lb/in2|
-|[172]<br>in WG|
-|[173]<br>ft WG|
-|[180]<br>hp|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[20]</td><td>l/s</td></tr>
+<tr><td>[21]</td><td>l/min</td></tr>
+<tr><td>[22]</td><td>l/h</td></tr>
+<tr><td>[23]</td><td>m3/s</td></tr>
+<tr><td>[24]</td><td>m3/min</td></tr>
+<tr><td>[25]</td><td>m3/h</td></tr>
+<tr><td>[30]</td><td>kg/s</td></tr>
+<tr><td>[31]</td><td>kg/min</td></tr>
+<tr><td>[32]</td><td>kg/h</td></tr>
+<tr><td>[33]</td><td>t/min</td></tr>
+<tr><td>[34]</td><td>t/h</td></tr>
+<tr><td>[40]</td><td>m/s</td></tr>
+<tr><td>[41]</td><td>m/min</td></tr>
+<tr><td>[45]</td><td>m</td></tr>
+<tr><td>[60]</td><td>Degree Celsius</td></tr>
+<tr><td>[70]</td><td>mbar</td></tr>
+<tr><td>[71]</td><td>bar</td></tr>
+<tr><td>[72]</td><td>Pa</td></tr>
+<tr><td>[73]</td><td>kPa</td></tr>
+<tr><td>[74]</td><td>m Wg</td></tr>
+<tr><td>[80]</td><td>kW</td></tr>
+<tr><td>[120]</td><td>GPM</td></tr>
+<tr><td>[121]</td><td>gal/s</td></tr>
+<tr><td>[122]</td><td>gal/min</td></tr>
+<tr><td>[123]</td><td>gal/h</td></tr>
+<tr><td>[124]</td><td>CFM</td></tr>
+<tr><td>[127]</td><td>ft3/h</td></tr>
+<tr><td>[140]</td><td>ft/s</td></tr>
+<tr><td>[141]</td><td>ft/min</td></tr>
+<tr><td>[160]</td><td>Degree Fahr</td></tr>
+<tr><td>[170]</td><td>psi</td></tr>
+<tr><td>[171]</td><td>lb/in2</td></tr>
+<tr><td>[172]</td><td>in WG</td></tr>
+<tr><td>[173]</td><td>ft WG</td></tr>
+<tr><td>[180]</td><td>hp</td></tr>
+</table>
+</div>
 
 <span id="page-43"></span>
 
 #### 0-31 Custom Readout Min Value
 
-|**Valeur par défaut :**|0 CustomReadoutUnit|**Type de paramètre :**|Plage (0.00–999999.99<br>CustomReadoutUnit)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|-2|
-|**Type de données :**|Int32|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 CustomReadoutUnit</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00–999999.99 CustomReadoutUnit)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>-2</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre définit la valeur minimale de l’affichage défini par l’utilisateur (à vitesse nulle). Il est possible de sélectionner une valeur différente de 0 uniquement lors de la sélection d’une unité linéaire au paramètre 0-30 Custom Readout Unit. Pour les unités quadratique et cubique, la valeur minimale est 0.
 
 #### 0-32 Custom Readout Max Value
 
-|**Valeur par défaut :**|100.00|**Type de paramètre :**|Plage (0.0–999999.99<br>CustomReadoutUnit)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|-2|
-|**Type de données :**|Int32|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100.00</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.0–999999.99 CustomReadoutUnit)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>-2</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre définit la valeur maximale à afficher lorsque la vitesse du moteur a atteint la valeur réglée pour le paramètre 4-14 Motor Speed High Limit [Hz].
 
 #### 0-37 Display Text 1
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0–21)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|0|
-|**Type de données :**|VisStr|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–21)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>VisStr</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour écrire une chaîne de texte individuelle pouvant être lue via la communication série. L’identifiant du dispositif peut être inclus. Uniquement utilisé en cas de fonctionnement avec BACnet.
 
 #### 0-38 Display Text 2
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0–26)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|0|
-|**Type de données :**|VisStr|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–26)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>VisStr</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour écrire une chaîne de texte individuelle pouvant être lue via la communication série. Uniquement utilisé en cas de fonctionnement avec BACnet.
 
 #### 0-39 Display Text 3
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0–26)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|0|
-|**Type de données :**|VisStr|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–26)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>VisStr</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour écrire une chaîne de texte individuelle pouvant être lue via la communication série. Uniquement utilisé en cas de fonctionnement avec BACnet.
 
@@ -360,34 +419,58 @@ Activer, désactiver et protéger par mot de passe les touches individuelles sur
 
 #### 0-40 [Hand on] Key on LCP
 
-|**Valeur par défaut :**|[1] Enabled|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]|Disabled|Sélectionner [0] Disabled afin d’éviter tout démarrage imprévu du<br>variateur en mode Hand on.||
-|[1]*|Enabled|[ Hand On ] est activé.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] Enabled</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>Sélectionner [0] Disabled afin d’éviter tout démarrage imprévu du variateur en mode Hand on.</td></tr>
+<tr><td>[1]*</td><td>Enabled</td><td>[Hand On] est activé.</td></tr>
+</table>
+</div>
 
 #### 0-42 [Auto on] Key on LCP
 
-|**Valeur par défaut :**|[1] Enabled|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]|Disabled|Pour éviter tout démarrage imprévu du variateur, sélectionner [0]<br>Disabled .||
-|[1]*|Enabled|[ Auto On ] est activé.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] Enabled</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>Pour éviter tout démarrage imprévu du variateur, sélectionner [0] Disabled.</td></tr>
+<tr><td>[1]*</td><td>Enabled</td><td>[Auto On] est activé.</td></tr>
+</table>
+</div>
 
 #### 0-44 [Off/Reset] Key on LCP
 
-|**Valeur par défaut :**|[1] Enabled|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]|Disabled|Désactiver la touche [ Off/Reset ].||
-|[1]*|Enabled|Activer les fonctions Off et Reset.||
-|[7]|Enable Reset Only|Activer le mode de reset et désactiver la fonction d’arrêt pour<br>éviter tout arrêt imprévu du variateur.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] Enabled</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>Désactiver la touche [Off/Reset].</td></tr>
+<tr><td>[1]*</td><td>Enabled</td><td>Activer les fonctions Off et Reset.</td></tr>
+<tr><td>[7]</td><td>Enable Reset Only</td><td>Activer le mode de reset et désactiver la fonction d’arrêt pour éviter tout arrêt imprévu du variateur.</td></tr>
+</table>
+</div>
 
 ## 4.2.6 0-5* Copy/Save
 
@@ -395,32 +478,51 @@ Copier les réglages des paramètres entre les process et vers/depuis le LCP.
 
 #### 0-50 LCP Copy
 
-|**Valeur par défaut :**|[0] No copy|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] No copy</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-45"></span>
 
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Faux|
-|---|---|---|---|
-|**Option**|**Nom**|**Description**||
-|[0]*|No copy|Aucune action.||
-|[1]|All to LCP|Copier tous les paramètres de tous les process de la mémoire du<br>variateur vers celle du LCP. À des fins de maintenance, copier tous<br>les paramètres vers le LCP après la mise en service.||
-|[2]|All from LCP|Copier tous les paramètres de tous les process de la mémoire du<br>LCP vers celle du variateur.||
-|[3]|Size indep. from LCP|Copier uniquement les paramètres qui sont indépendants de la<br>taille du moteur. La dernière sélection peut servir à programmer<br>plusieurs variateurs avec la même fonction sans altérer les<br>données du moteur qui sont déjà définies.||
-|[10]|Delete LCP copy data|Effacer les paramètres copiés dans le LCP. Cette fonction nécessite<br>une version de LCP supérieure ou égale à V11.00.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No copy</td><td>Aucune action.</td></tr>
+<tr><td>[1]</td><td>All to LCP</td><td>Copier tous les paramètres de tous les process de la mémoire du variateur vers celle du LCP. À des fins de maintenance, copier tous les paramètres vers le LCP après la mise en service.</td></tr>
+<tr><td>[2]</td><td>All from LCP</td><td>Copier tous les paramètres de tous les process de la mémoire du LCP vers celle du variateur.</td></tr>
+<tr><td>[3]</td><td>Size indep. from LCP</td><td>Copier uniquement les paramètres qui sont indépendants de la taille du moteur. La dernière sélection peut servir à programmer plusieurs variateurs avec la même fonction sans altérer les données du moteur qui sont déjà définies.</td></tr>
+<tr><td>[10]</td><td>Delete LCP copy data</td><td>Effacer les paramètres copiés dans le LCP. Cette fonction nécessite une version de LCP supérieure ou égale à V11.00.</td></tr>
+</table>
+</div>
 
 #### 0-51 Set-up Copy
 
-|**Valeur par défaut :**|[0] No copy|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Faux|
-|**Option**|**Nom**|**Description**||
-|[0]*|No copy|Aucune action.||
-|[1]|Copy from setup 1|Copier du process 1 vers le process 2.||
-|[2]|Copy from setup 2|Copier du process 2 vers le process 1.||
-|[9]|Copy from factory setup|Copier le réglage d’usine dans le process de programmation<br>(sélectionné au paramètre 0-11 Programming Set-up ).||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] No copy</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No copy</td><td>Aucune action.</td></tr>
+<tr><td>[1]</td><td>Copy from setup 1</td><td>Copier du process 1 vers le process 2.</td></tr>
+<tr><td>[2]</td><td>Copy from setup 2</td><td>Copier du process 2 vers le process 1.</td></tr>
+<tr><td>[9]</td><td>Copy from factory setup</td><td>Copier le réglage d’usine dans le process de programmation (sélectionné au paramètre 0-11 Programming Set-up).</td></tr>
+</table>
+</div>
 
 ## 4.2.7 0-6* Password
 
@@ -428,27 +530,40 @@ Ce groupe de paramètres définit le mot de passe d’accès aux menus.
 
 #### 0-60 Main Menu Password
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0–999)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–999)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Définir le mot de passe pour accéder au Main Menu via la touche [ _Main Menu_ ]. Le réglage de la valeur sur 0 désactive la fonction du mot de passe. Ce paramètre se masque une fois un mot de passe défini.
 
 #### 0-61 Access to Main Menu w/o Password
 
-|**Valeur par défaut :**|[0] Full access|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Full access</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**<br>Vrai|
-|---|---|---|
-|**Option**|**Nom**|**Description**|
-|[0]*|Full access|Désactiver le mot de passe défini auparamètre 0-60 Main Menu<br>Password.|
-|[1]|LCP: Read only|Empêcher toute modification non autorisée des paramètres du<br>Main Menu.|
-|[2]|LCP: No access|Éviter les consultations et modifications non autorisées des<br>paramètres du Main Menu.|
-|[3]|Bus: Read only|Fournir un accès en lecture seule aux paramètres via un bus de<br>terrain.|
-|[5]|All: Read only|Éviter les modifications non autorisées des paramètres du Main<br>Menu et fournir un accès en lecture seule aux paramètres via un<br>bus de terrain.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Full access</td><td>Désactiver le mot de passe défini au paramètre 0-60 Main Menu Password.</td></tr>
+<tr><td>[1]</td><td>LCP: Read only</td><td>Empêcher toute modification non autorisée des paramètres du Main Menu.</td></tr>
+<tr><td>[2]</td><td>LCP: No access</td><td>Éviter les consultations et modifications non autorisées des paramètres du Main Menu.</td></tr>
+<tr><td>[3]</td><td>Bus: Read only</td><td>Fournir un accès en lecture seule aux paramètres via un bus de terrain.</td></tr>
+<tr><td>[5]</td><td>All: Read only</td><td>Éviter les modifications non autorisées des paramètres du Main Menu et fournir un accès en lecture seule aux paramètres via un bus de terrain.</td></tr>
+</table>
+</div>

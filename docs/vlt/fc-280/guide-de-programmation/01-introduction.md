@@ -24,57 +24,62 @@ Contacter le fournisseur Danfoss local ou aller sur [drives.danfoss.com/knowledg
 
 Ce manuel est régulièrement révisé et mis à jour. Toutes les suggestions d'amélioration sont les bienvenues. Le Tableau 1.1 indique la version du document et la version logicielle correspondante.
 
-|**Édition**|**Remarques**|**Version logiciel**|
-|---|---|---|
-|MG07C3|Dernière mise à jour de la version|1.2|
-||logicielle||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Édition</strong></th><th><strong>Remarques</strong></th><th><strong>Version logiciel</strong></th></tr>
+<tr><td>MG07C3</td><td>Dernière mise à jour de la version logicielle</td><td>1.2</td></tr>
+</table>
+</div>
 
 **Tableau 1.1 Version de document et de logiciel**
 
-|°C|Degrés Celsius|
-|---|---|
-|°F|Fahrenheit|
-|CA|Courant alternatif|
-|AEO|Optimisation automatique de l'énergie|
-|ACP|Processeur de contrôle de l'application|
-|AWG|American Wire Gauge (calibre<br>américain des fils)|
-|AMA|Adaptation automatique au moteur|
-|CC|Courant continu|
-|EEPROM|Mémoire morte programmable<br>effaçable électriquement|
-|CEM|Compatibilité électromagnétique|
-|EMI|Interférence électromagnétique|
-|DES|Décharge électrostatique|
-|ETR|Relais thermique électronique|
-|fM,N|Fréquence nominale du moteur|
-|FC|Variateur de fréquence|
-|IGBT|Transistor bipolaire à grille isolée|
-|IP|Protection contre les infiltrations|
-|ILIM|Limite de courant|
-|IINV|Courant de sortie nominal onduleur|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
-|IVLT,N|Courant nominal de sortie fourni par<br>le variateur de fréquence|
-|Ld|Inductance moteur axe d|
-|Lq|Inductance moteur axe q|
-|LCP|Panneau de commande local|
-|LED|Diode électroluminescente|
-|MCP|Processeur de contrôle du moteur|
-|N.A.|Non applicable|
-|NEMA|National Electrical Manufacturers<br>Association|
-|PM,N|Puissance nominale du moteur|
-|PCB|Carte à circuits imprimés|
-|PE|Protection par mise à la terre|
-|PELV|Protective extra low voltage (très<br>basse tension de protection)|
-|PWM|Modulation de largeur d'impulsion|
-|Rs|Résistance du stator|
-|Régén|Bornes régénératives|
-|tr/min|Tours par minute|
-|RFI|Interférences de radio fréquence|
-|SCR|Thyristor|
-|SMPS|Alimentation à découpage|
-|TLIM|Limite de couple|
-|UM,N|Tension nominale du moteur|
-|Xh|Réactance principale du moteur|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>°F</td><td>Fahrenheit</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AEO</td><td>Optimisation automatique de l'énergie</td></tr>
+<tr><td>ACP</td><td>Processeur de contrôle de l'application</td></tr>
+<tr><td>AWG</td><td>American Wire Gauge (calibre américain des ﬁls)</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>EEPROM</td><td>Mémoire morte programmable eﬀaçable électriquement</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>EMI</td><td>Interférence électromagnétique</td></tr>
+<tr><td>DES</td><td>Décharge électrostatique</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>FC</td><td>Variateur de fréquence</td></tr>
+<tr><td>IGBT</td><td>Transistor bipolaire à grille isolée</td></tr>
+<tr><td>IP</td><td>Protection contre les inﬁltrations</td></tr>
+<tr><td>ILIM</td><td>Limite de courant</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur de fréquence</td></tr>
+<tr><td>Ld</td><td>Inductance moteur axe d</td></tr>
+<tr><td>Lq</td><td>Inductance moteur axe q</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>LED</td><td>Diode électroluminescente</td></tr>
+<tr><td>MCP</td><td>Processeur de contrôle du moteur</td></tr>
+<tr><td>N.A.</td><td>Non applicable</td></tr>
+<tr><td>NEMA</td><td>National Electrical Manufacturers Association</td></tr>
+<tr><td>PM,N</td><td>Puissance nominale du moteur</td></tr>
+<tr><td>PCB</td><td>Carte à circuits imprimés</td></tr>
+<tr><td>PE</td><td>Protection par mise à la terre</td></tr>
+<tr><td>PELV</td><td>Protective extra low voltage (très basse tension de protection)</td></tr>
+<tr><td>PWM</td><td>Modulation de largeur d'impulsion</td></tr>
+<tr><td>Rs</td><td>Résistance du stator</td></tr>
+<tr><td>Régén</td><td>Bornes régénératives</td></tr>
+<tr><td>tr/min</td><td>Tours par minute</td></tr>
+<tr><td>RFI</td><td>Interférences de radio fréquence</td></tr>
+<tr><td>SCR</td><td>Thyristor</td></tr>
+<tr><td>SMPS</td><td>Alimentation à découpage</td></tr>
+<tr><td>TLIM</td><td>Limite de couple</td></tr>
+<tr><td>UM,N</td><td>Tension nominale du moteur</td></tr>
+<tr><td>Xh</td><td>Réactance principale du moteur</td></tr>
+</table>
+</div>
 
 **Tableau 1.2 Abréviations**
 
@@ -90,12 +95,12 @@ Les fonctions sont réparties en deux groupes.
 
 Les fonctions du groupe 1 ont une priorité supérieure aux fonctions du groupe 2.
 
-|Groupe 1|Arrêt précis, arrêt en roue libre, arrêt précis et|
-|---|---|
-||arrêt en roue libre, arrêt rapide, freinage CC, arrêt|
-||et [OFF]|
-|Groupe 2|Démarrage, impulsion de démarrage, inversion,|
-||démarrage avec inversion, jogging et gel sortie|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Groupe 1</td><td>Arrêt précis, arrêt en roue libre, arrêt précis et arrêt en roue libre, arrêt rapide, freinage CC, arrêt et [OFF]</td></tr>
+<tr><td>Groupe 2</td><td>Démarrage, impulsion de démarrage, inversion, démarrage avec inversion, jogging et gel sortie</td></tr>
+</table>
+</div>
 
 **Tableau 1.3 Groupes de fonctions**
 

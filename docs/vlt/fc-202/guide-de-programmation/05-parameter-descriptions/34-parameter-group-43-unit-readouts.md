@@ -4,10 +4,13 @@
 
 ### 43-00 Component Temp.
 
-|**Default value:**|0 °C|**Parameter type:**|Readout, Array [18]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|100|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 °C</td><td><strong>Parameter type:</strong></td><td>Readout, Array [18]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>100</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the temperature of a system component. The elements of the array reference local PCB temperature sensor measurements. Parameter 16-31 System Temp uses all elements in this array to calculate the system temperature.
 
@@ -15,19 +18,25 @@ Shows the temperature of a system component. The elements of the array reference
 
 ### 43-01 Auxiliary Temp.
 
-|**Default value:**|0 °C|**Parameter type:**|Readout, Array [18]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|100|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 °C</td><td><strong>Parameter type:</strong></td><td>Readout, Array [18]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>100</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the temperature of an auxiliary component. The elements of the array reference the temperature measurements from the NTC temperature sensors connected to hardware components in the drive. Refer to the operating guide for specifications of temperature sensor placement.
 
 ### 43-02 Component SW ID
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [18]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|VisStr[18]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [18]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[18]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the software version of the installed option.
 
@@ -35,37 +44,49 @@ Shows the software version of the installed option.
 
 ### 43-10 HS Temp. ph.U
 
-|**Default value:**|0 °C|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|100|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 °C</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>100</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the heat sink temperature at the location of the phase U IGBT power module. This measurement is not available in all enclosure sizes. Parameter 16-34 Heatsink Temp. uses the value in this parameter.
 
 ### 43-11 HS Temp. ph.V
 
-|**Default value:**|0 °C|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|100|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 °C</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>100</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the heat sink temperature at the location of the phase V IGBT power module. This measurement is not available in all enclosure sizes. Parameter 16-34 Heatsink Temp. uses the value in this parameter.
 
 ### 43-12 HS Temp. ph.W
 
-|**Default value:**|0 °C|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|100|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 °C</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>100</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the heat sink temperature at the location of the phase W IGBT power module. This measurement is not available in all enclosure sizes. Parameter 16-34 Heatsink Temp. uses the value in this parameter.
 
 ### 43-13 PC Fan A Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-639"></span>
 
@@ -77,10 +98,13 @@ Shows the measured speed of fan A on the power card. Each power card has up to 3
 
 ### 43-14 PC Fan B Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the measured speed of fan B on the power card. Each power card has up to 3 fan connections. Place the fan in the drive according to the operating guide. A typical placement for fan B is on the enclosure door (the internal fan). The value of this parameter is:
 
@@ -90,10 +114,13 @@ Shows the measured speed of fan B on the power card. Each power card has up to 3
 
 ### 43-15 PC Fan C Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Changing during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Changing during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the measured speed of fan C on the power card. Each power card has up to 3 fan connections. Place the fan in the drive according to the operating guide. A typical placement for fan C is inside the enclosure (the mixing fan). The value of this parameter is:
 
@@ -105,28 +132,37 @@ Shows the measured speed of fan C on the power card. Each power card has up to 3
 
 ### 43-20 FPC Fan A Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the speed of the power card fan A.
 
 ### 43-21 FPC Fan B Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the speed of the power card fan B.
 
 ### 43-22 FPC Fan C Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-640"></span>
 
@@ -134,28 +170,37 @@ Shows the speed of the power card fan C.
 
 ### 43-23 FPC Fan D Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the speed of the power card fan D.
 
 ### 43-24 FPC Fan E Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the speed of the power card fan E.
 
 ### 43-25 FPC Fan F Speed
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the speed of the power card fan F.
 
@@ -163,28 +208,37 @@ Shows the speed of the power card fan F.
 
 ### 43-30 Warning Log: Warning Number
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the warning number and look up its meaning in the chapter _Troubleshooting_ .
 
 ### 43-31 Warning Log: Value
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View an extra description of the warning.
 
 ### 43-32 Warning Log: Time
 
-|**Default value:**|0 s|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the time when the logged event occurred. Time is measured in seconds from drive start-up.
 
@@ -192,54 +246,74 @@ View the time when the logged event occurred. Time is measured in seconds from d
 
 ### 43-33 Warning Log: Date and Time
 
-|**Default value:**|Size related|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDay|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDay</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View at which date and time the logged event occurred.
 
 ### 43-34 Warning Log: Setpoint
 
-|**Default value:**|0 ProcessCtrlUnit|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View an extra description of the error.
 
 ### 43-35 Warning Log: Feedback
 
-|**Default value:**|0 ProcessCtrlUnit|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 ### 43-36 Warning Log: Current Demand
 
-|**Default value:**|0%|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 ### 43-37 Warning Log: Process Ctrl Unit
 
-|**Default value:**|[0] None|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
-|**Option**|**Name**|**Description**||
-|[0]*|None|||
-|[1]|%|||
-|[5]|PPM|||
-|[10]|l/min|||
-|[11]|RPM|||
-|[12]|Pulse/s|||
-|[20]|l/s|||
-|[21]|l/min|||
-|[22]|l/h|||
-|[23]|m 3 /s|||
-|[24]|m 3 /min|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] None</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>%</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+<tr><td>[10]</td><td>l/min</td><td></td></tr>
+<tr><td>[11]</td><td>RPM</td><td></td></tr>
+<tr><td>[12]</td><td>Pulse/s</td><td></td></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[21]</td><td>l/min</td><td></td></tr>
+<tr><td>[22]</td><td>l/h</td><td></td></tr>
+<tr><td>[23]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[24]</td><td>m<sup>3</sup>/min</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0641-11.png){width=702px}
 
@@ -251,59 +325,77 @@ View an extra description of the error.
 
 <span id="page-643"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[174]|in Hg|||
-|[180]|HP|||
-|**43-38 Warning Log: Speed**||||
-|**Default value:**|0 RPM|**Parameter type:**|Readout, Array [30]|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Int32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option Name</strong></th><th><strong>Description</strong></th><th></th></tr>
+<tr><td>[174] in Hg</td><td></td><td></td></tr>
+<tr><td>[180] HP</td><td></td><td></td></tr>
+<tr><td><strong>43-38 Warning Log: Speed</strong></td><td></td><td></td></tr>
+<tr><td><strong>Default value:</strong> 0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong> All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong> Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the actual motor speed value when the logged event occurred.
 
 ### 43-39 Warning Log: Duration
 
-|**Default value:**|0 s|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View for how long the warning was active.
 
 ### 43-40 Warning Log: Ext. Reference
 
-|**Default value:**|0%|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Int16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the present reference value applied on impulse or analog basis when the logged event occurred.
 
 ### 43-41 Warning Log: Frequency
 
-|**Default value:**|0 Hz|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Int16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 Hz</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the actual motor frequency when the logged event occurred.
 
 ### 43-42 Warning Log: Current
 
-|**Default value:**|0 A|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Int32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 A</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the motor current measured when the logged event occurred.
 
 ### 43-43 Warning Log: Voltage
 
-|**Default value:**|0 V|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 V</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the motor voltage when the logged event occurred.
 
@@ -311,37 +403,49 @@ View the motor voltage when the logged event occurred.
 
 ### 43-44 Warning: DC Link Voltage
 
-|**Default value:**|0 V|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 V</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the DC-link voltage when the logged event occurred.
 
 ### 43-45 Warning Log: Control Word
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|V2|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>V2</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the control word sent from the drive when the logged event occurred.
 
 ### 43-46 Warning Log: Status Word
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Date type:**|V2|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Date type:</strong></td><td>V2</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the status word sent from the drive when the logged event occurred.
 
 ### 43-47 Warning Log: Torque
 
-|**Default value:**|0 Nm|**Parameter type:**|Readout, Array [30]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Int32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 Nm</td><td><strong>Parameter type:</strong></td><td>Readout, Array [30]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the actual motor torque when the logged event occurred.
 
@@ -349,22 +453,28 @@ View the actual motor torque when the logged event occurred.
 
 ### 43-60 Audit Log: Event
 
-|**Default value:**|[0] No event|**Parameter type:**|Readout, Array [100]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No event</td><td><strong>Parameter type:</strong></td><td>Readout, Array [100]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the event type of the logged alarm.
 
-|**Index**|**Name**|
-|---|---|
-|[0]*|No event|
-|[1]|Factory reset event|
-|[2]|Password changed|
-|[3]|Boot mode activated|
-|[4]|Sec. conf. uploaded|
-|[5]|Sec. conf. applied|
-|[6]|Successful login|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th></tr>
+<tr><td>[0]*</td><td>No event</td></tr>
+<tr><td>[1]</td><td>Factory reset event</td></tr>
+<tr><td>[2]</td><td>Password changed</td></tr>
+<tr><td>[3]</td><td>Boot mode activated</td></tr>
+<tr><td>[4]</td><td>Sec. conf. uploaded</td></tr>
+<tr><td>[5]</td><td>Sec. conf. applied</td></tr>
+<tr><td>[6]</td><td>Successful login</td></tr>
+</table>
+</div>
 
 ![](../_img/p0644-18.png){width=701px}
 
@@ -383,28 +493,37 @@ View the account of the logged event.
 
 ### 43-62 Audit Log: Channel
 
-|**Default value:**|[0] Local control panel (LCP)|**Parameter type:**|Readout, Array [100]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Local control panel (LCP)</td><td><strong>Parameter type:</strong></td><td>Readout, Array [100]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View which channel requested the logged event.
 
-|**Index**|**Name**|
-|---|---|
-|[0]*|Local control panel (LCP)|
-|[1]|Serial RS-485 connection|
-|[2]|USB|
-|[3]|Fieldbus|
-|[15]|Internal|
-|[16]|Not applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th></tr>
+<tr><td>[0]*</td><td>Local control panel (LCP)</td></tr>
+<tr><td>[1]</td><td>Serial RS-485 connection</td></tr>
+<tr><td>[2]</td><td>USB</td></tr>
+<tr><td>[3]</td><td>Fieldbus</td></tr>
+<tr><td>[15]</td><td>Internal</td></tr>
+<tr><td>[16]</td><td>Not applicable</td></tr>
+</table>
+</div>
 
 ### 43-63 Audit Log: Operating Seconds
 
-|**Default value:**|0 s|**Parameter type:**|Readout, Array [100]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Readout, Array [100]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View the operating seconds when the logged event occurred.
 
@@ -412,10 +531,13 @@ The operating seconds are measured from start-up of the drive. The operating sec
 
 ### 43-64 Audit Log: Date and Time
 
-|**Default value:**|Size related|**Parameter type:**|Readout, Array [100]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDay|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Readout, Array [100]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDay</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter shows when the logged event occurred. Date and time are available if the drive has a clock option installed or the clock of the drive was set manually.
 

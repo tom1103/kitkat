@@ -574,71 +574,80 @@ Prend en charge ces protocoles de communication sans matériel supplémentaire
 
 ![](_img/p0016-05.png){width=209px}
 
-|**Caractéristiques**|**Avantages**|
-|---|---|
-|Montage compact côte à côte|Gain d’espace et réduction des coûts d’installation|
-|La conception compacte en étagère réduit l’encombrement.|Réduction de l’espace nécessaire et de la charge de climatisation|
-|Le canal de refroidissement isolé réduit l’espace d’installation nécessaire|Réduction de l’espace nécessaire et de la charge de climatisation|
-|Grâce aux options intégrées telles que les extensions fonctionnelles,<br>les filtres de mode commun, les fusibles et les sectionneurs,<br>aucun dispositif externe supplémentaire n’est nécessaire|Économies de temps et d’argent lors de l’installation|
-|Conception facile à installer avec terminaux de commande<br>et bornes de puissance enfichables, et ventilateurs remplaçables|Gagnez du temps et économisez de l’argent lors de l’installation et de l’entretien|
-|Design robuste, disponibilité et qualité élevées|Fiable dans les applications à usage intensif|
-|Concept modulaire|Flexibilité maximale|
-|Synchronisation et positionnement intégrés dans l’application Motion|Activation facile à l’aide du code de la licence<br>Activation facile sur le terrain|
-|OPC UA|Communication sécurisée, intégration facile et gestion des actifs sur l’ensemble<br>de votre base installée|
-|Blocs et fonctions logiques faciles à utiliser et puissants|Flexibilité inégalée au-delà du paramétrage|
-|Conformité à la norme CEI 61800-5-1 Édition 3|Conformité de sécurité tournée vers l’avenir pour répondre aux futures exigences CE|
-|Option ATEX intégrée pour moteurs Ex d et Ex de|Le variateur fournit une protection thermique aux moteurs installés dans<br>un environnement explosif, sans appareils externes|
-|Cybersécurité industrielle certifiée (CEI 62443-4-2 SL2)|Meilleure sécurité de sa catégorie et certification du système simplifiée|
-|Redondance du contrôleur PROFINET S2 intégrée au variateur|Disponibilité accrue grâce au basculement fluide du contrôleur et à l’absence<br>de matériel supplémentaire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Caractéristiques</strong></th><th><strong>Avantages</strong></th></tr>
+<tr><td>Montage compact côte à côte</td><td>Gain d’espace et réduction des coûts d’installation</td></tr>
+<tr><td>La conception compacte en étagère réduit l’encombrement.</td><td>Réduction de l’espace nécessaire et de la charge de climatisation</td></tr>
+<tr><td>Le canal de refroidissement isolé réduit l’espace d’installation nécessaire</td><td>Réduction de l’espace nécessaire et de la charge de climatisation</td></tr>
+<tr><td>Grâce aux options intégrées telles que les extensions fonctionnelles,<br>les ﬁltres de mode commun, les fusibles et les sectionneurs,<br>aucun dispositif externe supplémentaire n’est nécessaire</td><td>Économies de temps et d’argent lors de l’installation</td></tr>
+<tr><td>Conception facile à installer avec terminaux de commande<br>et bornes de puissance enﬁchables, et ventilateurs remplaçables</td><td>Gagnez du temps et économisez de l’argent lors de l’installation et de l’entretien</td></tr>
+<tr><td>Design robuste, disponibilité et qualité élevées</td><td>Fiable dans les applications à usage intensif</td></tr>
+<tr><td>Concept modulaire</td><td>Flexibilité maximale</td></tr>
+<tr><td>Synchronisation et positionnement intégrés dans l’application Motion</td><td>Activation facile à l’aide du code de la licence<br>Activation facile sur le terrain</td></tr>
+<tr><td>OPC UA</td><td>Communication sécurisée, intégration facile et gestion des actifs sur l’ensemble de votre base installée</td></tr>
+<tr><td>Blocs et fonctions logiques faciles à utiliser et puissants</td><td>Flexibilité inégalée au-delà du paramétrage</td></tr>
+<tr><td>Conformité à la norme CEI 61800-5-1 Édition 3</td><td>Conformité de sécurité tournée vers l’avenir pour répondre aux futures exigences CE</td></tr>
+<tr><td>Option ATEX intégrée pour moteurs Ex d et Ex de</td><td>Le variateur fournit une protection thermique aux moteurs installés dans<br>un environnement explosif, sans appareils externes</td></tr>
+<tr><td>Cybersécurité industrielle certiﬁée (CEI 62443-4-2 SL2)</td><td>Meilleure sécurité de sa catégorie et certiﬁcation du système simpliﬁée</td></tr>
+<tr><td>Redondance du contrôleur PROFINET S2 intégrée au variateur</td><td>Disponibilité accrue grâce au basculement ﬂuide du contrôleur et à l’absence<br>de matériel supplémentaire</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
 ## Spécifications clés
 
-|**Entrée**||
-|---|---|
-|Tension nominale|380-500 V CA -15 %/+10 %|
-|Fréquence d’alimentation|50/60 Hz|
-|Commutation sur l’entrée|1–2 activations par minute|
-|Type réseau|TN, TT, IT, Delta|
-|**Sortie**||
-|Fréquence de sortie|0-590 Hz<sup>1]</sup>|
-|Capacité de surcharge|110 % et 150/160 %|
-|**Niveaux de protection nominale**||
-|Châssis FAxx|IP20 – UL Open Type|
-|Châssis FKxx|IP21 – UL Type 1|
-|Châssis FBxx|IP54 – UL Type 12|
-|**Conditions environnementales**||
-|Température nominale|-30 à 50 °C (-22 à 122 °F)<sup>2]</sup>|
-|Température nominale 24 heures|-30 à 45 °C (-22 à 113 °F)<sup>2]</sup>|
-|Température maximale<br>avec déclassement|60 °C (140 °F)|
-|Altitude nominale|1000 m (3 300 pi)|
-|Altitude maximale|4 400 m (14 400 pieds)<br>avec déclassement|
-|Humidité relative|3K22, (3K3) 1], 95 % maximum<br>sans condensation|
-|Particules (CEI 60721-3-3:2019)|Particules solides (particules/<br>poussières non conductrices) 3S6,<br>(3S2)<sup>3]</sup>|
-|Substances chimiquement actives<br>(CEI 60721-3-3:2019, ISO 9223:2012)|–  C3 (P1) – Corrosivité moyenne<br>– Non tropicalisé (3C2)<sup>3]</sup><br>–  C4 (P2) – Corrosivité élevée (3C3)<sup>3]</sup><br>– Tropicalisé dans protection<br>IP54/IP55/UL Type 12 ou pour<br>IP20/UL Type ouvert et IP21/UL<br>Type 1 conformément aux<br>directives d’installation.|
-|Chocs et vibrations<br>(CEI 60721-3-3:2019)|3M12 (3M4)<sup>3]</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Entrée</strong></th><th></th></tr>
+<tr><td>Tension nominale</td><td>380-500 V CA -15 %/+10 %</td></tr>
+<tr><td>Fréquence d’alimentation</td><td>50/60 Hz</td></tr>
+<tr><td>Commutation sur l’entrée</td><td>1–2 activations par minute</td></tr>
+<tr><td>Type réseau</td><td>TN, TT, IT, Delta</td></tr>
+<tr><td><strong>Sortie</strong></td><td></td></tr>
+<tr><td>Fréquence de sortie</td><td>0-590 Hz <sup>1]</sup></td></tr>
+<tr><td>Capacité de surcharge</td><td>110 % et 150/160 %</td></tr>
+<tr><td><strong>Niveaux de protection nominale</strong></td><td></td></tr>
+<tr><td>Châssis FAxx</td><td>IP20 – UL Open Type</td></tr>
+<tr><td>Châssis FKxx</td><td>IP21 – UL Type 1</td></tr>
+<tr><td>Châssis FBxx</td><td>IP54 – UL Type 12</td></tr>
+<tr><td><strong>Conditions environnementales</strong></td><td></td></tr>
+<tr><td>Température nominale</td><td>-30 à 50 °C (-22 à 122 °F) <sup>2]</sup></td></tr>
+<tr><td>Température nominale 24 heures</td><td>-30 à 45 °C (-22 à 113 °F) <sup>2]</sup></td></tr>
+<tr><td>Température maximale<br>avec déclassement</td><td>60 °C (140 °F)</td></tr>
+<tr><td>Altitude nominale</td><td>1000 m (3 300 pi)</td></tr>
+<tr><td>Altitude maximale</td><td>4 400 m (14 400 pieds)<br>avec déclassement</td></tr>
+<tr><td>Humidité relative</td><td>3K22, (3K3) 1], 95 % maximum<br>sans condensation</td></tr>
+<tr><td>Particules (CEI 60721-3-3:2019)</td><td>Particules solides (particules/poussières non conductrices) 3S6, (3S2) <sup>3]</sup></td></tr>
+<tr><td>Substances chimiquement actives (CEI 60721-3-3:2019, ISO 9223:2012)</td><td>– C3 (P1) – Corrosivité moyenne<br>– Non tropicalisé (3C2) <sup>3]</sup><br>– C4 (P2) – Corrosivité élevée (3C3) <sup>3]</sup><br>– Tropicalisé dans protection IP54/IP55/UL Type 12 ou pour IP20/UL Type ouvert et IP21/UL Type 1 conformément aux directives d’installation.</td></tr>
+<tr><td>Chocs et vibrations<br>(CEI 60721-3-3:2019)</td><td>3M12 (3M4) <sup>3]</sup></td></tr>
+</table>
+</div>
 
-|**E/S de sécurité fonctionnelle**||
-|---|---|
-|STO|Double canal,<br>avec isolation galvanique|
-|Retour STO|Canal unique,<br>avec isolation galvanique|
-|**Alimentation externe**||
-|Valeur nominale|24 V/2 A|
-|**E/S de base**||
-|Entrées digitales|4+2<sup>4]</sup>|
-|– Logique|NPN/PNP sélectionnable – 0/24 V|
-|– Entrée codeur/impulsions|0-110 kHz|
-|Sorties digitales|2<sup>4]</sup>|
-|– Logique|NPN/PNP sélectionnable – 0/24 V|
-|– Sortie impulsions|0-100 kHz|
-|Entrées analogiques|2|
-|Mode de tension|0-10 ou ±10 V, mise à l’échelle<br>possible|
-|Courant|0/4 – 20 mA|
-|Sortie relais|2|
-|Fonction|NO/NC|
-|Valeur nominale|250 V CA 2 A, 24 V CC 2 A|
-|Sortie analogique|0/4-20 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>E/S de sécurité fonctionnelle</strong></th><th></th></tr>
+<tr><td>STO</td><td>Double canal,<br>avec isolation galvanique</td></tr>
+<tr><td>Retour STO</td><td>Canal unique,<br>avec isolation galvanique</td></tr>
+<tr><td><strong>Alimentation externe</strong></td><td></td></tr>
+<tr><td>Valeur nominale</td><td>24 V/2 A</td></tr>
+<tr><td><strong>E/S de base</strong></td><td></td></tr>
+<tr><td>Entrées digitales</td><td>4+2 <sup>4]</sup></td></tr>
+<tr><td>– Logique</td><td>NPN/PNP sélectionnable – 0/24 V</td></tr>
+<tr><td>– Entrée codeur/impulsions</td><td>0-110 kHz</td></tr>
+<tr><td>Sorties digitales</td><td>2 <sup>4]</sup></td></tr>
+<tr><td>– Logique</td><td>NPN/PNP sélectionnable – 0/24 V</td></tr>
+<tr><td>– Sortie impulsions</td><td>0-100 kHz</td></tr>
+<tr><td>Entrées analogiques</td><td>2</td></tr>
+<tr><td>Mode de tension</td><td>0-10 ou ±10 V, mise à l’échelle possible</td></tr>
+<tr><td>Courant</td><td>0/4 – 20 mA</td></tr>
+<tr><td>Sortie relais</td><td>2</td></tr>
+<tr><td>Fonction</td><td>NO/NC</td></tr>
+<tr><td>Valeur nominale</td><td>250 V CA 2 A, 24 V CC 2 A</td></tr>
+<tr><td>Sortie analogique</td><td>0/4-20 mA</td></tr>
+</table>
+</div>
 
 - 1]  Des fréquences de sortie plus élevées sont possibles. Contactez Danfoss pour tout conseil.
 
@@ -813,14 +822,17 @@ Pour plus d’informations sur les emplacements d’option d’extension fonctio
 
 ### Options
 
-|**Extensions fonctionnelles**|**Description**|
-|---|---|
-|E/S à usage général OC7C0|Carte d’extension E/S à usage général<br>3 entrées digitales<br>2 sorties digitales<br>2 entrées analogiques<br>1 sortie analogique|
-|RelayOption OC7R0|Carte d’extension d’E/S de relais, avec 3 relais|
-|Encoder/Resolver Option OC7M0|La carte d’extension codeur/résolveur prend en charge 1 ou 2 codeurs, rotatifs et linéaires (TTL, HTL,<br>SinCos, SSI, HIPERFACE®, HIPERFACE DSL®, EnDat, BiSS, résolveur)|
-|Temperature Measurement OC7T0|L’option Temperature Measurement ajoute cinq entrées de capteur de température avec entrée<br>de compensation.<br>Les capteurspris en charge sont Pt100, Pt1000, Ni1000 et KTY81|
-|ATEX Temperature Monitor OC7T1|Extension de surveillance de la température qui fournit une protection thermique conforme ATEX<br>aux moteurs installés dans un environnement explosif, sans appareils externes.|
-|Digital 230 V AC Input OC7D0|L’option d’entrée digitale 230 V CA OC7D0 ajoute 5 entrées digitalespour 42-240 V CA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Extensions fonctionnelles</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>E/S à usage général OC7C0</td><td>Carte d’extension E/S à usage général<br>3 entrées digitales<br>2 sorties digitales<br>2 entrées analogiques<br>1 sortie analogique</td></tr>
+<tr><td>Relay Option OC7R0</td><td>Carte d’extension d’E/S de relais, avec 3 relais</td></tr>
+<tr><td>Encoder/Resolver Option OC7M0</td><td>La carte d’extension codeur/résolveur prend en charge 1 ou 2 codeurs, rotatifs et linéaires (TTL, HTL, SinCos, SSI, HIPERFACE®, HIPERFACE DSL®, EnDat, BiSS, résolveur)</td></tr>
+<tr><td>Temperature Measurement OC7T0</td><td>L’option Temperature Measurement ajoute cinq entrées de capteur de température avec entrée<br>de compensation.<br>Les capteurs pris en charge sont Pt100, Pt1000, Ni1000 et KTY81</td></tr>
+<tr><td>ATEX Temperature Monitor OC7T1</td><td>Extension de surveillance de la température qui fournit une protection thermique conforme ATEX aux moteurs installés dans un environnement explosif, sans appareils externes.</td></tr>
+<tr><td>Digital 230 V AC Input OC7D0</td><td>L’option d’entrée digitale 230 V CA OC7D0 ajoute 5 entrées digitales pour 42-240 V CA</td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
@@ -828,31 +840,42 @@ Pour plus d’informations sur les emplacements d’option d’extension fonctio
 
 ### Dimensions et poids
 
-|**Classe**<br>**protect**|**de**<br>**ion**|||**IP20**|||**IP21**|**IP20**|**IP21**|**IP20**|**IP21**|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Châssis**||**FA02a**|**FA03a**|**FA04a**|**FA05a**|**FA06**|**FK06**|**FA07**|**FK07**|**FA08**|**FK08**|
-|[mm]|Largeur|90|114|130|165|200|209|230|239|255|267|
-||Hauteur|270|270|399|399|555|671|600|770|743|980|
-||Profondeur|221|221|262|269|294|303|308|327|368|367|
-|[kg]|Poids|4,7|5,7|11,6|14,1|26|28|35|38|55|62|
-|[in]|Largeur|3,5|4,5|5,1|6,5|7,9|8,2|9,1|9,4|10,0|267|
-||Hauteur|10,6|10,6|15,7|15,7|21,9|26,4|23,6|30,3|29,3|980|
-||Profondeur|8,7|8,7|10,3|10,6|11,6|11,9|12,1|12,9|14,0|367|
-|[lb]|Poids|10,4|12,6|25,6|31,1|57|61|77|84|121|62|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Classe de</strong><br><strong>protection</strong></th><th></th><th></th><th><strong>IP20</strong></th><th></th><th></th><th><strong>IP21</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>FA02a</strong></td><td><strong>FA03a</strong></td><td><strong>FA04a</strong></td><td><strong>FA05a</strong></td><td><strong>FA06</strong></td><td><strong>FK06</strong></td><td><strong>FA07</strong></td><td><strong>FK07</strong></td><td><strong>FA08</strong></td><td><strong>FK08</strong></td></tr>
+<tr><td>[mm] Largeur</td><td>90</td><td>114</td><td>130</td><td>165</td><td>200</td><td>209</td><td>230</td><td>239</td><td>255</td><td>267</td></tr>
+<tr><td>Hauteur</td><td>270</td><td>270</td><td>399</td><td>399</td><td>555</td><td>671</td><td>600</td><td>770</td><td>743</td><td>980</td></tr>
+<tr><td>Profondeur</td><td>221</td><td>221</td><td>262</td><td>269</td><td>294</td><td>303</td><td>308</td><td>327</td><td>368</td><td>367</td></tr>
+<tr><td>[kg] Poids</td><td>4,7</td><td>5,7</td><td>11,6</td><td>14,1</td><td>26</td><td>28</td><td>35</td><td>38</td><td>55</td><td>62</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[in]</td><td>Largeur Hauteur Profondeur</td><td>3,5<br>10,6<br>8,7</td><td>4,5<br>10,6<br>8,7</td><td>5,1<br>15,7<br>10,3</td><td>6,5<br>15,7<br>10,6</td><td>7,9<br>21,9<br>11,6</td><td>8,2<br>26,4<br>11,9</td><td>9,1<br>23,6<br>12,1</td><td>9,4<br>30,3<br>12,9</td><td>10,0<br>29,3<br>14,0</td><td>267 980 367</td></tr>
+<tr><td>[lb]</td><td>Poids</td><td>10,4</td><td>12,6</td><td>25,6</td><td>31,1</td><td>57</td><td>61</td><td>77</td><td>84</td><td>121</td><td>62</td></tr>
+</table>
+</div>
 
 Châssis FA02b à FA05b : Ajoutez 26 mm (1 po) à la profondeur. Les dimensions extérieures comprennent la bride de montage, sans les plaques de blindage CEM. Le poids est le poids maximum.
 
-|**Classe**<br>**protect**|**de**<br>**ion**|**IP20**|**IP21/IP54**|**IP21/IP54**|**IP20**|**IP21/IP54**|**IP21/IP54**|**IP20**|**IP21/IP54**|**IP20**|**IP21/IP54**|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Châssis**||**FA09**|**FK09a/**<br>**FB09a**|**FK09c/**<br>**FB09c**|**FA10**|**FK10a/**<br>**FB10a**|**FK10c/**<br>**FB10c**|**FA11**|**FK11/FB11**|**FA12**|**FK12/FB12**|
-|[mm]|Largeur|250|327|327|350|422|436|508|602|604|698|
-||Hauteur|889|999|1 423|1096|1 230|1 779|1 578|2 043|1 578|2 043|
-||Profondeur|370|378|378|370|378|378|482|510|482|510|
-|[kg]|Poids|81|89|107|127|139|174|225|244|298|327|
-|[po]|Largeur|9,8|12,9|12,9|13,8|16,6|17,2|20|23,7|23,9|27,5|
-||Hauteur|35|39,3|56|43,1|48,4|77,8|62,1|80,4|62,1|80,4|
-||Profondeur|14,6|14,9|14,9|14,6|14,9|14,9|19|20,1|19|20,1|
-|[lb]|Poids|179|196|236|280|306|384|496|538|654|721|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Classe de</strong><br><strong>protection</strong><br><strong>Châssis</strong></th><th><strong>IP20 FA09</strong></th><th><strong>IP21/IP54 FK09a/FB09a</strong></th><th><strong>IP21/IP54 FK09c/FB09c</strong></th><th><strong>IP20 FA10</strong></th><th><strong>IP21/IP54 FK10a/FB10a</strong></th><th><strong>IP21/IP54 FK10c/FB10c</strong></th><th><strong>IP20 FA11</strong></th><th><strong>IP21/IP54 FK11/FB11</strong></th><th><strong>IP20 FA12</strong></th><th><strong>IP21/IP54 FK12/FB12</strong></th></tr>
+<tr><td>[mm] Largeur</td><td>250</td><td>327</td><td>327</td><td>350</td><td>422</td><td>436</td><td>508</td><td>602</td><td>604</td><td>698</td></tr>
+<tr><td>Hauteur</td><td>889</td><td>999</td><td>1 423</td><td>1096</td><td>1 230</td><td>1 779</td><td>1 578</td><td>2 043</td><td>1 578</td><td>2 043</td></tr>
+<tr><td>Profondeur</td><td>370</td><td>378</td><td>378</td><td>370</td><td>378</td><td>378</td><td>482</td><td>510</td><td>482</td><td>510</td></tr>
+<tr><td>[kg] Poids</td><td>81</td><td>89</td><td>107</td><td>127</td><td>139</td><td>174</td><td>225</td><td>244</td><td>298</td><td>327</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[po]</td><td>Largeur Hauteur Profondeur</td><td>9,8<br>35<br>14,6</td><td>12,9<br>39,3<br>14,9</td><td>12,9<br>56<br>14,9</td><td>13,8<br>43,1<br>14,6</td><td>16,6<br>48,4<br>14,9</td><td>17,2<br>77,8<br>14,9</td><td>20<br>62,1<br>19</td><td>23,7<br>80,4<br>20,1</td><td>23,9<br>62,1<br>19</td><td>27,5 80,4 20,1</td></tr>
+<tr><td>[lb]</td><td>Poids</td><td>179</td><td>196</td><td>236</td><td>280</td><td>306</td><td>384</td><td>496</td><td>538</td><td>654</td><td>721</td></tr>
+</table>
+</div>
 
 Le poids est le poids maximum.
 
@@ -888,18 +911,15 @@ Aperçu des codes de modèle : variateur de fréquence iC7-Automation Pour plus 
 
 #### +Axxx Matériel d’alimentation en option IP20
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|**Fx02-05**|**Fx06-08**|**Fx09-12**|
-|---|---|---|---|---|---|
-|Hacheur de<br>|**+ACXX**|Aucun|–|||
-|freinage intégré|+ACBC|Oui<sup>1]</sup>||| <sup>2]</sup>|
-|Protection<br>|**+AGXX**|Aucun|||–|
-|environnement<br>supp.|+AGCX|Cartes tropicalisées||||
-|Dispositif d’entrée|**+AJXX**|Aucun||||
-|secteur|+AJFX|Fusibles CA|–|–||
-|Bornes CC|**+ALXX**|Aucun|–|||
-||+ALDC|Oui||| <sup>2]</sup>|
-|Panneau d’accès<br>|**+APXX**|Aucun||||
-|au radiateur|+APHS|Oui|–|–||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>Fx02-05</strong></th><th><strong>Fx06-08</strong></th><th><strong>Fx09-12</strong></th></tr>
+<tr><td>Hacheur de freinage intégré</td><td><strong>+ACXX</strong><br>+ACBC</td><td>Aucun<br>Oui <sup>1]</sup></td><td>–<br>•</td><td>•<br>•</td><td>•<br>• <sup>2]</sup></td></tr>
+<tr><td>Protection environnement supp.</td><td><strong>+AGXX</strong><br>+AGCX</td><td>Aucun<br>Cartes tropicalisées</td><td>•<br>•</td><td>•<br>•</td><td>–<br>•</td></tr>
+<tr><td>Dispositif d’entrée secteur<br>Bornes CC</td><td><strong>+AJXX</strong><br>+AJFX<br><strong>+ALXX</strong><br>+ALDC</td><td>Aucun<br>Fusibles CA<br>Aucun<br>Oui</td><td>•<br>–<br>–<br>•</td><td>•<br>–<br>•<br>•</td><td>•<br>•<br>•<br>• <sup>2]</sup></td></tr>
+<tr><td>Panneau d’accès au radiateur</td><td><strong>+APXX</strong><br>+APHS</td><td>Aucun<br>Oui</td><td>•<br>–</td><td>•<br>–</td><td>•<br>•</td></tr>
+</table>
+</div>
 
 1] Ne s’applique pas au modèle 05-385A.
 
@@ -959,15 +979,16 @@ Aperçu des codes de modèle : variateur de fréquence iC7-Automation Pour plus 
 
 #### Options de commande +Cxxx
 
-|**Emplacements d’option d’extension fonctionnelle**||||||||
-|---|---|---|---|---|---|---|---|
-|**Châssis**|**FA02a**|**FA02b**|**FA03a**<br>**FA04a**|**FA03b**<br>**FA04b**|**FA05a**|**FA05b**|**FA06-FA12**|
-|**Nombre d’emplacements d’option**|**1**|**2**|**1**|**3**|**1**|**4**|**4**|
-|Emplacement d’option A||||||||
-|Emplacement d’option B||||||||
-|Emplacement d’option C||||||||
-|Emplacement d’option D||||||||
-|Emplacement d’option E||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Emplacements d’option d’extension fonctionnelle</strong></th><th></th><th></th><th></th><th></th><th></th><th></th><th></th></tr>
+<tr><td><strong>Châssis</strong><br><strong>Nombre d’emplacements d’option</strong><br>Emplacement d’option A</td><td><strong>FA02a</strong><br><strong>1</strong><br>•</td><td><strong>FA02b</strong><br><strong>2</strong><br>•</td><td><strong>FA03a</strong><br><strong>FA04a</strong><br><strong>1</strong><br>•</td><td><strong>FA03b</strong><br><strong>FA04b</strong><br><strong>3</strong><br>•</td><td><strong>FA05a</strong><br><strong>1</strong><br>•</td><td><strong>FA05b</strong><br><strong>4</strong><br>•</td><td><strong>FA06-FA12 4</strong><br>•</td></tr>
+<tr><td>Emplacement d’option B</td><td></td><td>•</td><td></td><td>•</td><td></td><td>•</td><td></td></tr>
+<tr><td>Emplacement d’option C</td><td></td><td></td><td></td><td>•</td><td></td><td>•</td><td>•</td></tr>
+<tr><td>Emplacement d’option D</td><td></td><td></td><td></td><td></td><td></td><td>•</td><td>•</td></tr>
+<tr><td>Emplacement d’option E</td><td></td><td></td><td></td><td></td><td></td><td></td><td>•</td></tr>
+</table>
+</div>
 
 ###### Options carte de commande (caractères >21)
 
@@ -987,12 +1008,11 @@ Aperçu des codes de modèle : variateur de fréquence iC7-Automation Pour plus 
 
 +Dxxx Application logicielle et fonctionnalités supplémentaires
 
-|**Fonction et code**|||**Fx02-05**|**Fx06-08**|**Fx09-12**|
-|---|---|---|---|---|---|
-||+DD1X|Aucun||||
-|At fti|+DD11|Motion||||
-|ures oncons<br>du variateur|+DD20|Convertisseur série FC 300||||
-||+DI61|Licence haute vitesse : étend la fréquence de sortie du variateur<br>à 1 000 Hz||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Fonction et code</strong> Autres fonctions<br>du variateur</td><td>+DD1X +DD11 +DD20 +DI61</td><td>Aucun<br>Motion<br>Convertisseur série FC 300<br>Licence haute vitesse : étend la fréquence de sortie du variateur<br>à 1 000 Hz</td><td><strong>Fx02-05</strong><br>•<br>•<br>•<br>•</td><td><strong>Fx06-08</strong><br>•<br>•<br>•<br>•</td><td><strong>Fx09-12</strong><br>•<br>•<br>•<br>•</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
@@ -1871,17 +1891,20 @@ L’unité NFE est une alimentation unidirectionnelle pour les modules onduleurs
 
 ## Dimensions et poids : Modules onduleur et AFE, filtres LCL
 
-|**Type de**|**module**|**Onduleur**||**AFE**||**Filtres LCL**|
-|---|---|---|---|---|---|---|
-|**Format**||**IM10**|**IM11**|**AM10**|**AM11**|**LCL10/LCL11**|
-|[mm]|Largeur|170|210|170|210|260|
-||Hauteur|990|990|990|990|1 530|
-||Profondeur|502|502|502|502|553|
-|[kg]|Poids|65|75|65|75|–|
-|[po]|Largeur|6,7|8,3|6,7|8,3|10,2|
-||Hauteur|39|39|39|39|60,2|
-||Profondeur|19,8|19,8|19,8|19,8|21,8|
-|[lb]|Poids|143|165|143|165|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de module</strong></th><th></th><th><strong>Onduleur</strong></th><th></th><th></th><th><strong>AFE</strong></th><th></th><th><strong>Filtres LCL</strong></th></tr>
+<tr><td><strong>Format</strong></td><td><strong>IM10</strong></td><td></td><td><strong>IM11</strong></td><td><strong>AM10</strong></td><td></td><td><strong>AM11</strong></td><td><strong>LCL10/LCL11</strong></td></tr>
+<tr><td>[mm] Largeur</td><td>170</td><td></td><td>210</td><td>170</td><td></td><td>210</td><td>260</td></tr>
+<tr><td>Hauteur</td><td>990</td><td></td><td>990</td><td>990</td><td></td><td>990</td><td>1 530</td></tr>
+<tr><td>Profondeur</td><td>502</td><td></td><td>502</td><td>502</td><td></td><td>502</td><td>553</td></tr>
+<tr><td>[kg] Poids</td><td>65</td><td></td><td>75</td><td>65</td><td></td><td>75</td><td>–</td></tr>
+<tr><td>[po] Largeur</td><td>6,7</td><td></td><td>8,3</td><td>6,7</td><td></td><td>8,3</td><td>10,2</td></tr>
+<tr><td>Hauteur</td><td>39</td><td></td><td>39</td><td>39</td><td></td><td>39</td><td>60,2</td></tr>
+<tr><td>Profondeur</td><td>19,8</td><td></td><td>19,8</td><td>19,8</td><td></td><td>19,8</td><td>21,8</td></tr>
+<tr><td>[lb] Poids</td><td>143</td><td></td><td>165</td><td>143</td><td></td><td>165</td><td>–</td></tr>
+</table>
+</div>
 
 Pour plus d’informations, reportez-vous au manuel de configuration des modules système refroidis par air iC7-60
 
@@ -1939,18 +1962,16 @@ Aperçu des codes de modèle : modules système iC7-Automation Pour plus d’inf
 
 2] Voir les tableaux nominaux aux pages 31-47
 
-|**[18-20] Indice deprotection(caractères 18-20)**||**Onduleurs**|**AFE et NFE**|
-|---|---|---|---|
-|E00|IP00|||
-|**[21-22] Classe CEM(caractères 21-22)**||||
-|F3|Catégorie C3 : environnement industriel|||
-|F4|Catégorie C4 : composant système (réseau IT)|||
-|**[1]] +groupe de code**||||
-|+Axxx|Composantpuissance en option|||
-|+Bxxx|Matériel de commande|||
-|+Cxxx|Options de commande|||
-|+Dxxx|Application logicielle et fonctionnalités supplémentaires|||
-|+Exxx|Réglagespersonnalisés(pour référence uniquement)|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>[18-20] Indice de protection</strong> (caractères 18-20)<br>E00 IP00</td><td><strong>Onduleurs</strong><br>•</td><td><strong>AFE et NFE</strong><br>•</td></tr>
+<tr><td><strong>[21-22] Classe CEM</strong> (caractères 21-22)<br>F3 Catégorie C3 : environnement industriel</td><td>•</td><td>•</td></tr>
+<tr><td>F4 Catégorie C4 : composant système (réseau IT)</td><td></td><td>•</td></tr>
+<tr><td><strong>[1]] +groupe de code</strong></td><td></td><td></td></tr>
+<tr><td>+Axxx Composant puissance en option<br>+Bxxx Matériel de commande<br>+Cxxx Options de commande<br>+Dxxx Application logicielle et fonctionnalités supplémentaires</td><td></td><td></td></tr>
+<tr><td>+Exxx Réglages personnalisés (pour référence uniquement)</td><td></td><td></td></tr>
+</table>
+</div>
 
 +AExx Filtres en option Options d’unité d’intégration
 
@@ -1968,36 +1989,45 @@ Aperçu des codes de modèle : modules système iC7-Automation Pour plus d’inf
 
 +BAxx Matériel de commande : Interface communication, X1/X2
 
-|**Code du modèle**|**Description de la sélection**|**Onduleurs**|**AFE et NFE**|
-|---|---|---|---|
-|+BAEL|Port Ethernet, sans protocole|||
-|+BAPR|PROFINET RT OS7PR|||
-|+BAMT|Modbus TCP OS7MT|||
-|+BAIP|Ethernet/IP OS7IP|||
-|+BAEC|EtherCAT OS7EC|||
-|Communication supplémentaire||||
-|+BBUC|OPC UA OS7UC|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle Description de la sélection</strong></th><th><strong>Onduleurs</strong></th><th><strong>AFE et NFE</strong></th></tr>
+<tr><td>+BAEL Port Ethernet, sans protocole</td><td>•</td><td>•</td></tr>
+<tr><td>+BAPR PROFINET RT OS7PR</td><td>•</td><td>•</td></tr>
+<tr><td>+BAMT Modbus TCP OS7MT</td><td>•</td><td>•</td></tr>
+<tr><td>+BAIP Ethernet/IP OS7IP</td><td>•</td><td>•</td></tr>
+<tr><td>+BAEC EtherCAT OS7EC</td><td>•</td><td>•</td></tr>
+<tr><td>Communication supplémentaire</td><td></td><td></td></tr>
+<tr><td>+BBUC OPC UA OS7UC</td><td>•</td><td>•</td></tr>
+</table>
+</div>
 
 +BExx Matériel de commande : Sécurité fonctionnelle
 
-|**Code du modèle**|**Description de la sélection**|**Onduleurs**|**AFE et NFE**|
-|---|---|---|---|
-|+BEXX|Aucun, non évolutif|||
-|+BEF2|STO, SS1-t||–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>Onduleurs</strong></th><th><strong>AFE et NFE</strong></th></tr>
+<tr><td>+BEXX</td><td>Aucun, non évolutif</td><td>•</td><td>•</td></tr>
+<tr><td>+BEF2</td><td>STO, SS1-t</td><td>•</td><td>–</td></tr>
+</table>
+</div>
 
 +Cxxx Options de commande (emplacements d’option A à J)
 
 >  indique une sélection standard Un tiret ( **–** ) indique que la sélection n’est pas disponible
 
-|**Code du modèle**|**Description de la sélection**|**Onduleurs**|**Active Front Ends**|
-|---|---|---|---|
-|+CXXX|Aucun, sans plaque de montage|||
-|+CXX0|Aucun|||
-|+CXC0|General Purpose I/O OC7C0||–|
-|+CXC1|I/O and RelayOption OC7C1|||
-|+CXR0|RelayOption OC7R0||–|
-|+CXM0|Encoder/Resolver Option OC7M0||–|
-|+CXT0|Temperature Measurement OC7T0|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>Onduleurs</strong></th><th><strong>Active Front Ends</strong></th></tr>
+<tr><td>+CXXX</td><td>Aucun, sans plaque de montage</td><td>•</td><td>•</td></tr>
+<tr><td>+CXX0</td><td>Aucun</td><td>•</td><td>•</td></tr>
+<tr><td>+CXC0</td><td>General Purpose I/O OC7C0</td><td>•</td><td>–</td></tr>
+<tr><td>+CXC1</td><td>I/O and Relay Option OC7C1</td><td>•</td><td>•</td></tr>
+<tr><td>+CXR0</td><td>Relay Option OC7R0</td><td>•</td><td>–</td></tr>
+<tr><td>+CXM0</td><td>Encoder/Resolver Option OC7M0</td><td>•</td><td>–</td></tr>
+<tr><td>+CXT0</td><td>Temperature Measurement OC7T0</td><td>•</td><td>•</td></tr>
+</table>
+</div>
 
 Voir la liste complète des options pour chaque groupe de +code dans le Manuel de configuration
 
@@ -2135,18 +2165,21 @@ Mécanique de la plaque de montage de commande
 
 ![](_img/p0054-03.png){width=681px}
 
-|**Caractéristiques**|**Avantages**|
-|---|---|
-|Design robuste, disponibilité et qualité élevées|– Fiabilité en usage intensif|
-|Canal de refroidissement principal séparé (IP21 ou IP54) et zone dédiée aux PCB|– Fiabilité exceptionnelle en usage intensif|
-|Gamme étendue d’options préconçues|– Flexible pour répondre aux besoins de toute application|
-|Gestion de la chaleur à l’aide de la technologie du caloduc et d’un canal de<br>refroidissement principal séparé|– Densité de puissance élevée, encombrement réduit|
-|Les options intégrées telles que les extensions fonctionnelles, les filtres de sortie,<br>les fusibles et les sectionneurs signifient qu’aucun dispositif externe supplémentaire<br>n’est nécessaire.|– Économies de temps et d’argent lors de l’installation|
-|Installation simplifiée grâce à des bornes de commande enfichables, des bornes<br>de puissance faciles d’accès et des ventilateurs remplaçables facilement|– Économies de temps et d’argent lors de l’installation et de l’entretien|
-|Des solutions modulaires et évolutives pour des puissances élevées<br>Gestion simplifiée des unités de rechange|– Intégration rapide et facilité d’entretien|
-|Extraction du module de puissance sans retirer les câbles du moteur ou du secteur,<br>y compris avec le module d’intégration|– Entretien rapide et facile|
-|Accès porte-à-porte sûr vers le compartiment de commande|– Entretien rapide et sûr|
-|Sécurité fonctionnelle intégrée : >STO et SS1 (SIL3) pour toute la gamme<br>de puissance plus bouton STO optionnel sur la porte|– Sécurité fonctionnelle de faible complexité|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Caractéristiques</strong></th><th><strong>Avantages</strong></th></tr>
+<tr><td>Design robuste, disponibilité et qualité élevées</td><td>– Fiabilité en usage intensif</td></tr>
+<tr><td>Canal de refroidissement principal séparé (IP21 ou IP54) et zone dédiée aux PCB</td><td>– Fiabilité exceptionnelle en usage intensif</td></tr>
+<tr><td>Gamme étendue d’options préconçues</td><td>– Flexible pour répondre aux besoins de toute application</td></tr>
+<tr><td>Gestion de la chaleur à l’aide de la technologie du caloduc et d’un canal de refroidissement principal séparé</td><td>– Densité de puissance élevée, encombrement réduit</td></tr>
+<tr><td>Les options intégrées telles que les extensions fonctionnelles, les ﬁltres de sortie,<br>les fusibles et les sectionneurs signiﬁent qu’aucun dispositif externe supplémentaire n’est nécessaire.</td><td>– Économies de temps et d’argent lors de l’installation</td></tr>
+<tr><td>Installation simpliﬁée grâce à des bornes de commande enﬁchables, des bornes<br>de puissance faciles d’accès et des ventilateurs remplaçables facilement</td><td>– Économies de temps et d’argent lors de l’installation et de l’entretien</td></tr>
+<tr><td>Des solutions modulaires et évolutives pour des puissances élevées<br>Gestion simpliﬁée des unités de rechange</td><td>– Intégration rapide et facilité d’entretien</td></tr>
+<tr><td>Extraction du module de puissance sans retirer les câbles du moteur ou du secteur, y compris avec le module d’intégration</td><td>– Entretien rapide et facile</td></tr>
+<tr><td>Accès porte-à-porte sûr vers le compartiment de commande</td><td>– Entretien rapide et sûr</td></tr>
+<tr><td>Sécurité fonctionnelle intégrée : &gt;STO et SS1 (SIL3) pour toute la gamme<br>de puissance plus bouton STO optionnel sur la porte</td><td>– Sécurité fonctionnelle de faible complexité</td></tr>
+</table>
+</div>
 
 <span id="page-55"></span>
 
@@ -2185,13 +2218,16 @@ Mécanique de la plaque de montage de commande
 
 ### Options de commande
 
-|**Extensions fonctionnelles**|**Description**|
-|---|---|
-|E/S à usage général OC7C0|Carte d’extension d’E/S à usage général (3xDI, 2xDO, 2xAI et 1xAO)|
-|Relay Option OC7R0|Carte d’extension d’E/S de relais, avec 3 relais|
-|Encoder/Resolver Option OC7M0|Carte d’extension de codeur/résolveur<br>(TTL, HTL, SinCos, SSI, HIPERFACE, EnDat, BiSS et résolveur)|
-|Temperature Measurement OC7T0|Carte d’extension pour la mesure de la température avec 5 canaux|
-|I/O and Relay Option OC7C1|Extension d’E/S|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Extensions fonctionnelles</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>E/S à usage général OC7C0</td><td>Carte d’extension d’E/S à usage général (3xDI, 2xDO, 2xAI et 1xAO)</td></tr>
+<tr><td>Relay Option OC7R0</td><td>Carte d’extension d’E/S de relais, avec 3 relais</td></tr>
+<tr><td>Encoder/Resolver Option OC7M0</td><td>Carte d’extension de codeur/résolveur<br>(TTL, HTL, SinCos, SSI, HIPERFACE, EnDat, BiSS et résolveur)</td></tr>
+<tr><td>Temperature Measurement OC7T0</td><td>Carte d’extension pour la mesure de la température avec 5 canaux</td></tr>
+<tr><td>I/O and Relay Option OC7C1</td><td>Extension d’E/S</td></tr>
+</table>
+</div>
 
 <span id="page-56"></span>
 
@@ -2199,15 +2235,17 @@ Mécanique de la plaque de montage de commande
 
 ##### 380-440, 50/60 Hz, 3~
 
-|**Code du modèle**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 400 V**|**IH**|**IH-OL**|**Ptyp 400 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-||**[A]**|**[A]**|**[A]**|**[A]**|**[kW]**|**[A]**|**[A]**|**[kW]**||
-|**iC7-60EA3N05-206A**|206|206|227|289|110|170|255|90|**FE9**|
-|**iC7-60EA3N05-245A**|245|245|270|351|132|206|309|110|**FE9**|
-|**iC7-60EA3N05-302A**|302|302|333|417|160|245|368|132|**FE9**|
-|**iC7-60EA3N05-385A**|385|385|424|514|200|302|453|160|**FE9**|
-|**iC7-60EA3N05-480A**|480|480|528|655|250|385|578|200|**FE10**|
-|**iC7-60EA3N05-588A**|588|588|647|816|315|480|720|250|**FE10**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 400 V</strong><br><strong>[kW]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 400 V [kW]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3N05-206A</strong></td><td>206</td><td>206</td><td>227</td><td>289</td><td>110</td><td>170</td><td>255</td><td>90</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-245A</strong></td><td>245</td><td>245</td><td>270</td><td>351</td><td>132</td><td>206</td><td>309</td><td>110</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-302A</strong></td><td>302</td><td>302</td><td>333</td><td>417</td><td>160</td><td>245</td><td>368</td><td>132</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-385A</strong></td><td>385</td><td>385</td><td>424</td><td>514</td><td>200</td><td>302</td><td>453</td><td>160</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-480A</strong></td><td>480</td><td>480</td><td>528</td><td>655</td><td>250</td><td>385</td><td>578</td><td>200</td><td><strong>FE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-588A</strong></td><td>588</td><td>588</td><td>647</td><td>816</td><td>315</td><td>480</td><td>720</td><td>250</td><td><strong>FE10</strong></td></tr>
+</table>
+</div>
 
 **IL** :  Courant nominal à faible surcharge, permet une surcharge de 110 % pendant 1 minute toutes les 10 minutes pour les formats FE9 et FE10 ; 1 min toutes les 5 min pour tous les autres formats
 
@@ -2217,15 +2255,17 @@ Mécanique de la plaque de montage de commande
 
 ##### 440-480, 50/60 Hz, 3~
 
-|**Code du modèle**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 460 V**|**IH**|**IH-OL**|**Ptyp 460 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-||**[A]**|**[A]**|**[A]**|**[A]**|**[ch]**|**[A]**|**[A]**|**[ch]**||
-|**iC7-60EA3N05-206A**|196|196|216|283|150|166|249|125|**FE9**|
-|**iC7-60EA3N05-245A**|240|240|264|334|200|196|294|150|**FE9**|
-|**iC7-60EA3N05-302A**|302|302|333|408|250|240|360|200|**FE9**|
-|**iC7-60EA3N05-385A**|364|364|401|514|300|302|453|250|**FE9**|
-|**iC7-60EA3N05-480A**|456|456|502|619|350|364|546|300|**FE10**|
-|**iC7-60EA3N05-588A**|520|520|572|776|450|456|684|350|**FE10**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 460 V</strong><br><strong>[ch]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 460 V [ch]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3N05-206A</strong></td><td>196</td><td>196</td><td>216</td><td>283</td><td>150</td><td>166</td><td>249</td><td>125</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-245A</strong></td><td>240</td><td>240</td><td>264</td><td>334</td><td>200</td><td>196</td><td>294</td><td>150</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-302A</strong></td><td>302</td><td>302</td><td>333</td><td>408</td><td>250</td><td>240</td><td>360</td><td>200</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-385A</strong></td><td>364</td><td>364</td><td>401</td><td>514</td><td>300</td><td>302</td><td>453</td><td>250</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-480A</strong></td><td>456</td><td>456</td><td>502</td><td>619</td><td>350</td><td>364</td><td>546</td><td>300</td><td><strong>FE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-588A</strong></td><td>520</td><td>520</td><td>572</td><td>776</td><td>450</td><td>456</td><td>684</td><td>350</td><td><strong>FE10</strong></td></tr>
+</table>
+</div>
 
 - **IL** :  Courant nominal à faible surcharge, permet une surcharge de 110 % pendant 1 minute toutes les 10 minutes pour les formats FE9 et FE10 ; 1 min toutes les 5 min pour tous les autres formats
 
@@ -2235,15 +2275,17 @@ Mécanique de la plaque de montage de commande
 
 ##### 480-500, 50/60 Hz, 3~
 
-|**Code du modèle**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 500 V**|**IH**|**IH-OL**|**Ptyp 500 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-||**[A]**|**[A]**|**[A]**|**[A]**|**[kW]**|**[A]**|**[A]**|**[kW]**||
-|**iC7-60EA3N05-206A**|196|196|216|283|132|166|249|110|**FE9**|
-|**iC7-60EA3N05-245A**|240|240|264|334|160|196|294|132|**FE9**|
-|**iC7-60EA3N05-302A**|302|302|333|408|200|240|360|160|**FE9**|
-|**iC7-60EA3N05-385A**|364|364|401|514|250|302|453|200|**FE9**|
-|**iC7-60EA3N05-480A**|456|456|502|619|315|364|546|250|**FE10**|
-|**iC7-60EA3N05-588A**|520|520|572|776|355|456|684|315|**FE10**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 500 V</strong><br><strong>[kW]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 500 V [kW]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3N05-206A</strong></td><td>196</td><td>196</td><td>216</td><td>283</td><td>132</td><td>166</td><td>249</td><td>110</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-245A</strong></td><td>240</td><td>240</td><td>264</td><td>334</td><td>160</td><td>196</td><td>294</td><td>132</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-302A</strong></td><td>302</td><td>302</td><td>333</td><td>408</td><td>200</td><td>240</td><td>360</td><td>160</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-385A</strong></td><td>364</td><td>364</td><td>401</td><td>514</td><td>250</td><td>302</td><td>453</td><td>200</td><td><strong>FE9</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-480A</strong></td><td>456</td><td>456</td><td>502</td><td>619</td><td>315</td><td>364</td><td>546</td><td>250</td><td><strong>FE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3N05-588A</strong></td><td>520</td><td>520</td><td>572</td><td>776</td><td>355</td><td>456</td><td>684</td><td>315</td><td><strong>FE10</strong></td></tr>
+</table>
+</div>
 
 **IL** :  Courant nominal à faible surcharge, permet une surcharge de 110 % pendant 1 minute toutes les 10 minutes pour les formats FE9 et FE10 ; 1 min toutes les 5 min pour tous les autres formats
 
@@ -2255,25 +2297,27 @@ Valeurs nominales des variateurs en armoire à faible taux d’harmoniques et r�
 
 **380-440, 50/60 Hz, 3~**
 
-|**Cd d mdèl**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 400 V**|**IH**|**IH-OL**|**Ptyp 400 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-|**oe u oe**|**[A]**|**[A]**|**[A]**|**[A]**|**[kW]**|**[A]**|**[A]**|**[kW]**||
-|**iC7-60EA3A05-385A**|394|385|424|510|200|300|450|160|**AE10+IE10**|
-|**iC7-60EA3A05-480A**|490|480|528|655|250|385|578|200|**AE10+IE10**|
-|**iC7-60EA3A05-590A**|603|590|649|816|315|480|720|250|**AE10+IE10**|
-|**iC7-60EA3A05-658A**|672|658|724|930|355|547|821|250|**AE11+IE11**|
-|**iC7-60EA3A05-730A**|746|730|803|1 031|400|606|909|315|**AE11+IE11**|
-|**iC7-60EA3A05-820A**|838|820|902|1 158|450|681|1 022|355|**AE11+IE11**|
-|**iC7-60EA3A05-880A**|899|880|968|1 243|500|731|1 097|400|**AE11+IE11**|
-|**iC7-60EA3A05-1000**|1 021|1 000|1 100|1 411|560|830|1 245|450|**2xAE10+2xIE10**|
-|**iC7-60EA3A05-1100**|1 123|1 100|1 210|1 553|630|913|1 370|500|**2xAE10+2xIE10**|
-|**iC7-60EA3A05-1260**|1 287|1 260|1 386|1 785|710|1 050|1 575|560|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1450**|1 481|1 450|1 595|2 057|800|1 210|1 815|630|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1710**|1 746|1 710|1 881|2 414|900|1 420|2 130|710|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1960**|2 001|1 960|2 156|2 771|1 100|1 630|2 445|900|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2150**|2 195|2 150|2 365|3 043|1 200|1 790|2 685|1 000|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2340**|2 389|2 340|2 574|3 315|1 300|1 950|2 925|1 000|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2510**|2 563|2 510|2 761|3 553|1 400|2 090|3 135|1 100|**3xAE11+3xIE11**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 400 V [kW]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 400 V [kW]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3A05-385A</strong></td><td>394</td><td>385</td><td>424</td><td>510</td><td>200</td><td>300</td><td>450</td><td>160</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-480A</strong></td><td>490</td><td>480</td><td>528</td><td>655</td><td>250</td><td>385</td><td>578</td><td>200</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-590A</strong></td><td>603</td><td>590</td><td>649</td><td>816</td><td>315</td><td>480</td><td>720</td><td>250</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-658A</strong></td><td>672</td><td>658</td><td>724</td><td>930</td><td>355</td><td>547</td><td>821</td><td>250</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-730A</strong></td><td>746</td><td>730</td><td>803</td><td>1 031</td><td>400</td><td>606</td><td>909</td><td>315</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-820A</strong></td><td>838</td><td>820</td><td>902</td><td>1 158</td><td>450</td><td>681</td><td>1 022</td><td>355</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-880A</strong></td><td>899</td><td>880</td><td>968</td><td>1 243</td><td>500</td><td>731</td><td>1 097</td><td>400</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1000</strong></td><td>1 021</td><td>1 000</td><td>1 100</td><td>1 411</td><td>560</td><td>830</td><td>1 245</td><td>450</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1100</strong></td><td>1 123</td><td>1 100</td><td>1 210</td><td>1 553</td><td>630</td><td>913</td><td>1 370</td><td>500</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1260</strong></td><td>1 287</td><td>1 260</td><td>1 386</td><td>1 785</td><td>710</td><td>1 050</td><td>1 575</td><td>560</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1450</strong></td><td>1 481</td><td>1 450</td><td>1 595</td><td>2 057</td><td>800</td><td>1 210</td><td>1 815</td><td>630</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1710</strong></td><td>1 746</td><td>1 710</td><td>1 881</td><td>2 414</td><td>900</td><td>1 420</td><td>2 130</td><td>710</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1960</strong></td><td>2 001</td><td>1 960</td><td>2 156</td><td>2 771</td><td>1 100</td><td>1 630</td><td>2 445</td><td>900</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2150</strong></td><td>2 195</td><td>2 150</td><td>2 365</td><td>3 043</td><td>1 200</td><td>1 790</td><td>2 685</td><td>1 000</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2340</strong></td><td>2 389</td><td>2 340</td><td>2 574</td><td>3 315</td><td>1 300</td><td>1 950</td><td>2 925</td><td>1 000</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2510</strong></td><td>2 563</td><td>2 510</td><td>2 761</td><td>3 553</td><td>1 400</td><td>2 090</td><td>3 135</td><td>1 100</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+</table>
+</div>
 
 3H = 3~ AFE à faibles harmoniques (LHD)
 
@@ -2287,25 +2331,27 @@ Valeurs nominales des variateurs en armoire à faible taux d’harmoniques et r�
 
 ##### 440-480, 50/60 Hz, 3~
 
-|**Code du modèle**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 460 V**|**IH**|**IH-OL**|**Ptyp 460 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-||**[A]**|**[A]**|**[A]**|**[A]**|**[ch]**|**[A]**|**[A]**|**[ch]**||
-|**iC7-60EA3A05-385A**|394|385|424|544|300|320|480|250|**AE10+IE10**|
-|**iC7-60EA3A05-480A**|490|480|528|679|350|399|599|300|**AE10+IE10**|
-|**iC7-60EA3A05-590A**|531|520|572|750|450|441|662|350|**AE10+IE10**|
-|**iC7-60EA3A05-658A**|603|590|649|833|500|490|735|350|**AE11+IE11**|
-|**iC7-60EA3A05-730A**|672|658|724|930|550|547|821|450|**AE11+IE11**|
-|**iC7-60EA3A05-820A**|746|730|803|1 031|600|606|909|500|**AE11+IE11**|
-|**iC7-60EA3A05-880A**|838|820|902|1 158|700|681|1 022|550|**AE11+IE11**|
-|**iC7-60EA3A05-1000**|940|920|1 012|1 299|750|764|1 146|600|**2xAE10+2xIE10**|
-|**iC7-60EA3A05-1100**|1 052|1 030|1 133|1 454|850|855|1 283|650|**2xAE10+2xIE10**|
-|**iC7-60EA3A05-1260**|1 174|1 150|1 265|1 632|950|960|1 440|750|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1450**|1 328|1 300|1 430|1 836|1 100|1 080|1 620|850|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1710**|1 603|1 570|1 727|2 227|1 300|1 310|1 965|1 100|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1960**|1 940|1 900|2 090|2 686|1 600|1 580|2 370|1 300|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2150**|2 083|2 040|2 244|2 890|1 700|1 700|2 550|1 300|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2340**|2 195|2 150|2 365|3 043|1 800|1 790|2 685|1 500|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2510**|2 389|2 340|2 574|3 315|1 900|1 950|2 925|1 600|**3xAE11+3xIE11**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 460 V [ch]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 460 V [ch]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3A05-385A</strong></td><td>394</td><td>385</td><td>424</td><td>544</td><td>300</td><td>320</td><td>480</td><td>250</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-480A</strong></td><td>490</td><td>480</td><td>528</td><td>679</td><td>350</td><td>399</td><td>599</td><td>300</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-590A</strong></td><td>531</td><td>520</td><td>572</td><td>750</td><td>450</td><td>441</td><td>662</td><td>350</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-658A</strong></td><td>603</td><td>590</td><td>649</td><td>833</td><td>500</td><td>490</td><td>735</td><td>350</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-730A</strong></td><td>672</td><td>658</td><td>724</td><td>930</td><td>550</td><td>547</td><td>821</td><td>450</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-820A</strong></td><td>746</td><td>730</td><td>803</td><td>1 031</td><td>600</td><td>606</td><td>909</td><td>500</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-880A</strong></td><td>838</td><td>820</td><td>902</td><td>1 158</td><td>700</td><td>681</td><td>1 022</td><td>550</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1000</strong></td><td>940</td><td>920</td><td>1 012</td><td>1 299</td><td>750</td><td>764</td><td>1 146</td><td>600</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1100</strong></td><td>1 052</td><td>1 030</td><td>1 133</td><td>1 454</td><td>850</td><td>855</td><td>1 283</td><td>650</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1260</strong></td><td>1 174</td><td>1 150</td><td>1 265</td><td>1 632</td><td>950</td><td>960</td><td>1 440</td><td>750</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1450</strong></td><td>1 328</td><td>1 300</td><td>1 430</td><td>1 836</td><td>1 100</td><td>1 080</td><td>1 620</td><td>850</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1710</strong></td><td>1 603</td><td>1 570</td><td>1 727</td><td>2 227</td><td>1 300</td><td>1 310</td><td>1 965</td><td>1 100</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1960</strong></td><td>1 940</td><td>1 900</td><td>2 090</td><td>2 686</td><td>1 600</td><td>1 580</td><td>2 370</td><td>1 300</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2150</strong></td><td>2 083</td><td>2 040</td><td>2 244</td><td>2 890</td><td>1 700</td><td>1 700</td><td>2 550</td><td>1 300</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2340</strong></td><td>2 195</td><td>2 150</td><td>2 365</td><td>3 043</td><td>1 800</td><td>1 790</td><td>2 685</td><td>1 500</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2510</strong></td><td>2 389</td><td>2 340</td><td>2 574</td><td>3 315</td><td>1 900</td><td>1 950</td><td>2 925</td><td>1 600</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+</table>
+</div>
 
 3H = 3~ AFE à faibles harmoniques (LHD)
 
@@ -2317,25 +2363,27 @@ Valeurs nominales des variateurs en armoire à faible taux d’harmoniques et r�
 
 **480-500 V, 50/60 Hz, 3~**
 
-|**Code du modèle**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 500 V**|**IH**|**IH-OL**|**Ptyp 500 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-||**[A]**|**[A]**|**[A]**|**[A]**|**[kW]**|**[A]**|**[A]**|**[kW]**||
-|**iC7-60EA3A05-385A**|394|385|424|544|250|320|480|200|**AE10+IE10**|
-|**iC7-60EA3A05-480A**|490|480|528|679|315|399|599|250|**AE10+IE10**|
-|**iC7-60EA3A05-590A**|531|520|572|750|355|441|662|315|**AE10+IE10**|
-|**iC7-60EA3A05-658A**|603|590|649|833|400|490|735|315|**AE11+IE11**|
-|**iC7-60EA3A05-730A**|672|658|724|930|450|547|821|355|**AE11+IE11**|
-|**iC7-60EA3A05-820A**|746|730|803|1 031|500|606|909|400|**AE11+IE11**|
-|**iC7-60EA3A05-880A**|838|820|902|1 158|560|681|1 022|450|**AE11+IE11**|
-|**iC7-60EA3A05-1000**|940|920|1 012|1 299|630|764|1 146|500|**2xAE10+2xIE10**|
-|**iC7-60EA3A05-1100**|1 052|1 030|1 133|1 454|710|855|1 283|560|**2xAE10+2xIE10**|
-|**iC7-60EA3A05-1260**|1 174|1 150|1 265|1 632|800|960|1 440|630|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1450**|1 328|1 300|1 430|1 836|900|1 080|1 620|710|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1710**|1 603|1 570|1 727|2 227|1 100|1 310|1 965|900|**2xAE11+2xIE11**|
-|**iC7-60EA3A05-1960**|1 940|1 900|2 090|2 686|1 300|1 580|2 370|1 100|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2150**|2 083|2 040|2 244|2 890|1 400|1 700|2 550|1 100|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2340**|2 195|2 150|2 365|3 043|1 500|1 790|2 685|1 200|**3xAE11+3xIE11**|
-|**iC7-60EA3A05-2510**|2 389|2 340|2 574|3 315|1 600|1 950|2 925|1 300|**3xAE11+3xIE11**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 500 V [kW]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 500 V [kW]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3A05-385A</strong></td><td>394</td><td>385</td><td>424</td><td>544</td><td>250</td><td>320</td><td>480</td><td>200</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-480A</strong></td><td>490</td><td>480</td><td>528</td><td>679</td><td>315</td><td>399</td><td>599</td><td>250</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-590A</strong></td><td>531</td><td>520</td><td>572</td><td>750</td><td>355</td><td>441</td><td>662</td><td>315</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-658A</strong></td><td>603</td><td>590</td><td>649</td><td>833</td><td>400</td><td>490</td><td>735</td><td>315</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-730A</strong></td><td>672</td><td>658</td><td>724</td><td>930</td><td>450</td><td>547</td><td>821</td><td>355</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-820A</strong></td><td>746</td><td>730</td><td>803</td><td>1 031</td><td>500</td><td>606</td><td>909</td><td>400</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-880A</strong></td><td>838</td><td>820</td><td>902</td><td>1 158</td><td>560</td><td>681</td><td>1 022</td><td>450</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1000</strong></td><td>940</td><td>920</td><td>1 012</td><td>1 299</td><td>630</td><td>764</td><td>1 146</td><td>500</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1100</strong></td><td>1 052</td><td>1 030</td><td>1 133</td><td>1 454</td><td>710</td><td>855</td><td>1 283</td><td>560</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1260</strong></td><td>1 174</td><td>1 150</td><td>1 265</td><td>1 632</td><td>800</td><td>960</td><td>1 440</td><td>630</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1450</strong></td><td>1 328</td><td>1 300</td><td>1 430</td><td>1 836</td><td>900</td><td>1 080</td><td>1 620</td><td>710</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1710</strong></td><td>1 603</td><td>1 570</td><td>1 727</td><td>2 227</td><td>1 100</td><td>1 310</td><td>1 965</td><td>900</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-1960</strong></td><td>1 940</td><td>1 900</td><td>2 090</td><td>2 686</td><td>1 300</td><td>1 580</td><td>2 370</td><td>1 100</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2150</strong></td><td>2 083</td><td>2 040</td><td>2 244</td><td>2 890</td><td>1 400</td><td>1 700</td><td>2 550</td><td>1 100</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2340</strong></td><td>2 195</td><td>2 150</td><td>2 365</td><td>3 043</td><td>1 500</td><td>1 790</td><td>2 685</td><td>1 200</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A05-2510</strong></td><td>2 389</td><td>2 340</td><td>2 574</td><td>3 315</td><td>1 600</td><td>1 950</td><td>2 925</td><td>1 300</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+</table>
+</div>
 
 3H = 3~ AFE à faibles harmoniques (LHD)
 
@@ -2349,25 +2397,27 @@ Valeurs nominales des variateurs en armoire à faible taux d’harmoniques et r�
 
 **Classe de tension 07 – tension réseau 525-550 V, 50/60 Hz, 3~**
 
-|**Code du modèle**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 525 V**|**IH**|**IH-OL**|**Ptyp 525 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-||**[A]**|**[A]**|**[A]**|**[A]**|**[kW]**|**[A]**|**[A]**|**[kW]**||
-|**iC7-60EA3A07-261A**|267|261|288|369|160|217|326|132|**AE10+IE10**|
-|**iC7-60EA3A07-325A**|332|325|358|459|200|270|405|160|**AE10+IE10**|
-|**iC7-60EA3A07-365A**|373|365|402|544|250|320|480|200|**AE10+IE10**|
-|**iC7-60EA3A07-416A**|425|416|458|589|315|346|519|250|**AE10+IE10**|
-|**iC7-60EA3A07-465A**|475|465|512|657|315|386|579|250|**AE11+IE11**|
-|**iC7-60EA3A07-525A**|537|525|578|742|355|436|654|315|**AE11+IE11**|
-|**iC7-60EA3A07-590A**|603|590|649|833|400|490|735|355|**AE11+IE11**|
-|**iC7-60EA3A07-650A**|664|650|715|918|450|540|810|400|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-730A**|746|730|803|1 060|500|623|935|450|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-820A**|838|820|902|1 156|560|680|1 020|500|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-945A**|965|945|1 040|1 343|710|790|1185|560|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1060**|1 083|1 060|1 166|1 496|800|880|1 320|630|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1180**|1 205|1 180|1 298|1 666|900|980|1 470|710|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1300**|1 328|1 300|1 430|1 836|1 000|1 080|1 620|800|**3xAE11+3xIE11**|
-|**iC7-60EA3A07-1500**|1 532|1 500|1 650|2 117|1 100|1 245|1 868|900|**3xAE11+3xIE11**|
-|**iC7-60EA3A07-1770**|1 807|1 770|1 947|2 499|1 300|1 470|2 205|1 100|**3xAE11+3xIE11**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 525 V [kW]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 525 V [kW]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3A07-261A</strong></td><td>267</td><td>261</td><td>288</td><td>369</td><td>160</td><td>217</td><td>326</td><td>132</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-325A</strong></td><td>332</td><td>325</td><td>358</td><td>459</td><td>200</td><td>270</td><td>405</td><td>160</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-365A</strong></td><td>373</td><td>365</td><td>402</td><td>544</td><td>250</td><td>320</td><td>480</td><td>200</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-416A</strong></td><td>425</td><td>416</td><td>458</td><td>589</td><td>315</td><td>346</td><td>519</td><td>250</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-465A</strong></td><td>475</td><td>465</td><td>512</td><td>657</td><td>315</td><td>386</td><td>579</td><td>250</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-525A</strong></td><td>537</td><td>525</td><td>578</td><td>742</td><td>355</td><td>436</td><td>654</td><td>315</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-590A</strong></td><td>603</td><td>590</td><td>649</td><td>833</td><td>400</td><td>490</td><td>735</td><td>355</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-650A</strong></td><td>664</td><td>650</td><td>715</td><td>918</td><td>450</td><td>540</td><td>810</td><td>400</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-730A</strong></td><td>746</td><td>730</td><td>803</td><td>1 060</td><td>500</td><td>623</td><td>935</td><td>450</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-820A</strong></td><td>838</td><td>820</td><td>902</td><td>1 156</td><td>560</td><td>680</td><td>1 020</td><td>500</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-945A</strong></td><td>965</td><td>945</td><td>1 040</td><td>1 343</td><td>710</td><td>790</td><td>1185</td><td>560</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1060</strong></td><td>1 083</td><td>1 060</td><td>1 166</td><td>1 496</td><td>800</td><td>880</td><td>1 320</td><td>630</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1180</strong></td><td>1 205</td><td>1 180</td><td>1 298</td><td>1 666</td><td>900</td><td>980</td><td>1 470</td><td>710</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1300</strong></td><td>1 328</td><td>1 300</td><td>1 430</td><td>1 836</td><td>1 000</td><td>1 080</td><td>1 620</td><td>800</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1500</strong></td><td>1 532</td><td>1 500</td><td>1 650</td><td>2 117</td><td>1 100</td><td>1 245</td><td>1 868</td><td>900</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1770</strong></td><td>1 807</td><td>1 770</td><td>1 947</td><td>2 499</td><td>1 300</td><td>1 470</td><td>2 205</td><td>1 100</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+</table>
+</div>
 
 3H = 3~ AFE à faibles harmoniques (LHD)
 
@@ -2379,25 +2429,27 @@ Valeurs nominales des variateurs en armoire à faible taux d’harmoniques et r�
 
 **Classe de tension 07 – tension réseau 550-600 V, 50/60 Hz, 3~**
 
-|**Code du modèle**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 575 V**|**IH**|**IH-OL**|**Ptyp 575 V**|**Châssis**|
-|---|---|---|---|---|---|---|---|---|---|
-||**[A]**|**[A]**|**[A]**|**[A]**|**[ch]**|**[A]**|**[A]**|**[ch]**||
-|**iC7-60EA3A07-261A**|267|261|288|369|250|217|326|200|**AE10+IE10**|
-|**iC7-60EA3A07-325A**|332|325|358|459|300|270|405|250|**AE10+IE10**|
-|**iC7-60EA3A07-365A**|373|365|402|544|350|320|480|300|**AE10+IE10**|
-|**iC7-60EA3A07-416A**|425|416|458|589|400|346|519|350|**AE10+IE10**|
-|**iC7-60EA3A07-465A**|475|465|512|657|450|386|579|400|**AE11+IE11**|
-|**iC7-60EA3A07-525A**|537|525|578|742|500|436|654|450|**AE11+IE11**|
-|**iC7-60EA3A07-590A**|603|590|649|833|600|490|735|500|**AE11+IE11**|
-|**iC7-60EA3A07-650A**|664|650|715|918|650|540|810|550|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-730A**|746|730|803|1 060|750|623|935|600|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-820A**|838|820|902|1 156|800|680|1 020|700|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-945A**|965|945|1 040|1 343|950|790|1185|800|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1060**|1 083|1 060|1 166|1 496|1 100|880|1 320|900|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1180**|1 205|1 180|1 298|1 666|1 200|980|1 470|1 000|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1300**|1 328|1 300|1 430|1 836|1 300|1 080|1 620|1 100|**3xAE11+3xIE11**|
-|**iC7-60EA3A07-1500**|1 532|1 500|1 650|2 117|1 500|1 245|1 868|1 300|**3xAE11+3xIE11**|
-|**iC7-60EA3A07-1770**|1 807|1 770|1 947|2 499|1 800|1 470|2 205|1 500|**3xAE11+3xIE11**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 575 V [ch]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 575 V [ch]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3A07-261A</strong></td><td>267</td><td>261</td><td>288</td><td>369</td><td>250</td><td>217</td><td>326</td><td>200</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-325A</strong></td><td>332</td><td>325</td><td>358</td><td>459</td><td>300</td><td>270</td><td>405</td><td>250</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-365A</strong></td><td>373</td><td>365</td><td>402</td><td>544</td><td>350</td><td>320</td><td>480</td><td>300</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-416A</strong></td><td>425</td><td>416</td><td>458</td><td>589</td><td>400</td><td>346</td><td>519</td><td>350</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-465A</strong></td><td>475</td><td>465</td><td>512</td><td>657</td><td>450</td><td>386</td><td>579</td><td>400</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-525A</strong></td><td>537</td><td>525</td><td>578</td><td>742</td><td>500</td><td>436</td><td>654</td><td>450</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-590A</strong></td><td>603</td><td>590</td><td>649</td><td>833</td><td>600</td><td>490</td><td>735</td><td>500</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-650A</strong></td><td>664</td><td>650</td><td>715</td><td>918</td><td>650</td><td>540</td><td>810</td><td>550</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-730A</strong></td><td>746</td><td>730</td><td>803</td><td>1 060</td><td>750</td><td>623</td><td>935</td><td>600</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-820A</strong></td><td>838</td><td>820</td><td>902</td><td>1 156</td><td>800</td><td>680</td><td>1 020</td><td>700</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-945A</strong></td><td>965</td><td>945</td><td>1 040</td><td>1 343</td><td>950</td><td>790</td><td>1185</td><td>800</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1060</strong></td><td>1 083</td><td>1 060</td><td>1 166</td><td>1 496</td><td>1 100</td><td>880</td><td>1 320</td><td>900</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1180</strong></td><td>1 205</td><td>1 180</td><td>1 298</td><td>1 666</td><td>1 200</td><td>980</td><td>1 470</td><td>1 000</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1300</strong></td><td>1 328</td><td>1 300</td><td>1 430</td><td>1 836</td><td>1 300</td><td>1 080</td><td>1 620</td><td>1 100</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1500</strong></td><td>1 532</td><td>1 500</td><td>1 650</td><td>2 117</td><td>1 500</td><td>1 245</td><td>1 868</td><td>1 300</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1770</strong></td><td>1 807</td><td>1 770</td><td>1 947</td><td>2 499</td><td>1 800</td><td>1 470</td><td>2 205</td><td>1 500</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+</table>
+</div>
 
 3H = 3~ AFE à faibles harmoniques (LHD)
 
@@ -2411,25 +2463,27 @@ Valeurs nominales des variateurs en armoire à faible taux d’harmoniques et r�
 
 **Classe de tension 07 – tension réseau 600-690 V, 50/60 Hz, 3~**
 
-|**Cd d mdèl**|**IN**|**IL**|**IL-OL**|**IMax(3s)**|**Ptyp 690 V**|**IH**|**IH-OL**|**Ptyp 690 V**|**Châi**|
-|---|---|---|---|---|---|---|---|---|---|
-|**oe u oe**|**[A]**|**[A]**|**[A]**|**[A]**|**[kW]**|**[A]**|**[A]**|**[kW]**|**sss**|
-|**iC7-60EA3A07-261A**|267|261|288|369|250|217|326|200|**AE10+IE10**|
-|**iC7-60EA3A07-325A**|332|325|358|459|315|270|405|250|**AE10+IE10**|
-|**iC7-60EA3A07-365A**|373|365|402|544|355|320|480|250|**AE10+IE10**|
-|**iC7-60EA3A07-416A**|425|416|458|589|400|346|519|315|**AE10+IE10**|
-|**iC7-60EA3A07-465A**|475|465|512|657|450|386|579|355|**AE11+IE11**|
-|**iC7-60EA3A07-525A**|537|525|578|742|500|436|654|400|**AE11+IE11**|
-|**iC7-60EA3A07-590A**|603|590|649|833|560|490|735|450|**AE11+IE11**|
-|**iC7-60EA3A07-650A**|664|650|715|918|630|540|810|500|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-730A**|746|730|803|1 060|710|623|935|560|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-820A**|838|820|902|1 156|800|680|1 020|630|**2xAE10+2xIE10**|
-|**iC7-60EA3A07-945A**|965|945|1 040|1 343|900|790|1185|710|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1060**|1 083|1 060|1 166|1 496|1 000|880|1 320|800|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1180**|1 205|1 180|1 298|1 666|1 100|980|1 470|900|**2xAE11+2xIE11**|
-|**iC7-60EA3A07-1300**|1 328|1 300|1 430|1 836|1 200|1 080|1 620|1 000|**3xAE11+3xIE11**|
-|**iC7-60EA3A07-1500**|1 532|1 500|1 650|2 117|1 400|1 245|1 868|1 200|**3xAE11+3xIE11**|
-|**iC7-60EA3A07-1770**|1 807|1 770|1 947|2 499|1 600|1 470|2 205|1 400|**3xAE11+3xIE11**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>IN</strong><br><strong>[A]</strong></th><th><strong>IL</strong><br><strong>[A]</strong></th><th><strong>IL-OL</strong><br><strong>[A]</strong></th><th><strong>IMax (3s) [A]</strong></th><th><strong>Ptyp 690 V [kW]</strong></th><th><strong>IH</strong><br><strong>[A]</strong></th><th><strong>IH-OL [A]</strong></th><th><strong>Ptyp 690 V [kW]</strong></th><th><strong>Châssis</strong></th></tr>
+<tr><td><strong>iC7-60EA3A07-261A</strong></td><td>267</td><td>261</td><td>288</td><td>369</td><td>250</td><td>217</td><td>326</td><td>200</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-325A</strong></td><td>332</td><td>325</td><td>358</td><td>459</td><td>315</td><td>270</td><td>405</td><td>250</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-365A</strong></td><td>373</td><td>365</td><td>402</td><td>544</td><td>355</td><td>320</td><td>480</td><td>250</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-416A</strong></td><td>425</td><td>416</td><td>458</td><td>589</td><td>400</td><td>346</td><td>519</td><td>315</td><td><strong>AE10+IE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-465A</strong></td><td>475</td><td>465</td><td>512</td><td>657</td><td>450</td><td>386</td><td>579</td><td>355</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-525A</strong></td><td>537</td><td>525</td><td>578</td><td>742</td><td>500</td><td>436</td><td>654</td><td>400</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-590A</strong></td><td>603</td><td>590</td><td>649</td><td>833</td><td>560</td><td>490</td><td>735</td><td>450</td><td><strong>AE11+IE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-650A</strong></td><td>664</td><td>650</td><td>715</td><td>918</td><td>630</td><td>540</td><td>810</td><td>500</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-730A</strong></td><td>746</td><td>730</td><td>803</td><td>1 060</td><td>710</td><td>623</td><td>935</td><td>560</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-820A</strong></td><td>838</td><td>820</td><td>902</td><td>1 156</td><td>800</td><td>680</td><td>1 020</td><td>630</td><td><strong>2xAE10+2xIE10</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-945A</strong></td><td>965</td><td>945</td><td>1 040</td><td>1 343</td><td>900</td><td>790</td><td>1185</td><td>710</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1060</strong></td><td>1 083</td><td>1 060</td><td>1 166</td><td>1 496</td><td>1 000</td><td>880</td><td>1 320</td><td>800</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1180</strong></td><td>1 205</td><td>1 180</td><td>1 298</td><td>1 666</td><td>1 100</td><td>980</td><td>1 470</td><td>900</td><td><strong>2xAE11+2xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1300</strong></td><td>1 328</td><td>1 300</td><td>1 430</td><td>1 836</td><td>1 200</td><td>1 080</td><td>1 620</td><td>1 000</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1500</strong></td><td>1 532</td><td>1 500</td><td>1 650</td><td>2 117</td><td>1 400</td><td>1 245</td><td>1 868</td><td>1 200</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+<tr><td><strong>iC7-60EA3A07-1770</strong></td><td>1 807</td><td>1 770</td><td>1 947</td><td>2 499</td><td>1 600</td><td>1 470</td><td>2 205</td><td>1 400</td><td><strong>3xAE11+3xIE11</strong></td></tr>
+</table>
+</div>
 
 3H = 3~ AFE à faibles harmoniques (LHD)
 
@@ -2439,54 +2493,26 @@ Valeurs nominales des variateurs en armoire à faible taux d’harmoniques et r�
 
 ### Options d’armoire
 
-|**Dispositif d’entrée secteur**|+GAXX|Aucun|
-|---|---|---|
-||+GACO|Contacteur secteur et interrupteur|
-||+GAMS|Interrupteur d’alimentation|
-||+GACB|Disjoncteur d’air fixe|
-|**Alimentation du dispositif de mise à la terre**|+GCXX|Aucun|
-||+GCEP|Alimentation disp. mise terre|
-||+GCES|Interrupteur mise à la terre|
-|**Commande réchauffage moteur**|+IAXX|Aucun|
-||+IAMH|Oui|
-|**Réchauffage d’armoire**|+IBXX|Aucun|
-||+IBCH|Oui|
-|**Commande de ventilateur moteur**|+ICXX|Aucun|
-||+ICFC|Commande de ventilateur moteur|
-||+ICF1|Com./alim. vent. mot. 2,5-4 A|
-||+ICF2|Com./alim. vent. mot. 4-6,3 A|
-||+ICF3|Com./alim. vent. mot. 6,3-10 A|
-||+ICF4|Com./alim. vent. mot. 10-16 A|
-|**Commande de frein du moteur**|+IDXX|Aucun|
-||+IDBC|Commande de frein du moteur|
-|**Alimentation de commande**|+IFXX|Aucun|
-||+IFCS|24 V CC|
-|**Prise d’entretien**|+IGXX|Aucun|
-||+IGS0|Prise 230 V CA CEE 7/3|
-||+IGS1|Prise 115 V CA, États-Unis|
-||+IGS2|Prise 230 V CA, R.-U.|
-|**Alim. tension auxiliaire**|+IHXX|Aucun|
-||+IHAT|Transformateur de tension CA|
-||+IHAS|Bornes d’alimentation CA|
-|**Voyants lumineux de porte**|+IIXX|Aucun|
-||+IICD|Marche, prêt, défaillance|
-|**Bouton d’arrêt d’urgence**|+ILXX|Aucun|
-||+ILSS|Poussoir STO/SS1 sur porte|
-|**Sens du câblage secteur**|+KCIB|Entrée inférieure|
-||+KCIT|Entrée supérieure|
-||+KDOB|Entrée inférieure|
-||+KDOT|Entrée supérieure|
-|**Plaque d’entrée des câbles**|+KFXX|Avec presse-étoupes standard|
-||+KFCP|Plaque vierge sans orifices (UL)|
-|**Filtre de sortie**|+MAXX|Aucun|
-||+MAC2|Common-mode Filter|
-||+MAU1|dU/dt Filter|
-||+MAU2|Filtre dU/dt et CM|
-|**Options de refroid. par air**|+OAXX|Normal|
-||+OAOF|Bride de prise à air de refroidissement|
-||+OABC|Refroidissement par canal arrière|
-|**Options de maintenance**|+QAXX|Aucun|
-||+QALS|Sup. levage pour module puiss.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Dispositif d’entrée secteur</strong></td><td>+GAXX<br>+GACO<br>+GAMS<br>+GACB</td><td>Aucun<br>Contacteur secteur et interrupteur<br>Interrupteur d’alimentation<br>Disjoncteur d’air ﬁxe</td></tr>
+<tr><td><strong>Alimentation du dispositif de mise à la terre</strong></td><td>+GCXX<br>+GCEP<br>+GCES</td><td>Aucun<br>Alimentation disp. mise terre<br>Interrupteur mise à la terre</td></tr>
+<tr><td><strong>Commande réchauﬀage moteur</strong></td><td>+IAXX<br>+IAMH</td><td>Aucun<br>Oui</td></tr>
+<tr><td><strong>Réchauﬀage d’armoire</strong></td><td>+IBXX<br>+IBCH</td><td>Aucun<br>Oui</td></tr>
+<tr><td><strong>Commande de ventilateur moteur</strong></td><td>+ICXX<br>+ICFC<br>+ICF1<br>+ICF2<br>+ICF3<br>+ICF4</td><td>Aucun<br>Commande de ventilateur moteur<br>Com./alim. vent. mot. 2,5-4 A<br>Com./alim. vent. mot. 4-6,3 A<br>Com./alim. vent. mot. 6,3-10 A<br>Com./alim. vent. mot. 10-16 A</td></tr>
+<tr><td><strong>Commande de frein du moteur</strong></td><td>+IDXX<br>+IDBC</td><td>Aucun<br>Commande de frein du moteur</td></tr>
+<tr><td><strong>Alimentation de commande</strong></td><td>+IFXX<br>+IFCS</td><td>Aucun<br>24 V CC</td></tr>
+<tr><td><strong>Prise d’entretien</strong></td><td>+IGXX<br>+IGS0<br>+IGS1<br>+IGS2</td><td>Aucun<br>Prise 230 V CA CEE 7/3<br>Prise 115 V CA, États-Unis<br>Prise 230 V CA, R.-U.</td></tr>
+<tr><td><strong>Alim. tension auxiliaire</strong></td><td>+IHXX<br>+IHAT<br>+IHAS</td><td>Aucun<br>Transformateur de tension CA<br>Bornes d’alimentation CA</td></tr>
+<tr><td><strong>Voyants lumineux de porte</strong></td><td>+IIXX<br>+IICD</td><td>Aucun<br>Marche, prêt, défaillance</td></tr>
+<tr><td><strong>Bouton d’arrêt d’urgence</strong></td><td>+ILXX<br>+ILSS</td><td>Aucun<br>Poussoir STO/SS1 sur porte</td></tr>
+<tr><td><strong>Sens du câblage secteur</strong></td><td>+KCIB<br>+KCIT<br>+KDOB<br>+KDOT</td><td>Entrée inférieure<br>Entrée supérieure<br>Entrée inférieure<br>Entrée supérieure</td></tr>
+<tr><td><strong>Plaque d’entrée des câbles</strong></td><td>+KFXX<br>+KFCP</td><td>Avec presse-étoupes standard<br>Plaque vierge sans oriﬁces (UL)</td></tr>
+<tr><td><strong>Filtre de sortie</strong></td><td>+MAXX<br>+MAC2<br>+MAU1<br>+MAU2</td><td>Aucun<br>Common-mode Filter<br>dU/dt Filter<br>Filtre dU/dt et CM</td></tr>
+<tr><td><strong>Options de refroid. par air</strong></td><td>+OAXX<br>+OAOF<br>+OABC</td><td>Normal<br>Bride de prise à air de refroidissement<br>Refroidissement par canal arrière</td></tr>
+<tr><td><strong>Options de maintenance</strong></td><td>+QAXX<br>+QALS</td><td>Aucun<br>Sup. levage pour module puiss.</td></tr>
+</table>
+</div>
 
 <span id="page-61"></span>
 
@@ -2538,8 +2564,8 @@ Aperçu des codes de modèle : variateurs en armoire iC7-Automation Pour plus d�
 
 2] Voir les tableaux nominaux aux pages 58-61
 
-|||+MAU2|Filtre dU/dt et CM|||
-|---|---|---|---|---|---|
+|+MAU2|Filtre dU/dt et CM||
+|---|---|---|
 
 |**[18-20] Indice deprotection(caractères 18-20)**||**Variateurs en armoire**|
 |---|---|---|
@@ -2558,26 +2584,32 @@ Aperçu des codes de modèle : variateurs en armoire iC7-Automation Pour plus d�
 
 +BAxx Matériel de commande : Interface communication, X1/X2
 
-|**Code du modèle**|**Description de la sélection**|**Variateurs en armoire**|
-|---|---|---|
-|+BAEL|Port Ethernet, sans protocole||
-|+BAPR|PROFINET RT OS7PR||
-|+BAMT|Modbus TCP OS7MT||
-|+BAIP|Ethernet/IP OS7IP||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>Variateurs en armoire</strong></th></tr>
+<tr><td>+BAEL</td><td>Port Ethernet, sans protocole</td><td>•</td></tr>
+<tr><td>+BAPR</td><td>PROFINET RT OS7PR</td><td>•</td></tr>
+<tr><td>+BAMT</td><td>Modbus TCP OS7MT</td><td>•</td></tr>
+<tr><td>+BAIP</td><td>Ethernet/IP OS7IP</td><td>•</td></tr>
+</table>
+</div>
 
 +Cxxx Options de commande (emplacements d’option A à F)
 
 >  indique une sélection standard Un tiret ( **–** ) indique que la sélection n’est pas disponible
 
-|**Code du modèle**|**Description de la sélection**|**Emplacements A-E**<br>**(onduleur)**|**Emplacement F**<br>**(Active Front End)**|
-|---|---|---|---|
-|+CXXX|Aucun, sans plaque de montage||–|
-|+CXX0|Aucun||–|
-|+CXC0|General Purpose I/O OC7C0||–|
-|+CXC1|I/O and RelayOption OC7C1||–|
-|+CXR0|RelayOption OC7R0||–|
-|+CXM0|Encoder/Resolver Option OC7M0|<sup>3]</sup>|–|
-|+CXT0|Temperature Measurement OC7T0||–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>Emplacements A-E (onduleur)</strong></th><th><strong>Emplacement F (Active Front End)</strong></th></tr>
+<tr><td>+CXXX</td><td>Aucun, sans plaque de montage</td><td>•</td><td>–</td></tr>
+<tr><td>+CXX0</td><td>Aucun</td><td>•</td><td>–</td></tr>
+<tr><td>+CXC0</td><td>General Purpose I/O OC7C0</td><td>•</td><td>–</td></tr>
+<tr><td>+CXC1</td><td>I/O and Relay Option OC7C1</td><td>•</td><td>–</td></tr>
+<tr><td>+CXR0</td><td>Relay Option OC7R0</td><td>•</td><td>–</td></tr>
+<tr><td>+CXM0</td><td>Encoder/Resolver Option OC7M0</td><td>•<sup>3]</sup></td><td>–</td></tr>
+<tr><td>+CXT0</td><td>Temperature Measurement OC7T0</td><td>•</td><td>–</td></tr>
+</table>
+</div>
 
 3] Option Encoder/Resolver uniquement dans les emplacements A et B Voir la liste complète des options pour chaque groupe de code + dans le Manuel de configuration
 

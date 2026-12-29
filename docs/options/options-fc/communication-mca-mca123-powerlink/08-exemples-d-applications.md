@@ -4,15 +4,17 @@
 
 Cet exemple montre comment travailler avec un PDO 23, qui consiste en un mot de contrôle/d'état et en une valeur de référence/réelle principale. Dans l'exemple, le variateur de fréquence est réglé sur [0] Profil FC au par. 8-10 Profil mot contrôle. Le PDO contient jusqu'à dix objets, qui peuvent être programmés pour surveiller des signaux de processus.
 
-||||||PCD|||||
-|---|---|---|---|---|---|---|---|---|---|
-||0|||1||2|||3|
-||CTW||MRV||PCD||[2]||PCD|
-|Du contrôleur|04|7C|20|00|00||00|00|00|
-||STW||MAV||PCD||[2]||PCD[3]|
-|Du variateur de||07||00||||||
-|fréquence|0F||20||3F||A6|00|08|
-|Octet #|1|2|3|4|5||6|7|8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="7">Du contrôleur<br>Du variateur de fréquence Octet #</td><td colspan="8">PCD</td></tr>
+<tr><td colspan="2">0</td><td colspan="2">1</td><td colspan="2">2</td><td colspan="2">3</td></tr>
+<tr><td colspan="2">CTW</td><td colspan="2">MRV</td><td colspan="2">PCD[2]</td><td colspan="2">PCD</td></tr>
+<tr><td>04</td><td>7C</td><td>20</td><td>00</td><td>00</td><td>00</td><td>00</td><td>00</td></tr>
+<tr><td colspan="2">STW</td><td colspan="2">MAV</td><td colspan="2">PCD[2]</td><td colspan="2">PCD[3]</td></tr>
+<tr><td>0F</td><td>07</td><td>20</td><td>00</td><td>3F</td><td>A6</td><td>00</td><td>08</td></tr>
+<tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+</table>
+</div>
 
 Tableau 8.1 Exemple de profil FC
 
@@ -30,22 +32,25 @@ Illustration 8.1 Exemple d'application
 
 Programmer le variateur de fréquence comme indiqué dans le Tableau 8.2.
 
-|Paramètre|Réglage|
-|---|---|
-|4-10 Direction vit. moteur|[2] Les deux directions|
-|5-10 E.digit.born.18|[0] Inactif|
-|5-11 E.digit.born.19|[10] Inversion|
-|5-40 Fonction relais|[36/37] Mot contrôle bit 11/12|
-|8-03 Mot de ctrl.Action dépas.tps|1 s|
-|8-04 Mot de ctrl.Fonct.dépas.tps|[2] Arrêt|
-|8-10 Profil mot contrôle|[0] Profil FC|
-|8-50 Sélect.roue libre|[1] Bus|
-|8-51 Sélect. arrêt rapide|[1] Bus|
-|8-52 Sélect.frein CC|[1] Bus|
-|8-53 Sélect.dém.|[1] Bus|
-|8-54 Sélect.Invers.|[2] Digital et bus|
-|8-55 Sélect.proc.|[1] Bus|
-|8-56 Sélect. réf.par défaut|[1] Bus|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Paramètre</td><td>Réglage</td></tr>
+<tr><td>4-10 Direction vit. moteur</td><td>[2] Les deux directions</td></tr>
+<tr><td>5-10 E.digit.born.18</td><td>[0] Inactif</td></tr>
+<tr><td>5-11 E.digit.born.19</td><td>[10] Inversion</td></tr>
+<tr><td>5-40 Fonction relais</td><td>[36/37] Mot contrôle bit 11/12</td></tr>
+<tr><td>8-03 Mot de ctrl.Action dépas.tps</td><td>1 s</td></tr>
+<tr><td>8-04 Mot de ctrl.Fonct.dépas.tps</td><td>[2] Arrêt</td></tr>
+<tr><td>8-10 Profil mot contrôle</td><td>[0] Profil FC</td></tr>
+<tr><td>8-50 Sélect.roue libre</td><td>[1] Bus</td></tr>
+<tr><td>8-51 Sélect. arrêt rapide</td><td>[1] Bus</td></tr>
+<tr><td>8-52 Sélect.frein CC</td><td>[1] Bus</td></tr>
+<tr><td>8-53 Sélect.dém.</td><td>[1] Bus</td></tr>
+<tr><td>8-54 Sélect.Invers.</td><td>[2] Digital et bus</td></tr>
+<tr><td>8-55 Sélect.proc.</td><td>[1] Bus</td></tr>
+<tr><td>8-56 Sélect. réf. par défaut</td><td>[1] Bus</td></tr>
+</table>
+</div>
 
 Tableau 8.2 Programmation du variateur de fréquence
 

@@ -34,18 +34,21 @@ Le tableau suivant fournit des informations sur les groupes de paramètres.
 
 **Tableau 14: Groupes de paramètres**
 
-|**Indice**|**Nom du groupe de paramètres**|**Description**|
-|---|---|---|
-|1|Réseau|Contient des paramètres destinés à confi-<br>gurer et à surveiller la source d’énergie du<br>système du variateur. Généralement, la<br>source d’énergie est le réseau. Le menu per-<br>met également de configurer les réglages<br>de protection du réseau et de visualiser<br>l’état du réseau.|
-|2|Conversion de puissance et bus CC|Contient les paramètres de configuration,<br>de surveillance et de commande de la<br>conversion de puissance du variateur. Le<br>menu permet de configurer les réglages<br>de protection du module de puissance et<br>les réglages du redresseur, du bus CC et de<br>l’onduleur.|
-|3|Filtres et hacheur de freinage|Contient les paramètres de configuration,<br>de surveillance et de commande des filtres<br>d’entrée, des filtres de sortie, du hâcheur de<br>freinage et des résistances de freinage.|
-|4|Moteur|Contient les paramètres de configuration<br>du moteur, du contrôle moteur et de la pro-<br>tection du moteur.|
-|5|Application|Contient les paramètres des fonctions<br>spécifiques à l’application, notamment<br>le contrôle de process, la commande de<br>vitesse, la commande de couple, la com-<br>mande de frein mécanique.|
-|6|Maintenance et entretien|Contient les paramètres liés exclusivement<br>à l’état, aux événements, à la sauvegarde et<br>à la restauration.|
-|7|Sécurité fonctionnelle|Contient des paramètres indépendants de<br>la sécurité pour configurer Safe Torque Off,<br>ainsi que d’autres fonctions de sécurité.|
-|8|Réglages de l’appareil|Contient les paramètres liés aux réglages<br>généraux du variateur, tels que l’heure, les<br>unités et les réglages du panneau de com-<br>mande.|
-|9|E/S|Contient des paramètres matériels permet-<br>tant de configurer les E/S et leurs options.|
-|10|Connectivité|Contient des paramètres permettant de<br>configurer la communication intégrée et la<br>communication optionnelle du système du<br>variateur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du groupe de paramètres</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Réseau</td><td>Contient des paramètres destinés à confi-gurer et à surveiller la source d’énergie du système du variateur. Généralement, la source d’énergie est le réseau. Le menu per-met également de configurer les réglages de protection du réseau et de visualiser l’état du réseau.</td></tr>
+<tr><td>2</td><td>Conversion de puissance et bus CC</td><td>Contient les paramètres de configuration, de surveillance et de commande de la conversion de puissance du variateur. Le menu permet de configurer les réglages de protection du module de puissance et les réglages du redresseur, du bus CC et de l’onduleur.</td></tr>
+<tr><td>3</td><td>Filtres et hacheur de freinage</td><td>Contient les paramètres de configuration, de surveillance et de commande des filtres d’entrée, des filtres de sortie, du hâcheur de freinage et des résistances de freinage.</td></tr>
+<tr><td>4</td><td>Moteur</td><td>Contient les paramètres de configuration du moteur, du contrôle moteur et de la pro-tection du moteur.</td></tr>
+<tr><td>5</td><td>Application</td><td>Contient les paramètres des fonctions spécifiques à l’application, notamment<br>le contrôle de process, la commande de vitesse, la commande de couple, la com-mande de frein mécanique.</td></tr>
+<tr><td>6</td><td>Maintenance et entretien</td><td>Contient les paramètres liés exclusivement à l’état, aux événements, à la sauvegarde et à la restauration.</td></tr>
+<tr><td>7</td><td>Sécurité fonctionnelle</td><td>Contient des paramètres indépendants de la sécurité pour configurer Safe Torque Off, ainsi que d’autres fonctions de sécurité.</td></tr>
+<tr><td>8</td><td>Réglages de l’appareil</td><td>Contient les paramètres liés aux réglages généraux du variateur, tels que l’heure, les unités et les réglages du panneau de com-mande.</td></tr>
+<tr><td>9</td><td>E/S</td><td>Contient des paramètres matériels permet-tant de configurer les E/S et leurs options.</td></tr>
+<tr><td>10</td><td>Connectivité</td><td>Contient des paramètres permettant de configurer la communication intégrée et la communication optionnelle du système du variateur.</td></tr>
+</table>
+</div>
 
 <span id="page-68"></span>
 

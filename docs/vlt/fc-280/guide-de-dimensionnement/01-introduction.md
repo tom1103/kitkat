@@ -62,12 +62,12 @@ Les fonctions sont réparties en deux groupes.
 
 Les fonctions du groupe 1 ont une priorité supérieure aux fonctions du groupe 2.
 
-|Groupe 1|Arrêt précis, arrêt roue libre et réinitialisation, arrêt|
-|---|---|
-||précis et arrêt en roue libre, arrêt rapide, freinage|
-||CC, arrêt et [Off]|
-|Groupe 2|Démarrage, impulsion de démarrage, inversion,|
-||démarrage avec inversion, jogging et gel sortie|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Groupe 1</td><td>Arrêt précis, arrêt roue libre et réinitialisation, arrêt précis et arrêt en roue libre, arrêt rapide, freinage CC, arrêt et [Oﬀ]</td></tr>
+<tr><td>Groupe 2</td><td>Démarrage, impulsion de démarrage, inversion, démarrage avec inversion, jogging et gel sortie</td></tr>
+</table>
+</div>
 
 **Tableau 1.1 Groupes de fonctions**
 
@@ -351,9 +351,12 @@ La distorsion harmonique totale indique la contribution totale des harmoniques.
 
 Résistance dépendant de la température placée à l'endroit où la température est surveillée (variateur de fréquence ou moteur).
 
-|**Édition**|**Remarques**|**Version**<br>**logiciel**|
-|---|---|---|
-|MG07B3|<sup>Plus d'informations pour la mise à jour</sup><br>de POWERLINK et du logiciel.|1.3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Édition</strong></th><th><strong>Remarques</strong></th><th><strong>Version logiciel</strong></th></tr>
+<tr><td>MG07B3</td><td><sup>Plus d'informations pour la mise à jour</sup> de POWERLINK et du logiciel.</td><td>1.3</td></tr>
+</table>
+</div>
 
 **Tableau 1.2 Version de document et de logiciel**
 

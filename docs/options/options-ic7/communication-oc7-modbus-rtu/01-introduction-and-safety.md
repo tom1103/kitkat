@@ -133,35 +133,41 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations**
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|BOOL|Boolean|
-|CTW|Control word|
-|EMC|Electromagnetic compatibility|
-|I/O|Input/Output|
-|IP|Internet protocol|
-|CP|Control panel|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>BOOL</td><td>Boolean</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>I/O</td><td>Input/Output</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>CP</td><td>Control panel</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 
 **Table 1: Abbreviations -** (continued)
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|LED|Light-emitting diode|
-|LSB|Least significant bit|
-|MAV|Main actual value|
-|MEI|Modbus encapsulated interface|
-|MRV|Main reference value|
-|MSB|Most significant bit|
-|PC|Personal computer|
-|PCD|Process channel data|
-|PLC|Programmable logic controller|
-|PNU|Parameter number|
-|PPO|Process parameter object|
-|REF|Reference|
-|RTU|Remote Terminal Unit|
-|STW|Status word|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>LSB</td><td>Least significant bit</td></tr>
+<tr><td>MAV</td><td>Main actual value</td></tr>
+<tr><td>MEI</td><td>Modbus encapsulated interface</td></tr>
+<tr><td>MRV</td><td>Main reference value</td></tr>
+<tr><td>MSB</td><td>Most significant bit</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PCD</td><td>Process channel data</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>PNU</td><td>Parameter number</td></tr>
+<tr><td>PPO</td><td>Process parameter object</td></tr>
+<tr><td>REF</td><td>Reference</td></tr>
+<tr><td>RTU</td><td>Remote Terminal Unit</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+</table>
+</div>
 
 ## 1.7 Trademarks
 
@@ -175,8 +181,11 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ497328073284, version 0101|First release.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ497328073284, version 0101</td><td>First release.</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>

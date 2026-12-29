@@ -63,11 +63,13 @@ Appuyer sur la touche [Menu] pour alterner entre état, menu rapide et menu prin
 
 #### D. Touches d'exploitation et voyants (LED)
 
-||**Touche**|**Fonction**|
-|---|---|---|
-|||Démarre le variateur de fréquence en<br>commande locale.|
-|13|Hand On|**•** <sup>Un signal d'arrêt externe via une entrée de</sup><br>commande ou la communication série<br>annule la commande locale (Hand on).|
-|14|Off/Reset|Arrête le moteur mais ne coupe pas l'alimen-<br>tation du variateur de fréquence, ou réinitialise<br>le variateur de fréquence manuellement après<br>qu'une panne a été corrigée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>13</td><td>Hand On</td><td>Démarre le variateur de fréquence en commande locale.<br><strong>•</strong> <sup>Un signal d'arrêt externe via une entrée de</sup> commande ou la communication série annule la commande locale (Hand on).</td></tr>
+<tr><td>14</td><td>Oﬀ/Reset</td><td>Arrête le moteur mais ne coupe pas l'alimen-tation du variateur de fréquence, ou réinitialise le variateur de fréquence manuellement après qu'une panne a été corrigée.</td></tr>
+</table>
+</div>
 
 ![](_img/p0017-12.png){width=313px}
 
@@ -207,12 +209,15 @@ Les touches de menu permettent d'accéder aux menus, de configurer des paramètr
 
 <span id="page-23"></span>
 
-||**Touche**|**Fonction**|
-|---|---|---|
-|6|Status|Indique les informations d'exploitation.|
-|7|Quick<br>Menu|Permet d'accéder aux paramètres de<br>programmation pour des instructions de<br>configuration initiale et de nombreuses<br>instructions détaillées pour l'application.|
-|8|Main Menu|<sup>Permet d'accéder à tous les paramètres de</sup><br>programmation.|
-|9|Alarm Log|Affiche une liste des avertissements actuels,<br>les 10 dernières alarmes et le journal de<br>maintenance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>6</td><td>Status</td><td>Indique les informations d'exploitation.</td></tr>
+<tr><td>7</td><td>Quick Menu</td><td>Permet d'accéder aux paramètres de programmation pour des instructions de conﬁguration initiale et de nombreuses instructions détaillées pour l'application.</td></tr>
+<tr><td>8</td><td>Main Menu</td><td><sup>Permet d'accéder à tous les paramètres de</sup> programmation.</td></tr>
+<tr><td>9</td><td>Alarm Log</td><td>Aﬃche une liste des avertissements actuels, les 10 dernières alarmes et le journal de maintenance.</td></tr>
+</table>
+</div>
 
 **Tableau 3.9 Légende de l'Illustration 3.8, Touches de menu de l'affichage**
 
@@ -240,14 +245,15 @@ Les touches de navigation servent à programmer des fonctions et à déplacer le
 
 Les touches d'exploitation se trouvent en bas du LCP.
 
-||**Touche**|**Fonction**|
-|---|---|---|
-|||Démarre le variateur de fréquence en mode<br>Hand On.|
-|18|Hand On|**•**<br>Un signal d'arrêt externe via une<br>entrée de commande ou la<br>communication série annule la<br>commande locale (Hand on).|
-|19|Off|Arrête le moteur mais ne coupe pas la<br>tension appliquée au variateur de fréquence.|
-|||Met le système en mode d'exploitation à<br>distance.|
-|20|Auto On|**•** <sup>Répond à un ordre de démarrage externe</sup><br>via des bornes de commande ou la<br>communication série.|
-|21|Reset|Réinitialise le variateur de fréquence manuel-<br>lement après qu'une panne a été corrigée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>18</td><td>Hand On</td><td>Démarre le variateur de fréquence en mode Hand On.<br><strong>•</strong> Un signal d'arrêt externe via une entrée de commande ou la communication série annule la commande locale (Hand on).</td></tr>
+<tr><td>19</td><td>Oﬀ</td><td>Arrête le moteur mais ne coupe pas la tension appliquée au variateur de fréquence.</td></tr>
+<tr><td>20</td><td>Auto On</td><td>Met le système en mode d'exploitation à distance.<br><strong>•</strong> <sup>Répond à un ordre de démarrage externe</sup> via des bornes de commande ou la communication série.</td></tr>
+<tr><td>21</td><td>Reset</td><td>Réinitialise le variateur de fréquence manuel-lement après qu'une panne a été corrigée.</td></tr>
+</table>
+</div>
 
 **Tableau 3.12 Légende de l'Illustration 3.8, Touches d'exploitation et reset**
 
@@ -455,14 +461,14 @@ Cette fonction est recommandée pour les applications où le moteur tourne à fa
 
 Démarrer le moteur à vitesse nominale. Si l'application ne fonctionne pas bien, vérifier les réglages PM VVC<sup>+</sup> . Le Tableau 3.13 donne des recommandations en fonction des applications.
 
-|**Application**|**Réglages**|
-|---|---|
-|Applications à faible<br>inertie|**•** <sup>Multiplier la valeur du</sup><br>paramétre 1-17 Voltage filter time|
-|Icharge/Imoteur< 5|const.par un facteur compris<br>entre 5 et 10.<br>**•** <sup>Réduire la valeur du</sup><br>paramétre 1-14 Damping Gain.<br>**•** <sup>Réduire la valeur (< 100 %) du</sup><br>paramétre 1-66 Min. Current at<br>Low Speed.|
-|Applications à inertie<br>moyenne|Conserver les valeurs calculées.|
-|50 > Icharge/Imoteur> 5||
-|Applications à forte inertie|Augmenter les valeurs des|
-|Icharge/Imoteur> 50|paramétre 1-14 Damping Gain,<br>paramétre 1-15 Low Speed Filter Time<br>Const.etparamétre 1-16 High Speed<br>Filter Time Const..|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Réglages</strong></th></tr>
+<tr><td>Applications à faible inertie<br>Icharge/Imoteur &lt; 5</td><td><strong>•</strong> <sup>Multiplier la valeur du</sup><br>paramétre 1-17 Voltage ﬁlter time const. par un facteur compris entre 5 et 10.<br><strong>•</strong> <sup>Réduire la valeur du</sup><br>paramétre 1-14 Damping Gain.<br><strong>•</strong> <sup>Réduire la valeur (&lt; 100 %) du</sup> paramétre 1-66 Min. Current at Low Speed.</td></tr>
+<tr><td>Applications à inertie moyenne<br>50 &gt; Icharge/Imoteur &gt; 5</td><td>Conserver les valeurs calculées.</td></tr>
+<tr><td>Applications à forte inertie Icharge/Imoteur &gt; 50</td><td>Augmenter les valeurs des paramétre 1-14 Damping Gain, paramétre 1-15 Low Speed Filter Time Const. et paramétre 1-16 High Speed Filter Time Const..</td></tr>
+</table>
+</div>
 
 ![](_img/p0026-12.png){width=313px}
 

@@ -350,66 +350,76 @@ Le tableau ci-dessous indique si les types de moteur et les fonctions associées
 
 **Tableau 2: Fonctions de contrôle moteur et types de moteur**
 
-|**Type de moteur/fonction**||**Moteurs à induction**||**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
-|---|---|---|---|---|---|---|---|
-|||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
-|Type de mo-<br>teur|Moteur à in-<br>duction (IM)|X|X|-|-|-|-|
-||Moteur à ma-<br>gnétisation<br>permanente<br>saillant (SPM)|-|-|X|X|-|-|
-||Moteur à ma-<br>gnétisation<br>permanente<br>non saillant<br>(IPM)|-|-|X|X|-|-|
-||Moteur syn-<br>chrone à réluc-<br>tance (SRM)|-|-|-|-|X|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="2"><strong>Type de moteur/fonction</strong></th><th colspan="2"><strong>Moteurs à induction</strong></th><th colspan="2"><strong>Moteurs à magnétisation per-manente</strong></th><th colspan="2"><strong>Moteurs à réluctance syn-chrones</strong></th></tr>
+<tr><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td></tr>
+<tr><td rowspan="4">Type de mo-teur</td><td>Moteur à in-duction (IM)</td><td>X</td><td>X</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Moteur à ma-gnétisation permanente saillant (SPM)</td><td>-</td><td>-</td><td>X</td><td>X</td><td>-</td><td>-</td></tr>
+<tr><td>Moteur à ma-gnétisation permanente non saillant (IPM)</td><td>-</td><td>-</td><td>X</td><td>X</td><td>-</td><td>-</td></tr>
+<tr><td>Moteur syn-chrone à réluc-tance (SRM)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>X</td><td>-</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
-|**Type de moteur/fonction**||**Moteurs à**|**induction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
-|---|---|---|---|---|---|---|---|
-|||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
-|Retour vitesse|Boucle ouverte|X|X|X|X|X|-|
-||Boucle fermée<br>(avec option<br>résolveur co-<br>deur)|X|X|X|-|X|-|
-|Utilisation des<br>références|Contrôle de vi-<br>tesse|X|X|X|X|X|-|
-||Commande de<br>couple|X|-|X|-|X|-|
-||Rampe linéaire|X|X|X|X|X|-|
-||Rampe S|X|X|X|X|X|-|
-||Statisme|X|X|X|X|X|-|
-||Fenêtrage de<br>la commande<br>de couple|X|-|X|-|X|-|
-|Gestion des li-|Limite Vit.|X|X|X|X|X|-|
-|mites|Limite de<br>couple|X|X|X|X|X|-|
-||Limite de cou-<br>rant|X|X|X|X|X|-|
-||Limite de puis-<br>sance|X|X|X|X|X|-|
-||Contrôle de la<br>surtension|X|X|X|X|X|-|
-||Contrôle de<br>sous-tension|X|X|X|X|X|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="2"><strong>Type de moteur/fonction</strong></th><th colspan="2"><strong>Moteurs à induction</strong></th><th colspan="2"><strong>Moteurs à magnétisation per-manente</strong></th><th colspan="2"><strong>Moteurs à réluctance syn-chrones</strong></th></tr>
+<tr><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td></tr>
+<tr><td rowspan="2">Retour vitesse</td><td>Boucle ouverte</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Boucle fermée (avec option résolveur co-deur)</td><td>X</td><td>X</td><td>X</td><td>-</td><td>X</td><td>-</td></tr>
+<tr><td rowspan="6">Utilisation des références</td><td>Contrôle de vi-tesse</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Commande de couple</td><td>X</td><td>-</td><td>X</td><td>-</td><td>X</td><td>-</td></tr>
+<tr><td>Rampe linéaire</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Rampe S</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Statisme</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Fenêtrage de la commande de couple</td><td>X</td><td>-</td><td>X</td><td>-</td><td>X</td><td>-</td></tr>
+<tr><td rowspan="6">Gestion des li-mites</td><td>Limite Vit.</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Limite de couple</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Limite de cou-rant</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Limite de puis-sance</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Contrôle de la surtension</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Contrôle de sous-tension</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>
 
-|**Type de moteur/fonction**||**Moteurs à induction**||**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
-|---|---|---|---|---|---|---|---|
-|||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
-|Fonctions<br>auxiliaires|Démarrage à la<br>volée|X|X|X|X|-|-|
-||Optimisation<br>automatique<br>de l'énergie<br>(AEO)|X|X|X|X|X|-|
-||Action perte<br>de puissance|X|X|X|X|X|-|
-||Freinage CA<br>(frein de flux)|X|X|X|-|X|-|
-||Magnétisation<br>de démarrage|X|X|-|-|-|-|
-||Freinage CC|X|X|X|X|X|-|
-||Injection CC en<br>arrêt|X|X|X|X|X|-|
-||Magnétisation<br>d’état Arrêt|X|X|-|-|-|-|
-||Détection de<br>la position ini-<br>tiale|-|-|X|X|X|-|
-||Parking du ro-<br>tor|-|-|X|X|X|-|
-|Fonctions de|AMA à l’arrêt|X|X|X|X|X|-|
-|mise en ser-<br>vice|Mesure de<br>l’inertie|X|-|X|-|X|-|
-||Réglage auto-<br>matique de la<br>commande de<br>vitesse|X|-|X|-|X|-|
-|Filtres|Filtre sinus|-|X|-|X|-|-|
-||Filtres harmo-<br>niques avan-<br>cés|X|X|X|X|X|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="2"><strong>Type de moteur/fonction</strong></th><th colspan="2"><strong>Moteurs à induction</strong></th><th colspan="2"><strong>Moteurs à magnétisation per-manente</strong></th><th colspan="2"><strong>Moteurs à réluctance syn-chrones</strong></th></tr>
+<tr><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td></tr>
+<tr><td rowspan="10">Fonctions auxiliaires</td><td>Démarrage à la volée</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td><td>-</td></tr>
+<tr><td>Optimisation automatique de l'énergie (AEO)</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Action perte de puissance</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Freinage CA (frein de flux)</td><td>X</td><td>X</td><td>X</td><td>-</td><td>X</td><td>-</td></tr>
+<tr><td>Magnétisation de démarrage</td><td>X</td><td>X</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Freinage CC</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Injection CC en arrêt</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Magnétisation d’état Arrêt</td><td>X</td><td>X</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Détection de la position ini-tiale</td><td>-</td><td>-</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Parking du ro-tor</td><td>-</td><td>-</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td rowspan="3">Fonctions de mise en ser-vice</td><td>AMA à l’arrêt</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Mesure de l’inertie</td><td>X</td><td>-</td><td>X</td><td>-</td><td>X</td><td>-</td></tr>
+<tr><td>Réglage auto-matique de la commande de vitesse</td><td>X</td><td>-</td><td>X</td><td>-</td><td>X</td><td>-</td></tr>
+<tr><td rowspan="2">Filtres</td><td>Filtre sinus</td><td>-</td><td>X</td><td>-</td><td>X</td><td>-</td><td>-</td></tr>
+<tr><td>Filtres harmo-niques avan-cés</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+</table>
+</div>
 
 <span id="page-26"></span>
 
-|**Type de moteur/fonction**||**Moteurs à**|**induction**|**Moteurs à m**<br>**manente**|**agnétisation per-**|**Moteurs à ré**<br>**chrones**|**luctance syn-**|
-|---|---|---|---|---|---|---|---|
-|||**FVC+**|**VVC+**|**FVC+**|**VVC+**|**FVC+**|**VVC+**|
-|Fonctionnalité|Commande|X|-|X|-|X|-|
-|et protections|de frein méca-|||||||
-|des processus|nique|||||||
-||Absence de<br>phase moteur|X|X|X|X|X|-|
-||Protection<br>thermique du<br>moteur ex-<br>terne|X|X|X|X|X|-|
-||Relais ther-<br>mique électro-<br>nique (ETR)|X|X|X|X|X|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="2"><strong>Type de moteur/fonction</strong></th><th colspan="2"><strong>Moteurs à induction</strong></th><th colspan="2"><strong>Moteurs à magnétisation per-manente</strong></th><th colspan="2"><strong>Moteurs à réluctance syn-chrones</strong></th></tr>
+<tr><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td><td><strong>FVC+</strong></td><td><strong>VVC+</strong></td></tr>
+<tr><td rowspan="4">Fonctionnalité et protections des processus</td><td>Commande de frein méca-nique</td><td>X</td><td>-</td><td>X</td><td>-</td><td>X</td><td>-</td></tr>
+<tr><td>Absence de phase moteur</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Protection thermique du moteur ex-terne</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+<tr><td>Relais ther-mique électro-nique (ETR)</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>-</td></tr>
+</table>
+</div>
 
 ### 2.11.2 Injection de tension à haute fréquence
 
@@ -433,10 +443,13 @@ Pendant que l’HVFI est activée, le rapport de saillance est validé.
 
 **Tableau 3: Rapports de saillance**
 
-|**Rapport de saillance (Lq/Ld)**|**Réponse du variateur**|
-|---|---|
-|SR ≤ 1,1|Démarrage du moteur empêché.|
-|1,1 < SR < 1,5|Avertissement émis dans le journal des événements. Les capacités de suivi peuvent être réduites.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Rapport de saillance (Lq/Ld)</strong></th><th><strong>Réponse du variateur</strong></th></tr>
+<tr><td>SR ≤ 1,1</td><td>Démarrage du moteur empêché.</td></tr>
+<tr><td>1,1 &lt; SR &lt; 1,5</td><td>Avertissement émis dans le journal des événements. Les capacités de suivi peuvent être réduites.</td></tr>
+</table>
+</div>
 
 #### Paramètres de l’HFVI
 
@@ -478,37 +491,37 @@ Le télégramme standard 1 est mis en œuvre conformément au profil d’applica
 
 **Tableau 4: Bits du mot de contrôle dans le télégramme standard 1 PROFIdrive**
 
-|**Nombre de**|**Nom**|**Description**|
-|---|---|---|
-|**bits**|||
-|0|Marche/arrêt|0 : Arrêt.|
-|||1 : Marche.|
-|1|Arrêt en roue libre|0 : Arrêt en roue libre.|
-|||1 : Pas d’arrêt en roue libre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nombre de bits</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Marche/arrêt</td><td>0 : Arrêt.<br>1 : Marche.</td></tr>
+<tr><td>1</td><td>Arrêt en roue libre</td><td>0 : Arrêt en roue libre.<br>1 : Pas d’arrêt en roue libre.</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
 **Tableau 4: Bits du mot de contrôle dans le télégramme standard 1 PROFIdrive - (suite)**
 
-|**Nombre de**<br>**bits**|**Nom**|**Description**|
-|---|---|---|
-|2|Arrêt rapide|0 : Arrêt rapide.<br>1 : Pas d’arrêt rapide.|
-|3|Exploitation|0 : Exploitation inactive.|
-|||1 : Exploitation active.|
-|4|Générateur de rampe|0 : Réinitialiser le générateur de rampe. La sortie du RFG est réglée sur<br>0. Le variateur décélère selon la limite de courant ou la limite de tension<br>du bus CC.<br>1 : Activer le générateur de rampe (RFG).|
-|5|Gel|0 : Geler le générateur de rampe. Gèle la fréquence de sortie actuelle<br>(en Hz).<br>1 : Dégeler le générateur de rampe.|
-|6|Activer la consigne.|1 : Activer la consigne.<br>0 : Désactiver la consigne.|
-|7|Acquitter le défaut|0 : Pas de fonction.|
-|||0⇒1 : Acquitte les défauts.<sup>(1)</sup>|
-|8|Jogging 1|0 : Jog 1 off.<br>1 : Jog 1 on.<br>Le fonctionnement est activé, le variateur est à l’arrêt et STW1 bit 4, 5, 6 :<br>0. Le variateur fonctionne selon la rampe jusqu’à la consigne de jogging 1.|
-|9|Jogging 2|0 : Jog 2 désactivé.<br>1 : Jog 2 activé.<br>Le fonctionnement est activé, le variateur est à l’arrêt et STW1 bit 4, 5, 6 :<br>0. Le variateur fonctionne selon la rampe jusqu’à la consigne de jogging 2.|
-|10|Commande par PLC|0 : Ignore les données de traitement actuelles. Cela dépend du sous-<br>module où se trouve le CTW. S’il est nécessaire de couvrir des signaux,<br>le profil CTW/STW (par exemple, Profil de vitesse iC) doit figurer dans la<br>liste des signaux.|
-|||1 : Utilise les données de traitement (commandées par PLC).|
-|11|–|Réservé|
-|12|Définis par l’utilisateur|Ces bits sont réservés au contrôle avancé spécifique à l’application. Pour|
-|13|Définis par l’utilisateur|plus d’informations, se reporter au chapitre_Descriptions des paramètres_<br>dans le guide d’application.|
-|14|Définis par l’utilisateur||
-|15|Définis par l’utilisateur||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nombre de bits</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>2</td><td>Arrêt rapide</td><td>0 : Arrêt rapide.<br>1 : Pas d’arrêt rapide.</td></tr>
+<tr><td>3</td><td>Exploitation</td><td>0 : Exploitation inactive.<br>1 : Exploitation active.</td></tr>
+<tr><td>4</td><td>Générateur de rampe</td><td>0 : Réinitialiser le générateur de rampe. La sortie du RFG est réglée sur 0. Le variateur décélère selon la limite de courant ou la limite de tension du bus CC.<br>1 : Activer le générateur de rampe (RFG).</td></tr>
+<tr><td>5</td><td>Gel</td><td>0 : Geler le générateur de rampe. Gèle la fréquence de sortie actuelle (en Hz).<br>1 : Dégeler le générateur de rampe.</td></tr>
+<tr><td>6</td><td>Activer la consigne.</td><td>1 : Activer la consigne.<br>0 : Désactiver la consigne.</td></tr>
+<tr><td>7</td><td>Acquitter le défaut</td><td>0 : Pas de fonction.<br>0 ⇒ 1 : Acquitte les défauts.<sup>(1)</sup></td></tr>
+<tr><td>8</td><td>Jogging 1</td><td>0 : Jog 1 off.<br>1 : Jog 1 on.<br>Le fonctionnement est activé, le variateur est à l’arrêt et STW1 bit 4, 5, 6 : 0. Le variateur fonctionne selon la rampe jusqu’à la consigne de jogging 1.</td></tr>
+<tr><td>9</td><td>Jogging 2</td><td>0 : Jog 2 désactivé.<br>1 : Jog 2 activé.<br>Le fonctionnement est activé, le variateur est à l’arrêt et STW1 bit 4, 5, 6 : 0. Le variateur fonctionne selon la rampe jusqu’à la consigne de jogging 2.</td></tr>
+<tr><td>10</td><td>Commande par PLC</td><td>0 : Ignore les données de traitement actuelles. Cela dépend du sous-module où se trouve le CTW. S’il est nécessaire de couvrir des signaux, le profil CTW/STW (par exemple, Profil de vitesse iC) doit figurer dans la liste des signaux.<br>1 : Utilise les données de traitement (commandées par PLC).</td></tr>
+<tr><td>11</td><td>–</td><td>Réservé</td></tr>
+<tr><td>12</td><td>Définis par l’utilisateur</td><td rowspan="4">Ces bits sont réservés au contrôle avancé spécifique à l’application. Pour plus d’informations, se reporter au chapitre Descriptions des paramètres dans le guide d’application.</td></tr>
+<tr><td>13</td><td>Définis par l’utilisateur</td></tr>
+<tr><td>14</td><td>Définis par l’utilisateur</td></tr>
+<tr><td>15</td><td>Définis par l’utilisateur</td></tr>
+</table>
+</div>
 
 _1) L’acquittement est déclenché par le front lors du passage de la logique 0 à la logique 1._
 
@@ -518,32 +531,37 @@ _1) L’acquittement est déclenché par le front lors du passage de la logique 
 
 **Tableau 5: Bits du mot d’état dans le télégramme standard 1 PROFIdrive**
 
-|**Numéro de bit**|**Nom**|**Description**|
-|---|---|---|
-|0|Ready to switch on|1 = Prêt à la mise sous tension.<br>0 = Pas prêt à la mise sous tension.|
-|1|Ready to operate|1 = Prêt à fonctionner.<br>0 = Pas prêt à fonctionner.|
-|2|Operation enabled|1 = Exploitation activée.<br>0 = Exploitation désactivée.|
-|3|Operation fault|1 = Défaut présent.<br>0 = Pas de défaut.|
-|4|Coast stop|1 = Arrêt en roue libre non activé (pas<br>d’OFF2).<br>0 = Arrêt en roue libre activé (OFF2).|
-|5|Quick stop|1 = Arrêt rapide non activé (pas d’OFF3).<br>0 = Arrêt rapide activé (OFF3).|
-|6|Switching on inhibited|1 = Mise sous tension inhibée.<br>0 = Mise sous tension non inhibée.|
-|7|Warning|1 = Un avertissement s’est produit.<br>0 = Il n’y a pas d’avertissements.|
-|8|Speed=reference/Speed<>reference|1 = La vitesse actuelle du moteur corres-<br>pond à la référence de vitesse actuelle dans<br>une tolérance donnée. La tolérance est spé-<br>cifique au produit.<br>Le moteur tourne, mais la vitesse actuelle<br>est différente de la référence de vitesse pré-<br>définie. Cela peut se produire, par exemple,<br>lorsque la vitesse accélère ou décélère pen-<br>dant le démarrage ou l’arrêt.|
-|9|Bus control/Local operation|1 = L’appareil est contrôlé et réagit aux E/S<br>et aux données de traitement.<br>0 = Le dispositif ne réagit pas aux ordres<br>du bus de terrain pour l’une des raisons<br>suivantes :<br>l<br>CTW bit 10 = 0.<br>l<br>L’IHM est en mode local.<br>l<br>MyDrive® Insight a pris le contrôle.<br>l<br>Les sources de commande n’incluent<br>pas le bus de terrain.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de bit</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Ready to switch on</td><td>1 = Prêt à la mise sous tension.<br>0 = Pas prêt à la mise sous tension.</td></tr>
+<tr><td>1</td><td>Ready to operate</td><td>1 = Prêt à fonctionner.<br>0 = Pas prêt à fonctionner.</td></tr>
+<tr><td>2</td><td>Operation enabled</td><td>1 = Exploitation activée.<br>0 = Exploitation désactivée.</td></tr>
+<tr><td>3</td><td>Operation fault</td><td>1 = Défaut présent.<br>0 = Pas de défaut.</td></tr>
+<tr><td>4</td><td>Coast stop</td><td>1 = Arrêt en roue libre non activé (pas d’OFF2).<br>0 = Arrêt en roue libre activé (OFF2).</td></tr>
+<tr><td>5</td><td>Quick stop</td><td>1 = Arrêt rapide non activé (pas d’OFF3).<br>0 = Arrêt rapide activé (OFF3).</td></tr>
+<tr><td>6</td><td>Switching on inhibited</td><td>1 = Mise sous tension inhibée.<br>0 = Mise sous tension non inhibée.</td></tr>
+<tr><td>7</td><td>Warning</td><td>1 = Un avertissement s’est produit.<br>0 = Il n’y a pas d’avertissements.</td></tr>
+<tr><td>8</td><td>Speed=reference/Speed&lt;&gt;reference</td><td>1 = La vitesse actuelle du moteur corres-pond à la référence de vitesse actuelle dans une tolérance donnée. La tolérance est spé-cifique au produit.<br>Le moteur tourne, mais la vitesse actuelle est différente de la référence de vitesse pré-définie. Cela peut se produire, par exemple, lorsque la vitesse accélère ou décélère pen-dant le démarrage ou l’arrêt.</td></tr>
+<tr><td>9</td><td>Bus control/Local operation</td><td>1 = L’appareil est contrôlé et réagit aux E/S et aux données de traitement.<br>0 = Le dispositif ne réagit pas aux ordres du bus de terrain pour l’une des raisons suivantes :<br>• CTW bit 10 = 0.<br>• L’IHM est en mode local.<br>• MyDrive® Insight a pris le contrôle.<br>• Les sources de commande n’incluent pas le bus de terrain.</td></tr>
+</table>
+</div>
 
 <span id="page-30"></span>
 
 **Tableau 5: Bits du mot d’état dans le télégramme standard 1 PROFIdrive - (suite)**
 
-|**Numéro de bit**|**Nom**|**Description**|
-|---|---|---|
-|10|Frequency limit ok/Out of frequency limit|1 = La fréquence de sortie se situe dans les<br>limites définies pour le moteur.<br>0 = La fréquence de sortie dépasse les li-<br>mites du moteur définies par les para-<br>mètres.|
-|||Les vitesses limites sont définies par les pa-<br>ramètres suivants :<br>l<br>P 5.8.3.4 High Speed Warning<br>l<br>P 5.8.3.9 Low Speed Monitor Limit|
-|11|User defined|Ces bits permettent de mapper la fonc-|
-|12|User defined|tionnalité de l’application du variateur<br>en fonction du mot d’état. Le mappage|
-|13|User defined|<br>s’effectue à l’aide de paramètres. Pour plus|
-|14|User defined|d’informations, se reporter au chapitre|
-|15|User defined|Descriptions des paramètres du guide<br>d’application.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de bit</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>10</td><td>Frequency limit ok/Out of frequency limit</td><td>1 = La fréquence de sortie se situe dans les limites définies pour le moteur.<br>0 = La fréquence de sortie dépasse les li-mites du moteur définies par les para-mètres.<br>Les vitesses limites sont définies par les pa-ramètres suivants :<br>• P 5.8.3.4 High Speed Warning<br>• P 5.8.3.9 Low Speed Monitor Limit</td></tr>
+<tr><td>11</td><td>User defined</td><td rowspan="5">Ces bits permettent de mapper la fonc-tionnalité de l’application du variateur<br>en fonction du mot d’état. Le mappage s’effectue à l’aide de paramètres. Pour plus d’informations, se reporter au chapitre Descriptions des paramètres du guide d’application.</td></tr>
+<tr><td>12</td><td>User defined</td></tr>
+<tr><td>13</td><td>User defined</td></tr>
+<tr><td>14</td><td>User defined</td></tr>
+<tr><td>15</td><td>User defined</td></tr>
+</table>
+</div>
 
 ### 2.12.4 Machine d’état PROFIdrive
 
@@ -581,19 +599,23 @@ Le profil de vitesse iC est utilisé avec les applications moteur série iC7. Le
 
 **Tableau 6: Bits du mot de contrôle du Profil de vitesse iC - (suite)**
 
-|**Numéro de**<br>**bit**|**Nom**|**Description**|
-|---|---|---|
-|4|Pas d’arrêt rapide/Arrêt rapide|1 : Pas de fonction.<br>0 : Effectue un arrêt rapide sur le variateur et décélère la vitesse du<br>moteur jusqu’à l’arrêt, comme défini au paramètre de rampe d’arrêt<br>rapide.|
-|5|Pas de maintien/Maintien – fréquence de<br>sortie|1 : Pas de fonction.<br>0 : Maintient la fréquence de sortie actuelle (en Hz).|
-|6|Démarrage/Pas de démarrage|1 : Si les autres conditions de démarrage sont remplies, cette sélection<br>permet au variateur de démarrer le moteur.<br>0 : Arrête le variateur et décélère la vitesse du moteur, comme défini au<br>paramètre ramp down.|
-|7|Reset|0⇒1 : Acquitter les défauts.<sup>(1)</sup><br>0 : Pas de fonction.|
-|8|Jog/No jog|1 : Règle la fréquence de sortie à la vitesse de jogging définie dans le<br>paramètre de vitesse de jogging.<br>0 : Pas de fonction.|
-|9|Sélection de la rampe|1 : La rampe 2 est active.<br>0 : La rampe 1 est active.|
-|10|Données valides|1 : Utiliser les données de traitement (commande par PLC).<br>0 : Ignore les données de traitement actuelles. Cela dépend du sous-<br>module où se trouve le CTW. S’il est nécessaire de couvrir des signaux,<br>le profil CTW/STW (par exemple, Profil de vitesse iC) doit figurer dans la<br>liste des signaux.<br>Utiliser les données précédemment traitées lorsque le bit de données va-<br>lides était Vrai (pas de commande par PLC).|
-|11|Réservé|Réservé à un usage ultérieur.|
-|12|Entrée digitale de bus de terrain 1|Ces bits sont réservés au contrôle avancé spécifique à l’application. Sé-|
-|13|Entrée digitale de bus de terrain 2|lectionnez la valeurCTW bit xpour n’importe quel paramètre d’entrée<br>afin d’utiliser ce signal pour activer une fonction sélectionnée. Pour plus|
-|14<br>15|Entrée digitale de bus de terrain 3<br>Entrée digitale de bus de terrain 4|<br>d’informations, se reporter au chapitre_Descriptions des paramètres_du<br>guide d’application.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de bit</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>4</td><td>Pas d’arrêt rapide/Arrêt rapide</td><td>1 : Pas de fonction.<br>0 : Effectue un arrêt rapide sur le variateur et décélère la vitesse du moteur jusqu’à l’arrêt, comme défini au paramètre de rampe d’arrêt rapide.</td></tr>
+<tr><td>5</td><td>Pas de maintien/Maintien – fréquence de sortie</td><td>1 : Pas de fonction.<br>0 : Maintient la fréquence de sortie actuelle (en Hz).</td></tr>
+<tr><td>6</td><td>Démarrage/Pas de démarrage</td><td>1 : Si les autres conditions de démarrage sont remplies, cette sélection permet au variateur de démarrer le moteur.<br>0 : Arrête le variateur et décélère la vitesse du moteur, comme défini au paramètre ramp down.</td></tr>
+<tr><td>7</td><td>Reset</td><td>0 ⇒ 1 : Acquitter les défauts.<sup>(1)</sup><br>0 : Pas de fonction.</td></tr>
+<tr><td>8</td><td>Jog/No jog</td><td>1 : Règle la fréquence de sortie à la vitesse de jogging définie dans le paramètre de vitesse de jogging.<br>0 : Pas de fonction.</td></tr>
+<tr><td>9</td><td>Sélection de la rampe</td><td>1 : La rampe 2 est active.<br>0 : La rampe 1 est active.</td></tr>
+<tr><td>10</td><td>Données valides</td><td>1 : Utiliser les données de traitement (commande par PLC).<br>0 : Ignore les données de traitement actuelles. Cela dépend du sous-module où se trouve le CTW. S’il est nécessaire de couvrir des signaux, le profil CTW/STW (par exemple, Profil de vitesse iC) doit figurer dans la liste des signaux.<br>Utiliser les données précédemment traitées lorsque le bit de données va-lides était Vrai (pas de commande par PLC).</td></tr>
+<tr><td>11</td><td>Réservé</td><td>Réservé à un usage ultérieur.</td></tr>
+<tr><td>12</td><td>Entrée digitale de bus de terrain 1</td><td rowspan="4">Ces bits sont réservés au contrôle avancé spécifique à l’application. Sé-lectionnez la valeur CTW bit x pour n’importe quel paramètre d’entrée afin d’utiliser ce signal pour activer une fonction sélectionnée. Pour plus d’informations, se reporter au chapitre Descriptions des paramètres du guide d’application.</td></tr>
+<tr><td>13</td><td>Entrée digitale de bus de terrain 2</td></tr>
+<tr><td>14</td><td>Entrée digitale de bus de terrain 3</td></tr>
+<tr><td>15</td><td>Entrée digitale de bus de terrain 4</td></tr>
+</table>
+</div>
 
 _1) L’acquittement est déclenché par le front lorsque la logique passe de 0 à 1. Pour acquitter les défauts, il faut impérativement que la condition de déclenchement ait été supprimée et que l’acquittement requis ait été effectué._
 
@@ -603,33 +625,36 @@ _1) L’acquittement est déclenché par le front lorsque la logique passe de 0 
 
 **Tableau 7: Bits du mot d’état du Profil de vitesse iC**
 
-|**Numéro de**<br>**bit**|**Nom**|**Description**|
-|---|---|---|
-|0|Control ready|1 = Les commandes de l’appareil sont prêtes et réagissent aux données<br>de traitement.<br>0 = Les commandes de l’appareil ne sont pas prêtes et ne réagissent pas<br>aux données de traitement.|
-|1|Frequency converter ready|1 = Le variateur de fréquence est prêt à fonctionner.<br>0 = Le variateur de fréquence n’est pas prêt à fonctionner. Ce statut<br>n’implique pas de défauts et d’avertissements, puisqu’ils sont indiqués<br>ailleurs sur leurs bits respectifs.|
-|2|Coast|1 = Il n’y a pas de signaux de roue libre actifs et le moteur peut démarrer<br>lorsqu’un signal de démarrage est donné.<br>0 = Le variateur de fréquence comporte un signal de roue libre actif et a<br>démarré le moteur.|
-|3|Fault|1 = Un défaut s’est produit et un signal d’acquittement est nécessaire<br>pour rétablir le fonctionnement.<br>0 = Il n’y a pas de défaut.|
-|4|Reserved|Réservées.|
-|5|Reserved|Réservées.|
-|6|Reserved|Réservées.|
-|7|Avertissement|1 = Un avertissement est actif.<br>0 = Il n’y a pas d’avertissements.|
-|8|Speed=reference|1 = La vitesse actuelle du moteur correspond à la référence de vitesse ac-<br>tuelle dans une tolérance donnée. La tolérance est spécifique au produit.<br>0 = Le moteur fonctionne, mais la vitesse actuelle est différente de la réfé-<br>rence de vitesse actuelle, par exemple lors de l’accélération ou de la décé-<br>lération de la vitesse au démarrage ou à l’arrêt.|
-|9|Bus control/Local operation|1 = L’appareil est contrôlé et réagit aux E/S et aux données de traitement.<br>0 = L’appareil ne réagit pas aux ordres du bus de terrain pour l’une des<br>raisons suivantes :<br>l<br>CTW bit 10 = 0.<br>l<br>L’IHM est en mode local.<br>l<br>MyDrive® Insight a pris le contrôle.<br>l<br>Les sources de commande n’incluent pas le bus de terrain.|
-|10|Frequency limit|1 = La fréquence de sortie se situe dans les limites définies pour le mo-<br>teur.<br>0 = La fréquence de sortie a dépassé les limites définies pour le moteur.<br>Les vitesses limites sont réglées avec les paramètres :<br>l<br>P 5.8.3.1 Positive Speed Limit<br>l<br>P 5.8.3.2 Negative Speed Limit<br>l<br>P 5.8.3.3 Minimum Speed Limit|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de bit</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Control ready</td><td>1 = Les commandes de l’appareil sont prêtes et réagissent aux données de traitement.<br>0 = Les commandes de l’appareil ne sont pas prêtes et ne réagissent pas aux données de traitement.</td></tr>
+<tr><td>1</td><td>Frequency converter ready</td><td>1 = Le variateur de fréquence est prêt à fonctionner.<br>0 = Le variateur de fréquence n’est pas prêt à fonctionner. Ce statut n’implique pas de défauts et d’avertissements, puisqu’ils sont indiqués ailleurs sur leurs bits respectifs.</td></tr>
+<tr><td>2</td><td>Coast</td><td>1 = Il n’y a pas de signaux de roue libre actifs et le moteur peut démarrer lorsqu’un signal de démarrage est donné.<br>0 = Le variateur de fréquence comporte un signal de roue libre actif et a démarré le moteur.</td></tr>
+<tr><td>3</td><td>Fault</td><td>1 = Un défaut s’est produit et un signal d’acquittement est nécessaire pour rétablir le fonctionnement.<br>0 = Il n’y a pas de défaut.</td></tr>
+<tr><td>4</td><td>Reserved</td><td>Réservées.</td></tr>
+<tr><td>5</td><td>Reserved</td><td>Réservées.</td></tr>
+<tr><td>6</td><td>Reserved</td><td>Réservées.</td></tr>
+<tr><td>7</td><td>Avertissement</td><td>1 = Un avertissement est actif.<br>0 = Il n’y a pas d’avertissements.</td></tr>
+<tr><td>8</td><td>Speed=reference</td><td>1 = La vitesse actuelle du moteur correspond à la référence de vitesse ac-tuelle dans une tolérance donnée. La tolérance est spécifique au produit. 0 = Le moteur fonctionne, mais la vitesse actuelle est différente de la réfé-rence de vitesse actuelle, par exemple lors de l’accélération ou de la décé-lération de la vitesse au démarrage ou à l’arrêt.</td></tr>
+<tr><td>9</td><td>Bus control/Local operation</td><td>1 = L’appareil est contrôlé et réagit aux E/S et aux données de traitement. 0 = L’appareil ne réagit pas aux ordres du bus de terrain pour l’une des raisons suivantes :<br>• CTW bit 10 = 0.<br>• L’IHM est en mode local.<br>• MyDrive® Insight a pris le contrôle.<br>• Les sources de commande n’incluent pas le bus de terrain.</td></tr>
+<tr><td>10</td><td>Frequency limit</td><td>1 = La fréquence de sortie se situe dans les limites définies pour le mo-teur.<br>0 = La fréquence de sortie a dépassé les limites définies pour le moteur. Les vitesses limites sont réglées avec les paramètres :<br>• P 5.8.3.1 Positive Speed Limit<br>• P 5.8.3.2 Negative Speed Limit<br>• P 5.8.3.3 Minimum Speed Limit</td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 
 **Tableau 7: Bits du mot d’état du Profil de vitesse iC - (suite)**
 
-|**Numéro de**|**Nom**|**Description**|
-|---|---|---|
-|**bit**|||
-|11|Operation|1 = Le processus est en cours et le moteur peut fonctionner ou démarrer à|
-|||tout moment.|
-|||0 = Il n’y a pas de demandes de démarrage actives et le processus ne<br>s’exécute pas. Le moteur est en roue libre et ne démarre pas.|
-|12|Reserved|Réservées.|
-|13|Reserved|Réservées.|
-|14|User defined|Ces bits sont réservés au contrôle avancé spécifique à l’application. Pour|
-|15|User defined|plus d’informations, se reporter au chapitre Descriptions des paramètres<br>du guide d’application.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de bit</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>11</td><td>Operation</td><td>1 = Le processus est en cours et le moteur peut fonctionner ou démarrer à tout moment.<br>0 = Il n’y a pas de demandes de démarrage actives et le processus ne s’exécute pas. Le moteur est en roue libre et ne démarre pas.</td></tr>
+<tr><td>12</td><td>Reserved</td><td>Réservées.</td></tr>
+<tr><td>13</td><td>Reserved</td><td>Réservées.</td></tr>
+<tr><td>14</td><td>User defined</td><td rowspan="2">Ces bits sont réservés au contrôle avancé spécifique à l’application. Pour plus d’informations, se reporter au chapitre Descriptions des paramètres du guide d’application.</td></tr>
+<tr><td>15</td><td>User defined</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>

@@ -34,29 +34,35 @@ IMPORTANT: The device does not support Parameterization in Run (PiR) for functio
 
 **Table 4: General Functional Safety Parameters**
 
-|**Parameter name**<sup>(1)</sup>|**Selections**|**Default value**|**Description**|
-|---|---|---|---|
-|Stable Signal Time(A)|1–5000 ms|10|The delay until a signal change<br>toLowis detected stable.<br>This parameter specifies a delay<br>in addition to the time specified<br>for input signal interpretation in<br>the drive.|
-|Acknowledge Input for I/O|Not selected|Not selected|Specifies the safe digital input,|
-|Failures(B)|Safe Input (X33)||which can be associated to the<br>acknowledgment of the I/O fail-<br>ures.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong><sup>(1)</sup></th><th><strong>Selections</strong></th><th><strong>Default value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Stable Signal Time (A)</td><td>1–5000 ms</td><td>10</td><td>The delay until a signal change to Low is detected stable.<br>This parameter specifies a delay in addition to the time specified for input signal interpretation in the drive.</td></tr>
+<tr><td rowspan="2">Acknowledge Input for I/O Failures (B)</td><td>Not selected</td><td rowspan="2">Not selected</td><td rowspan="2">Specifies the safe digital input, which can be associated to the acknowledgment of the I/O fail-ures.</td></tr>
+<tr><td>Safe Input (X33)</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
 **Table 4: General Functional Safety Parameters -** (continued)
 
-|**Parameter name**<sup>(1)</sup>|**Selections**|**Default value**|**Description**|
-|---|---|---|---|
-|Triggering Edge for I/O Failure|Rising edge|Rising edge|Specifies the edge for the ac-|
-|Acknowledge(C)|Falling edge||knowledgment of the I/O fail-<br>ures.|
-|Restart Behavior for Release of|Nonsafe Acknowledge required|Nonsafe Acknowledge required|Specifies the restart behavior|
-|I/O Failure(D)|Safe Acknowledge required||for I/O failure.|
-|Acknowledge Input for Startup|Not selected|Not selected|Specifies the safe digital input,|
-|(E)|Safe Input (X33)||which can be associated to the<br>acknowledgment of the startup.|
-|Triggering Edge for Startup|Rising edge|Rising edge|Specifies the edge for the ac-|
-|Acknowledge(F)|Falling edge||knowledgment of the I/O fail-<br>ures.|
-|Manual Startup Acknowledge|Direct restart|Direct restart|Specifies the restart behavior|
-|(G)|Nonsafe Acknowledge required||for startup acknowledge.|
-||Safe Acknowledge required|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong><sup>(1)</sup></th><th><strong>Selections</strong></th><th><strong>Default value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="2">Triggering Edge for I/O Failure Acknowledge (C)</td><td>Rising edge</td><td rowspan="2">Rising edge</td><td rowspan="2">Specifies the edge for the ac-knowledgment of the I/O fail-ures.</td></tr>
+<tr><td>Falling edge</td></tr>
+<tr><td rowspan="2">Restart Behavior for Release of I/O Failure (D)</td><td>Nonsafe Acknowledge required</td><td rowspan="2">Nonsafe Acknowledge required</td><td rowspan="2">Specifies the restart behavior for I/O failure.</td></tr>
+<tr><td>Safe Acknowledge required</td></tr>
+<tr><td rowspan="2">Acknowledge Input for Startup (E)</td><td>Not selected</td><td rowspan="2">Not selected</td><td rowspan="2">Specifies the safe digital input, which can be associated to the acknowledgment of the startup.</td></tr>
+<tr><td>Safe Input (X33)</td></tr>
+<tr><td rowspan="2">Triggering Edge for Startup Acknowledge (F)</td><td>Rising edge</td><td rowspan="2">Rising edge</td><td rowspan="2">Specifies the edge for the ac-knowledgment of the I/O fail-ures.</td></tr>
+<tr><td>Falling edge</td></tr>
+<tr><td rowspan="3">Manual Startup Acknowledge (G)</td><td>Direct restart</td><td rowspan="3">Direct restart</td><td rowspan="3">Specifies the restart behavior for startup acknowledge.</td></tr>
+<tr><td>Nonsafe Acknowledge required</td></tr>
+<tr><td>Safe Acknowledge required</td></tr>
+</table>
+</div>
 
 _1) Parameters are identified with letters in the Safety configuration section in MyDrive® Insight. The letter is given in parentheses after the parameter name for each parameter in this table._
 
@@ -64,10 +70,13 @@ _1) Parameters are identified with letters in the Safety configuration section i
 
 **Table 5: Failure Configuration Parameters**
 
-|**Parameter name**<sup>(1)</sup>|**Selections**|**Default value**|**Description**|
-|---|---|---|---|
-|I/O Fault Mapping(A)|STO|STO|Mapping of fault instance to I/O.|
-||First instance of SS1|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong><sup>(1)</sup></th><th><strong>Selections</strong></th><th><strong>Default value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="2">I/O Fault Mapping (A)</td><td>STO</td><td rowspan="2">STO</td><td rowspan="2">Mapping of fault instance to I/O.</td></tr>
+<tr><td>First instance of SS1</td></tr>
+</table>
+</div>
 
 _1) Parameters are identified with letters in the Safety configuration section in MyDrive® Insight. The letter is given in parentheses after the parameter name for each parameter in this table._
 
@@ -75,11 +84,13 @@ _1) Parameters are identified with letters in the Safety configuration section i
 
 **Table 6: Safe Fieldbus Parameters**
 
-|**Parameter name**<sup>(1)</sup>|**Selections**|**Default value**|**Description**|
-|---|---|---|---|
-|Safe Fieldbus Address(A)|1–65535|1|The address of the device in the<br>safe fieldbus subsystem.|
-|Safe Fieldbus Configuration(B)|FALSE/TRUE|FALSE|Specifies if safe fieldbus is en-|
-||(CheckboxEnablednot ticked/<br>ticked).|(CheckboxEnablednot ticked.)|abled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong><sup>(1)</sup></th><th><strong>Selections</strong></th><th><strong>Default value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Safe Fieldbus Address (A)</td><td>1–65535</td><td>1</td><td>The address of the device in the safe fieldbus subsystem.</td></tr>
+<tr><td>Safe Fieldbus Configuration (B)</td><td>FALSE/TRUE<br>(Checkbox Enabled not ticked/ticked).</td><td>FALSE<br>(Checkbox Enabled not ticked.)</td><td>Specifies if safe fieldbus is en-abled.</td></tr>
+</table>
+</div>
 
 _1) Parameters are identified with letters in the Safety configuration section in MyDrive® Insight. The letter is given in parentheses after the parameter name for each parameter in this table._
 
@@ -125,15 +136,21 @@ The drive always initiates in a safe state, which is cleared automatically after
 
 **Table 7: STO Parameters**
 
-|**Parameter name**<sup>(1)</sup>|**Selections**|**Default value**|**Description**|
-|---|---|---|---|
-|Activation Configuration(A)|De-energized (Function always<br>on)<br>Safe Input (X33)|Safe Input (X33)|Specifies the safe digital input,<br>which can be associated to the<br>activation of the safety function.|
-||Energized (Function always off)|||
-|Restart Behavior for Release of<br>STO(B)|Direct restart<br>Nonsafe Acknowledge required|Direct restart|Specifies the restart behavior<br>for STO.|
-||Safe Acknowledge required|||
-|Digital Input Assignment for|Not selected|Not selected|Specifies the safe digital input,|
-|STO Restart Acknowledge(C)|Safe Input (X33)||which can be associated to the<br>STO restart acknowledgment.|
-|Triggering Edge for STO Restart<br>Acknowledge(D)|Rising edge<br>Falling edge|Rising edge|Specifies the change on the safe<br>digital input, which is associ-<br>ated to the STO restart acknowl-<br>edgment.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong><sup>(1)</sup></th><th><strong>Selections</strong></th><th><strong>Default value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="3">Activation Configuration (A)</td><td>De-energized (Function always on)</td><td rowspan="3">Safe Input (X33)</td><td rowspan="3">Specifies the safe digital input, which can be associated to the activation of the safety function.</td></tr>
+<tr><td>Safe Input (X33)</td></tr>
+<tr><td>Energized (Function always off)</td></tr>
+<tr><td rowspan="3">Restart Behavior for Release of STO(B)</td><td>Direct restart</td><td rowspan="3">Direct restart</td><td rowspan="3">Specifies the restart behavior for STO.</td></tr>
+<tr><td>Nonsafe Acknowledge required</td></tr>
+<tr><td>Safe Acknowledge required</td></tr>
+<tr><td rowspan="2">Digital Input Assignment for STO Restart Acknowledge (C)</td><td>Not selected</td><td rowspan="2">Not selected</td><td rowspan="2">Specifies the safe digital input, which can be associated to the STO restart acknowledgment.</td></tr>
+<tr><td>Safe Input (X33)</td></tr>
+<tr><td rowspan="2">Triggering Edge for STO Restart Acknowledge (D)</td><td>Rising edge</td><td rowspan="2">Rising edge</td><td rowspan="2">Specifies the change on the safe digital input, which is associ-ated to the STO restart acknowl-edgment.</td></tr>
+<tr><td>Falling edge</td></tr>
+</table>
+</div>
 
 _1) Parameters are identified with letters in the Safety configuration section in MyDrive® Insight. The letter is given in parentheses after the parameter name for each parameter in this table._
 
@@ -163,33 +180,39 @@ Parameters are identified with letters in the _Safety configuration_ section in 
 
 **Table 8: SS1 Parameters**
 
-|**Parameter name**|**Selections**|**Default value**|**Description**|
-|---|---|---|---|
-|**SS1 Instance 1**||||
-|Activation Configuration(A)|De-energized (Function always<br>on)|Energized (Function always on)|Specifies the safe digital input,<br>which can be associated to the|
-||Safe Input (X33)||activation of the safety function.|
-||Energized (Function always off)|||
-|Maximum Time(B)|2–3600000 ms|2 ms|The maximum time of the stop<br>procedure.|
-|Delay before Monitoring(C)<sup>(1)(1)</sup>|1–60000 ms|1 ms|The time to ignore the decelera-<br>tion after the activation of SS1.|
-|Delay to Detect Limited State<br>(D)<sup>(1)</sup>|1–60000 ms|1 ms|The time the speed has to be<br>within the limits before activat-<br>ing the final state (early activa-<br>tion).|
-|Deceleration Limit(E)<sup>(1)</sup>|1/500 Revolutions / (s*s)|0|The limit for the deceleration.<br>a_SS1 = 0 means "No decelera-<br>tion monitoring".|
-|Limit for the Speed(F)<sup>(1)</sup>|2^-16 Revolutions/s|1|The limit within the speed is ac-<br>cepted as 0.|
-|**SS1 Instance 2**||||
-|Activation Configuration(A)|De-energized (Function always<br>on)|Energized (Function always off)|Specifies the safe digital input,<br>which can be associated to the|
-||Safe Input (X33)||activation of the safety function.|
-||Energized (Function always off)|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Selections</strong></th><th><strong>Default value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td colspan="4"><strong>SS1 Instance 1</strong></td></tr>
+<tr><td rowspan="3">Activation Configuration (A)</td><td>De-energized (Function always on)</td><td rowspan="3">Energized (Function always on)</td><td rowspan="3">Specifies the safe digital input, which can be associated to the activation of the safety function.</td></tr>
+<tr><td>Safe Input (X33)</td></tr>
+<tr><td>Energized (Function always off)</td></tr>
+<tr><td>Maximum Time (B)</td><td>2–3600000 ms</td><td>2 ms</td><td>The maximum time of the stop procedure.</td></tr>
+<tr><td>Delay before Monitoring (C)<sup>(1)(1)</sup></td><td>1–60000 ms</td><td>1 ms</td><td>The time to ignore the decelera-tion after the activation of SS1.</td></tr>
+<tr><td>Delay to Detect Limited State (D)<sup>(1)</sup></td><td>1–60000 ms</td><td>1 ms</td><td>The time the speed has to be within the limits before activat-ing the final state (early activa-tion).</td></tr>
+<tr><td>Deceleration Limit (E)<sup>(1)</sup></td><td>1/500 Revolutions / (s*s)</td><td>0</td><td>The limit for the deceleration. a_SS1 = 0 means "No decelera-tion monitoring".</td></tr>
+<tr><td>Limit for the Speed (F)<sup>(1)</sup></td><td>2^-16 Revolutions/s</td><td>1</td><td>The limit within the speed is ac-cepted as 0.</td></tr>
+<tr><td colspan="4"><strong>SS1 Instance 2</strong></td></tr>
+<tr><td rowspan="3">Activation Configuration (A)</td><td>De-energized (Function always on)</td><td rowspan="3">Energized (Function always off)</td><td rowspan="3">Specifies the safe digital input, which can be associated to the activation of the safety function.</td></tr>
+<tr><td>Safe Input (X33)</td></tr>
+<tr><td>Energized (Function always off)</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
 **Table 8: SS1 Parameters -** (continued)
 
-|**Parameter name**|**Selections**|**Default value**|**Description**|
-|---|---|---|---|
-|Maximum Time(B)|2–3600000 ms|2 ms|The maximum time of the stop<br>procedure.|
-|Delay before Monitoring(C)<sup>(1)</sup>|1–60000 ms|1 ms|The time to ignore the decelera-<br>tion after the activation of SS1.|
-|Delay to Detect Limited State<br>(D)<sup>(1)</sup>|1–60000 ms|1 ms|The time the speed has to be<br>within the limits before activat-<br>ing the final state (early activa-<br>tion).|
-|Deceleration Limit(E)<sup>(1)</sup>|1/500 Revolutions / (s*s)|0|The limit for the deceleration.<br>a_SS1 = 0 means "No decelera-<br>tion monitoring".|
-|Limit for the Speed(F)<sup>(1)</sup>|2^-16 Revolutions/s|1|The limit within the speed is ac-<br>cepted as 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Selections</strong></th><th><strong>Default value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Maximum Time (B)</td><td>2–3600000 ms</td><td>2 ms</td><td>The maximum time of the stop procedure.</td></tr>
+<tr><td>Delay before Monitoring (C)<sup>(1)</sup></td><td>1–60000 ms</td><td>1 ms</td><td>The time to ignore the decelera-tion after the activation of SS1.</td></tr>
+<tr><td>Delay to Detect Limited State (D)<sup>(1)</sup></td><td>1–60000 ms</td><td>1 ms</td><td>The time the speed has to be within the limits before activat-ing the final state (early activa-tion).</td></tr>
+<tr><td>Deceleration Limit (E)<sup>(1)</sup></td><td>1/500 Revolutions / (s*s)</td><td>0</td><td>The limit for the deceleration. a_SS1 = 0 means "No decelera-tion monitoring".</td></tr>
+<tr><td>Limit for the Speed (F)<sup>(1)</sup></td><td>2^-16 Revolutions/s</td><td>1</td><td>The limit within the speed is ac-cepted as 0.</td></tr>
+</table>
+</div>
 
 _1) Parameters C–F cannot be configured for SS1-t._
 

@@ -6,19 +6,25 @@ This parameter group contains parameters used for monitoring water/wastewater ap
 
 ### 22-00 External Interlock Delay
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the delay time for the external interlock command.
 
 ### 22-01 Power Filter Time
 
-|**Default value:**|0.50 s|**Parameter type:**|Range, 0.02 - 10 s|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.50 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.02 - 10 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-462"></span>
 
@@ -98,10 +104,13 @@ In a dry-pump detection setup, select [0] Off in parameter 22-23 No-Flow Functio
 
 ### 22-20 Low Power Auto Set-up
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Start of auto setup of power data for no-flow power tuning.
 
@@ -113,36 +122,46 @@ An auto setup sequence is activated, automatically setting the speed to approxim
 
 ### 22-21 Low Power Detection
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter for enabling/disabling no-flow detection based on measured motor power.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled|To set the parameters in parameter group22-3* No-flow Power<br>Tuningfor proper operation, carry out the low-power detection<br>commissioning.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>To set the parameters in parameter group 22-3* No-flow Power Tuning for proper operation, carry out the low-power detection commissioning.</td></tr>
+</table>
+</div>
 
 ### 22-22 Low Speed Detection
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter for enabling/disabling no-flow detection based on operation at motor speed low limit.
 
 <span id="page-466"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled|Detects when the motor operates at a speed as set in parameter<br>4-11 Motor Speed Low Limit [RPM]or parameter4-12 Motor Speed<br>Low Limit [Hz].|
-|[2]|Enabled with boost|This option is available when[3] Closed loopis selected in<br>parameter1-00 Configuration Mode.<br>Enable this option to improve the low-speed detection for<br>applications with at least 1 of the following characteristics:<br>l<br>Varying inlet pressure.|
-|||l<br>A pressure drop at the outlet caused by closing a non-return<br>valve.<br>In such applications, the drive potentially does not reduce the<br>speed to the minimum as required for the normal low-speed<br>detection. When this option is selected, the drive creates a<br>pressure pulse (boost of the pressure) when the feedback is within<br>the range defined in parameter7-39 On Reference Bandwidthfor<br>a period defined in parameter22-40 Minimum Run Timeor longer.<br>Parameter22-45 Setpoint Boostadjusts the height of the pulses.<br>Parameter22-46 Maximum Boost Timedefines the maximum<br>length of the pulse.|
-|||**NOTE:**If selecting this option, ensure that the system can<br>withstand the boost pressure.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>Detects when the motor operates at a speed as set in parameter 4-11 Motor Speed Low Limit [RPM] or parameter 4-12 Motor Speed Low Limit [Hz].</td></tr>
+<tr><td>[2]</td><td>Enabled with boost</td><td>This option is available when [3] Closed loop is selected in parameter 1-00 Configuration Mode.<br>Enable this option to improve the low-speed detection for applications with at least 1 of the following characteristics:<br>• Varying inlet pressure.<br>• A pressure drop at the outlet caused by closing a non-return valve.<br>In such applications, the drive potentially does not reduce the speed to the minimum as required for the normal low-speed detection. When this option is selected, the drive creates a pressure pulse (boost of the pressure) when the feedback is within the range defined in parameter 7-39 On Reference Bandwidth for a period defined in parameter 22-40 Minimum Run Time or longer. Parameter 22-45 Setpoint Boost adjusts the height of the pulses. Parameter 22-46 Maximum Boost Time defines the maximum length of the pulse.<br><strong>NOTE:</strong> If selecting this option, ensure that the system can withstand the boost pressure.</td></tr>
+</table>
+</div>
 
 <span id="page-467"></span>
 
@@ -161,28 +180,34 @@ Common actions for low-power detection and low-speed detection (individual selec
 
 <span id="page-468"></span>
 
-|**Option**|**Name**|**Description**|||
-|---|---|---|---|---|
-|[0*]|Off|auto reset when parameter 22-23 No-flow Function is set to [3] Alarm .<br>Doing so causes the drive to continuously cycle between running and<br>stopping when a no-flow condition is detected.<br>l<br>l|**NOTE:** Do not set parameter 14-20 Reset Mode to [13] Infinite<br>**NOTE:** Disable the automatic bypass function of the bypass if<br>the drive has a constant-speed bypass with an automatic<br>bypass function starting the bypass if a persistent alarm<br>condition occurs, AND<br>[3] Alarm is selected as the no-flow function.||
-|[1]|Sleep mode|The drive enters sleep mode and stops when a no-flow<br>condition is detected. See parameter group 22-4* Sleep Mode for<br>programming options for sleep mode.|||
-|[2]|Warning|The drive continues to run but activates a no-flow warning<br>( warning 92, NoFlow ). A digital output or a serial communication<br>bus can communicate a warning to other equipment.|||
-|[3]|Alarm|The drive stops running and activates a no-flow alarm ( alarm 92,<br>NoFlow ). A drive digital output or a serial communication bus can<br>communicate an alarm to other equipment.|||
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0*]|Off|auto reset when parameter 22-23 No-flow Function is set to [3] Alarm .<br>Doing so causes the drive to continuously cycle between running and<br>stopping when a no-flow condition is detected.<br>l<br>l|**NOTE:** Do not set parameter 14-20 Reset Mode to [13] Infinite<br>**NOTE:** Disable the automatic bypass function of the bypass if<br>the drive has a constant-speed bypass with an automatic<br>bypass function starting the bypass if a persistent alarm<br>condition occurs, AND<br>[3] Alarm is selected as the no-flow function.|
+|[1]|Sleep mode|The drive enters sleep mode and stops when a no-flow<br>condition is detected. See parameter group 22-4* Sleep Mode for<br>programming options for sleep mode.||
+|[2]|Warning|The drive continues to run but activates a no-flow warning<br>( warning 92, NoFlow ). A digital output or a serial communication<br>bus can communicate a warning to other equipment.||
+|[3]|Alarm|The drive stops running and activates a no-flow alarm ( alarm 92,<br>NoFlow ). A drive digital output or a serial communication bus can<br>communicate an alarm to other equipment.||
 
 ### 22-24 No-flow Delay
 
-|**Default value:**|10 s|**Parameter type:**||Range, 1 - 600 s|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**||0|
-|**Data type:**|Uint16|**Change during operation:**||True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 s</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the time that low power/low speed must stay detected to activate a signal for actions. If detection disappears before the time runs out, the timer is reset.
 
 ### 22-26 Dry Pump Function
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the action for dry-pump operation. To use the dry-pump detection:
 
@@ -196,38 +221,50 @@ Select the action for dry-pump operation. To use the dry-pump detection:
 
 **NOTE:** For drives with constant-speed bypass: If an automatic bypass function starts the bypass at persistent alarm conditions, disable the automatic bypass function, if _[2] Trip_ or _[3] Manual reset trip_ is selected as the dry-pump function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off||
-|[1]|Warning|The drive continues to run but activates a dry-pump warning<br>(_warning 93, Dry pump_). A drive digital output or a serial<br>communication bus can communicate a warning to other<br>equipment.|
-|[2]|Trip|The drive trips and activates a dry-pump alarm|
-|[3]|Manual reset trip|The drive trips and activates a no-flow alarm (_alarm 92, NoFlow_).<br>A drive digital output or a serial communication bus can<br>communicate an alarm to other equipment.|
-|[4]|Stop and trip||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>Warning</td><td>The drive continues to run but activates a dry-pump warning<br>( warning 93, Dry pump). A drive digital output or a serial communication bus can communicate a warning to other equipment.</td></tr>
+<tr><td>[2]</td><td>Trip</td><td>The drive trips and activates a dry-pump alarm</td></tr>
+<tr><td>[3]</td><td>Manual reset trip</td><td>The drive trips and activates a no-flow alarm ( alarm 92, NoFlow). A drive digital output or a serial communication bus can communicate an alarm to other equipment.</td></tr>
+<tr><td>[4]</td><td>Stop and trip</td><td></td></tr>
+</table>
+</div>
 
 ### 22-27 Dry Pump Delay
 
-|**Default value:**|10 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter defines for how long the dry-pump condition must be active before activating a warning or an alarm. The drive waits for the no-flow delay time (parameter 22-24 No-flow Delay) to expire before the timer for the dry-pump delay starts.
 
 ### 22-28 No-flow Low Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 [RPM]|
-|---|---|---|---|
-|**Setup:**|All setup|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 [RPM]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setup</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the no-flow speed reference in RPM.
 
 ### 22-29 No-flow Low Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 [Hz]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the no-flow speed reference in Hz.
 
@@ -287,77 +324,104 @@ If auto setup is disabled in parameter 22-20 Low Power Auto Set-up, the tuning s
 
 ### 22-30 No-flow Power
 
-|**Default value:**|0 kW|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|1|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 kW</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Readout of calculated no-flow power at actual speed. If power drops to the display value, the drive considers the condition as a no-flow situation.
 
 ### 22-31 Power Correction Factor
 
-|**Default value:**|100%|**Parameter type:**|Range,|1 - 400%|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 400%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Make corrections to the calculated power in parameter 22-30 No-flow Power. If no-flow is detected when it should not be, decrease the setting. However, if no-flow is not detected when it should be, increase the setting to above 100%.
 
 ### 22-32 Low Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 22-36 [RPM]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 22-36 [RPM]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+</table>
+</div>
 
 <span id="page-471"></span>
 
-|**Data type:**<br>Uint16|**Change during option:**|True|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during option:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-02 Motor Speed Unit is set to [0] RPM (parameter is not visible if [1] Hz is selected). Set used speed at the 50% level. This function is used for storing values necessary for tuning no-flow detection.
 
 ### 22-33 Low Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 22-37 [Hz]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 22-37 [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-02 Motor Speed Unit is set to [1] Hz (parameter is not visible if [0] RPM is selected). Set used speed at the 50% level. This function is used for storing values necessary for tuning no-flow detection.
 
 ### 22-34 Low Speed Power [kW]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 5.50 kW|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|1|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 5.50 kW</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-03 Regional Settings is set for [0] International (parameter not visible if [1] North America is selected). Set power consumption at the 50% speed level. This function is used for storing values necessary for tuning no-flow detection.
 
 ### 22-35 Low Speed Power [hp]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 7.50 hp|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 7.50 hp</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-03 Regional Settings is set for [1] North America (parameter not visible if [0] International is selected). Set power consumption at the 50% speed level. This function is used for storing values necessary for tuning no-flow detection.
 
 ### 22-36 High Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 [RPM]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 [RPM]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-02 Motor Speed Unit is set to [0] RPM (parameter is not visible if [1] Hz is selected). Set used speed at the 85% level. This function is used for storing values necessary for tuning no-flow detection.
 
 ### 22-37 High Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 [Hz]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-02 Motor Speed Unit is set to [1] Hz (parameter is not visible if [0] RPM is selected). Set used speed at the 85% level. This function is used for storing values necessary for tuning no-flow detection.
 
@@ -365,19 +429,25 @@ Use this parameter if parameter 0-02 Motor Speed Unit is set to [1] Hz (paramete
 
 ### 22-38 High Speed Power [kW]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 5.50 kW|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|1|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 5.50 kW</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-03 Regional Settings is set for [0] International (parameter not visible if [1] North America is selected). Set power consumption at the 85% speed level. This function is used for storing values necessary for tuning no-flow detection.
 
 ### 22-39 High Speed Power [hp]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 7.50 hp|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 7.50 hp</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter if parameter 0-03 Regional Settings is set for [1] North America (parameter not visible if [0] International is selected). Set power consumption at the 85% speed level. This function is used for storing values necessary for tuning no-flow detection.
 
@@ -431,83 +501,108 @@ reference signal has reached a set value, fwake, the motor restarts. The speed i
 
 **Table 47: Configuration overview**
 
-|**Function**|**Internal PI controlle**<br>Configuration Mode|**r (parameter**1-00<br>: closed loop**)**|**External PI controller or**<br>**ter**1-00 Configuration M|**manual control (parame-**<br>ode: open loop**)**|
-|---|---|---|---|---|
-||**Sleep mode**|**Wake up**|**Sleep mode**|**Wake up**|
-|No-flow detection|Yes|–|Yes (except manual set-|–|
-|(pumps only)|||ting of speed)||
-|Low-speed detection|Yes|–|Yes|–|
-|External signal|Yes|–|Yes|–|
-|Pressure/temperature|–|Yes|–|No|
-|(transmitted)|||||
-|Output frequency|–|No|–|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th colspan="2"><strong>Internal PI controller (parameter</strong> 1-00 Configuration Mode: closed loop<strong>)</strong></th><th colspan="2"><strong>External PI controller or manual control (parame-ter</strong> 1-00 Configuration Mode: open loop<strong>)</strong></th></tr>
+<tr><td></td><td><strong>Sleep mode</strong></td><td><strong>Wake up</strong></td><td><strong>Sleep mode</strong></td><td><strong>Wake up</strong></td></tr>
+<tr><td>No-flow detection (pumps only)</td><td>Yes</td><td>–</td><td>Yes (except manual set-ting of speed)</td><td>–</td></tr>
+<tr><td>Low-speed detection</td><td>Yes</td><td>–</td><td>Yes</td><td>–</td></tr>
+<tr><td>External signal</td><td>Yes</td><td>–</td><td>Yes</td><td>–</td></tr>
+<tr><td>Pressure/temperature (transmitted)</td><td>–</td><td>Yes</td><td>–</td><td>No</td></tr>
+<tr><td>Output frequency</td><td>–</td><td>No</td><td>–</td><td>Yes</td></tr>
+</table>
+</div>
 
 **NOTE:** Sleep mode is not active when local reference is active (press the navigation keys to set speed manually). See parameter 3-13 Reference Site. Sleep mode does not work in hand-on mode. Carry out auto setup in open loop before setting input/output in closed loop.
 
 ### 22-40 Minimum Run Time
 
-|**Default value:**|60 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>60 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the minimum running time for the motor after a start command (digital input or fieldbus) before entering sleep mode.
 
 ### 22-41 Minimum Sleep Time
 
-|**Default value:**|30 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>30 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the minimum time for staying in sleep mode. This setting overrides any wake-up conditions.
 
 ### 22-42 Wake-up Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4.13 [RPM]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4.13 [RPM]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 To be used if parameter 0-02 Motor Speed Unit has been set to [0] RPM (parameter not visible if [1] Hz is selected). Only to be used if parameter 1-00 Configuration Mode is set to [0] Open loop and an external controller applies speed reference. Set the reference speed at which the sleep mode should be canceled.
 
 ### 22-43 Wake-up Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 [Hz]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+</table>
+</div>
 
 <span id="page-476"></span>
 
-|**Data type:**<br>Uint16|**Change during operation:**<br>True|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 To be used if parameter 0-02 Motor Speed Unit has been set to [1] Hz (parameter not visible if [0] RPM is selected). Only to be used if parameter 1-00 Configuration Mode is set to [0] Open loop and speed reference is applied by an external controller controlling the pressure. Set the reference at which speed the sleep mode should be canceled.
 
 ### 22-44 Wake-up Ref./FB Difference
 
-|**Default value:**|10%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 To be used if parameter 1-00 Configuration Mode is set to [3] Process Closed Loop and the integrated PI controller is used for controlling the pressure. Set the pressure drop allowed in percentage of setpoint for the pressure (Pset) before canceling the sleep mode.
 
 ### 22-45 Setpoint Boost
 
-|**Default value:**|0%|**Parameter type:**|Range, -100 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, -100 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 To be used if parameter 1-00 Configuration Mode is set to [3] Process Closed Loop and the integrated PI controller is used. In a system with, for example, constant pressure control, it is advantageous to increase system pressure before the motor is stopped. This extends the time in which the motor is stopped and helps to avoid frequent start/stop. Set the overpressure/overtemperature in percentage of the setpoint for the pressure (Pset)/temperature before entering sleep mode. If set to 5%, the boost pressure is Pset x 1.05. The negative values can be used, for example, in cooling tower control where a negative change is needed.
 
 ### 22-46 Maximum Boost Time
 
-|**Default value:**|60 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>60 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 To be used if parameter 1-00 Configuration Mode is set for [3] Process Closed Loop and the integrated PI controller is used for controlling the pressure. Set the maximum time for which boost mode is allowed. If the set time is exceeded, sleep mode is entered, not waiting for the set boost pressure to be reached.
 
@@ -519,10 +614,13 @@ The end-of-curve conditions occur when a pump is yielding too large a volume to 
 
 ### 22-50 End of Curve Function
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Automatic restart resets the alarm and restarts the system.
 
@@ -530,29 +628,38 @@ The end-of-curve conditions occur when a pump is yielding too large a volume to 
 
 **NOTE:** If the drive is equipped with a constant speed bypass with an automatic bypass function activating the bypass when persistent alarm conditions occur, disable the automatic bypass function if [2] Trip or [3] Man. reset trip is selected as the end-of-curve function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|End-of-curve monitoring is not active.|
-|[1]|Warning|The drive continues to run, but activates an end-of-curve warning<br>(_warning 94, End of Curve_). A drive digital output or a fieldbus can<br>communicate a warning to other equipment.|
-|[2]|Trip|The drive stops running and activates an end-of-curve alarm<br>(_alarm 94, End of Curve_). A drive digital output or a fieldbus can<br>communicate an alarm to other equipment.|
-|[3]|Man. reset trip|The drive stops running and activates an end-of-curve alarm<br>(_alarm 94, End of Curve_). A drive digital output or a fieldbus can<br>communicate an alarm to other equipment.|
-|[4]|Stop and Trip||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td>End-of-curve monitoring is not active.</td></tr>
+<tr><td>[1]</td><td>Warning</td><td>The drive continues to run, but activates an end-of-curve warning (warning 94, End of Curve). A drive digital output or a fieldbus can communicate a warning to other equipment.</td></tr>
+<tr><td>[2]</td><td>Trip</td><td>The drive stops running and activates an end-of-curve alarm (alarm 94, End of Curve). A drive digital output or a fieldbus can communicate an alarm to other equipment.</td></tr>
+<tr><td>[3]</td><td>Man. reset trip</td><td>The drive stops running and activates an end-of-curve alarm (alarm 94, End of Curve). A drive digital output or a fieldbus can communicate an alarm to other equipment.</td></tr>
+<tr><td>[4]</td><td>Stop and Trip</td><td></td></tr>
+</table>
+</div>
 
 ### 22-51 End of Curve Delay
 
-|**Default value:**|10 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 When an end-of-curve condition is detected, a timer is activated. When the time set in this parameter expires, and the end-of-curve condition is steady during the entire period, the function set in parameter 22-50 End of Curve Function is activated. If the condition disappears before the timer expires, the timer is reset.
 
 ### Parameter 22-52 End of Curve Tolerance
 
-|**Default value:**|2.5%|**Parameter type:**|Range, 0.5 - 20.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>2.5%</td><td><strong>Parameter type:</strong></td><td>Range, 0.5 - 20.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-478"></span>
 
@@ -564,10 +671,13 @@ The broken-belt detection can be used in both closed-loop systems and open-loop 
 
 ### 22-60 Broken Belt Function
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Do not set parameter 14-20 Reset Mode to [13] Infinite auto reset when parameter 22-60 Broken Belt Function is set to [2] Trip. Doing so would cause the drive to cycle continuously between running and stopping when a broken-belt condition is detected.
 
@@ -577,19 +687,25 @@ The broken-belt detection can be used in both closed-loop systems and open-loop 
 
 ### 22-61 Broken Belt Torque
 
-|**Default value:**|10%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the broken-belt torque as a percentage of the rated motor torque.
 
 ### 22-62 Broken Belt Delay
 
-|**Default value:**|10 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Sets the time for which the broken-belt conditions must be active before carrying out the action selected in parameter 22-60 Broken Belt Function.
 
@@ -603,29 +719,43 @@ None of the 2 functions are active if hand-on mode or off mode has been activate
 
 ### 22-75 Short Cycle Protection
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0*]|Disabled|The timer set in parameter22-<br>disabled.|76 Interval between Startsis|
-|[1]|Enabled|The timer set in parameter22-<br>enabled.|76 Interval between Startsis|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0*]</td><td>Disabled</td><td>The timer set in parameter 22-76 Interval between Starts is disabled.</td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>The timer set in parameter 22-76 Interval between Starts is enabled.</td></tr>
+</table>
+</div>
 
 ### 22-76 Interval between Starts
 
-|**Default value:**|Setting in par. 22-77|**Parameter type:**|Range, par. 22-77 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setup|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Setting in par. 22-77</td><td><strong>Parameter type:</strong></td><td>Range, par. 22-77 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Sets the minimum time between 2 starts. Any normal start command (start/jog/freeze) is disregarded until the timer has expired.
 
 ### 22-77 Minimum Run Time
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - par. 22-76 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 22-76 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter does not work in cascade mode.
 
@@ -633,10 +763,13 @@ Sets the minimum run time after a normal start command (start/jog/freeze). Any n
 
 ### 22-78 Minimum Run Time Override
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter only works in systems with inverse PID control.
 
@@ -648,11 +781,13 @@ Sets the minimum run time after a normal start command (start/jog/freeze). Any n
 |[1]|Enabled|Feedback overrides the minimum run time.|
 |**22-79 Minimum Run Time Override Value**|||
 
-|**Default value:**|0 ProcessCtrlUnit|**Parameter type:**|Range, -999999.999 -|
-|---|---|---|---|
-||||999999.999 ProcessCtrlUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 -999999.999 ProcessCtrlUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the feedback value at which the minimum-run-time timer must be overridden. When the feedback drops below this value, the motor is destaged even if the minimum-run-time timer has not expired.
 
@@ -680,21 +815,24 @@ There are 2 methods which can be employed, depending on whether or not the speed
 
 **Table 48: Setpoint Defined by Number of Pumps**
 
-|**Parameter used**|**Speed at design point KNOWN**|**Speed at design point**<br>**UNKNOWN**|**Cascade controller**|
-|---|---|---|---|
-|Parameter22-80 Flow<br>Compensation|+|+|+|
-|Parameter22-81 Square-linear<br>Curve Approximation|+|+|–|
-|Parameter22-82 Work Point<br>Calculation|+|+|–|
-|Parameter22-83 Speed at No<br>Flow [RPM]/parameter22-84<br>Speed at No Flow [Hz]|+|+|–|
-|Parameter22-85 Speed at<br>Design Point [RPM]/Parameter<br>22-86 Speed at Design Point<br>[Hz]|+|–|–|
-|Parameter22-87 Pressure at No-<br>Flow Speed|+|+|+|
-|Parameter22-88 Pressure at<br>Rated Speed|–|+|–|
-|Parameter22-89 Flow at Design<br>Point|–|+|–|
-|Parameter22-90 Flow at Rated<br>Speed|–|+|–|
-|**22-80 Flow Compensation**||||
-|Default value:<br>[0] Disabled||**Parameter type:**|Option|
-|**Setup:**<br>All setups||**Conversion index:**|–|
-|**Data type:**<br>Uint8||**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter used Speed at design point KNOWN</strong></th><th><strong>Speed at design point UNKNOWN</strong></th><th><strong>Cascade controller</strong></th></tr>
+<tr><td>Parameter 22-80 Flow +<br>Compensation</td><td>+</td><td>+</td></tr>
+<tr><td>Parameter 22-81 Square-linear +<br>Curve Approximation</td><td>+</td><td>–</td></tr>
+<tr><td>Parameter 22-82 Work Point +<br>Calculation</td><td>+</td><td>–</td></tr>
+<tr><td>Parameter 22-83 Speed at No +<br>Flow [RPM]/parameter 22-84<br>Speed at No Flow [Hz]</td><td>+</td><td>–</td></tr>
+<tr><td>Parameter 22-85 Speed at +<br>Design Point [RPM]/Parameter<br>22-86 Speed at Design Point<br>[Hz]</td><td>–</td><td>–</td></tr>
+<tr><td>Parameter 22-87 Pressure at No- +<br>Flow Speed</td><td>+</td><td>+</td></tr>
+<tr><td>Parameter 22-88 Pressure at –<br>Rated Speed</td><td>+</td><td>–</td></tr>
+<tr><td>Parameter 22-89 Flow at Design –<br>Point</td><td>+</td><td>–</td></tr>
+<tr><td>Parameter 22-90 Flow at Rated –<br>Speed</td><td>+</td><td>–</td></tr>
+<tr><td><strong>22-80 Flow Compensation</strong></td><td></td><td></td></tr>
+<tr><td><strong>Default value:</strong> [0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong> All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong> Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-482"></span>
 
@@ -717,10 +855,13 @@ There are 2 methods which can be employed, depending on whether or not the speed
 
 ### 22-82 Work Point Calculation
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-483"></span>
 
@@ -738,44 +879,58 @@ Speed at system design working point is not known: Where the speed at system des
 
 <span id="page-484"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|Work point calculation is not active. To be used if speed at design<br>point is known.|
-|[1]|Enabled|Work point calculation is active. Enabling this parameter allows<br>the calculation of the unknown system design working point at<br>50/60 Hz speed, from the input data set in:<br>l<br>Parameter22-83 Speed at No-Flow [RPM]<br>l<br>Parameter22-84 Speed at No-Flow [Hz]<br>l<br>Parameter22-87 Pressure at No-Flow Speed<br>l<br>Parameter22-88 Pressure at Rated Speed|
-|||l<br>Parameter22-89 Flow at Design Point<br>l<br>Parameter22-90 Flow at Rated Speed|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>Work point calculation is not active. To be used if speed at design point is known.</td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>Work point calculation is active. Enabling this parameter allows the calculation of the unknown system design working point at 50/60 Hz speed, from the input data set in:<br>• Parameter 22-83 Speed at No-Flow [RPM]<br>• Parameter 22-84 Speed at No-Flow [Hz]<br>• Parameter 22-87 Pressure at No-Flow Speed<br>• Parameter 22-88 Pressure at Rated Speed<br>• Parameter 22-89 Flow at Design Point<br>• Parameter 22-90 Flow at Rated Speed</td></tr>
+</table>
+</div>
 
 ### 22-83 Speed at No-Flow [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 22-85 [RPM]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Changes during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 22-85 [RPM]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Changes during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Resolution 1 RPM. Enter the motor speed in RPM at which flow is 0, and minimum pressure, HMIN, is achieved. Alternatively, enter the speed in Hz in parameter 22-84 Speed at No-Flow [Hz]. If parameter 0-02 Motor Speed Unit is set to RPM, parameter 22-85 Speed at Design Point [RPM] should also be used. Closing the valves and reducing the speed until minimum pressure, HMIN, is achieved determines this value.
 
 ### 22-84 Speed at No-Flow [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 22-86 [Hz]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 22-86 [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Resolution 0.033 Hz. Enter the motor speed in Hz at which flow is 0 and minimum pressure, HMIN, is achieved Alternatively, enter the speed in RPM in parameter 22-83 Speed at No-Flow [RPM]. If parameter 0-02 Motor Speed Unit is set to Hz, parameter 22-86 Speed at Design Point [Hz] should also be used. Closing the valves and reducing the speed until minimum pressure, HMIN, is achieved determines this value.
 
 ### 22-85 Speed at Design Point [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 60000 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Resolution 1 RPM. Only visible when parameter 22-82 Work Point Calculation is set to [0] Disabled. Enter the motor speed in RPM at which the system design working point is achieved. Alternatively, enter the speed in Hz in parameter 22-86 Speed at Design Point [Hz]. If parameter 0-02 Motor Speed Unit is set to RPM, parameter 22-83 Speed at No-Flow [RPM] should also be used.
 
 ### 22-86 Speed at Design Point [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.0 - par. 4-19 [Hz]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.0 - par. 4-19 [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+</table>
+</div>
 
 <span id="page-485"></span>
 
@@ -785,36 +940,48 @@ Resolution 0.033 Hz. Only visible when parameter 22-82 Work Point Calculation is
 
 ### 22-87 Pressure at No-Flow Speed
 
-|**Default value**|0|**Parameter type:**|Range, 0 - par. 22-88|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 22-88</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the pressure HMIN corresponding to speed at no-flow in reference/feedback units.
 
 ### 22-88 Pressure at Rated Speed
 
-|**Default value:**|999999.999|**Parameter type:**|Range, par. 22-87 - 999999.999|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>999999.999</td><td><strong>Parameter type:</strong></td><td>Range, par. 22-87 - 999999.999</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the value corresponding to the pressure at rated speed in reference/feedback units. This value can be defined using the pump datasheet.
 
 ### 22-89 Flow at Design Point
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 999999.999|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 999999.999</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the value corresponding to the flow at design point. No units are required.
 
 ### 22-90 Flow at Rated Speed
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 999999999|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 999999999</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the value corresponding to the flow at rated speed. This value can be defined using the pump datasheet.

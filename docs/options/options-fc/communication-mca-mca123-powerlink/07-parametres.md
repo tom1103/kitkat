@@ -2,13 +2,16 @@
 
 - 7.1 Groupe de paramètres 8-** Communication et option
 
-|8-|01  Type contrôle||
-|---|---|---|
-|Option:||Fonction:|
-|||Le réglage de ce paramètre annule les<br>réglages des8-50 Sélect.roue libreà<br>8-56 Sélect. réf. par défaut.|
-|[0]|Digital. et mot<br>ctrl.|Contrôle utilisant à la fois entrée digitale<br>et mot de contrôle.|
-|[1]|Seulement digital|Contrôle utilisant des entrées digitales<br>uniquement.|
-|[2]|Mot Contr.<br>seulement|Contrôle utilisant uniquement le mot de<br>contrôle.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="3">8-01 Type contrôle</td></tr>
+<tr><td colspan="2">Option:</td><td>Fonction:</td></tr>
+<tr><td></td><td></td><td>Le réglage de ce paramètre annule les réglages des 8-50 Sélect.roue libre à<br>8-56 Sélect. réf. par défaut.</td></tr>
+<tr><td>[0]</td><td>Digital. et mot ctrl.</td><td>Contrôle utilisant à la fois entrée digitale et mot de contrôle.</td></tr>
+<tr><td>[1]</td><td>Seulement digital</td><td>Contrôle utilisant des entrées digitales uniquement.</td></tr>
+<tr><td>[2]</td><td>Mot Contr. seulement</td><td>Contrôle utilisant uniquement le mot de contrôle.</td></tr>
+</table>
+</div>
 
 #### 8-02  Source mot de contrôle
 
@@ -31,18 +34,23 @@ Ce paramètre ne peut pas être réglé lorsque le moteur est en marche.
 
 ![](_img/p0040-11.png){width=321px}
 
-|8-0<br>Séle<br>mot<br>spé<br>Opt|4  Mot de ctrl.F<br>ctionner la fonct<br>de contrôle n'es<br>cifié au par.8-03<br>ion:|onct.dépas.tps<br>ion de temporisation. Celle-ci s'active si le<br>t pas mis à jour dans le laps de temps<br>Mot de ctrl.Action dépas.tps.<br>Fonction:|
-|---|---|---|
-|[0]|Inactif|Reprend le contrôle via le bus série (bus de<br>terrain ou standard) en utilisant le mot de<br>contrôle le plus récent.|
-|[1]|Gel sortie|Gèle la fréquence de sortie jusqu'à la<br>reprise de la communication.|
-|[2]|Arrêt|S'arrête avec un redémarrage automatique<br>lorsque la communication reprend.|
-|[3]|Jogging|Fait tourner le moteur à la fréquence de<br>jogging jusqu'à ce que la communication<br>reprenne.|
-|[4]|Vitesse max.|Fait tourner le moteur à la fréquence<br>maximum jusqu'à la reprise de la communi-<br>cation.|
-|[5]|Arrêt et alarme|Arrête le moteur puis réinitialise le variateur<br>de fréquence afin de redémarrer : via le<br>bus de terrain, via [Reset] ou via une entrée<br>digitale.|
-|[7]|Sélect.proc.1|Change le process lors du rétablissement<br>de la communication après une tempori-<br>sation du mot de contrôle. Si la<br>communication reprend après une tempori-<br>sation, le par.8-05 Fonction fin dépass.tps.<br>définit s'il faut reprendre le process utilisé<br>avant la temporisation ou maintenir le<br>process avalisé par la fonction de tempori-<br>sation.|
-|[8]|Sélect.proc.2|Voir[7] Sélect.proc.1|
-|[9]|Sélect.proc.3|Voir[7] Sélect.proc.1|
-|[10] <br>[26]|Sélect.proc.4<br> Trip|Voir[7] Sélect.proc.1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="3">8-04 Mot de ctrl.Fonct.dépas.tps</td></tr>
+<tr><td colspan="3">Sélectionner la fonction de temporisation. Celle-ci s'active si le mot de contrôle n'est pas mis à jour dans le laps de temps spécifié au par. 8-03 Mot de ctrl.Action dépas.tps. Option: Fonction:</td></tr>
+<tr><td>[0]</td><td>Inactif</td><td>Reprend le contrôle via le bus série (bus de terrain ou standard) en utilisant le mot de contrôle le plus récent.</td></tr>
+<tr><td>[1]</td><td>Gel sortie</td><td>Gèle la fréquence de sortie jusqu'à la reprise de la communication.</td></tr>
+<tr><td>[2]</td><td>Arrêt</td><td>S'arrête avec un redémarrage automatique lorsque la communication reprend.</td></tr>
+<tr><td>[3]</td><td>Jogging</td><td>Fait tourner le moteur à la fréquence de jogging jusqu'à ce que la communication reprenne.</td></tr>
+<tr><td>[4]</td><td>Vitesse max.</td><td>Fait tourner le moteur à la fréquence maximum jusqu'à la reprise de la communi-cation.</td></tr>
+<tr><td>[5]</td><td>Arrêt et alarme</td><td>Arrête le moteur puis réinitialise le variateur de fréquence afin de redémarrer : via le bus de terrain, via [Reset] ou via une entrée digitale.</td></tr>
+<tr><td>[7]</td><td>Sélect.proc.1</td><td>Change le process lors du rétablissement de la communication après une tempori-sation du mot de contrôle. Si la communication reprend après une tempori-sation, le par. 8-05 Fonction fin dépass.tps. définit s'il faut reprendre le process utilisé avant la temporisation ou maintenir le process avalisé par la fonction de tempori-sation.</td></tr>
+<tr><td>[8]</td><td>Sélect.proc.2</td><td>Voir [7] Sélect.proc.1</td></tr>
+<tr><td>[9]</td><td>Sélect.proc.3</td><td>Voir [7] Sélect.proc.1</td></tr>
+<tr><td>[10]</td><td>Sélect.proc.4</td><td>Voir [7] Sélect.proc.1</td></tr>
+<tr><td>[26]</td><td>Trip</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
@@ -193,70 +201,73 @@ La fonction Diagnostic câble n'est émise que sur les ports sans lien (voir par
 
 ## 7.3 Liste des paramètres spécifiques à POWERLINK
 
-|Paramètre|Valeur par défaut|Plage|Indice de<br>conversion|Type de données|
-|---|---|---|---|---|
-|8-01 Type contrôle|[0] Digital. et mot ctrl.|[0-2]|-|Uint8|
-|8-02 Source mot de contrôle|[0] FC RS485|[0-4]|-|Uint8|
-|8-03 Mot de ctrl.Action dépas.tps|1|0.1-18000|-1|Uint32|
-|8-04 Mot de ctrl.Fonct.dépas.tps|[0] Inactif|[0-10]|-|Uint8|
-|8-05 Fonction fin dépass.tps.|[0] Maintienproc.|[0-1]|-|Uint8|
-|8-06 Reset dépas. temps|[0] Pas de reset|[0-1]|-|Uint8|
-|8-07 Activation diagnostic|[0] Inactif|[0-3]|-|Uint8|
-|8-10 Profil mot contrôle|[0] Profil FC|[0-x]|-|Uint8|
-|8-13 Mot état configurable|||||
-|8-50 Sélect.roue libre|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-51 Sélect. arrêt rapide|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-52 Sélect.frein CC|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-53 Sélect.dém.|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-54 Sélect.Invers.|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-55 Sélect.proc.|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-56 Sélect. réf.par défaut|[3] Digital ou bus|[0-3]|-|Uint8|
-|||0-4-13 Vit.mot., limite|||
-|8-90 Vitesse Bus Jog1|100 tr/min|supér. [tr/min]|67|Uint16|
-|||0-4-13 Vit.mot., limite|||
-|8-91 Vitesse Bus Jog2|200 tr/min|supér. [tr/min]|67|Uint16|
-|12-00 Attribution adresse IP|[20] *Depuis ID nœud|-|-|Non signé 8 bits|
-|12-01 Adresse IP|192.168.100.xxx|-|-|Non signé 32 bits|
-|12-02 Masque sous-réseau|255.255.255.0|-|-|Non signé 32 bits|
-|12-03 Passerellepar défaut|0.0.0.0|-|-|Non signé 32 bits|
-|12-08 Nom d'hôte||-|-|Chaîne|
-|12-09 Adressephysique|00:1B:08:00:00:00|-|-|Chaîne visible 17|
-|12-10 État lien|[0] Pas de lien|[0-1]|-|Non signé 8 bits|
-|||||Diff. de temps avec|
-|12-11 Durée lien|00:00:00:00|-|-|date|
-|12-12 Négociation auto|[1] Actif|[0-1]|-|Non signé 8 bits|
-|12-13 Vitesse lien|[2] 100 Mbps|[0-2]|-|Non signé 8 bits|
-|12-14 Lien duplex|[0] Semi-duplex|[0-1]|-|Non signé 8 bits|
-|12-20 Instance de ctrl|Dépend de l'application|0-255|||
-|12-21 Proc./Ecrit.config.données|Dépend de l'application||||
-|12-22 Proc./Lect.config.données|16||1-32||
-|12-23 Process Data ConfigWrite Size|16||1-32||
-|12-24 Process Data ConfigRead Size|0|0-4294967295|||
-|12-28 Stock.val.données|||||
-|12-29 Toujours stocker|[0] Inactif||||
-|12-60 Node ID|[1]|[0-240]||Non signé 8 bits|
-|12-62 SDO Timeout|30000|[0-65535]||Non signé 16 bits|
-|12-63 Basic Ethernet Timeout|[5000000]|[0-4294967296]||Non signé 32 bits|
-|12-66 Threshold|[15]|[0-4294967296]||Non signé 32 bits|
-|12-67 Threshold Counters|[0]|[0-4294967296]||Non signé 32 bits|
-|12-68 Cumulative Counters|[0]|[0-4294967296]||Non signé 32 bits|
-|12-80 Serveur FTP|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-81 Serveur HTTP|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-82 Service SMTP|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-89 Port canal fiche transparent|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-90 Diagnostic câble|[0] Inactif|[0-1]|-|Non signé 8 bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Paramètre</td><td>Valeur par défaut</td><td>Plage</td><td>Indice de conversion</td><td>Type de données</td></tr>
+<tr><td>8-01 Type contrôle</td><td>[0] Digital. et mot ctrl.</td><td>[0-2]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-02 Source mot de contrôle</td><td>[0] FC RS485</td><td>[0-4]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-03 Mot de ctrl.Action dépas.tps</td><td>1</td><td>0.1-18000</td><td>-1</td><td>Uint32</td></tr>
+<tr><td>8-04 Mot de ctrl.Fonct.dépas.tps</td><td>[0] Inactif</td><td>[0-10]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-05 Fonction fin dépass.tps.</td><td>[0] Maintien proc.</td><td>[0-1]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-06 Reset dépas. temps</td><td>[0] Pas de reset</td><td>[0-1]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-07 Activation diagnostic</td><td>[0] Inactif</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-10 Profil mot contrôle</td><td>[0] Profil FC</td><td>[0-x]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-13 Mot état configurable</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-50 Sélect.roue libre</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-51 Sélect. arrêt rapide</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-52 Sélect.frein CC</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-53 Sélect.dém.</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-54 Sélect.Invers.</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-55 Sélect.proc.</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-56 Sélect. réf. par défaut</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-90 Vitesse Bus Jog 1</td><td>100 tr/min</td><td>0-4-13 Vit.mot., limite supér. [tr/min]</td><td>67</td><td>Uint16</td></tr>
+<tr><td>8-91 Vitesse Bus Jog 2</td><td>200 tr/min</td><td>0-4-13 Vit.mot., limite supér. [tr/min]</td><td>67</td><td>Uint16</td></tr>
+<tr><td>12-00 Attribution adresse IP</td><td>[20] *Depuis ID nœud</td><td>-</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-01 Adresse IP</td><td>192.168.100.xxx</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-02 Masque sous-réseau</td><td>255.255.255.0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-03 Passerelle par défaut</td><td>0.0.0.0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-08 Nom d'hôte</td><td></td><td>-</td><td>-</td><td>Chaîne</td></tr>
+<tr><td>12-09 Adresse physique</td><td>00:1B:08:00:00:00</td><td>-</td><td>-</td><td>Chaîne visible 17</td></tr>
+<tr><td>12-10 État lien</td><td>[0] Pas de lien</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-11 Durée lien</td><td>00:00:00:00</td><td>-</td><td>-</td><td>Diff. de temps avec date</td></tr>
+<tr><td>12-12 Négociation auto</td><td>[1] Actif</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-13 Vitesse lien</td><td>[2] 100 Mbps</td><td>[0-2]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-14 Lien duplex</td><td>[0] Semi-duplex</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-20 Instance de ctrl</td><td>Dépend de l'application</td><td>0-255</td><td></td><td></td></tr>
+<tr><td>12-21 Proc./Ecrit.config.données</td><td>Dépend de l'application</td><td></td><td></td><td></td></tr>
+<tr><td>12-22 Proc./Lect.config.données</td><td>16</td><td></td><td>1-32</td><td></td></tr>
+<tr><td>12-23 Process Data Config Write Size</td><td>16</td><td></td><td>1-32</td><td></td></tr>
+<tr><td>12-24 Process Data Config Read Size</td><td>0</td><td>0-4294967295</td><td></td><td></td></tr>
+<tr><td>12-28 Stock.val.données</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-29 Toujours stocker</td><td>[0] Inactif</td><td></td><td></td><td></td></tr>
+<tr><td>12-60 Node ID</td><td>[1]</td><td>[0-240]</td><td></td><td>Non signé 8 bits</td></tr>
+<tr><td>12-62 SDO Timeout</td><td>30000</td><td>[0-65535]</td><td></td><td>Non signé 16 bits</td></tr>
+<tr><td>12-63 Basic Ethernet Timeout</td><td>[5000000]</td><td>[0-4294967296]</td><td></td><td>Non signé 32 bits</td></tr>
+<tr><td>12-66 Threshold</td><td>[15]</td><td>[0-4294967296]</td><td></td><td>Non signé 32 bits</td></tr>
+<tr><td>12-67 Threshold Counters</td><td>[0]</td><td>[0-4294967296]</td><td></td><td>Non signé 32 bits</td></tr>
+<tr><td>12-68 Cumulative Counters</td><td>[0]</td><td>[0-4294967296]</td><td></td><td>Non signé 32 bits</td></tr>
+<tr><td>12-80 Serveur FTP</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-81 Serveur HTTP</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-82 Service SMTP</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-89 Port canal fiche transparent</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-90 Diagnostic câble</td><td>[0] Inactif</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+</table>
+</div>
 
 <span id="page-49"></span>
 
-|Paramètre|Valeur par défaut|Plage|Indice de<br>conversion|Type de données|
-|---|---|---|---|---|
-|12-91 Auto Cross Over|[0] Activé (démarrage<br>possible)|[0-1]|-|Non signé 8 bits|
-|12-93 Longueur erreur câble|0|0-200|0|Non signé 16 bits|
-|12-98 Compteurs interface|0|0-65535|-|Non signé 16 bits|
-|12-99 Compteurs médias|0|0-65535|-|Non signé 16 bits|
-|16-84 Impulsion démarrage|0|0-FFFF|0|V2|
-|16-90 Mot d'alarme|0|0-FFFF|0|Uint32|
-|16-92 Mot avertis.|0|0-FFFF|0|Uint32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Paramètre</td><td>Valeur par défaut</td><td>Plage</td><td>Indice de conversion</td><td>Type de données</td></tr>
+<tr><td>12-91 Auto Cross Over</td><td>[0] Activé (démarrage possible)</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-93 Longueur erreur câble</td><td>0</td><td>0-200</td><td>0</td><td>Non signé 16 bits</td></tr>
+<tr><td>12-98 Compteurs interface</td><td>0</td><td>0-65535</td><td>-</td><td>Non signé 16 bits</td></tr>
+<tr><td>12-99 Compteurs médias</td><td>0</td><td>0-65535</td><td>-</td><td>Non signé 16 bits</td></tr>
+<tr><td>16-84 Impulsion démarrage</td><td>0</td><td>0-FFFF</td><td>0</td><td>V2</td></tr>
+<tr><td>16-90 Mot d'alarme</td><td>0</td><td>0-FFFF</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-92 Mot avertis.</td><td>0</td><td>0-FFFF</td><td>0</td><td>Uint32</td></tr>
+</table>
+</div>
 
 Tableau 7.1 Paramètres spécifiques
 

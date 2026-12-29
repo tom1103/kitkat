@@ -35,26 +35,31 @@ IMPORTANT: To ensure that outgoing IP packets are routed correctly, configure th
 
 **Table 24: IPv4 Settings**
 
-|**Function**|**Value**|**Description**|
-|---|---|---|
-|Interface X1/X2 MAC<br>address|00:1B:08: xx:xx:xx|The MAC address of interface X1/X2. The value is read-only.|
-|IPv4 addressing|Disable|Only link-local IP address in the 169.254.xxx.xxx range is active.|
-|method|Static IP|A static IP address is entered manually.|
-||Automatic|IP address is assigned via a DHCP or BOOTP server.|
-|Requested IPv4 ad-|xxx.xxx.xxx.xxx|IfAutomaticis selected as the IPv4 addressing method and no DHCP/|
-|dress||BOOTP server is present, the X1/X2 interface automatically configures<br>an IP address and subnet mask in the 169.254.xxx.xxx range.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Interface X1/X2 MAC address</td><td>00:1B:08: xx:xx:xx</td><td>The MAC address of interface X1/X2. The value is read-only.</td></tr>
+<tr><td rowspan="3">IPv4 addressing method</td><td>Disable</td><td>Only link-local IP address in the 169.254.xxx.xxx range is active.</td></tr>
+<tr><td>Static IP</td><td>A static IP address is entered manually.</td></tr>
+<tr><td>Automatic</td><td>IP address is assigned via a DHCP or BOOTP server.</td></tr>
+<tr><td>Requested IPv4 ad-dress</td><td>xxx.xxx.xxx.xxx</td><td>If Automatic is selected as the IPv4 addressing method and no DHCP/BOOTP server is present, the X1/X2 interface automatically configures an IP address and subnet mask in the 169.254.xxx.xxx range.</td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 
 **Table 24: IPv4 Settings -** (continued)
 
-|**Function**|**Value**|**Description**|
-|---|---|---|
-|Requested IPv4 sub-<br>net mask|xxx.xxx.xxx.xxx|The requested IPv4 subnet mask for the interface.|
-|Requested IPv4 gate-<br>way address|xxx.xxx.xxx.xxx|Requested IPv4 gateway address for the interface.|
-|Enable ACD|Enable|Request to enable or disable Address Conflict Detection for the inter-|
-||Disable (default)|face.<br>The change does not take effect before a power cycle is performed. If<br>no conflicts are detected, ACD activity shows 0. If an address conflict oc-<br>curs, the ACD activity shows 1, and the IPv4 interface reverts to an auto-<br>matically assigned IP address in the 169.254.xxx.xxx range.|
-|DNS server 1, 2|xxx.xxx.xxx.xxx|The user-requested Domain Name Server 1 for the interface (for manual<br>IP addressing mode only).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Requested IPv4 sub-net mask</td><td>xxx.xxx.xxx.xxx</td><td>The requested IPv4 subnet mask for the interface.</td></tr>
+<tr><td>Requested IPv4 gate-way address</td><td>xxx.xxx.xxx.xxx</td><td>Requested IPv4 gateway address for the interface.</td></tr>
+<tr><td rowspan="2">Enable ACD</td><td>Enable</td><td rowspan="2">Request to enable or disable Address Conflict Detection for the inter-face.<br>The change does not take effect before a power cycle is performed. If no conflicts are detected, ACD activity shows 0. If an address conflict oc-curs, the ACD activity shows 1, and the IPv4 interface reverts to an auto-matically assigned IP address in the 169.254.xxx.xxx range.</td></tr>
+<tr><td>Disable (default)</td></tr>
+<tr><td>DNS server 1, 2</td><td>xxx.xxx.xxx.xxx</td><td>The user-requested Domain Name Server 1 for the interface (for manual IP addressing mode only).</td></tr>
+</table>
+</div>
 
 **Table 25: Ethernet Port Configuration (X1/X2)**
 
@@ -75,26 +80,32 @@ IMPORTANT: To ensure that outgoing IP packets are routed correctly, configure th
 
 **Table 26: BACnet Interface Parameters**
 
-|**Parameter**<br>**index**|**Parameter**<br>**name**|**Parameter**<br>**number**|**Default**<br>**value**|**Setting for**<br>**BACnet**|**Minimum**<br>**value**|**Maximum**<br>**value**|**Unit**|
-|---|---|---|---|---|---|---|---|
-|10.3.7.2.1|Device<br>Instance|7100|1|1|1|4194303|–|
-|10.3.7.2.4|I-AM Service|7103|Send at<br>Power-up|Send at<br>Power-up|0|1|–|
-|10.3.7.2.6|APDU<br>Segment<br>Timeout|7105|5000|5000|3000|10000|ms|
-|10.3.7.2.7|APDU<br>Timeout|7106|6000|6000|5000|65535|ms|
-|10.3.7.2.8|Number Of<br>APDU Retries|7109|3|3|0|255|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th><th><strong>Default value</strong></th><th><strong>Setting for BACnet</strong></th><th><strong>Minimum value</strong></th><th><strong>Maximum value</strong></th><th><strong>Unit</strong></th></tr>
+<tr><td>10.3.7.2.1</td><td>Device Instance</td><td>7100</td><td>1</td><td>1</td><td>1</td><td>4194303</td><td>–</td></tr>
+<tr><td>10.3.7.2.4</td><td>I-AM Service</td><td>7103</td><td>Send at Power-up</td><td>Send at Power-up</td><td>0</td><td>1</td><td>–</td></tr>
+<tr><td>10.3.7.2.6</td><td>APDU Segment Timeout</td><td>7105</td><td>5000</td><td>5000</td><td>3000</td><td>10000</td><td>ms</td></tr>
+<tr><td>10.3.7.2.7</td><td>APDU Timeout</td><td>7106</td><td>6000</td><td>6000</td><td>5000</td><td>65535</td><td>ms</td></tr>
+<tr><td>10.3.7.2.8</td><td>Number Of APDU Retries</td><td>7109</td><td>3</td><td>3</td><td>0</td><td>255</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
 **Table 26: BACnet Interface Parameters -** (continued)
 
-|**Parameter**<br>**index**|**Parameter**<br>**name**|**Parameter**<br>**number**|**Default**<br>**value**|**Setting for**<br>**BACnet**|**Minimum**<br>**value**|**Maximum**<br>**value**|**Unit**|
-|---|---|---|---|---|---|---|---|
-|10.3.7.2.9|Daylight<br>Saving<br>Status|7107|False|False<br>(Unchecked)|False|True|–|
-|10.3.7.2.10|UTC Offset|7110|0|0|-1440|1440|min|
-|10.3.7.2.12|BACnet<br>Password|7112|Empty|–|–|–|–|
-|10.3.7.2.13|BACnet/IP<br>UDP Port|7113|47808|47808|47808|65535|–|
-|10.3.7.2.14|BACnet<br>Connection<br>Timeout|6448|60.00|60.00|10.00|18000.00|s|
-|10.3.7.2.16|BACnet<br>Timeout<br>Response|4587|Info|Info|1|10|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th><th><strong>Default value</strong></th><th><strong>Setting for BACnet</strong></th><th><strong>Minimum value</strong></th><th><strong>Maximum value</strong></th><th><strong>Unit</strong></th></tr>
+<tr><td>10.3.7.2.9</td><td>Daylight Saving Status</td><td>7107</td><td>False</td><td>False (Unchecked)</td><td>False</td><td>True</td><td>–</td></tr>
+<tr><td>10.3.7.2.10</td><td>UTC Offset</td><td>7110</td><td>0</td><td>0</td><td>-1440</td><td>1440</td><td>min</td></tr>
+<tr><td>10.3.7.2.12</td><td>BACnet Password</td><td>7112</td><td>Empty</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>10.3.7.2.13</td><td>BACnet/IP UDP Port</td><td>7113</td><td>47808</td><td>47808</td><td>47808</td><td>65535</td><td>–</td></tr>
+<tr><td>10.3.7.2.14</td><td>BACnet Connection Timeout</td><td>6448</td><td>60.00</td><td>60.00</td><td>10.00</td><td>18000.00</td><td>s</td></tr>
+<tr><td>10.3.7.2.16</td><td>BACnet Timeout Response</td><td>4587</td><td>Info</td><td>Info</td><td>1</td><td>10</td><td>–</td></tr>
+</table>
+</div>
 
 2. Configure the parameters for enabling the drive to respond to commands from the BACnet/IP client.
 
@@ -104,34 +115,40 @@ IMPORTANT: To ensure that outgoing IP packets are routed correctly, configure th
 
 **Table 27: BACnet/IP Response Parameters**
 
-|**Parameter index**|**Parameter name**|**Default value**|**Setting for BACnet**|
-|---|---|---|---|
-|5.5.2.1|Control Place<br>Selection|Advanced Control|Advanced Control/Fieldbus Control|
-|5.5.2.7|Fieldbus Speed<br>Reference Source|Fieldbus Reference,<br>None|Fieldbus Reference, None|
-|5.5.4.1.2|Fieldbus Speed<br>Reference Logic|Source 1|Source 1|
-|5.5.6.1.1|Advanced Start Input|Fieldbus Start, Inte-<br>grated I/O T13 Digital<br>Input|Fieldbus Start|
-|5.5.6.1.2|Advanced Start Logic|OR|Source 1|
-|5.5.6.1.3|Advanced Start<br>Backward Input|False, False|False, False|
-|5.5.6.1.4|Advanced Start<br>Backward Logic|Source 1|Source 1|
-|5.5.6.1.5|Advanced Stop Inverse<br>Input|Fieldbus stop, True|Fieldbus stop, True|
-|5.5.6.1.6|Advanced Stop Inverse<br>Logic|Source 1|Source 1|
-|5.5.6.1.7|Advanced Coast<br>Inverse Input|Fieldbus coast, True|Fieldbus coast, True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Default value</strong></th><th><strong>Setting for BACnet</strong></th></tr>
+<tr><td>5.5.2.1</td><td>Control Place Selection</td><td>Advanced Control</td><td>Advanced Control/Fieldbus Control</td></tr>
+<tr><td>5.5.2.7</td><td>Fieldbus Speed Reference Source</td><td>Fieldbus Reference, None</td><td>Fieldbus Reference, None</td></tr>
+<tr><td>5.5.4.1.2</td><td>Fieldbus Speed Reference Logic</td><td>Source 1</td><td>Source 1</td></tr>
+<tr><td>5.5.6.1.1</td><td>Advanced Start Input</td><td>Fieldbus Start, Inte-grated I/O T13 Digital Input</td><td>Fieldbus Start</td></tr>
+<tr><td>5.5.6.1.2</td><td>Advanced Start Logic</td><td>OR</td><td>Source 1</td></tr>
+<tr><td>5.5.6.1.3</td><td>Advanced Start Backward Input</td><td>False, False</td><td>False, False</td></tr>
+<tr><td>5.5.6.1.4</td><td>Advanced Start Backward Logic</td><td>Source 1</td><td>Source 1</td></tr>
+<tr><td>5.5.6.1.5</td><td>Advanced Stop Inverse Input</td><td>Fieldbus stop, True</td><td>Fieldbus stop, True</td></tr>
+<tr><td>5.5.6.1.6</td><td>Advanced Stop Inverse Logic</td><td>Source 1</td><td>Source 1</td></tr>
+<tr><td>5.5.6.1.7</td><td>Advanced Coast Inverse Input</td><td>Fieldbus coast, True</td><td>Fieldbus coast, True</td></tr>
+</table>
+</div>
 
 <span id="page-36"></span>
 
 **Table 27: BACnet/IP Response Parameters - (continued)**
 
-|**Parameter index**|**Parameter name**|**Default value**|**Setting for BACnet**|
-|---|---|---|---|
-|5.5.6.1.8|Advanced Coast<br>Inverse Logic|Source 1|Source 1|
-|5.5.6.1.9|Advanced Reversing<br>Input|Fieldbus reverse, False|Fieldbus reverse, False|
-|5.5.6.1.10|Advanced Reverse<br>Logic|OR|OR|
-|5.5.6.1.11|Advanced Reset Input|Fieldbus reset, Inte-<br>grated I/O T17 Digital<br>Input|Fieldbus reset, Integrated I/O T17 Digital Input|
-|5.5.6.1.13|Advanced Start Mode|State High Start|State High Start|
-|5.5.6.1.15|Fieldbus CTW Feature<br>Bits|Enabled|Enabled|
-|5.5.6.2.1|Adv. Speed Reference<br>Source|Fieldbus reference,<br>Reference 1 input|Fieldbus reference|
-|5.5.6.2.2|Adv. Speed Reference<br>Logic|Sum|Source 1|
-|5.5.6.2.3|Adv. Speed Reference<br>Toggle Input|False|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Default value</strong></th><th><strong>Setting for BACnet</strong></th></tr>
+<tr><td>5.5.6.1.8</td><td>Advanced Coast Inverse Logic</td><td>Source 1</td><td>Source 1</td></tr>
+<tr><td>5.5.6.1.9</td><td>Advanced Reversing Input</td><td>Fieldbus reverse, False</td><td>Fieldbus reverse, False</td></tr>
+<tr><td>5.5.6.1.10</td><td>Advanced Reverse Logic</td><td>OR</td><td>OR</td></tr>
+<tr><td>5.5.6.1.11</td><td>Advanced Reset Input</td><td>Fieldbus reset, Inte-grated I/O T17 Digital Input</td><td>Fieldbus reset, Integrated I/O T17 Digital Input</td></tr>
+<tr><td>5.5.6.1.13</td><td>Advanced Start Mode</td><td>State High Start</td><td>State High Start</td></tr>
+<tr><td>5.5.6.1.15</td><td>Fieldbus CTW Feature Bits</td><td>Enabled</td><td>Enabled</td></tr>
+<tr><td>5.5.6.2.1</td><td>Adv. Speed Reference Source</td><td>Fieldbus reference, Reference 1 input</td><td>Fieldbus reference</td></tr>
+<tr><td>5.5.6.2.2</td><td>Adv. Speed Reference Logic</td><td>Sum</td><td>Source 1</td></tr>
+<tr><td>5.5.6.2.3</td><td>Adv. Speed Reference Toggle Input</td><td>False</td><td>False</td></tr>
+</table>
+</div>
 
 Ü The BMS detects the device. Start Logic and Stop Logic are assigned automatically as Fieldbus Start and Fieldbus Stop if Fieldbus Control is selected as the control place.
 

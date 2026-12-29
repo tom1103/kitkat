@@ -8,9 +8,12 @@ Les câbles de commande doivent être blindés et le blindage doit être relié 
 
 Pour une mise à la terre correcte des câbles de commande, voir Illustration 10.4.
 
-|**Borne**|**Fonction**|
-|---|---|
-|81, 82|Bornes de résistance de freinage|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>81, 82</td><td>Bornes de résistance de freinage</td></tr>
+</table>
+</div>
 
 **Tableau 10.4 Bornes de résistance de freinage**
 
@@ -62,50 +65,56 @@ Les connexions sont faites aux options concernées de la carte de commande. Voir
 
 L’Illustration 10.6 présente les connecteurs de variateur amovibles. Les fonctions des bornes et leurs réglages par défaut sont résumés du Tableau 10.5 au Tableau 10.7.
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|61|–|–|Filtre RC intégré pour<br>la connexion du<br>blindage de câble en<br>cas de problèmes de<br>CEM.|
-|68 (+)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|Interface RS485. Un<br>commutateur (BUS<br>TER.) est prévu sur la|
-|69 (-)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|carte de commande<br>pour la résistance de<br>terminaison du bus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>61</td><td>–</td><td>–</td><td>Filtre RC intégré pour la connexion du blindage de câble en cas de problèmes de CEM.</td></tr>
+<tr><td>68 (+)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td><td rowspan="2">Interface RS485. Un commutateur (BUS TER.) est prévu sur la carte de commande pour la résistance de terminaison du bus.</td></tr>
+<tr><td>69 (-)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 10.5 Descriptions des bornes de communication série**
 
 <span id="page-154"></span>
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|**Borne**|**Paramètre**||**Réglage**<br>**par défaut**||**Description**||
-|---|---|---|---|---|---|---|---|---|---|---|
-|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|53<br>54<br>55|Groupe de<br>paramètres 6-1*<br>Entrée ANA 1<br>Groupe de<br>paramètres 6-2*<br>Entrée ANA 2<br>–||Référence<br>Retour|–|Entrée analogique.<br>Pour tension ou<br>courant. Sélectionner<br>mA ou V par les<br>commutateurs A53 et<br>A54.<br>Commun des entrées<br>analogiques||
+|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**||**Description**|
+|---|---|---|---|---|---|---|---|---|
+|12, 13|–|+24 V CC|Tension d’alimen-<br>tation 24 V CC des<br>entrées digitales et<br>des transformateurs<br>externes. Le courant<br>de sortie maximal est<br>de 200 mA pour<br>toutes les charges de<br>24 V.|53<br>54<br>55|Groupe de<br>paramètres 6-1*<br>Entrée ANA 1<br>Groupe de<br>paramètres 6-2*<br>Entrée ANA 2<br>–|Référence<br>Retour|–|Entrée analogique.<br>Pour tension ou<br>courant. Sélectionner<br>mA ou V par les<br>commutateurs A53 et<br>A54.<br>Commun des entrées<br>analogiques|
 
 **Tableau 10.7 Descriptions des bornes d’entrée/sortie analogique**
 
-|18|Paramétre 5-10<br>E.digit.born.18|[8]<br>Démarrage|Entrées digitales.||||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|19|Paramétre 5-11|[10]||**Bornes des relais**|||||||
-|32|E.digit.born.19<br>Paramétre 5-14<br>E.digit.born.32|[0] Inactif<br>Inversion||RELAY 1||RELAY 2||||130BF156 10|
-|33|Paramétre 5-15<br>E.digit.born.33|[0] Inactif||01    02    03<br>**Illustration 10.8 Bornes des relais 1 et 2**||04    05    06|||||
-|27|Paramétre 5-12<br>E.digit.born.27|[2] Lâchage Pour entrée ou sortie|digitale. Le réglage||||||||
-|29|Paramétre 5-13|[14] Jogging|par défaut est Entrée.||||||||
+|18|Paramétre 5-10<br>E.digit.born.18|[8]<br>Démarrage|Entrées digitales.||||
+|---|---|---|---|---|---|---|
+|19|Paramétre 5-11|[10]||**Bornes des relais**|||
+|32|E.digit.born.19<br>Paramétre 5-14<br>E.digit.born.32|[0] Inactif<br>Inversion||RELAY 1|RELAY 2|130BF156 10|
+|33|Paramétre 5-15<br>E.digit.born.33|[0] Inactif||01    02    03<br>**Illustration 10.8 Bornes des relais 1 et 2**|04    05    06||
+|27|Paramétre 5-12<br>E.digit.born.27|[2] Lâchage Pour entrée ou sortie|digitale. Le réglage||||
+|29|Paramétre 5-13|[14] Jogging|par défaut est Entrée.||||
 
 - Relais 1 et 2. L’emplacement dépend de la configuration du variateur. Se reporter au manuel d’utilisation.
 
-||E.digit.born.29||||||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|20|–|–|Borne commune pour<br>les entrées digitales||||||||
+||E.digit.born.29|||
+|---|---|---|---|
+|20|–|–|Borne commune pour<br>les entrées digitales|
 
 - Bornes sur un équipement intégré en option. Voir les instructions fournies avec l’équipement optionnel.
 
-||||et potentiel de 0 V<br>pour l’alimentation<br>24 V.||||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>n’est pas utilisée, un<br>cavalier est nécessaire<br>entre la borne 12 (ou<br>13) et la borne 37.<br>Cela permet au<br>variateur de<br>fonctionner avec les<br>valeurs de program-<br>mation par défaut.|**Borne**<br>01, 02, 03<br>04, 05, 06<br>**Tableau 10.8 Descriptions des bornes de relais**|**Paramètre**<br>Paramétre 5-40<br>Fonction relais<br>[0]<br>Paramétre 5-40<br>Fonction relais<br>[1]||**Réglage**<br>**par défaut**<br>[0] Inactif<br>[0] Inactif||**Description**<br>Sortie relais RT. Pour<br>tension CA ou CC et<br>des charges résistives<br>ou inductives.||
+||||et potentiel de 0 V<br>pour l’alimentation<br>24 V.|||||
+|---|---|---|---|---|---|---|---|
+|37|–|STO|Lorsque la fonction-<br>nalité STO en option<br>n’est pas utilisée, un<br>cavalier est nécessaire<br>entre la borne 12 (ou<br>13) et la borne 37.<br>Cela permet au<br>variateur de<br>fonctionner avec les<br>valeurs de program-<br>mation par défaut.|**Borne**<br>01, 02, 03<br>04, 05, 06<br>**Tableau 10.8 Descriptions des bornes de relais**|**Paramètre**<br>Paramétre 5-40<br>Fonction relais<br>[0]<br>Paramétre 5-40<br>Fonction relais<br>[1]|**Réglage**<br>**par défaut**<br>[0] Inactif<br>[0] Inactif|**Description**<br>Sortie relais RT. Pour<br>tension CA ou CC et<br>des charges résistives<br>ou inductives.|
 
 ![](../_img/p0154-05.png){width=305px}
 
 **Tableau 10.6 Descriptions des bornes d’entrée/sortie digitale**
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|39|–|–|Commune à la sortie<br>analogique.|
-|42|Paramétre 6-50<br>S.born.42|[0] Inactif|Sortie analogique<br>programmable. 0-20<br>mA ou 4-20 mA à un<br>maximum de 500Ω.|
-|50|–|+10 V CC|Tension d’alimen-<br>tation analogique de<br>10 V CC pour un<br>potentiomètre ou une<br>thermistance. 15 mA<br>maximum.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>39</td><td>–</td><td>–</td><td>Commune à la sortie analogique.</td></tr>
+<tr><td>42</td><td>Paramétre 6-50 S.born.42</td><td>[0] Inactif</td><td>Sortie analogique programmable. 0-20 mA ou 4-20 mA à un maximum de 500 Ω.</td></tr>
+<tr><td>50</td><td>–</td><td>+10 V CC</td><td>Tension d’alimen-tation analogique de 10 V CC pour un potentiomètre ou une thermistance. 15 mA maximum.</td></tr>
+</table>
+</div>
 
 <span id="page-155"></span>

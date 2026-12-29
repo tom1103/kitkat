@@ -40,11 +40,14 @@ Deux définitions différentes pour le temps de montée tr sont utilisées en pr
 
 (Pour les valeurs dU/dt, du temps de montée, d'Upointe avec différentes longueurs de câble, consulter le Manuel de configuration du variateur.)
 
-|Puissance moteur [kW]|Zm [Ω]|Γ|
-|---|---|---|
-|<3,7|2000 - 5000|0,95|
-|90|800|0,82|
-|355|400|0,6|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Puissance moteur [kW]</td><td>Zm [Ω]</td><td>Γ</td></tr>
+<tr><td>&lt;3,7</td><td>2000 - 5000</td><td>0,95</td></tr>
+<tr><td>90</td><td>800</td><td>0,82</td></tr>
+<tr><td>355</td><td>400</td><td>0,6</td></tr>
+</table>
+</div>
 
 Pour obtenir les valeurs approximatives des longueurs de câble et des tensions qui ne sont pas mentionnées ci-après, utiliser les règles empiriques suivantes :
 
@@ -186,15 +189,18 @@ Illustration 3.8 Bruit par conduction sur ligne secteur, filtre sinus
 
 Le Tableau 3.2 montre une comparaison des performances des filtres dU/dt, sinus et HF-CM. Il peut être utilisé pour déterminer quel filtre convient à une application donnée.
 
-|Critères de<br>performance|Filtres dU/dt|Filtres sinus|Filtres en mode commun haute<br>fréquence|
-|---|---|---|---|
-|Contrainte sur<br>l'isolation du moteur|Un câble d'une longueur max. de<br>150 m (blindé ou non) est conforme<br>aux exigences de la norme<br>CEI 60034-17<sup>1</sup>(moteurs à usage<br>général). Au-dessus de cette<br>longueur, le risque d' "impulsion<br>double" (deux fois la tension du<br>secteur) augmente.|Fournit une tension sinusoïdale entre<br>phases aux bornes du moteur.<br>Conforme aux exigences des normes<br>CEI 60034-17<sup>1</sup>et NEMA-MG1 pour les<br>moteurs à usage général avec câbles<br>jusqu'à 500 m (1000 m pour VLT avec<br>châssis de taille D et plus).|Ne réduit pas les contraintes sur<br>l'isolation du moteur|
-|Contrainte sur les<br>paliers du moteur|Légèrement réduite, uniquement<br>dans les moteurs de forte<br>puissance.|Réduit les courants de paliers liés aux<br>courants de circulation. Ne réduit pas<br>les courants en mode commun<br>(courants de l'arbre).|Réduit les contraintes sur les paliers en<br>limitant les courants en mode commun<br>haute fréquence|
-|Performances CEM|Élimine le bruit du câble du moteur.<br>Ne change pas la classe d'émission.<br>Ne permet pas d'utiliser des câbles<br>moteur plus longs que la longueur<br>spécifiée pour le filtre RFI intégré<br>du variateur de fréquence.|Élimine le bruit du câble du moteur. Ne<br>change pas la classe d'émission. Ne<br>permet pas d'utiliser des câbles moteur<br>plus longs que la longueur spécifiée<br>pour le filtre RFI intégré du variateur de<br>fréquence.|Réduit les émissions haute fréquence<br>(supérieures à 1 MHz). Ne change pas la<br>classe d'émission du filtre RFI. Ne<br>permet pas d'utiliser des câbles moteur<br>plus longs que la longueur spécifiée<br>pour le variateur de fréquence.|
-|Longueur du câble<br>moteur max. :|100 m ... 150 m<br>Avec performance CEM garantie :<br>150 m blindé.<br>Sans performance CEM garantie :<br>150 m non blindé.|Avec performance CEM garantie : 150 m<br>blindé et 300 m non blindé.<br>Sans performance CEM garantie :<br>jusqu'à 500 m (1000 m pour VLT avec<br>châssis de taille D etplus)|150 m blindé (châssis de taille A, B, C),<br>300 m blindé (châssis de taille D, E, F),<br>300 m non blindé|
-|Bruit acoustique de<br>commutation du<br>moteur|N'élimine pas le bruit acoustique de<br>commutation du moteur.|Élimine le bruit acoustique de<br>commutation du moteur causé par<br>magnétostriction.|N'élimine pas le bruit acoustique de<br>commutation du moteur.|
-|Taille relative|15-50 % (en fonction de la<br>puissance)|100%|5 - 15%|
-|Chute de tension|0,5 %|4-10%|aucune|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Critères de performance</td><td>Filtres dU/dt</td><td>Filtres sinus</td><td>Filtres en mode commun haute fréquence</td></tr>
+<tr><td>Contrainte sur l'isolation du moteur</td><td>Un câble d'une longueur max. de 150 m (blindé ou non) est conforme aux exigences de la norme<br>CEI 60034-17<sup>1</sup> (moteurs à usage général). Au-dessus de cette longueur, le risque d' "impulsion double" (deux fois la tension du secteur) augmente.</td><td>Fournit une tension sinusoïdale entre phases aux bornes du moteur. Conforme aux exigences des normes CEI 60034-17<sup>1</sup> et NEMA-MG1 pour les moteurs à usage général avec câbles jusqu'à 500 m (1000 m pour VLT avec châssis de taille D et plus).</td><td>Ne réduit pas les contraintes sur l'isolation du moteur</td></tr>
+<tr><td>Contrainte sur les paliers du moteur</td><td>Légèrement réduite, uniquement dans les moteurs de forte puissance.</td><td>Réduit les courants de paliers liés aux courants de circulation. Ne réduit pas les courants en mode commun (courants de l'arbre).</td><td>Réduit les contraintes sur les paliers en limitant les courants en mode commun haute fréquence</td></tr>
+<tr><td>Performances CEM</td><td>Élimine le bruit du câble du moteur. Ne change pas la classe d'émission. Ne permet pas d'utiliser des câbles moteur plus longs que la longueur spécifiée pour le filtre RFI intégré du variateur de fréquence.</td><td>Élimine le bruit du câble du moteur. Ne change pas la classe d'émission. Ne permet pas d'utiliser des câbles moteur plus longs que la longueur spécifiée pour le filtre RFI intégré du variateur de fréquence.</td><td>Réduit les émissions haute fréquence (supérieures à 1 MHz). Ne change pas la classe d'émission du filtre RFI. Ne permet pas d'utiliser des câbles moteur plus longs que la longueur spécifiée pour le variateur de fréquence.</td></tr>
+<tr><td>Longueur du câble moteur max. :</td><td>100 m ... 150 m<br>Avec performance CEM garantie : 150 m blindé.<br>Sans performance CEM garantie : 150 m non blindé.</td><td>Avec performance CEM garantie : 150 m blindé et 300 m non blindé.<br>Sans performance CEM garantie : jusqu'à 500 m (1000 m pour VLT avec châssis de taille D et plus)</td><td>150 m blindé (châssis de taille A, B, C), 300 m blindé (châssis de taille D, E, F), 300 m non blindé</td></tr>
+<tr><td>Bruit acoustique de commutation du moteur</td><td>N'élimine pas le bruit acoustique de commutation du moteur.</td><td>Élimine le bruit acoustique de commutation du moteur causé par magnétostriction.</td><td>N'élimine pas le bruit acoustique de commutation du moteur.</td></tr>
+<tr><td>Taille relative</td><td>15-50 % (en fonction de la puissance)</td><td>100%</td><td>5 - 15%</td></tr>
+<tr><td>Chute de tension</td><td>0,5 %</td><td>4-10%</td><td>aucune</td></tr>
+</table>
+</div>
 
 Tableau 3.2 Comparaison des filtres dU/dt et sinus
 

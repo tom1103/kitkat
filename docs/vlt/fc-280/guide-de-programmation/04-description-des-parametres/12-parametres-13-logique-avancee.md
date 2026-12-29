@@ -6,86 +6,93 @@
 |[0]*<br>Off|Désactive le contrôleur logique avancé.|
 |[1]<br>On|Active le contrôleur logique avancé.|
 
-|**13-01  Start Event**||
-|---|---|
-|Sélectionner<br>logique ava<br>**Option:**|la condition (VRAI ou FAUX) qui active le contrôleur<br>ncé.<br>**Fonction:**|
-|[0]|False|
-|[1]|True|
-|[2]|Running|
-|[3]|In range|
-|[4]|On reference|
-|[7]|Out of current range|
-|[8]|Below I low|
-|[9]|Above I high|
-|[16]|Thermal warning|
-|[17]|Mains out of range|
-|[18]|Reversing|
-|[19]|Warning|
-|[20]|Alarm (trip)|
-|[21]|Alarm (trip lock)|
-|[22]|Comparator 0|
-|[23]|Comparator 1|
-|[24]|Comparator 2|
-|[25]|Comparator 3|
-|[26]|Logic rule 0|
-|[27]|Logic rule 1|
-|[28]|Logic rule 2|
-|[29]|Logic rule 3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>13-01 Start Event</strong></th></tr>
+<tr><td colspan="3">Sélectionner la condition (VRAI ou FAUX) qui active le contrôleur logique avancé.<br><strong>Option: Fonction:</strong></td></tr>
+<tr><td>[0]</td><td>False</td><td></td></tr>
+<tr><td>[1]</td><td>True</td><td></td></tr>
+<tr><td>[2]</td><td>Running</td><td></td></tr>
+<tr><td>[3]</td><td>In range</td><td></td></tr>
+<tr><td>[4]</td><td>On reference</td><td></td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td></td></tr>
+<tr><td>[8]</td><td>Below I low</td><td></td></tr>
+<tr><td>[9]</td><td>Above I high</td><td></td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td></td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td></td></tr>
+<tr><td>[18]</td><td>Reversing</td><td></td></tr>
+<tr><td>[19]</td><td>Warning</td><td></td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td></td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td></td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td></td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td></td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
+</table>
+</div>
 
-|**13-01  Start Event**||
-|---|---|
-|Sélectionner|la condition (VRAI ou FAUX) qui active le contrôleur|
-|<br>logique avan|<br>cé.|
-|**Option:**|**Fonction:**|
-|[33]|Digital input DI18|
-|[34]|Digital input DI19|
-|[35]|Digital input DI27|
-|[36]|Digital input DI29|
-|[39]*|Start command|
-|[40]|Drive stopped|
-|[42]|Auto Reset Trip|
-|[50]|Comparator 4|
-|[51]|Comparator 5|
-|[60]|Logic rule 4|
-|[61]|Logic rule 5|
-|[83]|Broken Belt|
-|**13-02  Stop**|**Event**|
-|Sélectionner|la condition (vrai ou faux) qui désactive le|
-|contrôleur logique avancé.||
-|**Option:**|**Fonction:**|
-|[0]|False|
-|[1]|True|
-|[2]|Running|
-|[3]|In range|
-|[4]|On reference|
-|[7]|Out of current range|
-|[8]|Below I low|
-|[9]|Above I high|
-|[16]|Thermal warning|
-|[17]|Mains out of range|
-|[18]|Reversing|
-|[19]|Warning|
-|[20]|Alarm (trip)|
-|[21]|Alarm (trip lock)|
-|[22]|Comparator 0|
-|[23]|Comparator 1|
-|[24]|Comparator 2|
-|[25]|Comparator 3|
-|[26]|Logic rule 0|
-|[27]|Logic rule 1|
-|[28]|Logic rule 2|
-|[29]|Logic rule 3|
-|[30]|SL Time-out 0|
-|[31]|SL Time-out 1|
-|[32]|SL Time-out 2|
-|[33]|Digital input DI18|
-|[34]|Digital input DI19|
-|[35]|Digital input DI27|
-|[36]|Digital input DI29|
-|[39]|Start command|
-|[40]*|Drive stopped|
-|[42]|Auto Reset Trip|
-|[50]|<br>Comparator 4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>13-01 Start Event</strong></th></tr>
+<tr><td colspan="3">Sélectionner la condition (VRAI ou FAUX) qui active le contrôleur logique avancé.<br><strong>Option: Fonction:</strong></td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td></td></tr>
+<tr><td>[39] *</td><td>Start command</td><td></td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td></td></tr>
+<tr><td>[42]</td><td>Auto Reset Trip</td><td></td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td></td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td></td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td></td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td></td></tr>
+<tr><td>[83]</td><td>Broken Belt</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>13-02 Stop Event</strong></th></tr>
+<tr><td colspan="3">Sélectionner la condition (vrai ou faux) qui désactive le contrôleur logique avancé.<br><strong>Option: Fonction:</strong></td></tr>
+<tr><td>[0]</td><td>False</td><td></td></tr>
+<tr><td>[1]</td><td>True</td><td></td></tr>
+<tr><td>[2]</td><td>Running</td><td></td></tr>
+<tr><td>[3]</td><td>In range</td><td></td></tr>
+<tr><td>[4]</td><td>On reference</td><td></td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td></td></tr>
+<tr><td>[8]</td><td>Below I low</td><td></td></tr>
+<tr><td>[9]</td><td>Above I high</td><td></td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td></td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td></td></tr>
+<tr><td>[18]</td><td>Reversing</td><td></td></tr>
+<tr><td>[19]</td><td>Warning</td><td></td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td></td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td></td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td></td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td></td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
+<tr><td>[30]</td><td>SL Time-out 0</td><td></td></tr>
+<tr><td>[31]</td><td>SL Time-out 1</td><td></td></tr>
+<tr><td>[32]</td><td>SL Time-out 2</td><td></td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td></td></tr>
+<tr><td>[39]</td><td>Start command</td><td></td></tr>
+<tr><td>[40] *</td><td>Drive stopped</td><td></td></tr>
+<tr><td>[42]</td><td>Auto Reset Trip</td><td></td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-84"></span>
 
@@ -152,32 +159,42 @@
 
 <span id="page-88"></span>
 
-|**13-**|**52  SL Controller Action**||**13-52  SL Controller Action**||
-|---|---|---|---|---|
-|**Option:**||**Fonction:**|**Option:**|**Fonction:**|
-|[22]|Run|Émet un ordre de démarrage à destination<br>du variateur de fréquence.|[74]<br>Start Timer 7<br>Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.||
-|[23]|Run reverse|Émet un ordre de démarrage inversé à<br>destination du variateur de fréquence.|||
-|[24]|Stop|Émet un ordre d'arrêt à destination du<br>variateur de fréquence.|||
-|[25]|Qstop|Émet un ordre d'arrêt rapide à destination du<br>variateur de fréquence.|||
-|[26]|DC Brake|Émet un ordre de freinage CC à destination<br>du variateur de fréquence.|||
-|[27]|Coast|Le variateur de fréquence passe en roue libre<br>immédiatement. Tous les ordres d'arrêt, y<br>compris celui de roue libre, arrêtent le SLC.|||
-|[28]|Freeze<br>output|Gèle la sortie du variateur de fréquence.|||
-|[29]|Start timer 0|Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|||
-|[30]|Start timer 1|Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|||
-|[31]|Start timer 2|Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|||
-|[32]|Set digital<br>out A low|Toute sortie avec sortie SL A est basse.|||
-|[33]|Set digital<br>out B low|Toute sortie avec sortie SL B est basse.|||
-|[34]|Set digital<br>out C low|Toute sortie avec sortie SL C est basse.|||
-|[35]|Set digital<br>out D low|Toute sortie avec sortie SL D est basse.|||
-|[38]|Set digital<br>out A high|Toute sortie avec sortie SL A est haute.|||
-|[39]|Set digital<br>out B high|Toute sortie avec sortie SL B est haute.|||
-|[40]|Set digital<br>out C high|Toute sortie avec sortie SL C est haute.|||
-|[41]|Set digital<br>out D high|Toute sortie avec sortie SL D est haute.|||
-|[60]|Reset<br>Counter A|Réinitialise le compteur A sur 0.|||
-|[61]|Reset<br>Counter B|Réinitialise le compteur B sur 0.|||
-|[70]|Start Timer 3|Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|||
-|[71]|Start Timer 4|Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|||
-|[72]|Start Timer 5|Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|||
-|[73]|Start Timer 6|Voir leparamétre 13-20 SL Controller Timer<br>pour une description plus complète.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>13-52 SL Controller Action</strong><br><strong>Option: Fonction:</strong></th></tr>
+<tr><td>[22]</td><td>Run</td><td>Émet un ordre de démarrage à destination du variateur de fréquence.</td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td>Émet un ordre de démarrage inversé à destination du variateur de fréquence.</td></tr>
+<tr><td>[24]</td><td>Stop</td><td>Émet un ordre d'arrêt à destination du variateur de fréquence.</td></tr>
+<tr><td>[25]</td><td>Qstop</td><td>Émet un ordre d'arrêt rapide à destination du variateur de fréquence.</td></tr>
+<tr><td>[26]</td><td>DC Brake</td><td>Émet un ordre de freinage CC à destination du variateur de fréquence.</td></tr>
+<tr><td>[27]</td><td>Coast</td><td>Le variateur de fréquence passe en roue libre immédiatement. Tous les ordres d'arrêt, y compris celui de roue libre, arrêtent le SLC.</td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td>Gèle la sortie du variateur de fréquence.</td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td>Toute sortie avec sortie SL A est basse.</td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td>Toute sortie avec sortie SL B est basse.</td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td>Toute sortie avec sortie SL C est basse.</td></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td>Toute sortie avec sortie SL D est basse.</td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td>Toute sortie avec sortie SL A est haute.</td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td>Toute sortie avec sortie SL B est haute.</td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td>Toute sortie avec sortie SL C est haute.</td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td>Toute sortie avec sortie SL D est haute.</td></tr>
+<tr><td>[60]</td><td>Reset Counter A</td><td>Réinitialise le compteur A sur 0.</td></tr>
+<tr><td>[61]</td><td>Reset Counter B</td><td>Réinitialise le compteur B sur 0.</td></tr>
+<tr><td>[70]</td><td>Start Timer 3</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+<tr><td>[71]</td><td>Start Timer 4</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+<tr><td>[72]</td><td>Start Timer 5</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+<tr><td>[73]</td><td>Start Timer 6</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>13-52 SL Controller Action</strong></th></tr>
+<tr><td colspan="2"><strong>Option:</strong></td><td><strong>Fonction:</strong></td></tr>
+<tr><td>[74]</td><td>Start Timer 7</td><td>Voir le paramétre 13-20 SL Controller Timer pour une description plus complète.</td></tr>
+</table>
+</div>
 
 <span id="page-89"></span>

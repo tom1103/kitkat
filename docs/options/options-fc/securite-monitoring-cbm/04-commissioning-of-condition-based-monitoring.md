@@ -67,20 +67,23 @@ It is recommended to specify at least _1 Week_ or more in the _Duration_ field.
 
 Some of the duration options and corresponding baseline run values are specified in :
 
-|**Online baseline**|**Baseline run**||
-|---|---|---|
-|2 Hours|1 Minute||
-|4 Hours|2 Minutes||
-|8 Hours|4 Minutes||
-|1 Day|10 Minutes||
-|2 Days|30 Minutes||
-|5 Days|1 Hour||
-|1 Week|2 Hours||
-|2 Weeks|||
-|1 Month|||
-|2 Months|||
-|4 Months|||
-|6 Months|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Online baseline</strong></th><th><strong>Baseline run</strong></th></tr>
+<tr><td>2 Hours</td><td>1 Minute</td></tr>
+<tr><td>4 Hours</td><td>2 Minutes</td></tr>
+<tr><td>8 Hours</td><td>4 Minutes</td></tr>
+<tr><td>1 Day</td><td>10 Minutes</td></tr>
+<tr><td>2 Days</td><td>30 Minutes</td></tr>
+<tr><td>5 Days</td><td>1 Hour</td></tr>
+<tr><td>1 Week</td><td>2 Hours</td></tr>
+<tr><td>2 Weeks</td><td></td></tr>
+<tr><td>1 Month</td><td></td></tr>
+<tr><td>2 Months</td><td></td></tr>
+<tr><td>4 Months</td><td></td></tr>
+<tr><td>6 Months</td><td></td></tr>
+</table>
+</div>
 
 **4.** Specify the speed band in the _Speed step band, %_ field.
 
@@ -160,20 +163,23 @@ Make sure to provide the correct scaling either 0–20 mA or 4–20 mA. See _Sen
 
 ### 4.3.1 Step 1: Baseline Configuration
 
-|**ID**|**Name**|**Value**|
-|---|---|---|
-|Parameter45-00.0|Function (Stator Winding Monitoring)|Select[1] Warningto configure a warning<br>for stator winding monitoring.|
-|Parameter45-00.1|Function (Load Envelope)|Select[1] Warningto configure a warning<br>for load envelope.|
-|Parameter45-00.2|Function (Sensor 1)|Select[1] Warningto configure a warning<br>for vibration monitoring.|
-|Parameter45-00.3|Function (Sensor 2)|Select[0] Offto disable warnings or alarms<br>for vibration sensor 2.|
-|Parameter45-00.4|Function (Sensor 3)|Select[0] Offto disable warnings or alarms<br>for sensor 3.|
-|Parameter45-00.5|Function (Sensor 4)|Select[0] Offto disable warnings or alarms<br>for sensor 4.|
-|Parameter45-00.6|Cavitation|Select[1] Warningto configure a warning<br>for cavitation monitoring.|
-|Parameter45-24|Duration|Select[36] 1 week. Base this selection on<br>the application.|
-|Parameter45-25|Online Speed Band|Select_5_. This selection is application<br>specific.|
-|Parameter45-26|Minimum Speed|Configure the same value as specified in<br>parameter4-11 Motor Speed Low Limit<br>[RPM]|
-|Parameter45-27|Maximum Speed|Configure the same value as specified in<br>parameter4-13 Motor Speed High Limit<br>[RPM]|
-|Parameter45-20|Type|Select[2] Online Baseline.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Name</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Parameter 45-00.0</td><td>Function (Stator Winding Monitoring)</td><td>Select [1] Warning to configure a warning for stator winding monitoring.</td></tr>
+<tr><td>Parameter 45-00.1</td><td>Function (Load Envelope)</td><td>Select [1] Warning to configure a warning for load envelope.</td></tr>
+<tr><td>Parameter 45-00.2</td><td>Function (Sensor 1)</td><td>Select [1] Warning to configure a warning for vibration monitoring.</td></tr>
+<tr><td>Parameter 45-00.3</td><td>Function (Sensor 2)</td><td>Select [0] Off to disable warnings or alarms for vibration sensor 2.</td></tr>
+<tr><td>Parameter 45-00.4</td><td>Function (Sensor 3)</td><td>Select [0] Off to disable warnings or alarms for sensor 3.</td></tr>
+<tr><td>Parameter 45-00.5</td><td>Function (Sensor 4)</td><td>Select [0] Off to disable warnings or alarms for sensor 4.</td></tr>
+<tr><td>Parameter 45-00.6</td><td>Cavitation</td><td>Select [1] Warning to configure a warning for cavitation monitoring.</td></tr>
+<tr><td>Parameter 45-24</td><td>Duration</td><td>Select [36] 1 week. Base this selection on the application.</td></tr>
+<tr><td>Parameter 45-25</td><td>Online Speed Band</td><td>Select 5. This selection is application specific.</td></tr>
+<tr><td>Parameter 45-26</td><td>Minimum Speed</td><td>Configure the same value as specified in parameter 4-11 Motor Speed Low Limit [RPM]</td></tr>
+<tr><td>Parameter 45-27</td><td>Maximum Speed</td><td>Configure the same value as specified in parameter 4-13 Motor Speed High Limit [RPM]</td></tr>
+<tr><td>Parameter 45-20</td><td>Type</td><td>Select [2] Online Baseline.</td></tr>
+</table>
+</div>
 
 **Result:**
 
@@ -185,112 +191,138 @@ Make sure to provide the correct scaling either 0–20 mA or 4–20 mA. See _Sen
 
 To configure warnings, set parameter 45-00.0 to [1] Warning.
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-30.0|Baseline Statistics|Set[3] Mean +/-3 Standard Deviation|
-|Parameter45-31.0|Warning mode|[1] Offset|
-|Parameter45-34.0|Warning S2|l<br>For motor sizes <22 kW, specify 4.00.|
-|||l<br>For motor sizes >22 kW, specify 2.00|
-|Parameter45-35.0|Warning S1|l<br>For motor sizes <22 kW, specify 2.00.<br>l<br>For motor sizes >22 kW, specify 1.00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-30.0</td><td>Baseline Statistics</td><td>Set [3] Mean +/-3 Standard Deviation</td></tr>
+<tr><td>Parameter 45-31.0</td><td>Warning mode</td><td>[1] Offset</td></tr>
+<tr><td>Parameter 45-34.0</td><td>Warning S2</td><td>• For motor sizes &lt;22 kW, specify 4.00.<br>• For motor sizes &gt;22 kW, specify 2.00</td></tr>
+<tr><td>Parameter 45-35.0</td><td>Warning S1</td><td>• For motor sizes &lt;22 kW, specify 2.00.<br>• For motor sizes &gt;22 kW, specify 1.00</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter46-11.0|Warning S2 time|Specify 10.00|
-|Parameter46-12.0|Warning S1 time|Specify 10.00|
-|Parameter45-60|Active Threshold|Specify 0.05|
-|Parameter45-61|Load Mode|For constant torque, specify[0] Absolute.<br>For variable torque, specify[1] Offset.|
-|Parameter46-62|Load Threshold|For constant torque, specify 160. For<br>variable torque, specify 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 46-11.0</td><td>Warning S2 time</td><td>Specify 10.00</td></tr>
+<tr><td>Parameter 46-12.0</td><td>Warning S1 time</td><td>Specify 10.00</td></tr>
+<tr><td>Parameter 45-60</td><td>Active Threshold</td><td>Specify 0.05</td></tr>
+<tr><td>Parameter 45-61</td><td>Load Mode</td><td>For constant torque, specify [0] Absolute. For variable torque, specify [1] Offset.</td></tr>
+<tr><td>Parameter 46-62</td><td>Load Threshold</td><td>For constant torque, specify 160. For variable torque, specify 2.</td></tr>
+</table>
+</div>
 
 To configure alarms, set parameter 45-0.0 to [2] Alarm & Warning.
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-32.0|Alarm Mode|Set[1] Offset.|
-|Parameter45-33.0|Alarm High|l<br>For motor sizes <22 kW, specify 6.00.|
-|||l<br>For motor sizes 22 kW – <90 kW, specify|
-|||4.00.|
-|||l<br>For motor sizes ≥90 kW, specify 3.00.|
-|Parameter46-10.0|Alarm time|Specify 10.00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-32.0</td><td>Alarm Mode</td><td>Set [1] Offset.</td></tr>
+<tr><td>Parameter 45-33.0</td><td>Alarm High</td><td>• For motor sizes &lt;22 kW, specify 6.00.<br>• For motor sizes 22 kW – &lt;90 kW, specify 4.00.<br>• For motor sizes ≥90 kW, specify 3.00.</td></tr>
+<tr><td>Parameter 46-10.0</td><td>Alarm time</td><td>Specify 10.00</td></tr>
+</table>
+</div>
 
 ### 4.3.3 Step 3: Threshold Configuration for Load Envelope
 
 To configure warnings, set parameter 45-00.1 Function to [1] Warning. Following are the recommended settings.
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-30.1|Baseline Statistics|Set[3] Mean +/-3 Standard Deviation|
-|Parameter45-31.1|Warning mode|[1] Offset|
-|Parameter45-34.1|Warning S2 High|Specify 30. The value in this parameter is<br>based on the application.|
-|Parameter45-35.1|Warning S1 High|Specify 20. The value in this parameter is<br>based on the application.|
-|Parameter45-36.1|Warning S1 Low|Specify 20. The value in this parameter is<br>based on the application.|
-|Parameter45-37.1|Warning S2 Low|Specify 30. The value in this parameter is<br>based on the application.|
-|Parameter46-11.1|Warning S2 Time|Specify 10.00.|
-|Parameter46-12.1|Warning S1 Time|Specify 10.00.|
-|Parameter46-13.1|Interpolation Type|Specify[0] Linear.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-30.1</td><td>Baseline Statistics</td><td>Set [3] Mean +/-3 Standard Deviation</td></tr>
+<tr><td>Parameter 45-31.1</td><td>Warning mode</td><td>[1] Offset</td></tr>
+<tr><td>Parameter 45-34.1</td><td>Warning S2 High</td><td>Specify 30. The value in this parameter is based on the application.</td></tr>
+<tr><td>Parameter 45-35.1</td><td>Warning S1 High</td><td>Specify 20. The value in this parameter is based on the application.</td></tr>
+<tr><td>Parameter 45-36.1</td><td>Warning S1 Low</td><td>Specify 20. The value in this parameter is based on the application.</td></tr>
+<tr><td>Parameter 45-37.1</td><td>Warning S2 Low</td><td>Specify 30. The value in this parameter is based on the application.</td></tr>
+<tr><td>Parameter 46-11.1</td><td>Warning S2 Time</td><td>Specify 10.00.</td></tr>
+<tr><td>Parameter 46-12.1</td><td>Warning S1 Time</td><td>Specify 10.00.</td></tr>
+<tr><td>Parameter 46-13.1</td><td>Interpolation Type</td><td>Specify [0] Linear.</td></tr>
+</table>
+</div>
 
 To configure alarm, set parameter 45-00.1 Function to [2] Alarm & Warnings. Following are the recommended settings. When alarms are raised, the system operation is stopped.
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-00.1|Function (Load Envelope)|Set[2] Alarm & Warning|
-|Parameter45-32.1|Alarm mode|[1] Offset|
-|Parameter45-33.1|Alarm high|Specify 60.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-00.1</td><td>Function (Load Envelope)</td><td>Set [2] Alarm &amp; Warning</td></tr>
+<tr><td>Parameter 45-32.1</td><td>Alarm mode</td><td>[1] Offset</td></tr>
+<tr><td>Parameter 45-33.1</td><td>Alarm high</td><td>Specify 60.</td></tr>
+</table>
+</div>
 
 ![](_img/p0033-09.png){width=701px}
 
 <span id="page-34"></span>
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-38.1|Alarm low|Specify 60.|
-|Parameter46-10.1|Alarm time|Specify 10.00.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-38.1</td><td>Alarm low</td><td>Specify 60.</td></tr>
+<tr><td>Parameter 46-10.1</td><td>Alarm time</td><td>Specify 10.00.</td></tr>
+</table>
+</div>
 
 ### 4.3.4 Step 4: Vibration Threshold Configuration
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-30.2|Baseline Statistics|Set[3] Mean+/- Standard Deviation|
-|Parameter45-31.2|Warning mode|[1] Offset|
-|Parameter45-34.2|Warning S2 High|Specify 1.52.|
-|Parameter45-35.2|Warning S1 High|Specify 1.12.|
-|Parameter46-11.2|Warning S2 time|Specify 10.00.|
-|Parameter46-12.2|Warning S1 time|Specify 10.00.|
-|Parameter46-13.2|Interpolation Type|Set[1] Linear.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-30.2</td><td>Baseline Statistics</td><td>Set [3] Mean+/- Standard Deviation</td></tr>
+<tr><td>Parameter 45-31.2</td><td>Warning mode</td><td>[1] Offset</td></tr>
+<tr><td>Parameter 45-34.2</td><td>Warning S2 High</td><td>Specify 1.52.</td></tr>
+<tr><td>Parameter 45-35.2</td><td>Warning S1 High</td><td>Specify 1.12.</td></tr>
+<tr><td>Parameter 46-11.2</td><td>Warning S2 time</td><td>Specify 10.00.</td></tr>
+<tr><td>Parameter 46-12.2</td><td>Warning S1 time</td><td>Specify 10.00.</td></tr>
+<tr><td>Parameter 46-13.2</td><td>Interpolation Type</td><td>Set [1] Linear.</td></tr>
+</table>
+</div>
 
 When parameter 45-00.1 Function is set to [2] Alarm & Warnings, following are the recommended settings. When alarms are raised, the system operation is stopped.
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-00.2|Function (Load Envelope)|Set[2] Alarm & Warning|
-|Parameter45-32.2|Alarm mode|[1] Offset|
-|Parameter45-33.2|Alarm high|Specify 60.|
-|Parameter45-38.2|Alarm low|Specify 0.|
-|Parameter46-10.2|Alarm time|Specify 10.00.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-00.2</td><td>Function (Load Envelope)</td><td>Set [2] Alarm &amp; Warning</td></tr>
+<tr><td>Parameter 45-32.2</td><td>Alarm mode</td><td>[1] Offset</td></tr>
+<tr><td>Parameter 45-33.2</td><td>Alarm high</td><td>Specify 60.</td></tr>
+<tr><td>Parameter 45-38.2</td><td>Alarm low</td><td>Specify 0.</td></tr>
+<tr><td>Parameter 46-10.2</td><td>Alarm time</td><td>Specify 10.00.</td></tr>
+</table>
+</div>
 
 ### 4.3.5 Step 5: Cavitation Threshold Configuration
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-30.6|Baseline Statistics|Set[3] Mean+/- Standard Deviation|
-|Parameter45-31.6|Warning mode|[1] Offset|
-|Parameter45-34.6|Warning S2 High|Specify 4, adjusted based on the<br>application.|
-|Parameter45-35.6|Warning S1 High|Specify 2, adjusted based on the<br>application.|
-|Parameter46-11.6|Warning S2 time|Specify 10, adjusted based on the<br>application.|
-|Parameter46-12.6|Warning S1 time|Specify 10, adjusted based on the<br>application.|
-|Parameter46-13.6|Interpolation Type|Set[1] Linear.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-30.6</td><td>Baseline Statistics</td><td>Set [3] Mean+/- Standard Deviation</td></tr>
+<tr><td>Parameter 45-31.6</td><td>Warning mode</td><td>[1] Offset</td></tr>
+<tr><td>Parameter 45-34.6</td><td>Warning S2 High</td><td>Specify 4, adjusted based on the application.</td></tr>
+<tr><td>Parameter 45-35.6</td><td>Warning S1 High</td><td>Specify 2, adjusted based on the application.</td></tr>
+<tr><td>Parameter 46-11.6</td><td>Warning S2 time</td><td>Specify 10, adjusted based on the application.</td></tr>
+<tr><td>Parameter 46-12.6</td><td>Warning S1 time</td><td>Specify 10, adjusted based on the application.</td></tr>
+<tr><td>Parameter 46-13.6</td><td>Interpolation Type</td><td>Set [1] Linear.</td></tr>
+</table>
+</div>
 
 When parameter 45-00.1 Functionis set to [2] Alarm & Warnings, following are the recommended settings. When alarms are raised, the system operation is stopped.
 
 <span id="page-35"></span>
 
-|**Parameter number**|**Parameter name**|**Description and setting**|
-|---|---|---|
-|Parameter45-00.6|Function (Load Envelope)|Set[2] Alarm & Warning|
-|Parameter45-32.6|Alarm mode|[1] Offset|
-|Parameter45-33.6|Alarm high|Specify 20, adjusted based on the<br>application.|
-|Parameter46-10.6|Alarm time|Specify 10, adjusted based on the<br>application.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Parameter name</strong></th><th><strong>Description and setting</strong></th></tr>
+<tr><td>Parameter 45-00.6</td><td>Function (Load Envelope)</td><td>Set [2] Alarm &amp; Warning</td></tr>
+<tr><td>Parameter 45-32.6</td><td>Alarm mode</td><td>[1] Offset</td></tr>
+<tr><td>Parameter 45-33.6</td><td>Alarm high</td><td>Specify 20, adjusted based on the application.</td></tr>
+<tr><td>Parameter 46-10.6</td><td>Alarm time</td><td>Specify 10, adjusted based on the application.</td></tr>
+</table>
+</div>
 
 ## 4.4 Threshold Configuration Guidelines
 
@@ -298,13 +330,14 @@ When parameter 45-00.1 Functionis set to [2] Alarm & Warnings, following are the
 
 **Table 9: Recommended Configurations for Monitoring Motor Stator Winding**
 
-|**Parameter**|**Alarm or Warning**|**Motor Size < 22 kW**|**Motor Size 22 kW to**<br>**<90 kW**|**Motor Size 90 kW to**<br>**<355 kW**|**Motor Size 355 kW**<br>**and higher**|
-|---|---|---|---|---|---|
-|45-33.0 Alarm High|Alarm<sup>(1)(1)</sup>|6.00|4.00|3.00|3.00|
-|45-34.0 Warning S2|Warning 2|4.00|2.00|2.00|2.00|
-|High||||||
-|45-35.0 Warning S1|Warning 1|2.00|1.00|1.00|1.00|
-|High||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Alarm or Warning</strong></th><th><strong>Motor Size &lt; 22 kW</strong></th><th><strong>Motor Size 22 kW to &lt;90 kW</strong></th><th><strong>Motor Size 90 kW to &lt;355 kW</strong></th><th><strong>Motor Size 355 kW and higher</strong></th></tr>
+<tr><td>45-33.0 Alarm High</td><td>Alarm<sup>(1)(1)</sup></td><td>6.00</td><td>4.00</td><td>3.00</td><td>3.00</td></tr>
+<tr><td>45-34.0 Warning S2 High</td><td>Warning 2</td><td>4.00</td><td>2.00</td><td>2.00</td><td>2.00</td></tr>
+<tr><td>45-35.0 Warning S1 High</td><td>Warning 1</td><td>2.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr>
+</table>
+</div>
 
 _1) By default, the setting should be disabled, as it stops system operation when the event occurs._
 
@@ -314,25 +347,30 @@ The following are the recommendation configurations for vibration monitoring.
 
 **Table 10: Recommendation for Vibration Monitoring**
 
-|**Zone**|**Part 3 (Industrial Machines >15 kW**|||**)**|**Part 7 (Pumps)**||||**Part 1 (Rest)**||
-|---|---|---|---|---|---|---|---|---|---|---|
-||**Rigid**||**Flexible**||**Category 1**|**(critical)**|**Category 2**<br>**cal)**|**(less criti-**|**Small/**<br>**Rigid**|**Large/**<br>**Flexible**|
-||**<300 kW**|**>300 kW**|**<300 kW**|**>300 kW**|**<200 kW**|**>200 kW**|**<200 kW**|**>200 kW**|||
-|Zone C<br>limit (mm/<br>s)|4.5|7.1|7.1|11|6.6|7.6|8.5|9.5|4.5|14.7|
-|Zone B<br>limit (mm/<br>s)|2.8|4.5|4.5|7.1|4.0|5.0|5.1|6.1|1.8|9.3|
-|Zone A<br>limit (mm/<br>s)|1.4|2.3|2.3|3.5|2.5|3.5|3.2|4.2|0.71|4.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Zone</strong></th><th colspan="4"><strong>Part 3 (Industrial Machines &gt;15 kW)</strong></th><th colspan="4"><strong>Part 7 (Pumps)</strong></th><th colspan="2"><strong>Part 1 (Rest)</strong></th></tr>
+<tr><td></td><td colspan="2"><strong>Rigid</strong></td><td colspan="2"><strong>Flexible</strong></td><td colspan="2"><strong>Category 1 (critical)</strong></td><td colspan="2"><strong>Category 2 (less criti-cal)</strong></td><td><strong>Small/Rigid</strong></td><td><strong>Large/Flexible</strong></td></tr>
+<tr><td></td><td><strong>&lt;300 kW</strong></td><td><strong>&gt;300 kW</strong></td><td><strong>&lt;300 kW</strong></td><td><strong>&gt;300 kW</strong></td><td><strong>&lt;200 kW</strong></td><td><strong>&gt;200 kW</strong></td><td><strong>&lt;200 kW</strong></td><td><strong>&gt;200 kW</strong></td><td></td><td></td></tr>
+<tr><td>Zone C limit (mm/s)</td><td>4.5</td><td>7.1</td><td>7.1</td><td>11</td><td>6.6</td><td>7.6</td><td>8.5</td><td>9.5</td><td>4.5</td><td>14.7</td></tr>
+<tr><td>Zone B limit (mm/s)</td><td>2.8</td><td>4.5</td><td>4.5</td><td>7.1</td><td>4.0</td><td>5.0</td><td>5.1</td><td>6.1</td><td>1.8</td><td>9.3</td></tr>
+<tr><td>Zone A limit (mm/s)</td><td>1.4</td><td>2.3</td><td>2.3</td><td>3.5</td><td>2.5</td><td>3.5</td><td>3.2</td><td>4.2</td><td>0.71</td><td>4.5</td></tr>
+</table>
+</div>
 
 <span id="page-36"></span>
 
 **Table 10: Recommendation for Vibration Monitoring - (continued)**
 
-|**Zone**|**Part 3 (Industrial Machines >15 kW**|||**)**|**Part 7 (Pumps)**||||**Part 1 (Rest)**||
-|---|---|---|---|---|---|---|---|---|---|---|
-||**Rigid**||**Flexible**||**Category 1**|**(critical)**|**Category 2**<br>**cal)**|**(less criti-**|**Small/**<br>**Rigid**|**Large/**<br>**Flexible**|
-||**<300 kW**|**>300 kW**|**<300 kW**|**>300 kW**|**<200 kW**|**>200 kW**|**<200 kW**|**>200 kW**|||
-|Vibration|0.7|1.125|1.125|1.775|1.0|1.25|1.275|1.525|0.45|2.325|
-|Warning<br>Offset<br>(mm/2)|||||||||||
-|Off-set %<br>for level 1<br>Example<sup>(1)(1)</sup>|2.8|4.5|4.5|7.1|4.0|5.0|5.1|6.1|1.8|9.3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Zone</strong></th><th colspan="4"><strong>Part 3 (Industrial Machines &gt;15 kW)</strong></th><th colspan="4"><strong>Part 7 (Pumps)</strong></th><th colspan="2"><strong>Part 1 (Rest)</strong></th></tr>
+<tr><td></td><td colspan="2"><strong>Rigid</strong></td><td colspan="2"><strong>Flexible</strong></td><td colspan="2"><strong>Category 1 (critical)</strong></td><td colspan="2"><strong>Category 2 (less criti-cal)</strong></td><td><strong>Small/Rigid</strong></td><td><strong>Large/Flexible</strong></td></tr>
+<tr><td></td><td><strong>&lt;300 kW</strong></td><td><strong>&gt;300 kW</strong></td><td><strong>&lt;300 kW</strong></td><td><strong>&gt;300 kW</strong></td><td><strong>&lt;200 kW</strong></td><td><strong>&gt;200 kW</strong></td><td><strong>&lt;200 kW</strong></td><td><strong>&gt;200 kW</strong></td><td></td><td></td></tr>
+<tr><td>Vibration Warning Offset (mm/2)</td><td>0.7</td><td>1.125</td><td>1.125</td><td>1.775</td><td>1.0</td><td>1.25</td><td>1.275</td><td>1.525</td><td>0.45</td><td>2.325</td></tr>
+<tr><td>Off-set % for level 1 Example<sup>(1)(1)</sup></td><td>2.8</td><td>4.5</td><td>4.5</td><td>7.1</td><td>4.0</td><td>5.0</td><td>5.1</td><td>6.1</td><td>1.8</td><td>9.3</td></tr>
+</table>
+</div>
 
 _1) Sensor range 25 mm/s._
 

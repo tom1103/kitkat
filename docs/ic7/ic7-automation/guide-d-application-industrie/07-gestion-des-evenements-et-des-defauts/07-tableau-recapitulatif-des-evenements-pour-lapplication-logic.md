@@ -32,429 +32,495 @@ La réaction de l’onduleur (sortie du variateur) et du hâcheur de freinage : 
 
 **Tableau 30: Tableau récapitulatif**
 
-|**Numéro**<br>**de**<br>**groupe**<br>**(Hex)**|**Chiffre**<br>**(déci-**<br>**mal)**|**Nom affichage**|**Description**|**Type**<br>**d'événe**|**ment**|**Action**<br>**l’ondule**<br>**hâcheu**<br>**nage**|**de**<br>**ur et du**<br>**r de frei-**|
-|---|---|---|---|---|---|---|---|
-|||||**I**<br>**W**|**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x20FF|4372|Injection de courant de<br>courte durée|L’injection de courant à court terme a com-<br>mencé et le convertisseur de réseau se dé-<br>clenchera si la limite de temps est dépassée.|X|X|C||
-|0x2110|4379|Courant CM élevé|Courant en mode commun excessif détecté<br>sur le filtre LCL.|X|X|C||
-|0x2212|4374|Résonance du bus CC|Détection d’une résonance sur le bus CC avec<br>des valeurs de courant RMS excessives.|X|X|C||
-|0x2221|4384|Redresseur surcharge<br>thermique|Le redresseur est en surcharge thermique. Le<br>profil de mission est trop exigeant.|X|X|C||
-|0x2222|4373|Surcourant bus CC|Un surcourant a été détecté sur les condensa-<br>teurs principaux du bus CC.|X|X|C||
-|0x2310|5170|Temporisation limite de<br>courant|Le variateur a dépassé la durée autorisée<br>dans la limite de courant.||X|C||
-|0x2311|4097|Surcharge onduleur|Détection d’une surcharge thermique sur<br>l’onduleur du variateur. Réduire la charge de<br>sortie.|X|X|C||
-|0x2311|4368|Courant de sortie haut 0|Le courant de sortie du variateur a excédé sa<br>plage normale à vitesse faible. Ce défaut peut<br>résulter d’une charge dynamique ou d’une<br>accélération trop rapide avec des charges à<br>forte inertie. Vérifier que la taille du moteur<br>correspond au variateur et que les données<br>du moteur sont correctes. Vérifier que l’arbre<br>moteur peut tourner.|X|X|C||
-|0x2311|4369|Courant de sortie haut 1|Le courant de sortie du variateur a excédé sa<br>plage normale. Ce défaut peut résulter d’une<br>charge dynamique ou d’une accélération<br>trop rapide avec des charges à forte inertie.<br>Vérifier que la taille du moteur correspond au<br>variateur et que les données du moteur sont<br>correctes. Vérifier que l’arbre moteur peut<br>tourner.|X|X|C||
-|0x2311|4375|Limitation de courant ex-<br>cessive|Le courant de sortie du variateur a dépassé<br>plusieurs fois la limite de courant. Vérifier que<br>la taille du moteur correspond au variateur<br>et que les données du moteur sont correctes.<br>Vérifier que l’arbre moteur peut tourner.|X|X|C||
-|0x2311|4377|Défaut déclassement in-<br>telligent|Détection d’un défaut de déclassement intel-<br>ligent. La charge est excessive pour le niveau<br>de déclassement du courant. Réduire la fré-<br>quence de commutation si possible.|X|X|C||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x20FF</td><td>4372</td><td>Injection de courant de courte durée</td><td>L’injection de courant à court terme a com-mencé et le convertisseur de réseau se dé-clenchera si la limite de temps est dépassée.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2110</td><td>4379</td><td>Courant CM élevé</td><td>Courant en mode commun excessif détecté sur le filtre LCL.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2212</td><td>4374</td><td>Résonance du bus CC</td><td>Détection d’une résonance sur le bus CC avec des valeurs de courant RMS excessives.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2221</td><td>4384</td><td>Redresseur surcharge thermique</td><td>Le redresseur est en surcharge thermique. Le profil de mission est trop exigeant.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2222</td><td>4373</td><td>Surcourant bus CC</td><td>Un surcourant a été détecté sur les condensa-teurs principaux du bus CC.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2310</td><td>5170</td><td>Temporisation limite de courant</td><td>Le variateur a dépassé la durée autorisée dans la limite de courant.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2311</td><td>4097</td><td>Surcharge onduleur</td><td>Détection d’une surcharge thermique sur l’onduleur du variateur. Réduire la charge de sortie.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2311</td><td>4368</td><td>Courant de sortie haut 0</td><td>Le courant de sortie du variateur a excédé sa plage normale à vitesse faible. Ce défaut peut résulter d’une charge dynamique ou d’une accélération trop rapide avec des charges à forte inertie. Vérifier que la taille du moteur correspond au variateur et que les données du moteur sont correctes. Vérifier que l’arbre moteur peut tourner.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2311</td><td>4369</td><td>Courant de sortie haut 1</td><td>Le courant de sortie du variateur a excédé sa plage normale. Ce défaut peut résulter d’une charge dynamique ou d’une accélération trop rapide avec des charges à forte inertie. Vérifier que la taille du moteur correspond au variateur et que les données du moteur sont correctes. Vérifier que l’arbre moteur peut tourner.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2311</td><td>4375</td><td>Limitation de courant ex-cessive</td><td>Le courant de sortie du variateur a dépassé plusieurs fois la limite de courant. Vérifier que la taille du moteur correspond au variateur et que les données du moteur sont correctes. Vérifier que l’arbre moteur peut tourner.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2311</td><td>4377</td><td>Défaut déclassement in-telligent</td><td>Détection d’un défaut de déclassement intel-ligent. La charge est excessive pour le niveau de déclassement du courant. Réduire la fré-quence de commutation si possible.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-347"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**|**ment**|**l’ondule**<br>**hâcheu**<br>**nage**|**ur et du**<br>**r de frei-**|
-|||||**I**<br>**W**|**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x2311|4380|Défaut réglage limite de<br>courant|Le réglage de la limite de courant est trop<br>élevé par rapport au niveau de fréquence de<br>contrôle constant sélectionné. Réduire le ré-<br>glage de la fréquence de contrôle ou le ré-<br>glage de la limite de courant.||X|C|C|
-|0x2330|4352|Défaut de terre 0|Détection d’un défaut de terre à haute impé-<br>dance sur la sortie. Vérifier l’isolation du câble<br>moteur et du moteur.|X|X|C||
-|0x2330|4353|Défaut de terre 1|Détection d’un défaut de terre à haute impé-<br>dance sur la sortie. Vérifier l’isolation du câble<br>moteur et du moteur.|X|X|C||
-|0x2330|4354|Défaut de terre 2|Détection d’un défaut de terre à basse impé-<br>dance sur la sortie. Vérifier l’isolation du câble<br>moteur et du moteur.|X|X|C||
-|0x2330|4355|Défaut de terre 21|Détection d’un défaut de terre à haute<br>ou basse impédance sur la sortie. Vérifier<br>l’isolation du câble moteur et du moteur.|X|X|C||
-|0x2340|4356|Court-circuit de l’onduleur|Court-circuit détecté à la sortie de l’onduleur.<br>Vérifier le moteur et le câblage du moteur.|X|X|C||
-|0x2340|4370|Courant de sortie haut 2|Détection d’une surintensité de sortie cri-<br>tique. Vérifier l’absence de court-circuit sur la<br>sortie.|X|X|C||
-|0x2340|4649|Commande de gâchette<br>désaturée|Condition de désaturation détectée par la<br>commande de gâchette.||X|C|C|
-|0x23FE|4371|Déséq. courant|Détection d’un déséquilibre de courant entre<br>les modules de puissance mis en parallèle.|X||||
-|0x23FF|4175|Moteur déconnecté|Le moteur est déconnecté.|X|X|C||
-|0x23FF|4176|Absence de phase moteur|Une absence de phase moteur a été détec-<br>tée. Vérifier le moteur, les câbles moteur et<br>les connexions.|X|X|C||
-|0x3110|4162|Pics de tension réseau|Détection de pics de tension excessifs sur le<br>réseau.|X|X|C||
-|0x3110|4164|Tension réseau élevée|La tension du réseau a dépassé la limite de<br>haute tension instantanée. Vérifier le para-<br>mètre Limite de défaut instantané de surten-<br>sion réseau (N° 2842).|X|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x2311</td><td>4380</td><td>Défaut réglage limite de courant</td><td>Le réglage de la limite de courant est trop élevé par rapport au niveau de fréquence de contrôle constant sélectionné. Réduire le ré-glage de la fréquence de contrôle ou le ré-glage de la limite de courant.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x2330</td><td>4352</td><td>Défaut de terre 0</td><td>Détection d’un défaut de terre à haute impé-dance sur la sortie. Vérifier l’isolation du câble moteur et du moteur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2330</td><td>4353</td><td>Défaut de terre 1</td><td>Détection d’un défaut de terre à haute impé-dance sur la sortie. Vérifier l’isolation du câble moteur et du moteur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x2330</td><td>4354</td><td>Défaut de terre 2</td><td>Détection d’un défaut de terre à basse impé-dance sur la sortie. Vérifier l’isolation du câble moteur et du moteur.</td><td></td><td>X</td><td></td><td>X</td><td>C</td><td></td></tr>
+<tr><td>0x2330</td><td>4355</td><td>Défaut de terre 21</td><td>Détection d’un défaut de terre à haute<br>ou basse impédance sur la sortie. Vérifier l’isolation du câble moteur et du moteur.</td><td></td><td>X</td><td></td><td>X</td><td>C</td><td></td></tr>
+<tr><td>0x2340</td><td>4356</td><td>Court-circuit de l’onduleur</td><td>Court-circuit détecté à la sortie de l’onduleur. Vérifier le moteur et le câblage du moteur.</td><td></td><td>X</td><td></td><td>X</td><td>C</td><td></td></tr>
+<tr><td>0x2340</td><td>4370</td><td>Courant de sortie haut 2</td><td>Détection d’une surintensité de sortie cri-tique. Vérifier l’absence de court-circuit sur la sortie.</td><td></td><td>X</td><td></td><td>X</td><td>C</td><td></td></tr>
+<tr><td>0x2340</td><td>4649</td><td>Commande de gâchette désaturée</td><td>Condition de désaturation détectée par la commande de gâchette.</td><td></td><td></td><td></td><td>X</td><td>C</td><td>C</td></tr>
+<tr><td>0x23FE</td><td>4371</td><td>Déséq. courant</td><td>Détection d’un déséquilibre de courant entre les modules de puissance mis en parallèle.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x23FF</td><td>4175</td><td>Moteur déconnecté</td><td>Le moteur est déconnecté.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x23FF</td><td>4176</td><td>Absence de phase moteur</td><td>Une absence de phase moteur a été détec-tée. Vérifier le moteur, les câbles moteur et les connexions.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x3110</td><td>4162</td><td>Pics de tension réseau</td><td>Détection de pics de tension excessifs sur le réseau.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x3110</td><td>4164</td><td>Tension réseau élevée</td><td>La tension du réseau a dépassé la limite de haute tension instantanée. Vérifier le para-mètre Limite de défaut instantané de surten-sion réseau (N° 2842).</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-348"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action**|**de**|
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**||**l’ondule**<br>**hâcheu**<br>**nage**|**ur et du**<br>**r de frei-**|
-|||||**I**<br>**W**<br>**F**|**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x3120|4165|Tension réseau basse|La tension du réseau est tombée en dessous<br>de la limite de basse tension instantanée. Vé-<br>rifier le paramètre Limite de défaut instan-<br>tané de sous-tension réseau (N° 2843).|X<br>X||C||
-|0x3130|4160|Absence de phase réseau|Phase manquante détectée côté réseau. Vé-<br>rifier l’alimentation réseau, les câbles, les<br>connexions et les fusibles.|X<br>X||C||
-|0x3130|4163|Déséquilibre du réseau|Détection d’un déséquilibre important des<br>tensions réseau. Vérifier l’absence de charges<br>inégales sur le réseau.|X<br>X||C||
-|0x3140|4161|Fréquence du réseau hors<br>plage|La fréquence du réseau n’est pas conforme<br>à la plage de fonctionnement. Vérifier le pa-<br>ramètre Limite de défaut instantané haute<br>fréquence (N° 2840) pour la limite de surfré-<br>quence et le paramètre Limite de défaut ins-<br>tantané basse fréquence (N° 2841) pour la li-<br>mite de sous-fréquence.|X<br>X||C||
-|0x3140|4166|Erreur de synchronisation<br>réseau|Le convertisseur ne parvient pas à maintenir<br>la synchronisation sur la tension réseau. Cette<br>erreur est valable uniquement si le convertis-<br>seur est dans l’un des modes de suivi du ré-<br>seau.|X<br>X||C||
-|0x3211|4144|Tension du bus CC élevée<br>2|La tension du bus CC est supérieure à la<br>plage de fonctionnement normale et a at-<br>teint un niveau critique. Peut être causé par<br>un freinage du moteur trop rapide ou des<br>transitoires du réseau. Augmenter le temps<br>de décélération, activer le contrôleur de sur-<br>tension, utiliser le freinage CA ou utiliser une<br>résistance de freinage pendant le freinage.|X<br>X||C|C|
-|0x3212|4145|Tension bus CC haute 1|La tension du bus CC est supérieure à la<br>plage de fonctionnement normale. Peut être<br>causé par un freinage du moteur trop rapide<br>ou des transitoires du réseau. Augmenter le<br>temps de décélération, activer le contrôleur<br>de surtension, utiliser le freinage CA ou utili-<br>ser une résistance de freinage pendant le frei-<br>nage.|X<br>X||C||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x3120</td><td>4165</td><td>Tension réseau basse</td><td>La tension du réseau est tombée en dessous de la limite de basse tension instantanée. Vé-rifier le paramètre Limite de défaut instan-tané de sous-tension réseau (N° 2843).</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x3130</td><td>4160</td><td>Absence de phase réseau</td><td>Phase manquante détectée côté réseau. Vé-rifier l’alimentation réseau, les câbles, les connexions et les fusibles.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x3130</td><td>4163</td><td>Déséquilibre du réseau</td><td>Détection d’un déséquilibre important des tensions réseau. Vérifier l’absence de charges inégales sur le réseau.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x3140</td><td>4161</td><td>Fréquence du réseau hors plage</td><td>La fréquence du réseau n’est pas conforme<br>à la plage de fonctionnement. Vérifier le pa-ramètre Limite de défaut instantané haute fréquence (N° 2840) pour la limite de surfré-quence et le paramètre Limite de défaut ins-tantané basse fréquence (N° 2841) pour la li-mite de sous-fréquence.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x3140</td><td>4166</td><td>Erreur de synchronisation réseau</td><td>Le convertisseur ne parvient pas à maintenir la synchronisation sur la tension réseau. Cette erreur est valable uniquement si le convertis-seur est dans l’un des modes de suivi du ré-seau.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x3211</td><td>4144</td><td>Tension du bus CC élevée 2</td><td>La tension du bus CC est supérieure à la plage de fonctionnement normale et a at-teint un niveau critique. Peut être causé par un freinage du moteur trop rapide ou des transitoires du réseau. Augmenter le temps de décélération, activer le contrôleur de sur-tension, utiliser le freinage CA ou utiliser une résistance de freinage pendant le freinage.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x3212</td><td>4145</td><td>Tension bus CC haute 1</td><td>La tension du bus CC est supérieure à la plage de fonctionnement normale. Peut être causé par un freinage du moteur trop rapide ou des transitoires du réseau. Augmenter le temps de décélération, activer le contrôleur de surtension, utiliser le freinage CA ou utili-ser une résistance de freinage pendant le frei-nage.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-349"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**<br>**I**<br>**W**|**ment**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheu**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**r de frei-**<br>**Frein**|
-|0x3221|4146|Tension bus CC faible|La tension du bus CC est inférieure à la<br>plage de fonctionnement normale. Essayer<br>d’activer la protection contre les sous-ten-<br>sions pour maintenir le variateur en fonction-<br>nement aussi longtemps que possible.|X|X|C|C|
-|0x32FF|4147|Ondulation tension bus<br>CC|Détection d’une ondulation de tension ex-<br>cessive sur les condensateurs du bus CC prin-<br>cipal. Cela peut être dû à un déséquilibre du<br>réseau. Réduire la puissance de sortie.|X|X|C||
-|0x32FF|4148|Déséquilibre du bus CC|Déséquilibre détecté entre les condensateurs<br>du bus CC. Le déséquilibre peut être causé<br>par un défaut de composant du bus CC. Si le<br>défaut persiste après la réinitialisation du va-<br>riateur, un entretien est nécessaire.|X|X|C||
-|0x4110|4099|Temp. ambiante élevée|La température ambiante est trop élevée. Vé-<br>rifier la température et les conditions de re-<br>froidissement. Diminuer la température ou<br>améliorer les conditions de refroidissement.|X||||
-|0x4210|4107|Limit de temp. hâcheur de<br>freinage|La température du radiateur du hâcheur de<br>freinage est à la limite supérieure de la plage<br>de température normale. Vérifier l’état de<br>l’appareil de refroidissement et du radiateur.<br>Réduire la puissance générée.|X||||
-|0x4210|4108|Temp. haute hâcheur de<br>freinage 1|La température du radiateur du hâcheur de<br>freinage est supérieure à la plage de tempé-<br>rature normale. Vérifier l’état de l’appareil de<br>refroidissement et du radiateur. Réduire la<br>puissance générée.|X|X|C|C|
-|0x4210|4109|Temp. haute hâcheur de<br>freinage 2|La température du radiateur du hâcheur de<br>freinage a atteint un niveau critique. Vérifier<br>l’état de l’appareil de refroidissement et du<br>radiateur. Réduire la puissance générée.|X|X|C|C|
-|0x4220|4106|Temp. basse hâcheur de<br>freinage|La température du radiateur du hâcheur de<br>freinage est trop faible. Vérifier la tempéra-<br>ture ambiante. Augmenter la température<br>ambiante ou envisager l’utilisation d’un ap-<br>pareil de chauffage externe pour augmenter<br>la température autour du variateur.|X|X|C|C|
-|0x4280|5132|Protection thermique 1|La protection thermique 1 est déclenchée. La<br>température a dépassé la valeur configurée.|X|X|RC||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x3221</td><td>4146</td><td>Tension bus CC faible</td><td>La tension du bus CC est inférieure à la<br>plage de fonctionnement normale. Essayer d’activer la protection contre les sous-ten-sions pour maintenir le variateur en fonction-nement aussi longtemps que possible.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x32FF</td><td>4147</td><td>Ondulation tension bus CC</td><td>Détection d’une ondulation de tension ex-cessive sur les condensateurs du bus CC prin-cipal. Cela peut être dû à un déséquilibre du réseau. Réduire la puissance de sortie.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x32FF</td><td>4148</td><td>Déséquilibre du bus CC</td><td>Déséquilibre détecté entre les condensateurs du bus CC. Le déséquilibre peut être causé par un défaut de composant du bus CC. Si le défaut persiste après la réinitialisation du va-riateur, un entretien est nécessaire.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x4110</td><td>4099</td><td>Temp. ambiante élevée</td><td>La température ambiante est trop élevée. Vé-rifier la température et les conditions de re-froidissement. Diminuer la température ou améliorer les conditions de refroidissement.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x4210</td><td>4107</td><td>Limit de temp. hâcheur de freinage</td><td>La température du radiateur du hâcheur de freinage est à la limite supérieure de la plage de température normale. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance générée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x4210</td><td>4108</td><td>Temp. haute hâcheur de freinage 1</td><td>La température du radiateur du hâcheur de freinage est supérieure à la plage de tempé-rature normale. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance générée.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4210</td><td>4109</td><td>Temp. haute hâcheur de freinage 2</td><td>La température du radiateur du hâcheur de freinage a atteint un niveau critique. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance générée.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4220</td><td>4106</td><td>Temp. basse hâcheur de freinage</td><td>La température du radiateur du hâcheur de freinage est trop faible. Vérifier la tempéra-ture ambiante. Augmenter la température ambiante ou envisager l’utilisation d’un ap-pareil de chauffage externe pour augmenter la température autour du variateur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4280</td><td>5132</td><td>Protection thermique 1</td><td>La protection thermique 1 est déclenchée. La température a dépassé la valeur configurée.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-350"></span>
 
-|**Numéro**<br>|**Chiffre**<br>|**Nom affichage**|**Description**|**Type**<br>||**Action**<br>|**de**<br>|
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**|**ment**|**l’ondule**<br>**hâcheu**<br>**nage**|**ur et du**<br>**r de frei-**|
-|||||**I**<br>**W**|**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x4280|5133|Protection thermique 2|La protection thermique 2 est déclenchée. La<br>température a dépassé la valeur configurée.|X|X|RC||
-|0x4280|5134|Protection thermique 3|La protection de température 3 est déclen-<br>chée. La température a dépassé la valeur<br>configurée.|X|X|RC||
-|0x4280|5135|Protection thermique 4|La protection thermique 4 est déclenchée. La<br>température a dépassé la valeur configurée.|X|X|RC||
-|0x4280|5136|Protection thermique 5|La protection thermique 5 est déclenchée. La<br>température a dépassé la valeur configurée.|X|X|RC||
-|0x4280|5137|Protection thermique 6|La protection thermique 6 est déclenchée. La<br>température a dépassé la valeur configurée.|X|X|RC||
-|0x4280|5158|T° moteur|La sonde de température analogique a dé-<br>passé la valeur configurée.|X|X|RC|C|
-|0x4281|5157|Thermistance du moteur|La thermistance du moteur est trop chaude.||X|C||
-|0x42FE|4136|Tmax1Lcl|Température LCL supérieure à la plage de<br>fonctionnement normal.|X|X|RC||
-|0x42FF|4200|Temp. option de puis-<br>sance élevée 1|La température d’une option de puissance<br>est supérieure à la plage de température nor-<br>male. Vérifier les conditions de refroidisse-<br>ment. Réduire la charge ou la température<br>ambiante.|X|X|RC|C|
-|0x42FF|4201|Temp. option de puis-<br>sance élevée 2|La température d’une option de puissance a<br>atteint un niveau critique. Vérifier les condi-<br>tions de refroidissement. Réduire la charge<br>ou la température ambiante.|X|X|RC|C|
-|0x42FF|4202|Temp. option de puis-<br>sance basse|La température d’un composant de l’option<br>de puissance est trop basse. Vérifier la tem-<br>pérature ambiante. Augmenter la tempéra-<br>ture ambiante ou envisager l’utilisation d’un<br>appareil de chauffage externe pour augmen-<br>ter la température autour de l’option de puis-<br>sance.|X|X|RC|C|
-|0x42FF|4203|Limit de temp. option de<br>puissance|La température d’un composant de l’option<br>de puissance a atteint la limite supérieure de<br>la température normale. Vérifier les condi-<br>tions de refroidissement. Réduire la charge<br>ou la température ambiante.|X||||
-|0x42FF|4204|Déséqu. 1 temp. option de<br>puissance|Le déséquilibre thermique entre les com-<br>posants de l’option de puissance dépasse la<br>plage de fonctionnement normale.|X|X|RC|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x4280</td><td>5133</td><td>Protection thermique 2</td><td>La protection thermique 2 est déclenchée. La température a dépassé la valeur configurée.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x4280</td><td>5134</td><td>Protection thermique 3</td><td>La protection de température 3 est déclen-chée. La température a dépassé la valeur configurée.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x4280</td><td>5135</td><td>Protection thermique 4</td><td>La protection thermique 4 est déclenchée. La température a dépassé la valeur configurée.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x4280</td><td>5136</td><td>Protection thermique 5</td><td>La protection thermique 5 est déclenchée. La température a dépassé la valeur configurée.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x4280</td><td>5137</td><td>Protection thermique 6</td><td>La protection thermique 6 est déclenchée. La température a dépassé la valeur configurée.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x4280</td><td>5158</td><td>T° moteur</td><td>La sonde de température analogique a dé-passé la valeur configurée.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x4281</td><td>5157</td><td>Thermistance du moteur</td><td>La thermistance du moteur est trop chaude.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x42FE</td><td>4136</td><td>Tmax1Lcl</td><td>Température LCL supérieure à la plage de fonctionnement normal.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x42FF</td><td>4200</td><td>Temp. option de puis-sance élevée 1</td><td>La température d’une option de puissance est supérieure à la plage de température nor-male. Vérifier les conditions de refroidisse-ment. Réduire la charge ou la température ambiante.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x42FF</td><td>4201</td><td>Temp. option de puis-sance élevée 2</td><td>La température d’une option de puissance a atteint un niveau critique. Vérifier les condi-tions de refroidissement. Réduire la charge ou la température ambiante.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x42FF</td><td>4202</td><td>Temp. option de puis-sance basse</td><td>La température d’un composant de l’option de puissance est trop basse. Vérifier la tem-pérature ambiante. Augmenter la tempéra-ture ambiante ou envisager l’utilisation d’un appareil de chauffage externe pour augmen-ter la température autour de l’option de puis-sance.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x42FF</td><td>4203</td><td>Limit de temp. option de puissance</td><td>La température d’un composant de l’option de puissance a atteint la limite supérieure de la température normale. Vérifier les condi-tions de refroidissement. Réduire la charge ou la température ambiante.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x42FF</td><td>4204</td><td>Déséqu. 1 temp. option de puissance</td><td>Le déséquilibre thermique entre les com-posants de l’option de puissance dépasse la plage de fonctionnement normale.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-351"></span>
 
-|**Numéro**<br>**de**<br>**groupe**<br>**(Hex)**|**Chiffre**<br>**(déci-**<br>**mal)**|**Nom affichage**|**Description**|**Type**<br>**d'événe**<br>**I**<br>**W**|**ment**<br>**F**<br>**PF**|**Action**<br>**l’ondule**<br>**hâcheu**<br>**nage**<br>**Ondu-**<br>**leur**|**de**<br>**ur et du**<br>**r de frei-**<br>**Frein**|
-|---|---|---|---|---|---|---|---|
-|0x42FF|4205|Déséqu. 2 temp. option de<br>puissance|Détection d’un déséquilibre thermique ex-<br>cessif entre les composants de l’option de<br>puissance.|X|X|RC|C|
-|0x42FF|4206|Déséque. temp. option de<br>puissance Limite|Le déséquilibre thermique entre les compo-<br>sants de l’option de puissance a atteint la li-<br>mite supérieure de la plage de fonctionne-<br>ment normal.|X||||
-|0x4310|4103|Limit de temp. onduleur|La température du radiateur de l’onduleur<br>a atteint la limite supérieure de la plage<br>de température normale. Vérifier l’état de<br>l’appareil de refroidissement et du radiateur.<br>Réduire le courant de sortie ou la tempéra-<br>ture ambiante. Le variateur peut se déclasser<br>si la température n’est pas réduite.|X||||
-|0x4310|4104|Temp. onduleur élevée 1|La température du radiateur de l’onduleur a<br>excédé le niveau de température normal. Vé-<br>rifier l’état de l’appareil de refroidissement et<br>du radiateur. Réduire le courant de sortie ou<br>la température ambiante.|X|X|C|C|
-|0x4310|4105|Température élevée 2 on-<br>duleur|La température du radiateur de l’onduleur<br>a atteint un niveau critique. Vérifier l’état de<br>l’appareil de refroidissement et du radiateur.<br>Réduire le courant de sortie pour éviter un<br>défaut de protection.|X|X|C|C|
-|0x4310|4110|Temp. IGBT élevée|Détection d’une surtempérature de l’IGBT de<br>l’onduleur. Réduire la température ambiante,<br>le courant de sortie et/ou la fréquence de<br>commutation. Vérifier le refroidissement et<br>l’état du radiateur.||X|C|C|
-|0x4310|4113|Limit de temp. redresseur|La température du radiateur du redresseur<br>est à la limite supérieure de la plage de tem-<br>pérature normale. Vérifier l’état de l’appareil<br>de refroidissement et du radiateur. Réduire<br>la puissance de sortie (couple, vitesse) ou la<br>température ambiante.|X||||
-|0x4310|4114|Temp. redresseur élevée 1|La température du radiateur du redresseur a<br>excédé la plage de température normale. Vé-<br>rifier l’état de l’appareil de refroidissement et<br>du radiateur. Réduire la puissance de sortie<br>(couple, vitesse) ou la température ambiante.|X|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x42FF</td><td>4205</td><td>Déséqu. 2 temp. option de puissance</td><td>Détection d’un déséquilibre thermique ex-cessif entre les composants de l’option de puissance.</td><td></td><td>X</td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x42FF</td><td>4206</td><td>Déséque. temp. option de puissance Limite</td><td>Le déséquilibre thermique entre les compo-sants de l’option de puissance a atteint la li-mite supérieure de la plage de fonctionne-ment normal.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x4310</td><td>4103</td><td>Limit de temp. onduleur</td><td>La température du radiateur de l’onduleur<br>a atteint la limite supérieure de la plage<br>de température normale. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire le courant de sortie ou la tempéra-ture ambiante. Le variateur peut se déclasser si la température n’est pas réduite.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x4310</td><td>4104</td><td>Temp. onduleur élevée 1</td><td>La température du radiateur de l’onduleur a excédé le niveau de température normal. Vé-rifier l’état de l’appareil de refroidissement et du radiateur. Réduire le courant de sortie ou la température ambiante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4310</td><td>4105</td><td>Température élevée 2 on-duleur</td><td>La température du radiateur de l’onduleur<br>a atteint un niveau critique. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire le courant de sortie pour éviter un défaut de protection.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4310</td><td>4110</td><td>Temp. IGBT élevée</td><td>Détection d’une surtempérature de l’IGBT de l’onduleur. Réduire la température ambiante, le courant de sortie et/ou la fréquence de commutation. Vérifier le refroidissement et l’état du radiateur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4310</td><td>4113</td><td>Limit de temp. redresseur</td><td>La température du radiateur du redresseur est à la limite supérieure de la plage de tem-pérature normale. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance de sortie (couple, vitesse) ou la température ambiante.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x4310</td><td>4114</td><td>Temp. redresseur élevée 1</td><td>La température du radiateur du redresseur a excédé la plage de température normale. Vé-rifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance de sortie (couple, vitesse) ou la température ambiante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-352"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action**|**de**|
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**<br>**I**<br>**W**<br>**F**|**PF**|**l’ondule**<br>**hâcheu**<br>**nage**<br><br>**Ondu-**<br>**leur**|**ur et du**<br>**r de frei-**<br>**Frein**|
-|0x4310|4115|Temp. redresseur élevée 2|La température du radiateur du redresseur<br>a atteint un niveau critique. Vérifier l’état de<br>l’appareil de refroidissement et du radiateur.<br>Réduire la puissance de sortie (couple, vi-<br>tesse) ou la température ambiante.|X<br>X||C|C|
-|0x4310|4117|Limit de temp. module de<br>puissance|La température de l’air interne du variateur<br>est à la limite supérieure de la plage de tem-<br>pérature normale. Vérifier l’état de l’appareil<br>de refroidissement et du radiateur. Réduire<br>la puissance de sortie (couple, vitesse) ou la<br>température ambiante.|X||||
-|0x4310|4118|Température élevée mo-<br>dule de puissance 1|La température de l’air interne du variateur<br>a dépassé sa plage de température normale.<br>Vérifier l’état de l’appareil de refroidissement<br>et du radiateur. Réduire la puissance de sortie<br>(couple, vitesse) ou la température ambiante.|X<br>X||C|C|
-|0x4310|4119|Température élevée mo-<br>dule de puissance 2|La température de l’air interne du variateur<br>a atteint une valeur critique. Vérifier l’état<br>de l’appareil de refroidissement et du radia-<br>teur. Réduire la puissance de sortie (couple,<br>vitesse) ou la température ambiante.|X<br>X||C|C|
-|0x4310|4125|Temp. IGBT élevée|La température d’un IGBT de l’onduleur a at-<br>teint une valeur critique. Réduire le courant<br>de sortie du variateur si possible pour éviter<br>un défaut de protection.|X||C|C|
-|0x4320|4102|Temp. ambiante basse|Le variateur fonctionne à une température<br>ambiante trop basse. Vérifier la température<br>ambiante. Augmenter la température am-<br>biante ou envisager l’utilisation d’un appa-<br>reil de chauffage externe pour augmenter la<br>température autour du variateur.|X<br>X||C|C|
-|0x4320|4112|Temp. redresseur basse|La température du radiateur du redresseur<br>est trop basse. Vérifier la température am-<br>biante. Augmenter la température ambiante<br>ou envisager l’utilisation d’un appareil de<br>chauffage externe pour augmenter la tempé-<br>rature autour du variateur.|X<br>X||C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x4310</td><td>4115</td><td>Temp. redresseur élevée 2</td><td>La température du radiateur du redresseur<br>a atteint un niveau critique. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance de sortie (couple, vi-tesse) ou la température ambiante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4310</td><td>4117</td><td>Limit de temp. module de puissance</td><td>La température de l’air interne du variateur est à la limite supérieure de la plage de tem-pérature normale. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance de sortie (couple, vitesse) ou la température ambiante.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x4310</td><td>4118</td><td>Température élevée mo-dule de puissance 1</td><td>La température de l’air interne du variateur<br>a dépassé sa plage de température normale. Vérifier l’état de l’appareil de refroidissement et du radiateur. Réduire la puissance de sortie (couple, vitesse) ou la température ambiante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4310</td><td>4119</td><td>Température élevée mo-dule de puissance 2</td><td>La température de l’air interne du variateur<br>a atteint une valeur critique. Vérifier l’état<br>de l’appareil de refroidissement et du radia-teur. Réduire la puissance de sortie (couple, vitesse) ou la température ambiante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4310</td><td>4125</td><td>Temp. IGBT élevée</td><td>La température d’un IGBT de l’onduleur a at-teint une valeur critique. Réduire le courant de sortie du variateur si possible pour éviter un défaut de protection.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4320</td><td>4102</td><td>Temp. ambiante basse</td><td>Le variateur fonctionne à une température ambiante trop basse. Vérifier la température ambiante. Augmenter la température am-biante ou envisager l’utilisation d’un appa-reil de chauffage externe pour augmenter la température autour du variateur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4320</td><td>4112</td><td>Temp. redresseur basse</td><td>La température du radiateur du redresseur est trop basse. Vérifier la température am-biante. Augmenter la température ambiante ou envisager l’utilisation d’un appareil de chauffage externe pour augmenter la tempé-rature autour du variateur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-353"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**<br>**I**<br>**W**|**ment**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheur**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**de frei-**<br>**Frein**|
-|0x4320|4116|Température basse mo-<br>dule de puissance|La température de l’air interne du variateur<br>est inférieure à la plage de fonctionnement<br>normale. Le variateur fonctionne à une tem-<br>pérature ambiante trop basse. Envisager un<br>élément chauffant externe pour éviter cet<br>avertissement ou ce défaut.|X|X|C|C|
-|0x4380|5240|Surveillance de refroidis-<br>sement|Le signal de refroidissement est absent.|X|X|C|C|
-|0x43FE|4120|Temp. carte de com-<br>mande basse|La température de la carte de commande est<br>inférieure à la plage de température normale.<br>Le variateur fonctionne à une température<br>ambiante trop basse. Vérifier la température<br>ambiante. Augmenter la température am-<br>biante ou envisager un système de chauffage<br>externe pour augmenter la température au<br>niveau du variateur.|X|X|C|C|
-|0x43FE|4121|Limite temp. carte de<br>commande|La température de la carte de commande<br>a atteint la limite supérieure de la plage de<br>température normale. Vérifier les conditions<br>de refroidissement et la charge de la carte de<br>commande. Réduire la charge sur la carte de<br>commande ou la température ambiante.|X||||
-|0x43FE|4122|Température carte de<br>commande élevée 1|La température de la carte de commande a<br>excédé sa plage normale. Vérifier les condi-<br>tions de refroidissement et la charge de la<br>carte de commande. Réduire la charge sur la<br>carte de commande ou la température am-<br>biante.|X|X|C|C|
-|0x43FE|4123|Température carte de<br>commande élevée 2|La température de la carte de commande a<br>atteint un niveau critique. Vérifier les condi-<br>tions de refroidissement et la charge de la<br>carte de commande. Réduire la charge sur la<br>carte de commande ou la température am-<br>biante.|X|X|C|C|
-|0x43FF|4124|Déséquilibre de tempé-<br>rature du hacheur de frei-<br>nage|Déséquilibre de température entre un ou plu-<br>sieurs IGBT du hâcheur de freinage.|X||||
-|0x43FF|4126|Déséquilibre de tempéra-<br>ture IGBT|Déséquilibre de température entre un ou plu-<br>sieurs IGBT.|X||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x4320</td><td>4116</td><td>Température basse mo-dule de puissance</td><td>La température de l’air interne du variateur est inférieure à la plage de fonctionnement normale. Le variateur fonctionne à une tem-pérature ambiante trop basse. Envisager un élément chauffant externe pour éviter cet avertissement ou ce défaut.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x4380</td><td>5240</td><td>Surveillance de refroidis-sement</td><td>Le signal de refroidissement est absent.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x43FE</td><td>4120</td><td>Temp. carte de com-mande basse</td><td>La température de la carte de commande est inférieure à la plage de température normale. Le variateur fonctionne à une température ambiante trop basse. Vérifier la température ambiante. Augmenter la température am-biante ou envisager un système de chauffage externe pour augmenter la température au niveau du variateur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x43FE</td><td>4121</td><td>Limite temp. carte de commande</td><td>La température de la carte de commande<br>a atteint la limite supérieure de la plage de température normale. Vérifier les conditions de refroidissement et la charge de la carte de commande. Réduire la charge sur la carte de commande ou la température ambiante.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x43FE</td><td>4122</td><td>Température carte de commande élevée 1</td><td>La température de la carte de commande a excédé sa plage normale. Vérifier les condi-tions de refroidissement et la charge de la carte de commande. Réduire la charge sur la carte de commande ou la température am-biante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x43FE</td><td>4123</td><td>Température carte de commande élevée 2</td><td>La température de la carte de commande a atteint un niveau critique. Vérifier les condi-tions de refroidissement et la charge de la carte de commande. Réduire la charge sur la carte de commande ou la température am-biante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x43FF</td><td>4124</td><td>Déséquilibre de tempé-rature du hacheur de frei-nage</td><td>Déséquilibre de température entre un ou plu-sieurs IGBT du hâcheur de freinage.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x43FF</td><td>4126</td><td>Déséquilibre de tempéra-ture IGBT</td><td>Déséquilibre de température entre un ou plu-sieurs IGBT.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-354"></span>
 
-|**Numéro**<br>|**Chiffre**<br>|**Nom affichage**|**Description**|**Type**<br>|**Action**<br>|**de**<br>|
-|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**|**l’ondule**<br>**hâcheu**<br>**nage**|**ur et du**<br>**r de frei-**|
-|||||**I**<br>**W**<br>**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x43FF|4127|Déséquilibre de tempéra-<br>ture IGBT|Détection d’un déséquilibre thermique ex-<br>cessif entre les modules IGBT. Vérifier l’état<br>des modules IGBT, leurs connexions, le refroi-<br>dissement et les cartes de pilote.|X|||
-|0x43FF|4131|Déséquilibre de tempéra-<br>ture IGBT de feinage|Déséquilibre de température entre un ou plu-<br>sieurs IGBT du hâcheur de freinage.|X<br>X|C|C|
-|0x43FF|4132|Delta température IGBT|Déséquilibre de température entre un ou plu-<br>sieurs IGBT.|X<br>X|C|C|
-|0x43FF|4840|Déséquilibre maximal<br>temp. redresseur|Il y a un déséquilibre entre une ou plusieurs<br>températures du module d’alimentation du<br>redresseur.|X<br>X|C|C|
-|0x43FF|4841|Déséquilibre temp. redres-<br>seur|Il y a un déséquilibre entre une ou plusieurs<br>températures du module d’alimentation du<br>redresseur.|X|||
-|0x4480|5400|Déclass. temp. AHF élevée|Une température trop élevée a été détec-<br>tée sur l’AHF (filtre harmonique avancé)<br>connecté. La sortie est déclassée à 50 %.|X|||
-|0x4480|5401|Arrêt temp. AHF élevée|Une température trop élevée a été détec-<br>tée sur l’AHF (filtre harmonique avancé)<br>connecté. Le variateur cesse de fonctionner.|X|RC||
-|0x5100|4208|Quitter le mode entretien|Le variateur a quitté le mode entretien. Un<br>cycle de puissance est requis pour réinitiali-<br>ser le variateur.|X|C|C|
-|0x5100|4641|Mode sauvegarde 24 V|Le variateur est en mode sauvegarde 24 V. La<br>section de commande (y compris la configu-<br>ration des paramètres) et les options instal-<br>lées restent opérationnelles.|X|||
-|0x5100|4803|Mode entretien actif|Le variateur est en mode d’entretien.|X|||
-|0x5112|4640|Défaut alimentation 24 V|L’alimentation 24 V n’est pas conforme à sa<br>plage de fonctionnement normale.|X|C|C|
-|0x5114|4642|Alimentation 3,3 V basse|La tension de l’alimentation interne 3,3 V est<br>inférieure à sa plage de fonctionnement nor-<br>male.|X|C|C|
-|0x5118|4643|Alim. 28 V basse|La tension de l’alimentation interne 28 V est<br>inférieure à sa plage de fonctionnement nor-<br>male.|X|C|C|
-|0x51FE|4644|Défaut de tension sur la<br>commande de gâchette|La tension d’alimentation du circuit de com-<br>mande de gâchette n’est pas conforme à sa<br>plage de fonctionnement normale.|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x43FF</td><td>4127</td><td>Déséquilibre de tempéra-ture IGBT</td><td>Détection d’un déséquilibre thermique ex-cessif entre les modules IGBT. Vérifier l’état des modules IGBT, leurs connexions, le refroi-dissement et les cartes de pilote.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x43FF</td><td>4131</td><td>Déséquilibre de tempéra-ture IGBT de feinage</td><td>Déséquilibre de température entre un ou plu-sieurs IGBT du hâcheur de freinage.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x43FF</td><td>4132</td><td>Delta température IGBT</td><td>Déséquilibre de température entre un ou plu-sieurs IGBT.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x43FF</td><td>4840</td><td>Déséquilibre maximal temp. redresseur</td><td>Il y a un déséquilibre entre une ou plusieurs températures du module d’alimentation du redresseur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x43FF</td><td>4841</td><td>Déséquilibre temp. redres-seur</td><td>Il y a un déséquilibre entre une ou plusieurs températures du module d’alimentation du redresseur.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x4480</td><td>5400</td><td>Déclass. temp. AHF élevée</td><td>Une température trop élevée a été détec-tée sur l’AHF (filtre harmonique avancé) connecté. La sortie est déclassée à 50 %.</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>0x4480</td><td>5401</td><td>Arrêt temp. AHF élevée</td><td>Une température trop élevée a été détec-tée sur l’AHF (filtre harmonique avancé) connecté. Le variateur cesse de fonctionner.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x5100</td><td>4208</td><td>Quitter le mode entretien</td><td>Le variateur a quitté le mode entretien. Un cycle de puissance est requis pour réinitiali-ser le variateur.</td><td></td><td></td><td></td><td>X</td><td>C</td><td>C</td></tr>
+<tr><td>0x5100</td><td>4641</td><td>Mode sauvegarde 24 V</td><td>Le variateur est en mode sauvegarde 24 V. La section de commande (y compris la configu-ration des paramètres) et les options instal-lées restent opérationnelles.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x5100</td><td>4803</td><td>Mode entretien actif</td><td>Le variateur est en mode d’entretien.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x5112</td><td>4640</td><td>Défaut alimentation 24 V</td><td>L’alimentation 24 V n’est pas conforme à sa plage de fonctionnement normale.</td><td></td><td></td><td></td><td>X</td><td>C</td><td>C</td></tr>
+<tr><td>0x5114</td><td>4642</td><td>Alimentation 3,3 V basse</td><td>La tension de l’alimentation interne 3,3 V est inférieure à sa plage de fonctionnement nor-male.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x5118</td><td>4643</td><td>Alim. 28 V basse</td><td>La tension de l’alimentation interne 28 V est inférieure à sa plage de fonctionnement nor-male.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x51FE</td><td>4644</td><td>Défaut de tension sur la commande de gâchette</td><td>La tension d’alimentation du circuit de com-mande de gâchette n’est pas conforme à sa plage de fonctionnement normale.</td><td></td><td></td><td></td><td>X</td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-355"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action**|**de**|
-|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**<br>**I**<br>**W**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheu**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**r de frei-**<br>**Frein**|
-|0x51FE|4653|Défaut de commande de<br>gachette|Un défaut de commande de gachette a été<br>est détecté ou une liaison avec la commande<br>de gachette a été interrompue.|X|C|C|
-|0x51FF|4645|Défaut d’alimentation de<br>la carte de puissance|Un défaut d’alimentation sur la carte de puis-<br>sance a été détecté.|X|C|C|
-|0x51FF|4646|Tension d’alimentation|Une tension d’alimentation n’est pas<br>conforme à sa plage de fonctionnement nor-<br>male.|X|C|C|
-|0x5210|4378|Défaut capteur de courant|Détection d’un capteur de courant défec-<br>tueux ou d’une erreur d’étalonnage des cap-<br>teurs de courant.|X|C|C|
-|0x5400|5173|Temporisation limite de<br>puissance mode généra-<br>teur|Le variateur a dépassé le temps autorisé dans<br>la limite de puissance.|X|C||
-|0x5400|5174|Temporisation limite de<br>puissance mode moteur|Le variateur a dépassé le temps autorisé dans<br>la limite de puissance.|X|C||
-|0x5480|4152|Erreur déclenchement<br>dans Afe|Détection de déclenchement du convertis-<br>seur.|X|C||
-|0x54FD|4647|Fonction désactivée|La logique de protection maintient le déclen-<br>chement actif jusqu’à ce que la configura-<br>tion des niveaux de protection du module de<br>puissance soit prête.|X|C|C|
-|0x54FE|4628|Fonction STO activée|La fonction STO s’active et empêche tout re-<br>démarrage involontaire tant que la demande<br>STO n’a pas été réinitialisée.|X|C||
-|0x54FE|4629|Défaut STO canal A|La fonction STO (Arrêt sécurisé du couple)<br>s’active en raison d’un défaut d’écart : Le ca-<br>nal A n’est pas activé alors que le canal B est<br>activé.|X|C|C|
-|0x54FE|4630|Défaut STO canal B|La fonction STO (Arrêt sécurisé du couple)<br>s’active en raison d’un défaut d’écart : Le ca-<br>nal B n’est pas activé alors que le canal A est<br>activé.|X|C|C|
-|0x54FF|4149|Court-circuit du bus CC|Court-circuit interne détecté sur le bus CC.<br>Un entretien est nécessaire.|X|C|C|
-|0x54FF|4150|Court-circuit du conden-<br>sateur CC|Court-circuit détecté sur un condensateur du<br>bus CC. Un entretien est nécessaire.|X|C|C|
-|0x54FF|4151|Court-circuit du bus CC 2|Court-circuit détecté dans le condensateur<br>du bus CC. Un entretien est nécessaire.|X<br>X|C||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x51FE</td><td>4653</td><td>Défaut de commande de gachette</td><td>Un défaut de commande de gachette a été est détecté ou une liaison avec la commande de gachette a été interrompue.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x51FF</td><td>4645</td><td>Défaut d’alimentation de la carte de puissance</td><td>Un défaut d’alimentation sur la carte de puis-sance a été détecté.</td><td></td><td></td><td></td><td>X</td><td>C</td><td>C</td></tr>
+<tr><td>0x51FF</td><td>4646</td><td>Tension d’alimentation</td><td>Une tension d’alimentation n’est pas conforme à sa plage de fonctionnement nor-male.</td><td></td><td></td><td></td><td>X</td><td>C</td><td>C</td></tr>
+<tr><td>0x5210</td><td>4378</td><td>Défaut capteur de courant</td><td>Détection d’un capteur de courant défec-tueux ou d’une erreur d’étalonnage des cap-teurs de courant.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x5400</td><td>5173</td><td>Temporisation limite de puissance mode généra-teur</td><td>Le variateur a dépassé le temps autorisé dans la limite de puissance.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x5400</td><td>5174</td><td>Temporisation limite de puissance mode moteur</td><td>Le variateur a dépassé le temps autorisé dans la limite de puissance.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x5480</td><td>4152</td><td>Erreur déclenchement dans Afe</td><td>Détection de déclenchement du convertis-seur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x54FD</td><td>4647</td><td>Fonction désactivée</td><td>La logique de protection maintient le déclen-chement actif jusqu’à ce que la configura-tion des niveaux de protection du module de puissance soit prête.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x54FE</td><td>4628</td><td>Fonction STO activée</td><td>La fonction STO s’active et empêche tout re-démarrage involontaire tant que la demande STO n’a pas été réinitialisée.</td><td></td><td>X</td><td></td><td></td><td>C</td><td></td></tr>
+<tr><td>0x54FE</td><td>4629</td><td>Défaut STO canal A</td><td>La fonction STO (Arrêt sécurisé du couple) s’active en raison d’un défaut d’écart : Le ca-nal A n’est pas activé alors que le canal B est activé.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x54FE</td><td>4630</td><td>Défaut STO canal B</td><td>La fonction STO (Arrêt sécurisé du couple) s’active en raison d’un défaut d’écart : Le ca-nal B n’est pas activé alors que le canal A est activé.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x54FF</td><td>4149</td><td>Court-circuit du bus CC</td><td>Court-circuit interne détecté sur le bus CC. Un entretien est nécessaire.</td><td></td><td></td><td></td><td>X</td><td>C</td><td>C</td></tr>
+<tr><td>0x54FF</td><td>4150</td><td>Court-circuit du conden-sateur CC</td><td>Court-circuit détecté sur un condensateur du bus CC. Un entretien est nécessaire.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x54FF</td><td>4151</td><td>Court-circuit du bus CC 2</td><td>Court-circuit détecté dans le condensateur du bus CC. Un entretien est nécessaire.</td><td>X</td><td></td><td></td><td>X</td><td>C</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-356"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action**|**de**|
-|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**|**l’ondul**<br>**hâcheu**<br>**nage**|**eur et du**<br>**r de frei-**|
-|||||**I**<br>**W**<br>**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x5530|4790|Erreur de données de<br>contrôle|Une erreur de données a été détectée dans la<br>base de données de contrôle EEPROM.|X|||
-|0x5530|4791|PUD non valide|Détection d’une erreur de données dans la<br>base de données EEPROM du module de<br>puissance.|X|C||
-|0x6100|4134|Réglage de l’heure sys-<br>tème|L’heure du système est réglée.|X|||
-|0x6100|4135|Erreur matérielle horloge<br>temps réel|Détection d’une erreur matérielle dans<br>l’horloge temps réel.|X|||
-|0x6100|4304|Licence manquante|Une licence requise est manquante.|X|||
-|0x6100|4349|Erreur d’authenticité|Une erreur de vérification d’authenticité des<br>fichiers s’est produite.|X|RC|C|
-|0x6100|4351|Défaut système|Détection d’un défaut système. Voir les infor-<br>mations complémentaires pour plus de dé-<br>tails.|X|C|C|
-|0x6100|4357|Panne du micrologiciel|Une panne du micrologiciel s’est produite et<br>des informations détaillées sont fournies.|X|C|C|
-|0x6100|4567|État de la restauration|Fournit des informations sur l’opération de<br>restauration d’un réglage.|X|||
-|0x6100|4568|Réinit. automatique|Toutes les conditions d’événement ont été ef-<br>facées et les événements déclenchés sont au-<br>tomatiquement réinitialisés.|X|||
-|0x6100|4816|Débordement tâche PLC|La charge élevée de la CPU inhibe le fonc-<br>tionnement normal de l’application (débor-<br>dement de la tâche PLC).|X|||
-|0x6100|4817|Erreur d’exécution PLC|Le PLC a cessé de répondre. L’application est<br>arrêtée.|X|C|C|
-|0x6100|4832|DécouverteDeNœuds|Découverte et configuration des nœuds en<br>cours. La modulation est inhibée.|X|RC|C|
-|0x6100|4833|Mise en service du nœud|Les nœuds sont actuellement mis en service.|X|C|C|
-|0x6100|4834|Nœud manquant|Un nœud précédemment mis en service n’est<br>plus disponible. Le variateur attend que le<br>nœud soit disponible. Si le nœud a été sup-<br>primé, remettre le variateur en service.|X|||
-|0x6100|4851|Redémarrage nécessaire|Un changement de configuration nécessite<br>un cycle progressif ou un cycle de puissance<br>pour prendre effet. La modulation est inhi-<br>bée.|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x5530</td><td>4790</td><td>Erreur de données de contrôle</td><td>Une erreur de données a été détectée dans la base de données de contrôle EEPROM.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x5530</td><td>4791</td><td>PUD non valide</td><td>Détection d’une erreur de données dans la base de données EEPROM du module de puissance.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x6100</td><td>4134</td><td>Réglage de l’heure sys-tème</td><td>L’heure du système est réglée.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4135</td><td>Erreur matérielle horloge temps réel</td><td>Détection d’une erreur matérielle dans l’horloge temps réel.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4304</td><td>Licence manquante</td><td>Une licence requise est manquante.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4349</td><td>Erreur d’authenticité</td><td>Une erreur de vérification d’authenticité des fichiers s’est produite.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4351</td><td>Défaut système</td><td>Détection d’un défaut système. Voir les infor-mations complémentaires pour plus de dé-tails.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4357</td><td>Panne du micrologiciel</td><td>Une panne du micrologiciel s’est produite et des informations détaillées sont fournies.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4567</td><td>État de la restauration</td><td>Fournit des informations sur l’opération de restauration d’un réglage.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4568</td><td>Réinit. automatique</td><td>Toutes les conditions d’événement ont été ef-facées et les événements déclenchés sont au-tomatiquement réinitialisés.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4816</td><td>Débordement tâche PLC</td><td>La charge élevée de la CPU inhibe le fonc-tionnement normal de l’application (débor-dement de la tâche PLC).</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4817</td><td>Erreur d’exécution PLC</td><td>Le PLC a cessé de répondre. L’application est arrêtée.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4832</td><td>DécouverteDeNœuds</td><td>Découverte et configuration des nœuds en cours. La modulation est inhibée.</td><td>X</td><td></td><td></td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4833</td><td>Mise en service du nœud</td><td>Les nœuds sont actuellement mis en service.</td><td></td><td>X</td><td></td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4834</td><td>Nœud manquant</td><td>Un nœud précédemment mis en service n’est plus disponible. Le variateur attend que le nœud soit disponible. Si le nœud a été sup-primé, remettre le variateur en service.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4851</td><td>Redémarrage nécessaire</td><td>Un changement de configuration nécessite un cycle progressif ou un cycle de puissance pour prendre effet. La modulation est inhi-bée.</td><td></td><td>X</td><td></td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-357"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action de**||
-|---|---|---|---|---|---|---|
-|**de**|**(déci-**|||**d'événement**|**l’ondule**|**ur et du**|
-|**groupe**<br>**(Hex)**|**mal)**||||**hâcheu**<br>**nage**|**r de frei-**|
-|||||**I**<br>**W**<br>**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x6100|4853|StartupOccurrence|Cette occurrence masque diverses occur-<br>rences qui peuvent être actives au démar-<br>rage, que l’on ne souhaite pas montrer à<br>l’utilisateur final|X|||
-|0x6100|4854|Réinitialisation à la de-<br>mande|La réinitialisation du variateur est demandée<br>par l’utilisateur et sera effectuée sous peu|X|C||
-|0x6100|4855|Défaut interne|Détection d’un défaut interne. Mettre hors<br>tension puis sous tension, vérifier le câblage<br>le cas échéant. Contacter le prestataire de<br>service si le défaut persiste. Noter le numéro<br>de l’événement pour faciliter le dépannage<br>ultérieur.|X|RC|C|
-|0x6100|4856|Défaut interne|Détection d’un défaut interne (connexion de-<br>puis le contrôleur). Mettre hors tension puis<br>sous tension, vérifier le câblage interne et<br>contacter le prestataire de service si le défaut<br>persiste. Noter le numéro de l’événement<br>pour faciliter le dépannage ultérieur.|X|C|C|
-|0x6100|4857|Mise à jour du logiciel|Le variateur effectue actuellement une mise à<br>jour du logiciel.|X|||
-|0x6100|5100|Démarrage désactivé dans<br>le sens de référence|Le démarrage est désactivé parce que « auto-<br>riser démarrage avant » ou « autoriser démar-<br>rage inversé » n’est pas activé via l’entrée.|X|||
-|0x6180|5260|Simulation d’événement|L’événement portant le numéro 5260 est si-<br>mulé.|X<br>X|C|C|
-|0x6180|5264|Simulation d’événement<br>SS2 Inst. 1|Simulation d’événement SS2 Instance 1.|X|C|C|
-|0x6180|5265|Simulation d’événement<br>SS2 Inst. 2|Simulation d’événement SS2 Instance 2.|X|C|C|
-|0x6181|4980|Une borne d’entrée digi-<br>tale n’est pas reconnue<br>par le système|Une borne d’entrée digitale inconnue du<br>système a été sélectionnée. Il est possible<br>qu’une option ait été déplacée ou supprimée.|X|||
-|0x6181|4981|Une borne de sortie digi-<br>tale n’est pas reconnue<br>par le système|Une borne de sortie digitale inconnue du<br>système a été sélectionnée. Il est possible<br>qu’une option ait été déplacée ou supprimée.|X|||
-|0x6181|4982|Une borne d’entrée analo-<br>gique n’est pas reconnue<br>par le système|Une borne d’entrée analogique inconnue du<br>système a été sélectionnée. Il est possible<br>qu’une option ait été déplacée ou supprimée.|X|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x6100</td><td>4853</td><td>StartupOccurrence</td><td>Cette occurrence masque diverses occur-rences qui peuvent être actives au démar-rage, que l’on ne souhaite pas montrer à l’utilisateur final</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>4854</td><td>Réinitialisation à la de-mande</td><td>La réinitialisation du variateur est demandée par l’utilisateur et sera effectuée sous peu</td><td>X</td><td></td><td></td><td></td><td>C</td><td></td></tr>
+<tr><td>0x6100</td><td>4855</td><td>Défaut interne</td><td>Détection d’un défaut interne. Mettre hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le prestataire de service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4856</td><td>Défaut interne</td><td>Détection d’un défaut interne (connexion de-puis le contrôleur). Mettre hors tension puis sous tension, vérifier le câblage interne et contacter le prestataire de service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6100</td><td>4857</td><td>Mise à jour du logiciel</td><td>Le variateur effectue actuellement une mise à jour du logiciel.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6100</td><td>5100</td><td>Démarrage désactivé dans le sens de référence</td><td>Le démarrage est désactivé parce que « auto-riser démarrage avant » ou « autoriser démar-rage inversé » n’est pas activé via l’entrée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6180</td><td>5260</td><td>Simulation d’événement</td><td>L’événement portant le numéro 5260 est si-mulé.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6180</td><td>5264</td><td>Simulation d’événement SS2 Inst. 1</td><td>Simulation d’événement SS2 Instance 1.</td><td></td><td>X</td><td></td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6180</td><td>5265</td><td>Simulation d’événement SS2 Inst. 2</td><td>Simulation d’événement SS2 Instance 2.</td><td></td><td>X</td><td></td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6181</td><td>4980</td><td>Une borne d’entrée digi-tale n’est pas reconnue par le système</td><td>Une borne d’entrée digitale inconnue du système a été sélectionnée. Il est possible qu’une option ait été déplacée ou supprimée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6181</td><td>4981</td><td>Une borne de sortie digi-tale n’est pas reconnue par le système</td><td>Une borne de sortie digitale inconnue du système a été sélectionnée. Il est possible qu’une option ait été déplacée ou supprimée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6181</td><td>4982</td><td>Une borne d’entrée analo-gique n’est pas reconnue par le système</td><td>Une borne d’entrée analogique inconnue du système a été sélectionnée. Il est possible qu’une option ait été déplacée ou supprimée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-358"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action**|**de**|
-|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**<br>**I**<br>**W**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheu**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**r de frei-**<br>**Frein**|
-|0x6181|4983|Une borne de sortie ana-<br>logique n’est pas recon-<br>nue par le système|Une borne de sortie analogique inconnue<br>du système a été sélectionnée. Il est possible<br>qu’une option ait été déplacée ou supprimée.|X|||
-|0x6181|4984|Sortie digitale occupée|Une sortie digitale est utilisée par une autre<br>fonction ou un autre bus de terrain. Si un bus<br>de terrain a pris le contrôle d’une borne, il est<br>prioritaire sur la sélection des paramètres.|X|||
-|0x6181|4985|Sortie analogique occu-<br>pée|Une sortie analogique est utilisée par une<br>autre fonction ou un autre bus de terrain.<br>Si un bus de terrain a pris le contrôle d’une<br>borne, il est prioritaire sur la sélection des pa-<br>ramètres.|X|||
-|0x61F7|4800|Espace de stockage faible|L’espace de stockage disponible pour le sys-<br>tème de fichiers est bas.|X|||
-|0x61F7|4801|Stockage enregistreur de<br>données|Les limites de restriction de volume em-<br>pêchent le stockage de fichiers de capture de<br>journaux de données supplémentaires.|X|||
-|0x61F7|4802|Stockage du journal des<br>événements|Les limites de restriction de volume em-<br>pêchent le stockage de fichiers de capture de<br>journaux d’événements supplémentaires.|X|||
-|0x61FB|4600|Défaut communication<br>option|Détection d’un défaut de communication<br>avec une option. Mettre hors tension puis<br>sous tension, vérifier que l’option est cor-<br>rectement installée. Contacter le fournis-<br>seur Danfoss ou le service de maintenance<br>si le défaut persiste. Noter le numéro de<br>l’événement pour faciliter le dépannage ulté-<br>rieur.|X|RC|C|
-|0x61FB|4601|Erreur de communication<br>interne|Détection d’une erreur de communication in-<br>terne. Mettre hors tension puis sous tension,<br>vérifier le câblage le cas échéant. Contacter<br>le prestataire de service si le défaut persiste.<br>Noter le numéro de l’événement pour faciliter<br>le dépannage ultérieur.|X|RC|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x6181</td><td>4983</td><td>Une borne de sortie ana-logique n’est pas recon-nue par le système</td><td>Une borne de sortie analogique inconnue du système a été sélectionnée. Il est possible qu’une option ait été déplacée ou supprimée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6181</td><td>4984</td><td>Sortie digitale occupée</td><td>Une sortie digitale est utilisée par une autre fonction ou un autre bus de terrain. Si un bus de terrain a pris le contrôle d’une borne, il est prioritaire sur la sélection des paramètres.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x6181</td><td>4985</td><td>Sortie analogique occu-pée</td><td>Une sortie analogique est utilisée par une autre fonction ou un autre bus de terrain.<br>Si un bus de terrain a pris le contrôle d’une borne, il est prioritaire sur la sélection des pa-ramètres.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x61F7</td><td>4800</td><td>Espace de stockage faible</td><td>L’espace de stockage disponible pour le sys-tème de fichiers est bas.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x61F7</td><td>4801</td><td>Stockage enregistreur de données</td><td>Les limites de restriction de volume em-pêchent le stockage de fichiers de capture de journaux de données supplémentaires.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x61F7</td><td>4802</td><td>Stockage du journal des événements</td><td>Les limites de restriction de volume em-pêchent le stockage de fichiers de capture de journaux d’événements supplémentaires.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x61FB</td><td>4600</td><td>Défaut communication option</td><td>Détection d’un défaut de communication avec une option. Mettre hors tension puis sous tension, vérifier que l’option est cor-rectement installée. Contacter le fournis-seur Danfoss ou le service de maintenance<br>si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ulté-rieur.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x61FB</td><td>4601</td><td>Erreur de communication interne</td><td>Détection d’une erreur de communication in-terne. Mettre hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le prestataire de service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-359"></span>
 
-|**Numéro**<br>**de**<br>**groupe**<br>**(Hex)**|**Chiffre**<br>**(déci-**<br>**mal)**|**Nom affichage**|**Description**|**Type**<br>**d'événement**<br>**I**<br>**W**<br>**F**<br>**PF**|**Action d**<br>**l’ondule**<br>**hâcheu**<br>**nage**<br>**Ondu-**<br>**leur**|**e**<br>**ur et du**<br>**r de frei-**<br>**Frein**|
-|---|---|---|---|---|---|---|
-|0x61FB|4602|Défaut communication<br>option|Détection d’un défaut de communication<br>avec une option. Mettre hors tension puis<br>sous tension, vérifier que l’option est cor-<br>rectement installée. Contacter le fournis-<br>seur Danfoss ou le service de maintenance<br>si le défaut persiste. Noter le numéro de<br>l’événement pour faciliter le dépannage ulté-<br>rieur.|X|C|C|
-|0x61FB|4607|Erreur de communication<br>interne|Détection d’une erreur de communication in-<br>terne. Mettre l’appareil hors tension puis sous<br>tension, vérifier le câblage le cas échéant.<br>Contacter le fournisseur Danfoss ou le dépar-<br>tement service si le défaut persiste. Noter le<br>numéro de l’événement pour faciliter le dé-<br>pannage ultérieur.|X|C|C|
-|0x61FB|4631|Erreur de communication<br>interne|Détection d’une erreur de communication in-<br>terne. Mettre l’appareil hors tension puis sous<br>tension, vérifier le câblage le cas échéant.<br>Contacter le fournisseur Danfoss ou le dépar-<br>tement service si le défaut persiste. Noter le<br>numéro de l’événement pour faciliter le dé-<br>pannage ultérieur.|X|RC|C|
-|0x61FB|4632|Erreur de communication<br>interne|Détection d’une erreur de communication in-<br>terne. Mettre hors tension puis sous tension,<br>vérifier le câblage le cas échéant. Contacter<br>le prestataire de service si le défaut persiste.<br>Noter le numéro de l’événement pour faciliter<br>le dépannage ultérieur.|X|||
-|0x61FB|4654|Nœud de contrôle décon-<br>necté|Le chemin de communication interne vers<br>un ou plusieurs nœuds de commande est dé-<br>connecté.|X|||
-|0x61FC|4605|Erreur de communication<br>interne|Détection d’une erreur de communication in-<br>terne. Mettre hors tension puis sous tension,<br>vérifier le câblage le cas échéant. Contacter<br>le prestataire de service si le défaut persiste.<br>Noter le numéro de l’événement pour faciliter<br>le dépannage ultérieur.|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x61FB</td><td>4602</td><td>Défaut communication option</td><td>Détection d’un défaut de communication avec une option. Mettre hors tension puis sous tension, vérifier que l’option est cor-rectement installée. Contacter le fournis-seur Danfoss ou le service de maintenance<br>si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ulté-rieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FB</td><td>4607</td><td>Erreur de communication interne</td><td>Détection d’une erreur de communication in-terne. Mettre l’appareil hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le fournisseur Danfoss ou le dépar-tement service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dé-pannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FB</td><td>4631</td><td>Erreur de communication interne</td><td>Détection d’une erreur de communication in-terne. Mettre l’appareil hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le fournisseur Danfoss ou le dépar-tement service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dé-pannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td>C</td></tr>
+<tr><td>0x61FB</td><td>4632</td><td>Erreur de communication interne</td><td>Détection d’une erreur de communication in-terne. Mettre hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le prestataire de service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ultérieur.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x61FB</td><td>4654</td><td>Nœud de contrôle décon-necté</td><td>Le chemin de communication interne vers un ou plusieurs nœuds de commande est dé-connecté.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x61FC</td><td>4605</td><td>Erreur de communication interne</td><td>Détection d’une erreur de communication in-terne. Mettre hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le prestataire de service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-360"></span>
 
-|**Numéro**<br>**de**<br>**groupe**<br>**(Hex)**|**Chiffre**<br>**(déci-**<br>**mal)**|**Nom affichage**|**Description**|**Type**<br>**d'événement**<br>**I**<br>**W**<br>**F**|**PF**|**Action**<br>**l’ondule**<br>**hâcheu**<br>**nage**<br><br>**Ondu-**<br>**leur**|**de**<br>**ur et du**<br>**r de frei-**<br>**Frein**|
-|---|---|---|---|---|---|---|---|
-|0x61FC|4606|Erreur de communication<br>interne|Détection d’une erreur de communication in-<br>terne. Mettre l’appareil hors tension puis sous<br>tension, vérifier le câblage le cas échéant.<br>Contacter le fournisseur Danfoss ou le dépar-<br>tement service si le défaut persiste. Noter le<br>numéro de l’événement pour faciliter le dé-<br>pannage ultérieur.|X||C|C|
-|0x61FC|4639|Erreur de synchronisation<br>du bus haute vitesse|Erreur interne détectée entre le raccorde-<br>ment du bus haute vitesse et l’unité de<br>contrôle parallèle.|X||C|C|
-|0x61FC|4648|Erreur de bus haute vi-<br>tesse|Erreur interne détectée entre le raccorde-<br>ment du bus haute vitesse et l’unité de<br>contrôle parallèle.|X||C|C|
-|0x61FC|4858|Défaut interne|Détection d’un défaut interne. Le système de<br>puissance n’a pas reçu la référence requise<br>pour la modulation. Mettre l’appareil hors<br>tension puis sous tension, vérifier le câblage<br>le cas échéant. Contacter le fournisseur Dan-<br>foss ou le département service si le défaut<br>persiste. Noter le numéro de l’événement<br>pour faciliter le dépannage ultérieur.|X<br>X||C||
-|0x61FC|4859|Défaut interne|Détection d’un défaut interne (connexion<br>du système d’alimentation). Mettre hors ten-<br>sion puis sous tension, vérifier le câblage<br>interne et contacter le prestataire de ser-<br>vice si le défaut persiste. Noter le numéro de<br>l’événement pour faciliter le dépannage ulté-<br>rieur.|X<br>X||C||
-|0x61FC|4860|Ajustement de l’heure im-<br>prévu|Détection d’un défaut interne (réglage<br>d’heure imprévu). Mettre hors tension puis<br>sous tension, vérifier le câblage interne et<br>contacter le prestataire de service si le défaut<br>persiste. Noter le numéro de l’événement<br>pour faciliter le dépannage ultérieur.|X||C|C|
-|0x61FC|4861|Défaut synchronisation|Détection d’un défaut interne (erreur de syn-<br>chronisation de l’heure entre le contrôleur<br>et le système d’alimentation). Mettre hors<br>tension puis sous tension, vérifier le câblage<br>interne et contacter le prestataire de ser-<br>vice si le défaut persiste. Noter le numéro de<br>l’événement pour faciliter le dépannage ulté-<br>rieur.|X||C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x61FC</td><td>4606</td><td>Erreur de communication interne</td><td>Détection d’une erreur de communication in-terne. Mettre l’appareil hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le fournisseur Danfoss ou le dépar-tement service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dé-pannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FC</td><td>4639</td><td>Erreur de synchronisation du bus haute vitesse</td><td>Erreur interne détectée entre le raccorde-ment du bus haute vitesse et l’unité de contrôle parallèle.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FC</td><td>4648</td><td>Erreur de bus haute vi-tesse</td><td>Erreur interne détectée entre le raccorde-ment du bus haute vitesse et l’unité de contrôle parallèle.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FC</td><td>4858</td><td>Défaut interne</td><td>Détection d’un défaut interne. Le système de puissance n’a pas reçu la référence requise pour la modulation. Mettre l’appareil hors tension puis sous tension, vérifier le câblage le cas échéant. Contacter le fournisseur Dan-foss ou le département service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ultérieur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x61FC</td><td>4859</td><td>Défaut interne</td><td>Détection d’un défaut interne (connexion<br>du système d’alimentation). Mettre hors ten-sion puis sous tension, vérifier le câblage interne et contacter le prestataire de ser-vice si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ulté-rieur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x61FC</td><td>4860</td><td>Ajustement de l’heure im-prévu</td><td>Détection d’un défaut interne (réglage d’heure imprévu). Mettre hors tension puis sous tension, vérifier le câblage interne et contacter le prestataire de service si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ultérieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FC</td><td>4861</td><td>Défaut synchronisation</td><td>Détection d’un défaut interne (erreur de syn-chronisation de l’heure entre le contrôleur<br>et le système d’alimentation). Mettre hors tension puis sous tension, vérifier le câblage interne et contacter le prestataire de ser-vice si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ulté-rieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-361"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action**|**de**|
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'évén**|**ement**|**l’ondule**<br>**hâcheu**<br>**nage**|**ur et du**<br>**r de frei-**|
-|||||**I**<br>**W**|**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x61FC|4862|PDS|Détection d’une erreur de communication in-<br>terne. Effectuer un cycle de puissance, vérifier<br>le câblage le cas échéant, puis contacter le<br>fournisseur Danfoss ou le service d’entretien<br>si le défaut persiste. Noter le numéro de<br>l’événement pour faciliter le dépannage ulté-<br>rieur.||X|C|C|
-|0x61FC|4863|Défaut interne|Détection d’un défaut interne (connexion<br>au système d’alimentation). Mettre hors ten-<br>sion puis sous tension, vérifier le câblage<br>interne et contacter le prestataire de ser-<br>vice si le défaut persiste. Noter le numéro de<br>l’événement pour faciliter le dépannage ulté-<br>rieur.||X|C|C|
-|0x61FF|4608|Panne interne détectée|Détection d’une panne interne.||X|||
-|0x61FF|4609|Panne d’E/S détectée|Une panne d’E/S a été détectée.||X|||
-|0x6320|4350|Erreur de configuration|Détection d’une configuration système non<br>valide.|X|X|C|C|
-|0x6320|5301|Config. contrôle non va-<br>lide.|Une configuration de contrôle non valide<br>empêche le fonctionnement.|X|X|C||
-|0x6320|5302|Démarrage bloqué|Le démarrage du moteur est bloqué. Vérifier<br>le Mot d’état prêt du contrôle moteur corres-<br>pondant à la cause.|X|X|C||
-|0x7012|5604|Retour du moteur inversé|Le signal de retour fonctionnait dans le sens<br>négatif ta,dis que le moteur fonctionnait<br>dans le sens positif.||X|C|C|
-|0x7012|5605|Aucun retour moteur|Le signal de retour est nul ou très faible.||X|C|C|
-|0x7080|5220|État incorrect du retour de<br>freinage|L’état du signal de retour du frein méca-<br>nique est incorrect. L’état du signal de retour<br>doit refléter l’état du frein, sauf pendant les<br>phases d’ouverture et de fermeture.|X||||
-|0x7080|5221|Dépassement temps<br>amorçage du frein|Le délai d'amorçage du frein a expiré. Le<br>variateur n’a pas pu générer le couple<br>d'amorçage configuré pour ouvrir le frein en<br>toute sécurité.|X||||
-|0x7080|5222|Temporisation signal de<br>retour de freinage|Le signal de retour de freinage a expiré. Le<br>signal de retour indique que le frein méca-<br>nique ne s’est pas ouvert ou fermé dans le<br>délai imparti.|X||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x61FC</td><td>4862</td><td>PDS</td><td>Détection d’une erreur de communication in-terne. Effectuer un cycle de puissance, vérifier le câblage le cas échéant, puis contacter le fournisseur Danfoss ou le service d’entretien si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ulté-rieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FC</td><td>4863</td><td>Défaut interne</td><td>Détection d’un défaut interne (connexion<br>au système d’alimentation). Mettre hors ten-sion puis sous tension, vérifier le câblage interne et contacter le prestataire de ser-vice si le défaut persiste. Noter le numéro de l’événement pour faciliter le dépannage ulté-rieur.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x61FF</td><td>4608</td><td>Panne interne détectée</td><td>Détection d’une panne interne.</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>0x61FF</td><td>4609</td><td>Panne d’E/S détectée</td><td>Une panne d’E/S a été détectée.</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>0x6320</td><td>4350</td><td>Erreur de configuration</td><td>Détection d’une configuration système non valide.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x6320</td><td>5301</td><td>Config. contrôle non va-lide.</td><td>Une configuration de contrôle non valide empêche le fonctionnement.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x6320</td><td>5302</td><td>Démarrage bloqué</td><td>Le démarrage du moteur est bloqué. Vérifier le Mot d’état prêt du contrôle moteur corres-pondant à la cause.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7012</td><td>5604</td><td>Retour du moteur inversé</td><td>Le signal de retour fonctionnait dans le sens négatif ta,dis que le moteur fonctionnait dans le sens positif.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7012</td><td>5605</td><td>Aucun retour moteur</td><td>Le signal de retour est nul ou très faible.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7080</td><td>5220</td><td>État incorrect du retour de freinage</td><td>L’état du signal de retour du frein méca-nique est incorrect. L’état du signal de retour doit refléter l’état du frein, sauf pendant les phases d’ouverture et de fermeture.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7080</td><td>5221</td><td>Dépassement temps amorçage du frein</td><td>Le délai d'amorçage du frein a expiré. Le variateur n’a pas pu générer le couple d'amorçage configuré pour ouvrir le frein en toute sécurité.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7080</td><td>5222</td><td>Temporisation signal de retour de freinage</td><td>Le signal de retour de freinage a expiré. Le signal de retour indique que le frein méca-nique ne s’est pas ouvert ou fermé dans le délai imparti.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-362"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action**|**de**|
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événe**<br>**I**<br>**W**|**ment**<br>**F**<br>**PF**|**l’ondul**<br>**hâcheu**<br>**nage**<br><br>**Ondu-**<br>**leur**|**eur et du**<br>**r de frei-**<br>**Frein**|
-|0x7080|5225|Erreur de glissement du<br>frein|Détection d’un glissement supérieur à la li-<br>mite définie dans le frein mécanique. Vérifier<br>l’état du frein mécanique.|X||||
-|0x70FF|4128|Panne du ventilateur de<br>contrôle|Le ventilateur de refroidissement de la carte<br>de commande ne fonctionne pas à la vitesse<br>demandée.|X||||
-|0x70FF|4129|Panne ventilateur princi-<br>pal|Le ventilateur de refroidissement principal<br>ne suit pas sa vitesse de référence. Vérifier le<br>câblage du ventilateur et assurez-vous qu’il<br>n’est pas bloqué ou encrassé. Remplacer le<br>ventilateur si nécessaire.|X||||
-|0x70FF|4130|Panne du ventilateur in-<br>terne|Le ventilateur interne fonctionne en dessous<br>de sa vitesse de référence. Vérifier le câblage<br>du ventilateur et assurez-vous qu’il n’est pas<br>bloqué ou encrassé. Remplacer le ventilateur<br>si nécessaire.|X||||
-|0x70FF|4133|Défaut vitesse ventilateur<br>LCL|Le ventilateur de refroidissement LCL ne suit<br>pas la sortie commandée.||X|C|C|
-|0x7110|5204|Test de la résistance de<br>freinage actif|Le test de la résistance de freinage est actif.<br>Le fonctionnement normal du variateur est<br>impossible.|X||||
-|0x7110|5205|Échec du test de la résis-<br>tance de freinage|Le test de la résistance de freinage a échoué.<br>Vérifier la résistance de freinage et ses<br>connexions.||X|C|C|
-|0x7110|5206|Test de résistance de frei-<br>nage réussi|Le test de la résistance de freinage a été ef-<br>fectué correctement.|X||||
-|0x7111|4403|Commutateur hâcheur de<br>freinage court-circuité|Un court-circuit est détecté au niveau du<br>commutateur du hâcheur de freinage, ce qui<br>peut être dangereux. Couper l’alimentation.<br>Un entretien est nécessaire.|X|X|C||
-|0x7113|4400|Surcharge du hâcheur de<br>freinage|Détection d’une surcharge du hâcheur de<br>freinage. Réduire le niveau de tension du<br>frein et vérifier la valeur nominale de la résis-<br>tance de freinage.|X|X|C|C|
-|0x7113|4401|Temp. élevée résistance<br>de freinage|La température de la résistance de freinage<br>est trop élevée. Vérifier la valeur nominale de<br>la résistance de freinage et les conditions de<br>refroidissement. Réduire la puissance géné-<br>rée.|X|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x7080</td><td>5225</td><td>Erreur de glissement du frein</td><td>Détection d’un glissement supérieur à la li-mite définie dans le frein mécanique. Vérifier l’état du frein mécanique.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x70FF</td><td>4128</td><td>Panne du ventilateur de contrôle</td><td>Le ventilateur de refroidissement de la carte de commande ne fonctionne pas à la vitesse demandée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x70FF</td><td>4129</td><td>Panne ventilateur princi-pal</td><td>Le ventilateur de refroidissement principal ne suit pas sa vitesse de référence. Vérifier le câblage du ventilateur et assurez-vous qu’il n’est pas bloqué ou encrassé. Remplacer le ventilateur si nécessaire.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x70FF</td><td>4130</td><td>Panne du ventilateur in-terne</td><td>Le ventilateur interne fonctionne en dessous de sa vitesse de référence. Vérifier le câblage du ventilateur et assurez-vous qu’il n’est pas bloqué ou encrassé. Remplacer le ventilateur si nécessaire.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x70FF</td><td>4133</td><td>Défaut vitesse ventilateur LCL</td><td>Le ventilateur de refroidissement LCL ne suit pas la sortie commandée.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7110</td><td>5204</td><td>Test de la résistance de freinage actif</td><td>Le test de la résistance de freinage est actif. Le fonctionnement normal du variateur est impossible.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7110</td><td>5205</td><td>Échec du test de la résis-tance de freinage</td><td>Le test de la résistance de freinage a échoué. Vérifier la résistance de freinage et ses connexions.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7110</td><td>5206</td><td>Test de résistance de frei-nage réussi</td><td>Le test de la résistance de freinage a été ef-fectué correctement.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7111</td><td>4403</td><td>Commutateur hâcheur de freinage court-circuité</td><td>Un court-circuit est détecté au niveau du commutateur du hâcheur de freinage, ce qui peut être dangereux. Couper l’alimentation. Un entretien est nécessaire.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7113</td><td>4400</td><td>Surcharge du hâcheur de freinage</td><td>Détection d’une surcharge du hâcheur de freinage. Réduire le niveau de tension du frein et vérifier la valeur nominale de la résis-tance de freinage.</td><td></td><td>X</td><td></td><td>X</td><td>C</td><td>C</td></tr>
+<tr><td>0x7113</td><td>4401</td><td>Temp. élevée résistance de freinage</td><td>La température de la résistance de freinage est trop élevée. Vérifier la valeur nominale de la résistance de freinage et les conditions de refroidissement. Réduire la puissance géné-rée.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-363"></span>
 
-|**Numéro**<br>**de**<br>**groupe**<br>**(Hex)**|**Chiffre**<br>**(déci-**<br>**mal)**|**Nom affichage**|**Description**|**Type**<br>**d'événe**<br>**I**<br>**W**|**ment**<br>**F**<br>**PF**|**Action d**<br>**l’ondule**<br>**hâcheur**<br>**nage**<br><br>**Ondu-**<br>**leur**|**e**<br>**ur et du**<br>**de frei-**<br>**Frein**|
-|---|---|---|---|---|---|---|---|
-|0x7113|4402|Résistance de freinage<br>manquante|La résistance de freinage ou sa connexion est<br>manquante.|X|X|C||
-|0x7113|4404|Panne frein|Panne du frein détectée. Des tests supplé-<br>mentaires permettront de déterminer la<br>source de la panne. Mettre en roue libre<br>d’abord pour effectuer le test.|X||C||
-|0x7120|4177|Surcharge thermique mo-<br>teur|Détection d’une surcharge thermique du mo-<br>teur. Vérifier si le couple de l’arbre est trop<br>élevé.|X|X|C||
-|0x7120|4178|Vitesse du moteur élevée|La vitesse du moteur est supérieure à la plage<br>de fonctionnement normale.|X|X|C||
-|0x7120|4179|Courant AMA bas|Le courant nominal du moteur est trop<br>faible pour obtenir des résultats précis de<br>l’adaptation automatique au moteur (AMA).|X||||
-|0x7120|4180|Erreur de détection angle<br>du rotor|La détection de l’angle du rotor a échoué.<br>Cela peut indiquer que le moteur n’est pas<br>adapté au variateur ou que le moteur est ab-<br>sent.|X|X|C||
-|0x7120|4181|Faible saillance du moteur<br>pour le mode d’injection<br>haute fréquence|La saillance du moteur est trop faible pour le<br>mode d’injection HF.|X|X|C||
-|0x7120|4382|Rotor bloqué|Le rotor est verrouillé.|X|X|C||
-|0x7120|5200|AMA active|L’AMA (adaptation automatique au moteur)<br>est active. Il est impossible de faire fonction-<br>ner le moteur normalement. Appliquer un si-<br>gnal de démarrage pour exécuter l’AMA.|X||||
-|0x7120|5201|Données moteur AMA|La mesure des données du moteur de l’AMA<br>(adaptation automatique au moteur) a<br>échoué.||X|C|C|
-|0x7120|5202|Type de moteur AMA|La détection du type de moteur de l’AMA<br>(adaptation automatique au moteur) a<br>échoué.||X|C|C|
-|0x7120|5203|AMA réussie|L’AMA (adaptation automatique au moteur) a<br>été effectuée correctement.|X||||
-|0x7120|5300|Données moteur non va-<br>lides|Des données moteur non valides empêchent<br>le fonctionnement. Vérifier les réglages des<br>données du moteur.|X|X|C||
-|0x7120|5600|Test de retour actif|Fonctionnement normal interrompu pour<br>réaliser un cycle de test de retour du moteur.|X||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x7113</td><td>4402</td><td>Résistance de freinage manquante</td><td>La résistance de freinage ou sa connexion est manquante.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7113</td><td>4404</td><td>Panne frein</td><td>Panne du frein détectée. Des tests supplé-mentaires permettront de déterminer la source de la panne. Mettre en roue libre d’abord pour effectuer le test.</td><td></td><td>X</td><td></td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7120</td><td>4177</td><td>Surcharge thermique mo-teur</td><td>Détection d’une surcharge thermique du mo-teur. Vérifier si le couple de l’arbre est trop élevé.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7120</td><td>4178</td><td>Vitesse du moteur élevée</td><td>La vitesse du moteur est supérieure à la plage de fonctionnement normale.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7120</td><td>4179</td><td>Courant AMA bas</td><td>Le courant nominal du moteur est trop<br>faible pour obtenir des résultats précis de l’adaptation automatique au moteur (AMA).</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7120</td><td>4180</td><td>Erreur de détection angle du rotor</td><td>La détection de l’angle du rotor a échoué. Cela peut indiquer que le moteur n’est pas adapté au variateur ou que le moteur est ab-sent.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7120</td><td>4181</td><td>Faible saillance du moteur pour le mode d’injection haute fréquence</td><td>La saillance du moteur est trop faible pour le mode d’injection HF.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7120</td><td>4382</td><td>Rotor bloqué</td><td>Le rotor est verrouillé.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7120</td><td>5200</td><td>AMA active</td><td>L’AMA (adaptation automatique au moteur) est active. Il est impossible de faire fonction-ner le moteur normalement. Appliquer un si-gnal de démarrage pour exécuter l’AMA.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7120</td><td>5201</td><td>Données moteur AMA</td><td>La mesure des données du moteur de l’AMA (adaptation automatique au moteur) a échoué.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7120</td><td>5202</td><td>Type de moteur AMA</td><td>La détection du type de moteur de l’AMA (adaptation automatique au moteur) a échoué.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7120</td><td>5203</td><td>AMA réussie</td><td>L’AMA (adaptation automatique au moteur) a été effectuée correctement.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7120</td><td>5300</td><td>Données moteur non va-lides</td><td>Des données moteur non valides empêchent le fonctionnement. Vérifier les réglages des données du moteur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7120</td><td>5600</td><td>Test de retour actif</td><td>Fonctionnement normal interrompu pour réaliser un cycle de test de retour du moteur.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-364"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action**|**de**|
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**||**l’ondul**<br>**hâcheu**<br>**nage**|**eur et du**<br>**r de frei-**|
-|||||**I**<br>**W**<br>**F**|**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x7120|5601|Test de retour réussi|Le test de retour du moteur a pu vérifier le si-<br>gnal de retour du moteur.|X||||
-|0x7120|5602|Retour résolution/pôles<br>élevé|Le signal de retour était plus lent que prévu.|X||C|C|
-|0x7120|5603|Retour résolution/pôles<br>faible|Le signal de retour était plus rapide que<br>prévu.|X||C|C|
-|0x7120|5606|Retour peu stable|Le signal de retour était incohérent.|X||C|C|
-|0x7122|4182|Perte de synchronisation<br>moteur|Sélectionnez la réponse du variateur en cas<br>de perte de la synchronisation entre le mo-<br>teur et le variateur. Ceci est valable unique-<br>ment en cas d’utilisation d’un aimant perma-<br>nent ou d’un moteur à réluctance.|X<br>X||C||
-|0x72FF|4417|Défaut option de retour|L’option de retour indique une condition de<br>défaut.|X||C|C|
-|0x7300|4207|Configuration du capteur|Détection d’une erreur de configuration du<br>capteur. Capteur manquant, imprévu ou mal<br>connecté.|X||RC||
-|0x7310|4418|Mauvais retour vitesse|La valeur du retour vitesse n’est pas fiable.|X||C||
-|0x7500|4638|Perte de connexion entre<br>variateurs|La connexion entre les variateurs ne fonc-<br>tionne plus.|X<br>X||C|C|
-|0x7580|5141|Perte de connexion de<br>panneau de commande|La connexion au panneau de commande ne<br>fonctionne plus. La commande via le pan-<br>neau de commande est libérée.|||||
-|0x7580|5142|Perte de connexion PC|La connexion à l’outil PC ne fonctionne plus.<br>La commande PC est relâchée.|||||
-|0x8100|4256|Conflit d’adresse|Le bus de terrain a détecté un conflit<br>d’adresses sur le réseau qui a provoqué la<br>désactivation de l’appareil.|X||||
-|0x8100|4257|Défaut du câble Ethernet|En l’absence de lien, une mesure est effec-<br>tuée pour déterminer la distance jusqu’à<br>l’autre extrémité du câble. Cet avertissement<br>apparaît à des distances mesurées > 4 m.<br>Cela peut se produire lorsque l’appareil à<br>l’extrémité est éteint, débranché ou que le<br>câble est cassé. Vérifier le câble à la distance<br>indiquée dans les informations détaillées.|X||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x7120</td><td>5601</td><td>Test de retour réussi</td><td>Le test de retour du moteur a pu vérifier le si-gnal de retour du moteur.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7120</td><td>5602</td><td>Retour résolution/pôles élevé</td><td>Le signal de retour était plus lent que prévu.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7120</td><td>5603</td><td>Retour résolution/pôles faible</td><td>Le signal de retour était plus rapide que prévu.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7120</td><td>5606</td><td>Retour peu stable</td><td>Le signal de retour était incohérent.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7122</td><td>4182</td><td>Perte de synchronisation moteur</td><td>Sélectionnez la réponse du variateur en cas de perte de la synchronisation entre le mo-teur et le variateur. Ceci est valable unique-ment en cas d’utilisation d’un aimant perma-nent ou d’un moteur à réluctance.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x72FF</td><td>4417</td><td>Défaut option de retour</td><td>L’option de retour indique une condition de défaut.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7300</td><td>4207</td><td>Configuration du capteur</td><td>Détection d’une erreur de configuration du capteur. Capteur manquant, imprévu ou mal connecté.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x7310</td><td>4418</td><td>Mauvais retour vitesse</td><td>La valeur du retour vitesse n’est pas fiable.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x7500</td><td>4638</td><td>Perte de connexion entre variateurs</td><td>La connexion entre les variateurs ne fonc-tionne plus.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x7580</td><td>5141</td><td>Perte de connexion de panneau de commande</td><td>La connexion au panneau de commande ne fonctionne plus. La commande via le pan-neau de commande est libérée.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x7580</td><td>5142</td><td>Perte de connexion PC</td><td>La connexion à l’outil PC ne fonctionne plus. La commande PC est relâchée.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4256</td><td>Conflit d’adresse</td><td>Le bus de terrain a détecté un conflit d’adresses sur le réseau qui a provoqué la désactivation de l’appareil.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4257</td><td>Défaut du câble Ethernet</td><td>En l’absence de lien, une mesure est effec-tuée pour déterminer la distance jusqu’à l’autre extrémité du câble. Cet avertissement apparaît à des distances mesurées &gt; 4 m. Cela peut se produire lorsque l’appareil à l’extrémité est éteint, débranché ou que le câble est cassé. Vérifier le câble à la distance indiquée dans les informations détaillées.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-365"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action de**||
-|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**<br>**I**<br>**W**<br>**F**<br>**PF**|**l’ondule**<br>**hâcheur**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**de frei-**<br>**Frein**|
-|0x8100|4258|Configuration bus de ter-<br>rain non valide|Détection d’un problème dû à une configu-<br>ration non valide de la connexion au bus de<br>terrain. Fonctionnalités non prises en charge<br>par l’appareil, non concordance entre les<br>fonctionnalités configurées et celles réelle-<br>ment disponibles ou modules non dispo-<br>nibles sur cet appareil. Voir les détails supplé-<br>mentaires.|X<br>X|||
-|0x8100|4260|Contrôleur redondant<br>manquant|Un ou plusieurs des contrôleurs de bus de<br>terrain prévus sont absents.|X|||
-|0x8100|4261|Non-concordance topolo-<br>gie bus de terrain|La topologie actuelle du bus de terrain ne<br>correspond pas à celle fournie lors de la mise<br>en service.|X|||
-|0x8100|4263|État de la liaison Ethernet<br>modifié|Détection d’un changement de l’état de la<br>liaison Ethernet. Des détails sur le port et<br>l’état se trouvent dans les informations sup-<br>plémentaires.|X|||
-|0x8100|4265|Erreur de redondance<br>Ethernet|Chemin physique primaire ou de secours<br>manquant.|X|||
-|0x8100|4266|Redondance câble X1|Indique que le chemin physique entre<br>l’interface X1 et le contrôleur est absent ou<br>mal configuré.|X|||
-|0x8100|4267|Redondance câble X2|Indique que le chemin physique entre<br>l’interface X2 et le contrôleur est absent ou<br>mal configuré.|X|||
-|0x8100|4268|FieldbusStartUp|Occurrence interne pour masquer<br>l’occurrence TNon-concordance de topologie<br>au démarrage|X|||
-|0x8100|4269|Protocole de synchronisa-<br>tion réseau|Informations sur le serveur NTP. Voir les infor-<br>mations détaillées.|X|||
-|0x8100|4280|Le contrôleur ne fonc-<br>tionne pas|Le contrôleur n’est pas dans l’état RUN.|X|||
-|0x8100|4281|Changement de configu-<br>ration de l’interface|La configuration de l’interface d’un port<br>Ethernet a changé. Voir les informations dé-<br>taillées.|X|||
-|0x8100|5162|Source de commande al-<br>ternative en raison d’une<br>temporisation du bus de<br>terrain|La temporisation des données de traitement<br>du bus de terrain a entraîné un changement<br>de la source de commande alternative.|X|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x8100</td><td>4258</td><td>Configuration bus de ter-rain non valide</td><td>Détection d’un problème dû à une configu-ration non valide de la connexion au bus de terrain. Fonctionnalités non prises en charge par l’appareil, non concordance entre les fonctionnalités configurées et celles réelle-ment disponibles ou modules non dispo-nibles sur cet appareil. Voir les détails supplé-mentaires.</td><td>X</td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4260</td><td>Contrôleur redondant manquant</td><td>Un ou plusieurs des contrôleurs de bus de terrain prévus sont absents.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4261</td><td>Non-concordance topolo-gie bus de terrain</td><td>La topologie actuelle du bus de terrain ne correspond pas à celle fournie lors de la mise en service.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4263</td><td>État de la liaison Ethernet modifié</td><td>Détection d’un changement de l’état de la liaison Ethernet. Des détails sur le port et l’état se trouvent dans les informations sup-plémentaires.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4265</td><td>Erreur de redondance Ethernet</td><td>Chemin physique primaire ou de secours manquant.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4266</td><td>Redondance câble X1</td><td>Indique que le chemin physique entre l’interface X1 et le contrôleur est absent ou mal configuré.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4267</td><td>Redondance câble X2</td><td>Indique que le chemin physique entre l’interface X2 et le contrôleur est absent ou mal configuré.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4268</td><td>FieldbusStartUp</td><td>Occurrence interne pour masquer l’occurrence TNon-concordance de topologie au démarrage</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4269</td><td>Protocole de synchronisa-tion réseau</td><td>Informations sur le serveur NTP. Voir les infor-mations détaillées.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4280</td><td>Le contrôleur ne fonc-tionne pas</td><td>Le contrôleur n’est pas dans l’état RUN.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>4281</td><td>Changement de configu-ration de l’interface</td><td>La configuration de l’interface d’un port Ethernet a changé. Voir les informations dé-taillées.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8100</td><td>5162</td><td>Source de commande al-ternative en raison d’une temporisation du bus de terrain</td><td>La temporisation des données de traitement du bus de terrain a entraîné un changement de la source de commande alternative.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-366"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
-|---|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**<br>**I**<br>**W**<br>**F**|**PF**|**l’ondule**<br>**hâcheur**<br>**nage**<br>**Ondu-**<br>**leur**|**ur et du**<br>**de frei-**<br>**Frein**|
-|0x81FD|4270|Aucune connexion Mod-<br>bus TCP|Aucune communication Modbus TCP n’est<br>actuellement établie. Cette erreur peut se<br>produire avant l’établissement de la première<br>connexion, ou en cas d’interruption de toutes<br>les connexions (de manière perturbatrice ou<br>non).|X||||
-|0x81FD|4271|Aucune connexion PROFI-<br>NET|Aucune communication PROFINET I/O n’est<br>actuellement établie. Cette erreur peut se<br>produire avant l’établissement de la première<br>connexion, ou en cas d’interruption de toutes<br>les connexions (de manière perturbatrice ou<br>non).|X||||
-|0x81FD|4272|Aucune connexion<br>EtherNet/IP|Aucune communication Ethernet/IP n’est ac-<br>tuellement établie. Cette erreur peut se pro-<br>duire avant l’établissement de la première<br>connexion, ou en cas d’interruption de toutes<br>les connexions (de manière perturbatrice ou<br>non).|X||||
-|0x81FD|4273|Aucune connexion Ether-<br>CAT|Aucune communication EtherCAT n’est ac-<br>tuellement établie. Cette erreur se produit au<br>démarrage avant l’établissement de la pre-<br>mière connexion, ou en cas d’interruption de<br>toutes les connexions (de manière perturba-<br>trice ou non).|X||||
-|0x81FD|4282|Aucune connexion Mod-<br>bus RTU|Aucune communication Modbus RTU n’est<br>actuellement établie. Cet événement se pro-<br>duit au démarrage avant l’établissement de la<br>première connexion, ou en cas d’interruption<br>de toutes les connexions (de manière pertur-<br>batrice ou non).|X||||
-|0x81FE|4274|Perte I/O Modbus TCP|Une ou plusieurs connexions E/S du bus de<br>terrain ont échoué. Cette condition peut<br>se produire en cas d’interruption d’une<br>connexion E/S de bus de terrain établie, par<br>exemple, à cause de la rupture d’un câble, ou<br>encore d’une coupure de courant sur le PLC<br>ou d’autres composants de l’infrastructure.|X||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x81FD</td><td>4270</td><td>Aucune connexion Mod-bus TCP</td><td>Aucune communication Modbus TCP n’est actuellement établie. Cette erreur peut se produire avant l’établissement de la première connexion, ou en cas d’interruption de toutes les connexions (de manière perturbatrice ou non).</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FD</td><td>4271</td><td>Aucune connexion PROFI-NET</td><td>Aucune communication PROFINET I/O n’est actuellement établie. Cette erreur peut se produire avant l’établissement de la première connexion, ou en cas d’interruption de toutes les connexions (de manière perturbatrice ou non).</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FD</td><td>4272</td><td>Aucune connexion EtherNet/IP</td><td>Aucune communication Ethernet/IP n’est ac-tuellement établie. Cette erreur peut se pro-duire avant l’établissement de la première connexion, ou en cas d’interruption de toutes les connexions (de manière perturbatrice ou non).</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FD</td><td>4273</td><td>Aucune connexion Ether-CAT</td><td>Aucune communication EtherCAT n’est ac-tuellement établie. Cette erreur se produit au démarrage avant l’établissement de la pre-mière connexion, ou en cas d’interruption de toutes les connexions (de manière perturba-trice ou non).</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FD</td><td>4282</td><td>Aucune connexion Mod-bus RTU</td><td>Aucune communication Modbus RTU n’est actuellement établie. Cet événement se pro-duit au démarrage avant l’établissement de la première connexion, ou en cas d’interruption de toutes les connexions (de manière pertur-batrice ou non).</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FE</td><td>4274</td><td>Perte I/O Modbus TCP</td><td>Une ou plusieurs connexions E/S du bus de terrain ont échoué. Cette condition peut<br>se produire en cas d’interruption d’une connexion E/S de bus de terrain établie, par exemple, à cause de la rupture d’un câble, ou encore d’une coupure de courant sur le PLC ou d’autres composants de l’infrastructure.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-367"></span>
 
-|**Numéro**<br>**de**<br>**groupe**<br>**(Hex)**|**Chiffre**<br>**(déci-**<br>**mal)**|**Nom affichage**|**Description**|**Type**<br>**d'événement**<br>**I**<br>**W**<br>**F**<br>**PF**|**Action d**<br>**l’ondule**<br>**hâcheur**<br>**nage**<br>**Ondu-**<br>**leur**|**e**<br>**ur et du**<br>**de frei-**<br>**Frein**|
-|---|---|---|---|---|---|---|
-|0x81FE|4275|Perte d’E/S PROFINET|Une ou plusieurs connexion(s) E/S du bus<br>de terrain a/ont échoué. Cette condition<br>peut se produire en cas d’interruption d’une<br>connexion E/S de bus de terrain établie, par<br>exemple, à cause de la rupture d’un câble, ou<br>encore d’une coupure de courant sur le PLC<br>ou d’autres composants de l’infrastructure.|X|||
-|0x81FE|4276|Perte d’E/S Ethernet/IP|Une ou plusieurs connexion(s) E/S du bus<br>de terrain a/ont échoué. Cette condition<br>peut se produire en cas d’interruption d’une<br>connexion E/S de bus de terrain établie, par<br>exemple, à cause de la rupture d’un câble, ou<br>encore d’une coupure de courant sur le PLC<br>ou d’autres composants de l’infrastructure.|X|||
-|0x81FE|4277|Perte de la connexion<br>EtherCAT|Une ou plusieurs connexions E/S du bus de<br>terrain ont échoué. Cette condition peut<br>se produire en cas d’interruption d’une<br>connexion E/S de bus de terrain établie, par<br>exemple, à cause de la rupture d’un câble, ou<br>encore d’une coupure de courant sur le PLC<br>ou d’autres composants de l’infrastructure.|X|||
-|0x81FE|4283|Perte de connexion Mod-<br>bus RTU|Une ou plusieurs connexions E/S du bus de<br>terrain ont échoué. Cette condition peut<br>se produire en cas d’interruption d’une<br>connexion E/S de bus de terrain établie, par<br>exemple, à cause de la rupture d’un câble, ou<br>encore d’une coupure de courant sur le PLC<br>ou d’autres composants de l’infrastructure.|X|||
-|0x81FF|4278|Temporisation des don-<br>nées de process primaires|Les données d’E/S du bus de terrain n’ont pas<br>mis à jour les données de process surveillées<br>par la surveillance de données de process pri-<br>maire (Watchdog1). Cela peut arriver en cas<br>de perte de contrôle du bus de terrain ou si<br>les données d’E/S actuellement transférées<br>ne sont pas valides.|X|C|C|
-|0x81FF|4279|Temporisation données<br>de process secondaire|Les données d’E/S du bus de terrain n’ont pas<br>mis à jour les données de process surveillées<br>par la surveillance de données de process se-<br>condaire (Watchdog2). Cela peut arriver en<br>cas de perte de contrôle du bus de terrain ou<br>si les données d’E/S actuellement transférées<br>ne sont pas valides.|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x81FE</td><td>4275</td><td>Perte d’E/S PROFINET</td><td>Une ou plusieurs connexion(s) E/S du bus<br>de terrain a/ont échoué. Cette condition peut se produire en cas d’interruption d’une connexion E/S de bus de terrain établie, par exemple, à cause de la rupture d’un câble, ou encore d’une coupure de courant sur le PLC ou d’autres composants de l’infrastructure.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FE</td><td>4276</td><td>Perte d’E/S Ethernet/IP</td><td>Une ou plusieurs connexion(s) E/S du bus<br>de terrain a/ont échoué. Cette condition peut se produire en cas d’interruption d’une connexion E/S de bus de terrain établie, par exemple, à cause de la rupture d’un câble, ou encore d’une coupure de courant sur le PLC ou d’autres composants de l’infrastructure.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FE</td><td>4277</td><td>Perte de la connexion EtherCAT</td><td>Une ou plusieurs connexions E/S du bus de terrain ont échoué. Cette condition peut<br>se produire en cas d’interruption d’une connexion E/S de bus de terrain établie, par exemple, à cause de la rupture d’un câble, ou encore d’une coupure de courant sur le PLC ou d’autres composants de l’infrastructure.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FE</td><td>4283</td><td>Perte de connexion Mod-bus RTU</td><td>Une ou plusieurs connexions E/S du bus de terrain ont échoué. Cette condition peut<br>se produire en cas d’interruption d’une connexion E/S de bus de terrain établie, par exemple, à cause de la rupture d’un câble, ou encore d’une coupure de courant sur le PLC ou d’autres composants de l’infrastructure.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x81FF</td><td>4278</td><td>Temporisation des don-nées de process primaires</td><td>Les données d’E/S du bus de terrain n’ont pas mis à jour les données de process surveillées par la surveillance de données de process pri-maire (Watchdog1). Cela peut arriver en cas de perte de contrôle du bus de terrain ou si les données d’E/S actuellement transférées ne sont pas valides.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x81FF</td><td>4279</td><td>Temporisation données de process secondaire</td><td>Les données d’E/S du bus de terrain n’ont pas mis à jour les données de process surveillées par la surveillance de données de process se-condaire (Watchdog2). Cela peut arriver en cas de perte de contrôle du bus de terrain ou si les données d’E/S actuellement transférées ne sont pas valides.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-368"></span>
 
-|**Numéro**<br>|**Chiffre**<br>|**Nom affichage**|**Description**|**Type**<br>|**Action**<br>|**de**<br>|
-|---|---|---|---|---|---|---|
-|**de**<br>**groupe**<br>**(Hex)**|**(déci-**<br>**mal)**|||**d'événement**|**l’ondul**<br>**hâcheu**<br>**nage**|**eur et du**<br>**r de frei-**|
-|||||**I**<br>**W**<br>**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0x8331|5171|Temporisation limite de<br>couple mode moteur|Le variateur a dépassé la durée autorisée<br>dans la limite de couple.|X|C||
-|0x8331|5172|Temporisation limite de<br>couple mode générateur|Le variateur a dépassé la durée autorisée<br>dans la limite de couple.|X|C||
-|0x8400|5210|Inf. à la vitesse min.|Le contrôleur de vitesse a détecté que la<br>vitesse est inférieure à la vitesse minimale<br>configurée.|X|C|C|
-|0x8400|5211|Inf. à la vitesse min.|Le contrôleur de vitesse a détecté que la<br>vitesse est inférieure à la vitesse minimale<br>configurée.|X|||
-|0x8400|5290|Vitesse trop élevée|Le contrôleur de vitesse a détecté que la vi-<br>tesse est supérieure au maximum configuré.|X|C|C|
-|0x8400|5291|Vitesse trop élevée|Le contrôleur de vitesse a détecté que la vi-<br>tesse est supérieure au maximum configuré.|X|||
-|0x8400|5292|Démarrage inf. à la vitesse<br>min.|Le démarrage a pris trop de temps. La vitesse<br>minimale n’a pas été atteinte dans le délai<br>imparti configuré.|X|C|C|
-|0x8611|4192|Erreur suivi de position|La position réelle n’est pas conforme à la<br>plage autorisée pendant plus longtemps que<br>le délai d’erreur de position.|X|||
-|0x8612|4193|Limite de position positive|La position du moteur n’est pas conxforme à<br>la plage autorisée (PositionMax).|X<br>X|C|C|
-|0x8612|4194|Ordre de position rejeté|L’ordre de position a été refusé en raison de la<br>fin de course logicielle de positionnement.|X|||
-|0x8612|4195|Limite fin de course maté-<br>rielle positive|Le contrôleur de positionnement a détecté<br>un dépassement des limites de fin de course<br>matérielle positives sur le variateur.|X<br>X|C|C|
-|0x8612|4196|Limite de position néga-<br>tive|La position du moteur n’est pas conforme à la<br>plage autorisée (PositionMin).|X<br>X|C|C|
-|0x8612|4197|Limite fin de course maté-<br>rielle négative|Le contrôleur de positionnement a détecté<br>un dépassement des limites de fin de course<br>matérielle négatives sur le variateur.|X<br>X|C|C|
-|0x9080|5230|Perte de charge détectée|Le variateur ne détecte aucune charge sur<br>l’arbre moteur.||||
-|0xF004|5270|Estimation de l’inertie ac-<br>tive|Le variateur est prêt à effectuer l’estimation<br>de l’inertie. Une commande de démarrage<br>est requise.|X|||
-|0xF004|5271|Échec de l’estimation de<br>l’inertie|L’estimation de l’inertie a échoué.|X|C|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0x8331</td><td>5171</td><td>Temporisation limite de couple mode moteur</td><td>Le variateur a dépassé la durée autorisée dans la limite de couple.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x8331</td><td>5172</td><td>Temporisation limite de couple mode générateur</td><td>Le variateur a dépassé la durée autorisée dans la limite de couple.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0x8400</td><td>5210</td><td>Inf. à la vitesse min.</td><td>Le contrôleur de vitesse a détecté que la vitesse est inférieure à la vitesse minimale configurée.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x8400</td><td>5211</td><td>Inf. à la vitesse min.</td><td>Le contrôleur de vitesse a détecté que la vitesse est inférieure à la vitesse minimale configurée.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8400</td><td>5290</td><td>Vitesse trop élevée</td><td>Le contrôleur de vitesse a détecté que la vi-tesse est supérieure au maximum configuré.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x8400</td><td>5291</td><td>Vitesse trop élevée</td><td>Le contrôleur de vitesse a détecté que la vi-tesse est supérieure au maximum configuré.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8400</td><td>5292</td><td>Démarrage inf. à la vitesse min.</td><td>Le démarrage a pris trop de temps. La vitesse minimale n’a pas été atteinte dans le délai imparti configuré.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x8611</td><td>4192</td><td>Erreur suivi de position</td><td>La position réelle n’est pas conforme à la plage autorisée pendant plus longtemps que le délai d’erreur de position.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8612</td><td>4193</td><td>Limite de position positive</td><td>La position du moteur n’est pas conxforme à la plage autorisée (PositionMax).</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x8612</td><td>4194</td><td>Ordre de position rejeté</td><td>L’ordre de position a été refusé en raison de la fin de course logicielle de positionnement.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x8612</td><td>4195</td><td>Limite fin de course maté-rielle positive</td><td>Le contrôleur de positionnement a détecté un dépassement des limites de fin de course matérielle positives sur le variateur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x8612</td><td>4196</td><td>Limite de position néga-tive</td><td>La position du moteur n’est pas conforme à la plage autorisée (PositionMin).</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x8612</td><td>4197</td><td>Limite fin de course maté-rielle négative</td><td>Le contrôleur de positionnement a détecté un dépassement des limites de fin de course matérielle négatives sur le variateur.</td><td></td><td>X</td><td>X</td><td></td><td>C</td><td>C</td></tr>
+<tr><td>0x9080</td><td>5230</td><td>Perte de charge détectée</td><td>Le variateur ne détecte aucune charge sur l’arbre moteur.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xF004</td><td>5270</td><td>Estimation de l’inertie ac-tive</td><td>Le variateur est prêt à effectuer l’estimation de l’inertie. Une commande de démarrage est requise.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xF004</td><td>5271</td><td>Échec de l’estimation de l’inertie</td><td>L’estimation de l’inertie a échoué.</td><td></td><td></td><td>X</td><td></td><td>C</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-369"></span>
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**||**Action de**||
-|---|---|---|---|---|---|---|---|
-|**de**|**(déci-**|||**d'événe**|**ment**|**l’ondule**|**ur et du**|
-|**groupe**<br>**(Hex)**|**mal)**|||||**hâcheur**<br>**nage**|**de frei-**|
-|||||**I**<br>**W**|**F**<br>**PF**|**Ondu-**<br>**leur**|**Frein**|
-|0xF004|5272|Estimation de l’inertie<br>réussie|L’estimation de l’inertie a été effectuée cor-<br>rectement.|X||||
-|0xFF01|5123|Exception externe 1|Exception externe 1.||X|C||
-|0xFF01|5124|Exception externe 2|Exception externe 2.||X|C||
-|0xFF02|5701|Maintenance préventive 1|Demande de service de maintenance<br>préventive 1.|X||||
-|0xFF02|5702|Maintenance préventive 2|Demande de service de maintenance<br>préventive 2.|X||||
-|0xFF02|5703|Maintenance préventive 3|Demande de service de maintenance<br>préventive 3.|X||||
-|0xFF02|5704|Maintenance préventive 4|Demande de service de maintenance<br>préventive 4.|X||||
-|0xFF02|5705|Maintenance préventive 5|Demande de service de maintenance<br>préventive 5.|X||||
-|0xFF02|5706|Maintenance préventive 6|Demande de service de maintenance<br>préventive 6.|X||||
-|0xFF02|5707|Maintenance préventive 7|Demande de service de maintenance<br>préventive 7.|X||||
-|0xFF02|5708|Maintenance préventive 8|Demande de service de maintenance<br>préventive 8.|X||||
-|0xFF02|5709|Maintenance préventive 9|Demande de service de maintenance<br>préventive 9.|X||||
-|0xFF02|5710|Maintenance<br>préventive 10|Demande de service de maintenance<br>préventive 10.|X||||
-|0xFF06|5901|Erreur d’entrée logique|La fonction d’entrée configurée signale une<br>erreur.|X||||
-|0xFF06|5902|Erreur de sortie logique|La fonction de sortie configurée signale une<br>erreur.|X||||
-|0xFF06|5903|Erreur de configuration du<br>bloc logique|La configuration du bloc logique est incor-<br>recte.|X||||
-|0xFF06|5904|Erreur d’état logique|Le traitement de l’état logique signale une er-<br>reur.|X||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Frein</strong></td></tr>
+<tr><td>0xF004</td><td>5272</td><td>Estimation de l’inertie réussie</td><td>L’estimation de l’inertie a été effectuée cor-rectement.</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF01</td><td>5123</td><td>Exception externe 1</td><td>Exception externe 1.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0xFF01</td><td>5124</td><td>Exception externe 2</td><td>Exception externe 2.</td><td></td><td></td><td>X</td><td></td><td>C</td><td></td></tr>
+<tr><td>0xFF02</td><td>5701</td><td>Maintenance préventive 1</td><td>Demande de service de maintenance préventive 1.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5702</td><td>Maintenance préventive 2</td><td>Demande de service de maintenance préventive 2.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5703</td><td>Maintenance préventive 3</td><td>Demande de service de maintenance préventive 3.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5704</td><td>Maintenance préventive 4</td><td>Demande de service de maintenance préventive 4.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5705</td><td>Maintenance préventive 5</td><td>Demande de service de maintenance préventive 5.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5706</td><td>Maintenance préventive 6</td><td>Demande de service de maintenance préventive 6.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5707</td><td>Maintenance préventive 7</td><td>Demande de service de maintenance préventive 7.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5708</td><td>Maintenance préventive 8</td><td>Demande de service de maintenance préventive 8.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5709</td><td>Maintenance préventive 9</td><td>Demande de service de maintenance préventive 9.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF02</td><td>5710</td><td>Maintenance<br>préventive 10</td><td>Demande de service de maintenance préventive 10.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF06</td><td>5901</td><td>Erreur d’entrée logique</td><td>La fonction d’entrée configurée signale une erreur.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF06</td><td>5902</td><td>Erreur de sortie logique</td><td>La fonction de sortie configurée signale une erreur.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF06</td><td>5903</td><td>Erreur de configuration du bloc logique</td><td>La configuration du bloc logique est incor-recte.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0xFF06</td><td>5904</td><td>Erreur d’état logique</td><td>Le traitement de l’état logique signale une er-reur.</td><td></td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-370"></span>
 
 **Tableau 31: Tableau récapitulatif Basic I/O**
 
-|**Numéro**|**Chiffre**|**Nom affichage**|**Description**|**Type**|**Action**|**de**|
-|---|---|---|---|---|---|---|
-|**de**|**(déci-**|||**d'événement**|**l’ondule**|**ur et du**|
-|**groupe**<br>**(Hex)**|**mal)**||||**hâcheu**<br>**nage**|**r de frei-**|
-|||||**I**<br>**W**<br>**F**|**PF**<br>**Ondu-**<br>**leur**|**Temps**<br>**de**|
-|0x5110|4224|Surcharge sur l’entrée ana-<br>logique|Surcharge d’entrée analogique détectée.|X|RC||
-|0x5112|4226|Surcharge d’alimentation<br>24 V|Surcharge d’alimentation 24 V détectée.|X|RC||
-|0x511A|4227|Surcharge d’alimentation<br>10 V|Surcharge d’alimentation 10 V détectée.|X|RC||
-|0x5160|4225|Surcharge de sortie digi-<br>tale|Surcharge de sortie digitale détectée.|X|RC||
-|0x7502|4416|Entrée analogique zéro si-<br>gnal|Détection d’un événement de perte du signal<br>sur une borne d’entrée analogique.|X|RC||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de groupe (Hex)</strong></th><th><strong>Chiffre (déci-mal)</strong></th><th><strong>Nom affichage</strong></th><th><strong>Description</strong></th><th colspan="4"><strong>Type d'événement</strong></th><th colspan="2"><strong>Action de l’onduleur et du hâcheur de frei-nage</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>I</strong></td><td><strong>W</strong></td><td><strong>F</strong></td><td><strong>PF</strong></td><td><strong>Ondu-leur</strong></td><td><strong>Temps de</strong></td></tr>
+<tr><td>0x5110</td><td>4224</td><td>Surcharge sur l’entrée ana-logique</td><td>Surcharge d’entrée analogique détectée.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x5112</td><td>4226</td><td>Surcharge d’alimentation 24 V</td><td>Surcharge d’alimentation 24 V détectée.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x511A</td><td>4227</td><td>Surcharge d’alimentation 10 V</td><td>Surcharge d’alimentation 10 V détectée.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x5160</td><td>4225</td><td>Surcharge de sortie digi-tale</td><td>Surcharge de sortie digitale détectée.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td></td></tr>
+<tr><td>0x7502</td><td>4416</td><td>Entrée analogique zéro si-gnal</td><td>Détection d’un événement de perte du signal sur une borne d’entrée analogique.</td><td></td><td></td><td>X</td><td></td><td>RC</td><td></td></tr>
+</table>
+</div>
 
 * indique que la réponse de l’événement peut être configurée à l’aide d’un paramètre.
 

@@ -86,11 +86,14 @@ Par définition, le personnel qualifié est un personnel formé, autorisé à in
 
 - **Avant d’appliquer de la puissance, s’assurer que tous les caches de sécurité sont en place et fermement fixés.**
 
-|**Tension [V]**|**Plage de puissance**<br>**[kW (HP)]**|**Temps d'attente**<br>**minimum**<br>**(minutes)**|
-|---|---|---|
-|200–240|0,37–3,7 (0,5–5)|4|
-|380480|0,37–7,5 (0,5–10)|4|
-|–|11–22 (15–30)|15|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension [V]</strong></th><th><strong>Plage de puissance [kW (HP)]</strong></th><th><strong>Temps d'attente minimum (minutes)</strong></th></tr>
+<tr><td>200–240</td><td>0,37–3,7 (0,5–5)</td><td>4</td></tr>
+<tr><td rowspan="2">380–480</td><td>0,37–7,5 (0,5–10)</td><td>4</td></tr>
+<tr><td>11–22 (15–30)</td><td>15</td></tr>
+</table>
+</div>
 
 **Tableau 2.1 Temps de décharge**
 

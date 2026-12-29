@@ -80,17 +80,21 @@ The following tables show examples of how to read the baseline and monitoring re
 
 **Table 20: Example of Baseline Result**
 
-|**Nameplate value, parameter 14-56 Capac-**|**Parameter 49-13 Baseline Capacitance**|**Equivalent absolute value**|
-|---|---|---|
-|**itance Output Filter**|**Value**||
-|30 uF|97%|30 uF x 97%=29.1 uF|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nameplate value, parameter 14-56 Capac-itance Output Filter</strong></th><th><strong>Parameter 49-13 Baseline Capacitance Value</strong></th><th><strong>Equivalent absolute value</strong></th></tr>
+<tr><td>30 uF</td><td>97%</td><td>30 uF x 97%=29.1 uF</td></tr>
+</table>
+</div>
 
 **Table 21: Example of Monitoring Result After the Capacitor Degraded Over Time**
 
-|**Start value for monitoring**|**Parameter 49-02 Autonomous Capaci-**|**Equivalent absolute value**|
-|---|---|---|
-||**tance Value**||
-|100% (29.1uF)|85%|29.1 uF x 85%=24.7 uF|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Start value for monitoring</strong></th><th><strong>Parameter 49-02 Autonomous Capaci-tance Value</strong></th><th><strong>Equivalent absolute value</strong></th></tr>
+<tr><td>100% (29.1uF)</td><td>85%</td><td>29.1 uF x 85%=24.7 uF</td></tr>
+</table>
+</div>
 
 ## 7.2 Commissioning of CBM-SWF
 
@@ -128,15 +132,14 @@ If the baseline capacitance level is already at an 80–90% degradation level, a
 
 **Table 22: Threshold Values as a Function on the Estimated Baseline Results**
 
-|**Baseline [%]**|**>100**|**94**|**93**|**92**|**91**|**90**|**89**|**88**|**87**|**86**|**85**|**84**|**83**|**82**|**81**|**80**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Parameter49-20|90|90|90|91|91|92|92|93|93|94|95|95|96|96|97|97|
-|Warning S1<br>Threshold|||||||||||||||||
-|Parameter49-21|85|85|85|86|87|88|89|90|90|91|92|93|94|95|95|96|
-|Warning S2|||||||||||||||||
-|Threshold|||||||||||||||||
-|Parameter49-22|75|75|76|77|79|80|81|83|84|86|87|88|90|91|93|94|
-|Alarm Threshold|||||||||||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Baseline [%]</strong></th><th><strong>&gt;100</strong></th><th><strong>94</strong></th><th><strong>93</strong></th><th><strong>92</strong></th><th><strong>91</strong></th><th><strong>90</strong></th><th><strong>89</strong></th><th><strong>88</strong></th><th><strong>87</strong></th><th><strong>86</strong></th><th><strong>85</strong></th><th><strong>84</strong></th><th><strong>83</strong></th><th><strong>82</strong></th><th><strong>81</strong></th><th><strong>80</strong></th></tr>
+<tr><td>Parameter 49-20 Warning S1 Threshold</td><td>90</td><td>90</td><td>90</td><td>91</td><td>91</td><td>92</td><td>92</td><td>93</td><td>93</td><td>94</td><td>95</td><td>95</td><td>96</td><td>96</td><td>97</td><td>97</td></tr>
+<tr><td>Parameter 49-21 Warning S2 Threshold</td><td>85</td><td>85</td><td>85</td><td>86</td><td>87</td><td>88</td><td>89</td><td>90</td><td>90</td><td>91</td><td>92</td><td>93</td><td>94</td><td>95</td><td>95</td><td>96</td></tr>
+<tr><td>Parameter 49-22 Alarm Threshold</td><td>75</td><td>75</td><td>76</td><td>77</td><td>79</td><td>80</td><td>81</td><td>83</td><td>84</td><td>86</td><td>87</td><td>88</td><td>90</td><td>91</td><td>93</td><td>94</td></tr>
+</table>
+</div>
 
 ### 7.2.4 Commissioning Baseline Setup
 
@@ -298,21 +301,27 @@ The bit for each alarm and warning number is configured in parameter 18-55 Activ
 
 **Table 23: Bits for Configuring Alarm and Warning Numbers**
 
-|**Alarm or warning**<br>**overview**|**Alarm number**|**Warning number**|**Alarm word 4**<br>**Parameter 18-67**|**Warning word 4**<br>**Parameter 18-68**|**Description**|
-|---|---|---|---|---|---|
-|Alarm|541|–|0x1|0xC0|Sine-wave Filter<br>Alarm|
-|Warning S2|–|531|–|0xC0|Sine-wave Filter<br>Warning S2|
-|Warning S1|–|541|–|0x40|Sine-wave Filer<br>Warning S1|
-|Warning|–|549|–|–|SWF Out of Range<br>Measurement|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Alarm or warning overview</strong></th><th><strong>Alarm number</strong></th><th><strong>Warning number</strong></th><th><strong>Alarm word 4 Parameter 18-67</strong></th><th><strong>Warning word 4 Parameter 18-68</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Alarm</td><td>541</td><td>–</td><td>0x1</td><td>0xC0</td><td>Sine-wave Filter Alarm</td></tr>
+<tr><td>Warning S2</td><td>–</td><td>531</td><td>–</td><td>0xC0</td><td>Sine-wave Filter Warning S2</td></tr>
+<tr><td>Warning S1</td><td>–</td><td>541</td><td>–</td><td>0x40</td><td>Sine-wave Filer Warning S1</td></tr>
+<tr><td>Warning</td><td>–</td><td>549</td><td>–</td><td>–</td><td>SWF Out of Range Measurement</td></tr>
+</table>
+</div>
 
 <u>Table 24</u> shows the alarm and warning conversion. The conversion for bit, hexadecimal, and decimal are listed for parameter 18-67 Alarm Word 4 and parameter 18-68 Warning Word 4.
 
 **Table 24: Alarm and Warning Conversion Table**
 
-|**Bit**|**Hexadecimal**|**Decimal**|**Alarm word 4**<br>**Parameter 18-67**|**Warning word 4**<br>**Parameter 18-68**|
-|---|---|---|---|---|
-|1|1|1|0x1|0xC0|
-|7|40|64|–|0x40|
-|8|80|128|–|0x80|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hexadecimal</strong></th><th><strong>Decimal</strong></th><th><strong>Alarm word 4 Parameter 18-67</strong></th><th><strong>Warning word 4 Parameter 18-68</strong></th></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0x1</td><td>0xC0</td></tr>
+<tr><td>7</td><td>40</td><td>64</td><td>–</td><td>0x40</td></tr>
+<tr><td>8</td><td>80</td><td>128</td><td>–</td><td>0x80</td></tr>
+</table>
+</div>
 
 <span id="page-62"></span>

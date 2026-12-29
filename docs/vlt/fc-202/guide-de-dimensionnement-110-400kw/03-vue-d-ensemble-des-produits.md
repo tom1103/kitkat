@@ -24,17 +24,20 @@ Ne pas utiliser le variateur dans des applications qui ne sont pas conformes aux
 
 Pour les tailles de boîtier et les dimensionnements puissance des variateurs, se reporter au Tableau 3.1. Pour d’autres dimensions, voir le chapitre 10.9 Dimensions du boîtier.
 
-|**Taille de boîtier**||**D1h**|**D2h**|**D3h**|**D4h**|**D3h**|**D4h**|
-|---|---|---|---|---|---|---|---|
-|**Puissance nominale [kW]**||**55-75 kW**<br>**(200-240 V)**<br>**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**90-160 kW**<br>**(200-240 V)**<br>**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**55-75 kW**<br>**(200-240 V)**<br>**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**90-160 kW**<br>**(200-240 V)**<br>**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**Bornes régén**<br>**répartition d**|**ératrices et de**<br>**e la charge**<sup>**1)**</sup>|
-|**IP**<br>**NEMA**||21/54<br>Type 1/12|21/54<br>Type 1/12|20<br>Châssis|20<br>Châssis|20<br>Châssis|20<br>Châssis|
-|**Dimensions lors**|Hauteur|587 (23)|587 (23)|587 (23)|587 (23)|587 (23)|587 (23)|
-|**de l'expédition**|Largeur|997 (39)|1170 (46)|997 (39)|1170 (46)|1230 (48)|1430 (56)|
-|**[mm (po)]**|Profondeu<br>r|460 (18)|535 (21)|460 (18)|535 (21)|460 (18)|535 (21)|
-|**Dii d**|Hauteur|893 (35)|1099 (43)|909 (36)|1122 (44)|1004 (40)|1268 (50)|
-|**mensons u**<br>**variateur**|Largeur|325 (13)|420 (17)|250 (10)|350 (14)|250 (10)|350 (14)|
-|**[mm (po)]**|Profondeu<br>r|378 (15)|378 (15)|375 (15)|375 (15)|375 (15)|375 (15)|
-|**Poids maximal [kg (lb)]**||98 (216)|164 (362)|98 (216)|164 (362)|108 (238)|179 (395)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Taille de boîtier</strong></th><th><strong>D1h</strong></th><th><strong>D2h</strong></th><th><strong>D3h</strong></th><th><strong>D4h</strong></th><th><strong>D3h</strong></th><th><strong>D4h</strong></th></tr>
+<tr><td colspan="2"><strong>Puissance nominale [kW]</strong></td><td><strong>55-75 kW (200-240 V) 110-160 kW (380-480 V) 75-160 kW (525-690 V)</strong></td><td><strong>90-160 kW (200-240 V) 200-315 kW (380-480 V) 200-400 kW (525-690 V)</strong></td><td><strong>55-75 kW (200-240 V) 110-160 kW (380-480 V) 75-160 kW (525-690 V)</strong></td><td><strong>90-160 kW (200-240 V) 200-315 kW (380-480 V) 200-400 kW (525-690 V)</strong></td><td colspan="2"><strong>Bornes régénératrices et de répartition de la charge<sup>1)</sup></strong></td></tr>
+<tr><td colspan="2"><strong>IP</strong><br><strong>NEMA</strong></td><td>21/54 Type 1/12</td><td>21/54 Type 1/12</td><td>20 Châssis</td><td>20 Châssis</td><td>20 Châssis</td><td>20 Châssis</td></tr>
+<tr><td rowspan="3"><strong>Dimensions lors de l'expédition [mm (po)]</strong></td><td>Hauteur</td><td>587 (23)</td><td>587 (23)</td><td>587 (23)</td><td>587 (23)</td><td>587 (23)</td><td>587 (23)</td></tr>
+<tr><td>Largeur</td><td>997 (39)</td><td>1170 (46)</td><td>997 (39)</td><td>1170 (46)</td><td>1230 (48)</td><td>1430 (56)</td></tr>
+<tr><td>Profondeu r</td><td>460 (18)</td><td>535 (21)</td><td>460 (18)</td><td>535 (21)</td><td>460 (18)</td><td>535 (21)</td></tr>
+<tr><td rowspan="3"><strong>Dimensions du variateur</strong><br><strong>[mm (po)]</strong></td><td>Hauteur</td><td>893 (35)</td><td>1099 (43)</td><td>909 (36)</td><td>1122 (44)</td><td>1004 (40)</td><td>1268 (50)</td></tr>
+<tr><td>Largeur</td><td>325 (13)</td><td>420 (17)</td><td>250 (10)</td><td>350 (14)</td><td>250 (10)</td><td>350 (14)</td></tr>
+<tr><td>Profondeu r</td><td>378 (15)</td><td>378 (15)</td><td>375 (15)</td><td>375 (15)</td><td>375 (15)</td><td>375 (15)</td></tr>
+<tr><td colspan="2"><strong>Poids maximal [kg (lb)]</strong></td><td>98 (216)</td><td>164 (362)</td><td>98 (216)</td><td>164 (362)</td><td>108 (238)</td><td>179 (395)</td></tr>
+</table>
+</div>
 
 **Tableau 3.1 Dimensionnements puissance, poids et dimensions, tailles de boîtier D1h-D4h**
 
@@ -44,17 +47,21 @@ Pour les tailles de boîtier et les dimensionnements puissance des variateurs, s
 
 ### Vue d'ensemble des produits
 
-|**Taille de boîtier**||**D5h**|**D6h**|**D7h**|**D8h**|
-|---|---|---|---|---|---|
-|**Puissance nominale [kW]**||**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**110-160 kW**<br>**(380-480 V)**<br>**75-160 kW**<br>**(525-690 V)**|**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|**200-315 kW**<br>**(380-480 V)**<br>**200-400 kW**<br>**(525-690 V)**|
-|**IP**<br>**NEMA**||21/54<br>Type 1/12|21/54<br>Type 1/12|21/54<br>Type 1/12|21/54<br>Type 1/12|
-|**Dimensions lors de**|Hauteur|1805 (71)|1805 (71)|2490 (98)|2490 (98)|
-|**l'expédition [mm (po)]**|Largeur|510 (20)|510 (20)|585 (23)|585 (23)|
-||Profondeur|635 (25)|635 (25)|640 (25)|640 (25)|
-|**Dii d**|Hauteur|1324 (52)|1665 (66)|1978 (78)|2284 (90)|
-|**mensons u**<br>**it [ ()]**|Largeur|325 (13)|325 (13)|420 (17)|420 (17)|
-|**varaeur mm po**|Profondeur|381 (15)|381 (15)|386 (15)|406 (16)|
-|**Poids maximal [kg (lb)]**||449 (990)|449 (990)|530 (1168)|530 (1168)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Taille de boîtier</strong></th><th><strong>D5h</strong></th><th><strong>D6h</strong></th><th><strong>D7h</strong></th><th><strong>D8h</strong></th></tr>
+<tr><td colspan="2"><strong>Puissance nominale [kW]</strong></td><td><strong>110-160 kW (380-480 V) 75-160 kW (525-690 V)</strong></td><td><strong>110-160 kW (380-480 V) 75-160 kW (525-690 V)</strong></td><td><strong>200-315 kW (380-480 V) 200-400 kW (525-690 V)</strong></td><td><strong>200-315 kW (380-480 V) 200-400 kW (525-690 V)</strong></td></tr>
+<tr><td colspan="2"><strong>IP</strong></td><td>21/54</td><td>21/54</td><td>21/54</td><td>21/54</td></tr>
+<tr><td colspan="2"><strong>NEMA</strong></td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td></tr>
+<tr><td rowspan="3"><strong>Dimensions lors de l'expédition [mm (po)]</strong></td><td>Hauteur</td><td>1805 (71)</td><td>1805 (71)</td><td>2490 (98)</td><td>2490 (98)</td></tr>
+<tr><td>Largeur</td><td>510 (20)</td><td>510 (20)</td><td>585 (23)</td><td>585 (23)</td></tr>
+<tr><td>Profondeur</td><td>635 (25)</td><td>635 (25)</td><td>640 (25)</td><td>640 (25)</td></tr>
+<tr><td rowspan="3"><strong>Dimensions du variateur [mm (po)]</strong></td><td>Hauteur</td><td>1324 (52)</td><td>1665 (66)</td><td>1978 (78)</td><td>2284 (90)</td></tr>
+<tr><td>Largeur</td><td>325 (13)</td><td>325 (13)</td><td>420 (17)</td><td>420 (17)</td></tr>
+<tr><td>Profondeur</td><td>381 (15)</td><td>381 (15)</td><td>386 (15)</td><td>406 (16)</td></tr>
+<tr><td colspan="2"><strong>Poids maximal [kg (lb)]</strong></td><td>449 (990)</td><td>449 (990)</td><td>530 (1168)</td><td>530 (1168)</td></tr>
+</table>
+</div>
 
 **Tableau 3.2 Dimensionnements puissance, poids et dimensions, tailles de boîtier D5h-D8h**
 
@@ -66,13 +73,15 @@ L’Illustration 3.1 montre les composants D1h pertinents pour l’installation 
 
 ![](_img/p0013-05.png){width=574px}
 
-|1|LCP (panneau de commande local)|6|Trous de fixation|
-|---|---|---|---|
-|2|Bornes de commande|7|Relais 1 et 2|
-|3|Bornes d’entrée d’alimentation secteur 91 (L1), 92 (L2), 93|8|Bornes de sortie du moteur 96 (U), 97 (V), 98 (W)|
-||(L3)|||
-|4|Bornes de terre pour IP21/54 (type 1/12)|9|Étriers de serrage|
-|5|Anneau de levage|10|Bornes de terre pour IP20 (châssis)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>LCP (panneau de commande local)</td><td>6</td><td>Trous de ﬁxation</td></tr>
+<tr><td>2</td><td>Bornes de commande</td><td>7</td><td>Relais 1 et 2</td></tr>
+<tr><td>3</td><td>Bornes d’entrée d’alimentation secteur 91 (L1), 92 (L2), 93 (L3)</td><td>8</td><td>Bornes de sortie du moteur 96 (U), 97 (V), 98 (W)</td></tr>
+<tr><td>4</td><td>Bornes de terre pour IP21/54 (type 1/12)</td><td>9</td><td>Étriers de serrage</td></tr>
+<tr><td>5</td><td>Anneau de levage</td><td>10</td><td>Bornes de terre pour IP20 (châssis)</td></tr>
+</table>
+</div>
 
 **Illustration 3.1 Vue intérieure du variateur D1h (similaire pour les variateurs D3h/D5h/D6h)**
 
@@ -84,13 +93,16 @@ L’Illustration 3.2 montre les composants D2h pertinents pour l’installation 
 
 ![](_img/p0014-05.png){width=584px}
 
-|1|Kit d’entrée supérieure du bus de terrain (en option)|7|Trou de fixation|
-|---|---|---|---|
-|2|LCP (panneau de commande local)|8|Relais 1 et 2|
-|3|Bornes de commande|9|Bornier pour chauffage anti-condensation (en option)|
-|4|Bornes d’entrée d’alimentation secteur 91 (L1), 92 (L2), 93<br>(L3)|10|Bornes de sortie du moteur 96 (U), 97 (V), 98 (W)|
-|5|Étriers de serrage|11|Bornes de terre pour IP21/54 (type 1/12)|
-|6|Anneau de levage|12|Bornes de terre pour IP20 (châssis)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Kit d’entrée supérieure du bus de terrain (en option)</td><td>7</td><td>Trou de ﬁxation</td></tr>
+<tr><td>2</td><td>LCP (panneau de commande local)</td><td>8</td><td>Relais 1 et 2</td></tr>
+<tr><td>3</td><td>Bornes de commande</td><td>9</td><td>Bornier pour chauﬀage anti-condensation (en option)</td></tr>
+<tr><td>4</td><td>Bornes d’entrée d’alimentation secteur 91 (L1), 92 (L2), 93 (L3)</td><td>10</td><td>Bornes de sortie du moteur 96 (U), 97 (V), 98 (W)</td></tr>
+<tr><td>5</td><td>Étriers de serrage</td><td>11</td><td>Bornes de terre pour IP21/54 (type 1/12)</td></tr>
+<tr><td>6</td><td>Anneau de levage</td><td>12</td><td>Bornes de terre pour IP20 (châssis)</td></tr>
+</table>
+</div>
 
 **Illustration 3.2 Vue intérieure du variateur D2h (similaire pour les variateurs D4h/D7h/D8h)**
 
@@ -176,13 +188,16 @@ Le panneau de commande local (LCP) correspond à l’ensemble composé d’un é
 
 Chaque lecture d’affichage a un paramètre qui lui est associé. Voir le Tableau 3.4. L’information affichée sur le LCP peut être personnalisée pour des applications spécifiques. Se reporter au chapitre 3.8.1.2 Q1 Mon menu personnel.
 
-|**Numéro**|**Numéro de paramètre**|**Réglage par défaut**|
-|---|---|---|
-|A1.1|0-20|Réf. [unité]|
-|A1.2|0-21|Entrée ANA 53 [V]|
-|A1.3|0-22|Courant moteur [A]|
-|A2|0-23|Fréquence [Hz]|
-|A3|0-24|Signal de retour [Unité]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Numéro de paramètre</strong></th><th><strong>Réglage par défaut</strong></th></tr>
+<tr><td>A1.1</td><td>0-20</td><td>Réf. [unité]</td></tr>
+<tr><td>A1.2</td><td>0-21</td><td>Entrée ANA 53 [V]</td></tr>
+<tr><td>A1.3</td><td>0-22</td><td>Courant moteur [A]</td></tr>
+<tr><td>A2</td><td>0-23</td><td>Fréquence [Hz]</td></tr>
+<tr><td>A3</td><td>0-24</td><td>Signal de retour [Unité]</td></tr>
+</table>
+</div>
 
 **Tableau 3.4 Zone d’affichage du LCP**
 
@@ -202,12 +217,15 @@ Les voyants servent à identifier l’état du variateur et à fournir une notif
 
 **Tableau 3.7 Voyants du LCP**
 
-|**Numéro**|**Touche**|**Fonction**|
-|---|---|---|
-|B1|Status|Indique les informations d’exploitation.|
-|B2|Quick Menu|Permet d’accéder aux paramètres pour<br>des instructions de configuration initiale.<br>Fournit également les étapes d’appli-<br>cation détaillées. Se reporter au<br>chapitre 3.8.1.1 Menus rapides.|
-|B3|Main Menu|Permet d’accéder à tous les paramètres.<br>Se reporter auchapitre 3.8.1.8 Mode<br>Menu principal.|
-|B4|Alarm Log|Affiche une liste des avertissements<br>actuels et les 10 dernières alarmes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>B1</td><td>Status</td><td>Indique les informations d’exploitation.</td></tr>
+<tr><td>B2</td><td>Quick Menu</td><td>Permet d’accéder aux paramètres pour des instructions de conﬁguration initiale. Fournit également les étapes d’appli-cation détaillées. Se reporter au chapitre 3.8.1.1 Menus rapides.</td></tr>
+<tr><td>B3</td><td>Main Menu</td><td>Permet d’accéder à tous les paramètres. Se reporter au chapitre 3.8.1.8 Mode Menu principal.</td></tr>
+<tr><td>B4</td><td>Alarm Log</td><td>Aﬃche une liste des avertissements actuels et les 10 dernières alarmes.</td></tr>
+</table>
+</div>
 
 **Tableau 3.5 Touches de menu du LCP**
 
@@ -219,12 +237,15 @@ Les touches de navigation servent à programmer des fonctions et à déplacer le
 
 Les touches d’exploitation se trouvent en bas du panneau de commande local.
 
-|**Numéro**|**Touche**|**Fonction**|
-|---|---|---|
-|E1|Hand On|Démarre le variateur en commande<br>locale. Un signal d’arrêt externe via une<br>entrée de commande ou la communi-<br>cation série annule la commande locale<br>[Hand On].|
-|E2|Off|Arrête le moteur, mais ne coupe pas la<br>tension appliquée au variateur.|
-|E3|Reset|Réinitialise le variateur manuellement<br>après qu’une panne a été corrigée.|
-|E4|Auto On|Met le système en mode d’exploitation à<br>distance afin qu’il puisse répondre à un<br>ordre de démarrage externe par les<br>bornes de commande ou par communi-<br>cation série.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>E1</td><td>Hand On</td><td>Démarre le variateur en commande locale. Un signal d’arrêt externe via une entrée de commande ou la communi-cation série annule la commande locale [Hand On].</td></tr>
+<tr><td>E2</td><td>Oﬀ</td><td>Arrête le moteur, mais ne coupe pas la tension appliquée au variateur.</td></tr>
+<tr><td>E3</td><td>Reset</td><td>Réinitialise le variateur manuellement après qu’une panne a été corrigée.</td></tr>
+<tr><td>E4</td><td>Auto On</td><td>Met le système en mode d’exploitation à distance aﬁn qu’il puisse répondre à un ordre de démarrage externe par les bornes de commande ou par communi-cation série.</td></tr>
+</table>
+</div>
 
 **Tableau 3.8 Touches d’exploitation du LCP et reset**
 
@@ -278,12 +299,16 @@ Utiliser Q6 Enregistrements pour rechercher une erreur. Sélectionner Enregistre
 
 ### Q6 Enregistrements
 
-|Paramétre 0-20 Display Line 1.1 Small|Réf. [unité]|
-|---|---|
-|Paramétre 0-21 Display Line 1.2 Small|Entrée ANA 53 [V]|
-|Paramétre 0-22 Display Line 1.3 Small|Courant moteur [A]|
-|Paramétre 0-23 Display Line 2 Large|Fréquence [Hz]|
-|Paramétre 0-24 Display Line 3 Large|Signal de retour<br>[Unité]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Q6 Enregistrements</strong></th></tr>
+<tr><td>Paramétre 0-20 Display Line 1.1 Small</td><td>Réf. [unité]</td></tr>
+<tr><td>Paramétre 0-21 Display Line 1.2 Small</td><td>Entrée ANA 53 [V]</td></tr>
+<tr><td>Paramétre 0-22 Display Line 1.3 Small</td><td>Courant moteur [A]</td></tr>
+<tr><td>Paramétre 0-23 Display Line 2 Large</td><td>Fréquence [Hz]</td></tr>
+<tr><td>Paramétre 0-24 Display Line 3 Large</td><td>Signal de retour [Unité]</td></tr>
+</table>
+</div>
 
 **Tableau 3.9 Exemples de paramètre dans Enregistrements**
 

@@ -50,12 +50,15 @@ Par définition, le personnel qualifié est un personnel formé, autorisé à in
 
 <span id="page-8"></span>
 
-|**Tension**|**Dimensionnement**<br>**puissance**<br>**(surcharge normale)**|**Boîtier**|**Minutes**<br>**jusqu’à la**<br>**décharge**|
-|---|---|---|---|
-|380–480|110–315 kW<br>150–450 HP|D1h–D8h|20|
-|380–480|355–560 kW<br>500–750 HP|E1h–E4h|40|
-|525–690|75–400 kW<br>75–400 HP|D1h–D8h|20|
-|525–690|450–800 kW<br>450–950 HP|E1h–E4h|40|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension</strong></th><th><strong>Dimensionnement puissance</strong><br><strong>(surcharge normale)</strong></th><th><strong>Boîtier</strong></th><th><strong>Minutes jusqu’à la décharge</strong></th></tr>
+<tr><td>380–480</td><td>110–315 kW<br>150–450 HP</td><td>D1h–D8h</td><td>20</td></tr>
+<tr><td>380–480</td><td>355–560 kW<br>500–750 HP</td><td>E1h–E4h</td><td>40</td></tr>
+<tr><td>525–690</td><td>75–400 kW<br>75–400 HP</td><td>D1h–D8h</td><td>20</td></tr>
+<tr><td>525–690</td><td>450–800 kW<br>450–950 HP</td><td>E1h–E4h</td><td>40</td></tr>
+</table>
+</div>
 
 **Tableau 2.1 Temps de décharge pour les boîtiers D1h–D8h et E1h–E4h**
 

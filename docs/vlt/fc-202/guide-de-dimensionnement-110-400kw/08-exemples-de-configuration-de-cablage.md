@@ -127,21 +127,16 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Les thermistances doivent présenter une isolation renforcée ou double pour satisfaire aux exigences d’isolation PELV.**
 
-|||**Paramètres**||
-|---|---|---|---|
-|||**Fonction**|**Réglage**|
-|VLT<br>+24 V<br>+24 V<br>D IN|12<br>13<br>18|Paramétre 1-90<br>Motor Thermal<br>Protection|[2] Arrêt<br>thermistance|
-|D IN<br>COM|19<br>20|Paramétre 1-93<br>Thermistor|[1] Entrée ANA<br>53|
-|D IN|27|Source||
-|D IN|29|* = valeur par défaut||
-|D IN|32|||
-|D IN|33|**Remarques/com**|**mentaires :**|
-|+10 V<br>A IN<br>D IN|50<br>53<br>37|Si seul un averti<br>souhaité, régler<br>paramétre 1-90<br>Prttinr[1|ssement est<br>le<br>Motor Thermal<br>] Arti|
-|A IN<br>COM|54<br>55|oecosu <br>Thermist.|ves.|
-|A OUT|42|||
-|COM|39|||
-|U - I|0BB686.12|||
-|A53|13|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="5">VLT<br>+24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>A IN 53<br>A IN 54<br>COM 55<br>A OUT 42<br>COM 39<br>AU5 3- I 130BB686.12</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramétre 1-90 Motor Thermal Protection</td><td>[2] Arrêt thermistance</td></tr>
+<tr><td>Paramétre 1-93 Thermistor Source</td><td>[1] Entrée ANA 53</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>Si seul un avertissement est souhaité, régler le<br>paramétre 1-90 Motor Thermal Protection sur [1] Avertis. Thermist.</td></tr>
+</table>
+</div>
 
 **Tableau 8.12 Configuration de câblage pour une thermistance moteur**
 
@@ -229,25 +224,31 @@ Le mode de remplissage des tuyaux peut être activé pour éviter les coups de b
 
 **Tableau 8.14 Paramètres pertinents de la pompe submersible Application**
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|Paramétre 3-02 Minimum<br>Reference|L'unité de référence minimale<br>correspond à l'unité au<br>paramétre 20-12 Reference/<br>Feedback Unit|
-|Paramétre 3-03 Maximum<br>Reference|L'unité de référence maximale<br>correspond à l'unité au<br>paramétre 20-12 Reference/<br>Feedback Unit|
-|Paramétre 3-84 Initial Ramp Time|(2 s)|
-|Paramétre 3-88 Final Ramp Time|(2 s)|
-|Paramétre 3-41 Ramp 1 Ramp Up<br>Time|(8 s selon la taille)|
-|Paramétre 3-42 Ramp 1 Ramp<br>Down Time|(8 s selon la taille)|
-|Paramétre 4-11 Motor Speed Low<br>Limit [RPM]|(30 Hz)|
-|Paramétre 4-13 Motor Speed High<br>Limit [RPM]|(50/60 Hz)|
-|Utiliser l'assistant Boucle ferméeso<br>pour définir les réglages du signa<br>PID.|usQuick Menu⇒Régl. fonction<br>i    l de retour du contrôleur du|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramétre 3-02 Minimum Reference</td><td>L'unité de référence minimale correspond à l'unité au paramétre 20-12 Reference/Feedback Unit</td></tr>
+<tr><td>Paramétre 3-03 Maximum Reference</td><td>L'unité de référence maximale correspond à l'unité au paramétre 20-12 Reference/Feedback Unit</td></tr>
+<tr><td>Paramétre 3-84 Initial Ramp Time</td><td>(2 s)</td></tr>
+<tr><td>Paramétre 3-88 Final Ramp Time</td><td>(2 s)</td></tr>
+<tr><td>Paramétre 3-41 Ramp 1 Ramp Up Time</td><td>(8 s selon la taille)</td></tr>
+<tr><td>Paramétre 3-42 Ramp 1 Ramp Down Time</td><td>(8 s selon la taille)</td></tr>
+<tr><td>Paramétre 4-11 Motor Speed Low Limit [RPM]</td><td>(30 Hz)</td></tr>
+<tr><td>Paramétre 4-13 Motor Speed High Limit [RPM]</td><td>(50/60 Hz)</td></tr>
+<tr><td colspan="2">Utiliser l'assistant Boucle fermée sous Quick Menu⇒Régl. fonction pour déﬁnir les réglages du signal de retour du contrôleur du PID.</td></tr>
+</table>
+</div>
 
 **Tableau 8.15 Exemple de réglages de la pompe submersible Application**
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|Paramétre 29-00 Pipe Fill Enable|Désactivé|
-|Paramétre 29-04 Pipe Fill Rate|(unités de retour)|
-|Paramétre 29-05 Filled Setpoint|(unités de retour)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramétre 29-00 Pipe Fill Enable</td><td>Désactivé</td></tr>
+<tr><td>Paramétre 29-04 Pipe Fill Rate</td><td>(unités de retour)</td></tr>
+<tr><td>Paramétre 29-05 Filled Setpoint</td><td>(unités de retour)</td></tr>
+</table>
+</div>
 
 **Tableau 8.16 Exemple de réglages du mode de remplissage des tuyaux**
 

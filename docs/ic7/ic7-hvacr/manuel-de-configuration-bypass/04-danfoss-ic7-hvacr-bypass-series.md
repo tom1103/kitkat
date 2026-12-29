@@ -16,8 +16,11 @@ Elements causing losses are described in <u>4.1.2 Power Losses and Efficiency.</
 
 **Figure 1: Operating Point According to IEC 61800-9-2**
 
-|A<br>Relative torque producing current|B<br>Relative rated motor stator frequency|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Relative torque producing current</td><td>B</td><td>Relative rated motor stator frequency</td></tr>
+</table>
+</div>
 
 The bypass is labeled with the efficiency class and the power losses at 100% rated torque-producing current and 90% rated motor stator frequency.
 

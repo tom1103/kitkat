@@ -10,11 +10,13 @@
 
 ## Table 81: Mechanical Dimensions
 
-|**Code num-**|**Type code**|**Ω**|**L ±2 mm**|**L ±0.08 in**|**L1 ±2 mm**|**L1±0.08 in**|**Weight [kg**|
-|---|---|---|---|---|---|---|---|
-|**ber**|||||||**(lbs)]**|
-|175U3167|MCE101A28R0P6K30E65TAW|28|660|25.98|630|24.8|39 (86)|
-|175U3171|MCE101A22R0P8K20E65TAW|22|760|29.92|730|28.74|44.5 (98.1)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code num-ber</strong></th><th><strong>Type code</strong></th><th><strong>Ω</strong></th><th><strong>L ±2 mm</strong></th><th><strong>L ±0.08 in</strong></th><th><strong>L1 ±2 mm</strong></th><th><strong>L1±0.08 in</strong></th><th><strong>Weight [kg (lbs)]</strong></th></tr>
+<tr><td>175U3167</td><td>MCE101A28R0P6K30E65TAW</td><td>28</td><td>660</td><td>25.98</td><td>630</td><td>24.8</td><td>39 (86)</td></tr>
+<tr><td>175U3171</td><td>MCE101A22R0P8K20E65TAW</td><td>22</td><td>760</td><td>29.92</td><td>730</td><td>28.74</td><td>44.5 (98.1)</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0158-03.png){width=682px}
 

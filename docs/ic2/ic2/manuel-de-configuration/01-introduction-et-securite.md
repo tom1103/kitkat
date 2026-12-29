@@ -60,9 +60,12 @@ L’original de ce guide a été rédigé en anglais.
 
 **Tableau 1: Historique des versions**
 
-|**Version**|**Remarques**|
-|---|---|
-|AJ402315027937, version 0401|Mise à jour pour la version générale 4.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarques</strong></th></tr>
+<tr><td>AJ402315027937, version 0401</td><td>Mise à jour pour la version générale 4.</td></tr>
+</table>
+</div>
 
 ## 1.5 Symboles de sécurité
 
@@ -86,10 +89,13 @@ Donne des informations considérées comme importantes, mais ne présentant pas 
 
 Le guide comprend également des symboles d’avertissement ISO relatifs aux surfaces chaudes et au risque de brûlure, à la haute tension et aux chocs électriques, ainsi que des références aux instructions.
 
-|Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure|
-|---|
-|Symbole d’avertissement ISO pour la haute tension et les chocs électriques|
-|Symbole d’action ISO pour référence aux instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure</td></tr>
+<tr><td></td><td>Symbole d’avertissement ISO pour la haute tension et les chocs électriques</td></tr>
+<tr><td></td><td>Symbole d’action ISO pour référence aux instructions</td></tr>
+</table>
+</div>
 
 ## 1.6 Dispositifs médicaux
 
@@ -151,10 +157,13 @@ Le variateur contient des condensateurs de bus CC qui peuvent rester chargés m�
 
 **Tableau 2: Temps de décharge**
 
-|**Taille du boîtier de protection**|**Temps d’attente minimum (minutes)**|
-|---|---|
-|MA01c–MA02c et MA01a–MA03a|4|
-|MA04a–MA05a|15|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille du boîtier de protection</strong></th><th><strong>Temps d’attente minimum (minutes)</strong></th></tr>
+<tr><td>MA01c–MA02c et MA01a–MA03a</td><td>4</td></tr>
+<tr><td>MA04a–MA05a</td><td>15</td></tr>
+</table>
+</div>
 
 **ATTENTION**
 

@@ -24,10 +24,12 @@ import re
 import shutil
 import sys
 import unicodedata
+from concurrent.futures import ProcessPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalog  # noqa: E402
 import tablefix  # noqa: E402
+import tablegrid  # noqa: E402
 
 CONV_DIR = os.path.join(catalog.ROOT, ".pdfcache", "conv")
 OPT_DIR = os.path.join(catalog.ROOT, ".pdfcache", "opt")
@@ -44,6 +46,23 @@ CAPTION = re.compile(r"^\s*(Illustration|Tableau|Figure|Fig\.|Table|Abbildung|Gr
                      r"\s*[0-9A-Z][^\n]{0,200}$")
 SAFETY = re.compile(r"^(WARNING|CAUTION|NOTICE|NOTE|DANGER|AVERTISSEMENT|ATTENTION|AVIS|"
                     r"REMARQUE|ADVERTENCIA|WARNUNG|VORSICHT|HINWEIS)\s*!?$", re.I)
+BLANK = re.compile(r"^\s*(blank page|page (?:blanche|vierge)|leerseite)\s*$", re.I)
+# Rubriques d'une gamme, dans l'ordre d'affichage : (dossier, titre, types, motif du nom).
+# La premiere qui correspond l'emporte.
+RUBRICS = [
+    ("notes-de-version", "Notes de version", None, r"notes? de version"),
+    ("listes-applications", "Listes de guides d'application", ("list",), None),
+    ("presentation", "Brochures", ("brochure",), None),
+    ("installation", "Installation", None, r"installation"),
+    ("conception", "Choix et dimensionnement", None,
+     r"dimensionnement|configuration|s[ée]lection|conception"),
+    ("fiches-techniques", "Fiches techniques", ("datasheet",), None),
+    ("utilisation", "Utilisation et programmation", None, None),
+]
+RUBRIC_ORDER = ["presentation", "fiches-techniques", "conception", "installation",
+                "utilisation", "listes-applications", "notes-de-version"]
+MIN_RUBRICS = 4         # en dessous, une gamme garde une liste simple
+STATS = collections.Counter()
 PAGE_MARK = "\x00PAGE %d\x00"
 CURRENT = {"img": None}
 IMG_WIDTH = {}  # largeur en pixels des images du document en cours
@@ -98,9 +117,10 @@ def image_ref(path, img_map):
     return "![](\x01IMG/%s)%s" % (name, "{width=%dpx}" % round(w * 96 / 150) if w else "")
 
 
-def clean_page(text, edges_to_drop, img_map, words=None):
+def clean_page(text, edges_to_drop, img_map, words=None, grids=None):
     text = clean_mark(text)
     if words:
+        text = tablegrid.replace_tables(text, grids or [], STATS)
         text = tablefix.merge_split_cells(text, words)
     text = re.sub(r"<!-- Start of picture text -->(.*?)<!-- End of picture text -->",
                   lambda m: picture_block(m, text), text, flags=re.S)
@@ -180,6 +200,29 @@ def find_heading(full, title, page_starts, page, after):
     return best
 
 
+def clean_toc(toc):
+    """Signets utilisables : sans pages blanches, sans prefixe technique (« 0BIntroduction »)
+    ni doublons (certains PDF contiennent deux fois le meme sommaire)."""
+    out, seen = [], set()
+    for lvl, title, page in toc:
+        if BLANK.match(title):
+            continue
+        title = re.sub(r"^((?:[\d.]+\s+)?)\d{1,3}B(?=[A-ZÀ-Ý])", r"\1", title)
+        num = re.match(r"^\s*([\d.]*)", title).group(1)
+        key = (num, norm(title), page)
+        if key in seen and norm(title):
+            continue
+        seen.add(key)
+        out.append([lvl, title, page])
+    return out
+
+
+def poor_toc(toc, n):
+    """Signets inexploitables : ils s'arretent au tout debut d'un long document."""
+    pages = [p for _, t, p in toc if not SKIP_TOC.match(t)]
+    return n > 12 and (not pages or max(pages) < 0.25 * n)
+
+
 def synth_toc(pages):
     """Sommaire reconstitue a partir des titres numerotes (1, 1.1, 1.1.1...) quand le PDF
     n'a pas de signets. Les pages 'Sommaire/Contents' sont reperees pour etre ecartees."""
@@ -253,7 +296,8 @@ def build_tree(toc, full, page_starts):
     # du site et la recherche), ainsi que leurs sous-entrees
     kept, skip_level = [], None
     for lvl, t, p in entries:
-        if skip_level is not None and lvl > skip_level:
+        # certains PDF rangent leurs vrais chapitres (numerotes) sous le signet du sommaire
+        if skip_level is not None and lvl > skip_level and not re.match(r"^\d", t):
             continue
         skip_level = None
         if SKIP_TOC.match(t):
@@ -457,17 +501,19 @@ def build_document(doc):
     edges = doc_edges(raw) if n >= 4 else set()
     import pymupdf
     pdf = pymupdf.open(os.path.join(catalog.ROOT, ".pdfcache", "pdf", doc["key"] + ".pdf"))
-    toc = info["toc"]
-    if toc:
-        skip = skipped_pages(toc, n)
-    else:
+    grids = tablegrid.load(doc["key"])
+    toc = clean_toc(info["toc"])
+    skip = skipped_pages(toc, n)
+    if not toc or poor_toc(toc, n):
         cleaned = {p: clean_page(raw[p], edges, img_map) for p in raw}
-        toc = synth_toc(cleaned)
-        skip = skipped_pages(toc, n, cleaned)
+        found = synth_toc(cleaned)
+        if found or not toc:
+            toc, skip = found, skipped_pages(found, n, cleaned)
     full, page_starts = "", {}
     for p in range(1, n + 1):
         page_starts[p] = len(full)
-        body = "" if p in skip else clean_page(raw[p], edges, img_map, page_words(pdf, p))
+        body = "" if p in skip else clean_page(
+            raw[p], edges, img_map, page_words(pdf, p), grids.get(str(p)))
         full += PAGE_MARK % p + "\n\n" + body + "\n\n"
     page_starts[n + 1] = page_starts[n + 2] = len(full)
 
@@ -495,6 +541,36 @@ def build_document(doc):
 
 # --------------------------------------------------------------------------- index
 
+def rubric(doc):
+    for slug, label, types, pattern in RUBRICS:
+        if types and doc["type"] not in types:
+            continue
+        if pattern and not re.search(pattern, doc["name"], re.I):
+            continue
+        return slug, label
+    raise AssertionError(doc["name"])
+
+
+def size_key(doc):
+    """Ordre dans une rubrique : guides generaux, puis variantes (ULH, ED...), et dans
+    chaque serie par puissance ou courant croissant."""
+    m = re.search(r"(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*(?:kW|A)\b", doc["name"])
+    stem = doc["name"][:m.start()].strip() if m else doc["name"]
+    return stem, float(m.group(1)) if m else 0, float(m.group(2)) if m else 0
+
+
+def sorted_docs(docs):
+    rank = {}
+    for d in docs:  # les series restent dans l'ordre du catalogue
+        rank.setdefault(size_key(d)[0], len(rank))
+
+    def key(d):
+        stem, low, high = size_key(d)
+        variant = any(stem != s and stem.startswith(s) for s in rank)
+        return variant, rank[stem], low, high
+    return sorted(docs, key=key)
+
+
 HOME = """# Documentation Danfoss
 
 Toutes les documentations techniques Danfoss du **Centre de Ressources MEDIA MESURES**,
@@ -507,6 +583,8 @@ d'options et de bus de terrain.
   illustrations et légendes.
 - **Rechercher** : la barre de recherche interroge en une fois *toutes* les
   documentations de toutes les gammes (paramètre, alarme, borne, référence...).
+- **Hors ligne** : la page [Consultation hors ligne](hors-ligne.md) enregistre les gammes
+  choisies sur l'appareil, pour les lire et y faire des recherches sans réseau.
 - **Revenir au PDF** : chaque document indique le lien du PDF officiel Danfoss, qui reste
   la référence.
 
@@ -519,9 +597,16 @@ En cas de doute sur une valeur, un schéma ou une procédure, se reporter au PDF
 """
 
 
+def build_one(doc):
+    """Un document (dans son propre processus) : nombre de chapitres, tableaux traites."""
+    STATS.clear()
+    return build_document(doc), dict(STATS)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--all-langs", action="store_true")
+    ap.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 4))
     args = ap.parse_args()
     docs = catalog.load(all_langs=args.all_langs)
 
@@ -530,7 +615,7 @@ def main():
     for fam in fam_ids:
         shutil.rmtree(os.path.join(DOCS, fam), ignore_errors=True)
 
-    canonical, built = {}, {}
+    canonical, todo = {}, []
     for d in docs:
         if d["key"] in canonical:
             continue
@@ -538,8 +623,11 @@ def main():
             print("non converti, ignore :", d["path"])
             continue
         canonical[d["key"]] = d["path"]
-        built[d["key"]] = build_document(d)
-        print("%4d chapitres  %s" % (built[d["key"]], d["path"]), flush=True)
+        todo.append(d)
+    with ProcessPoolExecutor(args.jobs) as ex:
+        for d, (count, stats) in zip(todo, ex.map(build_one, todo)):
+            STATS.update(stats)
+            print("%4d chapitres  %s" % (count, d["path"]), flush=True)
 
     # index par famille et par gamme (un meme PDF peut figurer dans plusieurs gammes)
     families = collections.OrderedDict()
@@ -549,27 +637,45 @@ def main():
         families.setdefault(d["family"], {"label": d["family_label"], "cats": collections.OrderedDict()})
         families[d["family"]]["cats"].setdefault(d["category"], []).append(d)
 
-    fam_entries = []
+    fam_entries, titles = [], {}
     for fam, f in families.items():
         cat_entries = []
         for cname, cdocs in f["cats"].items():
             cslug = catalog.slugify(cname)
-            entries, groups = [], collections.OrderedDict()
-            for d in cdocs:
-                groups.setdefault(d["group"], []).append(d)
-            body = "# %s\n\nDocumentations de la gamme **%s** (%s).\n\n" % (cname, cname, f["label"])
-            for g, gdocs in groups.items():
-                names = ["%s <%s>" % (d["name"].replace("<", "").replace(">", ""),
-                                      "/" + canonical[d["key"]] + "/index") for d in gdocs]
-                body += toctree(names, maxdepth=1, caption=g or None) + "\n"
-            write(os.path.join(DOCS, fam, cslug, "index.md"), body)
+            cat_dir = os.path.join(DOCS, fam, cslug)
+            head = "# %s\n\nDocumentations de la gamme **%s** (%s).\n\n" % (cname, cname, f["label"])
+
+            def links(items):
+                return toctree(["%s <%s>" % (d["name"].replace("<", "").replace(">", ""),
+                                             "/" + canonical[d["key"]] + "/index") for d in items])
+
+            # sous-categories : groupes du catalogue (options) ou rubriques (gammes)
+            groups = collections.OrderedDict()
+            if any(d["group"] for d in cdocs):
+                for d in cdocs:
+                    label = d["group"] or "Autres documents"
+                    groups.setdefault(("rubrique-" + catalog.slugify(label), label), []).append(d)
+            elif len(cdocs) >= MIN_RUBRICS:
+                for d in cdocs:
+                    groups.setdefault(rubric(d), []).append(d)
+                groups = collections.OrderedDict(
+                    sorted(groups.items(), key=lambda g: RUBRIC_ORDER.index(g[0][0])))
+                groups = {g: sorted_docs(v) for g, v in groups.items()}
+            if groups:
+                for (slug, label), gdocs in groups.items():
+                    titles["/".join([fam, cslug, slug])] = label
+                    write(os.path.join(cat_dir, slug, "index.md"),
+                          "# %s\n\n%s : %s.\n\n%s" % (label, cname, label.lower(), links(gdocs)))
+                body = head + toctree([slug + "/index" for slug, _ in groups], maxdepth=2)
+            else:
+                body = head + links(cdocs)
+            write(os.path.join(cat_dir, "index.md"), body)
             cat_entries.append("%s/index" % cslug)
         write(os.path.join(DOCS, fam, "index.md"),
               "# %s\n\n%s" % (f["label"], toctree(cat_entries, maxdepth=2)))
         fam_entries.append("%s/index" % fam)
 
     # titres lisibles des dossiers, pour le contexte des resultats de recherche
-    titles = {}
     for d in docs:
         if canonical.get(d["key"]) == d["path"]:
             parts = canonical[d["key"]].split("/")
@@ -581,8 +687,10 @@ def main():
 
     langs = "française si disponible, sinon anglaise" if not args.all_langs else "française et anglaise"
     write(os.path.join(DOCS, "index.md"),
-          HOME.replace("{langs}", langs).replace("{toc}", toctree(fam_entries, maxdepth=2, caption="Gammes")))
-    print("Termine : %d documents" % len(canonical))
+          HOME.replace("{langs}", langs).replace("{toc}", toctree(fam_entries, maxdepth=2, caption="Gammes") +
+                       "\n" + toctree(["hors-ligne"], caption="Consulter sans réseau")))
+    print("Termine : %d documents ; tableaux : %d avec cellules d'origine, %d en Markdown" % (
+        len(canonical), STATS["grille"], STATS["markdown"]))
 
 
 if __name__ == "__main__":

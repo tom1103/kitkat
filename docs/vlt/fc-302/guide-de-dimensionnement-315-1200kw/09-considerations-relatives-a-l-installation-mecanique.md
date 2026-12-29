@@ -136,20 +136,23 @@ Le Tableau 9.1 indique les configurations de montage disponibles pour chaque bo�
 
 **Toute mauvaise installation peut entraîner une surchauffe et une réduction de la performance.**
 
-|**Boîtier**|**Montage**<br>**mural ou sur**<br>**panneau**|**Montage sur socle**<br>**(autonome)**|
-|---|---|---|
-|E1|–|X|
-|E2|X|–|
-|F1|–|X|
-|F2|–|X|
-|F3|–|X|
-|F4|–|X|
-|F8|–|X|
-|F9|–|X|
-|F10|–|X|
-|F11|–|X|
-|F12|–|X|
-|F13|–|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Montage mural ou sur panneau</strong></th><th><strong>Montage sur socle (autonome)</strong></th></tr>
+<tr><td>E1</td><td>–</td><td>X</td></tr>
+<tr><td>E2</td><td>X</td><td>–</td></tr>
+<tr><td>F1</td><td>–</td><td>X</td></tr>
+<tr><td>F2</td><td>–</td><td>X</td></tr>
+<tr><td>F3</td><td>–</td><td>X</td></tr>
+<tr><td>F4</td><td>–</td><td>X</td></tr>
+<tr><td>F8</td><td>–</td><td>X</td></tr>
+<tr><td>F9</td><td>–</td><td>X</td></tr>
+<tr><td>F10</td><td>–</td><td>X</td></tr>
+<tr><td>F11</td><td>–</td><td>X</td></tr>
+<tr><td>F12</td><td>–</td><td>X</td></tr>
+<tr><td>F13</td><td>–</td><td>X</td></tr>
+</table>
+</div>
 
 **Tableau 9.1 Considérations relatives au montage**
 
@@ -199,24 +202,28 @@ Des kits de refroidissement par canal arrière sont disponibles pour évacuer le
 
 Assurer la circulation d'air nécessaire au-dessus du dissipateur de chaleur.
 
-|**Boîtier**|**Modèles**||**Ventilateur de porte/ventilateur**|**Ventilateur de dissipateur de chaleur**|
-|---|---|---|---|---|
-||||**supérieur [m³/h (cfm)]**|**[m³/h (cfm)]**|
-||**380-500 V**|**525-690 V**|||
-|E1|–|P450-P500|340 (200)|1105 (650)|
-|E2|||255 (150)|1105 (650)|
-|E1|P355-P450|P560-P630|340 (200)|1445 (850)|
-|E2|||255 (150)|1445 (850)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Boîtier</strong></th><th colspan="2"><strong>Modèles</strong></th><th><strong>Ventilateur de porte/ventilateur supérieur [m³/h (cfm)]</strong></th><th><strong>Ventilateur de dissipateur de chaleur [m³/h (cfm)]</strong></th></tr>
+<tr><td><strong>380-500 V</strong></td><td><strong>525-690 V</strong></td><td></td><td></td></tr>
+<tr><td>E1</td><td rowspan="2">–</td><td rowspan="2">P450-P500</td><td>340 (200)</td><td>1105 (650)</td></tr>
+<tr><td>E2</td><td>255 (150)</td><td>1105 (650)</td></tr>
+<tr><td>E1</td><td rowspan="2">P355-P450</td><td rowspan="2">P560-P630</td><td>340 (200)</td><td>1445 (850)</td></tr>
+<tr><td>E2</td><td>255 (150)</td><td>1445 (850)</td></tr>
+</table>
+</div>
 
 **Tableau 9.2 Débit d'air E1-E2**
 
-|**Boîtier**|**Type de protection**|**Ventilateur de porte/ventilateur**|**Ventilateur de dissipateur de chaleur**|
-|---|---|---|---|
-|||**supérieur [m³/h (cfm)]**|**[m³/h (cfm)]**|
-|F1-F4|IP21/Type 1|700 (412)|985 (580)|
-||IP54/Type 12|525 (309)|985 (580)|
-|F8-F13|IP21/Type 1|700 (412)|985 (580)|
-||IP54/Type 12|525 (309)|985 (580)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Type de protection</strong></th><th><strong>Ventilateur de porte/ventilateur supérieur [m³/h (cfm)]</strong></th><th><strong>Ventilateur de dissipateur de chaleur [m³/h (cfm)]</strong></th></tr>
+<tr><td rowspan="2">F1-F4</td><td>IP21/Type 1</td><td>700 (412)</td><td>985 (580)</td></tr>
+<tr><td>IP54/Type 12</td><td>525 (309)</td><td>985 (580)</td></tr>
+<tr><td rowspan="2">F8-F13</td><td>IP21/Type 1</td><td>700 (412)</td><td>985 (580)</td></tr>
+<tr><td>IP54/Type 12</td><td>525 (309)</td><td>985 (580)</td></tr>
+</table>
+</div>
 
 **Tableau 9.3 Débits d'air F1-F4 et F8-F13**
 

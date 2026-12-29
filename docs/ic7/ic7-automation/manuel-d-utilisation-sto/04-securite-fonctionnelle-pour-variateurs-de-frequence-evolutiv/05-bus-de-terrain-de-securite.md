@@ -54,29 +54,35 @@ Pour plus de détails, se reporter à _PROFIsafe – Profil de technologie de s�
 
 **Tableau 23: Description de l’octet d’état PROFIsafe**
 
-|**Bit**|**Signal**|**Description**|
-|---|---|---|
-|0|iPar_OK|Inutilisé.|
-|1|Device_Fault|Défaut dans l’appareil F|
-|2|CE_CRC|Défaut de communication : CRC|
-|3|WD_timeout|Défaut de communication : temporisation<br>de surveillance|
-|4|FV_activated|Valeurs de sécurité intégrée (FV) activées.|
-|5|Toggle_d|Bit de basculement (appareil F)|
-|6|Cons_nr_R|Le numéro consécutif a été réinitialisé.|
-|7|–|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Signal</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>iPar_OK</td><td>Inutilisé.</td></tr>
+<tr><td>1</td><td>Device_Fault</td><td>Défaut dans l’appareil F</td></tr>
+<tr><td>2</td><td>CE_CRC</td><td>Défaut de communication : CRC</td></tr>
+<tr><td>3</td><td>WD_timeout</td><td>Défaut de communication : temporisation de surveillance</td></tr>
+<tr><td>4</td><td>FV_activated</td><td>Valeurs de sécurité intégrée (FV) activées.</td></tr>
+<tr><td>5</td><td>Toggle_d</td><td>Bit de basculement (appareil F)</td></tr>
+<tr><td>6</td><td>Cons_nr_R</td><td>Le numéro consécutif a été réinitialisé.</td></tr>
+<tr><td>7</td><td>–</td><td>Réservé</td></tr>
+</table>
+</div>
 
 **Tableau 24: Description de l’octet de contrôle PROFIsafe**
 
-|**Bit**|**Signal**|**Description**|
-|---|---|---|
-|0|iPar_EN|Inutilisé.|
-|1|OA_Req|Acquittement par l’opérateur|
-|2|R_cons_nr|Réinitialiser le numéro consécutif|
-|3|–|Réservé|
-|4|Activate_FV|Valeurs de sécurité intégrée (FV) à activer.|
-|5|Toggle_h|Bit de basculement (hôte F)|
-|6|–|Réservé|
-|7|–|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Signal</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>iPar_EN</td><td>Inutilisé.</td></tr>
+<tr><td>1</td><td>OA_Req</td><td>Acquittement par l’opérateur</td></tr>
+<tr><td>2</td><td>R_cons_nr</td><td>Réinitialiser le numéro consécutif</td></tr>
+<tr><td>3</td><td>–</td><td>Réservé</td></tr>
+<tr><td>4</td><td>Activate_FV</td><td>Valeurs de sécurité intégrée (FV) à activer.</td></tr>
+<tr><td>5</td><td>Toggle_h</td><td>Bit de basculement (hôte F)</td></tr>
+<tr><td>6</td><td>–</td><td>Réservé</td></tr>
+<tr><td>7</td><td>–</td><td>Réservé</td></tr>
+</table>
+</div>
 
 ## 4.5.4 Paramétrage pour PROFIsafe
 
@@ -86,11 +92,13 @@ La couche de sécurité commence chaque fois que le canal de communication (PROF
 
 **Tableau 25: Paramètres dans le PLC de sécurité**
 
-|**Valeur**|**Description**|
-|---|---|
-|Adresse source F|Adresse PROFIsafe du PLC.|
-|Adresse de destination F|La valeur doit être identique à l’adresse de destination F sur le va-|
-||riateur de fréquence.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Valeur</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Adresse source F</td><td>Adresse PROFIsafe du PLC.</td></tr>
+<tr><td>Adresse de destination F</td><td>La valeur doit être identique à l’adresse de destination F sur le va-riateur de fréquence.</td></tr>
+</table>
+</div>
 
 <span id="page-38"></span>
 
@@ -98,14 +106,13 @@ Sécurité fonctionnelle pour iC7-Automation > Manuel d’utilisation > Sécurit
 
 **Tableau 25: Paramètres dans le PLC de sécurité -** (suite)
 
-|**Valeur**|**Description**|
-|---|---|
-|F_WD_Time|La valeur doit être identique à F_WD_Time sur le variateur de fré-|
-||quence.|
-|Télégramme de sécurité et données F-E/S du télégramme de sécu-|La valeur doit être identique au télégramme de sécurité dans le|
-|rité|variateur. Les données F-E/S doivent être mappées comme décrit|
-||dans les tableaux dans4.5.8<br>Mot de contrôle PROFIsafe<br> et4.5.9|
-||Mot d’état PROFIsafe<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Valeur</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>F_WD_Time</td><td>La valeur doit être identique à F_WD_Time sur le variateur de fré-quence.</td></tr>
+<tr><td>Télégramme de sécurité et données F-E/S du télégramme de sécu-rité</td><td>La valeur doit être identique au télégramme de sécurité dans le variateur. Les données F-E/S doivent être mappées comme décrit dans les tableaux dans 4.5.8 Mot de contrôle PROFIsafe et 4.5.9 Mot d’état PROFIsafe.</td></tr>
+</table>
+</div>
 
 Les paramètres liés à PROFIsafe suivants ne peuvent pas être modifiés dans le variateur. Ils doivent avoir la même valeur dans la communication du PLC de sécurité vers la puce de passerelle dans le variateur via PROFIsafe. Les valeurs du tableau suivant sont définies dans le fichier de description GSD du bus de terrain, qui est fourni par Danfoss pour la puce de passerelle dans le variateur, et ne doivent pas être modifiées.
 
@@ -115,13 +122,16 @@ IMPORTANT : Effectuer un essai de mise en service pour s’assurer de l’exacti
 
 **Tableau 26: Paramètres F non modifiables**
 
-|**Paramètre**|**Valeur**|**Unité**|**Description**|
-|---|---|---|---|
-|F check iPar|0 = NoCheck (pas de vérifica-<br>tion)|–|Contrôle iPar spécifique au fa-<br>bricant.|
-|F CRC length|0 = 3 octets ou 4 octets CRC<sup>(1)</sup>|–|Longueur de signature CRC2.|
-|F block ID|1 = F iPar CRC dans le bloc de<br>paramètres F|–|Identification du type de bloc<br>de paramètres.|
-|F Par version|1 = V2 Mode|–|Numéro de version des<br>paramètres F.|
-|F SIL|8 = SIL 3|–|Niveau SIL utilisé par<br>l’appareil F.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Valeur</strong></th><th><strong>Unité</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>F check iPar</td><td>0 = NoCheck (pas de vérifica-tion)</td><td>–</td><td>Contrôle iPar spécifique au fa-bricant.</td></tr>
+<tr><td>F CRC length</td><td>0 = 3 octets ou 4 octets CRC<sup>(1)</sup></td><td>–</td><td>Longueur de signature CRC2.</td></tr>
+<tr><td>F block ID</td><td>1 = F iPar CRC dans le bloc de paramètres F</td><td>–</td><td>Identification du type de bloc de paramètres.</td></tr>
+<tr><td>F Par version</td><td>1 = V2 Mode</td><td>–</td><td>Numéro de version des paramètres F.</td></tr>
+<tr><td>F SIL</td><td>8 = SIL 3</td><td>–</td><td>Niveau SIL utilisé par<br>l’appareil F.</td></tr>
+</table>
+</div>
 
 _1) Selon la version de PROFIsafe : V2.4, CRC 3 octets ; V2.6, CRC 4 octets._
 
@@ -154,12 +164,14 @@ Parfois, il est difficile de déterminer le temps de transfert de bus utilisé p
 
 **Tableau 27: Parties du temps du surveillance**
 
-|**Symbole**|**Nom**|**Description**|
-|---|---|---|
-|DAT|Temps d’acquittement du dispositif|60 ms pour l’ensemble du système de variateur de|
-|||fréquence.|
-|HAT|Temps d’acquittement de l’hôte|Spécifique à l’application.|
-|BT|Temps de cycle du bus|Le temps de cycle du bus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Symbole</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>DAT</td><td>Temps d’acquittement du dispositif</td><td>60 ms pour l’ensemble du système de variateur de fréquence.</td></tr>
+<tr><td>HAT</td><td>Temps d’acquittement de l’hôte</td><td>Spécifique à l’application.</td></tr>
+<tr><td>BT</td><td>Temps de cycle du bus</td><td>Le temps de cycle du bus.</td></tr>
+</table>
+</div>
 
 Le paramètre F F_WD_Time doit avoir une valeur légèrement supérieure à la somme de DAT, HAT et le double du temps de transfert de bus. Il est recommandé de ne pas dépasser la valeur calculée de plus de 30 %. Si le temps de surveillance réglé est plus court, cela n’affecte pas la sécurité d’un système, mais peut provoquer un défaut et entraîner l’arrêt du variateur de fréquence.
 
@@ -175,11 +187,14 @@ Le temps de réponse de la fonction de sécurité est calculé selon la formule 
 
 **Tableau 28: Composants du calcul du temps de réponse de la fonction de sécurité**
 
-|**Abréviation**|**Définition**|
-|---|---|
-|SFRT|Temps de réponse de la fonction de sécurité|
-|WCDTi|Pire temporisation possible de l’entité i|
-|WDTimei|Temps de surveillance de l’entité i. Voir 4.5.5<br>Temps de surveillance PROFIsafe<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abréviation</strong></th><th><strong>Définition</strong></th></tr>
+<tr><td>SFRT</td><td>Temps de réponse de la fonction de sécurité</td></tr>
+<tr><td>WCDTi</td><td>Pire temporisation possible de l’entité i</td></tr>
+<tr><td>WDTimei</td><td>Temps de surveillance de l’entité i. Voir 4.5.5 Temps de surveillance PROFIsafe.</td></tr>
+</table>
+</div>
 
 Ajouter les pires temporisations possibles aux composants du système de sécurité pour obtenir la pire temporisation possible totale, comme indiqué dans le Tableau 29.
 
@@ -189,10 +204,12 @@ Sécurité fonctionnelle pour iC7-Automation > Manuel d’utilisation > Sécurit
 
 **Tableau 29: Paramètres de temps**
 
-|**Dispositif**|**Pire temporisation possible**|**Temps de surveillance**|
-|---|---|---|
-|L’ensemble du système de variateur de fré-|120 ms|250 ms minimum recommandé|
-|quence|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Dispositif</strong></th><th><strong>Pire temporisation possible</strong></th><th><strong>Temps de surveillance</strong></th></tr>
+<tr><td>L’ensemble du système de variateur de fré-quence</td><td>120 ms</td><td>250 ms minimum recommandé</td></tr>
+</table>
+</div>
 
 ## 4.5.7 PROFIdrive sur PROFIsafe
 
@@ -204,14 +221,17 @@ L’octet 0 est PROFIdrive spécifique à PROFIsafe et l’octet 1 est spécifiq
 
 **Tableau 30: Mot de contrôle PROFIsafe**
 
-|**Octet**|**Bit**|**Nom**|**Informations complémentaires**|
-|---|---|---|---|
-|Octet 0|0|STO|–|
-||1|SS1_INSTANCE_1|–|
-||2-6|Non pris en charge|Les bits non pris en charge sont<br>réglés sur 0.|
-||7|INTERNAL_EVENT_ACK|–|
-|Octet 1|0|ACK_SAFETY|–|
-||1-7|Non pris en charge|Les bits non pris en charge sont<br>réglés sur 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bit</strong></th><th><strong>Nom</strong></th><th><strong>Informations complémentaires</strong></th></tr>
+<tr><td rowspan="4">Octet 0</td><td>0</td><td>STO</td><td>–</td></tr>
+<tr><td>1</td><td>SS1_INSTANCE_1</td><td>–</td></tr>
+<tr><td>2-6</td><td>Non pris en charge</td><td>Les bits non pris en charge sont réglés sur 0.</td></tr>
+<tr><td>7</td><td>INTERNAL_EVENT_ACK</td><td>–</td></tr>
+<tr><td rowspan="2">Octet 1</td><td>0</td><td>ACK_SAFETY</td><td>–</td></tr>
+<tr><td>1-7</td><td>Non pris en charge</td><td>Les bits non pris en charge sont réglés sur 0.</td></tr>
+</table>
+</div>
 
 - Octet 0 Bit 0, STO
 
@@ -239,16 +259,19 @@ L’octet 0 est PROFIdrive spécifique à PROFIsafe et l’octet 1 est spécifiq
 
 **Tableau 31: Mot d’état PROFIsafe**
 
-|**Octet**|**Bit**|**Nom**|**Informations complémentaires**|
-|---|---|---|---|
-|Octet 0|0|POWER_REMOVED|Si la fonction STO est déclenchée par l’entrée digitale de<br>sécurité ou par l’expiration de la temporisation SS1, ce<br>bit indique également « actif ».|
-||1|SS1_INSTANCE_1|Si SS1 est déclenché par l’entrée digitale de sécurité, ce<br>bit indique également « actif ».|
-||2-6|Non pris en charge|Les bits non pris en charge sont réglés sur 0.|
-||7|INTERNAL_EVENT|–|
-|Octet 1|0|SAFETY_EVENT|–|
-||1-2|Non pris en charge|Les bits non pris en charge sont réglés sur 0.|
-||3|SAFE_INPUT|État des bornes X31/X32 pour l’entrée de sécurité|
-||4-7|Non pris en charge|Les bits non pris en charge sont réglés sur 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bit</strong></th><th><strong>Nom</strong></th><th><strong>Informations complémentaires</strong></th></tr>
+<tr><td rowspan="4">Octet 0</td><td>0</td><td>POWER_REMOVED</td><td>Si la fonction STO est déclenchée par l’entrée digitale de sécurité ou par l’expiration de la temporisation SS1, ce bit indique également « actif ».</td></tr>
+<tr><td>1</td><td>SS1_INSTANCE_1</td><td>Si SS1 est déclenché par l’entrée digitale de sécurité, ce bit indique également « actif ».</td></tr>
+<tr><td>2-6</td><td>Non pris en charge</td><td>Les bits non pris en charge sont réglés sur 0.</td></tr>
+<tr><td>7</td><td>INTERNAL_EVENT</td><td>–</td></tr>
+<tr><td rowspan="4">Octet 1</td><td>0</td><td>SAFETY_EVENT</td><td>–</td></tr>
+<tr><td>1-2</td><td>Non pris en charge</td><td>Les bits non pris en charge sont réglés sur 0.</td></tr>
+<tr><td>3</td><td>SAFE_INPUT</td><td>État des bornes X31/X32 pour l’entrée de sécurité</td></tr>
+<tr><td>4-7</td><td>Non pris en charge</td><td>Les bits non pris en charge sont réglés sur 0.</td></tr>
+</table>
+</div>
 
 - Octet 0 Bit 0, STO
 

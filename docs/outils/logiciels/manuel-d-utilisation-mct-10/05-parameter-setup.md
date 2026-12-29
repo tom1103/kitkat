@@ -311,14 +311,16 @@ Filter the parameters in the right view according to the following settings:
 
 **Table 1: Available Filter Settings**
 
-|**Setting**|**Description**|
-|---|---|
-|Read only|Only read-only parameters are shown.|
-|Read & Write|Only read & write parameters are shown.|
-|Changed parameters|Only parameters that have been changed in the current session|
-||are shown.|
-|All|All parameter groups are shown.|
-|Group|One or more parameter groups are shown according to selection.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Setting</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Read only</td><td>Only read-only parameters are shown.</td></tr>
+<tr><td>Read &amp; Write</td><td>Only read &amp; write parameters are shown.</td></tr>
+<tr><td>Changed parameters</td><td>Only parameters that have been changed in the current session are shown.</td></tr>
+<tr><td>All</td><td>All parameter groups are shown.</td></tr>
+<tr><td>Group</td><td>One or more parameter groups are shown according to selection.</td></tr>
+</table>
+</div>
 
 1. Right-click any column in the right view.
 

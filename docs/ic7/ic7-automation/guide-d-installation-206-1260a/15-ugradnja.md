@@ -144,19 +144,22 @@ Postoje dvije vrste testova puštanja u pogon koji se temelji na tome je li STO 
 
 Tablica **1: Test puštanja u pogon za STO funkcionalnosti**
 
-|**Vrsta testa**|**Koraci puštanja u pogon**<br>**X**|
-|---|---|
-|M/A|Uključite napajanje frekvencijskog pretvarača.|
-|M/A|Potvrdite da nema pogrešaka u sigurnosti.|
-|M/A|Pokrenite motor.|
-|M/A|Bez prekida napajanja mreže, uklonite napajanje istosmjernog napona 24 V na obje ulazne ste-<br>zaljke STO pomoću zaštitnog uređaja.|
-|M/A|Potvrdite zaustavlja li se motor slobodno. Ovaj postupak može potrajati nekoliko minuta.|
-|M/A|Provjerite prikazuje li se aktiviran STO na upravljačkoj ploči ili u dnevniku događaja.|
-|M/A|Ako se koriste povratne informacije funkcije STO, provjerite je li funkcija STO aktivirana tako da<br>provjerite stanje povratnih informacija funkcije STO.|
-|M/A|Ponovno primijenite napajanje istosmjernim naponom 24 V na obje ulazne stezaljke funkcije STO.|
-|M/–|Provjerite ostaje li motor u stanju slobodnog zaustavljanja i je li korisnički relej i dalje uključen.|
-|M/–|Pokrenite signal za poništavanje putem sabirnice, digitalnog ulaza/izlaza ili upravljačke ploče.|
-|M/A|Potvrdite da se motor pokreće i da radi na izvornom rasponu brzine.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Vrsta testa</strong></th><th><strong>Koraci puštanja u pogon</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Uključite napajanje frekvencijskog pretvarača.</td><td></td></tr>
+<tr><td>M/A</td><td>Potvrdite da nema pogrešaka u sigurnosti.</td><td></td></tr>
+<tr><td>M/A</td><td>Pokrenite motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Bez prekida napajanja mreže, uklonite napajanje istosmjernog napona 24 V na obje ulazne ste-zaljke STO pomoću zaštitnog uređaja.</td><td></td></tr>
+<tr><td>M/A</td><td>Potvrdite zaustavlja li se motor slobodno. Ovaj postupak može potrajati nekoliko minuta.</td><td></td></tr>
+<tr><td>M/A</td><td>Provjerite prikazuje li se aktiviran STO na upravljačkoj ploči ili u dnevniku događaja.</td><td></td></tr>
+<tr><td>M/A</td><td>Ako se koriste povratne informacije funkcije STO, provjerite je li funkcija STO aktivirana tako da provjerite stanje povratnih informacija funkcije STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Ponovno primijenite napajanje istosmjernim naponom 24 V na obje ulazne stezaljke funkcije STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Provjerite ostaje li motor u stanju slobodnog zaustavljanja i je li korisnički relej i dalje uključen.</td><td></td></tr>
+<tr><td>M/–</td><td>Pokrenite signal za poništavanje putem sabirnice, digitalnog ulaza/izlaza ili upravljačke ploče.</td><td></td></tr>
+<tr><td>M/A</td><td>Potvrdite da se motor pokreće i da radi na izvornom rasponu brzine.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Gubici i učinkovitost
 

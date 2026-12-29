@@ -220,11 +220,14 @@ Der Schutz vor Motorüberlastung ist standardmäßig nicht aktiv. Wird die ETR-F
 
 Abbildung **1: Beispiel für ein Typenschild**
 
-|1|Typencode|2<br>Teilenummer und Seriennummer|
-|---|---|---|
-|3|Nennleistung|4<br>Eingangs-/Ausgangsspannung, Frequenz und Strom|
-|5|Schutzart|6<br>Gehäusegröße|
-|7|2D-Code:|8<br>Produktetikett mit Entladezeit|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Typencode</td><td>2</td><td>Teilenummer und Seriennummer</td></tr>
+<tr><td>3</td><td>Nennleistung</td><td>4</td><td>Eingangs-/Ausgangsspannung, Frequenz und Strom</td></tr>
+<tr><td>5</td><td>Schutzart</td><td>6</td><td>Gehäusegröße</td></tr>
+<tr><td>7</td><td>2D-Code:</td><td>8</td><td>Produktetikett mit Entladezeit</td></tr>
+</table>
+</div>
 
 ## 1.8 EMV-gerechte Installation
 

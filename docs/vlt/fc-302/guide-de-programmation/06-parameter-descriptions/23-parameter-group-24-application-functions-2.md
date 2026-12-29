@@ -24,13 +24,16 @@ Digital and relay outputs can be configured for the status emergency mode messag
 
 **Table 56: Messages in Display**
 
-|**Messages**|**Type**|**LCP**|**Messages in**<br>**display**|**Alarm word 1–**<br>**3**|**Warning word**<br>**2**|**Warning word**<br>**3**|**Ext. status**<br>**word 2**|
-|---|---|---|---|---|---|---|---|
-|_W200 Emer-_<br>_gency Mode_|Warning|+|+|–|–|+ (bit 7)|+ (bit 25)|
-|_W201 Emerg. M_<br>_Was Active_|Warning|+|+|–|+ (bit 3)|+ (bit 8)|–|
-|_W202 Emerg. M_<br>_Limits Exceeded_|Alarm (log)|+|+|–|–|+ (bit 9)|+ (bit 27)|
-|_W280 Emcy M_<br>_Service Warn-_<br>_ing_|Alarm (log)|+|+|–|–|+ (bit 10)|–|
-|_W281 Emcy_<br>_OPR unex-_<br>_pected_|Warning|+|+|–|–|+ (bit 11)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Messages</strong></th><th><strong>Type</strong></th><th><strong>LCP</strong></th><th><strong>Messages in display</strong></th><th><strong>Alarm word 1– 3</strong></th><th><strong>Warning word 2</strong></th><th><strong>Warning word 3</strong></th><th><strong>Ext. status word 2</strong></th></tr>
+<tr><td>W200 Emer-gency Mode</td><td>Warning</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 7)</td><td>+ (bit 25)</td></tr>
+<tr><td>W201 Emerg. M Was Active</td><td>Warning</td><td>+</td><td>+</td><td>–</td><td>+ (bit 3)</td><td>+ (bit 8)</td><td>–</td></tr>
+<tr><td>W202 Emerg. M Limits Exceeded</td><td>Alarm (log)</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 9)</td><td>+ (bit 27)</td></tr>
+<tr><td>W280 Emcy M Service Warn-ing</td><td>Alarm (log)</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 10)</td><td>–</td></tr>
+<tr><td>W281 Emcy OPR unex-pected</td><td>Warning</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 11)</td><td>–</td></tr>
+</table>
+</div>
 
 ### Log
 
@@ -62,21 +65,27 @@ NOTE: If setting the command _[11] Start Reversing_ on a digital input terminal 
 
 ### 24-00 Emergency Mode Function
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Alarms are produced or ignored in accordance with the selection in parameter 24-09 Emergency Mode Alarm Handling.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|The emergency-mode function is not active.|
-|[1]|Enabled-run forward|In this mode, the motor continues to operate in a clockwise<br>direction. Works only in open loop. Set parameter24-01<br>Emergency Mode Configurationto[0] Open Loop.|
-|[2]|Enable-run reverse|In this mode, the motor continues to operate in a<br>counterclockwise direction. Works only in open loop. Set<br>parameter24-01 Emergency Mode Configurationto[0] Open<br>Loop.|
-|[3]|Enabled-coast|In this mode, the output is disabled, and the motor is allowed to<br>coast to stop.|
-|[4]|Enable-run Fwd/Rev||
-|[8]|Alarm suppression|In this mode, the drive continues operation as normal, meaning<br>on standard parameters and control operation, but where the<br>alarms are suppressed as in normal emergency mode. The emcy<br>LCP information and status word is updated as the emergency<br>mode operation is logged in the emergency mode log.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>The emergency-mode function is not active.</td></tr>
+<tr><td>[1]</td><td>Enabled-run forward</td><td>In this mode, the motor continues to operate in a clockwise direction. Works only in open loop. Set parameter 24-01 Emergency Mode Configuration to [0] Open Loop.</td></tr>
+<tr><td>[2]</td><td>Enable-run reverse</td><td>In this mode, the motor continues to operate in a counterclockwise direction. Works only in open loop. Set parameter 24-01 Emergency Mode Configuration to [0] Open Loop.</td></tr>
+<tr><td>[3]</td><td>Enabled-coast</td><td>In this mode, the output is disabled, and the motor is allowed to coast to stop.</td></tr>
+<tr><td>[4]</td><td>Enable-run Fwd/Rev</td><td></td></tr>
+<tr><td>[8]</td><td>Alarm suppression</td><td>In this mode, the drive continues operation as normal, meaning on standard parameters and control operation, but where the alarms are suppressed as in normal emergency mode. The emcy LCP information and status word is updated as the emergency mode operation is logged in the emergency mode log.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0614-10.png){width=701px}
 
@@ -84,10 +93,13 @@ NOTE: Alarms are produced or ignored in accordance with the selection in paramet
 
 ### 24-01 Emergency Mode Configuration
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Before adjusting the PID controller, set parameter 24-09 Emergency Mode Alarm Handling to [9] Trip, all alarms/ test.
 
@@ -95,118 +107,140 @@ NOTE: If [2] Enable-run reverse is selected in parameter 24-00 Emergency Mode Fu
 
 The emergency mode can be controlled in open loop with up to 8 different preset values (zones), or in closed loop by a reference and feedback signal. The reference and feedback signal can come via drive input signals or over the fieldbus.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Speed open loop|When emergency mode is active, the motor runs with a fixed<br>speed based on a reference set. The unit is the same as selected in<br>parameter0-02 Motor Speed Unit.|
-|[1]|Speed closed loop|When emergency mode is active, the built-in PID controller<br>controls the speed based on the setpoint and a feedback signal<br>selected in parameter24-07 Emergency Mode Feedback Source.<br>Select the unit in parameter24-02 Emergency Mode Unit. For PID<br>controller settings, use parameter group_20-** FC Closed Loop_as<br>for normal operation. The same PID configuration can be selected<br>for both normal and emergency mode, and the operation can be<br>continued as setup 1–4.|
-|[3]|Process||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Speed open loop</td><td>When emergency mode is active, the motor runs with a fixed speed based on a reference set. The unit is the same as selected in parameter 0-02 Motor Speed Unit.</td></tr>
+<tr><td>[1]</td><td>Speed closed loop</td><td>When emergency mode is active, the built-in PID controller controls the speed based on the setpoint and a feedback signal selected in parameter 24-07 Emergency Mode Feedback Source. Select the unit in parameter 24-02 Emergency Mode Unit. For PID controller settings, use parameter group 20-** FC Closed Loop as for normal operation. The same PID configuration can be selected for both normal and emergency mode, and the operation can be continued as setup 1–4.</td></tr>
+<tr><td>[3]</td><td>Process</td><td></td></tr>
+</table>
+</div>
 
 24-02 Emergency Mode Unit
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 By default, emergency mode is configured for open-loop control where only the motor unit is selected in parameter 0-02 Motor Speed Unit. For closed-loop operation, select any of the following options.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|None||
-|[1]|%||
-|[2]|RPM||
-|[3]|Hz||
-|[4]|Nm||
-|[5]|PPM||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>%</td><td></td></tr>
+<tr><td>[2]</td><td>RPM</td><td></td></tr>
+<tr><td>[3]</td><td>Hz</td><td></td></tr>
+<tr><td>[4]</td><td>Nm</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0615-11.png){width=720px}
 
 <span id="page-616"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[10]|1/min||
-|[11]|RPM||
-|[12]|Pulse/s||
-|[20]|l/s||
-|[21]|l/min||
-|[22]|l/h||
-|[23]|m<sup>3</sup>/s||
-|[24]|m<sup>3</sup>/min||
-|[25]|m<sup>3</sup>/h||
-|[30]|kg/s||
-|[31]|kg/min||
-|[32]|kg/h||
-|[33]|t/min||
-|[34]|t/h||
-|[40]|m/s||
-|[41]|m/min||
-|[45]|m||
-|[60]|°C||
-|[70]|mbar||
-|[71]|bar||
-|[72]|Pa||
-|[73]|kPa||
-|[74]|m WG||
-|[80]|kW||
-|[120]|GPM||
-|[121]|gal/s||
-|[122]|gal/min||
-|[123]|gal/h||
-|[124]|CFM||
-|[125]|ft<sup>3</sup>/s||
-|[126]|ft<sup>3</sup>/min||
-|[127]|ft<sup>3</sup>/h||
-|[130]|lb/s||
-|[131]|lb/min||
-|[132]|lb/h||
-|[140]|ft/s||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[10]</td><td>1/min</td><td></td></tr>
+<tr><td>[11]</td><td>RPM</td><td></td></tr>
+<tr><td>[12]</td><td>Pulse/s</td><td></td></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[21]</td><td>l/min</td><td></td></tr>
+<tr><td>[22]</td><td>l/h</td><td></td></tr>
+<tr><td>[23]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[24]</td><td>m<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[25]</td><td>m<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[30]</td><td>kg/s</td><td></td></tr>
+<tr><td>[31]</td><td>kg/min</td><td></td></tr>
+<tr><td>[32]</td><td>kg/h</td><td></td></tr>
+<tr><td>[33]</td><td>t/min</td><td></td></tr>
+<tr><td>[34]</td><td>t/h</td><td></td></tr>
+<tr><td>[40]</td><td>m/s</td><td></td></tr>
+<tr><td>[41]</td><td>m/min</td><td></td></tr>
+<tr><td>[45]</td><td>m</td><td></td></tr>
+<tr><td>[60]</td><td>°C</td><td></td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+<tr><td>[80]</td><td>kW</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[126]</td><td>ft<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[127]</td><td>ft<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[130]</td><td>lb/s</td><td></td></tr>
+<tr><td>[131]</td><td>lb/min</td><td></td></tr>
+<tr><td>[132]</td><td>lb/h</td><td></td></tr>
+<tr><td>[140]</td><td>ft/s</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0616-02.png){width=701px}
 
 <span id="page-617"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[141]|ft/min||
-|[145]|ft||
-|[150]|lb ft||
-|[160]|°F||
-|[170]|psi||
-|[171]|lb/in<sup>2</sup>||
-|[172]|in WG||
-|[173]|ft WG||
-|[176]|kpsi||
-|[177]|MPa||
-|[178]|kBar||
-|[180]|HP||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[141]</td><td>ft/min</td><td></td></tr>
+<tr><td>[145]</td><td>ft</td><td></td></tr>
+<tr><td>[150]</td><td>lb ft</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[176]</td><td>kpsi</td><td></td></tr>
+<tr><td>[177]</td><td>MPa</td><td></td></tr>
+<tr><td>[178]</td><td>kBar</td><td></td></tr>
+<tr><td>[180]</td><td>HP</td><td></td></tr>
+</table>
+</div>
 
 ### 24-03 Emergency Mode Min Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, -999999.999 - par. 24-04|
-|---|---|---|---|
-||||EmergencyModeMaxReference|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 - par. 24-04 EmergencyModeMaxReference</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The minimum value to the reference/setpoint (limiting the sum of values in parameter 24-05 Emergency Mode Preset Reference and value of signal on input selected in parameter 24-06 Emergency Mode Reference Source). If running in open loop when emergency mode is active, the unit is selected by the setting parameter 0-02 Motor Speed Unit. For closed loop, select the unit in parameter 24-02 Emergency Mode Unit.
 
 ### 24-04 Emergency Mode Max Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, par. 24-03 - 999999.999|
-|---|---|---|---|
-||||EmergencyModeMinReference|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, par. 24-03 - 999999.999 EmergencyModeMinReference</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter defines the maximum speed reference which the emergency mode can operate to, although the motor limits in parameter 4-10 Motor Speed Direction have the highest priority. This maximum value is also used as reference value for the 8 preset values calculations in %. If running in open loop when emergency mode is active, the unit is selected by setting parameter 0-02 Motor Speed Unit. For closed loop, select the unit in parameter 24-02 Emergency Mode Unit.
 
 24-05 Emergency Mode Preset Reference
 
-|**Default value:**|0%|**Parameter type:**|Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-618"></span>
 
@@ -214,58 +248,73 @@ A parameter array with 8 elements (0–7). The 8 present values (zones) are for 
 
 ### 24-06 Emergency Mode Reference Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the external reference input to be used for emergency mode. In open-loop mode, this signal value is added to the preset values in parameter 24-05 Emergency Mode Preset Reference. There may be a different units scaling between preset and external values.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[1]|Analog input 53||
-|[2]|Analog input 54||
-|[7]|Pulse input 29|NOTE:This option is only available in FC 302.|
-|[8]|Pulse input 33||
-|[11]|Local bus reference|Serial inputs from internal COM interfaces.|
-|[20]|Digital pot.meter||
-|[21]|Analog input X30/11||
-|[22]|Analog input X30/12||
-|[37]|Analog input X49/1||
-|[38]|Analog input X49/3||
-|[39]|Analog input X49/5||
-|[133]|Fieldbus REF 1|A reference value can also come via selected fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[7]</td><td>Pulse input 29</td><td>NOTE: This option is only available in FC 302.</td></tr>
+<tr><td>[8]</td><td>Pulse input 33</td><td></td></tr>
+<tr><td>[11]</td><td>Local bus reference</td><td>Serial inputs from internal COM interfaces.</td></tr>
+<tr><td>[20]</td><td>Digital pot.meter</td><td></td></tr>
+<tr><td>[21]</td><td>Analog input X30/11</td><td></td></tr>
+<tr><td>[22]</td><td>Analog input X30/12</td><td></td></tr>
+<tr><td>[37]</td><td>Analog input X49/1</td><td></td></tr>
+<tr><td>[38]</td><td>Analog input X49/3</td><td></td></tr>
+<tr><td>[39]</td><td>Analog input X49/5</td><td></td></tr>
+<tr><td>[133]</td><td>Fieldbus REF 1</td><td>A reference value can also come via selected fieldbus.</td></tr>
+</table>
+</div>
 
 ### 24-07 Emergency Mode Feedback Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 In emergency mode closed-loop operation, feedback is requested for the internal PID controller. Select the feedback input to be used for the feedback signal.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[1]|Analog input 53||
-|[2]|Analog input 54||
-|[3]|Frequency input 29|NOTE:This option is only available in FC 302.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[3]</td><td>Frequency input 29</td><td>NOTE: This option is only available in FC 302.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0618-10.png){width=701px}
 
 <span id="page-619"></span>
 
-|**Option**||**Name**|**Description**||
-|---|---|---|---|---|
-|[4]||Frequency input 33|||
-|[7]||Analog input X30/11|||
-|[8]||Analog input X30/12|||
-|[16]||Analog input X49/1|||
-|[17]||Analog input X49/3|||
-|[18]||Analog input X49/5|||
-|[99]||Normal feedback|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[4]</td><td>Frequency input 33</td><td></td></tr>
+<tr><td>[7]</td><td>Analog input X30/11</td><td></td></tr>
+<tr><td>[8]</td><td>Analog input X30/12</td><td></td></tr>
+<tr><td>[16]</td><td>Analog input X49/1</td><td></td></tr>
+<tr><td>[17]</td><td>Analog input X49/3</td><td></td></tr>
+<tr><td>[18]</td><td>Analog input X49/5</td><td></td></tr>
+<tr><td>[99]</td><td>Normal feedback</td><td></td></tr>
+</table>
+</div>
 
 ### 24-09 Emergency Mode Alarm Handling
 
@@ -276,44 +325,50 @@ In emergency mode closed-loop operation, feedback is requested for the internal 
 
 Select an option to define the response to alarms when emergency mode is active and an alarm is issued.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Trip+reset, critical alarms|Alarms are ignored even though damage may be caused, except<br>for the critical alarms mentioned in the following table. When<br>these alarms occur, the drive trips immediately, followed by an<br>automatic reset and restarts even if the operation leads to an<br>infinite loop of trip and restart.|
-|[1]|Trip, critical alarms|Alarms are ignored even though damage may be caused, except<br>for the critical alarms mentioned in the following table. For the<br>critical alarms, a trip is caused. A manual reset is required before<br>restart. A manual restart requires disabling emergency mode and<br>enabling emergency mode again.|
-|[2]|Trip, all alarms/test|Option for testing emergency mode operation without<br>compromising the normal handling of warnings and alarms. All<br>alarms are handled as normally defined in the Warning/Alarm<br>Code List in the chapter_Troubleshooting_.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Trip+reset, critical alarms</td><td>Alarms are ignored even though damage may be caused, except for the critical alarms mentioned in the following table. When these alarms occur, the drive trips immediately, followed by an automatic reset and restarts even if the operation leads to an infinite loop of trip and restart.</td></tr>
+<tr><td>[1]</td><td>Trip, critical alarms</td><td>Alarms are ignored even though damage may be caused, except for the critical alarms mentioned in the following table. For the critical alarms, a trip is caused. A manual reset is required before restart. A manual restart requires disabling emergency mode and enabling emergency mode again.</td></tr>
+<tr><td>[2]</td><td>Trip, all alarms/test</td><td>Option for testing emergency mode operation without compromising the normal handling of warnings and alarms. All alarms are handled as normally defined in the Warning/Alarm Code List in the chapter Troubleshooting.</td></tr>
+</table>
+</div>
 
 <span id="page-620"></span>
 
 **Table 57: Emergency Mode Alarm Handling**
 
-|**Alarm number**|**Description**|**Emergency mode**<br>Emergency Mode A|**alarm handling sel**<br>larm Handling**. Crit**|**ected in parameter**24-09<br>**ical alarms cause a trip.**|**Warranty-**<br>**affecting alarms in**<br>**emergency mode**|
-|---|---|---|---|---|---|
-|||**[0] Trip+reset**|**[1] Trip**|**[2] Test**||
-|4|Mains phase loss|Ignore|Ignore|(Warning/trip)|X|
-|7|DC voltage high|Trip+reset|Trip|Warning/trip||
-|8|DC voltage low|Trip+reset|Trip|Warning/trip||
-|9|Inverter overld.|Ignore|Ignore|(Warning/trip)|X|
-|13|Over current|Trip+reset|Trip|(Warning/trip/trip<br>lock)||
-|14|Ground fault|Trip+reset|Trip|(Warning/trip/trip<br>lock)||
-|16|Short circuit|Trip+reset|Trip|(Trip/trip lock)||
-|29|Power module temp|Ignore|Ignore|(Warning/trip/trip<br>lock|X|
-|33|Inrush fault|Ignore|Ignore|Trip/trip lock|X|
-|38|Internal fault|Ignore|Ignore|Trip/trip lock|X|
-|39|Heatsink sensor|Ignore|Ignore|(Trip/trip lock)|X|
-|45|Ground fault 2|Ignore|Ignore|||
-|65|Ctrl. card temp|Ignore|Ignore|Warning/trip/(trip<br>lock)|X|
-|68|Safe stop|Trip|Trip|Trip||
-|69|Pwr card temp.|Ignore|Ignore|Trip/(trip lock)|X|
-|79|Illegal PS config|Ignore|Ignore|||
-|101|Speed monitor (FC<br>302)|Ignore|Ignore|||
-|200|Emergency mode|Ignore|Ignore|||
-|201|Emerg. M was active|Ignore|Ignore|||
-|202|Emerg. M limits ex-<br>ceeded|Ignore|Ignore|||
-|244|Heatsink temp|Ignore|Ignore|(Trip/trip lock)|X|
-|245|Heatsink sensor|Ignore|Ignore|(Trip/trip lock)|X|
-|247|Pwr.card temp|Ignore|Ignore|(Trip/trip lock)|X|
-|280|Emergency m ser-<br>vice warning|Ignore|Ignore|||
-|281|Emcy OPR unex-<br>pected|Ignore|Ignore|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Alarm number</strong></th><th rowspan="2"><strong>Description</strong></th><th colspan="3"><strong>Emergency mode alarm handling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip.</strong></th><th rowspan="2"><strong>Warranty-</strong><br><strong>affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip+reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>4</td><td>Mains phase loss</td><td>Ignore</td><td>Ignore</td><td>(Warning/trip)</td><td>X</td></tr>
+<tr><td>7</td><td>DC voltage high</td><td>Trip+reset</td><td>Trip</td><td>Warning/trip</td><td></td></tr>
+<tr><td>8</td><td>DC voltage low</td><td>Trip+reset</td><td>Trip</td><td>Warning/trip</td><td></td></tr>
+<tr><td>9</td><td>Inverter overld.</td><td>Ignore</td><td>Ignore</td><td>(Warning/trip)</td><td>X</td></tr>
+<tr><td>13</td><td>Over current</td><td>Trip+reset</td><td>Trip</td><td>(Warning/trip/trip lock)</td><td></td></tr>
+<tr><td>14</td><td>Ground fault</td><td>Trip+reset</td><td>Trip</td><td>(Warning/trip/trip lock)</td><td></td></tr>
+<tr><td>16</td><td>Short circuit</td><td>Trip+reset</td><td>Trip</td><td>(Trip/trip lock)</td><td></td></tr>
+<tr><td>29</td><td>Power module temp</td><td>Ignore</td><td>Ignore</td><td>(Warning/trip/trip lock</td><td>X</td></tr>
+<tr><td>33</td><td>Inrush fault</td><td>Ignore</td><td>Ignore</td><td>Trip/trip lock</td><td>X</td></tr>
+<tr><td>38</td><td>Internal fault</td><td>Ignore</td><td>Ignore</td><td>Trip/trip lock</td><td>X</td></tr>
+<tr><td>39</td><td>Heatsink sensor</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>45</td><td>Ground fault 2</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>65</td><td>Ctrl. card temp</td><td>Ignore</td><td>Ignore</td><td>Warning/trip/(trip lock)</td><td>X</td></tr>
+<tr><td>68</td><td>Safe stop</td><td>Trip</td><td>Trip</td><td>Trip</td><td></td></tr>
+<tr><td>69</td><td>Pwr card temp.</td><td>Ignore</td><td>Ignore</td><td>Trip/(trip lock)</td><td>X</td></tr>
+<tr><td>79</td><td>Illegal PS config</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>101</td><td>Speed monitor (FC 302)</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>200</td><td>Emergency mode</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>201</td><td>Emerg. M was active</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>202</td><td>Emerg. M limits ex-ceeded</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>244</td><td>Heatsink temp</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>245</td><td>Heatsink sensor</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>247</td><td>Pwr.card temp</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>280</td><td>Emergency m ser-vice warning</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>281</td><td>Emcy OPR unex-pected</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+</table>
+</div>
 
 ## 6.23.2 24-4* Emergency Mode 2
 
@@ -341,19 +396,25 @@ If S-ramps are selected, set the level of non-linear jerk compensation required.
 
 ### 24-40 Emergency Mode Ramp Up Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.01 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.01 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This ramp time is used for acceleration while emergency mode is active.
 
 ### 24-41 Emergency Mode Ramp Down Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.01 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Changes during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.01 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Changes during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This ramp time is used for deceleration while emergency mode is active.
 
@@ -361,19 +422,25 @@ This ramp time is used for deceleration while emergency mode is active.
 
 ### 24-42 Timeout for Emergency Mode Test
 
-|**Default value:**|10 min|**Parameter type:**|Range, 1|- 60 min|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|70||
-|**Data type:**|Uint8|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 min</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 60 min</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>70</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 A digital impulse triggers the emergency mode operation with stop on all alarms as option [2] Trip, all alarms/test in parameter 24-09 Emergency Mode Alarms Handling. This test impulse signal can only activate 1 test time period and the normal emergency mode operation takes over as soon as the test time ends, or it stops the test period if the emergency mode signal disappears. Only "normal high impulse" signals can trigger the test timer and test information is included in the LCP and status word, as emergency mode output "not operating as expected" is activated.
 
 ### 24-43 Emergency Mode Signal Operation
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Ensure that the correct input selections and connections are in place as it is not possible to operation the LCP while emergency mode is activated.
 
@@ -393,49 +460,67 @@ NOTE: LCP copy and software download only accept parameter changes if parameter 
 
 ### 24-50 Switch Source A
 
-|**Default value:**|[0] Actual position|**Parameter type:**<br>Option|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Actual position</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-623"></span>
 
-|**Setup:**|All setups|**Conversion index:**|–|
-|---|---|---|---|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.94 and newer.
 
 Select the position source for activation of the digital CAM switch A. Digital CAM switch A can be assigned to a digital output using the selections [100] Digi. CAM switch A or [101] Digi. CAM sw. A. inv..
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Actual position||
-|[1]|Commanded position||
-|[2]|Master position||
-|[3]|Vir. master position||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Actual position</td><td></td></tr>
+<tr><td>[1]</td><td>Commanded position</td><td></td></tr>
+<tr><td>[2]</td><td>Master position</td><td></td></tr>
+<tr><td>[3]</td><td>Vir. master position</td><td></td></tr>
+</table>
+</div>
 
 ### 24-51 Axis Direction A
 
-|**Default value:**|[2] Both directions|**Parameter type:**|Option, Array [2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[2] Both directions</td><td><strong>Parameter type:</strong></td><td>Option, Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.94 or newer.
 
 Select for which speed directions digital CAM switch A is to be active.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Clockwise|Digital CAM switch A is only set when approaching the CAM<br>switch position in clockwise direction.|
-|[1]|Counter clockwise|Digital CAM switch A is only set when approaching the CAM<br>switch position in counterclockwise direction.|
-|[2]*|Both directions|Digital CAM switch A is set when approaching the CAM switch<br>position in both directions.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Clockwise</td><td>Digital CAM switch A is only set when approaching the CAM switch position in clockwise direction.</td></tr>
+<tr><td>[1]</td><td>Counter clockwise</td><td>Digital CAM switch A is only set when approaching the CAM switch position in counterclockwise direction.</td></tr>
+<tr><td>[2]*</td><td>Both directions</td><td>Digital CAM switch A is set when approaching the CAM switch position in both directions.</td></tr>
+</table>
+</div>
 
 ### 24-52 First Position A
 
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Array [2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.94 or newer.
 
@@ -445,10 +530,13 @@ Select the 1st position defining the digital CAM switch A.
 
 ### 24-53 Last Position A
 
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Array [ 2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Array [ 2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.94 or newer.
 
@@ -456,10 +544,13 @@ Select the last position defining the digital CAM switch A.
 
 ### 24-54 On Compensation A
 
-|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 10000 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ms</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 10000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.94 or newer.
 
@@ -467,10 +558,13 @@ Enables compensation for delay in the component switched by the digital CAM swit
 
 ### 24-55 Off Compensation A
 
-|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 10000 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ms</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 10000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.94 or newer.
 
@@ -482,61 +576,82 @@ NOTE: This parameter group is only available in FC 302 with IMC software version
 
 ### 24-60 Switch Source B
 
-|**Default value:**|[0] Actual position|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Actual position</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-625"></span>
 
 Select the position source for activation of the digital CAM switch B. Digital CAM switch B can be assigned to a digital output using the selections [102] Digi. CAM switch B or [103] Digi. CAM sw. B inv.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|Actual position|||
-|[1]|Commanded position|||
-|[2]|Master position|||
-|[3]|Vir. master position|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Actual position</td><td></td></tr>
+<tr><td>[1]</td><td>Commanded position</td><td></td></tr>
+<tr><td>[2]</td><td>Master position</td><td></td></tr>
+<tr><td>[3]</td><td>Vir. master position</td><td></td></tr>
+</table>
+</div>
 
 ### 24-61 Axis Direction B
 
-|**Default value:**|[2] Both directions|**Parameter type:**|Option, Array [2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[2] Both directions</td><td><strong>Parameter type:</strong></td><td>Option, Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select for which speed directions digital CAM switch B is to be active.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Clockwise|Digital CAM switch B is only set when approaching the CAM<br>switch position in clockwise direction.|
-|[1]|Counter clockwise|Digital CAM switch B is only set when approaching the CAM<br>switch position in counterclockwise direction.|
-|[2]*|Both directions|Digital CAM switch B is set when approaching the CAM switch<br>position in both direction.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Clockwise</td><td>Digital CAM switch B is only set when approaching the CAM switch position in clockwise direction.</td></tr>
+<tr><td>[1]</td><td>Counter clockwise</td><td>Digital CAM switch B is only set when approaching the CAM switch position in counterclockwise direction.</td></tr>
+<tr><td>[2]*</td><td>Both directions</td><td>Digital CAM switch B is set when approaching the CAM switch position in both direction.</td></tr>
+</table>
+</div>
 
 ### 24-62 First Position B
 
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Array [2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the 1st position defining the digital CAM switch B.
 
 ### 24-63 Last Position B
 
-|**Default value:**|0 AbsolutePositionUnit|**Parameter type:**|Array [ 2]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 AbsolutePositionUnit</td><td><strong>Parameter type:</strong></td><td>Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the last position defining digital CAM switch B.
 
 ### 24-64 On Compensation B
 
-|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 10000 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ms</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 10000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-626"></span>
 
@@ -544,10 +659,13 @@ Enables compensation for delay in the component switched by the digital CAM swit
 
 ### 24-65 Off Compensation B
 
-|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 10000 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ms</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 10000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enables compensation for delay in the component switched by the digital CAM switch output. The drive calculates the distance is will move within the _off compensation_ time based on the actual speed.The output will then be switched off at this distance before the set first or last position.
 
@@ -555,10 +673,13 @@ Enables compensation for delay in the component switched by the digital CAM swit
 
 ### 24-70 Min Ref. Change
 
-|**Default value:**|50 RPM|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>50 RPM</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.96 or newer.
 
@@ -566,10 +687,13 @@ Set the minimum reference change for using the anti-sway ramp. A linear ramp is 
 
 ### 24-71 Rope Length
 
-|**Default value:**|5.00 m|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>5.00 m</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.96 or newer.
 
@@ -577,10 +701,13 @@ Set the length of the rope carrying the load. This is needed to calculate the an
 
 ### 24-72 Period of Swing
 
-|**Default value:**|0.00 s|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.00 s</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.96 or newer.
 
@@ -590,10 +717,13 @@ Set the period of swing for the hanging load. This can be used to calculate the 
 
 ### 24-73 Max Speed Change per Swing
 
-|**Default value:**|0 RPM|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.98 or newer.
 
@@ -601,10 +731,13 @@ With anti-oscillation ramp times, this parameter defines the maximum speed chang
 
 ### 24-74 Notch Filter Bandwidth
 
-|**Default value:**|100%|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter only available in FC 302 with IMC software version 48.98 and newer.
 

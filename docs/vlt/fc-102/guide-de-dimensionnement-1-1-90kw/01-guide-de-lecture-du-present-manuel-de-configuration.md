@@ -56,47 +56,50 @@ Les symboles suivants sont utilisés dans ce document.
 
 **Fournit des informations importantes, notamment sur les situations qui peuvent entraîner des dégâts matériels.**
 
-|Courant alternatif|CA|
-|---|---|
-|Calibre américain des fils|AWG|
-|Ampère|A|
-|Adaptation automatique au moteur|AMA|
-|Limite de courant|ILIM|
-|Degré Celsius|°C|
-|Courant continu|CC|
-|Dépend du variateur|D-TYPE|
-|Compatibilité électromagnétique|CEM|
-|Relais thermique électronique|ETR|
-|Variateur de fréquence|FC|
-|Gramme|g|
-|Hertz|Hz|
-|Cheval-puissance|HP|
-|KiloHertz|kHz|
-|Panneau de commande local|LCP|
-|Mètre|m|
-|Inductance en millihenry|mH|
-|Milliampère|mA|
-|Milliseconde|ms|
-|Minute|min|
-|Outil de contrôle du mouvement|MCT|
-|Nanofarad|nF|
-|Newton-mètres|Nm|
-|Courant nominal du moteur|IM,N|
-|Fréquence nominale du moteur|fM,N|
-|Puissance nominale du moteur|PM,N|
-|Tension nominale du moteur|UM,N|
-|Moteur à magnétisation permanente|Moteur PM|
-|Tension extrêmement basse deprotection|PELV|
-|Carte à circuits imprimés|PCB|
-|Courant de sortie nominal onduleur|IINV|
-|Tours par minute|tr/min|
-|Bornes régénératives|Régén|
-|Seconde|s|
-|Vitesse du moteur synchrone|ns|
-|Limite de couple|TLIM|
-|Volts|V|
-|Courant de sortie maximal|IVLT,MAX|
-|Courant nominal de sortie fourni par le<br>variateur de fréquence|IVLT,N|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Courant alternatif</td><td>CA</td></tr>
+<tr><td>Calibre américain des fils</td><td>AWG</td></tr>
+<tr><td>Ampère</td><td>A</td></tr>
+<tr><td>Adaptation automatique au moteur</td><td>AMA</td></tr>
+<tr><td>Limite de courant</td><td>ILIM</td></tr>
+<tr><td>Degré Celsius</td><td>°C</td></tr>
+<tr><td>Courant continu</td><td>CC</td></tr>
+<tr><td>Dépend du variateur</td><td>D-TYPE</td></tr>
+<tr><td>Compatibilité électromagnétique</td><td>CEM</td></tr>
+<tr><td>Relais thermique électronique</td><td>ETR</td></tr>
+<tr><td>Variateur de fréquence</td><td>FC</td></tr>
+<tr><td>Gramme</td><td>g</td></tr>
+<tr><td>Hertz</td><td>Hz</td></tr>
+<tr><td>Cheval-puissance</td><td>HP</td></tr>
+<tr><td>KiloHertz</td><td>kHz</td></tr>
+<tr><td>Panneau de commande local</td><td>LCP</td></tr>
+<tr><td>Mètre</td><td>m</td></tr>
+<tr><td>Inductance en millihenry</td><td>mH</td></tr>
+<tr><td>Milliampère</td><td>mA</td></tr>
+<tr><td>Milliseconde</td><td>ms</td></tr>
+<tr><td>Minute</td><td>min</td></tr>
+<tr><td>Outil de contrôle du mouvement</td><td>MCT</td></tr>
+<tr><td>Nanofarad</td><td>nF</td></tr>
+<tr><td>Newton-mètres</td><td>Nm</td></tr>
+<tr><td>Courant nominal du moteur</td><td>IM,N</td></tr>
+<tr><td>Fréquence nominale du moteur</td><td>fM,N</td></tr>
+<tr><td>Puissance nominale du moteur</td><td>PM,N</td></tr>
+<tr><td>Tension nominale du moteur</td><td>UM,N</td></tr>
+<tr><td>Moteur à magnétisation permanente</td><td>Moteur PM</td></tr>
+<tr><td>Tension extrêmement basse de protection</td><td>PELV</td></tr>
+<tr><td>Carte à circuits imprimés</td><td>PCB</td></tr>
+<tr><td>Courant de sortie nominal onduleur</td><td>IINV</td></tr>
+<tr><td>Tours par minute</td><td>tr/min</td></tr>
+<tr><td>Bornes régénératives</td><td>Régén</td></tr>
+<tr><td>Seconde</td><td>s</td></tr>
+<tr><td>Vitesse du moteur synchrone</td><td>ns</td></tr>
+<tr><td>Limite de couple</td><td>TLIM</td></tr>
+<tr><td>Volts</td><td>V</td></tr>
+<tr><td>Courant de sortie maximal</td><td>IVLT,MAX</td></tr>
+<tr><td>Courant nominal de sortie fourni par le variateur de fréquence</td><td>IVLT,N</td></tr>
+</table>
+</div>
 
 **Tableau 1.3 Abréviations**
 

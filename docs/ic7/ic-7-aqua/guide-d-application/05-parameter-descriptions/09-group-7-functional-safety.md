@@ -14,10 +14,13 @@ This parameter group contains non-safety-related parameters. They are used to co
 
 Shows the functional safety status word.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|4024|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4024</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## Safe Torque Off (STO)
 
@@ -41,26 +44,35 @@ With default settings, the drive issues a fault, trips the unit, and coasts the 
 
 Select the response and the restart behavior of the drive when safe torque off (STO) is activated. In all cases the motor is coasted and an unintended restart is prevented during the STO request.
 
-|**Default Value:**|14 (Fault)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9910|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>14 (Fault)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9910</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|15|Warning|The drive issues a warning.|
-|14|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>15</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>14</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 7.3.2 Safe Torque Off Output
 
 Select an output for signaling the activation of Safe Torque Off.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>9911|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9911</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## Terminating STO and Resuming Normal Operation
 

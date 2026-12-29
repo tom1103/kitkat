@@ -6,9 +6,12 @@ Fieldbus options for iC7 are integrated in the control board. Fieldbuses are ena
 
 **Table 3: EtherCAT Model Codes**
 
-|**Model code**|**Description**|
-|---|---|
-|+BAEC|EtherCAT OS7EC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Model code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>+BAEC</td><td>EtherCAT OS7EC</td></tr>
+</table>
+</div>
 
 EtherCAT is an open high-performance Ethernet-based fieldbus system.
 
@@ -28,13 +31,16 @@ The iC7 series complies with EtherCAT and CiA DS402 profile standards, mandatory
 
 **Table 5: Communication Profiles and Supported Applications for iC7-Automation**
 
-|**Profile**|**Application software**|||
-|---|---|---|---|
-||**Industry**|**Motion**|**Active Front End**|
-|CiA 402|X|X|–|
-|iC Speed|X|X|–|
-|iC Motion|–|X|–|
-|iC Active Front End|–|–|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Profile</strong></th><th colspan="3"><strong>Application software</strong></th></tr>
+<tr><td><strong>Industry</strong></td><td><strong>Motion</strong></td><td><strong>Active Front End</strong></td></tr>
+<tr><td>CiA 402</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>iC Speed</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>iC Motion</td><td>–</td><td>X</td><td>–</td></tr>
+<tr><td>iC Active Front End</td><td>–</td><td>–</td><td>X</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
@@ -48,30 +54,36 @@ The iC Speed profile is used with the iC7 series. The iC Speed profile differs f
 
 **Table 6: iC Speed Profile Control Word Bits**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0+1|Preset reference selector|00: Preset reference 1<br>01: Preset reference 2<br>10: Preset reference 3<br>11: Preset reference 4|
-|2|Reserved|Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure<br>compatibility with future extensions of the control word.|
-|3|No coast/Coast|0: Causes the drive to immediately coast the motor.<br>1: No function.|
-|4|No quick stop/Quick stop|0: Quick stops the drive and ramps down the motor speed to stop as de-<br>fined with the quick stop ramp parameter.<br>1: No function.|
-|5|No hold/Hold output frequency|0: Hold the present output frequency (in Hz).<br>1: No function.|
-|6|Start/No start|0: Stops the drive and ramps down the motor speed as defined with the<br>ramp-down parameter.<br>1: If the other starting conditions are fulfilled, this selection allows the<br>drive to start the motor.|
-|7|Reset|0: No function.<br>0⇒1: Reset faults.<sup>(1)</sup>|
-|8|Jog/No jog|0: No function.<br>1: Sets the output frequency to the jog speed defined with the jog speed<br>parameter.|
-|9|Ramp select|0: Ramp 1 is active.<br>1: Ramp 2 is active.|
-|10|Data valid|0: Ignore the current process data. This is linked to the submodule where<br>the CTW is present. If signals are to be covered, the CTW/STW profile (for<br>example, the iC Speed profile) must be part of the signals list.<br>1: Use process data (controlled by PLC).<br>Use the previously processed data when the data valid bit was true (no<br>control by PLC).|
-|11|Reserved|Reserved for future use.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0+1</td><td>Preset reference selector</td><td>00: Preset reference 1<br>01: Preset reference 2<br>10: Preset reference 3<br>11: Preset reference 4</td></tr>
+<tr><td>2</td><td>Reserved</td><td>Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure compatibility with future extensions of the control word.</td></tr>
+<tr><td>3</td><td>No coast/Coast</td><td>0: Causes the drive to immediately coast the motor.<br>1: No function.</td></tr>
+<tr><td>4</td><td>No quick stop/Quick stop</td><td>0: Quick stops the drive and ramps down the motor speed to stop as de-fined with the quick stop ramp parameter.<br>1: No function.</td></tr>
+<tr><td>5</td><td>No hold/Hold output frequency</td><td>0: Hold the present output frequency (in Hz).<br>1: No function.</td></tr>
+<tr><td>6</td><td>Start/No start</td><td>0: Stops the drive and ramps down the motor speed as defined with the ramp-down parameter.<br>1: If the other starting conditions are fulfilled, this selection allows the drive to start the motor.</td></tr>
+<tr><td>7</td><td>Reset</td><td>0: No function.<br>0 ⇒ 1: Reset faults.<sup>(1)</sup></td></tr>
+<tr><td>8</td><td>Jog/No jog</td><td>0: No function.<br>1: Sets the output frequency to the jog speed defined with the jog speed parameter.</td></tr>
+<tr><td>9</td><td>Ramp select</td><td>0: Ramp 1 is active.<br>1: Ramp 2 is active.</td></tr>
+<tr><td>10</td><td>Data valid</td><td>0: Ignore the current process data. This is linked to the submodule where the CTW is present. If signals are to be covered, the CTW/STW profile (for example, the iC Speed profile) must be part of the signals list.<br>1: Use process data (controlled by PLC).<br>Use the previously processed data when the data valid bit was true (no control by PLC).</td></tr>
+<tr><td>11</td><td>Reserved</td><td>Reserved for future use.</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>
 
 **Table 6: iC Speed Profile Control Word Bits -** (continued)
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|12|User-defined|These bits are reserved for application-specific advanced control. Select|
-|13|User-defined|the valueCTW bit xfor any input parameter to use this signal for the acti-<br>vation of a selected function. For more information, refer to the_Parameter_|
-|14|User-defined|_Descriptions_chapter in the application guide.|
-|15|User-defined||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>12</td><td>User-defined</td><td rowspan="4">These bits are reserved for application-specific advanced control. Select the value CTW bit xfor any input parameter to use this signal for the acti-vation of a selected function. For more information, refer to the Parameter Descriptions chapter in the application guide.</td></tr>
+<tr><td>13</td><td>User-defined</td></tr>
+<tr><td>14</td><td>User-defined</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 _1) Edge-triggered from 0 to 1 to reset the fault._
 
@@ -79,31 +91,37 @@ _1) Edge-triggered from 0 to 1 to reset the fault._
 
 **Table 7: iC Speed Profile Status Word Bits**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Control ready|0 = The device controls are not ready and do not react to process data.<br>1 = The device controls are ready and react to process data.|
-|1|Frequency converter ready|0 = The frequency converter is not ready for operation. This status does<br>not involve faults and warnings as they are indicated in their respective<br>bits elsewhere.<br>1 = The frequency converter is ready for operation.|
-|2|Coast|0 = The frequency converter has an active coast signal and has released<br>the motor.<br>1 = There are no active coast signals, and the motor can start when a start<br>signal is given.|
-|3|Fault|0 = There are no faults.<br>1 = A fault has occurred, and an acknowledge signal is required to re-es-<br>tablish operation.|
-|4|Reserved|Reserved.|
-|5|Reserved|Reserved.|
-|6|Reserved|Reserved.|
-|7|Warning|0 = There are no warnings.<br>1 = A warning is active.|
-|8|Speed=reference|0 = The motor runs, but the current speed is different from the current<br>speed reference, for example, while the speed ramps up or down during<br>start or stop.<br>1 = The current motor speed matches the current speed reference within<br>a given tolerance. The tolerance is product-specific.|
-|9|Bus control/Local operation|0 = The device does not react on commands from the fieldbus, for 1 of the<br>following reasons:<br>l<br>CTW bit 10 = 0.<br>l<br>HMI is in local mode.<br>l<br>MyDrive® Insight has taken control.<br>l<br>Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Control ready</td><td>0 = The device controls are not ready and do not react to process data.<br>1 = The device controls are ready and react to process data.</td></tr>
+<tr><td>1</td><td>Frequency converter ready</td><td>0 = The frequency converter is not ready for operation. This status does not involve faults and warnings as they are indicated in their respective bits elsewhere.<br>1 = The frequency converter is ready for operation.</td></tr>
+<tr><td>2</td><td>Coast</td><td>0 = The frequency converter has an active coast signal and has released the motor.<br>1 = There are no active coast signals, and the motor can start when a start signal is given.</td></tr>
+<tr><td>3</td><td>Fault</td><td>0 = There are no faults.<br>1 = A fault has occurred, and an acknowledge signal is required to re-es-tablish operation.</td></tr>
+<tr><td>4</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>5</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>6</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>7</td><td>Warning</td><td>0 = There are no warnings.<br>1 = A warning is active.</td></tr>
+<tr><td>8</td><td>Speed=reference</td><td>0 = The motor runs, but the current speed is different from the current speed reference, for example, while the speed ramps up or down during start or stop.<br>1 = The current motor speed matches the current speed reference within a given tolerance. The tolerance is product-specific.</td></tr>
+<tr><td>9</td><td>Bus control/Local operation</td><td>0 = The device does not react on commands from the fieldbus, for 1 of the following reasons:<br>• CTW bit 10 = 0.<br>• HMI is in local mode.<br>• MyDrive® Insight has taken control.<br>• Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.</td></tr>
+</table>
+</div>
 
 <span id="page-13"></span>
 
 **Table 7: iC Speed Profile Status Word Bits -** (continued)
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|10|Frequency limit|0 = The output frequency has exceeded the defined motor limits.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters in parameter group5.8.3<br>Speed Limits and Monitors.|
-|11|Operation|0 = There are no active start requests, and the process does not run. The<br>motor is coasted and is not started.<br>1 = The process is running, and the motor can be running or start at any<br>time.|
-|12|Reserved|Reserved.|
-|13|Reserved|Reserved.|
-|14|User-defined|These bits are reserved for application-specific advanced control. For|
-|15|User-defined|more information, refer to the_Parameter Descriptions_chapter in the appli-<br>cation guide.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>10</td><td>Frequency limit</td><td>0 = The output frequency has exceeded the defined motor limits.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters in parameter group 5.8.3 Speed Limits and Monitors.</td></tr>
+<tr><td>11</td><td>Operation</td><td>0 = There are no active start requests, and the process does not run. The motor is coasted and is not started.<br>1 = The process is running, and the motor can be running or start at any time.</td></tr>
+<tr><td>12</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>13</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>14</td><td>User-defined</td><td rowspan="2">These bits are reserved for application-specific advanced control. For more information, refer to the Parameter Descriptions chapter in the appli-cation guide.</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 ## 2.4 iC Motion Profile
 
@@ -117,10 +135,13 @@ The iC Motion profile is used with the motion features of iC7-Automation and con
 
 **Table 8: Telegram Layout**
 
-||**Word 1**|**Word 2**|**Word 3 and 4**|
-|---|---|---|---|
-|**Input to drive**|Control word|Speed reference|Position reference|
-|**Output from drive**|Status word|Actual speed|Actual position|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Word 1</strong></th><th><strong>Word 2</strong></th><th><strong>Word 3 and 4</strong></th></tr>
+<tr><td><strong>Input to drive</strong></td><td>Control word</td><td>Speed reference</td><td>Position reference</td></tr>
+<tr><td><strong>Output from drive</strong></td><td>Status word</td><td>Actual speed</td><td>Actual position</td></tr>
+</table>
+</div>
 
 Fieldbus reference is the default selection as the source for speed and position reference in the 5.5 Control Places parameters but the references can be ignored if the Control Places settings are modified.
 
@@ -132,24 +153,27 @@ The iC Motion profile control and status words are based on the iC speed profile
 
 **Table 9: Control Word**
 
-|**Bit**|**Name**|**Description**|
-|---|---|---|
-|0|Preset position reference Bit 0|000 = Preset Position Ref. 1|
-|1|Preset position reference Bit 1|001 = Preset Position Ref. 2<br>010  Pt Piti Rf 3|
-|2|Preset position reference Bit 2|= rese oson e.<br>011 = Preset Position Ref. 4<br>100 = Preset Position Ref. 5<br>101 = Preset Position Ref. 6<br>110 = Preset Position Ref. 7<br>111 = Preset Position Ref. 8|
-|3|No Coast|0: Causes the drive to immediately coast the motor.<br>1: No function.|
-|4|Start Synchronizing|0 = Ramp down to standstill.<br>1 = Follower locked to synchronizing master.|
-|5|Enable Reference|0 = No Function.<br>1 = New position reference enabled.|
-|6|Start|0 = Stop the frequency converter and ramp down the motor speed as de-<br>fined with the ramp down parameter.<br>1 = If the other starting conditions are fulfilled, this selection allows the<br>frequency converter to start the motor.|
-|7|Reset|0: No function.<br>0⇒1: Acknowledge faults.<sup>(1)</sup>|
-|8|Enable Superimposed|0 = No function.<br>1 = Execute superimposed movement.|
-|9|Relative Positioning|0 = Absolute positioning.<br>1 = Relative positioning.|
-|10|Data Valid|0 = Ignore the current process data. This is linked to the submodule<br>where the CTW is present. If signals are to be covered, the CTW/STW pro-<br>file (the iC Speed Profile for example) must be part of the signals list.<br>1 = Use process data (control by PLC).<br>Use the previously processed data when the data valid bit was true (no<br>control by PLC).|
-|11|Enable Home|0 = Abort homing function.<br>1 = Execute homing function.|
-|12|User-defined|These bits are reserved for application-specific advanced control. For|
-|13|User-defined|more information, refer to the_Parameter Descriptions_chapter in the appli-<br>cation guide.|
-|14|User-defined||
-|15|User-defined||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Preset position reference Bit 0</td><td rowspan="3">000 = Preset Position Ref. 1<br>001 = Preset Position Ref. 2<br>010 = Preset Position Ref. 3<br>011 = Preset Position Ref. 4<br>100 = Preset Position Ref. 5<br>101 = Preset Position Ref. 6<br>110 = Preset Position Ref. 7<br>111 = Preset Position Ref. 8</td></tr>
+<tr><td>1</td><td>Preset position reference Bit 1</td></tr>
+<tr><td>2</td><td>Preset position reference Bit 2</td></tr>
+<tr><td>3</td><td>No Coast</td><td>0: Causes the drive to immediately coast the motor.<br>1: No function.</td></tr>
+<tr><td>4</td><td>Start Synchronizing</td><td>0 = Ramp down to standstill.<br>1 = Follower locked to synchronizing master.</td></tr>
+<tr><td>5</td><td>Enable Reference</td><td>0 = No Function.<br>1 = New position reference enabled.</td></tr>
+<tr><td>6</td><td>Start</td><td>0 = Stop the frequency converter and ramp down the motor speed as de-fined with the ramp down parameter.<br>1 = If the other starting conditions are fulfilled, this selection allows the frequency converter to start the motor.</td></tr>
+<tr><td>7</td><td>Reset</td><td>0: No function.<br>0 ⇒ 1: Acknowledge faults.<sup>(1)</sup></td></tr>
+<tr><td>8</td><td>Enable Superimposed</td><td>0 = No function.<br>1 = Execute superimposed movement.</td></tr>
+<tr><td>9</td><td>Relative Positioning</td><td>0 = Absolute positioning.<br>1 = Relative positioning.</td></tr>
+<tr><td>10</td><td>Data Valid</td><td>0 = Ignore the current process data. This is linked to the submodule where the CTW is present. If signals are to be covered, the CTW/STW pro-file (the iC Speed Profile for example) must be part of the signals list.<br>1 = Use process data (control by PLC).<br>Use the previously processed data when the data valid bit was true (no control by PLC).</td></tr>
+<tr><td>11</td><td>Enable Home</td><td>0 = Abort homing function.<br>1 = Execute homing function.</td></tr>
+<tr><td>12</td><td>User-defined</td><td rowspan="4">These bits are reserved for application-specific advanced control. For more information, refer to the Parameter Descriptions chapter in the appli-cation guide.</td></tr>
+<tr><td>13</td><td>User-defined</td></tr>
+<tr><td>14</td><td>User-defined</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 _1) Acknowledge is edge-triggered, when the logic is changed from 0 to 1. Faults can only be acknowledged is the triggering condition has been removed and any required acknowledgment has been done._
 
@@ -159,32 +183,37 @@ The basic commands such as Start and Coast are configured via 5.5 Control Places
 
 **Table 10: Status Word**
 
-|**Bit**|**Name**|**Description**|
-|---|---|---|
-|0|Control Ready|0 = The device controls are not ready and do not react to process data.<br>1 = The device controls are ready and react to process data.|
-|1|Drive Ready|0 = The device is not ready for operation. This status does not involve<br>faults and warnings as they are indicated in their respective bits else-<br>where.<br>1 = The device is ready for operation.|
-|2|No coast (Enabled)|0 = The frequency converter has an active coast signal and has released<br>the motor.<br>1 = There are no active coast signals, and the motor can start when a start<br>signal is given.|
-|3|Fault|0 = There are no faults.<br>1 = A fault has occurred, and an acknowledge signal is required to re-es-<br>tablish operation.|
-|4|Home Done|0 = Homing is not completed.<br>1 = Homing is completed.|
-|5|In Sync|0 = Follower is not in sync with master.<br>1 = Follower is in sync with master within the tolerance specified by para-<br>meter5.15.2.2 Synchronization Window.|
-|6|Reserved|Reserved.|
-|7|Warning|0 = There are no warnings.<br>1 = A warning is active.|
-|8|Position error within tolerance|0 = Position error is greater than the tolerance specified by parameter<br>5.13.5.1 Position Error Window.<br>1 = Position error is within the tolerance specified by parameter5.13.5.1<br>Position Error Window.|
-|9|Bus control|0 = The device does not react on commands from the fieldbus, for 1 of the<br>following reasons:<br>l<br>CTW bit 10 = 0.<br>l<br>HMI is in local mode.<br>l<br>MyDrive® Insight has taken control.<br>l<br>Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.|
-|10|Frequency limit OK|0 = The output frequency has exceeded the defined motor limits.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters:<br>l<br>5.8.3.1 Positive Speed Limit<br>l<br>5.8.3.2 Negative Speed Limit<br>l<br>5.8.3.3 Minimum Speed Limit|
-|11|In operation|0 = There are no active start requests, and the process does not run. The<br>motor is coasted and is not started.<br>1 = The process is running, and the motor can be running or start at any<br>time.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Control Ready</td><td>0 = The device controls are not ready and do not react to process data.<br>1 = The device controls are ready and react to process data.</td></tr>
+<tr><td>1</td><td>Drive Ready</td><td>0 = The device is not ready for operation. This status does not involve faults and warnings as they are indicated in their respective bits else-where.<br>1 = The device is ready for operation.</td></tr>
+<tr><td>2</td><td>No coast (Enabled)</td><td>0 = The frequency converter has an active coast signal and has released the motor.<br>1 = There are no active coast signals, and the motor can start when a start signal is given.</td></tr>
+<tr><td>3</td><td>Fault</td><td>0 = There are no faults.<br>1 = A fault has occurred, and an acknowledge signal is required to re-es-tablish operation.</td></tr>
+<tr><td>4</td><td>Home Done</td><td>0 = Homing is not completed.<br>1 = Homing is completed.</td></tr>
+<tr><td>5</td><td>In Sync</td><td>0 = Follower is not in sync with master.<br>1 = Follower is in sync with master within the tolerance specified by para-meter 5.15.2.2 Synchronization Window.</td></tr>
+<tr><td>6</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>7</td><td>Warning</td><td>0 = There are no warnings.<br>1 = A warning is active.</td></tr>
+<tr><td>8</td><td>Position error within tolerance</td><td>0 = Position error is greater than the tolerance specified by parameter 5.13.5.1 Position Error Window.<br>1 = Position error is within the tolerance specified by parameter 5.13.5.1 Position Error Window.</td></tr>
+<tr><td>9</td><td>Bus control</td><td>0 = The device does not react on commands from the fieldbus, for 1 of the following reasons:<br>• CTW bit 10 = 0.<br>• HMI is in local mode.<br>• MyDrive® Insight has taken control.<br>• Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.</td></tr>
+<tr><td>10</td><td>Frequency limit OK</td><td>0 = The output frequency has exceeded the defined motor limits.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters:<br>• 5.8.3.1 Positive Speed Limit<br>• 5.8.3.2 Negative Speed Limit<br>• 5.8.3.3 Minimum Speed Limit</td></tr>
+<tr><td>11</td><td>In operation</td><td>0 = There are no active start requests, and the process does not run. The motor is coasted and is not started.<br>1 = The process is running, and the motor can be running or start at any time.</td></tr>
+</table>
+</div>
 
 <span id="page-16"></span>
 
 **Table 10: Status Word -** (continued)
 
-|**Bit**|**Name**|**Description**|
-|---|---|---|
-|12|Target position reached|0 = Target position is not reached.<br>1 = Target position is reached within the window defined by parameter<br>5.14.2.18 On-target Windowaround the position reference.|
-|13|Superimposed target reached|0 = Superimposed movement is not completed.|
-|||1 = Superimposed movement is completed.|
-|14|User-defined|These bits are reserved for application-specific advanced control. For|
-|15|User-defined|more information, refer to the_Parameter Descriptions_chapter in the appli-<br>cation guide.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>12</td><td>Target position reached</td><td>0 = Target position is not reached.<br>1 = Target position is reached within the window defined by parameter 5.14.2.18 On-target Window around the position reference.</td></tr>
+<tr><td>13</td><td>Superimposed target reached</td><td>0 = Superimposed movement is not completed.<br>1 = Superimposed movement is completed.</td></tr>
+<tr><td>14</td><td>User-defined</td><td rowspan="2">These bits are reserved for application-specific advanced control. For more information, refer to the Parameter Descriptions chapter in the appli-cation guide.</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 ### 2.4.3 Speed Reference and Actual Speed
 
@@ -196,8 +225,12 @@ N2 is a linear normalized value. 0% corresponds to 0 (0x0), 100% corresponds to 
 
 **Table 11: Range of N2 values**
 
-|**Coding**<br>113|**Data type**<br>N2|**Range of values**<br>-200% ≤ I ≤ (200-2<sup>-14</sup>)%|**Resolution**<br>2<sup>-14</sup>= 0.006 1%|**Length**<br>2 Octet|
-|---|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Coding</strong></th><th><strong>Data type</strong></th><th><strong>Range of values</strong></th><th><strong>Resolution</strong></th><th><strong>Length</strong></th></tr>
+<tr><td>113</td><td>N2</td><td>-200% ≤ I ≤ (200-2<sup>-14</sup>)%</td><td>2<sup>-14</sup> = 0.006 1%</td><td>2 Octet</td></tr>
+</table>
+</div>
 
 Coding:
 
@@ -223,23 +256,27 @@ The iC Active Front End profile is used in the iC7 series with the Active Front 
 
 **Table 12: iC Active Front End Profile Control Word Bits**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Switch On Enabled|0: DC-link pre-charging, MCB closure, and running are prevented/inter-<br>rupted. MCB is opened if closed.<br>1: DC-link pre-charging, MCB closure, and running are not prevented/in-<br>terrupted. MCB is not opened if closed.|
-|1|MCB Close Enabled|0: If pre-charging is completed, the MCB is not allowed to close. Running<br>is also prevented or interrupted. MCB is opened if closed.<br>1: If pre-charging is completed, the MCB is allowed to close.|
-|2|Quick Stop Inverse|0: Initiate quick stop.<br>1: Do not initiate quick stop.|
-|3|Start|0: Stop the unit if it is running, or stop the pre-charging sequence if it is<br>not completed.<br>1: Start running if already precharged. Otherwise initiate pre-charging and<br>then start running.<br>Use the parameterFieldbus Start Mode(5114) to configure whether a new<br>start command is required after the unit has been stopped, or whether<br>the unit starts running immediately after all stopping conditions (quick<br>stop, faults, and so on) are cleared.|
-|4|Pre-charge|0: Stop the DC-link pre-charging, if ongoing.<br>1: Start/continue the DC-link pre-charging.<br>Only used when the DC-link pre-charging is not controlled externally.|
-|5|–|Reserved|
-|6|–|Reserved|
-|7|Fault Reset|0: Do not reset faults.<br>1: Reset active faults.<br>A rising edge (a transition from false to true) on this bit issues a fault reset<br>request.|
-|8|–|Reserved|
-|9|–|Reserved|
-|10|Data Valid|0: Ignore the current incoming process data values, instead use the last<br>processed value whenData Validbit was true.1:<br>Use the current incoming process data values.|
-|11|Watchdog|Incoming fieldbus watchdog bit. used for monitoring the fieldbus connec-<br>tion.|
-|12|User-defined|These bits are reserved for application-specific advanced control. Select|
-|13|User-defined|the valueCTW bit xfor any input parameter to use this signal for the acti-<br>vation of a selected function. For more information, refer to the_Parameter_|
-|14<br>15|User-defined<br>User-defined|_Descriptions_chapter in the application guide.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Switch On Enabled</td><td>0: DC-link pre-charging, MCB closure, and running are prevented/inter-rupted. MCB is opened if closed.<br>1: DC-link pre-charging, MCB closure, and running are not prevented/in-terrupted. MCB is not opened if closed.</td></tr>
+<tr><td>1</td><td>MCB Close Enabled</td><td>0: If pre-charging is completed, the MCB is not allowed to close. Running is also prevented or interrupted. MCB is opened if closed.<br>1: If pre-charging is completed, the MCB is allowed to close.</td></tr>
+<tr><td>2</td><td>Quick Stop Inverse</td><td>0: Initiate quick stop.<br>1: Do not initiate quick stop.</td></tr>
+<tr><td>3</td><td>Start</td><td>0: Stop the unit if it is running, or stop the pre-charging sequence if it is not completed.<br>1: Start running if already precharged. Otherwise initiate pre-charging and then start running.<br>Use the parameter Fieldbus Start Mode (5114) to configure whether a new start command is required after the unit has been stopped, or whether the unit starts running immediately after all stopping conditions (quick stop, faults, and so on) are cleared.</td></tr>
+<tr><td>4</td><td>Pre-charge</td><td>0: Stop the DC-link pre-charging, if ongoing.<br>1: Start/continue the DC-link pre-charging.<br>Only used when the DC-link pre-charging is not controlled externally.</td></tr>
+<tr><td>5</td><td>–</td><td>Reserved</td></tr>
+<tr><td>6</td><td>–</td><td>Reserved</td></tr>
+<tr><td>7</td><td>Fault Reset</td><td>0: Do not reset faults.<br>1: Reset active faults.<br>A rising edge (a transition from false to true) on this bit issues a fault reset request.</td></tr>
+<tr><td>8</td><td>–</td><td>Reserved</td></tr>
+<tr><td>9</td><td>–</td><td>Reserved</td></tr>
+<tr><td>10</td><td>Data Valid</td><td>0: Ignore the current incoming process data values, instead use the last processed value when Data Valid bit was true.1:<br>Use the current incoming process data values.</td></tr>
+<tr><td>11</td><td>Watchdog</td><td>Incoming fieldbus watchdog bit. used for monitoring the fieldbus connec-tion.</td></tr>
+<tr><td>12</td><td>User-defined</td><td rowspan="4">These bits are reserved for application-specific advanced control. Select the value CTW bit x for any input parameter to use this signal for the acti-vation of a selected function. For more information, refer to the Parameter Descriptions chapter in the application guide.</td></tr>
+<tr><td>13</td><td>User-defined</td></tr>
+<tr><td>14</td><td>User-defined</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>
 
@@ -247,24 +284,27 @@ The iC Active Front End profile is used in the iC7 series with the Active Front 
 
 **Table 13: iC Active Front End Profile Status Word Bits**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Ready to Switch On|0: The unit is not ready to run.<br>1: The unit is ready to run.<br>This bit indicates that the unit is ready to start the startup sequence, that<br>is, pre-charging and/or MCB closure, if controlled by the application.<br>There are no active faults and the Switch on Enabled bit is active.|
-|1|Converter Ready|0: The unit is not ready to run.<br>1: The unit is ready to run.<br>When this bit is true, it indicates that the unit can be successfully started<br>with the Start bit (bit 3) of the control word.|
-|2|Running|0: The unit is not running (modulating).<br>1: The unit is running (modulating).|
-|3|Fault|0: No faults active.<br>1: One or more faults active.|
-|4|--|Reserved|
-|5|Quick Stop Inverse|0: Quick stop is active.<br>1: Quick stop not active.|
-|6|--|Reserved|
-|7|Warning|0: No active warnings.<br>1: One or more warnings are active.|
-|8|--|Reserved|
-|9|Control by PLC|0: Fieldbus is not the active control place.<br>1: Fieldbus is the active control place.|
-|10|--|Reserved|
-|11|Run Enabled|0: Run enable from a dedicated input signal is missing.<br>1: Run enable from a dedicated input signal is present.<br>This bit indicates the state of parameterRun Enable Input(103)|
-|12|--|Reserved|
-|13|--|Reserved|
-|14|--|Reserved|
-|15|Watchdog|Outgoing fieldbus watchdog bit, mirroring control word bit Watchdog (bit<br>11).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Ready to Switch On</td><td>0: The unit is not ready to run.<br>1: The unit is ready to run.<br>This bit indicates that the unit is ready to start the startup sequence, that is, pre-charging and/or MCB closure, if controlled by the application. There are no active faults and the Switch on Enabled bit is active.</td></tr>
+<tr><td>1</td><td>Converter Ready</td><td>0: The unit is not ready to run.<br>1: The unit is ready to run.<br>When this bit is true, it indicates that the unit can be successfully started with the Start bit (bit 3) of the control word.</td></tr>
+<tr><td>2</td><td>Running</td><td>0: The unit is not running (modulating).<br>1: The unit is running (modulating).</td></tr>
+<tr><td>3</td><td>Fault</td><td>0: No faults active.<br>1: One or more faults active.</td></tr>
+<tr><td>4</td><td>--</td><td>Reserved</td></tr>
+<tr><td>5</td><td>Quick Stop Inverse</td><td>0: Quick stop is active.<br>1: Quick stop not active.</td></tr>
+<tr><td>6</td><td>--</td><td>Reserved</td></tr>
+<tr><td>7</td><td>Warning</td><td>0: No active warnings.<br>1: One or more warnings are active.</td></tr>
+<tr><td>8</td><td>--</td><td>Reserved</td></tr>
+<tr><td>9</td><td>Control by PLC</td><td>0: Fieldbus is not the active control place.<br>1: Fieldbus is the active control place.</td></tr>
+<tr><td>10</td><td>--</td><td>Reserved</td></tr>
+<tr><td>11</td><td>Run Enabled</td><td>0: Run enable from a dedicated input signal is missing.<br>1: Run enable from a dedicated input signal is present.<br>This bit indicates the state of parameter Run Enable Input (103)</td></tr>
+<tr><td>12</td><td>--</td><td>Reserved</td></tr>
+<tr><td>13</td><td>--</td><td>Reserved</td></tr>
+<tr><td>14</td><td>--</td><td>Reserved</td></tr>
+<tr><td>15</td><td>Watchdog</td><td>Outgoing fieldbus watchdog bit, mirroring control word bit Watchdog (bit 11).</td></tr>
+</table>
+</div>
 
 ## 2.6 CiA 402 Profile
 
@@ -278,56 +318,63 @@ Velocity mode is implemented according to the CiA 402 profile as defined in the 
 
 **Table 14: Control Word Bits in CiA 402 – Velocity Mode**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Switch On-Off|1 = On.<br>0 = Off.|
-|1|Voltage Enable-Disable (coast)|1= No coast stop.<br>0 = Coast stop.|
-|2|Quick stop|1= No quick stop.<br>0 = Quick stop.|
-|3|Operation Enable-Disable|1 = Enable operation.<br>0 = Disable operation.|
-|4|Ramp generator Enable-Disable|1 = Enable ramp generator (RFG).<br>0 = Reset ramp generator.|
-|5|Ramp generator Lock-Unlock (freeze)|1 = Unfreeze ramp generator.<br>0= Freeze ramp generator. Freezes the present output frequency<br>(in Hz).|
-|6|Reference ramp Enable-Disable (setpoint)|1 = Enable setpoint.<br>0 = Disable setpoint.|
-|7|Fault acknowledge (reset)|0⇒1 = Acknowledge faults. Acknowledging is edge triggered,<br>when changing from logic 0 to logic 1.<br>0 = No function.|
-|8|Halt (stop)|1 = Motor ramp stop.<br>0 = No function.|
-|9|Reserved|Operation mode specific.|
-|10|Manufacturer-specific (reserved)|Reserved for future use.|
-|11|Manufacturer-specific (reserved)|Reserved for future use.|
-|12|Manufacturer-specific (reserved)|Reserved for future use.|
-|13|Manufacturer-specific (reserved)|Reserved for future use.|
-|14|Manufacturer-specific (reserved)|Reserved for future use.|
-|15|Manufacturer-specific (reserved)|Reserved for future use.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Switch On-Off</td><td>1 = On.<br>0 = Off.</td></tr>
+<tr><td>1</td><td>Voltage Enable-Disable (coast)</td><td>1= No coast stop.<br>0 = Coast stop.</td></tr>
+<tr><td>2</td><td>Quick stop</td><td>1= No quick stop.<br>0 = Quick stop.</td></tr>
+<tr><td>3</td><td>Operation Enable-Disable</td><td>1 = Enable operation.<br>0 = Disable operation.</td></tr>
+<tr><td>4</td><td>Ramp generator Enable-Disable</td><td>1 = Enable ramp generator (RFG).<br>0 = Reset ramp generator.</td></tr>
+<tr><td>5</td><td>Ramp generator Lock-Unlock (freeze)</td><td>1 = Unfreeze ramp generator.<br>0= Freeze ramp generator. Freezes the present output frequency (in Hz).</td></tr>
+<tr><td>6</td><td>Reference ramp Enable-Disable (setpoint)</td><td>1 = Enable setpoint.<br>0 = Disable setpoint.</td></tr>
+<tr><td>7</td><td>Fault acknowledge (reset)</td><td>0 ⇒ 1 = Acknowledge faults. Acknowledging is edge triggered, when changing from logic 0 to logic 1.<br>0 = No function.</td></tr>
+<tr><td>8</td><td>Halt (stop)</td><td>1 = Motor ramp stop.<br>0 = No function.</td></tr>
+<tr><td>9</td><td>Reserved</td><td>Operation mode specific.</td></tr>
+<tr><td>10</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+<tr><td>11</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+<tr><td>12</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+<tr><td>13</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+<tr><td>14</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+<tr><td>15</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+</table>
+</div>
 
 ### 2.6.3 Status Word
 
 **Table 15: Status Word Bits in CiA 402 – Velocity Mode**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Ready to switch on|0= Not ready to switch on.<br>1= Ready to switch on.|
-|1|Switched on (operational)|0 = Not ready to operate.|
-|||1 = Ready to operate.|
-|2|Operation enabled|0 = Operation disabled.|
-|||1= Operation enabled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Ready to switch on</td><td>0= Not ready to switch on.<br>1= Ready to switch on.</td></tr>
+<tr><td>1</td><td>Switched on (operational)</td><td>0 = Not ready to operate.<br>1 = Ready to operate.</td></tr>
+<tr><td>2</td><td>Operation enabled</td><td>0 = Operation disabled.<br>1= Operation enabled.</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
 **Table 15: Status Word Bits in CiA 402 – Velocity Mode -** (continued)
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|3|Fault|0 = No fault.<br>1= Fault present.|
-|4|Voltage Enabled-Disabled (coast)|0 = Coast stop activated.<br>1= Coast stop not activated.|
-|5|Quick stop|0 = Quick stop activated.<br>1= Quick stop not activated.|
-|6|Switching on Enabled-Disabled|0 = Switching on Disabled.<br>1 = Switching on Enabled.|
-|7|Warning|0 = There are no warnings.<br>1= A warning has occurred.|
-|8|Manufacturer-specific (reserved)|Reserved for future use.|
-|9|Control Remote(bus)-Local|0 = The device does not react on commands from fieldbus, be-<br>cause of one of the following reasons:<br>l<br>HMI is in local mode.<br>l<br>MyDrive® Insight has taken control.<br>l<br>Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.|
-|10|Target reached (speed=reference)|0 = The motor runs, but the current speed is different from the<br>current speed reference, for example while the speed ramps up or<br>down during start or stop.<br>1= The current motor speed matches the current speed reference<br>within a given tolerance. The tolerance is product-specific.|
-|11|Speed limit|0 = The output frequency is within the defined motor limits.<br>1 = The output frequency has exceeded the defined motor limits.<br>The speed limits are set with the parameters:<br>l<br>5.8.3.1 Positive Speed Limit<br>l<br>5.8.3.2 Negative Speed Limit<br>l<br>5.8.3.3 Minimum Speed Limit|
-|12|Reserved|Operation-mode specific.|
-|13|Reserved|Operation-mode specific.|
-|14|Manufacturer-specific (reserved)|Reserved for future use.|
-|15|Manufacturer-specific (reserved)|Reserved for future use.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Fault</td><td>0 = No fault.<br>1= Fault present.</td></tr>
+<tr><td>4</td><td>Voltage Enabled-Disabled (coast)</td><td>0 = Coast stop activated.<br>1= Coast stop not activated.</td></tr>
+<tr><td>5</td><td>Quick stop</td><td>0 = Quick stop activated.<br>1= Quick stop not activated.</td></tr>
+<tr><td>6</td><td>Switching on Enabled-Disabled</td><td>0 = Switching on Disabled.<br>1 = Switching on Enabled.</td></tr>
+<tr><td>7</td><td>Warning</td><td>0 = There are no warnings.<br>1= A warning has occurred.</td></tr>
+<tr><td>8</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+<tr><td>9</td><td>Control Remote(bus)-Local</td><td>0 = The device does not react on commands from fieldbus, be-cause of one of the following reasons:<br>• HMI is in local mode.<br>• MyDrive® Insight has taken control.<br>• Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.</td></tr>
+<tr><td>10</td><td>Target reached (speed=reference)</td><td>0 = The motor runs, but the current speed is different from the current speed reference, for example while the speed ramps up or down during start or stop.<br>1= The current motor speed matches the current speed reference within a given tolerance. The tolerance is product-specific.</td></tr>
+<tr><td>11</td><td>Speed limit</td><td>0 = The output frequency is within the defined motor limits.<br>1 = The output frequency has exceeded the defined motor limits. The speed limits are set with the parameters:<br>• 5.8.3.1 Positive Speed Limit<br>• 5.8.3.2 Negative Speed Limit<br>• 5.8.3.3 Minimum Speed Limit</td></tr>
+<tr><td>12</td><td>Reserved</td><td>Operation-mode specific.</td></tr>
+<tr><td>13</td><td>Reserved</td><td>Operation-mode specific.</td></tr>
+<tr><td>14</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+<tr><td>15</td><td>Manufacturer-specific (reserved)</td><td>Reserved for future use.</td></tr>
+</table>
+</div>
 
 ### 2.6.4 CiA 402 State Machine
 
@@ -347,18 +394,20 @@ Data objects CiA 402 control word and CiA 402 status word can be used to control
 
 **Table 16: CiA 402 Control Word Commands**
 
-|**Command**|**Control word bits**|||||**Transitions**|
-|---|---|---|---|---|---|---|
-||**Bit 7**|**Bit 3**|**Bit 2**|**Bit 1**|**Bit 0**||
-|Shutdown|0|X|1|1|0|2.6.8|
-|Switch on|0|0|1|1|1|3|
-|Switch on + en-<br>able operation|0|1|1|1|1|3 + 4<sup>(1)</sup>|
-|Disable voltage|0|X|X|0|X|7, 9, 10, 12|
-|Quick stop|0|X|0|1|X|7, 10, 11|
-|Disable opera-|0|0|1|1|1|5|
-|tion|||||||
-|Enable operation|0|1|1|1|1|4, 16|
-|Fault reset||X|X|X|X|15|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Command</strong></th><th colspan="5"><strong>Control word bits</strong></th><th rowspan="2"><strong>Transitions</strong></th></tr>
+<tr><td><strong>Bit 7</strong></td><td><strong>Bit 3</strong></td><td><strong>Bit 2</strong></td><td><strong>Bit 1</strong></td><td><strong>Bit 0</strong></td></tr>
+<tr><td>Shutdown</td><td>0</td><td>X</td><td>1</td><td>1</td><td>0</td><td>2.6.8</td></tr>
+<tr><td>Switch on</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>Switch on + en-able operation</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3 + 4<sup>(1)</sup></td></tr>
+<tr><td>Disable voltage</td><td>0</td><td>X</td><td>X</td><td>0</td><td>X</td><td>7, 9, 10, 12</td></tr>
+<tr><td>Quick stop</td><td>0</td><td>X</td><td>0</td><td>1</td><td>X</td><td>7, 10, 11</td></tr>
+<tr><td>Disable opera-tion</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>5</td></tr>
+<tr><td>Enable operation</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>4, 16</td></tr>
+<tr><td>Fault reset</td><td></td><td>X</td><td>X</td><td>X</td><td>X</td><td>15</td></tr>
+</table>
+</div>
 
 _1) Automatic transition to Enable operation state after executing SWITCHED ON state functionality._
 
@@ -366,20 +415,23 @@ If CiA 402 mode is enabled, the state machine will always follow the state of th
 
 **Table 17: State Transition Events and Actions**
 
-|**Transition**|**Event(s)**|**Action(s)**|**Drive state**|
-|---|---|---|---|
-|0|Automatic transition after power-on or<br>reset|Self-initialization is performed|–|
-|1|Automatic transition after drive status<br>is**ready**.|None|Start Interlock|
-|2, 6|Shutdown command|None|Drive Off|
-|3|Shutdown command|None|Drive Ready|
-|4|Enable operation command|Drive function is enabled|Running Disabled Reference 0.0 rpm|
-|5|Disable operation command|Drive function ramp stop|Stopping|
-|7|Disable voltage or quick stop com-<br>mand|None|Quick Stop/Drive Off|
-|8|Shutdown command|Ramp stop|Stopping|
-|9, 12|Disable voltage command|Coast stop|Start Interlock|
-|10|Disable voltage command|None|Start Interlock|
-|11|Quick stop command|Quick stop|Quick Stop|
-|13|Fault signal|Go to fault state|Fault! Start Blocked|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Transition</strong></th><th><strong>Event(s)</strong></th><th><strong>Action(s)</strong></th><th><strong>Drive state</strong></th></tr>
+<tr><td>0</td><td>Automatic transition after power-on or reset</td><td>Self-initialization is performed</td><td>–</td></tr>
+<tr><td>1</td><td>Automatic transition after drive status is <strong>ready</strong>.</td><td>None</td><td>Start Interlock</td></tr>
+<tr><td>2, 6</td><td>Shutdown command</td><td>None</td><td>Drive Off</td></tr>
+<tr><td>3</td><td>Shutdown command</td><td>None</td><td>Drive Ready</td></tr>
+<tr><td>4</td><td>Enable operation command</td><td>Drive function is enabled</td><td>Running Disabled Reference 0.0 rpm</td></tr>
+<tr><td>5</td><td>Disable operation command</td><td>Drive function ramp stop</td><td>Stopping</td></tr>
+<tr><td>7</td><td>Disable voltage or quick stop com-mand</td><td>None</td><td>Quick Stop/Drive Off</td></tr>
+<tr><td>8</td><td>Shutdown command</td><td>Ramp stop</td><td>Stopping</td></tr>
+<tr><td>9, 12</td><td>Disable voltage command</td><td>Coast stop</td><td>Start Interlock</td></tr>
+<tr><td>10</td><td>Disable voltage command</td><td>None</td><td>Start Interlock</td></tr>
+<tr><td>11</td><td>Quick stop command</td><td>Quick stop</td><td>Quick Stop</td></tr>
+<tr><td>13</td><td>Fault signal</td><td>Go to fault state</td><td>Fault! Start Blocked</td></tr>
+</table>
+</div>
 
 ![](_img/p0021-08.png){width=720px}
 

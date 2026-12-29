@@ -150,13 +150,16 @@ The IEC 61800-9-2 standard for Ecodesign of Power Drive Systems allows the use o
 
 **Table 88: Motor Reference Values from IEC 61800-9-2**
 
-|**Nominal power [kVA]**|**Current [%]**|**Cosine phi**|
-|---|---|---|
-|0.278|100|0.73|
-|1.29|100|0.79|
-|7.94|100|0.85|
-|56.9|100|0.86|
-|245|100|0.87|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nominal power [kVA]</strong></th><th><strong>Current [%]</strong></th><th><strong>Cosine phi</strong></th></tr>
+<tr><td>0.278</td><td>100</td><td>0.73</td></tr>
+<tr><td>1.29</td><td>100</td><td>0.79</td></tr>
+<tr><td>7.94</td><td>100</td><td>0.85</td></tr>
+<tr><td>56.9</td><td>100</td><td>0.86</td></tr>
+<tr><td>245</td><td>100</td><td>0.87</td></tr>
+</table>
+</div>
 
 <span id="page-147"></span>
 

@@ -46,13 +46,14 @@ Le cycle d'utilisation intermittent de la résistance est calculé comme suit :
 
 **Illustration 2.33 Cycle de freinage type**
 
-|**Gamme de puissance :**||
-|---|---|
-|**0,37–22 kW (0,5–30 HP) 3 x 380–480 V**||
-|**0,37–3,7 kW (0,5–5 HP) 3 x 200–240 V**||
-|Durée du cycle (s)|120|
-|Cycle d'utilisation du freinage au couple<br>de 100 %|Continu|
-|Cycle d'utilisation du freinage en<br>surcouple (150/160 %)|40%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Gamme de puissance :</strong><br><strong>0,37–22 kW (0,5–30 HP) 3 x 380–480 V</strong><br><strong>0,37–3,7 kW (0,5–5 HP) 3 x 200–240 V</strong></th></tr>
+<tr><td>Durée du cycle (s)</td><td>120</td></tr>
+<tr><td>Cycle d'utilisation du freinage au couple de 100 %</td><td>Continu</td></tr>
+<tr><td>Cycle d'utilisation du freinage en surcouple (150/160 %)</td><td>40%</td></tr>
+</table>
+</div>
 
 **Tableau 2.16 Freinage en surcouple Niveau de couple**
 
@@ -80,12 +81,13 @@ Comme indiqué, la résistance de freinage dépend de la tension du circuit inte
 
 <span id="page-47"></span>
 
-|**Taille**|**Frein activé**|**Avertissement**|**Coupure**|
-|---|---|---|---|
-||**Ucc,fr**|**avant**|**(arrêt)**|
-|||**coupure**||
-|FC 280<br>3 x 380–480 V|770 V|800 V|800 V|
-|FC 280<br>3 x 200–240 V|390 V|410 V|410 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille</strong></th><th><strong>Frein activé Ucc,fr</strong></th><th><strong>Avertissement avant coupure</strong></th><th><strong>Coupure (arrêt)</strong></th></tr>
+<tr><td>FC 280<br>3 x 380–480 V</td><td>770 V</td><td>800 V</td><td>800 V</td></tr>
+<tr><td>FC 280<br>3 x 200–240 V</td><td>390 V</td><td>410 V</td><td>410 V</td></tr>
+</table>
+</div>
 
 **Tableau 2.17 Seuil de la résistance de freinage**
 

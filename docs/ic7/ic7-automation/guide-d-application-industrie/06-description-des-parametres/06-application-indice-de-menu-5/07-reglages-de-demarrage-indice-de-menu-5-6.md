@@ -44,65 +44,80 @@ Le démarrage du moteur synchrone à partir de la vitesse nulle avec démarrage 
 
 Configurer un délai pour magnétiser le moteur ou synchroniser des moteurs parallèles avant de lancer le mouvement. Configurer sur -1 pour le calcul automatique.
 
-|**Valeur par défaut :**<br>-1|**Type de paramètre :**|Plage (-1 à 10000)|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>-1</td><td><strong>Type de paramètre :</strong></td><td>Plage (-1 à 10000)</td></tr>
+</table>
+</div>
 
 <span id="page-175"></span>
 
-|**Numéro de**|2328|**Unité :**|s|
-|---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2328</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.6.1.2 Démarrage à la volée
 
 Permet un démarrage à la volée. Le variateur détecte sa vitesse actuelle au moment où le signal de démarrage est donné et commence à accélérer jusqu’à la référence donnée.
 
-|**Valeur par défaut :**|Faux|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|4025|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>Faux</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4025</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0175-06.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|Désactive la fonction.|
-|1|Activée|Active cette fonction.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>Désactive la fonction.</td></tr>
+<tr><td>1</td><td>Activée</td><td>Active cette fonction.</td></tr>
+</table>
+</div>
 
 ### P 5.6.1.5 Entrée validation marche
 
 Sélectionner une entrée permettant au variateur de fonctionner.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>103|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>103</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.6.1.8 Entrée autorisation démarrage avant
 
 Sélectionner l’entrée digitale pour la commande d’autorisation du démarrage avec une référence positive. Si ce paramètre n’est pas actif, le variateur s’arrête tant que la référence est positive.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>1601|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1601</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.6.1.9 Entrée autorisation démarrage inversé
 
 Sélectionner l’entrée digitale pour la commande d’autorisation du démarrage avec une référence négative. Si ce paramètre n’est pas actif, le variateur est arrêté alors que la référence est négative.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1602|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1602</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 <span id="page-176"></span>
 
@@ -112,31 +127,37 @@ Sélectionner l’entrée digitale pour la commande d’autorisation du démarra
 
 Configurer la durée de l’injection de courant au démarrage CC.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 10000)|
-|---|---|---|---|
-|**Numéro de**|2264|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 10000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2264</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.6.2.2 Temps de montée en courant du démarrage CC
 
 Configurer le temps nécessaire pour faire passer le courant de 0 au niveau d’injection spécifié.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|2265|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2265</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.6.2.3 Courant de démarrage CC
 
 Configurer le courant continu en % du courant nominal du moteur. Ce courant est injecté pendant la temporisation du démarrage CC.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 1000)|
-|---|---|---|---|
-|**Numéro de**|2263|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 1000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2263</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## 6.6.7.4 Démarrage du moteur synchrone (indice de menu 5.6.3)
 
@@ -144,20 +165,24 @@ Configurer le courant continu en % du courant nominal du moteur. Ce courant est 
 
 Configurer le traitement de la position initiale du moteur synchrone.
 
-|**Valeur par défaut :**|1 (Détection angle du rotor)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|2322|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1 (Détection angle du rotor)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2322</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|Le variateur n’essayera pas d’obtenir l’angle de moteur.|
-|1|Détection angle du rotor|Le variateur forcera le moteur à se positionner à l’angle défini<br>comme angle de parking du moteur.|
-|2|Angle de parking du rotor|Le variateur forcera le moteur à se positionner à l’angle défini<br>comme angle de parking du moteur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>Le variateur n’essayera pas d’obtenir l’angle de moteur.</td></tr>
+<tr><td>1</td><td>Détection angle du rotor</td><td>Le variateur forcera le moteur à se positionner à l’angle défini comme angle de parking du moteur.</td></tr>
+<tr><td>2</td><td>Angle de parking du rotor</td><td>Le variateur forcera le moteur à se positionner à l’angle défini comme angle de parking du moteur.</td></tr>
+</table>
+</div>
 
 ### P 5.6.3.2 Courant de détection moteur synchrone
 

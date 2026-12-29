@@ -8,67 +8,66 @@ Afin de protéger l'installation contre les risques électriques et d'incendie, 
 
 Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la norme CEI 60364.
 
-|**Boîtier**|**Modèle FC 300**|**Taille de fusible**|**Fusible max.**|
-|---|---|---|---|
-|||**recommandée**|**recommandé**|
-|E|P315|aR-900|aR-900|
-||P355|aR-900|aR-900|
-||P400|aR-900|aR-900|
-|F|P450|aR-1600|aR-1600|
-||P500|aR-2000|aR-2000|
-||P560|aR-2500|aR-2500|
-||P630|aR-2500|aR-2500|
-||P710|aR-2500|aR-2500|
-||P800|aR-2500|aR-2500|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Modèle FC 300</strong></th><th><strong>Taille de fusible recommandée</strong></th><th><strong>Fusible max.</strong><br><strong>recommandé</strong></th></tr>
+<tr><td>E</td><td>P315<br>P355<br>P400</td><td>aR-900<br>aR-900<br>aR-900</td><td>aR-900<br>aR-900<br>aR-900</td></tr>
+<tr><td>F</td><td>P450<br>P500<br>P560<br>P630<br>P710<br>P800</td><td>aR-1600<br>aR-2000<br>aR-2500<br>aR-2500<br>aR-2500<br>aR-2500</td><td>aR-1600<br>aR-2000<br>aR-2500<br>aR-2500<br>aR-2500<br>aR-2500</td></tr>
+</table>
+</div>
 
 **Tableau 10.11 Fusibles recommandés pour conformité CE, 380-500 V**
 
-|**Boîtier**|**Modèle FC 300**|**Taille de fusible**<br>**recommandée**|**Fusible max.**<br>**recommandé**|
-|---|---|---|---|
-|E|P355|aR-700|aR-700|
-||P400|aR-900|aR-900|
-||P500|||
-||P560|||
-|F|P630|aR-1600|aR-1600|
-||P710|aR-2000|aR-2000|
-||P800|aR-2500|aR-2500|
-||P900|||
-||P1M0|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Modèle FC 300</strong></th><th><strong>Taille de fusible recommandée</strong></th><th><strong>Fusible max.</strong><br><strong>recommandé</strong></th></tr>
+<tr><td>E</td><td>P355<br>P400<br>P500<br>P560</td><td>aR-700<br>aR-900</td><td>aR-700<br>aR-900</td></tr>
+<tr><td>F</td><td>P630<br>P710<br>P800<br>P900<br>P1M0</td><td>aR-1600<br>aR-2000<br>aR-2500</td><td>aR-1600<br>aR-2000<br>aR-2500</td></tr>
+</table>
+</div>
 
 **Tableau 10.12 Fusibles recommandés pour conformité CE, 525-690 V**
 
 ## 10.5.1 Options de fusible semi-conducteur/de ligne
 
-|**Modèle**|**Fusible externe**|**Calibre**|**Option**|**Autre fusible**|**Autre fusible externe**|
-|---|---|---|---|---|---|
-||**recommandé pour le**<br>**variateur**<br>**Bussmann PN**||**variateur interne**<br>**Bussmann PN**|**externe Siba PN**|**Ferraz Shawmut PN**|
-|P315|170M6013|900 A, 700 V|170M6013|22 610 32.900|6.9URD33D08A0900|
-|P355|170M6013|900 A, 700 V|170M6013|22 610 32.900|6.9URD33D08A0900|
-|P400|170M6013|900 A, 700 V|170M6013|22 610 32.900|6.9URD33D08A0900|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Fusible externe recommandé pour le variateur Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Option variateur interne Bussmann PN</strong></th><th><strong>Autre fusible externe Siba PN</strong></th><th><strong>Autre fusible externe Ferraz Shawmut PN</strong></th></tr>
+<tr><td>P315</td><td>170M6013</td><td>900 A, 700 V</td><td>170M6013</td><td>22 610 32.900</td><td>6.9URD33D08A0900</td></tr>
+<tr><td>P355</td><td>170M6013</td><td>900 A, 700 V</td><td>170M6013</td><td>22 610 32.900</td><td>6.9URD33D08A0900</td></tr>
+<tr><td>P400</td><td>170M6013</td><td>900 A, 700 V</td><td>170M6013</td><td>22 610 32.900</td><td>6.9URD33D08A0900</td></tr>
+</table>
+</div>
 
 **Tableau 10.13 380-480/500 V, boîtier E, options de fusibles secteur pour conformité UL**
 
 <span id="page-174"></span>
 
-|**Modèle**|**Fusible externe**<br>**variateur recommandé**<br>**Bussmann PN**|**Calibre**|**Option interne pour le**<br>**variateur Bussmann PN**|**Autre fusible Siba PN**|
-|---|---|---|---|---|
-|P450|170M7081|1600 A, 700 V|170M7082|20 695 32.1600|
-|P500|170M7081|1600 A, 700 V|170M7082|20 695 32.1600|
-|P560|170M7082|2000 A, 700 V|170M7082|20 695 32.2000|
-|P630|170M7082|2000 A, 700 V|170M7082|20 695 32.2000|
-|P710|170M7083|2500 A, 700 V|170M7083|20 695 32.2500|
-|P800|170M7083|2500 A, 700 V|170M7083|20 695 32.2500|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Fusible externe variateur recommandé Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Option interne pour le variateur Bussmann PN</strong></th><th><strong>Autre fusible Siba PN</strong></th></tr>
+<tr><td>P450</td><td>170M7081</td><td>1600 A, 700 V</td><td>170M7082</td><td>20 695 32.1600</td></tr>
+<tr><td>P500</td><td>170M7081</td><td>1600 A, 700 V</td><td>170M7082</td><td>20 695 32.1600</td></tr>
+<tr><td>P560</td><td>170M7082</td><td>2000 A, 700 V</td><td>170M7082</td><td>20 695 32.2000</td></tr>
+<tr><td>P630</td><td>170M7082</td><td>2000 A, 700 V</td><td>170M7082</td><td>20 695 32.2000</td></tr>
+<tr><td>P710</td><td>170M7083</td><td>2500 A, 700 V</td><td>170M7083</td><td>20 695 32.2500</td></tr>
+<tr><td>P800</td><td>170M7083</td><td>2500 A, 700 V</td><td>170M7083</td><td>20 695 32.2500</td></tr>
+</table>
+</div>
 
 **Tableau 10.14 380-480/500 V, boîtier E, options de fusibles secteur pour conformité UL**
 
-|**Modèle**|**Option interne pour le variateur**<br>**Bussmann PN**|**Calibre**|**Autre fusible Siba PN**|
-|---|---|---|---|
-|P450|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P500|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P560|170M6467|1 400 A, 700 V|20 681 32.1400|
-|P630|170M6467|1 400 A, 700 V|20 681 32.1400|
-|P710|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P800|170M6467|1 400 A, 700 V|20 681 32.1400|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Option interne pour le variateur Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Autre fusible Siba PN</strong></th></tr>
+<tr><td>P450</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P500</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P560</td><td>170M6467</td><td>1 400 A, 700 V</td><td>20 681 32.1400</td></tr>
+<tr><td>P630</td><td>170M6467</td><td>1 400 A, 700 V</td><td>20 681 32.1400</td></tr>
+<tr><td>P710</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P800</td><td>170M6467</td><td>1 400 A, 700 V</td><td>20 681 32.1400</td></tr>
+</table>
+</div>
 
 **Tableau 10.15 380-480/500 V, boîtier F, fusibles du circuit intermédiaire du module d'onduleur**
 
@@ -76,37 +75,45 @@ Les fusibles et les disjoncteurs doivent obligatoirement être conformes à la n
 
 **Pour assurer la conformité UL, il faut utiliser les fusibles de la série Bussmann 170M pour les unités fournies sans option contacteur seul. Pour les unités fournies sans option contacteur seul, voir le Tableau 10.33 pour connaître les courants nominaux de court-circuit et les critères des fusibles UL.**
 
-|**Modèle**|**Fusible externe**<br>**recommandé pour le**<br>**variateur**<br>**Bussmann PN**|**Calibre**|**Option**<br>**variateur interne**<br>**Bussmann PN**|**Autre fusible**<br>**externe Siba PN**|**Autre fusible externe**<br>**Ferraz Shawmut PN**|
-|---|---|---|---|---|---|
-|P355|170M4017|700 A, 700 V|170M4017|20 610 32.700|6.9URD31D08A0700|
-|P400|170M4017|700 A, 700 V|170M4017|20 610 32.700|6.9URD31D08A0700|
-|P500|170M6013|900 A, 700 V|170M6013|22 610 32.900|6.9URD33D08A0900|
-|P560|170M6013|900 A, 700 V|170M6013|22 610 32.900|6.9URD33D08A0900|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Fusible externe recommandé pour le variateur Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Option variateur interne Bussmann PN</strong></th><th><strong>Autre fusible externe Siba PN</strong></th><th><strong>Autre fusible externe Ferraz Shawmut PN</strong></th></tr>
+<tr><td>P355</td><td>170M4017</td><td>700 A, 700 V</td><td>170M4017</td><td>20 610 32.700</td><td>6.9URD31D08A0700</td></tr>
+<tr><td>P400</td><td>170M4017</td><td>700 A, 700 V</td><td>170M4017</td><td>20 610 32.700</td><td>6.9URD31D08A0700</td></tr>
+<tr><td>P500</td><td>170M6013</td><td>900 A, 700 V</td><td>170M6013</td><td>22 610 32.900</td><td>6.9URD33D08A0900</td></tr>
+<tr><td>P560</td><td>170M6013</td><td>900 A, 700 V</td><td>170M6013</td><td>22 610 32.900</td><td>6.9URD33D08A0900</td></tr>
+</table>
+</div>
 
 **Tableau 10.16 525-690 V, boîtier E, options de fusibles secteur pour conformité UL**
 
-|**Modèle**|**Fusible externe**<br>**variateur recommandé**<br>**Bussmann PN**|**Calibre**|**Option interne pour le**<br>**variateur Bussmann PN**|**Autre fusible Siba PN**|
-|---|---|---|---|---|
-|P630|170M7081|1600 A, 700 V|170M7082|20 695 32.1600|
-|P710|170M7081|1600 A, 700 V|170M7082|20 695 32.1600|
-|P800|170M7081|1600 A, 700 V|170M7082|20 695 32.1600|
-|P900|170M7081|1600 A, 700 V|170M7082|20 695 32.1600|
-|P1000|170M7082|2000 A, 700 V|170M7082|20 695 32.2000|
-|P1200|170M7083|2500 A, 700 V|170M7083|20 695 32.2500|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Fusible externe variateur recommandé Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Option interne pour le variateur Bussmann PN</strong></th><th><strong>Autre fusible Siba PN</strong></th></tr>
+<tr><td>P630</td><td>170M7081</td><td>1600 A, 700 V</td><td>170M7082</td><td>20 695 32.1600</td></tr>
+<tr><td>P710</td><td>170M7081</td><td>1600 A, 700 V</td><td>170M7082</td><td>20 695 32.1600</td></tr>
+<tr><td>P800</td><td>170M7081</td><td>1600 A, 700 V</td><td>170M7082</td><td>20 695 32.1600</td></tr>
+<tr><td>P900</td><td>170M7081</td><td>1600 A, 700 V</td><td>170M7082</td><td>20 695 32.1600</td></tr>
+<tr><td>P1000</td><td>170M7082</td><td>2000 A, 700 V</td><td>170M7082</td><td>20 695 32.2000</td></tr>
+<tr><td>P1200</td><td>170M7083</td><td>2500 A, 700 V</td><td>170M7083</td><td>20 695 32.2500</td></tr>
+</table>
+</div>
 
 **Tableau 10.17 525-690 V, boîtier F, options de fusibles secteur pour conformité UL**
 
 <span id="page-175"></span>
 
-|**Modèle**|**Option interne pour le variateur**|**Calibre**|**Autre fusible Siba PN**|
-|---|---|---|---|
-||**Bussmann PN**|||
-|P630|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P710|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P800|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P900|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P1000|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P1200|170M8611|1 100 A, 1 000 V|20 781 32.1000|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Option interne pour le variateur Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Autre fusible Siba PN</strong></th></tr>
+<tr><td>P630</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P710</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P800</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P900</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P1000</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P1200</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+</table>
+</div>
 
 **Tableau 10.18 525-690 V, boîtier F, fusibles du circuit intermédiaire du module d'onduleur**
 
@@ -116,36 +123,48 @@ Les fusibles 170M de Bussmann présentés utilisent l'indicateur visuel -/80. Le
 
 ### Fusibles supplémentaires
 
-|**Boîtier**|**Bussmann PN**|**Calibre**|
-|---|---|---|
-|E et F|KTK-4|4 A, 600 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Bussmann PN</strong></th><th><strong>Calibre</strong></th></tr>
+<tr><td>E et F</td><td>KTK-4</td><td>4 A, 600 V</td></tr>
+</table>
+</div>
 
 **Tableau 10.19 Fusible SMPS**
 
-|**Taille/type**|**Bussmann PN**|**LittelFuse**|**Calibre**|
-|---|---|---|---|
-|P355-P400, 525-690 V|KTK-4|–|4 A, 600 V|
-|P315-P800, 380-500 V|–|KLK-15|15 A, 600 V|
-|P500-P1M2, 525-690 V|–|KLK-15|15 A, 600 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille/type</strong></th><th><strong>Bussmann PN</strong></th><th><strong>LittelFuse</strong></th><th><strong>Calibre</strong></th></tr>
+<tr><td>P355-P400, 525-690 V</td><td>KTK-4</td><td>–</td><td>4 A, 600 V</td></tr>
+<tr><td>P315-P800, 380-500 V</td><td>–</td><td>KLK-15</td><td>15 A, 600 V</td></tr>
+<tr><td>P500-P1M2, 525-690 V</td><td>–</td><td>KLK-15</td><td>15 A, 600 V</td></tr>
+</table>
+</div>
 
 **Tableau 10.20 Fusibles de ventilateur**
 
-|**Fusible**|**Taille/type**|**Bussmann PN**|**Calibre**|**Fusibles de remplacement**|
-|---|---|---|---|---|
-|2,5-4,0 A|P450-P800, 380-500 V|LPJ-6 SP ou SPI|6 A, 600 V|Tout élément double classe<br>J répertorié, retard, 6 A|
-||P630-P1M2, 525-690 V|LPJ-10 SP ou SPI|10 A, 600 V|Tout élément double classe<br>J répertorié, retard, 10 A|
-|4,0-6,3 A|P450-P800, 380-500 V|LPJ-10 SP ou SPI|10 A, 600 V|Tout élément double classe<br>J répertorié, retard, 10 A|
-||P630-P1M2, 525-690 V|LPJ-15 SP ou SPI|15 A, 600 V|Tout élément double classe<br>J répertorié, retard, 15 A|
-|6,3-10 A|P450-P800, 380-500 V|LPJ-15 SP ou SPI|15 A, 600 V|Tout élément double classe<br>J répertorié, retard, 15 A|
-||P630-P1M2, 525-690 V|LPJ-20 SP ou SPI|20 A, 600 V|Tout élément double classe<br>J répertorié, retard, 20 A|
-|10-16 A|P450-P800, 380-500 V|LPJ-25 SP ou SPI|25 A, 600 V|Tout élément double classe<br>J répertorié, retard, 25 A|
-||P630-P1M2, 525-690 V|LPJ-20 SP ou SPI|20 A, 600 V|Tout élément double classe<br>J répertorié, retard, 20 A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fusible</strong></th><th><strong>Taille/type</strong></th><th><strong>Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Fusibles de remplacement</strong></th></tr>
+<tr><td rowspan="2">2,5-4,0 A</td><td>P450-P800, 380-500 V</td><td>LPJ-6 SP ou SPI</td><td>6 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 6 A</td></tr>
+<tr><td>P630-P1M2, 525-690 V</td><td>LPJ-10 SP ou SPI</td><td>10 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 10 A</td></tr>
+<tr><td rowspan="2">4,0-6,3 A</td><td>P450-P800, 380-500 V</td><td>LPJ-10 SP ou SPI</td><td>10 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 10 A</td></tr>
+<tr><td>P630-P1M2, 525-690 V</td><td>LPJ-15 SP ou SPI</td><td>15 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 15 A</td></tr>
+<tr><td rowspan="2">6,3-10 A</td><td>P450-P800, 380-500 V</td><td>LPJ-15 SP ou SPI</td><td>15 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 15 A</td></tr>
+<tr><td>P630-P1M2, 525-690 V</td><td>LPJ-20 SP ou SPI</td><td>20 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 20 A</td></tr>
+<tr><td rowspan="2">10-16 A</td><td>P450-P800, 380-500 V</td><td>LPJ-25 SP ou SPI</td><td>25 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 25 A</td></tr>
+<tr><td>P630-P1M2, 525-690 V</td><td>LPJ-20 SP ou SPI</td><td>20 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 20 A</td></tr>
+</table>
+</div>
 
 **Tableau 10.21 Fusibles de contrôleurs de moteur manuels**
 
-|**Boîtier**|**Bussmann PN**|**Calibre**|**Fusibles de remplacement**|
-|---|---|---|---|
-|F|LPJ-30 SP ou SPI|30 A, 600 V|Tout élément double classe J répertorié, retard, 30 A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Bussmann PN</strong></th><th><strong>Calibre</strong></th><th><strong>Fusibles de remplacement</strong></th></tr>
+<tr><td>F</td><td>LPJ-30 SP ou SPI</td><td>30 A, 600 V</td><td>Tout élément double classe J répertorié, retard, 30 A</td></tr>
+</table>
+</div>
 
 **Tableau 10.22 Fusible de borne protégée par fusible 30 A**
 
@@ -167,70 +186,85 @@ Les fusibles 170M de Bussmann présentés utilisent l'indicateur visuel -/80. Le
 
 L'utilisation des fusibles suivants convient sur un circuit capable de délivrer 100 000 Arms (symétriques), 240 V, 480 V, 500 V ou 600 V en fonction de la tension nominale du variateur. Avec des fusibles adaptés, le courant nominal de court-circuit du variateur (SCCR) s'élève à 100000 Arms.
 
-|**Modèle**|**Taille de**<br>**boîtier**|**Calibre**||**Bussmann P/N**|**Spare**<br>**Bussmann P/N**|**Perte de puiss**<br>**fusib**|**ance estimée du**<br>**le [W]**|
-|---|---|---|---|---|---|---|---|
-|||**[V] (UL)**|**[A]**|||**400 V**|**460 V**|
-|P250|F8-F9|700|700|170M4017|176F8591|25|19|
-|P315|F8-F9|700|700|170M4017|176F8591|30|22|
-|P355|F8-F9|700|700|170M4017|176F8591|38|29|
-|P400|F8-F9|700|700|170M4017|176F8591|3500|2800|
-|P450|F10-F11|700|900|170M6013|176F8592|3940|4925|
-|P500|F10-F11|700|900|170M6013|176F8592|2625|2100|
-|P560|F10-F11|700|900|170M6013|176F8592|3940|4925|
-|P630|F10-F11|700|1500|170M6018|176F8592|45|34|
-|P710|F12-F13|700|1500|170M6018|176F9181|60|45|
-|P800|F12-F13|700|1500|170M6018|176F9181|83|63|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Taille de boîtier</strong></th><th colspan="2"><strong>Calibre</strong></th><th><strong>Bussmann P/N</strong></th><th><strong>Spare Bussmann P/N</strong></th><th colspan="2"><strong>Perte de puissance estimée du fusible [W]</strong></th></tr>
+<tr><td></td><td></td><td><strong>[V] (UL)</strong></td><td><strong>[A]</strong></td><td></td><td></td><td><strong>400 V</strong></td><td><strong>460 V</strong></td></tr>
+<tr><td>P250</td><td>F8-F9</td><td>700</td><td>700</td><td>170M4017</td><td>176F8591</td><td>25</td><td>19</td></tr>
+<tr><td>P315</td><td>F8-F9</td><td>700</td><td>700</td><td>170M4017</td><td>176F8591</td><td>30</td><td>22</td></tr>
+<tr><td>P355</td><td>F8-F9</td><td>700</td><td>700</td><td>170M4017</td><td>176F8591</td><td>38</td><td>29</td></tr>
+<tr><td>P400</td><td>F8-F9</td><td>700</td><td>700</td><td>170M4017</td><td>176F8591</td><td>3500</td><td>2800</td></tr>
+<tr><td>P450</td><td>F10-F11</td><td>700</td><td>900</td><td>170M6013</td><td>176F8592</td><td>3940</td><td>4925</td></tr>
+<tr><td>P500</td><td>F10-F11</td><td>700</td><td>900</td><td>170M6013</td><td>176F8592</td><td>2625</td><td>2100</td></tr>
+<tr><td>P560</td><td>F10-F11</td><td>700</td><td>900</td><td>170M6013</td><td>176F8592</td><td>3940</td><td>4925</td></tr>
+<tr><td>P630</td><td>F10-F11</td><td>700</td><td>1500</td><td>170M6018</td><td>176F8592</td><td>45</td><td>34</td></tr>
+<tr><td>P710</td><td>F12-F13</td><td>700</td><td>1500</td><td>170M6018</td><td>176F9181</td><td>60</td><td>45</td></tr>
+<tr><td>P800</td><td>F12-F13</td><td>700</td><td>1500</td><td>170M6018</td><td>176F9181</td><td>83</td><td>63</td></tr>
+</table>
+</div>
 
 **Tableau 10.26 Fusibles secteur, 380-500 V**
 
-|**Modèle**|**Taille de**<br>**boîtier**|**Calibre**||**Bussmann P/N**|**Spare**<br>**Bussmann P/N**|**Perte de puissa**<br>**fusib**|**nce estimée du**<br>**le [W]**|
-|---|---|---|---|---|---|---|---|
-|||**[V] (UL)**|**[A]**|||**600 V**|**690 V**|
-|P355|F8-F9|700|630|170M4016|176F8335|13|10|
-|P400|F8-F9|700|630|170M4016|176F8335|17|13|
-|P500|F8-F9|700|630|170M4016|176F8335|22|16|
-|P560|F8-F9|700|630|170M4016|176F8335|24|18|
-|P630|F10-F11|700|900|170M6013|176F8592|26|20|
-|P710|F10-F11|700|900|170M6013|176F8592|35|27|
-|P800|F10-F11|700|900|170M6013|176F8592|44|33|
-|P900|F12-F13|700|1500|170M6018|176F9181|26|20|
-|P1M0|F12-F13|700|1500|170M6018|176F9181|37|28|
-|P1M2|F12-F13|700|1500|170M6018|176F9181|47|36|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Taille de boîtier</strong></th><th colspan="2"><strong>Calibre</strong></th><th><strong>Bussmann P/N</strong></th><th><strong>Spare Bussmann P/N</strong></th><th colspan="2"><strong>Perte de puissance estimée du fusible [W]</strong></th></tr>
+<tr><td></td><td></td><td><strong>[V] (UL)</strong></td><td><strong>[A]</strong></td><td></td><td></td><td><strong>600 V</strong></td><td><strong>690 V</strong></td></tr>
+<tr><td>P355</td><td>F8-F9</td><td>700</td><td>630</td><td>170M4016</td><td>176F8335</td><td>13</td><td>10</td></tr>
+<tr><td>P400</td><td>F8-F9</td><td>700</td><td>630</td><td>170M4016</td><td>176F8335</td><td>17</td><td>13</td></tr>
+<tr><td>P500</td><td>F8-F9</td><td>700</td><td>630</td><td>170M4016</td><td>176F8335</td><td>22</td><td>16</td></tr>
+<tr><td>P560</td><td>F8-F9</td><td>700</td><td>630</td><td>170M4016</td><td>176F8335</td><td>24</td><td>18</td></tr>
+<tr><td>P630</td><td>F10-F11</td><td>700</td><td>900</td><td>170M6013</td><td>176F8592</td><td>26</td><td>20</td></tr>
+<tr><td>P710</td><td>F10-F11</td><td>700</td><td>900</td><td>170M6013</td><td>176F8592</td><td>35</td><td>27</td></tr>
+<tr><td>P800</td><td>F10-F11</td><td>700</td><td>900</td><td>170M6013</td><td>176F8592</td><td>44</td><td>33</td></tr>
+<tr><td>P900</td><td>F12-F13</td><td>700</td><td>1500</td><td>170M6018</td><td>176F9181</td><td>26</td><td>20</td></tr>
+<tr><td>P1M0</td><td>F12-F13</td><td>700</td><td>1500</td><td>170M6018</td><td>176F9181</td><td>37</td><td>28</td></tr>
+<tr><td>P1M2</td><td>F12-F13</td><td>700</td><td>1500</td><td>170M6018</td><td>176F9181</td><td>47</td><td>36</td></tr>
+</table>
+</div>
 
 **Tableau 10.27 Fusibles secteur, 525-690 V**
 
 <span id="page-177"></span>
 
-|**Modèle**|**Bussmann PN**<sup>**1)**</sup>|**Calibre**|**Siba**|
-|---|---|---|---|
-|P450|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P500|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P560|170M6467|1 400 A, 700 V|20 681 32.1400|
-|P630|170M6467|1 400 A, 700 V|20 681 32.1400|
-|P710|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P800|170M6467|1 400 A, 700 V|20 681 32.1400|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Bussmann PN<sup>1)</sup></strong></th><th><strong>Calibre</strong></th><th><strong>Siba</strong></th></tr>
+<tr><td>P450</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P500</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P560</td><td>170M6467</td><td>1 400 A, 700 V</td><td>20 681 32.1400</td></tr>
+<tr><td>P630</td><td>170M6467</td><td>1 400 A, 700 V</td><td>20 681 32.1400</td></tr>
+<tr><td>P710</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P800</td><td>170M6467</td><td>1 400 A, 700 V</td><td>20 681 32.1400</td></tr>
+</table>
+</div>
 
 **Tableau 10.28 Fusibles du circuit intermédiaire du module d'onduleur, 380-500 V**
 
-|**Modèle**|**Bussmann PN**<sup>**1)**</sup>|**Calibre**|**Siba**|
-|---|---|---|---|
-|P630|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P710|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P800|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P900|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P1M0|170M8611|1 100 A, 1 000 V|20 781 32.1000|
-|P1M2|170M8611|1 100 A, 1 000 V|20 781 32.1000|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Bussmann PN<sup>1)</sup></strong></th><th><strong>Calibre</strong></th><th><strong>Siba</strong></th></tr>
+<tr><td>P630</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P710</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P800</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P900</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P1M0</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+<tr><td>P1M2</td><td>170M8611</td><td>1 100 A, 1 000 V</td><td>20 781 32.1000</td></tr>
+</table>
+</div>
 
 **Tableau 10.29 Fusibles du circuit intermédiaire du module d'onduleur, 525-690 V**
 
 1) Les fusibles 170M de Bussmann présentés utilisent l'indicateur visuel -/80. Les fusibles avec indicateur -TN/80 Type T, -/110 ou TN/110 Type T de même taille et même intensité peuvent être remplacés pour un usage externe. Pour respecter les exigences UL, utiliser les fusibles répertoriés d'au moins 500 V UL avec courant nominal associé.
 
-|**Boîtier**|**Modèles**|**Type**|**Réglages de disjoncteur par défaut**||
-|---|---|---|---|---|
-||||**Niveau de déclenchement [A]**|**Temps [s]**|
-|F3|380-500 V, modèle : P450<br>525-690 V, modèle : P630-P710|Merlin Gerin<br>NPJF36120U31AABSCYP|1200|0,5|
-|F3|380-500 V, modèle : P500-P630<br>525-690 V, modèle : P800|Merlin Gerin<br>NRJF36200U31AABSCYP|2000|0,5|
-|F4|380-500 V, modèle : P710<br>525-690 V, modèle : P900-P1M2|Merlin Gerin<br>NRJF36200U31AABSCYP|2000|0,5|
-|F4|380-500 V, modèle : P800|Merlin Gerin<br>NRJF36250U31AABSCYP|2500|0,5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Modèles</strong></th><th><strong>Type</strong></th><th colspan="2"><strong>Réglages de disjoncteur par défaut</strong></th></tr>
+<tr><td></td><td></td><td></td><td><strong>Niveau de déclenchement [A]</strong></td><td><strong>Temps [s]</strong></td></tr>
+<tr><td>F3</td><td>380-500 V, modèle : P450 525-690 V, modèle : P630-P710</td><td>Merlin Gerin NPJF36120U31AABSCYP</td><td>1200</td><td>0,5</td></tr>
+<tr><td>F3</td><td>380-500 V, modèle : P500-P630 525-690 V, modèle : P800</td><td>Merlin Gerin NRJF36200U31AABSCYP</td><td>2000</td><td>0,5</td></tr>
+<tr><td>F4</td><td>380-500 V, modèle : P710 525-690 V, modèle : P900-P1M2</td><td>Merlin Gerin NRJF36200U31AABSCYP</td><td>2000</td><td>0,5</td></tr>
+<tr><td>F4</td><td>380-500 V, modèle : P800</td><td>Merlin Gerin NRJF36250U31AABSCYP</td><td>2500</td><td>0,5</td></tr>
+</table>
+</div>
 
 **Tableau 10.30 Disjoncteurs, F3-F4**

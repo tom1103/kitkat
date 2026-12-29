@@ -6,10 +6,13 @@
 
 Shows the profile specific fieldbus control word.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1335|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1335</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The fieldbus control word is either the PROFIdrive control word or the iC Speed control word described in <u>Control Word. The fieldbus</u> profile is selected with parameter 10.3.1.2 Fieldbus Profile.
 
@@ -17,10 +20,13 @@ The fieldbus control word is either the PROFIdrive control word or the iC Speed 
 
 Shows the fieldbus speed reference.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-32768 — 32767)|
-|---|---|---|---|
-|**Parameter Number:**|1339|**Unit:**|–|
-|**Data Type:**|INT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-32768 — 32767)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1339</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>INT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.27.1.50 Fieldbus Status Word
 
@@ -28,10 +34,13 @@ Shows the profile specific fieldbus status word.
 
 <span id="page-214"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1307|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1307</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The fieldbus status word is either the PROFIdrive status word or the iC Speed status word described in <u>Status Word. The fieldbus profile</u> is selected with parameter 10.3.1.2 Fieldbus Profile.
 
@@ -39,28 +48,37 @@ The fieldbus status word is either the PROFIdrive status word or the iC Speed st
 
 Shows the actual motor speed.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-32768 — 32767)|
-|---|---|---|---|
-|**Parameter Number:**|1308|**Unit:**|–|
-|**Data Type:**|INT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-32768 — 32767)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1308</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>INT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.27.1.54 Fieldbus Speed Reference
 
 Shows the fieldbus speed reference.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1345|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1345</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.27.1.89 Fieldbus Control Word 2
 
 Shows the fieldbus control word 2.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1347|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1347</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The fieldbus control and status words are freely configurable, and specific features can be assigned to the bits.
 
@@ -68,10 +86,13 @@ The fieldbus control and status words are freely configurable, and specific feat
 
 Shows the profile specific fieldbus status word 2.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1344|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1344</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The fieldbus control and status words are freely configurable, and specific features can be assigned to the bits.
 
@@ -79,9 +100,12 @@ The fieldbus control and status words are freely configurable, and specific feat
 
 Shows the fieldbus process reference used in the process controller.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-32768 — 32767)|
-|---|---|---|---|
-|**Parameter Number:**|6046|**Unit:**|–|
-|**Data Type:**|INT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-32768 — 32767)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6046</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>INT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-215"></span>

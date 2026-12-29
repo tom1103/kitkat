@@ -4,21 +4,25 @@
 
 15-00 Heures mises ss tension
 
-|Valeur par défaut :|0 h|Type de paramètre :|Plage, 0 à 2147483647 h|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|74|
-|Type de données :|Uint32|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 h</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647 h</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>74</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le nombre d’heures de fonctionnement du variateur. La valeur est enregistrée à la mise hors tension du variateur.
 
 #### 15-01 Heures fonction.
 
-|Valeur par défaut :|0 h|Type de paramètre :|Plage, 0 à 2147483647 h|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|74|
-|Type de données :|Uint32|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 h</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647 h</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>74</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 <span id="page-385"></span>
 
@@ -26,74 +30,99 @@ Afficher le nombre d’heures de fonctionnement du moteur. Réinitialiser le com
 
 #### 15-02 Compteur kWh
 
-|Valeur par défaut :|0 kWh|Type de paramètre :|Plage, 0 à 2147483647 kWh|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|75|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 kWh</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647 kWh</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>75</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Enregistre la puissance consommée sous forme de valeur moyenne sur une heure. Réinitialiser le compteur dans le paramètre 15-06 Reset comp. kWh.
 
 #### 15-03 Mise sous tension
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le nombre de mises sous tension du variateur.
 
 #### 15-04 Surtemp.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le nombre d’erreurs de température du variateur.
 
 #### 15-05 Surtension
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Indique le nombre de surtensions du variateur.
 
 #### 15-06 Reset comp. kWh
 
-|Valeur par défaut :|[0] Pas de reset|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de reset</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-386"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Pas de reset|Aucun reset du compteur kWh n’est nécessaire.|
-|[1]|Reset compteur|Appuyer sur [OK] pour remettre le compteur kWh à 0 (voir le<br>paramètre 15-02 Compteur kWh). La date de réinitialisation est<br>enregistrée auparamètre 15-28 kWh Counter Reset Time.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de reset</td><td>Aucun reset du compteur kWh n’est nécessaire.</td></tr>
+<tr><td>[1]</td><td>Reset compteur</td><td>Appuyer sur [OK] pour remettre le compteur kWh à 0 (voir le paramètre 15-02 Compteur kWh). La date de réinitialisation est enregistrée au paramètre 15-28 kWh Counter Reset Time.</td></tr>
+</table>
+</div>
 
 15-07 Reset compt. heures de fonction.
 
-|Valeur par défaut :|[0] Pas de reset|Type de paramètre :<br>Option|
-|---|---|---|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Vrai|
-|**Option**|**Nom**|**Description**|
-|[0]*|Pas de reset|Il n’est pas nécessaire de réinitialiser le compteur des heures de<br>fonctionnement et du nombre de démarrages.|
-|[1]|Reset compteur|Pour réinitialiser le compteur d’heures de fonctionnement et le<br>nombre de démarrages, sélectionner[1] Resetet appuyer sur [OK]<br>(voir leparamètre 15-01 Heures fonction.et leparamètre 15-08<br>Nb de démarrages). La date de réinitialisation est enregistrée au<br>paramètre 15-29 Running Hour Reset Time.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de reset</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de reset</td><td>Il n’est pas nécessaire de réinitialiser le compteur des heures de fonctionnement et du nombre de démarrages.</td></tr>
+<tr><td>[1]</td><td>Reset compteur</td><td>Pour réinitialiser le compteur d’heures de fonctionnement et le nombre de démarrages, sélectionner [1] Reset et appuyer sur [OK] (voir le paramètre 15-01 Heures fonction. et le paramètre 15-08 Nb de démarrages). La date de réinitialisation est enregistrée au paramètre 15-29 Running Hour Reset Time.</td></tr>
+</table>
+</div>
 
 #### 15-08 Nb de démarrages
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Indique le nombre de mises sous tension du moteur. Le compteur peut être réinitialisé au paramètre 15-07 Reset compt. heures de fonction. La valeur est enregistrée à la mise hors tension du variateur.
 
@@ -103,184 +132,213 @@ Enregistrement continu de quatre sources de données maximum (paramètre 15-10 S
 
 #### 15-10 Source d’enregistrement
 
-|Valeur par défaut :|[0] Aucun|Type de paramètre :|Option, tableau [4]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Aucun</td><td>Type de paramètre :</td><td>Option, tableau [4]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner les variables à enregistrer.
 
 <span id="page-387"></span>
 
-|**Option**|**Nom**<br>**Description**|
-|---|---|
-|[0]*|Aucun|
-|[15]|Readout: Actual setup|
-|[17]|Active fire mode setup|
-|[1397]|Alert alarm word|
-|[1398]|Alert warning word|
-|[1399]|Alert status word|
-|[1600]|Mot de contrôle|
-|[1601]|Réf. [unité]|
-|[1602]|Réf. [%]|
-|[1603]|Mot d’état|
-|[1610]|Puissance moteur [kW]|
-|[1611]|Puissance moteur[CV]|
-|[1612]|Tension du moteur|
-|[1613]|Fréquence|
-|[1614]|Courant du moteur|
-|[1616]|Couple [Nm]|
-|[1617]|Vitesse moteur [tr/min]|
-|[1618]|Thermique moteur|
-|[1620]|Angle moteur|
-|[1622]|Couple [%]|
-|[1624]|Calibrated Stator Resistance|
-|[1626]|Puissance filtrée[kW]|
-|[1627]|Puissance filtrée[CV]|
-|[1630]|Tension DC bus|
-|[1632]|Puis.Frein. /s|
-|[1633]|Puis.Frein. /2 min|
-|[1634]|Temp. radiateur|
-|[1635]|Thermique onduleur|
-|[1644]|Speed Error [RPM]|
-|[1645]|Motor phase U current|
-|[1646]|Motor phase V current|
-|[1647]|Motor phase W current|
-|[1648]|Speed ref. after ramp [RPM]|
-|[1650]|Réf.externe|
-|[1652]|Signal de retour [Unité]|
-|[1654]|Retour 1 [Unité]|
-|[1655]|Retour 2 [Unité]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Aucun</td><td></td></tr>
+<tr><td>[15]</td><td>Readout: Actual setup</td><td></td></tr>
+<tr><td>[17]</td><td>Active fire mode setup</td><td></td></tr>
+<tr><td>[1397]</td><td>Alert alarm word</td><td></td></tr>
+<tr><td>[1398]</td><td>Alert warning word</td><td></td></tr>
+<tr><td>[1399]</td><td>Alert status word</td><td></td></tr>
+<tr><td>[1600]</td><td>Mot de contrôle</td><td></td></tr>
+<tr><td>[1601]</td><td>Réf. [unité]</td><td></td></tr>
+<tr><td>[1602]</td><td>Réf. [%]</td><td></td></tr>
+<tr><td>[1603]</td><td>Mot d’état</td><td></td></tr>
+<tr><td>[1610]</td><td>Puissance moteur [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Puissance moteur[CV]</td><td></td></tr>
+<tr><td>[1612]</td><td>Tension du moteur</td><td></td></tr>
+<tr><td>[1613]</td><td>Fréquence</td><td></td></tr>
+<tr><td>[1614]</td><td>Courant du moteur</td><td></td></tr>
+<tr><td>[1616]</td><td>Couple [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Vitesse moteur [tr/min]</td><td></td></tr>
+<tr><td>[1618]</td><td>Thermique moteur</td><td></td></tr>
+<tr><td>[1620]</td><td>Angle moteur</td><td></td></tr>
+<tr><td>[1622]</td><td>Couple [%]</td><td></td></tr>
+<tr><td>[1624]</td><td>Calibrated Stator Resistance</td><td></td></tr>
+<tr><td>[1626]</td><td>Puissance filtrée[kW]</td><td></td></tr>
+<tr><td>[1627]</td><td>Puissance filtrée[CV]</td><td></td></tr>
+<tr><td>[1630]</td><td>Tension DC bus</td><td></td></tr>
+<tr><td>[1632]</td><td>Puis.Frein. /s</td><td></td></tr>
+<tr><td>[1633]</td><td>Puis.Frein. /2 min</td><td></td></tr>
+<tr><td>[1634]</td><td>Temp. radiateur</td><td></td></tr>
+<tr><td>[1635]</td><td>Thermique onduleur</td><td></td></tr>
+<tr><td>[1644]</td><td>Speed Error [RPM]</td><td></td></tr>
+<tr><td>[1645]</td><td>Motor phase U current</td><td></td></tr>
+<tr><td>[1646]</td><td>Motor phase V current</td><td></td></tr>
+<tr><td>[1647]</td><td>Motor phase W current</td><td></td></tr>
+<tr><td>[1648]</td><td>Speed ref. after ramp [RPM]</td><td></td></tr>
+<tr><td>[1650]</td><td>Réf.externe</td><td></td></tr>
+<tr><td>[1652]</td><td>Signal de retour [Unité]</td><td></td></tr>
+<tr><td>[1654]</td><td>Retour 1 [Unité]</td><td></td></tr>
+<tr><td>[1655]</td><td>Retour 2 [Unité]</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-388"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1656]|Retour 3 [Unité]||
-|[1659]|Adjusted setpoint||
-|[1660]|Entrée dig.||
-|[1662]|Entrée ANA 53||
-|[1664]|Entrée ANA 54||
-|[1665]|Sortie ANA 42 [mA]||
-|[1666]|Sortie digitale [bin]||
-|[1675]|Entrée ANA X30/11||
-|[1676]|Entrée ANA X30/12||
-|[1677]|Sortie ANA X30/8 [mA]||
-|[1687]|Bus readout alarm/warning||
-|[1690]|Mot d’alarme||
-|[1691]|Mot d’alarme 2||
-|[1692]|Mot d’avertissement||
-|[1693]|Mot d’avertissement 2||
-|[1694]|Mot état élargi||
-|[1695]|Mot état élargi 2||
-|[1697]|Mot d’alarme 3||
-|[1698]|Warning word 3||
-|[1830]|Entrée ANA X42/1||
-|[1831]|Entrée ANA X42/3||
-|[1832]|Entrée ANA X42/5||
-|[1833]|Sortie ANA X42/7 [V]||
-|[1834]|Sortie ANA X42/9 [V]||
-|[1835]|Sortie ANA X42/11 [V]||
-|[1840]|Entrée ANA X49/1||
-|[1841]|Entrée ANA X49/3||
-|[1842]|Entrée ANA X49/5||
-|[1843]|Sortie ANA X49/7||
-|[1844]|Sortie ANA X49/9||
-|[1845]|Sortie ANA X49/11||
-|[1846]|Sortie digit. X49 [bin]||
-|[1850]|Affichage ss capt. [unité]||
-|[1860]|Digital input 2||
-|[1867]|Last warning||
-|[1868]|Last warning count||
-|[3110]|Mot état bipasse||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1656]</td><td>Retour 3 [Unité]</td><td></td></tr>
+<tr><td>[1659]</td><td>Adjusted setpoint</td><td></td></tr>
+<tr><td>[1660]</td><td>Entrée dig.</td><td></td></tr>
+<tr><td>[1662]</td><td>Entrée ANA 53</td><td></td></tr>
+<tr><td>[1664]</td><td>Entrée ANA 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Sortie ANA 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Sortie digitale [bin]</td><td></td></tr>
+<tr><td>[1675]</td><td>Entrée ANA X30/11</td><td></td></tr>
+<tr><td>[1676]</td><td>Entrée ANA X30/12</td><td></td></tr>
+<tr><td>[1677]</td><td>Sortie ANA X30/8 [mA]</td><td></td></tr>
+<tr><td>[1687]</td><td>Bus readout alarm/warning</td><td></td></tr>
+<tr><td>[1690]</td><td>Mot d’alarme</td><td></td></tr>
+<tr><td>[1691]</td><td>Mot d’alarme 2</td><td></td></tr>
+<tr><td>[1692]</td><td>Mot d’avertissement</td><td></td></tr>
+<tr><td>[1693]</td><td>Mot d’avertissement 2</td><td></td></tr>
+<tr><td>[1694]</td><td>Mot état élargi</td><td></td></tr>
+<tr><td>[1695]</td><td>Mot état élargi 2</td><td></td></tr>
+<tr><td>[1697]</td><td>Mot d’alarme 3</td><td></td></tr>
+<tr><td>[1698]</td><td>Warning word 3</td><td></td></tr>
+<tr><td>[1830]</td><td>Entrée ANA X42/1</td><td></td></tr>
+<tr><td>[1831]</td><td>Entrée ANA X42/3</td><td></td></tr>
+<tr><td>[1832]</td><td>Entrée ANA X42/5</td><td></td></tr>
+<tr><td>[1833]</td><td>Sortie ANA X42/7 [V]</td><td></td></tr>
+<tr><td>[1834]</td><td>Sortie ANA X42/9 [V]</td><td></td></tr>
+<tr><td>[1835]</td><td>Sortie ANA X42/11 [V]</td><td></td></tr>
+<tr><td>[1840]</td><td>Entrée ANA X49/1</td><td></td></tr>
+<tr><td>[1841]</td><td>Entrée ANA X49/3</td><td></td></tr>
+<tr><td>[1842]</td><td>Entrée ANA X49/5</td><td></td></tr>
+<tr><td>[1843]</td><td>Sortie ANA X49/7</td><td></td></tr>
+<tr><td>[1844]</td><td>Sortie ANA X49/9</td><td></td></tr>
+<tr><td>[1845]</td><td>Sortie ANA X49/11</td><td></td></tr>
+<tr><td>[1846]</td><td>Sortie digit. X49 [bin]</td><td></td></tr>
+<tr><td>[1850]</td><td>Affichage ss capt. [unité]</td><td></td></tr>
+<tr><td>[1860]</td><td>Digital input 2</td><td></td></tr>
+<tr><td>[1867]</td><td>Last warning</td><td></td></tr>
+<tr><td>[1868]</td><td>Last warning count</td><td></td></tr>
+<tr><td>[3110]</td><td>Mot état bipasse</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-389"></span>
 
 #### 15-11 Intervalle d’enregistrement
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,000 à 0,000, tableau [4]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|-3|
-|Type de données :|Time diff wo DateID[4]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,000 à 0,000, tableau [4]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Time diff wo DateID[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’intervalle en millisecondes entre deux échantillons de variable à enregistrer.
 
 #### 15-12 Événement déclencheur
 
-|Valeur par défaut :|[0] Faux|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Faux</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’événement déclencheur. En cas d’événement déclencheur, une fenêtre s’ouvre pour geler le journal. Le journal conserve alors un pourcentage spécifié d’échantillons avant l’événement déclencheur (paramètre 15-14 Échantillons avant déclenchement).
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Faux||
-|[1]|Vrai||
-|[2]|Fonctionne||
-|[3]|Dans la gamme||
-|[4]|Sur référence||
-|[5]|Limite couple||
-|[6]|Limite courant||
-|[7]|Hors gamme courant||
-|[8]|I inf. basse||
-|[9]|I sup. haute||
-|[10]|Hors plage de vitesse||
-|[11]|Vitesse inf. basse||
-|[12]|Vitesse sup. haute||
-|[13]|Hors gamme retour||
-|[14]|Inf.retour bas||
-|[15]|Sup.retour haut||
-|[16]|Avertis.thermiq.||
-|[17]|Tens.sect.horsplage||
-|[18]|Inversion||
-|[19]|Avertissement||
-|[20]|Alarme (arrêt)||
-|[21]|Alarme (verrouillée)||
-|[22]|Comparateur 0||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Faux</td><td></td></tr>
+<tr><td>[1]</td><td>Vrai</td><td></td></tr>
+<tr><td>[2]</td><td>Fonctionne</td><td></td></tr>
+<tr><td>[3]</td><td>Dans la gamme</td><td></td></tr>
+<tr><td>[4]</td><td>Sur référence</td><td></td></tr>
+<tr><td>[5]</td><td>Limite couple</td><td></td></tr>
+<tr><td>[6]</td><td>Limite courant</td><td></td></tr>
+<tr><td>[7]</td><td>Hors gamme courant</td><td></td></tr>
+<tr><td>[8]</td><td>I inf. basse</td><td></td></tr>
+<tr><td>[9]</td><td>I sup. haute</td><td></td></tr>
+<tr><td>[10]</td><td>Hors plage de vitesse</td><td></td></tr>
+<tr><td>[11]</td><td>Vitesse inf. basse</td><td></td></tr>
+<tr><td>[12]</td><td>Vitesse sup. haute</td><td></td></tr>
+<tr><td>[13]</td><td>Hors gamme retour</td><td></td></tr>
+<tr><td>[14]</td><td>Inf.retour bas</td><td></td></tr>
+<tr><td>[15]</td><td>Sup.retour haut</td><td></td></tr>
+<tr><td>[16]</td><td>Avertis.thermiq.</td><td></td></tr>
+<tr><td>[17]</td><td>Tens.sect.horsplage</td><td></td></tr>
+<tr><td>[18]</td><td>Inversion</td><td></td></tr>
+<tr><td>[19]</td><td>Avertissement</td><td></td></tr>
+<tr><td>[20]</td><td>Alarme (arrêt)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarme (verrouillée)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparateur 0</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-390"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[23]|Comparateur 1||
-|[24]|Comparateur 2||
-|[25]|Comparateur 3||
-|[26]|Règle logique 0||
-|[27]|Règle logique 1||
-|[28]|Règle logique 2||
-|[29]|Règle logique 3||
-|[33]|Entrée dig. DI18||
-|[34]|Entrée dig. DI19||
-|[35]|Entrée dig. DI27||
-|[36]|Entrée dig. DI29||
-|[37]|Entrée dig. DI32||
-|[38]|Entrée dig. DI33||
-|[50]|Comparateur 4||
-|[51]|Comparateur 5||
-|[60]|Règle logique 4||
-|[61]|Règle logique 5||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[23]</td><td>Comparateur 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparateur 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparateur 3</td><td></td></tr>
+<tr><td>[26]</td><td>Règle logique 0</td><td></td></tr>
+<tr><td>[27]</td><td>Règle logique 1</td><td></td></tr>
+<tr><td>[28]</td><td>Règle logique 2</td><td></td></tr>
+<tr><td>[29]</td><td>Règle logique 3</td><td></td></tr>
+<tr><td>[33]</td><td>Entrée dig. DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Entrée dig. DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Entrée dig. DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Entrée dig. DI29</td><td></td></tr>
+<tr><td>[37]</td><td>Entrée dig. DI32</td><td></td></tr>
+<tr><td>[38]</td><td>Entrée dig. DI33</td><td></td></tr>
+<tr><td>[50]</td><td>Comparateur 4</td><td></td></tr>
+<tr><td>[51]</td><td>Comparateur 5</td><td></td></tr>
+<tr><td>[60]</td><td>Règle logique 4</td><td></td></tr>
+<tr><td>[61]</td><td>Règle logique 5</td><td></td></tr>
+</table>
+</div>
 
 #### 15-13 Mode Enregistrement
 
-|Valeur par défaut :|[0] Toujours enregistrer|Type de paramètre :<br>Option|
-|---|---|---|
-|Process :|2 process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Vrai|
-|**Option**|**Nom**|**Description**|
-|[0]*|Toujours enregistrer|Sélectionner [0] Toujours enregistrer pour un enregistrement<br>continu.|
-|[1]|Enr.au déclenchement|Sélectionner[1] Enr.au déclenchementpour démarrer et arrêter<br>l’enregistrement sous conditions à l’aide duparamètre 15-12<br>Événement déclencheuret duparamètre 15-14 Échantillons avant<br>déclenchement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Toujours enregistrer</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Toujours enregistrer</td><td>Sélectionner [0] Toujours enregistrer pour un enregistrement continu.</td></tr>
+<tr><td>[1]</td><td>Enr.au déclenchement</td><td>Sélectionner [1] Enr.au déclenchement pour démarrer et arrêter l’enregistrement sous conditions à l’aide du paramètre 15-12 Événement déclencheur et du paramètre 15-14 Échantillons avant déclenchement.</td></tr>
+</table>
+</div>
 
 #### 15-14 Échantillons avant déclenchement
 
-|Valeur par défaut :|50|Type de paramètre :|Plage, 0 à 100|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>50</td><td>Type de paramètre :</td><td>Plage, 0 à 100</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le pourcentage de tous les échantillons avant l’événement déclencheur, lesquels doivent être enregistrés dans le journal. Voir également le paramètre 15-12 Événement déclencheur et le paramètre 15-13 Mode Enregistrement.
 
@@ -288,116 +346,134 @@ Saisir le pourcentage de tous les échantillons avant l’événement déclenche
 
 #### 15-15 Info Message: "Service Log Full"
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher le journal d’entretien. En activant ce paramètre, un message texte s’affiche dans le variateur lorsque le journal d’entretien est plein : _Clear logs, Service log full: 28 [M26]_ . Le message recommande d’effacer le journal.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé||
-|[1]|Activé|Activer le message.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Activer le message.</td></tr>
+</table>
+</div>
 
 15-17 Service Log Trigger Alarm
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0=Inactif à 9999|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0=Inactif à 9999</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le numéro d’alarme qui déclenche l’écriture du journal d’entretien dans la mémoire flash. Par défaut, le journal d’entretien enregistre les données spécifiques au moteur pendant les alarmes liées au moteur. En utilisant les paramètres de ligne d’affichage 0-20 Affich. ligne 1.1 petit, 0-21 Affich. ligne 1.2 petitet 0-22 Affich. ligne 1.3 petit avec le paramètre actuel, le journal d’entretien peut être configuré pour des événements d’enregistrement de données personnalisés.
 
 #### 15-18 Service Log Trigger SLC
 
-|Valeur par défaut :|[0] Faux|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Faux</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Le journal d’entretien peut être utilisé pour le dépannage. Les opérandes du SLC déclenchent le journal d’entretien lorsqu’un événement se produit. Le nombre maximum de journaux d’entretien est de 24. Pour effacer les journaux d’entretien, utiliser le paramètre 14-22 Mod. exploitation suivi d’un cycle de puissance.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Faux||
-|[18]|Inversion||
-|[19]|Avertissement||
-|[22]|Comparateur 0||
-|[23]|Comparateur 1||
-|[24]|Comparateur 2||
-|[25]|Comparateur 3||
-|[26]|Règle logique 0||
-|[27]|Règle logique 1||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Faux</td><td></td></tr>
+<tr><td>[18]</td><td>Inversion</td><td></td></tr>
+<tr><td>[19]</td><td>Avertissement</td><td></td></tr>
+<tr><td>[22]</td><td>Comparateur 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparateur 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparateur 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparateur 3</td><td></td></tr>
+<tr><td>[26]</td><td>Règle logique 0</td><td></td></tr>
+<tr><td>[27]</td><td>Règle logique 1</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-392"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[28]|Règle logique 2||
-|[29]|Règle logique 3||
-|[30]|Temporisation 0||
-|[31]|Temporisation 1||
-|[32]|Temporisation 2||
-|[33]|Entrée dig. DI18||
-|[34]|Entrée dig. DI19||
-|[35]|Entrée dig. DI27||
-|[36]|Entrée dig. DI29||
-|[37]|Entrée dig. DI32||
-|[38]|Entrée dig. DI33||
-|[50]|Comparateur 4||
-|[51]|Comparateur 5||
-|[60]|Règle logique 4||
-|[61]|Règle logique 5||
-|[70]|Temporisation 3||
-|[71]|Temporisation 4||
-|[72]|Temporisation 5||
-|[73]|Temporisation 6||
-|[74]|Temporisation 7||
-|[90]|Mode variateur ECB||
-|[91]|Mode bipasse ECB||
-|[94]|RS Flipflop 0||
-|[95]|RS Flipflop 1||
-|[96]|RS Flipflop 2||
-|[97]|RS Flipflop 3||
-|[98]|RS Flipflop 4||
-|[99]|RS Flipflop 5||
-|[100]|RS Flipflop 6||
-|[101]|RS Flipflop 7||
-|[144]|Pressure 1 low||
-|[145]|Pressure 2 low||
-|[146]|Pressure 3 low||
-|[147]|Pressure 4 low||
-|[148]|Pressure 1 high||
-|[149]|Pressure 2 high||
-|[150]|Pressure 3 high||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[28]</td><td>Règle logique 2</td><td></td></tr>
+<tr><td>[29]</td><td>Règle logique 3</td><td></td></tr>
+<tr><td>[30]</td><td>Temporisation 0</td><td></td></tr>
+<tr><td>[31]</td><td>Temporisation 1</td><td></td></tr>
+<tr><td>[32]</td><td>Temporisation 2</td><td></td></tr>
+<tr><td>[33]</td><td>Entrée dig. DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Entrée dig. DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Entrée dig. DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Entrée dig. DI29</td><td></td></tr>
+<tr><td>[37]</td><td>Entrée dig. DI32</td><td></td></tr>
+<tr><td>[38]</td><td>Entrée dig. DI33</td><td></td></tr>
+<tr><td>[50]</td><td>Comparateur 4</td><td></td></tr>
+<tr><td>[51]</td><td>Comparateur 5</td><td></td></tr>
+<tr><td>[60]</td><td>Règle logique 4</td><td></td></tr>
+<tr><td>[61]</td><td>Règle logique 5</td><td></td></tr>
+<tr><td>[70]</td><td>Temporisation 3</td><td></td></tr>
+<tr><td>[71]</td><td>Temporisation 4</td><td></td></tr>
+<tr><td>[72]</td><td>Temporisation 5</td><td></td></tr>
+<tr><td>[73]</td><td>Temporisation 6</td><td></td></tr>
+<tr><td>[74]</td><td>Temporisation 7</td><td></td></tr>
+<tr><td>[90]</td><td>Mode variateur ECB</td><td></td></tr>
+<tr><td>[91]</td><td>Mode bipasse ECB</td><td></td></tr>
+<tr><td>[94]</td><td>RS Flipflop 0</td><td></td></tr>
+<tr><td>[95]</td><td>RS Flipflop 1</td><td></td></tr>
+<tr><td>[96]</td><td>RS Flipflop 2</td><td></td></tr>
+<tr><td>[97]</td><td>RS Flipflop 3</td><td></td></tr>
+<tr><td>[98]</td><td>RS Flipflop 4</td><td></td></tr>
+<tr><td>[99]</td><td>RS Flipflop 5</td><td></td></tr>
+<tr><td>[100]</td><td>RS Flipflop 6</td><td></td></tr>
+<tr><td>[101]</td><td>RS Flipflop 7</td><td></td></tr>
+<tr><td>[144]</td><td>Pressure 1 low</td><td></td></tr>
+<tr><td>[145]</td><td>Pressure 2 low</td><td></td></tr>
+<tr><td>[146]</td><td>Pressure 3 low</td><td></td></tr>
+<tr><td>[147]</td><td>Pressure 4 low</td><td></td></tr>
+<tr><td>[148]</td><td>Pressure 1 high</td><td></td></tr>
+<tr><td>[149]</td><td>Pressure 2 high</td><td></td></tr>
+<tr><td>[150]</td><td>Pressure 3 high</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-393"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[151]|Pressure 4 high||
-|[228]|Comparator 6||
-|[229]|Comparator 7||
-|[230]|Comparator 8||
-|[231]|Comparator 9||
-|[232]|Logic Rule 6||
-|[233]|Logic Rule 7||
-|[234]|Logic Rule 8||
-|[235]|Logic Rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
-|[238]|RS Flipflop 8||
-|[239]|RS Flipflop 9||
-|[240]|Sortie digitale A||
-|[241]|Sortie digitale B||
-|[242]|Sortie digitale contr. logique avancé C||
-|[243]|Sortie digitale contr. logique avancé D||
-|[244]|Sortie digitale contr. logique avancé E||
-|[245]|Sortie digitale contr. logique avancé F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[151]</td><td>Pressure 4 high</td><td></td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td></td></tr>
+<tr><td>[230]</td><td>Comparator 8</td><td></td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td></td></tr>
+<tr><td>[232]</td><td>Logic Rule 6</td><td></td></tr>
+<tr><td>[233]</td><td>Logic Rule 7</td><td></td></tr>
+<tr><td>[234]</td><td>Logic Rule 8</td><td></td></tr>
+<tr><td>[235]</td><td>Logic Rule 9</td><td></td></tr>
+<tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
+<tr><td>[237]</td><td>SL time-out 9</td><td></td></tr>
+<tr><td>[238]</td><td>RS Flipflop 8</td><td></td></tr>
+<tr><td>[239]</td><td>RS Flipflop 9</td><td></td></tr>
+<tr><td>[240]</td><td>Sortie digitale A</td><td></td></tr>
+<tr><td>[241]</td><td>Sortie digitale B</td><td></td></tr>
+<tr><td>[242]</td><td>Sortie digitale contr. logique avancé C</td><td></td></tr>
+<tr><td>[243]</td><td>Sortie digitale contr. logique avancé D</td><td></td></tr>
+<tr><td>[244]</td><td>Sortie digitale contr. logique avancé E</td><td></td></tr>
+<tr><td>[245]</td><td>Sortie digitale contr. logique avancé F</td><td></td></tr>
+</table>
+</div>
 
 ## 6.17.3 Journal d’entretien
 
@@ -411,28 +487,33 @@ Le fichier journal d’entretien correspondant peut ensuite être analysé dans 
 
 **Tableau 44: Alarmes déclenchant l’enregistrement d’une entrée de journal d’entretien**
 
-|**Alarme**|**Données de journal des alarmes**|**Paramètre**|
-|---|---|---|
-|1|Heure du déclenchement (1 des valeurs) :<br>l<br>RTC prioritaire (le cas échéant).|Paramètre 0-89 Lecture date et heureou<br>paramètre 15-32 Journal alarme : heure|
-||l<br>Heure de fonctionnement prioritaire (si<br>la RTC n’est pas disponible).||
-|2|Code d’alarme|Les paramètres 15-30 Journal alarme : code|
-|3|Fréquence|Paramètre 16-13 Fréquence moteur|
-|4|Vitesse [tr/min]|Paramètre 16-17 Vitesse moteur [tr/min]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Alarme</strong></th><th><strong>Données de journal des alarmes</strong></th><th><strong>Paramètre</strong></th></tr>
+<tr><td>1</td><td>Heure du déclenchement (1 des valeurs) :<br>• RTC prioritaire (le cas échéant).<br>• Heure de fonctionnement prioritaire (si la RTC n’est pas disponible).</td><td>Paramètre 0-89 Lecture date et heure ou paramètre 15-32 Journal alarme : heure</td></tr>
+<tr><td>2</td><td>Code d’alarme</td><td>Les paramètres 15-30 Journal alarme : code</td></tr>
+<tr><td>3</td><td>Fréquence</td><td>Paramètre 16-13 Fréquence moteur</td></tr>
+<tr><td>4</td><td>Vitesse [tr/min]</td><td>Paramètre 16-17 Vitesse moteur [tr/min]</td></tr>
+</table>
+</div>
 
 <span id="page-394"></span>
 
 **Tableau 44: Alarmes déclenchant l’enregistrement d’une entrée de journal d’entretien -** (suite)
 
-|**Alarme**|**Données de journal des alarmes**|**Paramètre**|
-|---|---|---|
-|5|Référence %|Paramètre 16-02 Réf. %|
-|7|Tension du bus CC|Paramètre 16-30 Tension DC Bus|
-|9|Motor phase U current|Paramètre 16-45 Motor Phase U Current|
-|10|Motor phase V current|Paramètre 16-46 Motor Phase V Current|
-|11|Motor phase W current|Paramètre 16-47 Motor Phase W Current|
-|12|Tension phase moteur|Paramètre 16-12 Tension moteur|
-|15|Mot de contrôle|Paramètre 16-00 Mot contrôle|
-|16|Mot d’état|Paramètre 16-03 Mot état|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Alarme</strong></th><th><strong>Données de journal des alarmes</strong></th><th><strong>Paramètre</strong></th></tr>
+<tr><td>5</td><td>Référence %</td><td>Paramètre 16-02 Réf. %</td></tr>
+<tr><td>7</td><td>Tension du bus CC</td><td>Paramètre 16-30 Tension DC Bus</td></tr>
+<tr><td>9</td><td>Motor phase U current</td><td>Paramètre 16-45 Motor Phase U Current</td></tr>
+<tr><td>10</td><td>Motor phase V current</td><td>Paramètre 16-46 Motor Phase V Current</td></tr>
+<tr><td>11</td><td>Motor phase W current</td><td>Paramètre 16-47 Motor Phase W Current</td></tr>
+<tr><td>12</td><td>Tension phase moteur</td><td>Paramètre 16-12 Tension moteur</td></tr>
+<tr><td>15</td><td>Mot de contrôle</td><td>Paramètre 16-00 Mot contrôle</td></tr>
+<tr><td>16</td><td>Mot d’état</td><td>Paramètre 16-03 Mot état</td></tr>
+</table>
+</div>
 
 Les arrêts/alarmes dépendant des applications, comme Safe Torque Off (STO), ne déclenchent pas l’enregistrement d’une entrée de journal d’entretien.
 
@@ -450,19 +531,22 @@ Pour activer l’horodatage en temps réel (RTC), utiliser le module d’horloge
 
 **Tableau 45: Canaux enregistrés**
 
-|**Invitation à émettre**|**Couleur**|**Nom**|
-|---|---|---|
-|CH 1|Gris clair|Fréquence|
-|CH 2|Gris foncé|Vitesse moteur [tr/min]|
-|CH 3|Rouge|Réf. [%]|
-|CH 4|Orange|Tension du bus CC|
-|CH 5|Jaune|Courant du moteur|
-|CH 6|Kaki|Tension du moteur|
-|CH 7|Vert clair|Mot de contrôle|
-|CH 8|Bleu clair|Mot d’état|
-|CH 9|Bleu foncé|[20] Heures mises ss tension|
-|CH 10|Violet|[21] Heures fonction.|
-|CH 11|Magenta|[22] Compteur kWh|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Invitation à émettre</strong></th><th><strong>Couleur</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>CH 1</td><td>Gris clair</td><td>Fréquence</td></tr>
+<tr><td>CH 2</td><td>Gris foncé</td><td>Vitesse moteur [tr/min]</td></tr>
+<tr><td>CH 3</td><td>Rouge</td><td>Réf. [%]</td></tr>
+<tr><td>CH 4</td><td>Orange</td><td>Tension du bus CC</td></tr>
+<tr><td>CH 5</td><td>Jaune</td><td>Courant du moteur</td></tr>
+<tr><td>CH 6</td><td>Kaki</td><td>Tension du moteur</td></tr>
+<tr><td>CH 7</td><td>Vert clair</td><td>Mot de contrôle</td></tr>
+<tr><td>CH 8</td><td>Bleu clair</td><td>Mot d’état</td></tr>
+<tr><td>CH 9</td><td>Bleu foncé</td><td>[20] Heures mises ss tension</td></tr>
+<tr><td>CH 10</td><td>Violet</td><td>[21] Heures fonction.</td></tr>
+<tr><td>CH 11</td><td>Magenta</td><td>[22] Compteur kWh</td></tr>
+</table>
+</div>
 
 Les canaux 1 à 8 sont des canaux fixes avec des signaux non filtrés et ne peuvent pas être modifiés. Les canaux 9 à 11 sont filtrés et se réfèrent aux paramètres 0-20 à 0-22, qui sont reflétés sur les 3 lignes supérieures du LCP.
 
@@ -536,39 +620,45 @@ Utiliser la fonction zoom pour se focaliser sur les dernières 250 ms avant le d
 
 **Tableau 46: Alarmes déclenchant l’enregistrement d’une entrée de journal d’entretien**
 
-|**#**|**Titre de l’alarme**|
-|---|---|
-|4|Perte phase réseau|
-|5|Tens.DC Bus Hte|
-|6|Tens.CCbus bas|
-|7|Surtension CC|
-|8|Soustension CC|
-|9|Surch.onduleur|
-|10|Surch.ETR mot.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>#</strong></th><th><strong>Titre de l’alarme</strong></th></tr>
+<tr><td>4</td><td>Perte phase réseau</td></tr>
+<tr><td>5</td><td>Tens.DC Bus Hte</td></tr>
+<tr><td>6</td><td>Tens.CCbus bas</td></tr>
+<tr><td>7</td><td>Surtension CC</td></tr>
+<tr><td>8</td><td>Soustension CC</td></tr>
+<tr><td>9</td><td>Surch.onduleur</td></tr>
+<tr><td>10</td><td>Surch.ETR mot.</td></tr>
+</table>
+</div>
 
 <span id="page-397"></span>
 
 **Tableau 46: Alarmes déclenchant l’enregistrement d’une entrée de journal d’entretien -** (suite)
 
-|**#**|**Titre de l’alarme**|
-|---|---|
-|12|Limite couple|
-|13|Surcourant|
-|14|Défaut terre|
-|16|Court-circuit|
-|18|Échec au démar.|
-|25|Résis. freinage|
-|26|Frein surcharge|
-|27|Frein IGBT|
-|28|Test frein|
-|30|Phase U abs.|
-|31|Phase V abs.|
-|32|Phase W abs.|
-|36|Panne secteur|
-|37|Phase imbalance|
-|44|Earth (ground) fault AL44|
-|45|Défaut terre 2|
-|59|VLT|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>#</strong></th><th><strong>Titre de l’alarme</strong></th></tr>
+<tr><td>12</td><td>Limite couple</td></tr>
+<tr><td>13</td><td>Surcourant</td></tr>
+<tr><td>14</td><td>Défaut terre</td></tr>
+<tr><td>16</td><td>Court-circuit</td></tr>
+<tr><td>18</td><td>Échec au démar.</td></tr>
+<tr><td>25</td><td>Résis. freinage</td></tr>
+<tr><td>26</td><td>Frein surcharge</td></tr>
+<tr><td>27</td><td>Frein IGBT</td></tr>
+<tr><td>28</td><td>Test frein</td></tr>
+<tr><td>30</td><td>Phase U abs.</td></tr>
+<tr><td>31</td><td>Phase V abs.</td></tr>
+<tr><td>32</td><td>Phase W abs.</td></tr>
+<tr><td>36</td><td>Panne secteur</td></tr>
+<tr><td>37</td><td>Phase imbalance</td></tr>
+<tr><td>44</td><td>Earth (ground) fault AL44</td></tr>
+<tr><td>45</td><td>Défaut terre 2</td></tr>
+<tr><td>59</td><td>VLT</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -598,19 +688,25 @@ Les événements sont enregistrés avec la valeur et l’horodatage en ms. L’i
 
 15-20 Journal historique: Événement
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 255, tableau [50]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 255, tableau [50]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type des événements enregistrés.
 
 15-21 Journal historique: Valeur
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647, tableau<br>[50]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647, tableau [50]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la valeur de l’événement enregistré. Interpréter les valeurs d’événement comme suit :
 
@@ -632,24 +728,32 @@ Mot d’état élargi Valeur décimale. Voir le paramètre 16-94 Mot état élar
 
 #### 15-22 Journal historique: heure
 
-|Valeur par défaut :|0 ms|Type de paramètre :|Plage, 0 à 2147483647 ms,<br>tableau [50]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Uint32|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 ms</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647 ms, tableau [50]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher l’heure à laquelle l’événement enregistré s’est produit. L’heure est exprimée en ms à partir du démarrage du variateur. Paramètre sous forme de tableau contenant les heures d’événements 0 à 49.
 
 #### 15-23 Journal historique: Régler date&heure
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0, tableau [50]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [50]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-399"></span>
 
-|Type de données :<br>TimeOfDay|Changement pendant<br>l’exploitation :|Faux|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Paramètre de tableau ; date et heure 0 à 49 . Ce paramètre indique l’heure à laquelle l’événement enregistré s’est produit.
 
@@ -657,19 +761,25 @@ Paramètre de tableau ; date et heure 0 à 49 . Ce paramètre indique l’heure 
 
 15-28 kWh Counter Reset Time
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|TimeOfDay|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher la date et l’heure de la dernière réinitialisation du compteur kWh.
 
 15-29 Running Hour Reset Time
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|TimeOfDay|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher la date et l’heure de la dernière réinitialisation du compteur heures de fonctionnement.
 
@@ -679,19 +789,25 @@ Ce groupe de paramètres comporte des paramètres de tableau permettant de visua
 
 15-30 Journal alarme : code d’erreur
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535, tableau [10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le code d’erreur et vérifier sa signification dans le _tableau Liste des codes d’alarme/d’avertissement_ du _chapitre Dépannage_ .
 
 15-31 Journal alarme : Valeur
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, -32767 à 32767, tableau<br>[10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, -32767 à 32767, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher une description complémentaire de l’erreur. Ce paramètre est principalement utilisé avec l’ _alarme 38, Erreur interne_ .
 
@@ -699,29 +815,37 @@ Afficher une description complémentaire de l’erreur. Ce paramètre est princi
 
 15-32 Journal alarme : heure
 
-|Valeur par défaut :|0 s|Type de paramètre :|Plage, 0 à 2147483647, tableau<br>[10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 s</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher l’heure à laquelle l’événement enregistré s’est produit. Le temps est mesuré en s à partir du démarrage du variateur.
 
 15-33 Journal alarme : Régler date&heure
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0, tableau [10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|TimeOfDay|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeOfDay</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Paramètre de tableau ; date et heure 0-9 : indique l’heure à laquelle l’événement enregistré s’est produit.
 
 15-38 Alarm Log: Vitesse
 
-|Valeur par défaut :|0 tr/min|Type de paramètre :|Plage, -30000 à 30000 tr/min,<br>tableau [10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 tr/min</td><td>Type de paramètre :</td><td>Plage, -30000 à 30000 tr/min, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la valeur réelle de la vitesse du moteur lorsque l’événement enregistré s’est produit.
 
@@ -731,20 +855,25 @@ Les paramètres de ce groupe de paramètres contiennent des informations en lect
 
 15-40 Type. FC
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 6|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[6]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 6</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[6]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type de variateur. L’affichage est identique au champ de puissance du variateur pour la définition du code de type, caractères 1 à 6.
 
 15-41 Partie puiss.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 ![](../_img/p0400-17.png){width=701px}
 
@@ -754,47 +883,61 @@ Afficher la partie de puissance. L’affichage est identique au champ de puissan
 
 ### 15-42 Tension
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la tension. L’affichage est identique au champ de puissance du variateur pour la définition du code de type, caractères 11 à 12.
 
 ### 15-43 Version logiciel
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 5|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[5]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 5</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[5]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la version logicielle combinée (ou version de l’ensemble) constituée des logiciels de puissance et de commande.
 
 ### 15-44 Compo.code cde
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 40|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[40]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 40</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[40]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type de code string utilisé pour commander à nouveau le variateur dans sa config. d’origine.
 
 ### 15-45 Code composé var
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 40|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[40]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 40</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[40]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type de code string actuel.
 
 ### 15-46 Code variateur
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 8|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[8]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 8</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[8]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le code produit à 8 chiffres utilisé pour commander à nouveau le variateur dans sa configuration d’origine. Pour restaurer le numéro de commande après le remplacement de la carte de puissance, voir le paramètre 14-29 Code service.
 
@@ -802,104 +945,140 @@ Afficher le code produit à 8 chiffres utilisé pour commander à nouveau le var
 
 ### 15-47 Code carte puissance
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 8|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[8]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 8</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[8]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le code produit de la carte de puissance.
 
 ### 15-48 Version LCP
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le numéro d’identification du LCP.
 
 ### 15-49 N°logic.carte ctrl.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le numéro de version logicielle de la carte de commande.
 
 ### 15-50 N°logic.carte puis
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le numéro de version logicielle de la carte de puissance.
 
 ### 15-51 N° série variateur
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 10|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[10]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 10</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[10]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le numéro de série du variateur.
 
 ### 15-53 N° série carte puissance
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 19|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 19</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-403"></span>
 
-|Type de données :|VisStr[19]|Changement pendant<br>l’exploitation :|Faux|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>VisStr[19]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le numéro de série de la carte de puissance.
 
 ### 15-54 Config File Name
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 16, tableau [8]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[16]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 16, tableau [8]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[16]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Indique les noms des fichiers spéciaux de configuration.
 
 ### 15-55 URL fournisseur
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 40|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[40]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 40</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[40]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 #### Voir l’URL du fournisseur du variateur.
 
 ### 15-56 Nom du fournisseur
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 40|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[40]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 40</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[40]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Voir le nom du fournisseur du variateur.
 
 ### 15-58 Nom fichier config. intelligente
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[16]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[16]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Affiche le nom du fichier Smart Setup.
 
 ### 15-59 Nom du fichier
 
-|Défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 16|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[16]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 16</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[16]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Affiche le nom du fichier CSIV (Customer Specific Initial Values) en cours d’utilisation.
 
@@ -911,51 +1090,61 @@ Ce groupe de paramètres en lecture seule contient des info. sur la config. mat�
 
 ### 15-60 Option montée
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 30, tableau [8]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[30]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 30, tableau [8]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[30]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Indique le type d’option installée.
 
 ### 15-61 Version logicielle option
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20, tableau [8]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20, tableau [8]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la version logicielle des options installées.
 
 ### 15-62 N° code option
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 8, tableau [8]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[8]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 8, tableau [8]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[8]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le code produit des options installées.
 
 ### 15-63 N° série option
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 18, tableau [8]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[18]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 18, tableau [8]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[18]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le numéro de série des options installées.
 
 ### 15-64 Application Version
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 30, tableau [8]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[30]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 30, tableau [8]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[30]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la version de l’application exécutée dans les options installées aux emplacements A, B, C0 et C1.
 
@@ -963,46 +1152,61 @@ Afficher la version de l’application exécutée dans les options installées a
 
 ### 15-70 Option A
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 30|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[30]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 30</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[30]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type de code string pour l’option installée à l’emplacement A et sa traduction. Par exemple, pour le type de code string _AX_ , la traduction est _Pas d’option_ .
 
 ### 15-71 Vers.logic.option A
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la version logicielle pour l’option installée à l’emplacement A.
 
 ### 15-72 Option B
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 30|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[30]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 30</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[30]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type de code string pour l’option installée à l’emplacement B et sa traduction. Par exemple, pour le type de code string _BX_ , la traduction est _Pas d’option_ .
 
 ### 15-73 Vers.logic.option B
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la version logicielle pour l’option installée à l’emplacement B.
 
 ### 15-74 Option C0
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 30|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[30]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 30</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[30]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type de code string pour l’option installée à l’emplacement C et sa traduction. Par exemple, pour le type de code string _CXXXX_ , la traduction est _Pas d’option_ .
 
@@ -1010,28 +1214,37 @@ Afficher le type de code string pour l’option installée à l’emplacement C 
 
 ### 15-75 Vers.logic.option C0
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la version logicielle pour l’option installée à l’emplacement C.
 
 ### 15-76 Option C1
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 30|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[30]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 30</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[30]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher le type de code string pour l’option installée à l’emplacement C1 et sa traduction. Par exemple, pour le type de code string CXXXX, la traduction est _Pas d’option_ .
 
 ### 15-77 Vers.logic.option C1
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[20]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[20]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Version logicielle de l’option installée dans l’emplacement C.
 
@@ -1039,20 +1252,25 @@ Version logicielle de l’option installée dans l’emplacement C.
 
 15-80 Heures de fct du ventilateur
 
-|Valeur par défaut :|0 h|Type de paramètre :|Plage, 0 à 2147483647 h|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|74|
-|Type de données :|Uint32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 h</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647 h</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>74</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher le nombre d’heures de fonctionnement du ventilateur du radiateur (incréments par heure). La valeur est enregistrée à la mise hors tension du variateur.
 
 ### 15-81 Heures de fct de ventil. prédéf.
 
-|Valeur par défaut :|0 h|Type de paramètre :|Plage, 0 à 99999 h|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|74|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 h</td><td>Type de paramètre :</td><td>Plage, 0 à 99999 h</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>74</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le compteur d’heures de fonctionnement du ventilateur préréglé, voir le paramètre 15-80 Heures de fct du ventilateur. Ce paramètre ne peut pas être sélectionné via le port série RS485.
 
@@ -1060,10 +1278,13 @@ Saisir le compteur d’heures de fonctionnement du ventilateur préréglé, voir
 
 ### 15-87 kWh Counter Hires
 
-|Valeur par défaut :|0 kWh|Type de paramètre :|Plage, 0 à 2147483647 kWh|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|75|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 kWh</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647 kWh</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>75</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Enregistre la puissance consommée sous forme de valeur moyenne sur une heure. Réinitialiser le compteur dans le paramètre 15-06 Reset comp. kWh. Les décimales sont réinitialisées à la mise sous tension.
 
@@ -1071,40 +1292,49 @@ Enregistre la puissance consommée sous forme de valeur moyenne sur une heure. R
 
 ### 15-92 Paramètres définis
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [2000]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [2000]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher une liste de tous les paramètres définis dans le variateur. La liste se termine par 0.
 
 ### 15-93 Paramètres modifiés
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [1000]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [1000]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher une liste des paramètres modifiés par rapport à la valeur par défaut. La liste se termine par 0. Certains changements peuvent ne pas être visibles jusqu’à 30 s après leur application.
 
 ### 15-94 Extended Version
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 65, tableau [10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[65]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 65, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[65]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Affiche une liste des ID de version logicielle dans le variateur. Dans un cas d’entretien, l’assistance peut demander des identifiants de version logicielle.
 
 ### 15-98 Type. VAR.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 40|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[40]|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 40</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[40]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre contient les données utilisées par le VLT® Motion Control Tool MCT 10.
 
@@ -1112,10 +1342,12 @@ Ce paramètre contient les données utilisées par le VLT® Motion Control Tool 
 
 ### 15-99 Métadonnées param.￿
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [30]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [30]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre contient les données utilisées par le VLT® Motion Control Tool MCT 10.

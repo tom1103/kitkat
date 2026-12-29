@@ -48,9 +48,12 @@ The original language of this guide is English.
 
 **Table 1: Document and Software Versions**
 
-|**Edition**|**Remarks**|**Software version**|
-|---|---|---|
-|AN542940142245, version 0201|New section on grounding Ethernet shield to<br>chassis added.|7.00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th><th><strong>Software version</strong></th></tr>
+<tr><td>AN542940142245, version 0201</td><td>New section on grounding Ethernet shield to chassis added.</td><td>7.00</td></tr>
+</table>
+</div>
 
 ## 1.5 Product Overview
 

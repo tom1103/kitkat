@@ -12,11 +12,14 @@ The EtherNet/IP interface has 3 bicolored LEDs that allow a fast and detailed di
 
 **Table 8: LED Label**
 
-|**LED label**|**Description**|
-|---|---|
-|MS|Module status, reflects the activity on the EtherNet/IP stack.|
-|NS1|Network status 1, reflects the activity on port 1.|
-|NS2|Network status 2, reflects the activity on port 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>MS</td><td>Module status, reflects the activity on the EtherNet/IP stack.</td></tr>
+<tr><td>NS1</td><td>Network status 1, reflects the activity on port 1.</td></tr>
+<tr><td>NS2</td><td>Network status 2, reflects the activity on port 2.</td></tr>
+</table>
+</div>
 
 ![](_img/p0032-09.png){width=682px}
 
@@ -24,34 +27,41 @@ The EtherNet/IP interface has 3 bicolored LEDs that allow a fast and detailed di
 
 **Table 9: MS: Module Status**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Standby||Flashing green|The device needs commission-|
-||||ing.|
-|Device operational||Solid green|The device is operational.|
-|Major recoverable fault||Flashing red|The device has detected a re-|
-||||coverable fault (MAR).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Standby</td><td></td><td>Flashing green</td><td>The device needs commission-ing.</td></tr>
+<tr><td>Device operational</td><td></td><td>Solid green</td><td>The device is operational.</td></tr>
+<tr><td>Major recoverable fault</td><td></td><td>Flashing red</td><td>The device has detected a re-coverable fault (MAR).</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
 **Table 9: MS: Module Status -** (continued)
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Major unrecoverable fault||Solid red|The device has detected an un-|
-||||recoverable fault (MAU).|
-|Self-test||Flashing red/green|The EIP option is in self-test|
-||||mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Major unrecoverable fault</td><td></td><td>Solid red</td><td>The device has detected an un-recoverable fault (MAU).</td></tr>
+<tr><td rowspan="2">Self-test</td><td></td><td rowspan="2">Flashing red/green</td><td rowspan="2">The EIP option is in self-test mode.</td></tr>
+<tr><td></td></tr>
+</table>
+</div>
 
 **Table 10: NS1 + NS2: Network Status (1 per Port)**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|No connections||Flashing green|There are no established CIP<br>connections to the device.|
-|Connected||Solid green|There is at least 1 established<br>CIP connection to the device.|
-|Connection timeout||Flashing red|1 or more CIP connections have<br>timed out.|
-|Duplicate IP||Solid red|The IP address assigned to the<br>device is already in use.|
-|Self-test||Flashing red/green|The EIP option is in self-test<br>mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>No connections</td><td></td><td>Flashing green</td><td>There are no established CIP connections to the device.</td></tr>
+<tr><td>Connected</td><td></td><td>Solid green</td><td>There is at least 1 established CIP connection to the device.</td></tr>
+<tr><td>Connection timeout</td><td></td><td>Flashing red</td><td>1 or more CIP connections have timed out.</td></tr>
+<tr><td>Duplicate IP</td><td></td><td>Solid red</td><td>The IP address assigned to the device is already in use.</td></tr>
+<tr><td rowspan="2">Self-test</td><td></td><td rowspan="2">Flashing red/green</td><td rowspan="2">The EIP option is in self-test mode.</td></tr>
+<tr><td></td></tr>
+</table>
+</div>
 
 ## 4.3 No Communication with the Drive
 

@@ -44,12 +44,14 @@ Si le variateur est utilisé en haute altitude, des mesures supplémentaires doi
 
 **Tableau 36: Valeurs PFD et PFH et altitude**
 
-|**Altitude**|**Probabilité moyenne de pannes dange-**|**Fréquence moyenne de pannes dange-**|
-|---|---|---|
-||**reuses sur demande (PFDavg)**|**reuses par heure (1/h) (PFH)**|
-|Jusqu’à 1 000 m (3 300 pieds)|2*10<sup>-4</sup>|8*10<sup>-9</sup>|
-|Jusqu’à 2 000 m (6 600 pieds)|3*10<sup>-4</sup>|1*10<sup>-8</sup>|
-|Jusqu’à 4 400 m (14 400 pieds)|5*10<sup>-4</sup>|2*10<sup>-8</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Altitude</strong></th><th><strong>Probabilité moyenne de pannes dange-reuses sur demande (PFDavg)</strong></th><th><strong>Fréquence moyenne de pannes dange-reuses par heure (1/h) (PFH)</strong></th></tr>
+<tr><td>Jusqu’à 1 000 m (3 300 pieds)</td><td>2*10<sup>-4</sup></td><td>8*10<sup>-9</sup></td></tr>
+<tr><td>Jusqu’à 2 000 m (6 600 pieds)</td><td>3*10<sup>-4</sup></td><td>1*10<sup>-8</sup></td></tr>
+<tr><td>Jusqu’à 4 400 m (14 400 pieds)</td><td>5*10<sup>-4</sup></td><td>2*10<sup>-8</sup></td></tr>
+</table>
+</div>
 
 ## 4.9.4 Remplacement du variateur
 

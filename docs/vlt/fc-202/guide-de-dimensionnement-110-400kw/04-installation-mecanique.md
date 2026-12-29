@@ -86,11 +86,14 @@ Aucun réveil périodique des condensateurs (charge du condensateur) n’est né
 
 **Dans des environnements exposés à des liquides, à des particules ou à des gaz corrosifs en suspension dans l’air, s’assurer que le type de protection/IP de l’équipement correspond à l’environnement d’installation. En cas de non-respect des exigences de conditions ambiantes, la durée de vie du variateur peut être réduite. S’assurer que les critères d’humidité, de température et d’altitude sont respectés.**
 
-|**Tension**<br>**[V]**|**Restrictions liées à l’altitude**|
-|---|---|
-|200–240|À des altitudes supérieures à 3 000 m (9 842 pi),<br>contacter Danfoss en ce qui concerne la norme<br>PELV.|
-|380–480|À des altitudes supérieures à 3 000 m (9 842 pi),<br>contacter Danfoss en ce qui concerne la norme<br>PELV.|
-|525–690|À des altitudes supérieures à 2 000 m (6 562 pi),<br>contacter Danfoss en ce qui concerne la norme<br>PELV.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension [V]</strong></th><th><strong>Restrictions liées à l’altitude</strong></th></tr>
+<tr><td>200–240</td><td>À des altitudes supérieures à 3 000 m (9 842 pi), contacter Danfoss en ce qui concerne la norme PELV.</td></tr>
+<tr><td>380–480</td><td>À des altitudes supérieures à 3 000 m (9 842 pi), contacter Danfoss en ce qui concerne la norme PELV.</td></tr>
+<tr><td>525–690</td><td>À des altitudes supérieures à 2 000 m (6 562 pi), contacter Danfoss en ce qui concerne la norme PELV.</td></tr>
+</table>
+</div>
 
 **Tableau 4.1 Installation à haute altitude**
 
@@ -198,16 +201,18 @@ Le variateur utilise un système de refroidissement par canal de ventilation arr
 
 S’assurer que les ventilateurs permettent une circulation d’air adéquate au-dessus du dissipateur de chaleur. Pour déterminer le nombre approprié de ventilateurs, calculer la circulation d’air totale requise. Le débit est indiqué dans le Tableau 4.2.
 
-|**Taille de**<br>**boîtier**|**Ventilateur de**<br>**porte/**<br>**ventilateur**<br>**supérieur**|**Puissance**|**Ventilateur de**<br>**dissipateur de**<br>**chaleur**|
-|---|---|---|---|
-|D1h/D3h/D5h/<br>D6h|102 m³/h<br>(60 CFM)|90-110 kW,<br>380-480 V|420 m³/h<br>(250 CFM)|
-|||75-132 kW,<br>525-690 V|420 m³/h<br>(250 CFM)|
-|||132 kW,<br>380-480 V|840 m³/h<br>(500 CFM)|
-|||Toutes,<br>200-240 V|840 m³/h<br>(500 CFM)|
-|D2h/D4h/D7h/|204 m³/h|160 kW,|420 m³/h|
-|D8h|(120 CFM)|380-480 V|(250 CFM)|
-|||160 kW,<br>525-690 V|420 m³/h<br>(250 CFM)|
-|||Toutes,<br>200-240 V|840 m³/h<br>(500 CFM)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>Ventilateur de porte/ventilateur supérieur</strong></th><th><strong>Puissance</strong></th><th><strong>Ventilateur de dissipateur de chaleur</strong></th></tr>
+<tr><td rowspan="4">D1h/D3h/D5h/D6h</td><td rowspan="4">102 m³/h<br>(60 CFM)</td><td>90-110 kW, 380-480 V</td><td>420 m³/h<br>(250 CFM)</td></tr>
+<tr><td>75-132 kW, 525-690 V</td><td>420 m³/h<br>(250 CFM)</td></tr>
+<tr><td>132 kW, 380-480 V</td><td>840 m³/h<br>(500 CFM)</td></tr>
+<tr><td>Toutes, 200-240 V</td><td>840 m³/h<br>(500 CFM)</td></tr>
+<tr><td rowspan="3">D2h/D4h/D7h/D8h</td><td rowspan="3">204 m³/h<br>(120 CFM)</td><td>160 kW, 380-480 V</td><td>420 m³/h<br>(250 CFM)</td></tr>
+<tr><td>160 kW, 525-690 V</td><td>420 m³/h<br>(250 CFM)</td></tr>
+<tr><td>Toutes, 200-240 V</td><td>840 m³/h<br>(500 CFM)</td></tr>
+</table>
+</div>
 
 ## 4.6 Levage du variateur
 

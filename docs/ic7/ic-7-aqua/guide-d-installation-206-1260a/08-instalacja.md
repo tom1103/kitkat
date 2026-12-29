@@ -152,26 +152,32 @@ Są 2 typy testów uruchomienia, w zależności od tego, czy parametr STO jest s
 
 **Tabela 1: Próba uruchomienia funkcji STO**
 
-|**Rodzaj próby**|**Kroki uruchomienia**<br>**X**|
-|---|---|
-|M/A|Włączyć zasilanie przetwornicy częstotliwości.|
-|M/A|Sprawdzić, czy nie występują żadne błędy zabezpieczeń.|
-|M/A|Uruchomić silnik.|
-|M/A|Nie przerywając zasilania, odłączyć napięcie 24 V DC od obydwu zacisków wejściowych STO za<br>pomocą urządzenia zabezpieczającego.|
-|M/A|Sprawdzić, czy silnik obraca się z wybiegiem. Proces ten może potrwać pewien czas.|
-|M/A|Sprawdzić, czy na panelu sterującym lub w logach zdarzeń wyświetlana jest informacja, że STO<br>zostało aktywowane.|
-|M/A|Jeśli używane jest sprzężenie zwrotne STO, należy sprawdzić, czy funkcja STO jest aktywowana,<br>sprawdzając stan sprzężenia zwrotnego STO.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Rodzaj próby</strong></th><th><strong>Kroki uruchomienia</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Włączyć zasilanie przetwornicy częstotliwości.</td><td></td></tr>
+<tr><td>M/A</td><td>Sprawdzić, czy nie występują żadne błędy zabezpieczeń.</td><td></td></tr>
+<tr><td>M/A</td><td>Uruchomić silnik.</td><td></td></tr>
+<tr><td>M/A</td><td>Nie przerywając zasilania, odłączyć napięcie 24 V DC od obydwu zacisków wejściowych STO za pomocą urządzenia zabezpieczającego.</td><td></td></tr>
+<tr><td>M/A</td><td>Sprawdzić, czy silnik obraca się z wybiegiem. Proces ten może potrwać pewien czas.</td><td></td></tr>
+<tr><td>M/A</td><td>Sprawdzić, czy na panelu sterującym lub w logach zdarzeń wyświetlana jest informacja, że STO zostało aktywowane.</td><td></td></tr>
+<tr><td>M/A</td><td>Jeśli używane jest sprzężenie zwrotne STO, należy sprawdzić, czy funkcja STO jest aktywowana, sprawdzając stan sprzężenia zwrotnego STO.</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
 **Tabela 1: Próba uruchomienia funkcji STO - (ciąg dalszy)**
 
-|**Rodzaj próby**|**Kroki uruchomienia**<br>**X**|
-|---|---|
-|M/A|Ponownie doprowadzić zasilanie 24 V DC do obu zacisków wejściowych STO.|
-|M/–|Sprawdzić, czy silnik pozostaje w stanie wybiegu, a wszystkie podłączone przekaźniki pozostają<br>aktywne.|
-|M/–|Wysłać sygnał Reset za pośrednictwem magistrali komunikacyjnej, wejścia/wyjścia cyfrowego lub<br>panelu sterowania.|
-|M/A|Sprawdzić, czy silnik uruchamia się i pracuje w pierwotnym zakresie prędkości.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Rodzaj próby</strong></th><th><strong>Kroki uruchomienia</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Ponownie doprowadzić zasilanie 24 V DC do obu zacisków wejściowych STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Sprawdzić, czy silnik pozostaje w stanie wybiegu, a wszystkie podłączone przekaźniki pozostają aktywne.</td><td></td></tr>
+<tr><td>M/–</td><td>Wysłać sygnał Reset za pośrednictwem magistrali komunikacyjnej, wejścia/wyjścia cyfrowego lub panelu sterowania.</td><td></td></tr>
+<tr><td>M/A</td><td>Sprawdzić, czy silnik uruchamia się i pracuje w pierwotnym zakresie prędkości.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Straty mocy i wydajność
 

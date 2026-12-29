@@ -4,19 +4,22 @@ The conversion index refers to a conversion figure, while the conversion factor 
 
 **Table 20: Conversion**
 
-|**Conversion index**|**Conversion factor**|
-|---|---|
-|67|1/60|
-|6|1000000|
-|5|100000|
-|4|10000|
-|3|1000|
-|2|100|
-|1|10|
-|0|1|
-|-1|0.1|
-|-2|0.01|
-|-3|0.001|
-|-4|0.0001|
-|-5|0.00001|
-|-6|0.000001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Conversion index</strong></th><th><strong>Conversion factor</strong></th></tr>
+<tr><td>67</td><td>1/60</td></tr>
+<tr><td>6</td><td>1000000</td></tr>
+<tr><td>5</td><td>100000</td></tr>
+<tr><td>4</td><td>10000</td></tr>
+<tr><td>3</td><td>1000</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0.1</td></tr>
+<tr><td>-2</td><td>0.01</td></tr>
+<tr><td>-3</td><td>0.001</td></tr>
+<tr><td>-4</td><td>0.0001</td></tr>
+<tr><td>-5</td><td>0.00001</td></tr>
+<tr><td>-6</td><td>0.000001</td></tr>
+</table>
+</div>

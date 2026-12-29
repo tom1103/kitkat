@@ -38,11 +38,14 @@ La carte d'extension doit être installée dans le démarreur progressif.
 
 **Illustration 2: Fiche de connecteur à 5 broches**
 
-|**Broche**|**Fonction**|
-|---|---|
-|1, 2|Données A|
-|3|Commun|
-|4, 5|Données B|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Broche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>1, 2</td><td>Données A</td></tr>
+<tr><td>3</td><td>Commun</td></tr>
+<tr><td>4, 5</td><td>Données B</td></tr>
+</table>
+</div>
 
 <span id="page-7"></span>
 

@@ -4,17 +4,20 @@
 
 **Table 15: Mains Supply**
 
-|**Function**|**Data**|
-|---|---|
-|Supply voltage (3-phase)|l<br>6-pulse frequency converters: 380–480 V AC ±10%, -15% at reduced torque<br>performance, depending on motor type.<br>l<br>Ultra low-harmonic frequency converters: 380–480 V AC +10%, -15% at reduced<br>torque performance, depending on motor type.|
-|Grid types|TN, TT, IT, and delta (grounded and ungrounded grids)<sup>(1)</sup><br>For details on the parameters related to grid types, refer to the application guide.|
-|Supply frequency|45–65 Hz|
-|Maximum temporary imbalance between<br>mains phases|3% of rated voltage, depending on grid impedance.|
-|True power factor (λ)|l<br>6-pulse frequency converters: ≥ 0.9 nominal at rated load and 400 V AC supply<br>l<br>Ultra low-harmonic frequency converters: ~1 at rated load and 400 V AC supply|
-|Displacement power factor|l<br>6-pulse frequency converters: Near unity (>0.98)<br>l<br>Ultra low-harmonic frequency converters: Unity (~1)|
-|Switching on input supply from a dis-<br>charged drive|6-pulse frequency converters:<br>l<br>Fx02-Fx05: Maximum 2 times/minute<br>l<br>Fx06-Fx08: Maximum 1 time/minute<br>l<br>Fx09-Fx12: Maximum 1 time every 2 minutes|
-||Ultra low-harmonic frequency converters:<br>l<br>Fx07, Fx10b: Maximum 1 time every 2 minutes|
-|Environment|Overvoltage category III/pollution degree 2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Supply voltage (3-phase)</td><td>• 6-pulse frequency converters: 380–480 V AC ±10%, -15% at reduced torque performance, depending on motor type.<br>• Ultra low-harmonic frequency converters: 380–480 V AC +10%, -15% at reduced torque performance, depending on motor type.</td></tr>
+<tr><td>Grid types</td><td>TN, TT, IT, and delta (grounded and ungrounded grids)<sup>(1)</sup><br>For details on the parameters related to grid types, refer to the application guide.</td></tr>
+<tr><td>Supply frequency</td><td>45–65 Hz</td></tr>
+<tr><td>Maximum temporary imbalance between mains phases</td><td>3% of rated voltage, depending on grid impedance.</td></tr>
+<tr><td>True power factor (λ)</td><td>• 6-pulse frequency converters: ≥ 0.9 nominal at rated load and 400 V AC supply<br>• Ultra low-harmonic frequency converters: ~1 at rated load and 400 V AC supply</td></tr>
+<tr><td>Displacement power factor</td><td>• 6-pulse frequency converters: Near unity (&gt;0.98)<br>• Ultra low-harmonic frequency converters: Unity (~1)</td></tr>
+<tr><td rowspan="2">Switching on input supply from a dis-charged drive</td><td>6-pulse frequency converters:<br>• Fx02-Fx05: Maximum 2 times/minute<br>• Fx06-Fx08: Maximum 1 time/minute<br>• Fx09-Fx12: Maximum 1 time every 2 minutes</td></tr>
+<tr><td>Ultra low-harmonic frequency converters:<br>• Fx07, Fx10b: Maximum 1 time every 2 minutes</td></tr>
+<tr><td>Environment</td><td>Overvoltage category III/pollution degree 2</td></tr>
+</table>
+</div>
 
 _1) For operation on IT and delta grids with ultra low-harmonic (3H) drives in frames FK07 and FB07, contact Danfoss._
 
@@ -22,19 +25,25 @@ _1) For operation on IT and delta grids with ultra low-harmonic (3H) drives in f
 
 **Table 16: Motor Output (U, V, W)**
 
-|**Function**|**Data**|
-|---|---|
-|Output voltage|0–100% of supply voltage|
-|Output frequency|0–590 Hz<sup>(1)(1)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Output voltage</td><td>0–100% of supply voltage</td></tr>
+<tr><td>Output frequency</td><td>0–590 Hz<sup>(1)(1)</sup></td></tr>
+</table>
+</div>
 
 <span id="page-49"></span>
 
 **Table 16: Motor Output (U, V, W) -** (continued)
 
-|**Function**|**Data**|
-|---|---|
-|Frequency resolution|0.001 Hz|
-|Switching on output|Unlimited|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Frequency resolution</td><td>0.001 Hz</td></tr>
+<tr><td>Switching on output</td><td>Unlimited</td></tr>
+</table>
+</div>
 
 _1) Dependent on voltage, current, and control mode._
 
@@ -44,15 +53,16 @@ The iC7 ultra low-harmonic drives have a generative non-continuous brake capabil
 
 **Table 17: Torque Characteristics**
 
-|**Function**||**Data**|
-|---|---|---|
-|Low overload (at LO rat-|Overload torque|110% up to 60 s every 10 minutes|
-|ing)|Peak torque – Break-away torque|Fx02–Fx08: 140% for 2 s|
-|||Fx09–Fx12: 140% for 3 s|
-|High overload (at HO1|Overload torque|150% for 60 s every 10 minutes<sup>(1)</sup>|
-|rating)|Peak torque – Break-away torque|Fx02–Fx08: 170% for 2 s|
-|||Fx09–Fx12: 170% for 3 s|
-|Torque rise time|VVC+ (Voltage Vector Control)|10 ms|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">Low overload (at LO rat-ing)</td><td>Overload torque</td><td>110% up to 60 s every 10 minutes</td></tr>
+<tr><td>Peak torque – Break-away torque</td><td>Fx02–Fx08: 140% for 2 s<br>Fx09–Fx12: 140% for 3 s</td></tr>
+<tr><td rowspan="2">High overload (at HO1 rating)</td><td>Overload torque</td><td>150% for 60 s every 10 minutes<sup>(1)</sup></td></tr>
+<tr><td>Peak torque – Break-away torque</td><td>Fx02–Fx08: 170% for 2 s<br>Fx09–Fx12: 170% for 3 s</td></tr>
+<tr><td>Torque rise time</td><td>VVC+ (Voltage Vector Control)</td><td>10 ms</td></tr>
+</table>
+</div>
 
 _1) Within the thermal limit_
 
@@ -72,11 +82,14 @@ All control characteristics are based on a 4-pole induction motor under the foll
 
 **Table 18: Control Characteristics**
 
-|**Function**||**Data**|
-|---|---|---|
-|Static speed accuracy|IM (induction motor)|20% of nominal slip<sup>(1)</sup>|
-||PM (permanent magnet motor)|< 1% of nominal speed|
-|Dynamic speed accuracy|All motor types|< 1% second with nominal torque step|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">Static speed accuracy</td><td>IM (induction motor)</td><td>20% of nominal slip<sup>(1)</sup></td></tr>
+<tr><td>PM (permanent magnet motor)</td><td>&lt; 1% of nominal speed</td></tr>
+<tr><td>Dynamic speed accuracy</td><td>All motor types</td><td>&lt; 1% second with nominal torque step</td></tr>
+</table>
+</div>
 
 _1) The accuracy depends on the motor slip:_
 
@@ -163,10 +176,13 @@ iC7-Aqua Frequency Converters > Design Guide > Specifications
 
 **Table 19: Analog Input -** (continued)
 
-|**Function**|**Data**|
-|---|---|
-|Reaction time|< 1.2 ms|
-|Temperature sensor support<sup>(2)(2)</sup>|Pt1000, Ni1000, KTY81, KTY82, KTY84|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Reaction time</td><td>&lt; 1.2 ms</td></tr>
+<tr><td>Temperature sensor support<sup>(2)(2)</sup></td><td>Pt1000, Ni1000, KTY81, KTY82, KTY84</td></tr>
+</table>
+</div>
 
 _1) The selection is made in the software. For more information, refer to the application guide._
 
@@ -178,16 +194,19 @@ Control inputs and outputs are PELV galvanically isolated from supply voltage an
 
 **Table 20: Analog Output**
 
-|**Function**|**Data**|
-|---|---|
-|Output range|Current: 0/4-20 mA|
-||Voltage: 0–10 V|
-|Load resistor to GND|Current output: <500 Ω|
-||Voltage output: >1 kΩ|
-|Resolution|0.1% of full scale|
-|Accuracy|1% of full scale|
-|Bandwidth|440 Hz|
-|Reaction time|< 1 ms|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">Output range</td><td>Current: 0/4-20 mA</td></tr>
+<tr><td>Voltage: 0–10 V</td></tr>
+<tr><td rowspan="2">Load resistor to GND</td><td>Current output: &lt;500 Ω</td></tr>
+<tr><td>Voltage output: &gt;1 kΩ</td></tr>
+<tr><td>Resolution</td><td>0.1% of full scale</td></tr>
+<tr><td>Accuracy</td><td>1% of full scale</td></tr>
+<tr><td>Bandwidth</td><td>440 Hz</td></tr>
+<tr><td>Reaction time</td><td>&lt; 1 ms</td></tr>
+</table>
+</div>
 
 ### 8.3.5.5 Digital and Pulse Input
 
@@ -219,15 +238,18 @@ Control inputs and outputs are PELV galvanically isolated from supply voltage an
 
 **Table 22: Digital and Pulse Output (24 V)**
 
-|**Function**|**Data**|
-|---|---|
-|Voltage level|0/24 V|
-|Maximum output load (sink/source)|50 mA|
-|Frequency range - Pulse output|1–100 kHz|
-|Maximum load|1 kΩ|
-|Maximum capacitive load at maximum frequency|10 nF|
-|Pulse output accuracy|0.1% of full scale|
-|Resolution of pulse output|>12 bit|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Voltage level</td><td>0/24 V</td></tr>
+<tr><td>Maximum output load (sink/source)</td><td>50 mA</td></tr>
+<tr><td>Frequency range - Pulse output</td><td>1–100 kHz</td></tr>
+<tr><td>Maximum load</td><td>1 kΩ</td></tr>
+<tr><td>Maximum capacitive load at maximum frequency</td><td>10 nF</td></tr>
+<tr><td>Pulse output accuracy</td><td>0.1% of full scale</td></tr>
+<tr><td>Resolution of pulse output</td><td>&gt;12 bit</td></tr>
+</table>
+</div>
 
 ### 8.3.5.7 Relay Output
 
@@ -235,15 +257,18 @@ Relays provide PELV isolation to supply voltage, other high-voltage terminals, a
 
 **Table 23: Relay Output**
 
-|**Function**|**Data**|
-|---|---|
-|Relay configuration|SPDT (NO/NC)|
-|Maximum terminal load (AC-1): Resistive load|250 V AC, 2 A|
-|Maximum terminal load (AC-15): Inductive load @ cosφ=0.4|250 V AC, 0.2 A|
-|Maximum terminal load (DC-1): Resistive load|80 V DC, 2 A|
-|Maximum terminal load (DC-13): Inductive load|24 V DC, 0.1 A|
-|Minimum load|l<br>24 V DC, 10 mA<br>l<br>24 V AC, 20 mA|
-|Rated number of cycles (@2 A resistive load)|400.000 switchings|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Relay configuration</td><td>SPDT (NO/NC)</td></tr>
+<tr><td>Maximum terminal load (AC-1): Resistive load</td><td>250 V AC, 2 A</td></tr>
+<tr><td>Maximum terminal load (AC-15): Inductive load @ cosφ=0.4</td><td>250 V AC, 0.2 A</td></tr>
+<tr><td>Maximum terminal load (DC-1): Resistive load</td><td>80 V DC, 2 A</td></tr>
+<tr><td>Maximum terminal load (DC-13): Inductive load</td><td>24 V DC, 0.1 A</td></tr>
+<tr><td>Minimum load</td><td>• 24 V DC, 10 mA<br>• 24 V AC, 20 mA</td></tr>
+<tr><td>Rated number of cycles (@2 A resistive load)</td><td>400.000 switchings</td></tr>
+</table>
+</div>
 
 ### 8.3.5.8 Auxiliary Voltages
 
@@ -255,23 +280,29 @@ If the mains supply is disconnected from a drive with an Ethernet-based control 
 
 **Table 24: Auxiliary Voltages**
 
-|**Function**||**Data**|
-|---|---|---|
-|24 V external supply (X61)<sup>(1)</sup>|Input voltage|24 V ± 10%|
-||Maximum input current|2 A|
-|24 V output, functional safety (X31, X32)|Output voltage|24 V ±15%|
-||Maximum load|100 mA|
-|10 V output|Output voltage|10 V +2%|
-||Maximum load|10 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">24 V external supply (X61)<sup>(1)</sup></td><td>Input voltage</td><td>24 V ± 10%</td></tr>
+<tr><td>Maximum input current</td><td>2 A</td></tr>
+<tr><td rowspan="2">24 V output, functional safety (X31, X32)</td><td>Output voltage</td><td>24 V ±15%</td></tr>
+<tr><td>Maximum load</td><td>100 mA</td></tr>
+<tr><td rowspan="2">10 V output</td><td>Output voltage</td><td>10 V +2%</td></tr>
+<tr><td>Maximum load</td><td>10 mA</td></tr>
+</table>
+</div>
 
 <span id="page-53"></span>
 
 **Table 24: Auxiliary Voltages -** (continued)
 
-|**Function**||**Data**|
-|---|---|---|
-|24 V output|Output voltage|24 V ±20%|
-||Maximum load|150 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">24 V output</td><td>Output voltage</td><td>24 V ±20%</td></tr>
+<tr><td>Maximum load</td><td>150 mA</td></tr>
+</table>
+</div>
 
 _1) Applies to drives with an Ethernet-based control board (A5E, B5E) or the serial control board A5S._
 
@@ -283,40 +314,46 @@ All safety functions in the iC7 frequency converters meet the requirements of th
 
 **Table 25: Functional Safety Standards and Performance**
 
-|**Directive or Standard**||**Version**|
-|---|---|---|
-|**European Union directives**|Machinery Directive (2006/42/EC)|EN ISO 13849-1:2015, EN ISO 13849-2:2012|
-|||EN IEC 61800-5-2:2007|
-||EMC Directive (2014/30/EU)|EN IEC 61800-3:2018 – second environment|
-|||EN IEC 61326-3-1:2017|
-||Low Voltage Directive (2014/35/EU)|EN IEC 61800-5-1:2017|
-|**Safety standards**|Safety of Machinery|EN ISO 13849-1:2023, IEC 60204-1:2018|
-||Functional Safety|IEC 61508-1:2010, IEC 61508-2:2010,<br>EN IEC 61800-5-2:2017|
-|**Safety function**||EN IEC 61800-5-2:2017 Safe Torque<br>Off (STO)|
-|||IEC 60204-1:2018 Stop Category 0|
-|**Safety performance**|**EN ISO 13849-1:2023**||
-||Category|Cat 3|
-||Coverage of diagnostic (functional) test|>90% (Medium)|
-||Performance Level|Up to PL e|
-||Mean Time to Dangerous Failure|High (100 years per channel)|
-||**IEC 61508:2010**||
-||Safety Integrity Level|Up to SIL 3|
-||Probability of Dangerous Failure per Hour|PFH: < 8 FIT|
-||Probability of Dangerous Failure on De-<br>mand|PFD: < 5·10<sup>-4</sup>|
-||HFT|Hardware Fault Tolerance = 1|
-||Subsystem Classification|Type A|
-||Proof Test Interval T1|20 years|
-||Mission time TM|20 years|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Directive or Standard</strong></th><th><strong>Version</strong></th></tr>
+<tr><td rowspan="5"><strong>European Union directives</strong></td><td rowspan="2">Machinery Directive (2006/42/EC)</td><td>EN ISO 13849-1:2015, EN ISO 13849-2:2012</td></tr>
+<tr><td>EN IEC 61800-5-2:2007</td></tr>
+<tr><td rowspan="2">EMC Directive (2014/30/EU)</td><td>EN IEC 61800-3:2018 – second environment</td></tr>
+<tr><td>EN IEC 61326-3-1:2017</td></tr>
+<tr><td>Low Voltage Directive (2014/35/EU)</td><td>EN IEC 61800-5-1:2017</td></tr>
+<tr><td rowspan="2"><strong>Safety standards</strong></td><td>Safety of Machinery</td><td>EN ISO 13849-1:2023, IEC 60204-1:2018</td></tr>
+<tr><td>Functional Safety</td><td>IEC 61508-1:2010, IEC 61508-2:2010,<br>EN IEC 61800-5-2:2017</td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Safety function</strong></td><td>EN IEC 61800-5-2:2017 Safe Torque<br>Off (STO)</td></tr>
+<tr><td>IEC 60204-1:2018 Stop Category 0</td></tr>
+<tr><td rowspan="13"><strong>Safety performance</strong></td><td colspan="2"><strong>EN ISO 13849-1:2023</strong></td></tr>
+<tr><td>Category</td><td>Cat 3</td></tr>
+<tr><td>Coverage of diagnostic (functional) test</td><td>&gt;90% (Medium)</td></tr>
+<tr><td>Performance Level</td><td>Up to PL e</td></tr>
+<tr><td>Mean Time to Dangerous Failure</td><td>High (100 years per channel)</td></tr>
+<tr><td colspan="2"><strong>IEC 61508:2010</strong></td></tr>
+<tr><td>Safety Integrity Level</td><td>Up to SIL 3</td></tr>
+<tr><td>Probability of Dangerous Failure per Hour</td><td>PFH: &lt; 8 FIT</td></tr>
+<tr><td>Probability of Dangerous Failure on De-mand</td><td>PFD: &lt; 5·10<sup>-4</sup></td></tr>
+<tr><td>HFT</td><td>Hardware Fault Tolerance = 1</td></tr>
+<tr><td>Subsystem Classification</td><td>Type A</td></tr>
+<tr><td>Proof Test Interval T1</td><td>20 years</td></tr>
+<tr><td>Mission time TM</td><td>20 years</td></tr>
+</table>
+</div>
 
 <span id="page-54"></span>
 
 **Table 25: Functional Safety Standards and Performance -** (continued)
 
-|**Directive or Standard**||**Version**|
-|---|---|---|
-|Reaction time|Input to output response time|< 30 ms|
-||Internal fault reaction time of the drive|< 1 s|
-|Mode of operation|High demand, Low demand, and Continuous||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Directive or Standard</strong></th><th><strong>Version</strong></th></tr>
+<tr><td rowspan="2">Reaction time</td><td>Input to output response time</td><td>&lt; 30 ms</td></tr>
+<tr><td>Internal fault reaction time of the drive</td><td>&lt; 1 s</td></tr>
+<tr><td>Mode of operation</td><td colspan="2">High demand, Low demand, and Continuous</td></tr>
+</table>
+</div>
 
 ### 8.3.6.2 Technical Data
 
@@ -324,40 +361,49 @@ Control input and outputs are galvanically isolated from supply voltage (PELV) a
 
 **Table 26: 24 V Digital Input for STO Input**
 
-|**Function**|**Data**|
-|---|---|
-|Input type|Single-ended/floating|
-|Logic|PNP|
-|Voltage level|0–24 V DC|
-|Voltage level, logic 0 PNP|<5 V|
-|Voltage level, logic 1 PNP|>11 V|
-|Maximum voltage on input @ functional|30 V|
-|Maximum voltage on input @ safe state|60 V|
-|Input current|8 mA > Ic> 5 mA @ 24 V|
-|Equivalent input resistance|3 kΩ< Ri < 4.7 kΩ@ 24 V|
-|Isolation|Functional|
-|Reverse polarity protection|Yes|
-|Maximum input current off-state|0.1 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Input type</td><td>Single-ended/floating</td></tr>
+<tr><td>Logic</td><td>PNP</td></tr>
+<tr><td>Voltage level</td><td>0–24 V DC</td></tr>
+<tr><td>Voltage level, logic 0 PNP</td><td>&lt;5 V</td></tr>
+<tr><td>Voltage level, logic 1 PNP</td><td>&gt;11 V</td></tr>
+<tr><td>Maximum voltage on input @ functional</td><td>30 V</td></tr>
+<tr><td>Maximum voltage on input @ safe state</td><td>60 V</td></tr>
+<tr><td>Input current</td><td>8 mA &gt; Ic &gt; 5 mA @ 24 V</td></tr>
+<tr><td>Equivalent input resistance</td><td>3 kΩ &lt; Ri &lt; 4.7 kΩ @ 24 V</td></tr>
+<tr><td>Isolation</td><td>Functional</td></tr>
+<tr><td>Reverse polarity protection</td><td>Yes</td></tr>
+<tr><td>Maximum input current off-state</td><td>0.1 mA</td></tr>
+</table>
+</div>
 
 **Table 27: 24 V Digital Outputs for STO Feedback**
 
-|**Function**|**Data**|
-|---|---|
-|Output type|Sink/source|
-|Voltage rating|24 V DC open collector/60 V maximum|
-|Current rating|50 mA|
-|Isolation|Functional|
-|Overload protection|Yes|
-|Reverse polarity protection|Yes|
-|ON state voltage|>17.4 V|
-|Off state leakage current|0.1 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Output type</td><td>Sink/source</td></tr>
+<tr><td>Voltage rating</td><td>24 V DC open collector/60 V maximum</td></tr>
+<tr><td>Current rating</td><td>50 mA</td></tr>
+<tr><td>Isolation</td><td>Functional</td></tr>
+<tr><td>Overload protection</td><td>Yes</td></tr>
+<tr><td>Reverse polarity protection</td><td>Yes</td></tr>
+<tr><td>ON state voltage</td><td>&gt;17.4 V</td></tr>
+<tr><td>Off state leakage current</td><td>0.1 mA</td></tr>
+</table>
+</div>
 
 **Table 28: Auxiliary Voltages**
 
-|**Function**||**Data**|
-|---|---|---|
-|24 V output, functional safety (X31, X32)|Output voltage|24 V ±15%|
-||Maximum load|100 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">24 V output, functional safety (X31, X32)</td><td>Output voltage</td><td>24 V ±15%</td></tr>
+<tr><td>Maximum load</td><td>100 mA</td></tr>
+</table>
+</div>
 
 <span id="page-55"></span>
 
@@ -365,13 +411,16 @@ Control input and outputs are galvanically isolated from supply voltage (PELV) a
 
 **Table 29: Real-time Clock Features in iC7-Aqua Drives with the B5S, A5S, or A5E Control Board**
 
-|**Function**|**Data**||
-|---|---|---|
-|Real-time clock|Time format|l<br>Year, month, day, weekday, hours,<br>minutes, seconds<br>l<br>Leap year correction|
-||Precision|Better than 30 ppm/2.6 s/day|
-||Battery backup|Exchangeable coin-cell battery.<br>l<br>Panasonic CR2032 (3 V, 85°C) for<br>Control Board B5S<sup>(1)</sup><br>l<br>Panasonic BR1632 (3 V, 125°C) for<br>Control Board A5S and A5E<sup>(2)</sup>|
-||Battery monitor|Yes|
-||Expected battery life|Drives with the standard control board B5S:<br>> 15 years, depending on temperature<br>Drives with the advanced control board<br>A5E or A5S: > 9 years, depending on tem-<br>perature|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th colspan="2"><strong>Data</strong></th></tr>
+<tr><td rowspan="5">Real-time clock</td><td>Time format</td><td>• Year, month, day, weekday, hours, minutes, seconds<br>• Leap year correction</td></tr>
+<tr><td>Precision</td><td>Better than 30 ppm/2.6 s/day</td></tr>
+<tr><td>Battery backup</td><td>Exchangeable coin-cell battery.<br>• Panasonic CR2032 (3 V, 85°C) for Control Board B5S<sup>(1)</sup><br>• Panasonic BR1632 (3 V, 125°C) for Control Board A5S and A5E<sup>(2)</sup></td></tr>
+<tr><td>Battery monitor</td><td>Yes</td></tr>
+<tr><td>Expected battery life</td><td>Drives with the standard control board B5S: &gt; 15 years, depending on temperature Drives with the advanced control board A5E or A5S: &gt; 9 years, depending on tem-perature</td></tr>
+</table>
+</div>
 
 _1) Replace battery with Panasonic type CR2032. Only qualified personnel can exchange the battery._
 
@@ -405,23 +454,29 @@ The environments used as reference for the design criteria are described in the 
 
 **Table 30: Ambient Conditions during Transport**
 
-|**Function**|**Data**|
-|---|---|
-|Ambient temperature|-40...+70 °C (-40...+158 °F)|
-|Climatic condition|2K11 (2K2), maximum 95% non-condensing|
-|Chemically active substances|2C2 (2C2)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Ambient temperature</td><td>-40...+70 °C (-40...+158 °F)</td></tr>
+<tr><td>Climatic condition</td><td>2K11 (2K2), maximum 95% non-condensing</td></tr>
+<tr><td>Chemically active substances</td><td>2C2 (2C2)</td></tr>
+</table>
+</div>
 
 <span id="page-56"></span>
 
 **Table 30: Ambient Conditions during Transport -** (continued)
 
-|**Function**|**Data**|
-|---|---|
-|Solid particles (nonconductive)|2S5 (2S5)|
-|Vibration|2M5 (2M5)|
-|Shock|2M5 (2M5)|
-||When installed on equipment: 2M4 (2M4)|
-|Biological ambient|2B1 (2B1)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Solid particles (nonconductive)</td><td>2S5 (2S5)</td></tr>
+<tr><td>Vibration</td><td>2M5 (2M5)</td></tr>
+<tr><td rowspan="2">Shock</td><td>2M5 (2M5)</td></tr>
+<tr><td>When installed on equipment: 2M4 (2M4)</td></tr>
+<tr><td>Biological ambient</td><td>2B1 (2B1)</td></tr>
+</table>
+</div>
 
 ### 8.3.8.3 Ambient Conditions during Storage
 
@@ -429,15 +484,18 @@ The environments used as reference for the design criteria are described in the 
 
 **Table 31: Ambient Conditions during Storage**
 
-|**Function**|**Data**|
-|---|---|
-|Ambient temperature|-40...+55 °C (-40...+131 °F), 70 °C (158 °F) up to 4 months|
-|Climatic condition|1K21 (1K4), maximum 95% non-condensing|
-|Chemically active substances|1C2 (1C2)|
-|Solid particles (non-conductive)|1S12 (1S12)|
-|Vibration|1M11 (1M11)|
-|Shock|1M11 (1M11)|
-|Biological ambient|1B2 (1B12)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Ambient temperature</td><td>-40...+55 °C (-40...+131 °F), 70 °C (158 °F) up to 4 months</td></tr>
+<tr><td>Climatic condition</td><td>1K21 (1K4), maximum 95% non-condensing</td></tr>
+<tr><td>Chemically active substances</td><td>1C2 (1C2)</td></tr>
+<tr><td>Solid particles (non-conductive)</td><td>1S12 (1S12)</td></tr>
+<tr><td>Vibration</td><td>1M11 (1M11)</td></tr>
+<tr><td>Shock</td><td>1M11 (1M11)</td></tr>
+<tr><td>Biological ambient</td><td>1B2 (1B12)</td></tr>
+</table>
+</div>
 
 ### 8.3.8.4 Ambient Conditions during Operation
 
@@ -445,27 +503,31 @@ The environments used as reference for the design criteria are described in the 
 
 **Table 32: Ambient Conditions during Operation**
 
-|**Function**|**Data**|
-|---|---|
-|Ambient temperature|l<br>Low overload: -30...+40 °C (-22...+104 °F)<br>l<br>High overload:<br><br>6-pulse (3N) drives: -30...+50 °C (-22...+122 °F)<br><br>Ultra low-harmonic (3H) drives: -30...+45 °C (-22...+113 °F)|
-||With derating:<br>l<br>6-pulse frequency converters: -30...+60 °C (-22...+140 °F)<br>l<br>Ultra low-harmonic frequency converters: -30...+50 °C (-22...<br>+122 °F)|
-|Climatic condition|3K22 (3K3), maximum 95% non-condensing<sup>(1)(1)</sup>|
-|Chemically active substances|l<br>C3 (P1) Medium – non-coated drives (3C2)<br>l<br>C4 (P2) High – coated (3C3)<br><br>IP20/UL Open Type installed in cabinet<br><br>IP21/UL Type 1<br><br>IP54/IP55/UL Type 12|
-|Solid particles (nonconductive)|3S6 (3S2)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">Ambient temperature</td><td>• Low overload: -30...+40 °C (-22...+104 °F)<br>• High overload:<br>• 6-pulse (3N) drives: -30...+50 °C (-22...+122 °F)<br>• Ultra low-harmonic (3H) drives: -30...+45 °C (-22...+113 °F)</td></tr>
+<tr><td>With derating:<br>• 6-pulse frequency converters: -30...+60 °C (-22...+140 °F)<br>• Ultra low-harmonic frequency converters: -30...+50 °C (-22... +122 °F)</td></tr>
+<tr><td>Climatic condition</td><td>3K22 (3K3), maximum 95% non-condensing<sup>(1)(1)</sup></td></tr>
+<tr><td>Chemically active substances</td><td>• C3 (P1) Medium – non-coated drives (3C2)<br>• C4 (P2) High – coated (3C3)<br>• IP20/UL Open Type installed in cabinet<br>• IP21/UL Type 1<br>• IP54/IP55/UL Type 12</td></tr>
+<tr><td>Solid particles (nonconductive)</td><td>3S6 (3S2)</td></tr>
+</table>
+</div>
 
 <span id="page-57"></span>
 
 **Table 32: Ambient Conditions during Operation -** (continued)
 
-|**Function**|**Data**|
-|---|---|
-|Vibration|3M12 (3M4)|
-|Shock|3M12 (3M4)|
-|Biological ambient|3B1 (3B1)|
-|Maximum altitude above sea level|Without derating: 1000 m (3300 ft)|
-||With derating:|
-||l<br>TN/TT/IT grids: 4400 m (14400 ft)|
-||l<br>Delta grids: 2000 m (6600 ft)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Vibration</td><td>3M12 (3M4)</td></tr>
+<tr><td>Shock</td><td>3M12 (3M4)</td></tr>
+<tr><td>Biological ambient</td><td>3B1 (3B1)</td></tr>
+<tr><td rowspan="2">Maximum altitude above sea level</td><td>Without derating: 1000 m (3300 ft)</td></tr>
+<tr><td>With derating:<br>• TN/TT/IT grids: 4400 m (14400 ft)<br>• Delta grids: 2000 m (6600 ft)</td></tr>
+</table>
+</div>
 
 _1) To avoid condensation, ensure a maximum rate of change of temperature 0.1°C/minute._
 
@@ -473,9 +535,12 @@ _1) To avoid condensation, ensure a maximum rate of change of temperature 0.1°C
 
 Discharge time is the time required to discharge the DC-link capacitors of the drive after all external power sources have been disconnected.
 
-|**Frame**|**Minimum waiting time (min)**|
-|---|---|
-|Fx02–Fx03|5|
-|Fx04–Fx08|15|
-|Fx09–Fx10|20|
-|Fx11–Fx12|40|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Minimum waiting time (min)</strong></th></tr>
+<tr><td>Fx02–Fx03</td><td>5</td></tr>
+<tr><td>Fx04–Fx08</td><td>15</td></tr>
+<tr><td>Fx09–Fx10</td><td>20</td></tr>
+<tr><td>Fx11–Fx12</td><td>40</td></tr>
+</table>
+</div>

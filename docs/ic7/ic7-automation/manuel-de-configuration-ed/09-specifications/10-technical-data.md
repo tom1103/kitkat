@@ -4,44 +4,53 @@
 
 **Table 68: Mains Connections**
 
-|**Item**|**Technical data**|
-|---|---|
-|Nominal AC voltage|Voltage class 5: 3 x 380...500 V AC ±10%, -15% at reduced power<br>Voltage class 7: 3 x 525...690 V AC ±10%, -15% at reduced power|
-|Protective class|Class I|
-|Mains network|TN-S, TN-C, IT, TT, and delta-coupled and corner-grounded. (Supply voltage limited to<br>500 V AC for corner-grounded networks.)<br>In North America: solidly grounded wye, ungrounded delta/wye, resistance-grounded or<br>reactance-grounded system, corner-grounded delta|
-|Mains frequency|45...66 Hz|
-|Voltage imbalance|3% of rated voltage|
-|Short-circuit current rating, with the speci-<br>fied fuses|The maximum short-circuit current Iccis ≤ 65 kA.<br>Options +GSEP, +GCES:<br>l<br>The maximum short-circuit current Iccis ≤ 50 kA.<br>l<br>The maximum peak short-circuit current Ipis 110 kA.|
-|True power factor (λ)|≥ 0.9 nominal at rated load|
-|Displacement power factor (DPF)|AFE: 1<br>6-pulse: 0.97|
-|Switching on input supply from a dis-<br>charged drive|FE09–FE10: Maximum 1 time/2 minutes|
-|Overvoltage category|Category III|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Nominal AC voltage</td><td>Voltage class 5: 3 x 380...500 V AC ±10%, -15% at reduced power<br>Voltage class 7: 3 x 525...690 V AC ±10%, -15% at reduced power</td></tr>
+<tr><td>Protective class</td><td>Class I</td></tr>
+<tr><td>Mains network</td><td>TN-S, TN-C, IT, TT, and delta-coupled and corner-grounded. (Supply voltage limited to 500 V AC for corner-grounded networks.)<br>In North America: solidly grounded wye, ungrounded delta/wye, resistance-grounded or reactance-grounded system, corner-grounded delta</td></tr>
+<tr><td>Mains frequency</td><td>45...66 Hz</td></tr>
+<tr><td>Voltage imbalance</td><td>3% of rated voltage</td></tr>
+<tr><td>Short-circuit current rating, with the speci-fied fuses</td><td>The maximum short-circuit current Icc is ≤ 65 kA.<br>Options +GSEP, +GCES:<br>• The maximum short-circuit current Icc is ≤ 50 kA.<br>• The maximum peak short-circuit current Ip is 110 kA.</td></tr>
+<tr><td>True power factor (λ)</td><td>≥ 0.9 nominal at rated load</td></tr>
+<tr><td>Displacement power factor (DPF)</td><td>AFE: 1<br>6-pulse: 0.97</td></tr>
+<tr><td>Switching on input supply from a dis-charged drive</td><td>FE09–FE10: Maximum 1 time/2 minutes</td></tr>
+<tr><td>Overvoltage category</td><td>Category III</td></tr>
+</table>
+</div>
 
 ## 9.10.2 Motor Connections
 
 **Table 69: Motor Connections**
 
-|**Item**|**Technical data**|
-|---|---|
-|Output voltage|0–100% of supply voltage|
-|Output frequency|0...599 Hz<sup>(1)(1)</sup>|
-|Switching frequency|1.5…8 kHz, default 3 kHz|
-|Field weakening point|1...600 Hz|
-|Motor control principles|U/f control<br>VVC+ (Vector Voltage Control)<br>FVC+ (Flux Vector Control)|
-|Motor and generator types supported|Induction/asynchronous motor<br>Non-Salient Permanent Magnet Motor|
-|Torque control, torque step rise time|Open loop: <5 ms with nominal torque and <1 ms with nominal torque with AFE supply<br>Closed loop: <5 ms with nominal torque and <1 ms with nominal torque with AFE supply|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Output voltage</td><td>0–100% of supply voltage</td></tr>
+<tr><td>Output frequency</td><td>0...599 Hz <sup>(1)(1)</sup></td></tr>
+<tr><td>Switching frequency</td><td>1.5…8 kHz, default 3 kHz</td></tr>
+<tr><td>Field weakening point</td><td>1...600 Hz</td></tr>
+<tr><td>Motor control principles</td><td>U/f control<br>VVC+ (Vector Voltage Control)<br>FVC+ (Flux Vector Control)</td></tr>
+<tr><td>Motor and generator types supported</td><td>Induction/asynchronous motor<br>Non-Salient Permanent Magnet Motor</td></tr>
+<tr><td>Torque control, torque step rise time</td><td>Open loop: &lt;5 ms with nominal torque and &lt;1 ms with nominal torque with AFE supply Closed loop: &lt;5 ms with nominal torque and &lt;1 ms with nominal torque with AFE supply</td></tr>
+</table>
+</div>
 
 <span id="page-181"></span>
 
 **Table 69: Motor Connections -** (continued)
 
-|**Item**|**Technical data**|
-|---|---|
-|Torque control, static accuracy|Open loop: <2% of motor nominal torque up to nominal speed and <4% of motor nomi-<br>nal torque in the field weakening area<br>Closed loop: <2% of motor nominal torque up to nominal speed and <4% of motor nomi-<br>nal torque in the field weakening area|
-|Speed control, static accuracy|Open loop: 5% of motor nominal slip up to motor nominal motor frequency and 10% of<br>motor nominal slip in the field weakening area<br>Closed loop: 0.01% static error of nominal speed with encoder PPR of 1024 or better|
-|Speed control, dynamic accuracy (re-<br>sponse)|Open loop: 0.2...0.4% s with nominal torque step<br>Closed loop: 0.1...0.2% s with nominal torque step|
-|Motor control resolution|Reference setpoint resolution 31 bit + sign|
-|Cable length|up to 150 m (492 ft) shielded motor cable<br>up to 300 m (984 ft) unshielded motor cable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Torque control, static accuracy</td><td>Open loop: &lt;2% of motor nominal torque up to nominal speed and &lt;4% of motor nomi-nal torque in the field weakening area<br>Closed loop: &lt;2% of motor nominal torque up to nominal speed and &lt;4% of motor nomi-nal torque in the field weakening area</td></tr>
+<tr><td>Speed control, static accuracy</td><td>Open loop: 5% of motor nominal slip up to motor nominal motor frequency and 10% of motor nominal slip in the field weakening area<br>Closed loop: 0.01% static error of nominal speed with encoder PPR of 1024 or better</td></tr>
+<tr><td>Speed control, dynamic accuracy (re-sponse)</td><td>Open loop: 0.2...0.4% s with nominal torque step<br>Closed loop: 0.1...0.2% s with nominal torque step</td></tr>
+<tr><td>Motor control resolution</td><td>Reference setpoint resolution 31 bit + sign</td></tr>
+<tr><td>Cable length</td><td>up to 150 m (492 ft) shielded motor cable<br>up to 300 m (984 ft) unshielded motor cable</td></tr>
+</table>
+</div>
 
 _1) Dependent on voltage, current, and control mode_
 
@@ -49,28 +58,34 @@ _1) Dependent on voltage, current, and control mode_
 
 **Table 70: Ambient Conditions**
 
-|**Item**|**Technical data**|
-|---|---|
-|Protection rating|IP21<br>IP54|
-|Ambient operating temperature|-15 °C...0 °C (5 °F...32 °F) (no frost). The highest current rating of AE11 and IE11 must be<br>derated 20% in freezing conditions.<br>0 °C...+40 °C (32 °F...104 °F) (at IN) with derating up to +50 °C (122 °F).|
-|Installation temperature|–10 °C...+70 °C (14 °F...158 °F)|
-|Storage/transportation temperature|–40 °C...+70 °C (-40 °F...158 °F)|
-|Relative humidity|5...95% RH, no condensation, no dripping water|
-|Environmental conditions storage|(IEC 60721-3-1)<br>Climatic conditions: Class 1K21<br>Chemically active substances: Class 1C2<br>Biological conditions: Class 1B1<br>Mechanical conditions: Class 1M11<br>Mechanically active substances: Class 1S12|
-|Environmental conditions transportation|(IEC 60721-3-2)<br>Climatic conditions: Class 2K11<br>Chemically active substances: Class 2C2<br>Biological conditions: Class 2B1<br>Mechanical conditions: Class 2M5<br>Mechanically active substances: Class 2S5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Protection rating</td><td>IP21<br>IP54</td></tr>
+<tr><td>Ambient operating temperature</td><td>-15 °C...0 °C (5 °F...32 °F) (no frost). The highest current rating of AE11 and IE11 must be derated 20% in freezing conditions.<br>0 °C...+40 °C (32 °F...104 °F) (at IN) with derating up to +50 °C (122 °F).</td></tr>
+<tr><td>Installation temperature</td><td>–10 °C...+70 °C (14 °F...158 °F)</td></tr>
+<tr><td>Storage/transportation temperature</td><td>–40 °C...+70 °C (-40 °F...158 °F)</td></tr>
+<tr><td>Relative humidity</td><td>5...95% RH, no condensation, no dripping water</td></tr>
+<tr><td>Environmental conditions storage</td><td>(IEC 60721-3-1)<br>Climatic conditions: Class 1K21<br>Chemically active substances: Class 1C2<br>Biological conditions: Class 1B1<br>Mechanical conditions: Class 1M11<br>Mechanically active substances: Class 1S12</td></tr>
+<tr><td>Environmental conditions transportation</td><td>(IEC 60721-3-2)<br>Climatic conditions: Class 2K11<br>Chemically active substances: Class 2C2<br>Biological conditions: Class 2B1<br>Mechanical conditions: Class 2M5<br>Mechanically active substances: Class 2S5</td></tr>
+</table>
+</div>
 
 <span id="page-182"></span>
 
 **Table 70: Ambient Conditions -** (continued)
 
-|**Item**|**Technical data**|
-|---|---|
-|Environmental conditions operation|(IEC 60721-3-3)<br>Climatic conditions: Class 3K22<br>Chemically active substances: Class C4 (ISO 9223:2012)<br>(1)(1)<br>Biological conditions: Class 3B1<br>Mechanical conditions: Class 3M11<br>Mechanically active substances: Class 3S6<br>Special climatic conditions (heat radiation): Class 3Z1|
-|Pollution degree|PD2|
-|Altitude|0...2000 m (0...6600 ft) above sea level: TT, IT, Delta-coupled and corner-grounded net-<br>work (max 500 V).<br>0...3000 m (0...9800 ft) above sea level: in case network is not corner-grounded (voltage<br>class 5)<br>0...2000 m (0...6600 ft) above sea level (voltage class 07)<br>2000 m (6600 ft): Star-coupled network<br>Above 1000 m (3300 ft): derating of the output current by 1% per each 100 m (330 ft) is<br>required.|
-|Vibration (IEC60068-2-6)|Displacement amplitude ±0.5 mm (peak), 5–22 Hz)<sup>(2)</sup><br>Constant peak acceleration 10 m/s<sup>2</sup>(1 gn), 22–150 Hz|
-|Shock (IEC60068-2-27)|max 4 G, 11 ms (in package)|
-|Sound pressure level|Acoustic noise level is >70 dB(A).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Environmental conditions operation</td><td>(IEC 60721-3-3)<br>Climatic conditions: Class 3K22<br>Chemically active substances: Class C4 (ISO 9223:2012)<br>(1)(1)<br>Biological conditions: Class 3B1<br>Mechanical conditions: Class 3M11<br>Mechanically active substances: Class 3S6<br>Special climatic conditions (heat radiation): Class 3Z1</td></tr>
+<tr><td>Pollution degree</td><td>PD2</td></tr>
+<tr><td>Altitude</td><td>0...2000 m (0...6600 ft) above sea level: TT, IT, Delta-coupled and corner-grounded net-work (max 500 V).<br>0...3000 m (0...9800 ft) above sea level: in case network is not corner-grounded (voltage class 5)<br>0...2000 m (0...6600 ft) above sea level (voltage class 07)<br>2000 m (6600 ft): Star-coupled network<br>Above 1000 m (3300 ft): derating of the output current by 1% per each 100 m (330 ft) is required.</td></tr>
+<tr><td>Vibration (IEC60068-2-6)</td><td>Displacement amplitude ±0.5 mm (peak), 5–22 Hz)<sup>(2)</sup><br>Constant peak acceleration 10 m/s<sup>2</sup> (1 gn), 22–150 Hz</td></tr>
+<tr><td>Shock (IEC60068-2-27)</td><td>max 4 G, 11 ms (in package)</td></tr>
+<tr><td>Sound pressure level</td><td>Acoustic noise level is &gt;70 dB(A).</td></tr>
+</table>
+</div>
 
 _1) On board level on coated boards._
 
@@ -80,11 +95,13 @@ _2) FE9 and FE10: 0.25 mm_
 
 ### Table 71: EMC Data
 
-|**Item**|**Technical data**|
-|---|---|
-|Immunity|Fulfills EN 61800-3, 1st and 2nd environment|
-|Emissions|EN 61800-3, category C3, if the drive is installed according to instructions.|
-||All: The drive can be changed to C4 for IT type mains.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Immunity</td><td>Fulfills EN 61800-3, 1st and 2nd environment</td></tr>
+<tr><td>Emissions</td><td>EN 61800-3, category C3, if the drive is installed according to instructions.<br>All: The drive can be changed to C4 for IT type mains.</td></tr>
+</table>
+</div>
 
 <span id="page-183"></span>
 
@@ -92,18 +109,21 @@ _2) FE9 and FE10: 0.25 mm_
 
 **Table 72: Protections**
 
-|**Item**|**Technical data**|
-|---|---|
-|Overvoltage trip limit|Voltage class 05: 911 V DC<br>Voltage class 07: 1250 V DC|
-|Undervoltage trip limit|Depends on mains voltage (0.8775 x mains voltage)<br>Voltage class 05:<br>l<br>Mains voltage 380–440 V AC: 334 V DC<br>l<br>Mains voltage 440–480 V AC: 334 V DC<br>l<br>Mains voltage 480–500 V AC: 447 V DC<br>Voltage class 07:<br>l<br>Mains voltage 525–550 V AC: 334 V DC<br>l<br>Mains voltage 550–600 V AC: 447 V DC<br>l<br>Mains voltage 600–690 V AC: 696 V DC|
-|Ground fault protection|Yes|
-|Mains supervision|Yes|
-|Motor phase supervision|Yes|
-|Overcurrent protection|Yes|
-|Unit overtemperature protection|Yes|
-|Motor overload protection|Yes<sup>(1)(1)</sup>|
-|Motor stall protection|Yes|
-|Motor underload protection|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Overvoltage trip limit</td><td>Voltage class 05: 911 V DC<br>Voltage class 07: 1250 V DC</td></tr>
+<tr><td>Undervoltage trip limit</td><td>Depends on mains voltage (0.8775 x mains voltage)<br>Voltage class 05:<br>• Mains voltage 380–440 V AC: 334 V DC<br>• Mains voltage 440–480 V AC: 334 V DC<br>• Mains voltage 480–500 V AC: 447 V DC<br>Voltage class 07:<br>• Mains voltage 525–550 V AC: 334 V DC<br>• Mains voltage 550–600 V AC: 447 V DC<br>• Mains voltage 600–690 V AC: 696 V DC</td></tr>
+<tr><td>Ground fault protection</td><td>Yes</td></tr>
+<tr><td>Mains supervision</td><td>Yes</td></tr>
+<tr><td>Motor phase supervision</td><td>Yes</td></tr>
+<tr><td>Overcurrent protection</td><td>Yes</td></tr>
+<tr><td>Unit overtemperature protection</td><td>Yes</td></tr>
+<tr><td>Motor overload protection</td><td>Yes <sup>(1)(1)</sup></td></tr>
+<tr><td>Motor stall protection</td><td>Yes</td></tr>
+<tr><td>Motor underload protection</td><td>Yes</td></tr>
+</table>
+</div>
 
 _1) The motor overload protection activates at 110% of the full load current._
 
@@ -111,12 +131,15 @@ _1) The motor overload protection activates at 110% of the full load current._
 
 **Table 73: Product Compliance**
 
-|**Item**|**Technical data**|
-|---|---|
-|Conformity|CE, RCM, KC, EAC, UA, UKCA. See the product label of the drive for more approvals.|
-|Safety standards|IEC/EN 61800-5-1<br>IEC/EN 62477-1|
-|Functional safety|There are separate functional safety operating guides for enclosed drive solutions based<br>on frequency converters and system modules:<br>l<br>For FE9 and FE10 frequency converter based solutions, see the_iC7-Automation_<br>_Functional Safety Operating Guide, Frequency Converters_.<br>l<br>For system-module-based solutions, see the_iC7 Series Functional Safety Operating_<br>_Guide, Air-cooled and Liquid-cooled System Modules_.|
-|Marine type approvals|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Conformity</td><td>CE, RCM, KC, EAC, UA, UKCA. See the product label of the drive for more approvals.</td></tr>
+<tr><td>Safety standards</td><td>IEC/EN 61800-5-1<br>IEC/EN 62477-1</td></tr>
+<tr><td>Functional safety</td><td>There are separate functional safety operating guides for enclosed drive solutions based on frequency converters and system modules:<br>• For FE9 and FE10 frequency converter based solutions, see the iC7-Automation Functional Safety Operating Guide, Frequency Converters.<br>• For system-module-based solutions, see the iC7 Series Functional Safety Operating Guide, Air-cooled and Liquid-cooled System Modules.</td></tr>
+<tr><td>Marine type approvals</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-184"></span>
 
@@ -124,10 +147,12 @@ _1) The motor overload protection activates at 110% of the full load current._
 
 **Table 74: Efficiency**
 
-|**Item**|**Technical data**|
-|---|---|
-|Efficiency|Inverter module >99%, AFE module + LCL filter 97.5%, FE module 97.1% at 500 V AC,|
-||1.5 kHz|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Item</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Efficiency</td><td>Inverter module &gt;99%, AFE module + LCL filter 97.5%, FE module 97.1% at 500 V AC,<br>1.5 kHz</td></tr>
+</table>
+</div>
 
 <span id="page-185"></span>
 

@@ -28,12 +28,15 @@ Setting up the drive with a manually assigned IP address
 
 **Table 1: Parameter Settings for Manually Assigned IP Addresses**
 
-|**Parameter**|**Value**|
-|---|---|
-|Parameter12-00 IP Address Assignment|[0] Manual|
-|Parameter12-01 IP Address|192.168.0.xxx<sup>(1)(1)</sup>|
-|Parameter12-02 Subnet Mask|255.255.255.0<sup>(1)</sup>|
-|Parameter12-03 Default Gateway|Optional|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Parameter 12-00 IP Address Assignment</td><td>[0] Manual</td></tr>
+<tr><td>Parameter 12-01 IP Address</td><td>192.168.0.xxx<sup>(1)(1)</sup></td></tr>
+<tr><td>Parameter 12-02 Subnet Mask</td><td>255.255.255.0<sup>(1)</sup></td></tr>
+<tr><td>Parameter 12-03 Default Gateway</td><td>Optional</td></tr>
+</table>
+</div>
 
 _1) Class C IP address example. Any valid IP address can be entered._
 
@@ -59,12 +62,15 @@ The IP address, subnet mask, and gateway can be configured manually via VLT® Mo
 
 **Table 2: Parameter Settings for Automatically Assigned IP Addresses**
 
-|**Parameter**|**Value**|
-|---|---|
-|Parameter12-00 IP Address Assignment|[0] Manual<br>[1] DHCP<br>[2] BOOTP<br>[3] Disable|
-|Parameter12-01 IP Address|If[1] DHCPor[2] BOOTPis selected in parameter12-00 IP Address<br>Assignment, the parameter is read-only.|
-|Parameter12-02 Subnet Mask|If[1] DHCPor[2] BOOTPis selected in parameter12-00 IP Address<br>Assignment, the parameter is read-only.|
-|Parameter12-03 Default Gateway|If[1] DHCPor[2] BOOTPis selected in parameter12-00 IP Address<br>Assignment, the parameter is read-only.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Parameter 12-00 IP Address Assignment</td><td>[0] Manual<br>[1] DHCP<br>[2] BOOTP<br>[3] Disable</td></tr>
+<tr><td>Parameter 12-01 IP Address</td><td>If [1] DHCP or [2] BOOTP is selected in parameter 12-00 IP Address Assignment, the parameter is read-only.</td></tr>
+<tr><td>Parameter 12-02 Subnet Mask</td><td>If [1] DHCP or [2] BOOTP is selected in parameter 12-00 IP Address Assignment, the parameter is read-only.</td></tr>
+<tr><td>Parameter 12-03 Default Gateway</td><td>If [1] DHCP or [2] BOOTP is selected in parameter 12-00 IP Address Assignment, the parameter is read-only.</td></tr>
+</table>
+</div>
 
 When assigning the IP address by DHCP/BOOTP server or hardware switches, the assigned IP address and subnet mask can be read out in parameter 12-01 IP Address and parameter 12-02 Subnet Mask. In parameter 12-04 DHCP Server, the IP address of the DHCP or BOOTP server found is shown.
 
@@ -194,22 +200,27 @@ Parameter 12-79 Message Counter contains an array of 6 indices. They can be used
 
 **Table 3: Index Descriptions**
 
-|**Index**|**Name**|**Description**|
-|---|---|---|
-|[0]|Total bus messages|Total number of received and sent messages|
-|[1]|Received messages|Total number of received bus messages|
-|[2]|Sent messages|Total number of sent messages|
-|[3]|Error messages|Total number of error messages|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Total bus messages</td><td>Total number of received and sent messages</td></tr>
+<tr><td>[1]</td><td>Received messages</td><td>Total number of received bus messages</td></tr>
+<tr><td>[2]</td><td>Sent messages</td><td>Total number of sent messages</td></tr>
+<tr><td>[3]</td><td>Error messages</td><td>Total number of error messages</td></tr>
+</table>
+</div>
 
 <span id="page-16"></span>
 
 **Table 3: Index Descriptions -** (continued)
 
-|**Index**|**Name**|**Description**|
-|---|---|---|
-|[4]|Retried messages|Total number of retried (timed out) messages|
-|[5]|Control word timeout|Total number of control word timeout error messages on an object.|
-||messages||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[4]</td><td>Retried messages</td><td>Total number of retried (timed out) messages</td></tr>
+<tr><td>[5]</td><td>Control word timeout messages</td><td>Total number of control word timeout error messages on an object.</td></tr>
+</table>
+</div>
 
 For information about the BACnet broadcast management device (BBMD), see 5.5 <u>Foreign Device.</u>
 
@@ -233,12 +244,15 @@ For monitoring the communication to the controller, the drive has a timer which 
 
 **Table 4: Objects to Trigger Countdown**
 
-|**Object type**|**Short name**|**Object number**|
-|---|---|---|
-|Analog output|AO|All|
-|Analog value|AV|1, 2, 31, 36, 41|
-|Binary value|BV|1, 2, 25, 26, 27|
-|Multistage value|MS|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Object type</strong></th><th><strong>Short name</strong></th><th><strong>Object number</strong></th></tr>
+<tr><td>Analog output</td><td>AO</td><td>All</td></tr>
+<tr><td>Analog value</td><td>AV</td><td>1, 2, 31, 36, 41</td></tr>
+<tr><td>Binary value</td><td>BV</td><td>1, 2, 25, 26, 27</td></tr>
+<tr><td>Multistage value</td><td>MS</td><td>1</td></tr>
+</table>
+</div>
 
 The controller has to re-trigger the timer within the time set in parameter 8-03 Control Timeout Time. If the controller fails to re-trigger the timer within the time frame, the drive issues _alarm 17, Ctrl.word TO_ , and executes 1 or more of the following commands:
 
@@ -252,24 +266,29 @@ By this, the drive reacts in a known way when communication faults occur. When c
 
 **Table 5: Parameters for Monitoring Communication**
 
-|**ID**|**Name**|**Factory setup**|**Note**|
-|---|---|---|---|
-|8-03|Control Timeout Time|60.0 s|Application dependent.|
-|8-04|Control Timeout Function|Off|Application dependent.|
-|8-05|End-of-Timeout Function|Resume setup|If the setup changes in parameter8-04|
-||||Control Timeout Function.|
-|8-06|Reset Control Timeout|Do not reset|No BACnet access.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Name</strong></th><th><strong>Factory setup</strong></th><th><strong>Note</strong></th></tr>
+<tr><td>8-03</td><td>Control Timeout Time</td><td>60.0 s</td><td>Application dependent.</td></tr>
+<tr><td>8-04</td><td>Control Timeout Function</td><td>Off</td><td>Application dependent.</td></tr>
+<tr><td>8-05</td><td>End-of-Timeout Function</td><td>Resume setup</td><td>If the setup changes in parameter 8-04 Control Timeout Function.</td></tr>
+<tr><td>8-06</td><td>Reset Control Timeout</td><td>Do not reset</td><td>No BACnet access.</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
 **Table 5: Parameters for Monitoring Communication -** (continued)
 
-|**ID**|**Name**|**Factory setup**|**Note**|
-|---|---|---|---|
-|5-30|Terminal 27, D Output|No operation|Application dependent.|
-|5-31|Terminal 29, D Output|No operation|Application dependent.|
-|5-40|Function Relay 1 & 2|Alarm; running|Application dependent.|
-|6-51|Terminal 42 Output|No operation|Application dependent.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Name</strong></th><th><strong>Factory setup</strong></th><th><strong>Note</strong></th></tr>
+<tr><td>5-30</td><td>Terminal 27, D Output</td><td>No operation</td><td>Application dependent.</td></tr>
+<tr><td>5-31</td><td>Terminal 29, D Output</td><td>No operation</td><td>Application dependent.</td></tr>
+<tr><td>5-40</td><td>Function Relay 1 &amp; 2</td><td>Alarm; running</td><td>Application dependent.</td></tr>
+<tr><td>6-51</td><td>Terminal 42 Output</td><td>No operation</td><td>Application dependent.</td></tr>
+</table>
+</div>
 
 ##### The monitoring feature
 

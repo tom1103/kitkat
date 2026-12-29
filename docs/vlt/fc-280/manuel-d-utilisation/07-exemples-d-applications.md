@@ -74,8 +74,11 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 ### 7.2.5 Thermistance du moteur
 
-||||||||||||||Paramétre 13-10<br>Opérande<br>comparateur|||[21] N°<br>avertiss.||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Paramétre 13-10 Opérande comparateur</td><td>[21] N° avertiss.</td></tr>
+</table>
+</div>
 
 **AVIS!**
 
@@ -84,10 +87,10 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Pour satisfaire aux exigences d'isolation PELV, utiliser des thermistances à isolation renforcée ou double.**
 
-|||||||**Paramètres**|||||||Opérateur<br>comparateur<br>Paramétre 13-12<br>Valeur<br>comparateur|||*[1] ≈<br>61||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|+24 V<br>+24 V<br>D IN<br>D IN<br>D IN<br>D IN|FC|12<br>13<br>18<br>19<br>27<br>29|130BE210.11|Paramétre 1-90<br>Protect.<br>thermique mot.<br>Paramétre 1-93<br>Source<br>Thermistance|**Fonction**||[2] Arrêt<br>thermistance<br>[1] Entrée<br>ANA 53|**Réglage**|||||Paramétre 13-51<br>Événement<br>contr. log<br>avancé<br>Paramétre 13-52<br>Action contr.<br>logique avancé<br>Paramétre 5-40<br>Fonction relais|||[22]<br>Comparateur 0<br>[32] Déf. sort.<br>dig. A bas<br>[80] Sortie<br>digitale A||
-|D IN||32||Paramétre 6-19|||||||||* = valeur par défaut|||||
+|||||||**Paramètres**|||Opérateur<br>comparateur<br>Paramétre 13-12<br>Valeur<br>comparateur|*[1] ≈<br>61|
+|---|---|---|---|---|---|---|---|---|---|---|
+|+24 V<br>+24 V<br>D IN<br>D IN<br>D IN<br>D IN|FC|12<br>13<br>18<br>19<br>27<br>29|130BE210.11|Paramétre 1-90<br>Protect.<br>thermique mot.<br>Paramétre 1-93<br>Source<br>Thermistance|**Fonction**||[2] Arrêt<br>thermistance<br>[1] Entrée<br>ANA 53|**Réglage**|Paramétre 13-51<br>Événement<br>contr. log<br>avancé<br>Paramétre 13-52<br>Action contr.<br>logique avancé<br>Paramétre 5-40<br>Fonction relais|[22]<br>Comparateur 0<br>[32] Déf. sort.<br>dig. A bas<br>[80] Sortie<br>digitale A|
+|D IN||32||Paramétre 6-19|||||* = valeur par défaut||
 
 ![](_img/p0053-09.png){width=313px}
 

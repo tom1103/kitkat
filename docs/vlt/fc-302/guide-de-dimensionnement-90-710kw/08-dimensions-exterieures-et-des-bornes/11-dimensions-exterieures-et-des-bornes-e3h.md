@@ -26,10 +26,13 @@
 
 ![](../_img/p0130-05.png){width=482px}
 
-|1|Terminaison du blindage (de série avec l'option RFI)|
-|---|---|
-|2|Câble/bride CEM|
-|3|Plaque presse-étoupe|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Terminaison du blindage (de série avec l'option RFI)</td></tr>
+<tr><td>2</td><td>Câble/bride CEM</td></tr>
+<tr><td>3</td><td>Plaque presse-étoupe</td></tr>
+</table>
+</div>
 
 **Illustration 8.85 Terminaison du blindage RFI et dimensions de la plaque presse-étoupe du boîtier E3h**
 

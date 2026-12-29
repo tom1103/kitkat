@@ -40,11 +40,14 @@ Make sure that the items supplied and the information on the product label corre
 
 <span id="page-16"></span>
 
-|1|Product name of the functional extension|2<br>Code number identifying the option|
-|---|---|---|
-|3|Serial number|4<br>2D code containing code number, serial number,<br>production year and week, and product name.|
-|5|Identification of I/O connections on the option|6<br>Order number identifying the option kit that was ordered|
-|7|Compliance and approval markings (if not covered by<br>drive approvals).||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Product name of the functional extension</td><td>2</td><td>Code number identifying the option</td></tr>
+<tr><td>3</td><td>Serial number</td><td>4</td><td>2D code containing code number, serial number, production year and week, and product name.</td></tr>
+<tr><td>5</td><td>Identification of I/O connections on the option</td><td>6</td><td>Order number identifying the option kit that was ordered</td></tr>
+<tr><td>7</td><td>Compliance and approval markings (if not covered by drive approvals).</td><td></td><td></td></tr>
+</table>
+</div>
 
 ## 3.3 Items Supplied
 
@@ -136,10 +139,13 @@ l Switch off the drive or converter before installing, removing, or replacing op
 
 **Figure 5: Installing a Board to the Modular Control Unit Mounting Plate**
 
-|1|Option connector|2<br>Option terminal cover|
-|---|---|---|
-|3|Option board|4<br>Fixing point at the top|
-|5|Fixing point at the middle|6<br>Fixing point at the bottom|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Option connector</td><td>2</td><td>Option terminal cover</td></tr>
+<tr><td>3</td><td>Option board</td><td>4</td><td>Fixing point at the top</td></tr>
+<tr><td>5</td><td>Fixing point at the middle</td><td>6</td><td>Fixing point at the bottom</td></tr>
+</table>
+</div>
 
 3. Use the screw to attach the board to the fixing point at the top.
 
@@ -159,13 +165,16 @@ Using sensor wires with a resistance >20 Ω causes the safe function not to wor
 
 l To ensure a properly working safe function, only use sensor circuit wires with a resistance <20 Ω.
 
-|**Wire cross-section [mm**<sup>**2**</sup>**(AWG)]**|**Wire length [m (ft)]**|
-|---|---|
-|2.5 (14)|2x1250 (2x3175)|
-|1.5 (16)|2x800 (2x2625)|
-|1 (17)|2x500 (2x1640)|
-|0.75 (18)|2x300 (2x984)|
-|0.5 (20)|2x250 (2x820)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Wire cross-section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Wire length [m (ft)]</strong></th></tr>
+<tr><td>2.5 (14)</td><td>2x1250 (2x3175)</td></tr>
+<tr><td>1.5 (16)</td><td>2x800 (2x2625)</td></tr>
+<tr><td>1 (17)</td><td>2x500 (2x1640)</td></tr>
+<tr><td>0.75 (18)</td><td>2x300 (2x984)</td></tr>
+<tr><td>0.5 (20)</td><td>2x250 (2x820)</td></tr>
+</table>
+</div>
 
 ## 3.8 Connecting Sensor Circuit Wires
 
@@ -179,21 +188,27 @@ IMPORTANT: The connections are not pre-wired from the factory.
 
 **Table 2: Functions for ATEX Temperature Monitor OC7T1 Terminals**
 
-|**Number**|**Function**|
-|---|---|
-|1|STO A+|
-|2|STO B+|
-|3|Logic out<sup>(1)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>1</td><td>STO A+</td></tr>
+<tr><td>2</td><td>STO B+</td></tr>
+<tr><td>3</td><td>Logic out<sup>(1)</sup></td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
 **Table 2: Functions for ATEX Temperature Monitor OC7T1 Terminals -** (continued)
 
-|**Number**|**Function**|
-|---|---|
-|4|NC (Not connected)|
-|5|PTC|
-|6|PTC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>4</td><td>NC (Not connected)</td></tr>
+<tr><td>5</td><td>PTC</td></tr>
+<tr><td>6</td><td>PTC</td></tr>
+</table>
+</div>
 
 - _1) The logic out signal (Logic 1 indicates active motor protection) does not have any safety level and is intended for non-safety-related indication for STO activation, triggered by the ATEX option._
 
@@ -225,22 +240,27 @@ IMPORTANT: Only check PTCs with measuring voltages of <2.5 V.
 
 **Table 3: Functional Safety I/O Terminals in iC7 Drives**
 
-|**Terminal X31 (integrated control) or X33**||**(modular control)**|**Terminal X32 (integrated control) or X33**||**(modular control)**|
-|---|---|---|---|---|---|
-|**Numbering**|**Terminal name**|**Functions**|**Numbering**|**Terminal name**|**Functions**|
-|41|24 V|+ 24 V DC Output|45|GND|0 V/GND|
-|42|S.INA+|+ STO Input Channel<br>A|46|S.INA–|- STO Input Channel<br>A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Terminal X31 (integrated control) or X33 (modular control)</strong></th><th colspan="3"><strong>Terminal X32 (integrated control) or X33 (modular control)</strong></th></tr>
+<tr><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td></tr>
+<tr><td>41</td><td>24 V</td><td>+ 24 V DC Output</td><td>45</td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ STO Input Channel A</td><td>46</td><td>S.INA–</td><td>- STO Input Channel A</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
 **Table 3: Functional Safety I/O Terminals in iC7 Drives -** (continued)
 
-|**Terminal X31 (integrated control) or X33**||**(modular control)**|**Terminal X32 (integrated control) or X33**||**(modular control)**|
-|---|---|---|---|---|---|
-|**Numbering**|**Terminal name**|**Functions**|**Numbering**|**Terminal name**|**Functions**|
-|43|S.INB+|+ STO Input Channel|47|S.INB–|- STO Input Channel|
-|||B|||B|
-|44|S.FB+|+ STO Feedback|48|S.FB–|- STO Feedback|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Terminal X31 (integrated control) or X33 (modular control)</strong></th><th colspan="3"><strong>Terminal X32 (integrated control) or X33 (modular control)</strong></th></tr>
+<tr><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ STO Input Channel B</td><td>47</td><td>S.INB–</td><td>- STO Input Channel B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ STO Feedback</td><td>48</td><td>S.FB–</td><td>- STO Feedback</td></tr>
+</table>
+</div>
 
 ## 3.10 Wiring of STO
 

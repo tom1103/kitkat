@@ -110,11 +110,14 @@ The drive is designed to operate all standard 3-phase induction motors.
 
 **Figure 61: Enclosure Size I2, IP54, 380–480 V, 0.75–4.0 kW (1–5 hp)**
 
-|**1**|RS485|**2**|Mains|
-|---|---|---|---|
-|**3**|Ground|**4**|Cable clamps|
-|**5**|Motor|**6**|UDC|
-|**7**|Relays|**8**|I/O|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>1</strong></td><td>RS485</td><td><strong>2</strong></td><td>Mains</td></tr>
+<tr><td><strong>3</strong></td><td>Ground</td><td><strong>4</strong></td><td>Cable clamps</td></tr>
+<tr><td><strong>5</strong></td><td>Motor</td><td><strong>6</strong></td><td>UDC</td></tr>
+<tr><td><strong>7</strong></td><td>Relays</td><td><strong>8</strong></td><td>I/O</td></tr>
+</table>
+</div>
 
 <span id="page-61"></span>
 
@@ -124,11 +127,14 @@ The drive is designed to operate all standard 3-phase induction motors.
 
 **Figure 62: Enclosure Size I3, IP54, 380–480 V, 5.5–7.5 kW (7.5–10 hp)**
 
-|**1**|RS485|**2**|Mains|
-|---|---|---|---|
-|**3**|Ground|**4**|Cable clamps|
-|**5**|Motor|**6**|UDC|
-|**7**|Relays|**8**|I/O|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>1</strong></td><td>RS485</td><td><strong>2</strong></td><td>Mains</td></tr>
+<tr><td><strong>3</strong></td><td>Ground</td><td><strong>4</strong></td><td>Cable clamps</td></tr>
+<tr><td><strong>5</strong></td><td>Motor</td><td><strong>6</strong></td><td>UDC</td></tr>
+<tr><td><strong>7</strong></td><td>Relays</td><td><strong>8</strong></td><td>I/O</td></tr>
+</table>
+</div>
 
 <span id="page-62"></span>
 

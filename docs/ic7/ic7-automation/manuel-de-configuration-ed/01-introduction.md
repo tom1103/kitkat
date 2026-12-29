@@ -76,52 +76,61 @@ The original language of this guide is English.
 
 **Table 1: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|A|Design guide created based on the previous operating guide 139Z8096.|
-|B|Instructions for attaching the top cabling cabinet section.<br>Information on the Marine construction option +AFMC.<br>Power cabling instructions updated.<br>Emergency stop button (+ILSS) data removed to a different guide.<br>Several new more specific dimensional drawings added.<br>Existing dimensional drawings updated.<br>Other small changes throughout the guide.|
-|C|Information on a new voltage class 07: 690 V AC.<br>Information on using 3 products in parallel.<br>New dimensional drawings added on top cabling.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>A</td><td>Design guide created based on the previous operating guide 139Z8096.</td></tr>
+<tr><td>B</td><td>Instructions for attaching the top cabling cabinet section.<br>Information on the Marine construction option +AFMC.<br>Power cabling instructions updated.<br>Emergency stop button (+ILSS) data removed to a different guide.<br>Several new more specific dimensional drawings added.<br>Existing dimensional drawings updated.<br>Other small changes throughout the guide.</td></tr>
+<tr><td>C</td><td>Information on a new voltage class 07: 690 V AC.<br>Information on using 3 products in parallel.<br>New dimensional drawings added on top cabling.</td></tr>
+</table>
+</div>
 
 ## 1.5 Abbreviations
 
 **Table 2: Abbreviations, Acronyms, and Symbols**
 
-|**Term**|**Definition**|
-|---|---|
-|AC|Alternating current|
-|AFE|Active front end|
-|AI|Analog input|
-|AO|Analog output|
-|AWG|American wire gauge|
-|DC|Direct current|
-|DI|Digital input|
-|DO|Digital output|
-|EMC|Electromagnetic compatibility|
-|EN|European standards|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Term</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>AC</td><td>Alternating current</td></tr>
+<tr><td>AFE</td><td>Active front end</td></tr>
+<tr><td>AI</td><td>Analog input</td></tr>
+<tr><td>AO</td><td>Analog output</td></tr>
+<tr><td>AWG</td><td>American wire gauge</td></tr>
+<tr><td>DC</td><td>Direct current</td></tr>
+<tr><td>DI</td><td>Digital input</td></tr>
+<tr><td>DO</td><td>Digital output</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>EN</td><td>European standards</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 **Table 2: Abbreviations, Acronyms, and Symbols -** (continued)
 
-|**Term**|**Definition**|
-|---|---|
-|GND|Ground|
-|LHD|Low-harmonic|
-|I|Current|
-|IEC|International Electrotechnical Commission|
-|INU|Inverter|
-|I/O|Input/output|
-|IP|Ingress protection|
-|LC|Inductor-capacitor|
-|NC|Normally closed|
-|NO|Normally open|
-|PCB|Printed circuit board|
-|PE|Protective earth|
-|RTC|Real-time clock|
-|SS1|Safe stop 1|
-|STO|Safe torque off|
-|U|Voltage|
-|UL|Underwriters Laboratories|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Term</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>GND</td><td>Ground</td></tr>
+<tr><td>LHD</td><td>Low-harmonic</td></tr>
+<tr><td>I</td><td>Current</td></tr>
+<tr><td>IEC</td><td>International Electrotechnical Commission</td></tr>
+<tr><td>INU</td><td>Inverter</td></tr>
+<tr><td>I/O</td><td>Input/output</td></tr>
+<tr><td>IP</td><td>Ingress protection</td></tr>
+<tr><td>LC</td><td>Inductor-capacitor</td></tr>
+<tr><td>NC</td><td>Normally closed</td></tr>
+<tr><td>NO</td><td>Normally open</td></tr>
+<tr><td>PCB</td><td>Printed circuit board</td></tr>
+<tr><td>PE</td><td>Protective earth</td></tr>
+<tr><td>RTC</td><td>Real-time clock</td></tr>
+<tr><td>SS1</td><td>Safe stop 1</td></tr>
+<tr><td>STO</td><td>Safe torque off</td></tr>
+<tr><td>U</td><td>Voltage</td></tr>
+<tr><td>UL</td><td>Underwriters Laboratories</td></tr>
+</table>
+</div>
 
 ## 1.6 Recommended Disposal
 

@@ -12,11 +12,14 @@ The VLT® Modbus TCP MCA 122 has 3 bicolored LEDs that allow a fast and detailed
 
 **Table 3: LED Label**
 
-|**LED label**|**Description**|
-|---|---|
-|MS|Module status, reflects the activity on the option module.|
-|NS1|Network status 1, reflects the activity on port 1.|
-|NS2|Network status 2, reflects the activity on port 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>MS</td><td>Module status, reflects the activity on the option module.</td></tr>
+<tr><td>NS1</td><td>Network status 1, reflects the activity on port 1.</td></tr>
+<tr><td>NS2</td><td>Network status 2, reflects the activity on port 2.</td></tr>
+</table>
+</div>
 
 ![](_img/p0021-09.png){width=682px}
 
@@ -32,28 +35,35 @@ IMPORTANT: When link speed for port 1 or port 2 is 10 Mbps, the NS1 and NS2 LEDs
 
 **Table 4: MS: Module Status**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Off|Off|No power|No power is supplied to the device. The module<br>status indicator is steady off.|
-|Steady green||Device operational|The device has at least 1 conncetion from a Mod-<br>bus client at port 502.|
-|Flashing green||Standby|There are no client connected to the Modbus<br>server at port 502.|
-|Flashing red||Minor fault|The device has detected a recoverable minor<br>fault, which is the failure to read/write a parame-<br>ter from the control card. An address conflict is<br>detected.|
-|Steady red||Major fault|The device has detected a non-recoverable major<br>fault. A major fault is hardware failure on the op-<br>tion, such as ram test, flash/EEPROM access error.|
-|Flashing red/green|Red:<br>Green:|Self test|The device is performing its power-up testing.|
-|Steady yellow||No IP address|An IP address has not been configured or ob-<br>tained.|
-|Flashing yellow||Wink|Flash for 20 s for identification.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Off</td><td>Off</td><td>No power</td><td>No power is supplied to the device. The module status indicator is steady off.</td></tr>
+<tr><td>Steady green</td><td></td><td>Device operational</td><td>The device has at least 1 conncetion from a Mod-bus client at port 502.</td></tr>
+<tr><td>Flashing green</td><td></td><td>Standby</td><td>There are no client connected to the Modbus server at port 502.</td></tr>
+<tr><td>Flashing red</td><td></td><td>Minor fault</td><td>The device has detected a recoverable minor fault, which is the failure to read/write a parame-ter from the control card. An address conflict is detected.</td></tr>
+<tr><td>Steady red</td><td></td><td>Major fault</td><td>The device has detected a non-recoverable major fault. A major fault is hardware failure on the op-tion, such as ram test, flash/EEPROM access error.</td></tr>
+<tr><td rowspan="2">Flashing red/green</td><td>Red:</td><td rowspan="2">Self test</td><td rowspan="2">The device is performing its power-up testing.</td></tr>
+<tr><td>Green:</td></tr>
+<tr><td>Steady yellow</td><td></td><td>No IP address</td><td>An IP address has not been configured or ob-tained.</td></tr>
+<tr><td>Flashing yellow</td><td></td><td>Wink</td><td>Flash for 20 s for identification.</td></tr>
+</table>
+</div>
 
 **Table 5: NS1 + NS2: Network Status (1 per Port)**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Not powered, no link|Off|Off|The device is powered off, or no link is present.|
-|Connected||Solid green|A link is present but not winked, and no address<br>conflict is detected.|
-|Address conflict||Solid red|The IP address assigned to the device is already<br>in use.|
-|Self test|Red:|Flashing red/green|The device is performing its power-up testing.|
-||Green:|||
-|Device has been<br>winked||Flashing yellow|Flash for 20 s|
-|Link present at<br>10 Mbps||Steady yellow|A link is present, but it is not winked, and there is<br>no ACD.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Not powered, no link</td><td>Off</td><td>Off</td><td>The device is powered off, or no link is present.</td></tr>
+<tr><td>Connected</td><td></td><td>Solid green</td><td>A link is present but not winked, and no address conflict is detected.</td></tr>
+<tr><td>Address conflict</td><td></td><td>Solid red</td><td>The IP address assigned to the device is already in use.</td></tr>
+<tr><td rowspan="2">Self test</td><td>Red:</td><td rowspan="2">Flashing red/green</td><td rowspan="2">The device is performing its power-up testing.</td></tr>
+<tr><td>Green:</td></tr>
+<tr><td>Device has been winked</td><td></td><td>Flashing yellow</td><td>Flash for 20 s</td></tr>
+<tr><td>Link present at<br>10 Mbps</td><td></td><td>Steady yellow</td><td>A link is present, but it is not winked, and there is no ACD.</td></tr>
+</table>
+</div>
 
 ## 4.3 No Communication with the Drive
 

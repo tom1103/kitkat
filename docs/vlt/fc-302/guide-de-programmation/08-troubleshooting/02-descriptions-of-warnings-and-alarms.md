@@ -484,42 +484,48 @@ When an internal fault occurs, a code number is shown.
 
 **Table 98: Internal Fault List**
 
-|**Fault number**|**Cause**|**Solution**|
-|---|---|---|
-|0|The serial port cannot be initialized.|Contact the Danfoss supplier or Danfoss service department.|
-|256–258|The power EEPROM data is defective or too old.|Replace the power card.|
-|512–519|Internal fault.|Contact the Danfoss supplier or Danfoss service department.|
-|783|Parameter value outside of the minimum/maxi-<br>mum limits.|Adjust the parameter value to match the limits.|
-|1024–1284|Internal fault.|Contact the Danfoss supplier or Danfoss service department.|
-|1299|The option software in slot A is too old.|Upgrade the software in the drive to the latest version.|
-|1300|The option software in slot B is too old.|Upgrade the software in the drive to the latest version.|
-|1302|The option software in slot C1 is too old.|Upgrade the software in the drive to the latest version.|
-|1315|The option software in slot A is not supported/al-<br>lowed.|The software version of the option or the fieldbus variant is not<br>compatible with the drive software.|
-|1316|The option software in slot B is not supported/al-<br>lowed.|The software version of the option or the fieldbus variant is not<br>compatible with the drive software.|
-|1318|The option software in slot C1 is not sup-<br>ported/allowed.|The software version of the option or the fieldbus variant is not<br>compatible with the drive software.|
-|1379–2819|Internal fault.|Contact the Danfoss supplier or Danfoss service department.|
-|1792|Hardware reset of digital signal processor.||
-|1793|Motor-derived parameters not transferred cor-<br>rectly to the digital signal processor.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault number</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>0</td><td>The serial port cannot be initialized.</td><td>Contact the Danfoss supplier or Danfoss service department.</td></tr>
+<tr><td>256–258</td><td>The power EEPROM data is defective or too old.</td><td>Replace the power card.</td></tr>
+<tr><td>512–519</td><td>Internal fault.</td><td>Contact the Danfoss supplier or Danfoss service department.</td></tr>
+<tr><td>783</td><td>Parameter value outside of the minimum/maxi-mum limits.</td><td>Adjust the parameter value to match the limits.</td></tr>
+<tr><td>1024–1284</td><td>Internal fault.</td><td>Contact the Danfoss supplier or Danfoss service department.</td></tr>
+<tr><td>1299</td><td>The option software in slot A is too old.</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+<tr><td>1300</td><td>The option software in slot B is too old.</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+<tr><td>1302</td><td>The option software in slot C1 is too old.</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+<tr><td>1315</td><td>The option software in slot A is not supported/al-lowed.</td><td>The software version of the option or the fieldbus variant is not compatible with the drive software.</td></tr>
+<tr><td>1316</td><td>The option software in slot B is not supported/al-lowed.</td><td>The software version of the option or the fieldbus variant is not compatible with the drive software.</td></tr>
+<tr><td>1318</td><td>The option software in slot C1 is not sup-ported/allowed.</td><td>The software version of the option or the fieldbus variant is not compatible with the drive software.</td></tr>
+<tr><td>1379–2819</td><td>Internal fault.</td><td>Contact the Danfoss supplier or Danfoss service department.</td></tr>
+<tr><td>1792</td><td>Hardware reset of digital signal processor.</td><td></td></tr>
+<tr><td>1793</td><td>Motor-derived parameters not transferred cor-rectly to the digital signal processor.</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-837"></span>
 
 **Table 98: Internal Fault List -** (continued)
 
-|**Fault number**|**Cause**|**Solution**|
-|---|---|---|
-|1794|Power data not transferred correctly at power-up<br>to the digital signal processor.||
-|1795|The digital signal processor has received too<br>many unknown SPI telegrams. The AC drive also<br>uses this fault code if the MCO does not power<br>up correctly.|Check for poor EMC protection and improper grounding.|
-|1796|RAM copy error.||
-|2561||Replace the control card.|
-|2820|LCP stack overflow.||
-|2821|Serial port overflow.||
-|2822|USB port overflow||
-|3072–5122|Parameter value is outside its limits.|Adjust the parameter value to match the limits.|
-|5123|Option in slot A: Hardware incompatible with the<br>control board hardware.|Change either the fieldbus hardware or the control board hard-<br>ware.|
-|5124|Option in slot B: Hardware incompatible with the<br>control board hardware.|Change either the fieldbus hardware or the control board hard-<br>ware.|
-|5125|Option in slot C0: Hardware incompatible with<br>the control board hardware.|Change either the fieldbus hardware or the control board hard-<br>ware.|
-|5126|Option in slot C1: Hardware incompatible with<br>the control board hardware.|Change either the fieldbus hardware or the control board hard-<br>ware.|
-|5376–6231|Internal fault.|Contact the Danfoss supplier or Danfoss service department.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault number</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>1794</td><td>Power data not transferred correctly at power-up to the digital signal processor.</td><td></td></tr>
+<tr><td>1795</td><td>The digital signal processor has received too many unknown SPI telegrams. The AC drive also uses this fault code if the MCO does not power up correctly.</td><td>Check for poor EMC protection and improper grounding.</td></tr>
+<tr><td>1796</td><td>RAM copy error.</td><td></td></tr>
+<tr><td>2561</td><td></td><td>Replace the control card.</td></tr>
+<tr><td>2820</td><td>LCP stack overflow.</td><td></td></tr>
+<tr><td>2821</td><td>Serial port overflow.</td><td></td></tr>
+<tr><td>2822</td><td>USB port overflow</td><td></td></tr>
+<tr><td>3072–5122</td><td>Parameter value is outside its limits.</td><td>Adjust the parameter value to match the limits.</td></tr>
+<tr><td>5123</td><td>Option in slot A: Hardware incompatible with the control board hardware.</td><td>Change either the fieldbus hardware or the control board hard-ware.</td></tr>
+<tr><td>5124</td><td>Option in slot B: Hardware incompatible with the control board hardware.</td><td>Change either the fieldbus hardware or the control board hard-ware.</td></tr>
+<tr><td>5125</td><td>Option in slot C0: Hardware incompatible with the control board hardware.</td><td>Change either the fieldbus hardware or the control board hard-ware.</td></tr>
+<tr><td>5126</td><td>Option in slot C1: Hardware incompatible with the control board hardware.</td><td>Change either the fieldbus hardware or the control board hard-ware.</td></tr>
+<tr><td>5376–6231</td><td>Internal fault.</td><td>Contact the Danfoss supplier or Danfoss service department.</td></tr>
+</table>
+</div>
 
 #### Troubleshooting
 

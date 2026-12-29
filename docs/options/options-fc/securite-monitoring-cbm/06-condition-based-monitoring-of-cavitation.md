@@ -38,17 +38,20 @@ Cavitation control is an add-on functionality as an application, which provides 
 
 The condition-based monitoring of cavitation operates under the following conditions:
 
-|FC drive series|FC 102, FC 103, FC 202, FC 302|
-|---|---|
-|Control type|VVC+/Flux|
-|Speed sensor|Open-loop speed/closed-loop speed|
-|Motor type|Induction motors (asynchronous)<br>Permanent magnet motors|
-|Speed range|Entire speed range (positive speed only in CBM)|
-|Loading range|Entire loading range|
-|Power size|All power sizes|
-|Power flow|Motoring (positive speed only in CBM)|
-|Dynamics|Steady state and soft dynamics|
-|Torque characteristics|Constant torque, variable torque, AEO|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>FC drive series</td><td>FC 102, FC 103, FC 202, FC 302</td></tr>
+<tr><td>Control type</td><td>VVC+/Flux</td></tr>
+<tr><td>Speed sensor</td><td>Open-loop speed/closed-loop speed</td></tr>
+<tr><td>Motor type</td><td>Induction motors (asynchronous)<br>Permanent magnet motors</td></tr>
+<tr><td>Speed range</td><td>Entire speed range (positive speed only in CBM)</td></tr>
+<tr><td>Loading range</td><td>Entire loading range</td></tr>
+<tr><td>Power size</td><td>All power sizes</td></tr>
+<tr><td>Power flow</td><td>Motoring (positive speed only in CBM)</td></tr>
+<tr><td>Dynamics</td><td>Steady state and soft dynamics</td></tr>
+<tr><td>Torque characteristics</td><td>Constant torque, variable torque, AEO</td></tr>
+</table>
+</div>
 
 <span id="page-44"></span>
 
@@ -256,10 +259,13 @@ As these events may disturb the cavitation signature, a supervision algorithm mo
 
 The thresholds used for supervising the fluctuations are set in parameter 45-83 Fluctuation Limits. Increasing the limits puts the cavitation detection on hold less often, but increases the risk of disturbing the cavitation signature, which leads to false warnings.
 
-|45-83.1|Speed Fluctuation Limits|The default value is 0.1|
-|---|---|---|
-|45-83.2|Load Fluctuation Limits|The default value is 1.5|
-|45-83.3|Grid Fluctuation Limits|The default value is 3.0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>45-83.1</td><td>Speed Fluctuation Limits</td><td>The default value is 0.1</td></tr>
+<tr><td>45-83.2</td><td>Load Fluctuation Limits</td><td>The default value is 1.5</td></tr>
+<tr><td>45-83.3</td><td>Grid Fluctuation Limits</td><td>The default value is 3.0</td></tr>
+</table>
+</div>
 
 Index [6] Cavitation in parameter 45-01 Status shows the status of the cavitation monitoring function. The status value shows different events that can interfere with monitoring and appropriate resolutions. To see status value information of various functions, refer to chapter _9 Parameter Descriptions_ .
 
@@ -307,24 +313,29 @@ The bit for each alarm and warning number is configured in parameter 18-55 Activ
 
 **Table 18: Alarm and Warnings Register**
 
-|**Alarm or warning**<br>**overview**|**Alarm number**<br>**Parameter 18-55**|**Warning number**<br>**Parameter 18-56**|**Alarm word 4**<br>**Parameter 18-67**|**Warning word 4**<br>**Parameter 18-68**|**Description**|
-|---|---|---|---|---|---|
-|Alarm|517|–|0x2|–|Cavitation Alarm|
-|Warning S2|–|507|–|0x200|Cavitation Warning<br>S2|
-|Warning S1|–|517|–|0x100|Cavitation Warning<br>S1|
-|Cavitation Thld at|–|527|–|–|Cavitation thresh-|
-|Max/Min|||||olds at maxi-<br>mum/minimum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Alarm or warning overview</strong></th><th><strong>Alarm number Parameter 18-55</strong></th><th><strong>Warning number Parameter 18-56</strong></th><th><strong>Alarm word 4 Parameter 18-67</strong></th><th><strong>Warning word 4 Parameter 18-68</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Alarm</td><td>517</td><td>–</td><td>0x2</td><td>–</td><td>Cavitation Alarm</td></tr>
+<tr><td>Warning S2</td><td>–</td><td>507</td><td>–</td><td>0x200</td><td>Cavitation Warning S2</td></tr>
+<tr><td>Warning S1</td><td>–</td><td>517</td><td>–</td><td>0x100</td><td>Cavitation Warning S1</td></tr>
+<tr><td>Cavitation Thld at Max/Min</td><td>–</td><td>527</td><td>–</td><td>–</td><td>Cavitation thresh-olds at maxi-mum/minimum</td></tr>
+</table>
+</div>
 
 <u>Table 19</u> shows the alarm and warning conversion. The conversion for bit, hexadecimal, and decimal are listed for parameter 18-67 Alarm Word 4 and parameter 18-68 Warning Word 4.
 
 **Table 19: Alarm and Warning Conversion Table**
 
-|**Bit**|**Hexadecimal**|**Decimal**|**Alarm word 4**<br>**Parameter 18-67**|**Warning word 4**<br>**Parameter 18-68**|
-|---|---|---|---|---|
-|2|0x2|2|0x2|–|
-|9|0x100|256|–|0x100|
-|10|0x2020|512|–|0x200|
-|9,10|0x300|768|–|0x300|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hexadecimal</strong></th><th><strong>Decimal</strong></th><th><strong>Alarm word 4 Parameter 18-67</strong></th><th><strong>Warning word 4 Parameter 18-68</strong></th></tr>
+<tr><td>2</td><td>0x2</td><td>2</td><td>0x2</td><td>–</td></tr>
+<tr><td>9</td><td>0x100</td><td>256</td><td>–</td><td>0x100</td></tr>
+<tr><td>10</td><td>0x2020</td><td>512</td><td>–</td><td>0x200</td></tr>
+<tr><td>9,10</td><td>0x300</td><td>768</td><td>–</td><td>0x300</td></tr>
+</table>
+</div>
 
 ## 6.6 Cavitation Control
 

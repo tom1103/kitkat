@@ -56,23 +56,46 @@ La CEM du variateur a été testée avec un câble d'une longueur donnée. Racco
 
 Lorsque des variateurs sont utilisés avec des filtres sinus pour réduire le bruit acoustique d'un moteur, la fréquence de commutation doit être réglée conformément aux instructions du paramétre 14-01 Fréq. commut..
 
-|**Bornes**||||**Type de connexion**|
-|---|---|---|---|---|
-|**96**|**97**|**98**|**99**||
-|U|V|W|PE<sup>1)</sup>|Tension du moteur 0 à 100 %<br>de la tension secteur. Trois fils<br>hors du moteur.|
-|U1|V1|W1|PE<sup>1)</sup>|Raccordement en triangle.|
-|W2|U2|V2||Six fils hors du moteur.|
-|U1|V1|W1|PE<sup>1)</sup>|Raccordement en étoile U2, V2,<br>W2.<br>U2, V2 et W2 à interconnecter<br>séparément.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Bornes</strong></th><th><strong>Type de connexion</strong></th></tr>
+<tr><td><strong>96</strong></td><td><strong>97</strong></td><td><strong>98</strong></td><td><strong>99</strong></td><td></td></tr>
+<tr><td>U</td><td>V</td><td>W</td><td>PE<sup>1)</sup></td><td>Tension du moteur 0 à 100 % de la tension secteur.<br>Trois ﬁls hors du moteur.</td></tr>
+<tr><td>U1</td><td>V1</td><td>W1</td><td rowspan="2">PE<sup>1)</sup></td><td>Raccordement en triangle.</td></tr>
+<tr><td>W2</td><td>U2</td><td>V2</td><td>Six ﬁls hors du moteur.</td></tr>
+<tr><td>U1</td><td>V1</td><td>W1</td><td>PE<sup>1)</sup></td><td>Raccordement en étoile U2, V2, W2.<br>U2, V2 et W2 à interconnecter séparément.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="4">U2 V2 W2 U1 V1 W1</td></tr>
+<tr><td>FC</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">96 97 98</td></tr>
+</table>
+</div>
 
 **Tableau 10.1 Connexions du câble du moteur, boîtiers E1-E2 et F1-F4**
 
-|**Bornes**||||**Type de connexion**|
-|---|---|---|---|---|
-|**96**|**97**|**98**|**99**||
-|U|V|W|PE<sup>1)</sup>|Tension du moteur 0 à 100 %<br>de la tension secteur.<br>Trois fils hors du moteur.|
-|U1|V1|W1|PE<sup>1)</sup>|Raccordement en triangle.|
-|W2|U2|V2||Six fils hors du moteur.|
-|U1|V1|W1|PE<sup>1)</sup>|Raccordement en étoile U2, V2,<br>W2.<br>U2, V2 et W2 à interconnecter<br>séparément.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="4">U2 V2 W2</td></tr>
+<tr><td>U1</td><td>V1</td><td colspan="2">W1</td></tr>
+<tr><td>FC</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">96 97 98</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Bornes</strong></th><th><strong>Type de connexion</strong></th></tr>
+<tr><td><strong>96</strong></td><td><strong>97</strong></td><td><strong>98</strong></td><td><strong>99</strong></td><td></td></tr>
+<tr><td>U</td><td>V</td><td>W</td><td>PE<sup>1)</sup></td><td>Tension du moteur 0 à 100 % de la tension secteur. Trois ﬁls hors du moteur.</td></tr>
+<tr><td>U1</td><td>V1</td><td>W1</td><td rowspan="2">PE<sup>1)</sup></td><td>Raccordement en triangle.</td></tr>
+<tr><td>W2</td><td>U2</td><td>V2</td><td>Six ﬁls hors du moteur.</td></tr>
+<tr><td>U1</td><td>V1</td><td>W1</td><td>PE<sup>1)</sup></td><td>Raccordement en étoile U2, V2, W2.<br>U2, V2 et W2 à interconnecter séparément.</td></tr>
+</table>
+</div>
 
 **Tableau 10.2 Connexions du câble du moteur, boîtiers F8-F13**
 
@@ -90,9 +113,12 @@ Lorsque des variateurs sont utilisés avec des filtres sinus pour réduire le br
 
 La connexion du circuit intermédiaire est utilisée pour une alimentation CC de secours, le circuit intermédiaire étant fourni par une source externe.
 
-|**Borne**|**Fonction**|
-|---|---|
-|88, 89|Bus CC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>88, 89</td><td>Bus CC</td></tr>
+</table>
+</div>
 
 **Tableau 10.3 Bornes du bus CC**
 
@@ -106,9 +132,12 @@ La répartition de la charge relie les circuits intermédiaires CC de plusieurs 
 
 La fonction de répartition de la charge nécessite un équipement supplémentaire et implique certaines précautions en matière de sécurité. Consulter Danfoss pour passer une commande et connaître les recommandations en matière d'installation.
 
-|**Borne**|**Fonction**|
-|---|---|
-|88, 89|Répartition de la charge|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>88, 89</td><td>Répartition de la charge</td></tr>
+</table>
+</div>
 
 **Tableau 10.4 Bornes de répartition de la charge**
 
@@ -122,9 +151,12 @@ Le câble de raccordement à la résistance de freinage doit être blindé et la
 
 - Dimensionner la section du câble de la résistance de freinage en fonction du couple de freinage.
 
-|**Borne**|**Fonction**|
-|---|---|
-|81, 82|Bornes de résistance de freinage|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>81, 82</td><td>Bornes de résistance de freinage</td></tr>
+</table>
+</div>
 
 **Tableau 10.5 Bornes de résistance de freinage**
 

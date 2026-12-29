@@ -110,8 +110,11 @@ The original language of this guide is English.
 
 **Table 1: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AJ504322398462, version 0101|First version.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AJ504322398462, version 0101</td><td>First version.</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>

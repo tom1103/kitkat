@@ -36,30 +36,37 @@ The EMC product standard for drives defines 4 categories (C1, C2, C3, and C4) wi
 
 **Table 25: Correlation between IEC 61800-3 and EN 55011**
 
-|**EN/IEC 61800-3 Category**|**Definition**|**Equivalent emission class in EN 55011**|
-|---|---|---|
-|C1|Drives installed in the 1st environment (home and office) with<br>a supply voltage less than 1000 V.|Class B|
-|C2|Drives installed in the 1st environment (home and office) with<br>a supply voltage less than 1000 V, which are neither plug-in<br>nor movable and are intended to be installed and commis-<br>sioned by a professional.|Class A Group 1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>EN/IEC 61800-3 Category</strong></th><th><strong>Definition</strong></th><th><strong>Equivalent emission class in EN 55011</strong></th></tr>
+<tr><td>C1</td><td>Drives installed in the 1st environment (home and office) with a supply voltage less than 1000 V.</td><td>Class B</td></tr>
+<tr><td>C2</td><td>Drives installed in the 1st environment (home and office) with a supply voltage less than 1000 V, which are neither plug-in nor movable and are intended to be installed and commis-sioned by a professional.</td><td>Class A Group 1</td></tr>
+</table>
+</div>
 
 <span id="page-71"></span>
 
 **Table 25: Correlation between IEC 61800-3 and EN 55011 - (continued)**
 
-|**EN/IEC 61800-3 Category**|**Definition**|**Equivalent emission class in EN 55011**|
-|---|---|---|
-|C3|Drives installed in the 2nd environment (industrial) with a sup-<br>ply voltage lower than 1000 V.|Class A Group 2|
-|C4|Drives installed in the 2nd environment with a supply voltage<br>equal to or above 1000 V or rated current equal to or above<br>400 A or intended for use in complex systems.|No limit line. Make an EMC plan.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>EN/IEC 61800-3 Category</strong></th><th><strong>Definition</strong></th><th><strong>Equivalent emission class in EN 55011</strong></th></tr>
+<tr><td>C3</td><td>Drives installed in the 2nd environment (industrial) with a sup-ply voltage lower than 1000 V.</td><td>Class A Group 2</td></tr>
+<tr><td>C4</td><td>Drives installed in the 2nd environment with a supply voltage equal to or above 1000 V or rated current equal to or above 400 A or intended for use in complex systems.</td><td>No limit line. Make an EMC plan.</td></tr>
+</table>
+</div>
 
 When the generic (conducted) emission standards are used, the drives are required to comply with the limits in the following table.
 
 **Table 26: Correlation between Generic Emission Standards and EN 55011**
 
-|**Environment**|**Generic emission standard**|**Equivalent emission class in EN 55011**|
-|---|---|---|
-|First environment (home and office)|EN/IEC 61000-6-3 Emission standard for res-|Class B|
-||idential, commercial and light industrial en-<br>vironments.||
-|Second environment (industrial environ-|EN/IEC 61000-6-4 Emission standard for in-|Class A Group 1|
-|ment)|dustrial environments.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environment</strong></th><th><strong>Generic emission standard</strong></th><th><strong>Equivalent emission class in EN 55011</strong></th></tr>
+<tr><td>First environment (home and office)</td><td>EN/IEC 61000-6-3 Emission standard for res-idential, commercial and light industrial en-vironments.</td><td>Class B</td></tr>
+<tr><td>Second environment (industrial environ-ment)</td><td>EN/IEC 61000-6-4 Emission standard for in-dustrial environments.</td><td>Class A Group 1</td></tr>
+</table>
+</div>
 
 ## 7.6.3 EMC Emission Test Results
 
@@ -67,32 +74,38 @@ The following test results have been obtained using a system with a drive, a shi
 
 **Table 27: EMC Emission Test Results**
 
-|**RFI filter type**|**Conduct e**<br>**Industrial**|**mission. M**<br>**environm**|**aximum sh**<br>**ent**|**ielded cable length [m**||**(ft)]**|**Radiated**|**emission**|||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**EN 55011**|**Class A Gr**<br>Industrial<br>ment|**oup 2**<br>environ-|**Class A Gr**<br>Industrial<br>ment|**oup 1**<br>environ-|**Class B**<br>Housing, t<br>light indu|rades and<br>stries|**Class A Gr**<br>Industrial<br>ment|**oup 1**<br>environ-|**Class B**<br>Housing, t<br>light indu|rades and<br>stries|
-|**EN/IEC 61800-3**|**Category**<br>Second en<br>ment Indu|**C3**<br>viron-<br>strial|**Category**<br>First envir<br>Home and|**C2**<br>onment<br>office|**Category**<br>First envir<br>Home and|**C1**<br>onment<br>office|**Category**<br>First envir<br>Home and|**C2**<br>onment<br>office|**Category**<br>First envir<br>Home and|**C1**<br>onment<br>office|
-||**Without**<br>**external**<br>**filter**|**With ex-**<br>**ternal fil-**<br>**ter**|**Without**<br>**external**<br>**filter**|**With ex-**<br>**ternal fil-**<br>**ter**|**Without**<br>**external**<br>**filter**|**With ex-**<br>**ternal fil-**<br>**ter**|**Without**<br>**external**<br>**filter**|**With ex-**<br>**ternal fil-**<br>**ter**|**Without**<br>**external**<br>**filter**|**With ex-**<br>**ternal fil-**<br>**ter**|
-|**H4 RFI filter (EN550**|**11 A1, EN/IEC61800-3 C**||**2)**||||||||
-|0.25–11 kW<br>(0.34–15 hp)<br>3x200–240 V<br>IP20/Open type|–|–|25 (82)|50 (164)|–|20 (66)|Yes|Yes|–|No|
-|0.37–22 kW<br>(0.5–30 hp)<br>3x380–480 V<br>IP20/Open type|–|–|25 (82)|50 (164)|–|20 (66)|Yes|Yes|–|No|
-|**H2 RFI filter (EN 55**|**011 A2, EN/IEC 61800-3**||**C3)**||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>RFI filter type</strong></th><th colspan="6"><strong>Conduct emission. Maximum shielded cable length [m (ft)]</strong></th><th colspan="4"><strong>Radiated emission</strong></th></tr>
+<tr><td></td><td colspan="4"><strong>Industrial environment</strong></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td><strong>EN 55011</strong></td><td colspan="2"><strong>Class A Group 2</strong> Industrial environ-ment</td><td colspan="2"><strong>Class A Group 1</strong> Industrial environ-ment</td><td colspan="2"><strong>Class B</strong><br>Housing, trades and light industries</td><td colspan="2"><strong>Class A Group 1</strong> Industrial environ-ment</td><td colspan="2"><strong>Class B</strong><br>Housing, trades and light industries</td></tr>
+<tr><td><strong>EN/IEC 61800-3</strong></td><td colspan="2"><strong>Category C3</strong> Second environ-ment Industrial</td><td colspan="2"><strong>Category C2</strong><br>First environment Home and office</td><td colspan="2"><strong>Category C1</strong><br>First environment Home and office</td><td colspan="2"><strong>Category C2</strong><br>First environment Home and office</td><td colspan="2"><strong>Category C1</strong><br>First environment Home and office</td></tr>
+<tr><td></td><td><strong>Without external filter</strong></td><td><strong>With ex-ternal fil-ter</strong></td><td><strong>Without external filter</strong></td><td><strong>With ex-ternal fil-ter</strong></td><td><strong>Without external filter</strong></td><td><strong>With ex-ternal fil-ter</strong></td><td><strong>Without external filter</strong></td><td><strong>With ex-ternal fil-ter</strong></td><td><strong>Without external filter</strong></td><td><strong>With ex-ternal fil-ter</strong></td></tr>
+<tr><td colspan="11"><strong>H4 RFI filter (EN55011 A1, EN/IEC61800-3 C2)</strong></td></tr>
+<tr><td>0.25–11 kW (0.34–15 hp) 3x200–240 V IP20/Open type</td><td>–</td><td>–</td><td>25 (82)</td><td>50 (164)</td><td>–</td><td>20 (66)</td><td>Yes</td><td>Yes</td><td>–</td><td>No</td></tr>
+<tr><td>0.37–22 kW<br>(0.5–30 hp) 3x380–480 V IP20/Open type</td><td>–</td><td>–</td><td>25 (82)</td><td>50 (164)</td><td>–</td><td>20 (66)</td><td>Yes</td><td>Yes</td><td>–</td><td>No</td></tr>
+<tr><td colspan="11"><strong>H2 RFI filter (EN 55011 A2, EN/IEC 61800-3 C3)</strong></td></tr>
+</table>
+</div>
 
 <span id="page-72"></span>
 
 **Table 27: EMC Emission Test Results - (continued)**
 
-|**RFI filter type**|**Conduct**|**emission. Maximum shielded**|||**cable length [**|**m (ft)]**|**Radiated emission**|||
-|---|---|---|---|---|---|---|---|---|---|
-|15–45 kW<br>(20–60 hp)<br>3x200–240 V<br>IP20/Open type|25 (82)|–|–|–|–|–|No|–|No<br>–|
-|30–90 kW<br>(40–120 hp)<br>3x380–480 V<br>IP20/Open type|25 (82)|–|–|–|–|–|No|–|No<br>–|
-|0.75–18.5 kW<br>(1.0–25 hp)<br>3x380–480 V<br>IP54|25 (82)|–|–|–|–|–|Yes|–|–<br>–|
-|22–90 kW<br>(30–120 hp)<br>3x380–480 V|25 (82)|–|–|–|–|–|No|–|No<br>–|
-|IP54||||||||||
-|**H3 RFI filter (EN550**|**11 A1/B, EN**|**/IEC 618**|**00-3 C2/C1)**|||||||
-|15–45 kW<br>(20–60 hp)<br>3x200–240 V<br>IP20/Open type|–|–|50 (164)|–|20 (66)|–|Yes|–|No<br>–|
-|30–90 kW<br>(40–120 hp)<br>3x380–480 V<br>IP20/Open type|–|–|50 (164)|–|20 (66)|–|Yes|–|No<br>–|
-|0.75–18.5 kW<br>(1.0–25 hp)<br>3x380–480 V<br>IP54|–|–|25 (82)|–|10 (33)|–|Yes|–|–<br>–|
-|22–90 kW<br>(30–120 hp)<br>3x380–480 V<br>IP54|–|–|25 (82)|–|10 (33)|–|Yes|–|No<br>–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>RFI filter type</strong></th><th colspan="6"><strong>Conduct emission. Maximum shielded cable length [m (ft)]</strong></th><th colspan="4"><strong>Radiated emission</strong></th></tr>
+<tr><td>15–45 kW<br>(20–60 hp) 3x200–240 V IP20/Open type</td><td>25 (82)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>No</td><td>–</td><td>No</td><td>–</td></tr>
+<tr><td>30–90 kW<br>(40–120 hp) 3x380–480 V IP20/Open type</td><td>25 (82)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>No</td><td>–</td><td>No</td><td>–</td></tr>
+<tr><td>0.75–18.5 kW (1.0–25 hp) 3x380–480 V<br>IP54</td><td>25 (82)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>Yes</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>22–90 kW<br>(30–120 hp) 3x380–480 V<br>IP54</td><td>25 (82)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>No</td><td>–</td><td>No</td><td>–</td></tr>
+<tr><td colspan="11"><strong>H3 RFI filter (EN55011 A1/B, EN/IEC 61800-3 C2/C1)</strong></td></tr>
+<tr><td>15–45 kW<br>(20–60 hp) 3x200–240 V IP20/Open type</td><td>–</td><td>–</td><td>50 (164)</td><td>–</td><td>20 (66)</td><td>–</td><td>Yes</td><td>–</td><td>No</td><td>–</td></tr>
+<tr><td>30–90 kW<br>(40–120 hp) 3x380–480 V IP20/Open type</td><td>–</td><td>–</td><td>50 (164)</td><td>–</td><td>20 (66)</td><td>–</td><td>Yes</td><td>–</td><td>No</td><td>–</td></tr>
+<tr><td>0.75–18.5 kW (1.0–25 hp) 3x380–480 V<br>IP54</td><td>–</td><td>–</td><td>25 (82)</td><td>–</td><td>10 (33)</td><td>–</td><td>Yes</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>22–90 kW<br>(30–120 hp) 3x380–480 V<br>IP54</td><td>–</td><td>–</td><td>25 (82)</td><td>–</td><td>10 (33)</td><td>–</td><td>Yes</td><td>–</td><td>No</td><td>–</td></tr>
+</table>
+</div>
 
 ## 7.6.4 Harmonics Emission
 
@@ -104,8 +117,12 @@ A drive takes up a non-sinusoidal current from mains, which increases the input 
 
 **Table 28: Harmonic Currents**
 
-|Hz|I1<br>50|I5<br>250|I7<br>350|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>I1</td><td>I5</td><td>I7</td></tr>
+<tr><td>Hz</td><td>50</td><td>250</td><td>350</td></tr>
+</table>
+</div>
 
 The harmonics do not affect the power consumption directly, but increase the heat losses in the installation (transformer, cables). So, in plants with a high percentage of rectifier load, maintain harmonic currents at a low level to avoid overload of the transformer and high temperature in the cables.
 
@@ -129,11 +146,13 @@ Equipment is connected to the public supply network.
 
 **Table 29: Connected Equipment**
 
-|**Options**|**Definition**|
-|---|---|
-|1|IEC/EN 61000-3-2 Class A for 3-phase balanced equipment (for professional equipment only up to 1 kW (1.3 hp) total|
-||power).|
-|2|IEC/EN 61000-3-12 Equipment 16–75 A and professional equipment as from 1 kW (1.3 hp) up to 16 A phase current.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Options</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>1</td><td>IEC/EN 61000-3-2 Class A for 3-phase balanced equipment (for professional equipment only up to 1 kW (1.3 hp) total power).</td></tr>
+<tr><td>2</td><td>IEC/EN 61000-3-12 Equipment 16–75 A and professional equipment as from 1 kW (1.3 hp) up to 16 A phase current.</td></tr>
+</table>
+</div>
 
 ### 7.6.4.3 Harmonics Test Results (Emission)
 
@@ -141,41 +160,57 @@ Power sizes up to PK75 in T4 and P3K7 in T2 complies with IEC/EN 61000-3-2 Class
 
 **Table 30: Harmonic Current 0.25–11 kW (0.34–15 hp), 200 V**
 
-||**Individual**|**harmonic current In/I1 (%)**|||
-|---|---|---|---|---|
-||**I5**|**I7**|**I11**|**I13**|
-|**Actual 0.25–11 kW (0.34–15 hp), IP20/Open type, 200 V (typical)**|32.6|16.6|8.0|6.0|
-|**Limit for Rsce≥120**|40|25|15|10|
-||**Harmonic current distortion factor (%)**||||
-||**THDi**||**PWHD**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="4"><strong>Individual harmonic current In/I1 (%)</strong></th></tr>
+<tr><td><strong>I5</strong></td><td><strong>I7</strong></td><td><strong>I11</strong></td><td><strong>I13</strong></td></tr>
+<tr><td><strong>Actual 0.25–11 kW (0.34–15 hp), IP20/Open type, 200 V (typical)</strong></td><td>32.6</td><td>16.6</td><td>8.0</td><td>6.0</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td>40</td><td>25</td><td>15</td><td>10</td></tr>
+<tr><td rowspan="2"></td><td colspan="4"><strong>Harmonic current distortion factor (%)</strong></td></tr>
+<tr><td colspan="2"><strong>THDi</strong></td><td colspan="2"><strong>PWHD</strong></td></tr>
+</table>
+</div>
 
 <span id="page-74"></span>
 
 **Table 30: Harmonic Current 0.25–11 kW (0.34–15 hp), 200 V - (continued)**
 
-|**Actual 0.25–11 kW (0.34–15 hp), 200 V (typical)**|39||41.4||
-|---|---|---|---|---|
-|**Limit for R sce ≥120**|48||46||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Actual 0.25–11 kW (0.34–15 hp), 200 V (typical)</strong></td><td>39</td><td>41.4</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td>48</td><td>46</td></tr>
+</table>
+</div>
 
 **Table 31: Harmonic Current 0.37–22 kW (0.5–30 hp), 380–480 V**
 
-||**Individual harmonic current I n /I 1 (%)**<br>**I 5**|**I 7**|**I 11**|**I 13**|
-|---|---|---|---|---|
-|**Actual 0.37–22 kW (0.5–30 hp), IP20/Open type, 380–480 V (typ-**|36.7|20.8|7.6|6.4|
-|**ical)**|||||
-|**Limit for R sce ≥120**|40<br>**Harmonic current distortion factor (%)**<br>**THDi**|25|15<br>**PWHD**|10|
-|**Actual 0.37–22 kW (0.5–30 hp), 380–480 V (typical)**|44.4||40.8||
-|**Limit for R sce ≥120**|48||46||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="4"><strong>Individual harmonic current In/I1 (%)</strong></th></tr>
+<tr><td><strong>I5</strong></td><td><strong>I7</strong></td><td><strong>I11</strong></td><td><strong>I13</strong></td></tr>
+<tr><td><strong>Actual 0.37–22 kW (0.5–30 hp), IP20/Open type, 380–480 V (typ-ical)</strong></td><td>36.7</td><td>20.8</td><td>7.6</td><td>6.4</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td>40</td><td>25</td><td>15</td><td>10</td></tr>
+<tr><td rowspan="2"></td><td colspan="4"><strong>Harmonic current distortion factor (%)</strong></td></tr>
+<tr><td colspan="2"><strong>THDi</strong></td><td colspan="2"><strong>PWHD</strong></td></tr>
+<tr><td><strong>Actual 0.37–22 kW (0.5–30 hp), 380–480 V (typical)</strong></td><td colspan="2">44.4</td><td colspan="2">40.8</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td colspan="2">48</td><td colspan="2">46</td></tr>
+</table>
+</div>
 
 **Table 32: Harmonic Current 30–90 kW (40–120 hp), 380–480 V**
 
-||**Individual harmonic current I n /I 1 (%)**<br>**I 5**|**I 7**|**I 11**|**I 13**|
-|---|---|---|---|---|
-|**Actual 30–90 kW (40–120 hp), IP20/Open type, 380–480 V (typi-**|36.7|13.8|6.9|4.2|
-|**cal)**|||||
-|**Limit for R sce ≥120**|40<br>**Harmonic current distortion factor (%)**<br>**THDi**|25|15<br>**PWHD**|10|
-|**Actual 30–90 kW (40–120 hp), 380–480 V (typical)**|40.6||28.8||
-|**Limit for R sce ≥120**|48||46||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="4"><strong>Individual harmonic current In/I1 (%)</strong></th></tr>
+<tr><td><strong>I5</strong></td><td><strong>I7</strong></td><td><strong>I11</strong></td><td><strong>I13</strong></td></tr>
+<tr><td><strong>Actual 30–90 kW (40–120 hp), IP20/Open type, 380–480 V (typi-cal)</strong></td><td>36.7</td><td>13.8</td><td>6.9</td><td>4.2</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td>40</td><td>25</td><td>15</td><td>10</td></tr>
+<tr><td rowspan="2"></td><td colspan="4"><strong>Harmonic current distortion factor (%)</strong></td></tr>
+<tr><td colspan="2"><strong>THDi</strong></td><td colspan="2"><strong>PWHD</strong></td></tr>
+<tr><td><strong>Actual 30–90 kW (40–120 hp), 380–480 V (typical)</strong></td><td colspan="2">40.6</td><td colspan="2">28.8</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td colspan="2">48</td><td colspan="2">46</td></tr>
+</table>
+</div>
 
 ![](../_img/p0074-05.png){width=109px}
 
@@ -197,22 +232,28 @@ Power sizes up to PK75 in T4 and P3K7 in T2 complies with IEC/EN 61000-3-2 Class
 
 **Table 34: Harmonic Current 18.5–90 kW (25–120 hp), 525–600 V - (continued)**
 
-||**Harmonic current distortion factor (%)**|
-|---|---|
-||**THDi**<br>**PWHD**|
-|**Actual 18.5–90 kW (25–120 hp), 525–600 V (typical)**|55.7<br>25.3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="2"><strong>Harmonic current distortion factor (%)</strong></th></tr>
+<tr><td><strong>THDi</strong></td><td><strong>PWHD</strong></td></tr>
+<tr><td><strong>Actual 18.5–90 kW (25–120 hp), 525–600 V (typical)</strong></td><td>55.7</td><td>25.3</td></tr>
+</table>
+</div>
 
 **Table 35: Harmonic Current 22–90 kW (30–120 hp), 400 V**
 
-||**Individual**|**harmonic current In/I1 (%)**|||
-|---|---|---|---|---|
-||**I5**|**I7**|**I11**|**I13**|
-|**Actual 22–90 kW (30–120 hp), IP54, 400 V (typical)**|36.3|14|7|4.3|
-|**Limit for Rsce≥120**|40|25|15|10|
-||**Harmonic current distortion factor (%)**||||
-||**THDi**||**PWHD**||
-|**Actual 22–90 kW (30–120 hp), IP54 400 V (typical)**|40.1||27.1||
-|**Limit for Rsce≥120**|48||46||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="4"><strong>Individual harmonic current In/I1 (%)</strong></th></tr>
+<tr><td><strong>I5</strong></td><td><strong>I7</strong></td><td><strong>I11</strong></td><td><strong>I13</strong></td></tr>
+<tr><td><strong>Actual 22–90 kW (30–120 hp), IP54, 400 V (typical)</strong></td><td>36.3</td><td>14</td><td>7</td><td>4.3</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td>40</td><td>25</td><td>15</td><td>10</td></tr>
+<tr><td rowspan="2"></td><td colspan="4"><strong>Harmonic current distortion factor (%)</strong></td></tr>
+<tr><td colspan="2"><strong>THDi</strong></td><td colspan="2"><strong>PWHD</strong></td></tr>
+<tr><td><strong>Actual 22–90 kW (30–120 hp), IP54 400 V (typical)</strong></td><td colspan="2">40.1</td><td colspan="2">27.1</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td colspan="2">48</td><td colspan="2">46</td></tr>
+</table>
+</div>
 
 **Table 36: Harmonic Current 0.75–18.5 kW (1.0–25 hp), 380–480 V**
 
@@ -227,15 +268,18 @@ Power sizes up to PK75 in T4 and P3K7 in T2 complies with IEC/EN 61000-3-2 Class
 |**Limit for Rsce≥120**|48||46||
 |**Table 37: Harmonic Current 15–45 kW (20–60 hp), 200 V**|||||
 
-||**Individual**|**harmonic current In/I1 (%)**|||
-|---|---|---|---|---|
-||**I5**|**I7**|**I11**|**I13**|
-|**Actual 15–45 kW (20–60 hp), IP20/Open type, 200 V (typical)**|26.7|9.7|7.7|5|
-|**Limit for Rsce≥120**|40|25|15|10|
-||**Harmonic current distortion factor (%)**||||
-||**THDi**||**PWHD**||
-|**Actual 15–45 kW (20–60 hp), 200 V (typical)**|30.3||27.6||
-|**Limit for Rsce≥120**|48||46||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="4"><strong>Individual harmonic current In/I1 (%)</strong></th></tr>
+<tr><td><strong>I5</strong></td><td><strong>I7</strong></td><td><strong>I11</strong></td><td><strong>I13</strong></td></tr>
+<tr><td><strong>Actual 15–45 kW (20–60 hp), IP20/Open type, 200 V (typical)</strong></td><td>26.7</td><td>9.7</td><td>7.7</td><td>5</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td>40</td><td>25</td><td>15</td><td>10</td></tr>
+<tr><td rowspan="2"></td><td colspan="4"><strong>Harmonic current distortion factor (%)</strong></td></tr>
+<tr><td colspan="2"><strong>THDi</strong></td><td colspan="2"><strong>PWHD</strong></td></tr>
+<tr><td><strong>Actual 15–45 kW (20–60 hp), 200 V (typical)</strong></td><td colspan="2">30.3</td><td colspan="2">27.6</td></tr>
+<tr><td><strong>Limit for Rsce≥120</strong></td><td colspan="2">48</td><td colspan="2">46</td></tr>
+</table>
+</div>
 
 Provided that the short-circuit power of the supply Ssc is greater than or equal to:
 

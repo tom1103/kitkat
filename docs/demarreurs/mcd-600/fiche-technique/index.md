@@ -209,15 +209,18 @@ Data on all models can be found in Winstart  for MCD600 tool
 
 ## Dimensions
 
-|**Current rating**<br>**[A]**|**Weight**<br>**[kg]**|**Height**<br>**[mm]**|**Width**<br>**[mm]**|**Depth**<br>**[mm]**|**Enclosure**<br>**size**|
-|---|---|---|---|---|---|
-|21, 34, 42|4.8|||||
-|63, 69|4.9|336|152|231|S1|
-|86, 108, 129|5.5|||||
-|144, 171, 194, 244|12.7|495||||
-|287, 323, 410|15.5|523|216|243|S2|
-|527, 579|19|||||
-|654,736|51|618|447|310|S3|
-|950, 1154, 1250|62, 63, 65|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Current rating [A]</strong></th><th><strong>Weight [kg]</strong></th><th><strong>Height [mm]</strong></th><th><strong>Width [mm]</strong></th><th><strong>Depth [mm]</strong></th><th><strong>Enclosure size</strong></th></tr>
+<tr><td>21, 34, 42</td><td>4.8</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>63, 69</td><td>4.9</td><td>336</td><td>152</td><td>231</td><td>S1</td></tr>
+<tr><td>86, 108, 129</td><td>5.5</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>144, 171, 194, 244</td><td>12.7</td><td>495</td><td></td><td></td><td></td></tr>
+<tr><td>287, 323, 410</td><td>15.5</td><td></td><td>216</td><td>243</td><td>S2</td></tr>
+<tr><td>527, 579</td><td>19</td><td>523</td><td></td><td></td><td></td></tr>
+<tr><td>654, 736</td><td>51</td><td rowspan="2">618</td><td rowspan="2">447</td><td rowspan="2">310</td><td rowspan="2">S3</td></tr>
+<tr><td>950, 1154, 1250</td><td>62, 63, 65</td></tr>
+</table>
+</div>
 
 ![](_img/p0002-43.png){width=681px}

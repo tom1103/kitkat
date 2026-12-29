@@ -32,11 +32,14 @@ The original language of this guide is English.
 
 **Table 1: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ550752804439, version 0202|Updated the version information regarding applied standards.|
-|AQ550752804439, version 0201|Added information about using the option with system modules.|
-|AQ550752804439, version 0101|First release|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ550752804439, version 0202</td><td>Updated the version information regarding applied standards.</td></tr>
+<tr><td>AQ550752804439, version 0201</td><td>Added information about using the option with system modules.</td></tr>
+<tr><td>AQ550752804439, version 0101</td><td>First release</td></tr>
+</table>
+</div>
 
 ## 1.4 Products Covered
 
@@ -176,34 +179,40 @@ Certification number: PTB 14 ATEX 3009
 
 ## 1.8 Abbreviations
 
-|**Abbreviation**|**Description**|
-|---|---|
-|NC|Not connected|
-|PNP|Positive negative positive (transistor)|
-|PTC|Positive temperature coefficient (thermistor)|
-|TNF|Nominal response temperature|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>NC</td><td>Not connected</td></tr>
+<tr><td>PNP</td><td>Positive negative positive (transistor)</td></tr>
+<tr><td>PTC</td><td>Positive temperature coefficient (thermistor)</td></tr>
+<tr><td>TNF</td><td>Nominal response temperature</td></tr>
+</table>
+</div>
 
-|**Abbreviation**|**Reference**|**Description**|
-|---|---|---|
-|ATEX|ATEX Directive 2014/34/EU|ATmosphere EXplosibles.|
-|Ex|IEC 60079 series|An IEC term used in the context of<br>explosive atmospheres.|
-|Ex d|EN IEC 60079-1|Type of protection: flameproof enclosure|
-|Ex e|EN IEC 60079-7|Type of protection: increased safety|
-|HFT|EN IEC 61508|Hardware fault tolerance: HFT=n means<br>that n+1 faults could cause a loss of the<br>safety function.|
-|PDS/SR|EN IEC 61800-5-2|Power drive system (safety-related).|
-|PFD|EN IEC 61508|Average probability of failure on demand,<br>value is used for low-demand operation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Reference</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>ATEX</td><td>ATEX Directive 2014/34/EU</td><td>ATmosphere EXplosibles.</td></tr>
+<tr><td>Ex</td><td>IEC 60079 series</td><td>An IEC term used in the context of explosive atmospheres.</td></tr>
+<tr><td>Ex d</td><td>EN IEC 60079-1</td><td>Type of protection: flameproof enclosure</td></tr>
+<tr><td>Ex e</td><td>EN IEC 60079-7</td><td>Type of protection: increased safety</td></tr>
+<tr><td>HFT</td><td>EN IEC 61508</td><td>Hardware fault tolerance: HFT=n means that n+1 faults could cause a loss of the safety function.</td></tr>
+<tr><td>PDS/SR</td><td>EN IEC 61800-5-2</td><td>Power drive system (safety-related).</td></tr>
+<tr><td>PFD</td><td>EN IEC 61508</td><td>Average probability of failure on demand, value is used for low-demand operation.</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 ATEX Temperature Monitor OC7T1 > Operating Guide > Introduction
 
-|**Abbreviation**|**Reference**|**Description**|
-|---|---|---|
-|PFH|EN IEC 61508|Probability of dangerous failures per hour.|
-|||Consider this value if the safety device is|
-|||operated in high demand or continuous<br>mode of operation, where the frequency of<br>demands for operation made on a safety-|
-|||related system is greater than 1 per year.|
-|SIL|EN IEC 61508, EN IEC 62061|Safety integrity level.|
-|STO|EN IEC 61800-5-2|Safe Torque Off|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Reference</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>PFH</td><td>EN IEC 61508</td><td>Probability of dangerous failures per hour. Consider this value if the safety device is operated in high demand or continuous mode of operation, where the frequency of demands for operation made on a safety-related system is greater than 1 per year.</td></tr>
+<tr><td>SIL</td><td>EN IEC 61508, EN IEC 62061</td><td>Safety integrity level.</td></tr>
+<tr><td>STO</td><td>EN IEC 61800-5-2</td><td>Safe Torque Off</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>

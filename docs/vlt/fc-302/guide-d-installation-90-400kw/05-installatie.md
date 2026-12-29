@@ -228,11 +228,14 @@ Controleer of de geleverde artikelen en de informatie op het productlabel overee
 
 Afbeelding **1: Voorbeeld van een productlabel**
 
-|1|Typecode|2<br>Onderdeelnummer en serienummer|
-|---|---|---|
-|3|Vermogensklasse|4<br>In-/uitgangsspanning, in-/uitgangsfrequentie en in-/<br>uitgangsstroom|
-|5|Beschermingsklasse behuizing|6<br>Behuizingsgrootte|
-|7|2D-code|8<br>Productlabel met ontladingstijd|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Typecode</td><td>2</td><td>Onderdeelnummer en serienummer</td></tr>
+<tr><td>3</td><td>Vermogensklasse</td><td>4</td><td>In-/uitgangsspanning, in-/uitgangsfrequentie en in-/uitgangsstroom</td></tr>
+<tr><td>5</td><td>Beschermingsklasse behuizing</td><td>6</td><td>Behuizingsgrootte</td></tr>
+<tr><td>7</td><td>2D-code</td><td>8</td><td>Productlabel met ontladingstijd</td></tr>
+</table>
+</div>
 
 ## 1.8 EMC-correcte installatie
 

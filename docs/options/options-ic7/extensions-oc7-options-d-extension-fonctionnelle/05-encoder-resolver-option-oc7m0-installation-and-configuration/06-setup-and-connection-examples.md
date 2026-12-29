@@ -8,11 +8,14 @@ IMPORTANT: Virtual encoder output is supported only in the _Motion_ application 
 
 **Table 14: Parameters for Virtual Encoder Output**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration Device 1|Select[0] Disabled.|
-|9.4.6 Interface Configuration Device 2|Select[6] Virtual Outto represent the position of the source selected in parameter<br>5.16.2.4 Virtual Output Source Selection.<sup>(1)</sup>|
-|9.5.2 Resolution Channel 2|Set the number of pulses per revolution of the virtual encoder representing 1 rotation of<br>device 1 or the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration Device 1</td><td>Select [0] Disabled.</td></tr>
+<tr><td>9.4.6 Interface Configuration Device 2</td><td>Select [6] Virtual Out to represent the position of the source selected in parameter 5.16.2.4 Virtual Output Source Selection.<sup>(1)</sup></td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the number of pulses per revolution of the virtual encoder representing 1 rotation of device 1 or the motor.</td></tr>
+</table>
+</div>
 
 _1) [For more information on the parameter, see iC7 Series Motion Application Guide (danfoss.com).](https://assets.danfoss.com/documents/latest/596775/AB318753549016en-010801.pdf)_
 
@@ -32,15 +35,14 @@ With TTL and HTL incremental encoders, the actual position is 0 after power-up, 
 
 **Table 15: Parameters for Incremental Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate supply voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select according to the type of connected encoder:|
-||[1] 2 track incremental A,B|
-||[3] 3 track incremental A,B,Z|
-|9.5.1 Resolution Channel 1|Set the resolution of the encoder in pulses per revolution.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate supply voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select according to the type of connected encoder:<br>[1] 2 track incremental A,B<br>[3] 3 track incremental A,B,Z</td></tr>
+<tr><td>9.5.1 Resolution Channel 1</td><td>Set the resolution of the encoder in pulses per revolution.</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
@@ -76,15 +78,16 @@ It is possible to connect 2 2-track incremental encoders where channel 1 (A, B) 
 
 **Table 16: Parameters for 2 Incremental Encoders**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate supply voltage. If the power requirement exceeds the maximum<br>power of the internal supply, the 2nd encoder may require an external supply.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[1] 2 track incremental A,B.|
-|9.4.6 Interface Configuration for Device 2|Select[1] 2 track incremental.|
-|9.5.1 Resolution Channel 1|Set the resolution of the encoder connected to A and B in pulses per revolution.|
-|9.5.2 Resolution Channel 2|Set the resolution of the encoder connected to Z and D in pulses per revolution.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate supply voltage. If the power requirement exceeds the maximum power of the internal supply, the 2nd encoder may require an external supply.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [1] 2 track incremental A,B.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select [1] 2 track incremental.</td></tr>
+<tr><td>9.5.1 Resolution Channel 1</td><td>Set the resolution of the encoder connected to A and B in pulses per revolution.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the resolution of the encoder connected to Z and D in pulses per revolution.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0026-05.png){width=682px}
 
@@ -100,15 +103,16 @@ The encoder output as device 2 represents the position of device 1, the virtual 
 
 **Table 17: Parameters for Incremental Encoder with Virtual Output as Device 2**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage for the connected encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[1] 2 track incremental A,B.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[4] Device 1 Outto represent the position of the encoder or resolver connected as<br>device 1.|
-||[6] Virtual Outto represent the position of the source selected in parameter5.16.2.4<br>Virtual Output Source Selection<sup>(1)</sup>.|
-|9.5.1 Resolution Channel 1|Set the resolution of the encoder in pulses per revolution.|
-|9.5.2 Resolution Channel 2|Set the number of pulses per revolution of the virtual encoder representing 1 rotation of<br>device 1 or the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage for the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [1] 2 track incremental A,B.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[4] Device 1 Out to represent the position of the encoder or resolver connected as device 1.<br>[6] Virtual Out to represent the position of the source selected in parameter 5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.</td></tr>
+<tr><td>9.5.1 Resolution Channel 1</td><td>Set the resolution of the encoder in pulses per revolution.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the number of pulses per revolution of the virtual encoder representing 1 rotation of device 1 or the motor.</td></tr>
+</table>
+</div>
 
 _1) For more information on the parameter, see iC7 Series Motion Application Guide._
 
@@ -124,20 +128,26 @@ With a resolver, the actual position is set to the absolute value within 1 resol
 
 **Table 18: Parameters for Resolver**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[7] Resolver A,B.|
-|9.7.1 Excitation Voltage|Set the excitation voltage according to the resolver specifications.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [7] Resolver A,B.</td></tr>
+<tr><td>9.7.1 Excitation Voltage</td><td>Set the excitation voltage according to the resolver specifications.</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
 **Table 18: Parameters for Resolver -** (continued)
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.7.2 Excitation Frequency|Set the excitation frequency according to the resolver specifications.|
-|9.7.3 Number of Pole Pairs|Set the number of poles for the connected resolver.|
-|9.7.4 Transformation Ratio|Set according to the resolver specifications. The transformation ratio is used for verifica-<br>tion of the voltage level of the resolver signals.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.7.2 Excitation Frequency</td><td>Set the excitation frequency according to the resolver specifications.</td></tr>
+<tr><td>9.7.3 Number of Pole Pairs</td><td>Set the number of poles for the connected resolver.</td></tr>
+<tr><td>9.7.4 Transformation Ratio</td><td>Set according to the resolver specifications. The transformation ratio is used for verifica-tion of the voltage level of the resolver signals.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0028-03.png){width=476px}
 
@@ -145,8 +155,11 @@ With a resolver, the actual position is set to the absolute value within 1 resol
 
 **Figure 13: Wiring Configuration for Resolver**
 
-|1<br>Resolver|
-|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Resolver</td></tr>
+</table>
+</div>
 
 ## 5.6.6 Resolver with Virtual Output as Device 2
 
@@ -154,24 +167,28 @@ The encoder output as device 2 represents the position of device 1 or position v
 
 **Table 19: Parameters for Resolver with Virtual Output as Device 2**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[7] Resolver A,B.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[4] Device 1 Outto represent the position of the encoder or resolver connected as<br>device 1.|
-||[6] Virtual Outto represent the position of the source selected in parameter5.16.2.4<br>Virtual Output Source Selection<sup>(1)</sup>.|
-|9.5.2 Resolution Channel 2|Set the required number of pulses for the encoder output representing 1 rotation of the<br>resolver.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [7] Resolver A,B.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[4] Device 1 Out to represent the position of the encoder or resolver connected as device 1.<br>[6] Virtual Out to represent the position of the source selected in parameter 5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the required number of pulses for the encoder output representing 1 rotation of the resolver.</td></tr>
+</table>
+</div>
 
 <span id="page-29"></span>
 
 **Table 19: Parameters for Resolver with Virtual Output as Device 2 -** (continued)
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.7.1 Excitation Voltage|Set the excitation voltage according to the resolver specifications.|
-|9.7.2 Excitation Frequency|Set the excitation frequency according to the resolver specifications.|
-|9.7.3 Number of Pole Pairs|Set the number of poles for the connected resolver.|
-|9.4.7 Transformation Ratio|Set according to the resolver specifications. The transformation ratio is used for verifica-<br>tion of the voltage level of the resolver signals.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.7.1 Excitation Voltage</td><td>Set the excitation voltage according to the resolver specifications.</td></tr>
+<tr><td>9.7.2 Excitation Frequency</td><td>Set the excitation frequency according to the resolver specifications.</td></tr>
+<tr><td>9.7.3 Number of Pole Pairs</td><td>Set the number of poles for the connected resolver.</td></tr>
+<tr><td>9.4.7 Transformation Ratio</td><td>Set according to the resolver specifications. The transformation ratio is used for verifica-tion of the voltage level of the resolver signals.</td></tr>
+</table>
+</div>
 
 _1) For more information on the parameter, see iC7 Series Motion Application Guide._
 
@@ -187,22 +204,28 @@ This example uses a resolver on A and B as channel 1 and a 2-track incremental T
 
 **Table 20: Parameters for Resolver and Incremental (TTL) Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[7] Resolver A,B.|
-|9.4.6 Interface Configuration for Device 2|Select[1] 2 track incremental.|
-|9.5.2 Resolution Channel 2|Set the resolution of the encoder connected to Z and D in pulses per revolution.|
-|9.7.1 Excitation Voltage|Set the excitation voltage according to the resolver specifications.|
-|9.7.2 Excitation Frequency|Set the resolver excitation frequency according to the resolver specifications.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [7] Resolver A,B.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select [1] 2 track incremental.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the resolution of the encoder connected to Z and D in pulses per revolution.</td></tr>
+<tr><td>9.7.1 Excitation Voltage</td><td>Set the excitation voltage according to the resolver specifications.</td></tr>
+<tr><td>9.7.2 Excitation Frequency</td><td>Set the resolver excitation frequency according to the resolver specifications.</td></tr>
+</table>
+</div>
 
 <span id="page-30"></span>
 
 **Table 20: Parameters for Resolver and Incremental (TTL) Encoder -** (continued)
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.7.3 Number of Pole Pairs|Set the number of pole pairs for the connected resolver.|
-|9.4.7 Transformation Ratio|Set according to the resolver specifications. The transformation ratio is used for verifica-<br>tion of the voltage level of the resolver signals.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.7.3 Number of Pole Pairs</td><td>Set the number of pole pairs for the connected resolver.</td></tr>
+<tr><td>9.4.7 Transformation Ratio</td><td>Set according to the resolver specifications. The transformation ratio is used for verifica-tion of the voltage level of the resolver signals.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0030-03.png){width=643px}
 
@@ -216,13 +239,14 @@ This example shows the connection of a SinCos encoder on A and B as channel 1.
 
 **Table 21: Parameters for SinCos Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate supply voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[10] SinCos A,B.|
-|9.5.1 Resolution Device 1|Set the resolution of the encoder in pulses per revolution.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate supply voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [10] SinCos A,B.</td></tr>
+<tr><td>9.5.1 Resolution Device 1</td><td>Set the resolution of the encoder in pulses per revolution.</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
@@ -240,13 +264,16 @@ This example shows the connection of a SinCos encoder on A and B as channel 1, a
 
 **Table 22: Parameters for SinCos and Incremental (TTL) Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage for 1 or more connected encoders. An external power supply<br>might be needed if the power requirement exceeds the maximum power of the encoder<br>supply (pin 17) or if the 2 encoders require different supply voltage.|
-|9.4.3 Interface Configuration for Device 1|Select[10] SinCos A,B.|
-|9.4.6 Interface Configuration for Device 2|Select[1] 2 track incremental.|
-|9.5.1 Resolution Channel 1|Set the resolution of the SinCos encoder connected to A and B in pulses per revolution.|
-|9.5.2 Resolution Channel 2|Set the resolution of the TTL encoder connected to Z and D in pulses per revolution.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage for 1 or more connected encoders. An external power supply might be needed if the power requirement exceeds the maximum power of the encoder supply (pin 17) or if the 2 encoders require different supply voltage.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [10] SinCos A,B.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select [1] 2 track incremental.</td></tr>
+<tr><td>9.5.1 Resolution Channel 1</td><td>Set the resolution of the SinCos encoder connected to A and B in pulses per revolution.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the resolution of the TTL encoder connected to Z and D in pulses per revolution.</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
@@ -262,15 +289,16 @@ The encoder output as device 2 represents the position of device 1 or position v
 
 **Table 23: Parameters for SinCos Encoder with Virtual Output as Device 2**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage for the connected encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[10] SinCos A, B.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[4] Device 1 Outto represent the position of the encoder or resolver connected as<br>device 1.|
-||[6] Virtual Outto represent the position of the source selected in parameter5.16.2.4<br>Virtual Output Source Selection<sup>(1)</sup>.|
-|9.5.1 Resolution Channel 1|Set the resolution of the encoder in pulses per revolution.|
-|9.5.2 Resolution Channel 2|Set the number of pulses per revolution of the virtual encoder representing 1 rotation of<br>Device 1 or the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage for the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [10] SinCos A, B.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[4] Device 1 Out to represent the position of the encoder or resolver connected as device 1.<br>[6] Virtual Out to represent the position of the source selected in parameter 5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.</td></tr>
+<tr><td>9.5.1 Resolution Channel 1</td><td>Set the resolution of the encoder in pulses per revolution.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the number of pulses per revolution of the virtual encoder representing 1 rotation of Device 1 or the motor.</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
@@ -304,17 +332,20 @@ This example shows the connection of an SSI encoder on Z and D as channel 1, and
 
 **Table 25: Parameters for SSI and Resolver**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[17] SSI Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select[7] Resolver A,B.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected SSI encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected SSI encoder.|
-|9.6.4 SSI Data Format|Select the data format of the connected SSI encoder.|
-|9.6.5 BiSS/SSI Clock Rate|Select the clock rate according to the specifications of the connected SSI encoder.|
-|9.7.1 Excitation Voltage|Set the excitation voltage according to the specifications of the connected resolver.|
-|9.7.2 Excitation Frequency|Set the resolver excitation frequency according to the specifications of the connected re-<br>solver.|
-|9.7.3 Number of Pole Pairs|Set the number of pole pairs of the connected resolver.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [17] SSI Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select [7] Resolver A,B.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected SSI encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected SSI encoder.</td></tr>
+<tr><td>9.6.4 SSI Data Format</td><td>Select the data format of the connected SSI encoder.</td></tr>
+<tr><td>9.6.5 BiSS/SSI Clock Rate</td><td>Select the clock rate according to the specifications of the connected SSI encoder.</td></tr>
+<tr><td>9.7.1 Excitation Voltage</td><td>Set the excitation voltage according to the specifications of the connected resolver.</td></tr>
+<tr><td>9.7.2 Excitation Frequency</td><td>Set the resolver excitation frequency according to the specifications of the connected re-solver.</td></tr>
+<tr><td>9.7.3 Number of Pole Pairs</td><td>Set the number of pole pairs of the connected resolver.</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
@@ -330,17 +361,19 @@ This example shows the connection of an SSI encoder on Z and D as channel 1, and
 
 **Table 26: Parameters for SSI and Incremental (TTL or HTL) or SinCos Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage.|
-|9.4.3 Interface Configuration for Device 1|Select[17] SSI Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[1] 2 track incremental<br>[10] SinCos A,B|
-|9.5.2 Resolution Channel 2|Set the resolution of the incremental or SinCos encoder connected to A and B in pulses<br>per revolution.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected SSI encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected SSI encoder.|
-|9.6.4 SSI Data Format|Select the data format of the connected SSI encoder.|
-|9.6.5 BiSS/SSI Clock Rate|Select the clock rate according to the SSI encoder specifications.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [17] SSI Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[1] 2 track incremental<br>[10] SinCos A,B</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the resolution of the incremental or SinCos encoder connected to A and B in pulses per revolution.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected SSI encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected SSI encoder.</td></tr>
+<tr><td>9.6.4 SSI Data Format</td><td>Select the data format of the connected SSI encoder.</td></tr>
+<tr><td>9.6.5 BiSS/SSI Clock Rate</td><td>Select the clock rate according to the SSI encoder specifications.</td></tr>
+</table>
+</div>
 
 <span id="page-36"></span>
 
@@ -356,16 +389,19 @@ The encoder output as device 2 represents the position of device 1 or position v
 
 **Table 27: Parameters for SSI Encoder with Virtual Output as Device 2**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage for the connected encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[17] SSI Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:<br>l<br>[4] Device 1 Outto represent the position of the encoder or resolver connected as<br>device 1.<br>l<br>[6] Virtual Outto represent the position of the source selected in parameter<br>5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.|
-|9.5.2 Resolution Channel 2|Set the number of pulses per revolution of the virtual encoder representing 1 rotation of<br>device 1 or the motor.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected SSI encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected SSI encoder.|
-|9.6.4 SSI Data Format|Select the data format of the connected SSI encoder.|
-|9.6.5 BiSS/SSI Clock Rate|Select the clock rate according to the specifications of the connected SSI encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage for the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [17] SSI Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>• [4] Device 1 Out to represent the position of the encoder or resolver connected as device 1.<br>• [6] Virtual Out to represent the position of the source selected in parameter<br>5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the number of pulses per revolution of the virtual encoder representing 1 rotation of device 1 or the motor.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected SSI encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected SSI encoder.</td></tr>
+<tr><td>9.6.4 SSI Data Format</td><td>Select the data format of the connected SSI encoder.</td></tr>
+<tr><td>9.6.5 BiSS/SSI Clock Rate</td><td>Select the clock rate according to the specifications of the connected SSI encoder.</td></tr>
+</table>
+</div>
 
 <span id="page-37"></span>
 
@@ -381,17 +417,18 @@ This example shows the connection of an SSI encoder with incremental (TTL, HTL) 
 
 **Table 28: Parameters for SSI Encoder with Incremental or SinCos Track**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select 1 of the following options:<br>[33] SSI with 2 track incremental Z,D,A,B<br>[34] SSI with SinCos Z,D,A,B|
-|9.5.1 Resolution Channel 1|Set the resolution of the incremental or SinCos encoder connected to A and B in pulses<br>per revolution.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected SSI encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected SSI encoder.|
-|9.6.4 SSI Data Format|Select the data format of the connected SSI encoder.|
-|9.6.5 BiSS/SSI Clock Rate|Select the clock rate according to the SSI encoder specifications.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select 1 of the following options:<br>[33] SSI with 2 track incremental Z,D,A,B<br>[34] SSI with SinCos Z,D,A,B</td></tr>
+<tr><td>9.5.1 Resolution Channel 1</td><td>Set the resolution of the incremental or SinCos encoder connected to A and B in pulses per revolution.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected SSI encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected SSI encoder.</td></tr>
+<tr><td>9.6.4 SSI Data Format</td><td>Select the data format of the connected SSI encoder.</td></tr>
+<tr><td>9.6.5 BiSS/SSI Clock Rate</td><td>Select the clock rate according to the SSI encoder specifications.</td></tr>
+</table>
+</div>
 
 <span id="page-38"></span>
 
@@ -407,15 +444,16 @@ The absolute position is read from the encoder and used to set the actual positi
 
 **Table 29: Parameters for EnDat Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate supply voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[22] EnDat Z,D.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for the revolution count.|
-|9.6.3 EnDat Clock Rate|Set the rate for the clock signal according to the encoder specifications.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate supply voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [22] EnDat Z,D.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for the revolution count.</td></tr>
+<tr><td>9.6.3 EnDat Clock Rate</td><td>Set the rate for the clock signal according to the encoder specifications.</td></tr>
+</table>
+</div>
 
 <span id="page-39"></span>
 
@@ -433,16 +471,19 @@ This example shows the connection of an EnDat encoder on Z and D as channel 1, a
 
 **Table 30: Parameters for EnDat and Resolver**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[22] EnDat Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select[7] Resolver A,B.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected EnDat encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected EnDat en-<br>coder.|
-|9.6.3 EnDat Clock Rate|Select the clock rate according to the specifications of the connected EnDat encoder.|
-|9.7.1 Excitation Voltage|Set the excitation voltage according to the specifications of the connected resolver.|
-|9.7.2 Excitation Frequency|Set the resolver excitation frequency according to the specifications of the connected re-<br>solver.|
-|9.7.3 Number of Pole Pairs|Set the number of pole pairs of the connected resolver.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [22] EnDat Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select [7] Resolver A,B.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected EnDat encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected EnDat en-coder.</td></tr>
+<tr><td>9.6.3 EnDat Clock Rate</td><td>Select the clock rate according to the specifications of the connected EnDat encoder.</td></tr>
+<tr><td>9.7.1 Excitation Voltage</td><td>Set the excitation voltage according to the specifications of the connected resolver.</td></tr>
+<tr><td>9.7.2 Excitation Frequency</td><td>Set the resolver excitation frequency according to the specifications of the connected re-solver.</td></tr>
+<tr><td>9.7.3 Number of Pole Pairs</td><td>Set the number of pole pairs of the connected resolver.</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
@@ -458,15 +499,16 @@ This example shows the connection of an EnDat encoder on Z and D as channel 1, a
 
 **Table 31: Parameters for EnDat and Incremental (TTL or HTL) or SinCos Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[22] EnDat Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:<br>[1] 2 track incremental<br>[10] SinCos A,B|
-|9.5.2 Resolution Channel 2|Set the resolution of the incremental or SinCos encoder connected to A and B in pulses<br>per revolution.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected EnDat encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [22] EnDat Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[1] 2 track incremental<br>[10] SinCos A,B</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the resolution of the incremental or SinCos encoder connected to A and B in pulses per revolution.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected EnDat encoder.</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
@@ -484,24 +526,27 @@ The encoder output as device 2 represents the position of device 1 or position v
 
 **Table 32: Parameter Settings for EnDat Encoder with Virtual Output as Device 2**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage for the connected encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[22] EnDat Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[4] Device 1 Outto represent the position of the encoder or resolver connected as<br>device 1.|
-||[6] Virtual Outto represent the position of the source selected in parameter5.16.2.4<br>Virtual Output Source Selection<sup>(1)</sup>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage for the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [22] EnDat Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[4] Device 1 Out to represent the position of the encoder or resolver connected as device 1.<br>[6] Virtual Out to represent the position of the source selected in parameter 5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.</td></tr>
+</table>
+</div>
 
 <span id="page-42"></span>
 
 **Table 32: Parameter Settings for EnDat Encoder with Virtual Output as Device 2 -** (continued)
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.5.2 Resolution Channel 2|Set the number of pulses per revolution of the virtual encoder representing 1 rotation of|
-||device 1 or the motor.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected SSI encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected SSI encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the number of pulses per revolution of the virtual encoder representing 1 rotation of device 1 or the motor.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected SSI encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected SSI encoder.</td></tr>
+</table>
+</div>
 
 _1) For more information on the parameter, see iC7 Series Motion Application Guide._
 
@@ -519,16 +564,17 @@ This example shows the connection of an SSI encoder with incremental (TTL, HTL) 
 
 **Table 33: Parameters for EnDat with Incremental or SinCos Track**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage for the connected encoder.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select 1 of the following options:<br>[21] EnDat with 2 track incremental Z,D,A,B<br>[20] EnDat with SinCos Z,D,A,B|
-|9.5.1 Resolution Channel 1|Set the resolution of the incremental/SinCos track connected to A and B in pulses per rev-<br>olution.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected EnDat encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected EnDat en-<br>coder.|
-|9.6.3 EnDat Clock Rate|Select the clock rate according to the specifications of the connected EnDat encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage for the connected encoder.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select 1 of the following options:<br>[21] EnDat with 2 track incremental Z,D,A,B<br>[20] EnDat with SinCos Z,D,A,B</td></tr>
+<tr><td>9.5.1 Resolution Channel 1</td><td>Set the resolution of the incremental/SinCos track connected to A and B in pulses per rev-olution.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected EnDat encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected EnDat en-coder.</td></tr>
+<tr><td>9.6.3 EnDat Clock Rate</td><td>Select the clock rate according to the specifications of the connected EnDat encoder.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0043-03.png){width=583px}
 
@@ -544,16 +590,17 @@ This example shows the connection of a dual-channel HIPERFACE® with data channe
 
 **Table 34: Parameters for HIPERFACE®**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[25] HIPERFACE A,B,D.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected HIPERFACE® encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected HIPERFACE®<br>encoder.|
-|9.6.6 HIPERFACE Baud Rate|Select the appropriate baud rate.|
-|9.6.7 HIPERFACE Parity|Select the appropriate parity.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [25] HIPERFACE A,B,D.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected HIPERFACE® encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected HIPERFACE® encoder.</td></tr>
+<tr><td>9.6.6 HIPERFACE Baud Rate</td><td>Select the appropriate baud rate.</td></tr>
+<tr><td>9.6.7 HIPERFACE Parity</td><td>Select the appropriate parity.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0044-03.png){width=473px}
 
@@ -583,15 +630,14 @@ This example shows the connection of a HIPERFACE DSL® encoder on D as channel/f
 
 **Table 36: Parameters for HIPERFACE DSL® and Incremental (TTL or HTL) or SinCos Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[26] HIPERFACE DSL D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[1] 2 track incremental|
-||[3] 3 track incremental A,B,Z|
-||[10] SinCos A,B|
-||[14] SinCos A,B,Z|
-|9.5.2 Resolution Channel 2|Set the resolution of the incremental or SinCos encoder connected to A and B in pulses<br>per revolution.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [26] HIPERFACE DSL D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[1] 2 track incremental<br>[3] 3 track incremental A,B,Z<br>[10] SinCos A,B<br>[14] SinCos A,B,Z</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the resolution of the incremental or SinCos encoder connected to A and B in pulses per revolution.</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
@@ -615,14 +661,16 @@ This example shows the connection of a HIPERFACE DSL® encoder on D as channel/f
 
 The encoder output as device 2 represents the position of device 1 or position values such as Virtual Master, Demanded, or Actual Position provided by the drive. The output is scaled by parameter 9.5.2 Resolution Channel 2 which represents 1 rotation of device 1, or 1 motor rotation for other position values.
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[26] HIPERFACE DSL D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[4] Device 1 Outto represent the position of the encoder or resolver connected as<br>device 1.<br>[6] Virtual Outto represent the position of the source selected in parameter5.16.2.4<br>Virtual Output Source Selection<sup>(1)</sup>.|
-|9.5.2 Resolution Channel 2|Set the number of pulses per revolution of the virtual encoder representing 1 rotation of<br>device 1 or the motor.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected SSI encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected SSI encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [26] HIPERFACE DSL D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[4] Device 1 Out to represent the position of the encoder or resolver connected as device 1.<br>[6] Virtual Out to represent the position of the source selected in parameter 5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the number of pulses per revolution of the virtual encoder representing 1 rotation of device 1 or the motor.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected SSI encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected SSI encoder.</td></tr>
+</table>
+</div>
 
 <span id="page-48"></span>
 
@@ -638,15 +686,16 @@ The absolute position is read from the encoder and used to set the actual positi
 
 **Table 37: Parameters for BiSS Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate supply voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[29] BiSS Z,D.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for the revolution count.|
-|9.6.5 BiSS/SSI Clock Rate|Set the rate for the clock signal according to the encoder specifications.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate supply voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [29] BiSS Z,D.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for the revolution count.</td></tr>
+<tr><td>9.6.5 BiSS/SSI Clock Rate</td><td>Set the rate for the clock signal according to the encoder specifications.</td></tr>
+</table>
+</div>
 
 <span id="page-49"></span>
 
@@ -664,16 +713,19 @@ This example shows the connection of a BiSS encoder on Z and D as channel 1, and
 
 **Table 38: Parameters for BiSS and Resolver**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.3 Interface Configuration for Device 1|Select[29] BiSS Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select[7] Resolver A,B.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected BiSS encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected BiSS encoder.|
-|9.6.5 BiSS/SSI Clock Rate|Select the clock rate according to the specifications of the connected BiSS encoder.|
-|9.7.1 Excitation Voltage|Set the excitation voltage according to the specifications of the connected resolver.|
-|9.7.2 Excitation Frequency|Set the resolver excitation frequency according to the specifications of the connected re-<br>solver.|
-|9.7.3 Number of Pole Pairs|Set the number of pole pairs of the connected resolver.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [29] BiSS Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select [7] Resolver A,B.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected BiSS encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected BiSS encoder.</td></tr>
+<tr><td>9.6.5 BiSS/SSI Clock Rate</td><td>Select the clock rate according to the specifications of the connected BiSS encoder.</td></tr>
+<tr><td>9.7.1 Excitation Voltage</td><td>Set the excitation voltage according to the specifications of the connected resolver.</td></tr>
+<tr><td>9.7.2 Excitation Frequency</td><td>Set the resolver excitation frequency according to the specifications of the connected re-solver.</td></tr>
+<tr><td>9.7.3 Number of Pole Pairs</td><td>Set the number of pole pairs of the connected resolver.</td></tr>
+</table>
+</div>
 
 <span id="page-50"></span>
 
@@ -689,15 +741,16 @@ This example shows the connection of a BiSS encoder on Z and D as channel/feedba
 
 **Table 39: Parameters for BiSS and Incremental (TTL or HTL) or SinCos Encoder**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage.|
-||**NOTICE**|
-||Voltage can be up to 24 V. Setting the voltage too high can damage the connected<br>encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[29] BiSS Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:<br>[1] 2 track incremental<br>[10] SinCos A,B|
-|9.5.2 Resolution Channel 2|Set the resolution of the incremental or SinCos encoder connected to A and B in pulses<br>per revolution.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected BiSS encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage.<br><strong>NOTICE</strong><br>Voltage can be up to 24 V. Setting the voltage too high can damage the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [29] BiSS Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[1] 2 track incremental<br>[10] SinCos A,B</td></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the resolution of the incremental or SinCos encoder connected to A and B in pulses per revolution.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected BiSS encoder.</td></tr>
+</table>
+</div>
 
 <span id="page-51"></span>
 
@@ -715,25 +768,28 @@ The encoder output as device 2 represents the position of device 1 or position v
 
 **Table 40: Parameters for BiSS Encoder with Virtual Output as Device 2**
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.4.1 Encoder Supply Voltage|Set the appropriate voltage for the connected encoder.|
-|9.4.3 Interface Configuration for Device 1|Select[29] BiSS Z,D.|
-|9.4.6 Interface Configuration for Device 2|Select 1 of the following options:|
-||[4] Device 1 Outto represent the position of the encoder or resolver connected as<br>device 1.|
-||[6] Virtual Outto represent the position of the source selected in parameter<br>5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.4.1 Encoder Supply Voltage</td><td>Set the appropriate voltage for the connected encoder.</td></tr>
+<tr><td>9.4.3 Interface Configuration for Device 1</td><td>Select [29] BiSS Z,D.</td></tr>
+<tr><td>9.4.6 Interface Configuration for Device 2</td><td>Select 1 of the following options:<br>[4] Device 1 Out to represent the position of the encoder or resolver connected as device 1.<br>[6] Virtual Out to represent the position of the source selected in parameter<br>5.16.2.4 Virtual Output Source Selection<sup>(1)</sup>.</td></tr>
+</table>
+</div>
 
 <span id="page-52"></span>
 
 **Table 40: Parameters for BiSS Encoder with Virtual Output as Device 2 -** (continued)
 
-|**Parameter**|**Setting**|
-|---|---|
-|9.5.2 Resolution Channel 2|Set the number of pulses per revolution of the virtual encoder representing 1 rotation of|
-||device 1 or the motor.|
-|9.6.1 Singleturn Resolution|Set the number of bits used for 1 revolution of the connected SSI encoder.|
-|9.6.2 Multiturn Resolution|Set the number of bits used for counting the revolutions of the connected SSI encoder.|
-|9.6.5 BiSS/SSI Clock Rate|Select the clock rate according to the specifications of the connected SSI encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>9.5.2 Resolution Channel 2</td><td>Set the number of pulses per revolution of the virtual encoder representing 1 rotation of device 1 or the motor.</td></tr>
+<tr><td>9.6.1 Singleturn Resolution</td><td>Set the number of bits used for 1 revolution of the connected SSI encoder.</td></tr>
+<tr><td>9.6.2 Multiturn Resolution</td><td>Set the number of bits used for counting the revolutions of the connected SSI encoder.</td></tr>
+<tr><td>9.6.5 BiSS/SSI Clock Rate</td><td>Select the clock rate according to the specifications of the connected SSI encoder.</td></tr>
+</table>
+</div>
 
 _1) For more information on the parameter, see iC7 Series Motion Application Guide._
 

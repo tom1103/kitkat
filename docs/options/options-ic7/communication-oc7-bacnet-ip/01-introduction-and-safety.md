@@ -134,84 +134,93 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations**
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|ACD|Address Conflict Detection|
-|AI|Analog Input|
-|AO|Analog Output|
-|APDU|Application Protocol Data Unit|
-|AV|Analog Value|
-|B-AAC|BACnet Advanced Application Controller|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>ACD</td><td>Address Conflict Detection</td></tr>
+<tr><td>AI</td><td>Analog Input</td></tr>
+<tr><td>AO</td><td>Analog Output</td></tr>
+<tr><td>APDU</td><td>Application Protocol Data Unit</td></tr>
+<tr><td>AV</td><td>Analog Value</td></tr>
+<tr><td>B-AAC</td><td>BACnet Advanced Application Controller</td></tr>
+</table>
+</div>
 
 <span id="page-10"></span>
 
 **Table 1: Abbreviations -** (continued)
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|B-ASC|BACnet Application-Specific Controller|
-|BBMD|BACnet Broadcast Management Device|
-|BDT|Broadcast Distribution Table|
-|BI|Binary Input|
-|BIBB|BACnet Interoperability Building Blocks|
-|BMS|Building management system|
-|BO|Binary Output|
-|BOOTP|Bootstrap Protocol|
-|BV|Binary Value|
-|CO|Exception calendar|
-|COS|Change of state|
-|COV|Change of value|
-|CSV|Character string value|
-|CTW|Control word|
-|DCC|Device Communication Control|
-|DHCP|Dynamic Host Configuration Protocol|
-|DNS|Domain Name System|
-|EE|Event enrollment|
-|EMC|Electromagnetic compatibility|
-|FC|Frequency converter|
-|FD|Foreign Device|
-|FDR|Foreign Device Registration|
-|FDT|Foreign Device Table|
-|HF|High Frequency|
-|HMI|Human Machine Interface|
-|HVACR|Heating, Ventilation, Air Conditioning, and Refrigeration|
-|I/O|Input/output|
-|IP|Internet protocol|
-|LAN|Local area network|
-|LCP|Local control panel|
-|LED|Light-emitting diode|
-|Lsb|Least significant bit|
-|MAC|Media Access Control|
-|MAV|Main actual value (actual output)|
-|MPC|Maximum Payload Capacity (BACnet/Networking context)|
-|MRV|Main reference value|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>B-ASC</td><td>BACnet Application-Specific Controller</td></tr>
+<tr><td>BBMD</td><td>BACnet Broadcast Management Device</td></tr>
+<tr><td>BDT</td><td>Broadcast Distribution Table</td></tr>
+<tr><td>BI</td><td>Binary Input</td></tr>
+<tr><td>BIBB</td><td>BACnet Interoperability Building Blocks</td></tr>
+<tr><td>BMS</td><td>Building management system</td></tr>
+<tr><td>BO</td><td>Binary Output</td></tr>
+<tr><td>BOOTP</td><td>Bootstrap Protocol</td></tr>
+<tr><td>BV</td><td>Binary Value</td></tr>
+<tr><td>CO</td><td>Exception calendar</td></tr>
+<tr><td>COS</td><td>Change of state</td></tr>
+<tr><td>COV</td><td>Change of value</td></tr>
+<tr><td>CSV</td><td>Character string value</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>DCC</td><td>Device Communication Control</td></tr>
+<tr><td>DHCP</td><td>Dynamic Host Configuration Protocol</td></tr>
+<tr><td>DNS</td><td>Domain Name System</td></tr>
+<tr><td>EE</td><td>Event enrollment</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>FC</td><td>Frequency converter</td></tr>
+<tr><td>FD</td><td>Foreign Device</td></tr>
+<tr><td>FDR</td><td>Foreign Device Registration</td></tr>
+<tr><td>FDT</td><td>Foreign Device Table</td></tr>
+<tr><td>HF</td><td>High Frequency</td></tr>
+<tr><td>HMI</td><td>Human Machine Interface</td></tr>
+<tr><td>HVACR</td><td>Heating, Ventilation, Air Conditioning, and Refrigeration</td></tr>
+<tr><td>I/O</td><td>Input/output</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>LAN</td><td>Local area network</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>Lsb</td><td>Least significant bit</td></tr>
+<tr><td>MAC</td><td>Media Access Control</td></tr>
+<tr><td>MAV</td><td>Main actual value (actual output)</td></tr>
+<tr><td>MPC</td><td>Maximum Payload Capacity (BACnet/Networking context)</td></tr>
+<tr><td>MRV</td><td>Main reference value</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 **Table 1: Abbreviations -** (continued)
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|Msb|Most significant bit|
-|MSV|Multi-state value|
-|N/A|Not applicable|
-|NC|Notification class|
-|NPO|Network Port Object|
-|PC|Personal computer|
-|PDU|Protocol Data Unit|
-|PICS|Protocol Implementation Conformance Statement|
-|PLC|Programmable logic controller|
-|PNU|Parameter number|
-|REF|Reference (=MRV)|
-|RMS|Root Mean Square|
-|RTC|Real-time clock|
-|SCADA|Supervisory Control and Data Acquisition|
-|SO|Schedule object|
-|STW|Status word|
-|TL|Trend log|
-|TTL|Time To Live|
-|UDP|User Datagram Protocol|
-|UTC|Coordinated Universal Time|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>Msb</td><td>Most significant bit</td></tr>
+<tr><td>MSV</td><td>Multi-state value</td></tr>
+<tr><td>N/A</td><td>Not applicable</td></tr>
+<tr><td>NC</td><td>Notification class</td></tr>
+<tr><td>NPO</td><td>Network Port Object</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PDU</td><td>Protocol Data Unit</td></tr>
+<tr><td>PICS</td><td>Protocol Implementation Conformance Statement</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>PNU</td><td>Parameter number</td></tr>
+<tr><td>REF</td><td>Reference (=MRV)</td></tr>
+<tr><td>RMS</td><td>Root Mean Square</td></tr>
+<tr><td>RTC</td><td>Real-time clock</td></tr>
+<tr><td>SCADA</td><td>Supervisory Control and Data Acquisition</td></tr>
+<tr><td>SO</td><td>Schedule object</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+<tr><td>TL</td><td>Trend log</td></tr>
+<tr><td>TTL</td><td>Time To Live</td></tr>
+<tr><td>UDP</td><td>User Datagram Protocol</td></tr>
+<tr><td>UTC</td><td>Coordinated Universal Time</td></tr>
+</table>
+</div>
 
 ## 1.7 Trademarks
 
@@ -225,9 +234,12 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ548636302177, version 0201|Added information about Advanced Application Controller (AAC) features.|
-|AQ548636302177, version 0101|First release.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ548636302177, version 0201</td><td>Added information about Advanced Application Controller (AAC) features.</td></tr>
+<tr><td>AQ548636302177, version 0101</td><td>First release.</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>

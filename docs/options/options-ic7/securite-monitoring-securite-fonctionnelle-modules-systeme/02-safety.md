@@ -20,12 +20,15 @@ Indicates a hazardous situation which, if not avoided, could result in minor or 
 
 Indicates information considered important, but not hazard-related (for example, messages relating to property damage).
 
-|ISO warning symbol for general warnings|
-|---|
-|ISO warning symbol for hot surfaces and burn hazard|
-|ISO warning symbol for high voltage and electric shock|
-|Symbol for indicating the required discharge time of the capacitors in the product|
-|ISO action symbol for referring to the instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>ISO warning symbol for general warnings</td></tr>
+<tr><td></td><td>ISO warning symbol for hot surfaces and burn hazard</td></tr>
+<tr><td></td><td>ISO warning symbol for high voltage and electric shock</td></tr>
+<tr><td></td><td>Symbol for indicating the required discharge time of the capacitors in the product</td></tr>
+<tr><td></td><td>ISO action symbol for referring to the instructions</td></tr>
+</table>
+</div>
 
 ## 2.2 Qualified Personnel for Working with Functional Safety
 

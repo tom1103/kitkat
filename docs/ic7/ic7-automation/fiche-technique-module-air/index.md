@@ -137,17 +137,20 @@ Unités d’alimentation de secours, de commande et en étoile programmables sur
 
 ## Dimensions et poids<sup>1]</sup> : Modules onduleur et AFE, filtres LCL
 
-|**Type de**|**module**|**Onduleur**||**AFE**||**Filtres LCL**|
-|---|---|---|---|---|---|---|
-|**Format**||**IM10**|**IM11**|**AM10**|**AM11**|**LCL10/LCL11**|
-|[mm]|Largeur|170|210|170|210|260|
-||Hauteur|990|990|990|990|1 530|
-||Profondeur|502|502|502|502|553|
-|[kg]|Poids|65|75|65|75|251/349|
-|[po]|Largeur|6,7|8,3|6,7|8,3|10,2|
-||Hauteur|39|39|39|39|60,2|
-||Profondeur|19,8|19,8|19,8|19,8|21,8|
-|[lb]|Poids|143|165|143|165|554/769|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de module</strong></th><th></th><th><strong>Onduleur</strong></th><th></th><th></th><th><strong>AFE</strong></th><th></th><th><strong>Filtres LCL</strong></th></tr>
+<tr><td><strong>Format</strong></td><td><strong>IM10</strong></td><td></td><td><strong>IM11</strong></td><td><strong>AM10</strong></td><td></td><td><strong>AM11</strong></td><td><strong>LCL10/LCL11</strong></td></tr>
+<tr><td>[mm] Largeur</td><td>170</td><td></td><td>210</td><td>170</td><td></td><td>210</td><td>260</td></tr>
+<tr><td>Hauteur</td><td>990</td><td></td><td>990</td><td>990</td><td></td><td>990</td><td>1 530</td></tr>
+<tr><td>Profondeur</td><td>502</td><td></td><td>502</td><td>502</td><td></td><td>502</td><td>553</td></tr>
+<tr><td>[kg] Poids</td><td>65</td><td></td><td>75</td><td>65</td><td></td><td>75</td><td>251/349</td></tr>
+<tr><td>[po] Largeur</td><td>6,7</td><td></td><td>8,3</td><td>6,7</td><td></td><td>8,3</td><td>10,2</td></tr>
+<tr><td>Hauteur</td><td>39</td><td></td><td>39</td><td>39</td><td></td><td>39</td><td>60,2</td></tr>
+<tr><td>Profondeur</td><td>19,8</td><td></td><td>19,8</td><td>19,8</td><td></td><td>19,8</td><td>21,8</td></tr>
+<tr><td>[lb] Poids</td><td>143</td><td></td><td>165</td><td>143</td><td></td><td>165</td><td>554/769</td></tr>
+</table>
+</div>
 
 1] Valeurs préliminaires sous réserve de validation Pour plus d’informations, reportez-vous au manuel d’utilisation des modules système refroidis par air iC7-60
 

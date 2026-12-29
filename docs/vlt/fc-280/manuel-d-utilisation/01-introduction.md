@@ -48,9 +48,12 @@ Le variateur de fréquence est destiné à une utilisation dans des environnemen
 
 Ne pas utiliser le variateur de fréquence dans des applications qui ne sont pas conformes aux conditions d'exploitation et aux environnements spécifiés. Veiller à assurer la conformité avec les conditions stipulées au chapitre 9 Spécifications.
 
-|**Édition**|**Remarques**|**Version**<br>**logicielle**|
-|---|---|---|
-|MG07A5|<sup>Mise à jour du logiciel et module de</sup><br>mémoire.|1.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Édition</strong></th><th><strong>Remarques</strong></th><th><strong>Version logicielle</strong></th></tr>
+<tr><td>MG07A5</td><td><sup>Mise à jour du logiciel et module de</sup> mémoire.</td><td>1.5</td></tr>
+</table>
+</div>
 
 **Tableau 1.1 Version de document et de logiciel**
 
@@ -75,13 +78,16 @@ L'Illustration 1.1 représente un schéma fonctionnel des composants internes du
 |4|Bobine de<br>réactance CC<br>**•** <br>**•** <br>**•** <br>**•** <br>**•**|<sup>Filtre le courant du circuit CC</sup><br>intermédiaire.<br> <sup>Assure la protection contre les</sup><br>transitoires secteur.<br> <sup>Réduit la valeur efficace (RMS)</sup><br>du courant.<br> <sup>Augmente le facteur de</sup><br>puissance répercuté vers la<br>ligne.<br> <sup>Réduit les harmoniques sur</sup><br>l'entrée CA.|
 |5|Batterie de conden-<br>sateurs<br>**•** <br>**•**|<sup>Stocke l'énergie CC.</sup><br> <sup>Assure une protection anti-</sup><br>panne pendant les courtes<br>pertes de puissance.|
 
-|**Zone**|**Composant**|**Fonctions**|
-|---|---|---|
-|6|Onduleur|**•** <sup>Convertit le courant CC en</sup><br>une forme d'onde CA à<br>modulation d'impulsions en<br>durée (PWM) régulée pour<br>une sortie variable contrôlée<br>du moteur.|
-|7|Sortie vers le<br>moteur|**•** <sup>Alimentation de sortie</sup><br>triphasée régulée vers le<br>moteur.|
-|8|Circuit de<br>commande|**•** <sup>La puissance d'entrée, le</sup><br>traitement interne, la sortie et<br>le courant du moteur sont<br>surveillés pour fournir un<br>fonctionnement et un<br>contrôle efficaces.<br>**•** <sup>L'interface utilisateur et les</sup><br>ordres externes sont surveillés<br>et mis en œuvre.<br>**•** <sup>Le mot d'état et le contrôle</sup><br>peuvent être assurés.|
-|9|CFP|**•** <sup>La correction du facteur de</sup><br>puissance modifie la forme<br>d'onde du courant prélevé par<br>le variateur de fréquence pour<br>améliorer le facteur de<br>puissance.|
-|10|Hacheur de<br>freinage|**•** <sup>Le hacheur de freinage est</sup><br>utilisé dans le circuit intermé-<br>diaire CC pour réguler la<br>tension CC lorsque la charge<br>renvoie de l'énergie.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Zone</strong></th><th><strong>Composant</strong></th><th><strong>Fonctions</strong></th></tr>
+<tr><td>6</td><td>Onduleur</td><td><strong>•</strong> <sup>Convertit le courant CC en</sup> une forme d'onde CA à modulation d'impulsions en durée (PWM) régulée pour une sortie variable contrôlée du moteur.</td></tr>
+<tr><td>7</td><td>Sortie vers le moteur</td><td><strong>•</strong> <sup>Alimentation de sortie</sup> triphasée régulée vers le moteur.</td></tr>
+<tr><td>8</td><td>Circuit de commande</td><td><strong>•</strong> <sup>La puissance d'entrée, le</sup> traitement interne, la sortie et le courant du moteur sont surveillés pour fournir un fonctionnement et un contrôle eﬃcaces.<br><strong>•</strong> <sup>L'interface utilisateur et les</sup> ordres externes sont surveillés et mis en œuvre.<br><strong>•</strong> <sup>Le mot d'état et le contrôle</sup> peuvent être assurés.</td></tr>
+<tr><td>9</td><td>CFP</td><td><strong>•</strong> <sup>La correction du facteur de</sup> puissance modiﬁe la forme d'onde du courant prélevé par le variateur de fréquence pour améliorer le facteur de puissance.</td></tr>
+<tr><td>10</td><td>Hacheur de freinage</td><td><strong>•</strong> <sup>Le hacheur de freinage est</sup> utilisé dans le circuit intermé-diaire CC pour réguler la tension CC lorsque la charge renvoie de l'énergie.</td></tr>
+</table>
+</div>
 
 **Illustration 1.1 Exemple de schéma fonctionnel d'un variateur de fréquence**
 

@@ -24,13 +24,16 @@ Digital and relay outputs can be configured for the status emergency mode messag
 
 **Table 50: Messages in Display**
 
-|**Messages**|**Type**|**LCP**|**Messages in**<br>**display**|**Alarm word 1–**<br>**3**|**Warning word**<br>**2**|**Warning word**<br>**3**|**Ext. status**<br>**word 2**|
-|---|---|---|---|---|---|---|---|
-|_W200 Emer-_<br>_gency Mode_|Warning|+|+|–|–|+ (bit 7)|+ (bit 25)|
-|_W201 Emerg. M_<br>_Was Active_|Warning|+|+|–|+ (bit 3)|+ (bit 8)|–|
-|_W202 Emerg. M_<br>_Limits Exceeded_|Alarm (log)|+|+|–|–|+ (bit 9)|+ (bit 27)|
-|_W280 Emcy M_<br>_Service Warn-_<br>_ing_|Alarm (log)|+|+|–|–|+ (bit 10)|–|
-|_W281 Emcy_<br>_OPR unex-_<br>_pected_|Warning|+|+|–|–|+ (bit 11)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Messages</strong></th><th><strong>Type</strong></th><th><strong>LCP</strong></th><th><strong>Messages in display</strong></th><th><strong>Alarm word 1– 3</strong></th><th><strong>Warning word 2</strong></th><th><strong>Warning word 3</strong></th><th><strong>Ext. status word 2</strong></th></tr>
+<tr><td>W200 Emer-gency Mode</td><td>Warning</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 7)</td><td>+ (bit 25)</td></tr>
+<tr><td>W201 Emerg. M Was Active</td><td>Warning</td><td>+</td><td>+</td><td>–</td><td>+ (bit 3)</td><td>+ (bit 8)</td><td>–</td></tr>
+<tr><td>W202 Emerg. M Limits Exceeded</td><td>Alarm (log)</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 9)</td><td>+ (bit 27)</td></tr>
+<tr><td>W280 Emcy M Service Warn-ing</td><td>Alarm (log)</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 10)</td><td>–</td></tr>
+<tr><td>W281 Emcy OPR unex-pected</td><td>Warning</td><td>+</td><td>+</td><td>–</td><td>–</td><td>+ (bit 11)</td><td>–</td></tr>
+</table>
+</div>
 
 ### Log
 
@@ -62,21 +65,27 @@ All alarms are logged as usual, and critical emergency mode alarms are logged in
 
 ### 24-00 Emergency Mode Function
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Alarms are produced or ignored in accordance with the selection in parameter 24-09 Emergency Mode Alarm Handling.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|The emergency-mode function is not active.|
-|[1]|Enabled-run forward|In this mode, the motor continues to operate in a clockwise<br>direction. Works only in open loop. Set parameter24-01<br>Emergency Mode Configurationto[0] Open Loop.|
-|[2]|Enable-run reverse|In this mode, the motor continues to operate in a<br>counterclockwise direction. Works only in open loop. Set<br>parameter24-01 Emergency Mode Configurationto[0] Open<br>Loop.|
-|[3]|Enabled-coast|In this mode, the output is disabled, and the motor is allowed to<br>coast to stop.|
-|[4]|Enable-run Fwd/Rev||
-|[8]|Alarm suppression|In this mode, the drive continues operation as normal, meaning<br>on standard parameters and control operation, but where the<br>alarms are suppressed as in normal emergency mode. The emcy<br>LCP information and status word is updated as the emergency<br>mode operation is logged in the emergency mode log.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>The emergency-mode function is not active.</td></tr>
+<tr><td>[1]</td><td>Enabled-run forward</td><td>In this mode, the motor continues to operate in a clockwise direction. Works only in open loop. Set parameter 24-01 Emergency Mode Configuration to [0] Open Loop.</td></tr>
+<tr><td>[2]</td><td>Enable-run reverse</td><td>In this mode, the motor continues to operate in a counterclockwise direction. Works only in open loop. Set parameter 24-01 Emergency Mode Configuration to [0] Open Loop.</td></tr>
+<tr><td>[3]</td><td>Enabled-coast</td><td>In this mode, the output is disabled, and the motor is allowed to coast to stop.</td></tr>
+<tr><td>[4]</td><td>Enable-run Fwd/Rev</td><td></td></tr>
+<tr><td>[8]</td><td>Alarm suppression</td><td>In this mode, the drive continues operation as normal, meaning on standard parameters and control operation, but where the alarms are suppressed as in normal emergency mode. The emcy LCP information and status word is updated as the emergency mode operation is logged in the emergency mode log.</td></tr>
+</table>
+</div>
 
 ### 24-01 Emergency Mode Configuration
 
@@ -103,169 +112,203 @@ The emergency mode can be controlled in open loop with up to 8 different preset 
 
 By default, emergency mode is configured for open-loop control where only the motor unit is selected in parameter 0-02 Motor Speed Unit. For closed-loop operation, select any of the following options.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|None||
-|[1]|%||
-|[2]|RPM||
-|[3]|Hz||
-|[4]|Nm||
-|[5]|PPM||
-|[10]|1/min||
-|[11]|RPM||
-|[12]|Pulse/s||
-|[20]|l/s||
-|[21]|l/min||
-|[22]|l/h||
-|[23]|m<sup>3</sup>/s||
-|[24]|m<sup>3</sup>/min||
-|[25]|m<sup>3</sup>/h||
-|[30]|kg/s||
-|[31]|kg/min||
-|[32]|kg/h||
-|[33]|t/min||
-|[34]|t/h||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>%</td><td></td></tr>
+<tr><td>[2]</td><td>RPM</td><td></td></tr>
+<tr><td>[3]</td><td>Hz</td><td></td></tr>
+<tr><td>[4]</td><td>Nm</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+<tr><td>[10]</td><td>1/min</td><td></td></tr>
+<tr><td>[11]</td><td>RPM</td><td></td></tr>
+<tr><td>[12]</td><td>Pulse/s</td><td></td></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[21]</td><td>l/min</td><td></td></tr>
+<tr><td>[22]</td><td>l/h</td><td></td></tr>
+<tr><td>[23]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[24]</td><td>m<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[25]</td><td>m<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[30]</td><td>kg/s</td><td></td></tr>
+<tr><td>[31]</td><td>kg/min</td><td></td></tr>
+<tr><td>[32]</td><td>kg/h</td><td></td></tr>
+<tr><td>[33]</td><td>t/min</td><td></td></tr>
+<tr><td>[34]</td><td>t/h</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0509-04.png){width=702px}
 
 <span id="page-510"></span>
 
-|**Option**|**Name**<br>**Description**|
-|---|---|
-|[40]|m/s|
-|[41]|m/min|
-|[45]|m|
-|[60]|°C|
-|[70]|mbar|
-|[71]|bar|
-|[72]|Pa|
-|[73]|kPa|
-|[74]|m WG|
-|[75]|mm HG|
-|[80]|kW|
-|[120]|GPM|
-|[121]|gal/s|
-|[122]|gal/min|
-|[123]|gal/h|
-|[124]|CFM|
-|[125]|ft<sup>3</sup>/s|
-|[126]|ft<sup>3</sup>/min|
-|[127]|ft<sup>3</sup>/h|
-|[130]|lb/s|
-|[131]|lb/min|
-|[132]|lb/h|
-|[140]|ft/s|
-|[141]|ft/min|
-|[145]|ft|
-|[160]|°F|
-|[170]|psi|
-|[171]|lb/in<sup>2</sup>|
-|[172]|in WG|
-|[173]|ft WG|
-|[174]|in HG|
-|[180]|HP|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[40]</td><td>m/s</td><td></td></tr>
+<tr><td>[41]</td><td>m/min</td><td></td></tr>
+<tr><td>[45]</td><td>m</td><td></td></tr>
+<tr><td>[60]</td><td>°C</td><td></td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+<tr><td>[75]</td><td>mm HG</td><td></td></tr>
+<tr><td>[80]</td><td>kW</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[126]</td><td>ft<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[127]</td><td>ft<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[130]</td><td>lb/s</td><td></td></tr>
+<tr><td>[131]</td><td>lb/min</td><td></td></tr>
+<tr><td>[132]</td><td>lb/h</td><td></td></tr>
+<tr><td>[140]</td><td>ft/s</td><td></td></tr>
+<tr><td>[141]</td><td>ft/min</td><td></td></tr>
+<tr><td>[145]</td><td>ft</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[174]</td><td>in HG</td><td></td></tr>
+<tr><td>[180]</td><td>HP</td><td></td></tr>
+</table>
+</div>
 
 ### 24-03 Emergency Mode Min Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, -999999.999 - par. 24-04|
-|---|---|---|---|
-||||EmergencyModeMaxReference|
-|**Setup:**|All setups|**Conversion index:**|-3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 - par. 24-04 EmergencyModeMaxReference</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+</table>
+</div>
 
 <span id="page-511"></span>
 
-|**Data type:**<br>Int32|**Change during operation:**|True|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The minimum value to the reference/setpoint (limiting the sum of values in parameter 24-05 Emergency Mode Preset Reference and value of signal on input selected in parameter 24-06 Emergency Mode Reference Source). If running in open loop when emergency mode is active, the unit is selected by the setting parameter 0-02 Motor Speed Unit. For closed loop, select the unit in parameter 24-02 Emergency Mode Unit.
 
 ### 24-04 Emergency Mode Max Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, par. 24-03 - 999999.999|
-|---|---|---|---|
-||||EmergencyModeMinReference|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, par. 24-03 - 999999.999 EmergencyModeMinReference</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter defines the maximum speed reference which the emergency mode can operate to, although the motor limits in parameter 4-10 Motor Speed Direction have the highest priority. This maximum value is also used as reference value for the 8 preset values calculations in %. If running in open loop when emergency mode is active, the unit is selected by setting parameter 0-02 Motor Speed Unit. For closed loop, select the unit in parameter 24-02 Emergency Mode Unit.
 
 ### 24-05 Emergency Mode Preset Reference
 
-|**Default value:**|0%|**Parameter type:**|Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 A parameter array with 8 elements (0–7). The 8 present values (zones) are for open-loop control. Index [0] is used for basic emergency mode control. Indexes 1–7 are used to enhance emergency mode control, which also overwrites the basic control. More reference value can be added via parameter group 24-** Application Functions 2.
 
 ### 24-06 Emergency Mode Reference Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the external reference input to be used for emergency mode. In open-loop mode, this signal value is added to the preset values in parameter 24-05 Emergency Mode Preset Reference. There may be a different units scaling between preset and external values.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[1]|Analog input 53||
-|[2]|Analog input 54||
-|[7]|Pulse input 29||
-|[8]|Pulse input 33||
-|[11]|Local bus reference|Serial inputs from internal COM interfaces.|
-|[20]|Digital pot.meter||
-|[21]|Analog input X30/11||
-|[22]|Analog input X30/12||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[7]</td><td>Pulse input 29</td><td></td></tr>
+<tr><td>[8]</td><td>Pulse input 33</td><td></td></tr>
+<tr><td>[11]</td><td>Local bus reference</td><td>Serial inputs from internal COM interfaces.</td></tr>
+<tr><td>[20]</td><td>Digital pot.meter</td><td></td></tr>
+<tr><td>[21]</td><td>Analog input X30/11</td><td></td></tr>
+<tr><td>[22]</td><td>Analog input X30/12</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-512"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[23]|Analog input X42/1|||
-|[24]|Analog input X42/3|||
-|[25]|Analog input X42/5|||
-|[29]|Analog input X48/2|||
-|[33]|PCD bus|||
-|[37]|Analog input X49/1|||
-|[38]|Analog input X49/3|||
-|[39]|Analog input X49/5|||
-|[133]|Fieldbus REF 1|A reference value can also come via selected fieldbus.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[23]</td><td>Analog input X42/1</td><td></td></tr>
+<tr><td>[24]</td><td>Analog input X42/3</td><td></td></tr>
+<tr><td>[25]</td><td>Analog input X42/5</td><td></td></tr>
+<tr><td>[29]</td><td>Analog input X48/2</td><td></td></tr>
+<tr><td>[33]</td><td>PCD bus</td><td></td></tr>
+<tr><td>[37]</td><td>Analog input X49/1</td><td></td></tr>
+<tr><td>[38]</td><td>Analog input X49/3</td><td></td></tr>
+<tr><td>[39]</td><td>Analog input X49/5</td><td></td></tr>
+<tr><td>[133]</td><td>Fieldbus REF 1</td><td>A reference value can also come via selected fieldbus.</td></tr>
+</table>
+</div>
 
 ### 24-07 Emergency Mode Feedback Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 In emergency mode closed-loop operation, feedback is requested for the internal PID controller. Select the feedback input to be used for the feedback signal.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|No function|||
-|[1]|Analog input 53|||
-|[2]|Analog input 54|||
-|[3]|Pulse input 29|||
-|[4]|Pulse input 33|||
-|[7]|Analog input X30/11|||
-|[8]|Analog input X30/12|||
-|[9]|Analog input X42/1|||
-|[10]|Analog input X42/3|||
-|[11]|Analog input X42/5|||
-|[16]|Analog input X49/1|||
-|[17]|Analog input X49/3|||
-|[18]|Analog input X49/5|||
-|[99]|Normal feedback|||
-|[100]|Bus feedback 1|Different feedback channels can be selected via fieldbus network.||
-|[101]|Bus feedback 2|Different feedback channels can be selected via fieldbus network.||
-|[102]|Bus feedback 3|Different feedback channels can be selected via fieldbus network.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[3]</td><td>Pulse input 29</td><td></td></tr>
+<tr><td>[4]</td><td>Pulse input 33</td><td></td></tr>
+<tr><td>[7]</td><td>Analog input X30/11</td><td></td></tr>
+<tr><td>[8]</td><td>Analog input X30/12</td><td></td></tr>
+<tr><td>[9]</td><td>Analog input X42/1</td><td></td></tr>
+<tr><td>[10]</td><td>Analog input X42/3</td><td></td></tr>
+<tr><td>[11]</td><td>Analog input X42/5</td><td></td></tr>
+<tr><td>[16]</td><td>Analog input X49/1</td><td></td></tr>
+<tr><td>[17]</td><td>Analog input X49/3</td><td></td></tr>
+<tr><td>[18]</td><td>Analog input X49/5</td><td></td></tr>
+<tr><td>[99]</td><td>Normal feedback</td><td></td></tr>
+<tr><td>[100]</td><td>Bus feedback 1</td><td>Different feedback channels can be selected via fieldbus network.</td></tr>
+<tr><td>[101]</td><td>Bus feedback 2</td><td>Different feedback channels can be selected via fieldbus network.</td></tr>
+<tr><td>[102]</td><td>Bus feedback 3</td><td>Different feedback channels can be selected via fieldbus network.</td></tr>
+</table>
+</div>
 
 ### 24-09 Emergency Mode Alarm Handling
 
-|**Default value:**|[0] Trip+reset, critical alarms|**Parameter type:**|Option|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Trip+reset, critical alarms</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-513"></span>
 
@@ -277,50 +320,59 @@ In emergency mode closed-loop operation, feedback is requested for the internal 
 
 Select an option to define the response to alarms when emergency mode is active and an alarm is issued.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Trip+reset, critical alarms|Alarms are ignored even though damage may be caused, except<br>for the critical alarms mentioned in the following table. When<br>these alarms occur, the drive trips immediately, followed by an<br>automatic reset and restarts even if the operation leads to an<br>infinite loop of trip and restart.|
-|[1]|Trip, critical alarms|Alarms are ignored even though damage may be caused, except<br>for the critical alarms mentioned in the following table. For the<br>critical alarms, a trip is caused. A manual reset is required before<br>restart. A manual restart requires disabling emergency mode and<br>enabling emergency mode again.|
-|[2]|Trip, all alarms/test|Option for testing emergency mode operation without<br>compromising the normal handling of warnings and alarms. All<br>alarms are handled as normally defined in the Warning/Alarm<br>Code List in the chapter_Troubleshooting_.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Trip+reset, critical alarms</td><td>Alarms are ignored even though damage may be caused, except for the critical alarms mentioned in the following table. When these alarms occur, the drive trips immediately, followed by an automatic reset and restarts even if the operation leads to an infinite loop of trip and restart.</td></tr>
+<tr><td>[1]</td><td>Trip, critical alarms</td><td>Alarms are ignored even though damage may be caused, except for the critical alarms mentioned in the following table. For the critical alarms, a trip is caused. A manual reset is required before restart. A manual restart requires disabling emergency mode and enabling emergency mode again.</td></tr>
+<tr><td>[2]</td><td>Trip, all alarms/test</td><td>Option for testing emergency mode operation without compromising the normal handling of warnings and alarms. All alarms are handled as normally defined in the Warning/Alarm Code List in the chapter Troubleshooting.</td></tr>
+</table>
+</div>
 
 **Table 51: Emergency Mode Alarm Handling**
 
-|**Alarm number**|**Description**|**Emergency mode**<br>Emergency Mode A|**alarm handling sel**<br>larm Handling**. Cri**|**ected in parameter**24-09<br>**tical alarms cause a trip.**|**Warranty-affect-**<br>**ing alarms in emer-**|
-|---|---|---|---|---|---|
-|||**[0] Trip+reset**|**[1] Trip**|**[2] Test**|**gency mode**|
-|4|Mains phase loss|Ignore|Ignore|(Warning/trip)|X|
-|7|DC voltage high|Trip+reset|Trip|Warning/trip||
-|8|DC voltage low|Trip+reset|Trip|Warning/trip||
-|9|Inverter overld.|Ignore|Ignore|(Warning/trip)|X|
-|13|Over current|Trip+reset|Trip|(Warning/trip/trip<br>lock)||
-|14|Ground fault|Trip+reset|Trip|(Warning/trip/trip<br>lock)||
-|16|Short circuit|Trip+reset|Trip|(Trip/trip lock)||
-|29|Power module temp|Ignore|Ignore|(Warning/trip/trip<br>lock|X|
-|33|Inrush fault|Ignore|Ignore|Trip/trip lock|X|
-|38|Internal fault|Ignore|Ignore|Trip/trip lock|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Alarm number</strong></th><th rowspan="2"><strong>Description</strong></th><th colspan="3"><strong>Emergency mode alarm handling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip.</strong></th><th rowspan="2"><strong>Warranty-affect-ing alarms in emer-gency mode</strong></th></tr>
+<tr><td><strong>[0] Trip+reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>4</td><td>Mains phase loss</td><td>Ignore</td><td>Ignore</td><td>(Warning/trip)</td><td>X</td></tr>
+<tr><td>7</td><td>DC voltage high</td><td>Trip+reset</td><td>Trip</td><td>Warning/trip</td><td></td></tr>
+<tr><td>8</td><td>DC voltage low</td><td>Trip+reset</td><td>Trip</td><td>Warning/trip</td><td></td></tr>
+<tr><td>9</td><td>Inverter overld.</td><td>Ignore</td><td>Ignore</td><td>(Warning/trip)</td><td>X</td></tr>
+<tr><td>13</td><td>Over current</td><td>Trip+reset</td><td>Trip</td><td>(Warning/trip/trip lock)</td><td></td></tr>
+<tr><td>14</td><td>Ground fault</td><td>Trip+reset</td><td>Trip</td><td>(Warning/trip/trip lock)</td><td></td></tr>
+<tr><td>16</td><td>Short circuit</td><td>Trip+reset</td><td>Trip</td><td>(Trip/trip lock)</td><td></td></tr>
+<tr><td>29</td><td>Power module temp</td><td>Ignore</td><td>Ignore</td><td>(Warning/trip/trip lock</td><td>X</td></tr>
+<tr><td>33</td><td>Inrush fault</td><td>Ignore</td><td>Ignore</td><td>Trip/trip lock</td><td>X</td></tr>
+<tr><td>38</td><td>Internal fault</td><td>Ignore</td><td>Ignore</td><td>Trip/trip lock</td><td>X</td></tr>
+</table>
+</div>
 
 <span id="page-514"></span>
 
 **Table 51: Emergency Mode Alarm Handling - (continued)**
 
-|**Alarm number**|**Description**|**Emergency mode**<br>Emergency Mode A|**alarm handling sel**<br>larm Handling**. Cri**|**ected in parameter**24-09<br>**tical alarms cause a trip.**|**Warranty-affect-**<br>**ing alarms in emer-**|
-|---|---|---|---|---|---|
-|||**[0] Trip+reset**|**[1] Trip**|**[2] Test**|**gency mode**|
-|39|Heatsink sensor|Ignore|Ignore|(Trip/trip lock)|X|
-|45|Ground fault 2|Ignore|Ignore|||
-|65|Ctrl. card temp|Ignore|Ignore|Warning/trip/(trip<br>lock)|X|
-|68|Safe stop|Trip|Trip|Trip||
-|69|Pwr card temp.|Ignore|Ignore|Trip/(trip lock)|X|
-|79|Illegal PS config|Ignore|Ignore|||
-|101|Speed monitor (FC<br>302)|Ignore|Ignore|||
-|200|Emergency mode|Ignore|Ignore|||
-|201|Emerg. M was active|Ignore|Ignore|||
-|202|Emerg. M limits ex-<br>ceeded|Ignore|Ignore|||
-|244|Heatsink temp|Ignore|Ignore|(Trip/trip lock)|X|
-|245|Heatsink sensor|Ignore|Ignore|(Trip/trip lock)|X|
-|247|Pwr.card temp|Ignore|Ignore|(Trip/trip lock)|X|
-|280|Emergency m ser-<br>vice warning|Ignore|Ignore|||
-|281|Emcy OPR unex-<br>pected|Ignore|Ignore|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Alarm number</strong></th><th rowspan="2"><strong>Description</strong></th><th colspan="3"><strong>Emergency mode alarm handling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip.</strong></th><th rowspan="2"><strong>Warranty-affect-ing alarms in emer-gency mode</strong></th></tr>
+<tr><td><strong>[0] Trip+reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>39</td><td>Heatsink sensor</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>45</td><td>Ground fault 2</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>65</td><td>Ctrl. card temp</td><td>Ignore</td><td>Ignore</td><td>Warning/trip/(trip lock)</td><td>X</td></tr>
+<tr><td>68</td><td>Safe stop</td><td>Trip</td><td>Trip</td><td>Trip</td><td></td></tr>
+<tr><td>69</td><td>Pwr card temp.</td><td>Ignore</td><td>Ignore</td><td>Trip/(trip lock)</td><td>X</td></tr>
+<tr><td>79</td><td>Illegal PS config</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>101</td><td>Speed monitor (FC 302)</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>200</td><td>Emergency mode</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>201</td><td>Emerg. M was active</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>202</td><td>Emerg. M limits ex-ceeded</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>244</td><td>Heatsink temp</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>245</td><td>Heatsink sensor</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>247</td><td>Pwr.card temp</td><td>Ignore</td><td>Ignore</td><td>(Trip/trip lock)</td><td>X</td></tr>
+<tr><td>280</td><td>Emergency m ser-vice warning</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+<tr><td>281</td><td>Emcy OPR unex-pected</td><td>Ignore</td><td>Ignore</td><td></td><td></td></tr>
+</table>
+</div>
 
 ## 5.23.2 24-1* Drive Bypass
 
@@ -352,28 +404,35 @@ The status can be read in the extended status word 2, bit number 24.
 
 ### 24-10 Drive Bypass Function
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** After enabling the drive bypass function, the Safe Torque Off function (where included) does not comply with standard EN 954-1, Cat. 3 installations.
 
 This parameter determines the circumstances that activate the drive bypass function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled|If in normal operation, the drive bypass function is activated under<br>the following conditions:|
-|||l<br>If there is a trip lock or a trip.<br>l<br>After the number of reset attempts programmed in parameter<br>14-20 Reset Mode.|
-|||l<br>If the bypass delay timer (parameter24-11 Drive Bypass Delay)<br>expires before reset attempts have been completed.|
-|[2]|Enabled (Emergency M Only)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>If in normal operation, the drive bypass function is activated under the following conditions:<br>• If there is a trip lock or a trip.<br>• After the number of reset attempts programmed in parameter 14-20 Reset Mode.<br>• If the bypass delay timer (parameter 24-11 Drive Bypass Delay) expires before reset attempts have been completed.</td></tr>
+<tr><td>[2]</td><td>Enabled (Emergency M Only)</td><td></td></tr>
+</table>
+</div>
 
 ### 24-11 Drive Bypass Delay Time
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 600 s|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+</table>
+</div>
 
 ![](../_img/p0515-12.png){width=701px}
 
@@ -409,46 +468,61 @@ If S-ramps are selected, set the level of non-linear jerk compensation required.
 
 ### 24-40 Emergency Mode Ramp Up Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This ramp time is used for acceleration while emergency mode is active.
 
 ### 24-41 Emergency Mode Ramp Down Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Changes during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Changes during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This ramp time is used for deceleration while emergency mode is active.
 
 ### 24-41 Emergency Mode Ramp Down Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Changes during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Changes during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This ramp time is used for deceleration while emergency mode is active.
 
 ### 24-42 Timeout for Emergency Mode Test
 
-|**Default value:**|10 min|**Parameter type:**|Range, 1|- 60 min|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|70||
-|**Data type:**|Uint8|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 min</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 60 min</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>70</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 A digital impulse triggers the emergency mode operation with stop on all alarms as option [2] Trip, all alarms/test in parameter 24-09 Emergency Mode Alarms Handling. This test impulse signal can only activate 1 test time period and the normal emergency mode operation takes over as soon as the test time ends, or it stops the test period if the emergency mode signal disappears. Only "normal high impulse" signals can trigger the test timer and test information is included in the LCP and status word, as emergency mode output "not operating as expected" is activated.
 
 ### 24-43 Emergency Mode Signal Operation
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Ensure that the correct input selections and connections are in place as it is not possible to operation the LCP while emergency mode is activated.
 

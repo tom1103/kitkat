@@ -2,13 +2,16 @@
 
 La taille de boîtier dépend de la plage de puissance. Pour plus d'informations sur les dimensions, se reporter au chapitre 7.13 Tailles de boîtier, puissances nominales et dimensions.
 
-|**Taille de**<br>**boîtier**|**K1**|**K2**|**K3**|**K4**|**K5**|
-|---|---|---|---|---|---|
-||130BA870.10|130BA809.10|130BA810.10|130BA810.10|130BA810.10|
-|Protection<br>du boîtier<sup>1)</sup>|IP20|IP20|IP20|IP20|IP20|
-|Plage de<br>puissance<br>[kW (HP)]<br>Triphasé<br>380-480 V|0,37-2,2 (0,5-3,0)|3,0-5,5 (5,0-7,5)|7,5 (10)|11–15 (15–20)|18,5-22 (25-30)|
-|Plage de<br>puissance<br>[kW (HP)]<br>Triphasé<br>200-240 V|0,37-1,5 (0,5-2,0)|2,2 (3,0)|3,7 (5,0)|–|–|
-|Plage de<br>puissance<br>[kW (HP)]<br>Monophasé<br>200-240 V|0,37-1,5 (0,5-2,0)|2,2 (3,0)|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Taille de boîtier</strong></th><th><strong>K1</strong></th><th><strong>K2</strong></th><th><strong>K3</strong></th><th><strong>K4</strong></th><th><strong>K5</strong></th></tr>
+<tr><td>130BA870.10</td><td>130BA809.10</td><td>130BA810.10</td><td>130BA810.10</td><td>130BA810.10</td></tr>
+<tr><td>Protection du boîtier<sup>1)</sup></td><td>IP20</td><td>IP20</td><td>IP20</td><td>IP20</td><td>IP20</td></tr>
+<tr><td>Plage de puissance [kW (HP)] Triphasé 380-480 V</td><td>0,37-2,2 (0,5-3,0)</td><td>3,0-5,5 (5,0-7,5)</td><td>7,5 (10)</td><td>11–15 (15–20)</td><td>18,5-22 (25-30)</td></tr>
+<tr><td>Plage de puissance [kW (HP)] Triphasé 200-240 V</td><td>0,37-1,5 (0,5-2,0)</td><td>2,2 (3,0)</td><td>3,7 (5,0)</td><td>–</td><td>–</td></tr>
+<tr><td>Plage de puissance [kW (HP)] Monophasé 200-240 V</td><td>0,37-1,5 (0,5-2,0)</td><td>2,2 (3,0)</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 2.1 Tailles de boîtier**
 
@@ -36,40 +39,46 @@ Pour trouver la taille du boîtier, suivre les étapes suivantes :
 
 **Illustration 2.1 Utiliser la plaque signalétique pour trouver la taille du boîtier**
 
-|**Dimension-**<br>**nement**<br>**puissance sur la**<br>**plaque**<br>**signalétique**|**Puissance**<br>**[kW (HP)]**|**Tension nominale**<br>**sur la plaque**<br>**signalétique**|**Phases et tension secteur**|**Taille de boîtier**|**Variateur de**<br>**fréquence**|
-|---|---|---|---|---|---|
-|PK37|0,37 (0,5)|||||
-|PK55|0,55 (0,75)|||||
-|PK75|0,75 (1,0)|||K1|K1T4|
-|P1K1|1,1 (1,5)|||||
-|P1K5|1,5 (2,0)|||||
-|P2K2|2,2 (3,0)|||||
-|P3K0|3 (4,0)|T4|Tihé 380480 V|||
-|P4K0|4 (5,0)||rpas -|K2|K2T4|
-|P5K5|5,5 (7,5)|||||
-|P7K5|7,5 (10)|||K3|K3T4|
-|P11K|11 (15)|||K4|K4T4|
-|P15K|15 (20)|||||
-|P18K|18,5 (25)|||K5|K5T4|
-|P22K|22 (30)|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Dimension-nement puissance sur la plaque signalétique</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Tension nominale sur la plaque signalétique</strong></th><th><strong>Phases et tension secteur</strong></th><th><strong>Taille de boîtier</strong></th><th><strong>Variateur de fréquence</strong></th></tr>
+<tr><td>PK37</td><td>0,37 (0,5)</td><td rowspan="14">T4</td><td rowspan="14">Triphasé 380-480 V</td><td rowspan="6">K1</td><td rowspan="6">K1T4</td></tr>
+<tr><td>PK55</td><td>0,55 (0,75)</td></tr>
+<tr><td>PK75</td><td>0,75 (1,0)</td></tr>
+<tr><td>P1K1</td><td>1,1 (1,5)</td></tr>
+<tr><td>P1K5</td><td>1,5 (2,0)</td></tr>
+<tr><td>P2K2</td><td>2,2 (3,0)</td></tr>
+<tr><td>P3K0</td><td>3 (4,0)</td><td rowspan="3">K2</td><td rowspan="3">K2T4</td></tr>
+<tr><td>P4K0</td><td>4 (5,0)</td></tr>
+<tr><td>P5K5</td><td>5,5 (7,5)</td></tr>
+<tr><td>P7K5</td><td>7,5 (10)</td><td>K3</td><td>K3T4</td></tr>
+<tr><td>P11K</td><td>11 (15)</td><td rowspan="2">K4</td><td rowspan="2">K4T4</td></tr>
+<tr><td>P15K</td><td>15 (20)</td></tr>
+<tr><td>P18K</td><td>18,5 (25)</td><td rowspan="2">K5</td><td rowspan="2">K5T4</td></tr>
+<tr><td>P22K</td><td>22 (30)</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>
 
-|**Dimension-**<br>**nement**<br>**puissance sur la**<br>**plaque**<br>**signalétique**|**Puissance**<br>**[kW (HP)]**|**Tension nominale**<br>**sur la plaque**<br>**signalétique**|**Phases et tension secteur**|**Taille de boîtier**|**Variateur de**<br>**fréquence**|
-|---|---|---|---|---|---|
-|PK37|0,37 (0,5)|||||
-|PK55|0,55 (0,75)|||||
-|PK75|0,75 (1,0)|||K1|K1T2|
-|P1K1|1,1 (1,5)|T2|Triphasé 200-240 V|||
-|P1K5|1,5 (2,0)|||||
-|P2K2|2,2 (3,0)|||K2|K2T2|
-|P3K7|3,7 (5,0)|||K3|K3T2|
-|PK37|0,37 (0,5)|||||
-|PK55|0,55 (0,75)|||||
-|PK75|0,75 (1,0)||h|K1|K1S2|
-|P1K1|1,1 (1,5)|S2|Monopasé 200-240 V|||
-|P1K5|1,5 (2,0)|||||
-|P2K2|2,2 (3,0)|||K2|K2S2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Dimension-nement puissance sur la plaque signalétique</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Tension nominale sur la plaque signalétique</strong></th><th><strong>Phases et tension secteur</strong></th><th><strong>Taille de boîtier</strong></th><th><strong>Variateur de fréquence</strong></th></tr>
+<tr><td>PK37</td><td>0,37 (0,5)</td><td rowspan="7">T2</td><td rowspan="7">Triphasé 200-240 V</td><td rowspan="5">K1</td><td rowspan="5">K1T2</td></tr>
+<tr><td>PK55</td><td>0,55 (0,75)</td></tr>
+<tr><td>PK75</td><td>0,75 (1,0)</td></tr>
+<tr><td>P1K1</td><td>1,1 (1,5)</td></tr>
+<tr><td>P1K5</td><td>1,5 (2,0)</td></tr>
+<tr><td>P2K2</td><td>2,2 (3,0)</td><td>K2</td><td>K2T2</td></tr>
+<tr><td>P3K7</td><td>3,7 (5,0)</td><td>K3</td><td>K3T2</td></tr>
+<tr><td>PK37</td><td>0,37 (0,5)</td><td rowspan="6">S2</td><td rowspan="6">Monophasé 200-240 V</td><td rowspan="5">K1</td><td rowspan="5">K1S2</td></tr>
+<tr><td>PK55</td><td>0,55 (0,75)</td></tr>
+<tr><td>PK75</td><td>0,75 (1,0)</td></tr>
+<tr><td>P1K1</td><td>1,1 (1,5)</td></tr>
+<tr><td>P1K5</td><td>1,5 (2,0)</td></tr>
+<tr><td>P2K2</td><td>2,2 (3,0)</td><td>K2</td><td>K2S2</td></tr>
+</table>
+</div>
 
 **Tableau 2.2 Taille du boîtier du FC 280**
 

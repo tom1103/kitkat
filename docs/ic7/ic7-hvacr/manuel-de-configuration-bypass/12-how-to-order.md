@@ -26,21 +26,24 @@ The configuration of the iC7-HVACR Bypass is reflected in the model code, which 
 
 **Figure 34: iC7-HVACR Bypass Model Code Example**
 
-|**Character position**|**Model code description**|
-|---|---|
-|1–6|Product group (iC7-30 = iC7-HVACR series)|
-|7–8|Product category (PA = Panel, air-cooled)|
-|9–10|Product type (3N = 3-phase supply)|
-|11–12|Mains voltage (04 = 380–480 V)|
-|14–17|Current rating (03A0 = 03.0)|
-|18–20|Protection rating (E01 = UL Type 1)|
-|21–22|Electronic bypass|
-|23–24|EMC Category (F3 = Category 3)|
-|25–29|Power hardware features (+Axxx)|
-|30–34|Communication interface (+Bxxx)|
-|35–39|Functional extensions (+Cxxx)|
-|40–44|Customized settings (+Exxx)|
-|45–49|Output filters (+Mxxx)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Character position</strong></th><th><strong>Model code description</strong></th></tr>
+<tr><td>1–6</td><td>Product group (iC7-30 = iC7-HVACR series)</td></tr>
+<tr><td>7–8</td><td>Product category (PA = Panel, air-cooled)</td></tr>
+<tr><td>9–10</td><td>Product type (3N = 3-phase supply)</td></tr>
+<tr><td>11–12</td><td>Mains voltage (04 = 380–480 V)</td></tr>
+<tr><td>14–17</td><td>Current rating (03A0 = 03.0)</td></tr>
+<tr><td>18–20</td><td>Protection rating (E01 = UL Type 1)</td></tr>
+<tr><td>21–22</td><td>Electronic bypass</td></tr>
+<tr><td>23–24</td><td>EMC Category (F3 = Category 3)</td></tr>
+<tr><td>25–29</td><td>Power hardware features (+Axxx)</td></tr>
+<tr><td>30–34</td><td>Communication interface (+Bxxx)</td></tr>
+<tr><td>35–39</td><td>Functional extensions (+Cxxx)</td></tr>
+<tr><td>40–44</td><td>Customized settings (+Exxx)</td></tr>
+<tr><td>45–49</td><td>Output filters (+Mxxx)</td></tr>
+</table>
+</div>
 
 ![](_img/p0076-16.png){width=701px}
 
@@ -52,15 +55,18 @@ Additional hardware features can be selected here. If a selection is not made wh
 
 **Table 46: Power Hardware Features (Category +Axxx)**
 
-|**Function**|**Model code**|**Selection description**|
-|---|---|---|
-|Cable entry plate|**AAST**|**Standard plate**|
-|Integrated brake chopper|**ACXX**|**None**|
-|Extra environmental protection|**AGXX**|**None**|
-|Mains input device|+AJCB|Circuit breaker<sup>(1)</sup>|
-||**+AJFD**|**AC fuses and mains switch**<sup>(2)</sup>|
-|Short circuit rating|+AX25K|25 kA SCCR|
-||**+AX100**|**100 kA SCCR**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Model code</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Cable entry plate</td><td><strong>AAST</strong></td><td><strong>Standard plate</strong></td></tr>
+<tr><td>Integrated brake chopper</td><td><strong>ACXX</strong></td><td><strong>None</strong></td></tr>
+<tr><td>Extra environmental protection</td><td><strong>AGXX</strong></td><td><strong>None</strong></td></tr>
+<tr><td rowspan="2">Mains input device</td><td>+AJCB</td><td>Circuit breaker<sup>(1)</sup></td></tr>
+<tr><td><strong>+AJFD</strong></td><td><strong>AC fuses and mains switch</strong><sup>(2)</sup></td></tr>
+<tr><td rowspan="2">Short circuit rating</td><td>+AX25K</td><td>25 kA SCCR</td></tr>
+<tr><td><strong>+AX100</strong></td><td><strong>100 kA SCCR</strong></td></tr>
+</table>
+</div>
 
 _1) Available in 25 kA SSCR and 100 kA SCCR._
 
@@ -72,13 +78,16 @@ Available selections for optional communication interfaces are listed. If a sele
 
 **Table 47: Communication Interface Features in the Model Code**
 
-|**Function**|**Model code**|**Selection description**|
-|---|---|---|
-|Communication interface, X1/X2|+BAMR|Modbus RTU OC7MR|
-||+BABN|BACnet MSTP OS7BN|
-|Communication interface, X0|+BBEL|Ethernet port, no protocol|
-|Standard I/O|+BDBA|Basic I/O (4 x DI, 2 x combined DI/DO, 2 x AI, 1 x AO, 2 x Relay)|
-|Control panel|**+BF26**|**Control Panel 2.8 OPX26**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Model code</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td rowspan="2">Communication interface, X1/X2</td><td>+BAMR</td><td>Modbus RTU OC7MR</td></tr>
+<tr><td>+BABN</td><td>BACnet MSTP OS7BN</td></tr>
+<tr><td>Communication interface, X0</td><td>+BBEL</td><td>Ethernet port, no protocol</td></tr>
+<tr><td>Standard I/O</td><td>+BDBA</td><td>Basic I/O (4 x DI, 2 x combined DI/DO, 2 x AI, 1 x AO, 2 x Relay)</td></tr>
+<tr><td>Control panel</td><td><strong>+BF26</strong></td><td><strong>Control Panel 2.8 OPX26</strong></td></tr>
+</table>
+</div>
 
 ### 12.2.4 Functional Extensions (+Cxxx)
 
@@ -86,11 +95,14 @@ The 2nd character in the model code indicates which slot the option is installed
 
 **Table 48: Functional Extension Model Codes**
 
-|**Function**|**Model code**|**Selection description**|
-|---|---|---|
-|Slot A|**+CAXO**|**None**|
-||+CAC0|General Purpose I/O OC7C0|
-||+CAR0|Relay Option OC7R0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Model code</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td rowspan="3">Slot A</td><td><strong>+CAXO</strong></td><td><strong>None</strong></td></tr>
+<tr><td>+CAC0</td><td>General Purpose I/O OC7C0</td></tr>
+<tr><td>+CAR0</td><td>Relay Option OC7R0</td></tr>
+</table>
+</div>
 
 ### 12.2.5 Customized Settings (+Exxx)
 
@@ -100,11 +112,14 @@ The selections for customized settings are typically based on settings that are 
 
 **Table 49: Technical Documentation Options in the Model Code**
 
-|**Function**|**Model code**|**Selection description**|
-|---|---|---|
-|Documentation|+EGXX|None<sup>(1)</sup>|
-||**+EGIN**|**Installation guide**|
-||+EGOP|Operating guide|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Model code</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td rowspan="3">Documentation</td><td>+EGXX</td><td>None<sup>(1)</sup></td></tr>
+<tr><td><strong>+EGIN</strong></td><td><strong>Installation guide</strong></td></tr>
+<tr><td>+EGOP</td><td>Operating guide</td></tr>
+</table>
+</div>
 
 _1) With special agreement only._
 
@@ -114,19 +129,25 @@ If a selection is not made when ordering a drive, the standard selection (shown 
 
 **Table 50: Output Filter Model Codes**
 
-|**Function**|**Model code**|**Selected description**|
-|---|---|---|
-|Filters|**+MAXX**|**None**|
-||+MAC3|Common-mode filter (OFXC3)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Model code</strong></th><th><strong>Selected description</strong></th></tr>
+<tr><td rowspan="2">Filters</td><td><strong>+MAXX</strong></td><td><strong>None</strong></td></tr>
+<tr><td>+MAC3</td><td>Common-mode filter (OFXC3)</td></tr>
+</table>
+</div>
 
 ## 12.3 Ordering Options and Accessories
 
 **Table 51: Code Numbers for Ordering Options and Accessories**
 
-|**Category**|**Part name**|**Code number**|
-|---|---|---|
-|**Functional extensions**|General Purpose I/O OC7C0|136B1568|
-||Relay Option OC7R0|136B1567|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Category</strong></th><th><strong>Part name</strong></th><th><strong>Code number</strong></th></tr>
+<tr><td rowspan="2"><strong>Functional extensions</strong></td><td>General Purpose I/O OC7C0</td><td>136B1568</td></tr>
+<tr><td>Relay Option OC7R0</td><td>136B1567</td></tr>
+</table>
+</div>
 
 <span id="page-79"></span>
 

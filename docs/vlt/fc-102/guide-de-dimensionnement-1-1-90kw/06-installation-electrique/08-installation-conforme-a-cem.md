@@ -86,9 +86,12 @@ Si le potentiel de la terre entre le variateur de fréquence et le PLC est diff�
 
 **Illustration 6.65 Câble de commande avec câble d'égalisation**
 
-|1<br>Min. 16 mm<sup>2</sup>|
-|---|
-|2<br>Câble d'égalisation|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Min. 16 mm<sup>2</sup></td></tr>
+<tr><td>2</td><td>Câble d'égalisation</td></tr>
+</table>
+</div>
 
 **Tableau 6.40 Légende de l'Illustration 6.65**
 
@@ -106,9 +109,12 @@ Cette borne est reliée à la terre via une liaison RC interne. Utiliser une pai
 
 **Illustration 6.67 Câbles à paire torsadée**
 
-|1|Min. 16 mm<sup>2</sup>|
-|---|---|
-|2|Câble d'égalisation|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Min. 16 mm<sup>2</sup></td></tr>
+<tr><td>2</td><td>Câble d'égalisation</td></tr>
+</table>
+</div>
 
 **Tableau 6.41 Légende de l'Illustration 6.67**
 
@@ -118,9 +124,12 @@ La connexion à la borne 61 peut éventuellement être omise :
 
 *Illustration 6.68 Borne 61 non reliée*
 
-|1|Min. 16 mm<sup>2</sup>|
-|---|---|
-|2|Câble d'égalisation|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Min. 16 mm<sup>2</sup></td></tr>
+<tr><td>2</td><td>Câble d'égalisation</td></tr>
+</table>
+</div>
 
 **Illustration 6.66 Écran-terre connecté à un condensateur de 100 nF**
 

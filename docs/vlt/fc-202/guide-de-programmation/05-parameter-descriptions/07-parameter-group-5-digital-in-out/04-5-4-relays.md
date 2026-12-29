@@ -4,156 +4,175 @@ Parameters for configuring the timing and the output functions for the relays.
 
 ## 5-40 Function Relays
 
-|**Default value:**|–|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select options to define the function of the relays. The selection of each mechanical relay is realized in an array parameter.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No operation|All digital and relay outputs are by default set to No|
-|||Operation.|
-|[1]|Control ready|The control card is ready.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No operation</td><td>All digital and relay outputs are by default set to No Operation.</td></tr>
+<tr><td>[1]</td><td>Control ready</td><td>The control card is ready.</td></tr>
+</table>
+</div>
 
 <span id="page-170"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Drive ready|The drive is ready to operate. Mains and control<br>supplies are OK.|
-|[3]|Drive rdy/rem ctrl|The drive is ready for operation and is in auto-on<br>mode.|
-|[4]|Standby/no warning|The drive is ready for operation. No start or stop<br>command is given (start/disable). There are no<br>warnings.|
-|[5]|Running|The motor is running, and shaft torque is present.|
-|[6]|Running/no warning|Output speed is higher than the speed set in<br>parameter1-81 Min Speed for Function at Stop<br>[RPM]. The motor runs and there are no warnings.|
-|[8]|Run on ref/no warn|The motor runs at reference speed. No warnings.|
-|[9]|Alarm|An alarm activates the output. No warnings.|
-|[10]|Alarm or warning|An alarm or a warning activates the output.|
-|[11]|At torque limit|The torque limit set in parameter4-16 Torque<br>Limit Motor Modeor parameter4-17 Torque Limit<br>Generator Modehas been exceeded.|
-|[12]|Out of current range|The motor current is outside the range set in<br>parameter4-18 Current Limit.|
-|[13]|Below current, low|The motor current is lower than set in parameter<br>4-50 Warning Current Low.|
-|[14]|Above current, high|The motor current is higher than set in parameter<br>4-51 Warning Current High.|
-|[15]|Out of speed range|Output speed/frequency is outside the frequency<br>range set in parameter4-52 Warning Speed Lowand<br>parameter4-53 Warning Speed High.|
-|[16]|Below speed, low|Output speed is lower than the setting in parameter<br>4-52 Warning Speed Low.|
-|[17]|Above speed, high|Output speed is higher than the setting in<br>parameter4-53 Warning Speed High.|
-|[18]|Out of feedb. range|Feedback is outside the range set in parameter<br>4-56 Warning Feedback Lowand parameter4-57<br>Warning Feedback High.|
-|[19]|Below feedback, low|Feedback is below the limit set in parameter4-56<br>Warning Feedback Low.|
-|[20]|Above feedback, high|Feedback is above the limit set in parameter4-57<br>Warning Feedback High.|
-|[21]|Thermal warning|Thermal warning turns on when the temperature<br>exceeds the limit either in motor, drive, brake<br>resistor, or connected thermistor.|
-|[25]|Reverse|The motor runs (or is ready to run) clockwise when<br>logic = 0 and counterclockwise when logic = 1. The<br>output changes as soon as the reversing signal is<br>applied.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Drive ready</td><td>The drive is ready to operate. Mains and control supplies are OK.</td></tr>
+<tr><td>[3]</td><td>Drive rdy/rem ctrl</td><td>The drive is ready for operation and is in auto-on mode.</td></tr>
+<tr><td>[4]</td><td>Standby/no warning</td><td>The drive is ready for operation. No start or stop command is given (start/disable). There are no warnings.</td></tr>
+<tr><td>[5]</td><td>Running</td><td>The motor is running, and shaft torque is present.</td></tr>
+<tr><td>[6]</td><td>Running/no warning</td><td>Output speed is higher than the speed set in parameter 1-81 Min Speed for Function at Stop [RPM]. The motor runs and there are no warnings.</td></tr>
+<tr><td>[8]</td><td>Run on ref/no warn</td><td>The motor runs at reference speed. No warnings.</td></tr>
+<tr><td>[9]</td><td>Alarm</td><td>An alarm activates the output. No warnings.</td></tr>
+<tr><td>[10]</td><td>Alarm or warning</td><td>An alarm or a warning activates the output.</td></tr>
+<tr><td>[11]</td><td>At torque limit</td><td>The torque limit set in parameter 4-16 Torque<br>Limit Motor Mode or parameter 4-17 Torque Limit Generator Mode has been exceeded.</td></tr>
+<tr><td>[12]</td><td>Out of current range</td><td>The motor current is outside the range set in parameter 4-18 Current Limit.</td></tr>
+<tr><td>[13]</td><td>Below current, low</td><td>The motor current is lower than set in parameter 4-50 Warning Current Low.</td></tr>
+<tr><td>[14]</td><td>Above current, high</td><td>The motor current is higher than set in parameter 4-51 Warning Current High.</td></tr>
+<tr><td>[15]</td><td>Out of speed range</td><td>Output speed/frequency is outside the frequency range set in parameter 4-52 Warning Speed Low and parameter 4-53 Warning Speed High.</td></tr>
+<tr><td>[16]</td><td>Below speed, low</td><td>Output speed is lower than the setting in parameter 4-52 Warning Speed Low.</td></tr>
+<tr><td>[17]</td><td>Above speed, high</td><td>Output speed is higher than the setting in parameter 4-53 Warning Speed High.</td></tr>
+<tr><td>[18]</td><td>Out of feedb. range</td><td>Feedback is outside the range set in parameter 4-56 Warning Feedback Low and parameter 4-57 Warning Feedback High.</td></tr>
+<tr><td>[19]</td><td>Below feedback, low</td><td>Feedback is below the limit set in parameter 4-56 Warning Feedback Low.</td></tr>
+<tr><td>[20]</td><td>Above feedback, high</td><td>Feedback is above the limit set in parameter 4-57 Warning Feedback High.</td></tr>
+<tr><td>[21]</td><td>Thermal warning</td><td>Thermal warning turns on when the temperature exceeds the limit either in motor, drive, brake resistor, or connected thermistor.</td></tr>
+<tr><td>[25]</td><td>Reverse</td><td>The motor runs (or is ready to run) clockwise when logic = 0 and counterclockwise when logic = 1. The output changes as soon as the reversing signal is applied.</td></tr>
+</table>
+</div>
 
 <span id="page-171"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[26]|Bus OK|Active communication (no timeout) via the serial<br>communication port.|
-|[27]|Torque limit & stop|Use for performing a coasted stop in a torque limit<br>condition. If the drive has received a stop signal and<br>is in torque limit, the signal is logic 0.|
-|[28]|Brake, no brake war|Brake is active and there are no warnings.|
-|[29]|Brake ready, no fault|Brake is ready for operation and there are no faults.|
-|[30]|Brake fault (IGBT)|Output is logic 1 when the brake IGBT is short-<br>circuited. Use this function to protect the drive if<br>there is a fault on the brake module. Use the digital<br>output/relay to cut out the main voltage from the<br>drive.|
-|[33]|Safe stop active|Indicates that the Safe Torque Off on terminal 37 has<br>been activated.|
-|[35]|External interlock|The external interlock function has been activated<br>via 1 of the digital inputs.|
-|[36]|Control word bit 11|Activate relay 1 by control word from fieldbus.<br>No other functional impact in the drive. Typical<br>application: Controlling auxiliary device from<br>fieldbus. The function is valid when[0] FC profilein<br>parameter8-10 Control Word Profileis selected.|
-|[37]|Control word bit 12|Activate relay 2 by control word from fieldbus.<br>No other functional impact in the drive. Typical<br>application: Controlling auxiliary device from<br>fieldbus. The function is valid when[0] FC profilein<br>parameter8-10 Control Word Profileis selected.|
-|[40]|Out of ref range|Active when the actual speed is outside the settings<br>in parameter4-52 Warning Speed Lowto parameter<br>4-55 Warning Reference High.|
-|[41]|Below reference, low|Active when the actual speed is below speed<br>reference setting.|
-|[42]|Above ref, high|Active when actual speed is above speed reference<br>setting.|
-|[45]|Bus ctrl.|Controls digital output/relay via bus. The state of the<br>output is set in parameter5-90 Digital and Relay Bus<br>Control. The output state is retained in the event of a<br>bus timeout.|
-|[46]|Bus ctrl, 1 if timeout|Controls output via bus. The state of the output is<br>set in parameter5-90 Digital and Relay Bus Control.<br>If a bus timeout occurs, the output state is set high<br>(on).|
-|[47]|Bus ctrl, 0 if timeout|Controls output via bus. The state of the output is<br>set in parameter5-90 Digital and Relay Bus Control.<br>If a bus timeout occurs, the output state is set low<br>(off).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[26]</td><td>Bus OK</td><td>Active communication (no timeout) via the serial communication port.</td></tr>
+<tr><td>[27]</td><td>Torque limit &amp; stop</td><td>Use for performing a coasted stop in a torque limit condition. If the drive has received a stop signal and is in torque limit, the signal is logic 0.</td></tr>
+<tr><td>[28]</td><td>Brake, no brake war</td><td>Brake is active and there are no warnings.</td></tr>
+<tr><td>[29]</td><td>Brake ready, no fault</td><td>Brake is ready for operation and there are no faults.</td></tr>
+<tr><td>[30]</td><td>Brake fault (IGBT)</td><td>Output is logic 1 when the brake IGBT is short-circuited. Use this function to protect the drive if there is a fault on the brake module. Use the digital output/relay to cut out the main voltage from the drive.</td></tr>
+<tr><td>[33]</td><td>Safe stop active</td><td>Indicates that the Safe Torque Off on terminal 37 has been activated.</td></tr>
+<tr><td>[35]</td><td>External interlock</td><td>The external interlock function has been activated via 1 of the digital inputs.</td></tr>
+<tr><td>[36]</td><td>Control word bit 11</td><td>Activate relay 1 by control word from fieldbus.<br>No other functional impact in the drive. Typical application: Controlling auxiliary device from fieldbus. The function is valid when [0] FC profile in parameter 8-10 Control Word Profile is selected.</td></tr>
+<tr><td>[37]</td><td>Control word bit 12</td><td>Activate relay 2 by control word from fieldbus.<br>No other functional impact in the drive. Typical application: Controlling auxiliary device from fieldbus. The function is valid when [0] FC profile in parameter 8-10 Control Word Profile is selected.</td></tr>
+<tr><td>[40]</td><td>Out of ref range</td><td>Active when the actual speed is outside the settings in parameter 4-52 Warning Speed Low to parameter 4-55 Warning Reference High.</td></tr>
+<tr><td>[41]</td><td>Below reference, low</td><td>Active when the actual speed is below speed reference setting.</td></tr>
+<tr><td>[42]</td><td>Above ref, high</td><td>Active when actual speed is above speed reference setting.</td></tr>
+<tr><td>[45]</td><td>Bus ctrl.</td><td>Controls digital output/relay via bus. The state of the output is set in parameter 5-90 Digital and Relay Bus Control. The output state is retained in the event of a bus timeout.</td></tr>
+<tr><td>[46]</td><td>Bus ctrl, 1 if timeout</td><td>Controls output via bus. The state of the output is set in parameter 5-90 Digital and Relay Bus Control. If a bus timeout occurs, the output state is set high (on).</td></tr>
+<tr><td>[47]</td><td>Bus ctrl, 0 if timeout</td><td>Controls output via bus. The state of the output is set in parameter 5-90 Digital and Relay Bus Control. If a bus timeout occurs, the output state is set low (off).</td></tr>
+</table>
+</div>
 
 <span id="page-172"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[51]|MCO controlled||
-|[59]|Remote, enable, no TW||
-|[60]|Comparator 0|See parameter group13-1* Comparators. If<br>comparator 0 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[61]|Comparator 1|See parameter group13-1* Comparators. If<br>comparator 1 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[62]|Comparator 2|See parameter group13-1* Comparators. If<br>comparator 2 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[63]|Comparator 3|See parameter group13-1* Comparators. If<br>comparator 3 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[64]|Comparator 4|See parameter group13-1* Comparators. If<br>comparator 4 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[65]|Comparator 5|See parameter group13-1* Comparators. If<br>comparator 5 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[66]|Comparator 6|See parameter group13-1* Comparators. If<br>comparator 6 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[67]|Comparator 7|See parameter group13-1* Comparators. If<br>comparator 7 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[68]|Comparator 8|See parameter group13-1* Comparators. If<br>comparator 8 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[69]|Comparator 9|See parameter group13-1* Comparators. If<br>comparator 9 in SLC is true, the output goes high.<br>Otherwise, it is low.|
-|[70]|Logic rule 0|See parameter group13-4* Logic Rules. If logic rule<br>0 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[71]|Logic rule 1|See parameter group13-4* Logic Rules. If logic rule<br>1 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[72]|Logic rule 2|See parameter group13-4* Logic Rules. If logic rule<br>2 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[73]|Logic rule 3|See parameter group13-4* Logic Rules. If logic rule<br>3 in SLC is true, the output goes high. Otherwise, it is<br>low.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[51]</td><td>MCO controlled</td><td></td></tr>
+<tr><td>[59]</td><td>Remote, enable, no TW</td><td></td></tr>
+<tr><td>[60]</td><td>Comparator 0</td><td>See parameter group 13-1* Comparators. If comparator 0 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[61]</td><td>Comparator 1</td><td>See parameter group 13-1* Comparators. If comparator 1 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[62]</td><td>Comparator 2</td><td>See parameter group 13-1* Comparators. If comparator 2 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[63]</td><td>Comparator 3</td><td>See parameter group 13-1* Comparators. If comparator 3 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[64]</td><td>Comparator 4</td><td>See parameter group 13-1* Comparators. If comparator 4 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[65]</td><td>Comparator 5</td><td>See parameter group 13-1* Comparators. If comparator 5 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[66]</td><td>Comparator 6</td><td>See parameter group 13-1* Comparators. If comparator 6 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[67]</td><td>Comparator 7</td><td>See parameter group 13-1* Comparators. If comparator 7 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[68]</td><td>Comparator 8</td><td>See parameter group 13-1* Comparators. If comparator 8 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[69]</td><td>Comparator 9</td><td>See parameter group 13-1* Comparators. If comparator 9 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[70]</td><td>Logic rule 0</td><td>See parameter group 13-4* Logic Rules. If logic rule 0 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[71]</td><td>Logic rule 1</td><td>See parameter group 13-4* Logic Rules. If logic rule 1 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[72]</td><td>Logic rule 2</td><td>See parameter group 13-4* Logic Rules. If logic rule 2 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[73]</td><td>Logic rule 3</td><td>See parameter group 13-4* Logic Rules. If logic rule 3 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0172-02.png){width=702px}
 
 <span id="page-173"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[74]|Logic rule 4|See parameter group13-4* Logic Rules. If logic rule<br>4 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[75]|Logic rule 5|See parameter group13-4* Logic Rules. If logic rule<br>5 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[76]|Logic rule 6|See parameter group13-4* Logic Rules. If logic rule<br>6 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[77]|Logic rule 7|See parameter group13-4* Logic Rules. If logic rule<br>7 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[78]|Logic rule 8|See parameter group13-4* Logic Rules. If logic rule<br>8 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[79]|Logic rule 9|See parameter group13-4* Logic Rules. If logic rule<br>9 in SLC is true, the output goes high. Otherwise, it is<br>low.|
-|[80]|SL digital output A|See parameter13-52 SL Controller Action. Output<br>A is low on smart logic action[32] Set digital out A<br>low. Output A is high on smart logic action[38] Set<br>digital out A high.|
-|[81]|SL digital output B|See parameter13-52 SL Controller Action. Output B<br>is low on smart logic action[33] Set digital out B low.<br>Output B is high on smart logic action[39] Set digital<br>out B high.|
-|[82]|SL digital output C|See parameter13-52 SL Controller Action. Output<br>C is low on smart logic action[34] Set digital out C<br>low. Output C is high on smart logic action[40] Set<br>digital out C high.|
-|[83]|SL digital output D|See parameter13-52 SL Controller Action. Output<br>D is low on smart logic action[35] Set digital out D<br>low. Output D is high on smart logic action[41] Set<br>digital out D high.|
-|[84]|SL digital output E|See parameter13-52 SL Controller Action. Output E<br>is low on smart logic action[36] Set digital out E low.<br>Output E is high on smart logic action[42] Set digital<br>out E high.|
-|[85]|SL digital output F|See parameter13-52 SL Controller Action. Output F<br>is low on smart logic action[37] Set digital out F low.<br>Output F is high on smart logic action[43] Set digital<br>out F high.|
-|[150]|CBM warning||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[74]</td><td>Logic rule 4</td><td>See parameter group 13-4* Logic Rules. If logic rule 4 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[75]</td><td>Logic rule 5</td><td>See parameter group 13-4* Logic Rules. If logic rule 5 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[76]</td><td>Logic rule 6</td><td>See parameter group 13-4* Logic Rules. If logic rule 6 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[77]</td><td>Logic rule 7</td><td>See parameter group 13-4* Logic Rules. If logic rule 7 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[78]</td><td>Logic rule 8</td><td>See parameter group 13-4* Logic Rules. If logic rule 8 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[79]</td><td>Logic rule 9</td><td>See parameter group 13-4* Logic Rules . If logic rule 9 in SLC is true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[80]</td><td>SL digital output A</td><td>See parameter 13-52 SL Controller Action. Output<br>A is low on smart logic action [32] Set digital out A low. Output A is high on smart logic action [38] Set digital out A high.</td></tr>
+<tr><td>[81]</td><td>SL digital output B</td><td>See parameter 13-52 SL Controller Action. Output B is low on smart logic action [33] Set digital out B low. Output B is high on smart logic action [39] Set digital out B high.</td></tr>
+<tr><td>[82]</td><td>SL digital output C</td><td>See parameter 13-52 SL Controller Action. Output<br>C is low on smart logic action [34] Set digital out C low. Output C is high on smart logic action [40] Set digital out C high.</td></tr>
+<tr><td>[83]</td><td>SL digital output D</td><td>See parameter 13-52 SL Controller Action. Output<br>D is low on smart logic action [35] Set digital out D low. Output D is high on smart logic action [41] Set digital out D high.</td></tr>
+<tr><td>[84]</td><td>SL digital output E</td><td>See parameter 13-52 SL Controller Action. Output E is low on smart logic action [36] Set digital out E low. Output E is high on smart logic action [42] Set digital out E high.</td></tr>
+<tr><td>[85]</td><td>SL digital output F</td><td>See parameter 13-52 SL Controller Action. Output F is low on smart logic action [37] Set digital out F low. Output F is high on smart logic action [43] Set digital out F high.</td></tr>
+<tr><td>[150]</td><td>CBM warning</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-174"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[151]|ATEX ETR cur. alarm|Selectable if parameter1-90 Motor Thermal<br>Protectionis set to[20] ATEX ETRor[21] Advanced<br>ETR. If_alarm 164, ATEX ETR cur.lim.alarm_is active, the<br>output is 1.|
-|[152]|ATEX ETR freq. alarm|Selectable if parameter1-90 Motor Thermal<br>Protectionis set to[20] ATEX ETRor[21] Advanced<br>ETR. If_alarm 166, ATEX ETR freq.lim.alarm_is active,<br>the output is 1.|
-|[153]|ATEX ETR cur. warning|Selectable if parameter1-90 Motor Thermal<br>Protectionis set to[20] ATEX ETRor[21] Advanced<br>ETR. If_alarm 163, ATEX ETR cur.lim.warning_is active,<br>the output is 1.|
-|[154]|ATEX ETR freq. warning|Selectable if parameter1-90 Motor Thermal<br>Protectionis set to[20] ATEX ETRor[21] Advanced<br>ETR. If_warning 165, ATEX ETR freq.lim.warning_is<br>active, the output is 1.|
-|[155]|Verifying flow||
-|[160]|No alarm|The output is high when no alarm is present.|
-|[161]|Running reverse|The output is high when the drive is running<br>counterclockwise (the logical product of the status<br>bits running AND reverse).|
-|[164]|Local ref active, not OFF||
-|[165]|Local ref active|The output is high when parameter3-13 Reference<br>Siteis set to[2] Localor when parameter3-13<br>Reference Siteis set to[0] Linked to hand/autoat the<br>same time as the LCP is in hand-on mode.|
-|[166]|Remote ref active|The output is high when parameter3-13 Reference<br>Siteis set to[1] Remoteor[0] Linked to hand/auto<br>while the LCP is in auto-on mode.|
-|[167]|Start command activ|The output is high when there is an active start<br>command (via digital input, bus connection, [_Hand_<br>_On_], or [_Auto On_]), and no stop command is active.|
-|[168]|Hand/Off|The output is high when the drive is in hand-on<br>mode (as indicated by the LED light above [_Hand_<br>_On_]).|
-|[169]|Auto mode|The output is high when the drive is in auto-on<br>mode (as indicated by the LED light above [_Auto_<br>_On_]).|
-|[173]|10Wh counter pulse||
-|[178]|RS flipflop 8||
-|[179]|RS flipflop 9||
-|[180]|Clock fault|The clock function has been reset to default<br>(2000-01-01) because of a power failure.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[151]</td><td>ATEX ETR cur. alarm</td><td>Selectable if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If alarm 164, ATEX ETR cur.lim.alarm is active, the output is 1.</td></tr>
+<tr><td>[152]</td><td>ATEX ETR freq. alarm</td><td>Selectable if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If alarm 166, ATEX ETR freq.lim.alarm is active, the output is 1.</td></tr>
+<tr><td>[153]</td><td>ATEX ETR cur. warning</td><td>Selectable if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If alarm 163, ATEX ETR cur.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[154]</td><td>ATEX ETR freq. warning</td><td>Selectable if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If warning 165, ATEX ETR freq.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[155]</td><td>Verifying flow</td><td></td></tr>
+<tr><td>[160]</td><td>No alarm</td><td>The output is high when no alarm is present.</td></tr>
+<tr><td>[161]</td><td>Running reverse</td><td>The output is high when the drive is running counterclockwise (the logical product of the status bits running AND reverse).</td></tr>
+<tr><td>[164]</td><td>Local ref active, not OFF</td><td></td></tr>
+<tr><td>[165]</td><td>Local ref active</td><td>The output is high when parameter 3-13 Reference Site is set to [2] Local or when parameter 3-13 Reference Site is set to [0] Linked to hand/auto at the same time as the LCP is in hand-on mode.</td></tr>
+<tr><td>[166]</td><td>Remote ref active</td><td>The output is high when parameter 3-13 Reference Site is set to [1] Remote or [0] Linked to hand/auto while the LCP is in auto-on mode.</td></tr>
+<tr><td>[167]</td><td>Start command activ</td><td>The output is high when there is an active start command (via digital input, bus connection, [Hand On], or [Auto On]), and no stop command is active.</td></tr>
+<tr><td>[168]</td><td>Hand/Off</td><td>The output is high when the drive is in hand-on mode (as indicated by the LED light above [Hand On]).</td></tr>
+<tr><td>[169]</td><td>Auto mode</td><td>The output is high when the drive is in auto-on mode (as indicated by the LED light above [Auto On]).</td></tr>
+<tr><td>[173]</td><td>10Wh counter pulse</td><td></td></tr>
+<tr><td>[178]</td><td>RS flipflop 8</td><td></td></tr>
+<tr><td>[179]</td><td>RS flipflop 9</td><td></td></tr>
+<tr><td>[180]</td><td>Clock fault</td><td>The clock function has been reset to default (2000-01-01) because of a power failure.</td></tr>
+</table>
+</div>
 
 <span id="page-175"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[181]|Prev. maintenance|One or more of the preventive maintenance events|
-|||programmed in parameter23-10 Maintenance<br>Itemhas passed the time for the specified action in<br>parameter23-22 Maintenance Action.|
-|[183]|Pre/post lube||
-|[188]|AHF capacitor connect||
-|[189]|External fan control|The internal logics for internal fan control is<br>transferred to this output to make it possible to<br>control an external fan (relevant for hp duct cooling).|
-|[190]|No-flow||
-|[191]|Dry pump||
-|[192]|End of curve||
-|[193]|Sleep mode|The drive/system has entered sleep mode. See<br>parameter group22-4* Sleep Mode.|
-|[194]|Broken belt|A broken-belt condition has been detected. Enable<br>this function in parameter22-60 Broken Belt<br>Function.|
-|[195]|Bypass valve control||
-|[196]|Fire mode|The drive operates in fire mode. See parameter<br>group24-0* Fire Mode.|
-|[197]|Fire mode was act.|The drive has been operating in fire mode. In<br>software version 7.2X, this output is only active 1<br>min after fire mode is stopped. See parameter group<br>24-0* Fire Mode.|
-|[198]|Drive bypass|To be used as signal for activating an external<br>electromechanical bypass, switching the motor<br>direct on line. See parameter group24-1* Drive<br>Bypass.|
-|||**NOTICE**|
-|||**LOSS OF CERTIFICATION**|
-|||If enabling the drive bypass function, the<br>drive is no longer certified for using the Safe<br>Torque Off in versions where included.|
-|[199]|Pipe filling||
-|[211]|Cascade pump 1||
-|[212]|Cascade pump 2||
-|[213]|Cascade pump 3||
-|[214]|Cascade pump 4||
-|[215]|Cascade pump 5||
-|[216]|Cascade pump 6||
-|[217]|Cascade pump 7||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[181]</td><td>Prev. maintenance</td><td>One or more of the preventive maintenance events programmed in parameter 23-10 Maintenance Item has passed the time for the specified action in parameter 23-22 Maintenance Action.</td></tr>
+<tr><td>[183]</td><td>Pre/post lube</td><td></td></tr>
+<tr><td>[188]</td><td>AHF capacitor connect</td><td></td></tr>
+<tr><td>[189]</td><td>External fan control</td><td>The internal logics for internal fan control is transferred to this output to make it possible to control an external fan (relevant for hp duct cooling).</td></tr>
+<tr><td>[190]</td><td>No-flow</td><td></td></tr>
+<tr><td>[191]</td><td>Dry pump</td><td></td></tr>
+<tr><td>[192]</td><td>End of curve</td><td></td></tr>
+<tr><td>[193]</td><td>Sleep mode</td><td>The drive/system has entered sleep mode. See parameter group 22-4* Sleep Mode.</td></tr>
+<tr><td>[194]</td><td>Broken belt</td><td>A broken-belt condition has been detected. Enable this function in parameter 22-60 Broken Belt Function.</td></tr>
+<tr><td>[195]</td><td>Bypass valve control</td><td></td></tr>
+<tr><td>[196]</td><td>Fire mode</td><td>The drive operates in fire mode. See parameter group 24-0* Fire Mode.</td></tr>
+<tr><td>[197]</td><td>Fire mode was act.</td><td>The drive has been operating in fire mode. In software version 7.2X, this output is only active 1 min after fire mode is stopped. See parameter group 24-0* Fire Mode.</td></tr>
+<tr><td>[198]</td><td>Drive bypass</td><td>To be used as signal for activating an external electromechanical bypass, switching the motor direct on line. See parameter group 24-1* Drive Bypass.<br><strong>NOTICE</strong><br><strong>LOSS OF CERTIFICATION</strong><br>If enabling the drive bypass function, the<br>drive is no longer certified for using the Safe Torque Off in versions where included.</td></tr>
+<tr><td>[199]</td><td>Pipe filling</td><td></td></tr>
+<tr><td>[211]</td><td>Cascade pump 1</td><td></td></tr>
+<tr><td>[212]</td><td>Cascade pump 2</td><td></td></tr>
+<tr><td>[213]</td><td>Cascade pump 3</td><td></td></tr>
+<tr><td>[214]</td><td>Cascade pump 4</td><td></td></tr>
+<tr><td>[215]</td><td>Cascade pump 5</td><td></td></tr>
+<tr><td>[216]</td><td>Cascade pump 6</td><td></td></tr>
+<tr><td>[217]</td><td>Cascade pump 7</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-176"></span>
 
@@ -188,10 +207,13 @@ Enter the delay of the relay cut-in time. Select 1 of 2 internal mechanical rela
 
 ### 5-42 Off Delay, Relay
 
-|**Default value:**|0.01 s|**Parameter type:**|Array [20]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.01 s</td><td><strong>Parameter type:</strong></td><td>Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0176-10.png){width=701px}
 

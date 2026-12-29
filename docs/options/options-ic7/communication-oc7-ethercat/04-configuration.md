@@ -35,15 +35,17 @@ The selection affects the interpretation of the control word and status word. Se
 
 **Table 19: Event Descriptions for the Industry Application**
 
-|**Value**|**Description**|
-|---|---|
-|Info|The event is logged in the event log.|
-|Warning|The drive issues a warning. The motor can still be controlled, but with limited perfor-<br>mance.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place|the timeout warning is active. The control place changes back to the original one when<br>the fieldbus process data returns.|
-|Warning - Change Control<br>Place - Persistent|The drive issues a warning, and the control place changes to the selected alternative while<br>the timeout warning is active. The control place requires a reset command to change back<br>to the original one after the fieldbus process data returns.|
-|Fault, ramp to coast|The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.|
-|Fault|The drive issues a fault and coasts the motor. Motor control is no longer possible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning. The motor can still be controlled, but with limited perfor-mance.</td></tr>
+<tr><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original one when the fieldbus process data returns.</td></tr>
+<tr><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+<tr><td>Fault, ramp to coast</td><td>The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.</td></tr>
+<tr><td>Fault</td><td>The drive issues a fault and coasts the motor. Motor control is no longer possible.</td></tr>
+</table>
+</div>
 
 ## 4.3 Configuring Fieldbus Protection Settings for the Motion Application
 
@@ -65,23 +67,27 @@ The selection affects the interpretation of the control word and status word. Se
 
 **Table 21: Event Descriptions for the Motion Application**
 
-|**Value**|**Description**|
-|---|---|
-|Info|The event is logged in the event log.|
-|Warning|The drive issues a warning. The motor can still be controlled, but with limited perfor-<br>mance.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place|the timeout warning is active. The control place changes back to the original one when<br>the fieldbus process data returns.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place - Persistent|the timeout warning is active. The control place requires a reset command to change back<br>to the original one after the fieldbus process data returns.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning. The motor can still be controlled, but with limited perfor-mance.</td></tr>
+<tr><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original one when the fieldbus process data returns.</td></tr>
+<tr><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
 **Table 21: Event Descriptions for the Motion Application -** (continued)
 
-|**Value**|**Description**|
-|---|---|
-|Fault, ramp to coast|The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.|
-|Fault|The drive issues a fault and coasts the motor. Motor control is no longer possible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Fault, ramp to coast</td><td>The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.</td></tr>
+<tr><td>Fault</td><td>The drive issues a fault and coasts the motor. Motor control is no longer possible.</td></tr>
+</table>
+</div>
 
 ## 4.4 Configuring Fieldbus Protection Settings for the Active Front End Application
 
@@ -103,23 +109,27 @@ When using the iC7 series Active Front End application, the fieldbus profile is 
 
 **Table 22: Fieldbus Protection Setting Parameters for the Active Front End Application -** (continued)
 
-|**Parameter**|**Parameter**<br>**number**||**Value**||**Description**|
-|---|---|---|---|---|---|
-|Fieldbus Watchdog|5244||l|No response|Select the converter response for the|
-|Response|||l<br>l<br>l<br>l<br>See Table 23 for descriptions of the<br>events.|Info<br>Warning (default)<br>Fault<br>Fault, open MCB|fieldbus watchdog event.|
-|Fieldbus Watchdog Delay|5245||0.0–3000.0 s<br>(Default value: 5.00 s)||Set a delay for activating the fieldbus<br>watchdog event.|
-|Fieldbus Watchdog Start|5246||0.0–3000.0 s||Set a startup delay time for activat-|
-|Delay|||(Default value: 30.00 s)||ing the fieldbus watchdog event. The<br>counter starts when the converter<br>wakes up.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Parameter number</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Fieldbus Watchdog Response</td><td>5244</td><td>• No response<br>• Info<br>• Warning (default)<br>• Fault<br>• Fault, open MCB<br>See Table 23 for descriptions of the events.</td><td>Select the converter response for the fieldbus watchdog event.</td></tr>
+<tr><td>Fieldbus Watchdog Delay</td><td>5245</td><td>0.0–3000.0 s<br>(Default value: 5.00 s)</td><td>Set a delay for activating the fieldbus watchdog event.</td></tr>
+<tr><td>Fieldbus Watchdog Start Delay</td><td>5246</td><td>0.0–3000.0 s<br>(Default value: 30.00 s)</td><td>Set a startup delay time for activat-ing the fieldbus watchdog event. The counter starts when the converter wakes up.</td></tr>
+</table>
+</div>
 
 **Table 23: Event Descriptions**
 
-|**Value**||**Description**||||
-|---|---|---|---|---|---|
-|No response||–||||
-|Info||The event is logged in the event log.||||
-|Warning||The drive or power converter issues a warning.||||
-|Fault||The drive or power converter issues a fault and stops modulation.||||
-|Fault, open MCB||The drive or power converter issues a fault, stops modulation, and opens the main circuit<br>breaker.||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>No response</td><td>–</td></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive or power converter issues a warning.</td></tr>
+<tr><td>Fault</td><td>The drive or power converter issues a fault and stops modulation.</td></tr>
+<tr><td>Fault, open MCB</td><td>The drive or power converter issues a fault, stops modulation, and opens the main circuit breaker.</td></tr>
+</table>
+</div>
 
 ## 4.5 EtherCAT Subdevice Information File
 
@@ -143,11 +153,14 @@ The speed reference is scaled as a normalized relative value in percent (N2). Th
 
 **Table 24: Reference Handling Parameters**
 
-|**Parameter**|**Parameter number**|**Unit**|**Range**|
-|---|---|---|---|
-|Nominal Speed|402|[RPM]|0–100000|
-|Positive Speed Limit|1729|[RPM]|0–35400|
-|Negative Speed Limit|1728|[RPM]|-35400–0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Parameter number</strong></th><th><strong>Unit</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>Nominal Speed</td><td>402</td><td>[RPM]</td><td>0–100000</td></tr>
+<tr><td>Positive Speed Limit</td><td>1729</td><td>[RPM]</td><td>0–35400</td></tr>
+<tr><td>Negative Speed Limit</td><td>1728</td><td>[RPM]</td><td>-35400–0</td></tr>
+</table>
+</div>
 
 For some applications, reversing is not wanted.
 

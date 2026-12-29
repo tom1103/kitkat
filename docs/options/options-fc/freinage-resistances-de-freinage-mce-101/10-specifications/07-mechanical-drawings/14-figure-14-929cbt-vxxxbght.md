@@ -8,25 +8,31 @@
 
 **Table 80: Mechanical Dimensions**
 
-|**Code**<br>|**Type code**|**Ω**|**L**||**L1**||**Weight**<br>|
-|---|---|---|---|---|---|---|---|
-|**number**|||**±2 mm**|**±0.08 in**|**±2 mm**|**±0.08 in**|**[kg (lbs)]**|
-|175U3058|MCE101A13R5P4K20E65TAW|13.5|660|25.98|630|24.8|30 (66.1)|
-|175U3064|MCE101A11R0P5K50E65TAW|11|760|29.92|730|28.74|33.5 (73.9)|
-|175U3066|MCE101A9R50P4K20E65TAW|9.5|660|25.95|630|24.8|30 (66.1)|
-|175U3071|MCE101A7R00P5K50E65TAW|7.0|760|29.92|730|28.74|33.5 (73.9)|
-|175U3135|MCE101A105RP4K20E65TAW|105|660|25.95|630|24.8|30 (66.1)|
-|175U3143|MCE101A72R0P4K20E65TAW|72|660|25.95|630|24.8|30 (66.1)|
-|175U3149|MCE101A52R0P5K50E65TAW|52|760|29.92|730|28.74|33.5 (73.9)|
-|175U3177|MCE101A9R00P5K50E65TAW|9.0|760|29.92|730|28.74|33.5 (73.9)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code number</strong></th><th rowspan="2"><strong>Type code</strong></th><th rowspan="2"><strong>Ω</strong></th><th colspan="2"><strong>L</strong></th><th colspan="2"><strong>L1</strong></th><th rowspan="2"><strong>Weight</strong><br><strong>[kg (lbs)]</strong></th></tr>
+<tr><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td></tr>
+<tr><td>175U3058</td><td>MCE101A13R5P4K20E65TAW</td><td>13.5</td><td>660</td><td>25.98</td><td>630</td><td>24.8</td><td>30 (66.1)</td></tr>
+<tr><td>175U3064</td><td>MCE101A11R0P5K50E65TAW</td><td>11</td><td>760</td><td>29.92</td><td>730</td><td>28.74</td><td>33.5 (73.9)</td></tr>
+<tr><td>175U3066</td><td>MCE101A9R50P4K20E65TAW</td><td>9.5</td><td>660</td><td>25.95</td><td>630</td><td>24.8</td><td>30 (66.1)</td></tr>
+<tr><td>175U3071</td><td>MCE101A7R00P5K50E65TAW</td><td>7.0</td><td>760</td><td>29.92</td><td>730</td><td>28.74</td><td>33.5 (73.9)</td></tr>
+<tr><td>175U3135</td><td>MCE101A105RP4K20E65TAW</td><td>105</td><td>660</td><td>25.95</td><td>630</td><td>24.8</td><td>30 (66.1)</td></tr>
+<tr><td>175U3143</td><td>MCE101A72R0P4K20E65TAW</td><td>72</td><td>660</td><td>25.95</td><td>630</td><td>24.8</td><td>30 (66.1)</td></tr>
+<tr><td>175U3149</td><td>MCE101A52R0P5K50E65TAW</td><td>52</td><td>760</td><td>29.92</td><td>730</td><td>28.74</td><td>33.5 (73.9)</td></tr>
+<tr><td>175U3177</td><td>MCE101A9R00P5K50E65TAW</td><td>9.0</td><td>760</td><td>29.92</td><td>730</td><td>28.74</td><td>33.5 (73.9)</td></tr>
+</table>
+</div>
 
 <span id="page-155"></span>
 
-|**Code**|**Type code**|**Ω**|**L**||**L1**||**Weight**|
-|---|---|---|---|---|---|---|---|
-|**number**|||**±2 mm**|**±0.08 in**|**±2 mm**|**±0.08 in**|**[kg (lbs)]**|
-|175U3473|MCE101A15R5P4K20E65TAW|15.5|660|25.95|630|24.8|30 (66.1)|
-|175U3475|MCE101A13R5P5K50E65TAW|13.5|760|29.92|730|28.74|33.5 (73.9)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code number</strong></th><th rowspan="2"><strong>Type code</strong></th><th rowspan="2"><strong>Ω</strong></th><th colspan="2"><strong>L</strong></th><th colspan="2"><strong>L1</strong></th><th rowspan="2"><strong>Weight</strong><br><strong>[kg (lbs)]</strong></th></tr>
+<tr><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td></tr>
+<tr><td>175U3473</td><td>MCE101A15R5P4K20E65TAW</td><td>15.5</td><td>660</td><td>25.95</td><td>630</td><td>24.8</td><td>30 (66.1)</td></tr>
+<tr><td>175U3475</td><td>MCE101A13R5P5K50E65TAW</td><td>13.5</td><td>760</td><td>29.92</td><td>730</td><td>28.74</td><td>33.5 (73.9)</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0155-03.png){width=682px}
 

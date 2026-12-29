@@ -80,10 +80,13 @@ The maximum brake cable length is 10 m/33 ft.
 
 **Table 10: Brake Cable Requirements**
 
-|**Frame**|**Cable**|
-|---|---|
-|FE9|Single-core shielded cable|
-|FE10|3-phase shielded multicore cable. 1st core for BR+, 2nd core for BR-, 3rd core not used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Cable</strong></th></tr>
+<tr><td>FE9</td><td>Single-core shielded cable</td></tr>
+<tr><td>FE10</td><td>3-phase shielded multicore cable. 1st core for BR+, 2nd core for BR-, 3rd core not used.</td></tr>
+</table>
+</div>
 
 <span id="page-50"></span>
 
@@ -111,10 +114,13 @@ The maximum brake cable length is 10 m/33 ft.
 
 **Table 11: Minimum Distances from Motor Cables to Other Cables**
 
-|**Distance to other cables [m (ft)]**|**Length of the shielded cable [m (ft)]**|
-|---|---|
-|0.3 (1.0)|≤ 50 (164)|
-|1.0 (3.3)|≤ 150 (492)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Distance to other cables [m (ft)]</strong></th><th><strong>Length of the shielded cable [m (ft)]</strong></th></tr>
+<tr><td>0.3 (1.0)</td><td>≤ 50 (164)</td></tr>
+<tr><td>1.0 (3.3)</td><td>≤ 150 (492)</td></tr>
+</table>
+</div>
 
 ![](_img/p0050-14.png){width=344px}
 
@@ -458,12 +464,15 @@ Cable clamps are not included in the delivery. Use a Sormat KP or Meka CCA serie
 
 <span id="page-62"></span>
 
-|1|Grommet holder|2|Cable clamp|
-|---|---|---|---|
-|3|Cable shield|4|PE busbar|
-|5|Grommet|6|Knitted metal mesh tube|
-|7|Cable tie|A|IP54|
-|B|EMC 360° (IP54 and knitted metal mesh tube)|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Grommet holder</td><td>2</td><td>Cable clamp</td></tr>
+<tr><td>3</td><td>Cable shield</td><td>4</td><td>PE busbar</td></tr>
+<tr><td>5</td><td>Grommet</td><td>6</td><td>Knitted metal mesh tube</td></tr>
+<tr><td>7</td><td>Cable tie</td><td>A</td><td>IP54</td></tr>
+<tr><td>B</td><td>EMC 360° (IP54 and knitted metal mesh tube)</td><td></td><td></td></tr>
+</table>
+</div>
 
 12. Connect the mains cables to the terminals L1, L2, and L3, and the motor cables to the terminals U, V, and W.
 
@@ -471,11 +480,14 @@ Cable clamps are not included in the delivery. Use a Sormat KP or Meka CCA serie
 
 **Figure 57: Connecting the Power Cables to the Terminals**
 
-|A|Inverter power terminals|B<br>Other power terminals|
-|---|---|---|
-|C|Terminals with 3 power cables|1<br>Plain washer|
-|2|Spring washer|3<br>Nut|
-|4|Bolt|5<br>Copper cable lug spacer|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Inverter power terminals</td><td>B</td><td>Other power terminals</td></tr>
+<tr><td>C</td><td>Terminals with 3 power cables</td><td>1</td><td>Plain washer</td></tr>
+<tr><td>2</td><td>Spring washer</td><td>3</td><td>Nut</td></tr>
+<tr><td>4</td><td>Bolt</td><td>5</td><td>Copper cable lug spacer</td></tr>
+</table>
+</div>
 
 13. Connect the grounding conductors to the PE busbar.
 

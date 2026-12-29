@@ -28,28 +28,34 @@ According to the EMC product standard for variable frequency drives, EN/IEC 6180
 
 **Table 58: Compliance Class and Intended Use of the Drive**
 
-|**Compliance class**|**Intended use of the drive**|
-|---|---|
-|C1|Drives installed in the 1st environment (home and office) with a supply voltage less than 1000 V.|
-|C2|Drives installed in the 1st environment (home and office) with a supply voltage less than 1000 V, which are<br>neither plug-in nor movable and are intended for installation and commissioning by a professional.|
-|C3|Drives installed in the 2nd environment (industrial) with a supply voltage lower than 1000 V.|
-|C4|Drives installed in the 2nd environment (industrial) with a supply voltage equal to or above 1000 V or rated<br>current equal to or above 400 A or intended for use in complex systems.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Compliance class</strong></th><th><strong>Intended use of the drive</strong></th></tr>
+<tr><td>C1</td><td>Drives installed in the 1st environment (home and office) with a supply voltage less than 1000 V.</td></tr>
+<tr><td>C2</td><td>Drives installed in the 1st environment (home and office) with a supply voltage less than 1000 V, which are neither plug-in nor movable and are intended for installation and commissioning by a professional.</td></tr>
+<tr><td>C3</td><td>Drives installed in the 2nd environment (industrial) with a supply voltage lower than 1000 V.</td></tr>
+<tr><td>C4</td><td>Drives installed in the 2nd environment (industrial) with a supply voltage equal to or above 1000 V or rated current equal to or above 400 A or intended for use in complex systems.</td></tr>
+</table>
+</div>
 
 The drives are designed to comply with 1 of the following 4 categories, defined in the EMC product standard, EN/IEC 61800-3.
 
 **Table 59: EMC Emission Compliance Levels at Maximum Motor Cable Length**
 
-|**EMC category (model**|**Frame**|**EN/IEC 61800**|**-3 compliance class**|||||
-|---|---|---|---|---|---|---|---|
-|**code)**||**Conducted emission**|||**Radiated emission**|||
-|||**C1**|**C2**|**C3**|**C1**|**C2**|**C3**|
-|||**Cable length**|**[m (ft)]**|||||
-|F1 – Combined C1 and C2<br>filter|Fx02–Fx08|50 (164)|150 (492)|150 (492)|No|Yes|Yes|
-|F2 – C2 filter|Fx02–Fx08|–|150 (492)|150 (492)|No|Yes|Yes|
-||Fx09–Fx12|–|150 (492)|150 (492)|No|Yes|Yes|
-|F3 – C3 filter|Fx02–Fx05|–|–|250 (820)|No|No|Yes|
-||Fx06–Fx08|–|–|300 (984)|No|No|Yes|
-||Fx09–Fx12|–|–|150 (492)|No|No|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="4"><strong>EMC category (model code)</strong></th><th rowspan="4"><strong>Frame</strong></th><th colspan="6"><strong>EN/IEC 61800-3 compliance class</strong></th></tr>
+<tr><td colspan="3"><strong>Conducted emission</strong></td><td colspan="3"><strong>Radiated emission</strong></td></tr>
+<tr><td><strong>C1</strong></td><td><strong>C2</strong></td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C2</strong></td><td><strong>C3</strong></td></tr>
+<tr><td colspan="6"><strong>Cable length [m (ft)]</strong></td></tr>
+<tr><td>F1 – Combined C1 and C2 filter</td><td>Fx02–Fx08</td><td>50 (164)</td><td>150 (492)</td><td>150 (492)</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><td rowspan="2">F2 – C2 filter</td><td>Fx02–Fx08</td><td>–</td><td>150 (492)</td><td>150 (492)</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Fx09–Fx12</td><td>–</td><td>150 (492)</td><td>150 (492)</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><td rowspan="3">F3 – C3 filter</td><td>Fx02–Fx05</td><td>–</td><td>–</td><td>250 (820)</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Fx06–Fx08</td><td>–</td><td>–</td><td>300 (984)</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Fx09–Fx12</td><td>–</td><td>–</td><td>150 (492)</td><td>No</td><td>No</td><td>Yes</td></tr>
+</table>
+</div>
 
 The EMC compliance levels are tested under the following conditions:
 

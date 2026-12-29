@@ -4,165 +4,225 @@ This parameter group contains parameters for configuring the control word mergin
 
 ## 8-50 Coasting Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the coasting function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the coasting function.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the coasting|
-|||function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the coasting function.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the coasting function.</td></tr>
+</table>
+</div>
 
 <span id="page-343"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the coasting function.||
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the coasting function.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the coasting function.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the coasting function.</td></tr>
+</table>
+</div>
 
 ## 8-51 Quick Stop Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the quick stop function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the quick stop function.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the quick<br>stop function.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the quick stop function.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the quick stop function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the quick stop function.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the quick stop function.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the quick stop function.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the quick stop function.</td></tr>
+</table>
+</div>
 
 ## 8-52 DC Brake Select
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select control of the DC brake via the terminals (digital input) and/or via the fieldbus.
 
 NOTE: When parameter 1-10 Motor Construction is set to [1] PM non-salient SPM, only selection [0] Digital input is available.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|Activate a start command via a digital input.|
-|[1]|Bus|Activate a start command via a serial communication port or<br>fieldbus option.|
-|[2]|Logic AND|Activate a start command via the fieldbus/serial communication<br>port and also via 1 of the digital inputs.|
-|[3]|Logic OR|Activate a start command via the fieldbus/serial communication<br>port or via 1 of the digital inputs.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>Activate a start command via a digital input.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>Activate a start command via a serial communication port or fieldbus option.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>Activate a start command via the fieldbus/serial communication port and also via 1 of the digital inputs.</td></tr>
+<tr><td>[3]</td><td>Logic OR</td><td>Activate a start command via the fieldbus/serial communication port or via 1 of the digital inputs.</td></tr>
+</table>
+</div>
 
 ## 8-53 Start Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**<br>Option|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-344"></span>
 
-|**Setup:**|All setups|**Conversion index:**|–|
-|---|---|---|---|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the start function.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|Digital input|A digital input triggers the start function.||
-|[1]|Bus|A serial communication port or the fieldbus triggers the start<br>function.||
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the start function.||
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the start function.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the start function.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the start function.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the start function.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the start function.</td></tr>
+</table>
+</div>
 
 ## 8-54 Reversing Select
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the reversing function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the reversing function.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the reversing<br>function.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the reversing function.|
-|[3]|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the reversing function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the reversing function.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the reversing function.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the reversing function.</td></tr>
+<tr><td>[3]</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the reversing function.</td></tr>
+</table>
+</div>
 
 ## 8-55 Set-up Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the setup selection.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the setup selection.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the setup|
-|||selection.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the setup selection.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the setup selection.</td></tr>
+</table>
+</div>
 
 <span id="page-345"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the setup selection.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers|
-|||the setup selection.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the setup selection.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the setup selection.</td></tr>
+</table>
+</div>
 
 ## 8-56 Preset Reference Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the preset reference selection.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the preset reference selection.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the preset<br>reference selection.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the preset reference selection.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the preset reference selection.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the preset reference selection.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the preset reference selection.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the preset reference selection.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the preset reference selection.</td></tr>
+</table>
+</div>
 
 ## 8-57 PROFIdrive OFF2 Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select control of the drive OFF2 selection via the terminals (digital input) and/or via the fieldbus. This parameter is active only when parameter 8-01 Control Site is set to [0] Digital and ctrl. word and parameter 8-10 Control Word Profile is set to [1] PROFIdrive profile.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input||
-|[1]|Bus||
-|[2]|Logic AND||
-|[3]*|Logic OR||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td></td></tr>
+<tr><td>[1]</td><td>Bus</td><td></td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td></td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td></td></tr>
+</table>
+</div>
 
 ## 8-58 PROFIdrive OFF3 Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select control of the drive OFF3 selection via the terminals (digital input) and/or via the fieldbus. This parameter is active only when parameter 8-01 Control Site is set to [0] Digital and ctrl. word and parameter 8-10 Control Word Profile is set to [1] PROFIdrive profile.
 
 <span id="page-346"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input||
-|[1]|Bus||
-|[2]|Logic AND||
-|[3]*|Logic OR||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td></td></tr>
+<tr><td>[1]</td><td>Bus</td><td></td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td></td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td></td></tr>
+</table>
+</div>

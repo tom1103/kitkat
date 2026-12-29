@@ -32,15 +32,18 @@ The following table provides information about the parameter groups.
 
 **Table 67: Parameter Group Description**
 
-|**Index**|**Parameter group name**|**Description**|
-|---|---|---|
-|1|Grid|Contains parameters for the configuring,<br>monitoring, and controlling the energy<br>source of the drive system. Typically, the<br>energy source is the grid. The menu also<br>lets the user configure grid protection set-<br>tings and view the condition of the grid.|
-|2|Power Conversion & DC Link|Contains parameters to configure, monitor,<br>and control the power conversion of the<br>drive. The menu lets the user configure pro-<br>tection settings of the power unit and set-<br>tings for the rectifier, DC link, and inverter.|
-|3|Filters & Brake Chopper|Contains parameters to configure, monitor,<br>and control the input filters, output filters,<br>brake chopper, and brake resistors.|
-|4|Motor|Contains parameters to configure motor,<br>motor control, and motor protection.|
-|5|Application|Contains parameters for application-spe-<br>cific features such as position control,<br>speed control, torque control, mechanical<br>brake control and many more.|
-|6|Maintenance & Service|Contains parameters exclusively related to<br>status, events, and service features such as<br>condition-based monitoring.|
-|7|Functional Safety|Contains non-safety-related parameters<br>for configuring Safe Torque Off, as well as<br>other safety features.|
-|8|Customization|Contains parameters to customize and<br>adapt the behavior of the drive and user in-<br>terface design.|
-|9|I/O|Contains hardware-related parameters to<br>configure digital or analog I/O's.|
-|10|Connectivity|Parameters to configure the built-in and<br>optional communication of the drive sys-<br>tem.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter group name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Grid</td><td>Contains parameters for the configuring, monitoring, and controlling the energy source of the drive system. Typically, the energy source is the grid. The menu also lets the user configure grid protection set-tings and view the condition of the grid.</td></tr>
+<tr><td>2</td><td>Power Conversion &amp; DC Link</td><td>Contains parameters to configure, monitor, and control the power conversion of the drive. The menu lets the user configure pro-tection settings of the power unit and set-tings for the rectifier, DC link, and inverter.</td></tr>
+<tr><td>3</td><td>Filters &amp; Brake Chopper</td><td>Contains parameters to configure, monitor, and control the input filters, output filters, brake chopper, and brake resistors.</td></tr>
+<tr><td>4</td><td>Motor</td><td>Contains parameters to configure motor, motor control, and motor protection.</td></tr>
+<tr><td>5</td><td>Application</td><td>Contains parameters for application-spe-cific features such as position control, speed control, torque control, mechanical brake control and many more.</td></tr>
+<tr><td>6</td><td>Maintenance &amp; Service</td><td>Contains parameters exclusively related to status, events, and service features such as condition-based monitoring.</td></tr>
+<tr><td>7</td><td>Functional Safety</td><td>Contains non-safety-related parameters<br>for configuring Safe Torque Off, as well as other safety features.</td></tr>
+<tr><td>8</td><td>Customization</td><td>Contains parameters to customize and adapt the behavior of the drive and user in-terface design.</td></tr>
+<tr><td>9</td><td>I/O</td><td>Contains hardware-related parameters to configure digital or analog I/O's.</td></tr>
+<tr><td>10</td><td>Connectivity</td><td>Parameters to configure the built-in and optional communication of the drive sys-tem.</td></tr>
+</table>
+</div>

@@ -24,9 +24,12 @@ Ce guide est régulièrement révisé et mis à jour. Toutes les suggestions d�
 
 L’original de ce guide a été rédigé en anglais.
 
-|**Version du guide**|**Remarques**|
-|---|---|
-|AB413939445838, version 04|Les informations contenues dans cette version du guide s’appliquent à la version<br>logicielle 1.30.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version du guide</strong></th><th><strong>Remarques</strong></th></tr>
+<tr><td>AB413939445838, version 04</td><td>Les informations contenues dans cette version du guide s’appliquent à la version logicielle 1.30.</td></tr>
+</table>
+</div>
 
 ## 1.4 Symboles de sécurité
 
@@ -50,12 +53,15 @@ Donne des informations considérées comme importantes, mais ne présentant pas 
 
 <span id="page-12"></span>
 
-|Symbole d’avertissement ISO pour les avertissements généraux|
-|---|
-|Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure|
-|Symbole d’avertissement ISO pour la haute tension et les chocs électriques|
-|Symbole indiquant le temps de décharge requis pour les condensateurs dans le produit.|
-|Symbole d’action ISO pour référence aux instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>Symbole d’avertissement ISO pour les avertissements généraux</td></tr>
+<tr><td></td><td>Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure</td></tr>
+<tr><td></td><td>Symbole d’avertissement ISO pour la haute tension et les chocs électriques</td></tr>
+<tr><td></td><td>Symbole indiquant le temps de décharge requis pour les condensateurs dans le produit.</td></tr>
+<tr><td></td><td>Symbole d’action ISO pour référence aux instructions</td></tr>
+</table>
+</div>
 
 ## 1.5 Considérations générales de sécurité
 
@@ -105,10 +111,13 @@ Le variateur contient des condensateurs de bus CC qui peuvent rester chargés m�
 
 **Tableau 1: Temps de décharge**
 
-|**Taille du boîtier de protection**|**Temps d’attente minimum (minutes)**|
-|---|---|
-|MA01c–MA02c et MA01a–MA03a|4|
-|MA04a–MA05a|15|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille du boîtier de protection</strong></th><th><strong>Temps d’attente minimum (minutes)</strong></th></tr>
+<tr><td>MA01c–MA02c et MA01a–MA03a</td><td>4</td></tr>
+<tr><td>MA04a–MA05a</td><td>15</td></tr>
+</table>
+</div>
 
 **ATTENTION**
 

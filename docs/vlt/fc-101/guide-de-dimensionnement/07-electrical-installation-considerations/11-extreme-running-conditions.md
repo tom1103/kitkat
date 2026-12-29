@@ -100,10 +100,13 @@ Parameter setup:
 
 **Table 38: Supply Voltage**
 
-|**Input**|**Supply voltage [V]**|**Threshold cutout values [Ω]**|
-|---|---|---|
-|Digital|10|<800⇒2.9 k|
-|Analog|10|<800⇒2.9 k|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Input</strong></th><th><strong>Supply voltage [V]</strong></th><th><strong>Threshold cutout values [Ω]</strong></th></tr>
+<tr><td>Digital</td><td>10</td><td>&lt;800⇒2.9 k</td></tr>
+<tr><td>Analog</td><td>10</td><td>&lt;800⇒2.9 k</td></tr>
+</table>
+</div>
 
 **NOTICE**
 

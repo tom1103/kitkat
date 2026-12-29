@@ -1,13 +1,14 @@
 # 380-500 V
 
-|**Modèle**|**Longueur de**|**Tension**|**Temps**|**Pic de**|**dU/dt**|
-|---|---|---|---|---|---|
-||**câble**|**secteur**|**de montée**|**tension**|**[V/**µ**s]**|
-||**[m (pi)]**|**[V]**|**[**µ**s]**|**[V]**||
-|P250-P800|30 (98,5)|500|0,71|1165|1389|
-|(380-500 V)|30 (98,5)|500<sup>1)</sup>|0,80|906|904|
-||30 (98,5)|400|0,61|942|1233|
-||30 (98,5)|400<sup>1)</sup>|0,82|760|743|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Longueur de</strong><br><strong>câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur</strong><br><strong>[V]</strong></th><th><strong>Temps</strong><br><strong>de montée</strong><br><strong>[</strong>µ<strong>s]</strong></th><th><strong>Pic de tension</strong><br><strong>[V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="4">P250-P800<br>(380-500 V)</td><td>30 (98,5)</td><td>500</td><td>0,71</td><td>1165</td><td>1389</td></tr>
+<tr><td>30 (98,5)</td><td>500<sup>1)</sup></td><td>0,80</td><td>906</td><td>904</td></tr>
+<tr><td>30 (98,5)</td><td>400</td><td>0,61</td><td>942</td><td>1233</td></tr>
+<tr><td>30 (98,5)</td><td>400<sup>1)</sup></td><td>0,82</td><td>760</td><td>743</td></tr>
+</table>
+</div>
 
 **Tableau 10.39 dU/dt Boîtiers E1-E2 et F1-F13, 380-500 V**
 
@@ -15,13 +16,14 @@
 
 ## 525-690 V
 
-|**Modèle**|**Longueur de**|**Tension**|**Temps**|**Pic de**|**dU/dt**|
-|---|---|---|---|---|---|
-||**câble**|**secteur**|**de montée**|**tension**|**[V/**µ**s]**|
-||**[m (pi)]**|**[V]**|**[**µ**s]**|**[V]**||
-|P355-P1M2|30 (98,5)|690|0,57|1611|2261|
-|(525-690 V)|30 (98,5)|575|0,25|–|2510|
-||30 (98,5)|690<sup>1)</sup>|1,13|1629|1150|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle</strong></th><th><strong>Longueur de</strong><br><strong>câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur</strong><br><strong>[V]</strong></th><th><strong>Temps</strong><br><strong>de montée</strong><br><strong>[</strong>µ<strong>s]</strong></th><th><strong>Pic de tension</strong><br><strong>[V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">P355-P1M2<br>(525-690 V)</td><td>30 (98,5)</td><td>690</td><td>0,57</td><td>1611</td><td>2261</td></tr>
+<tr><td>30 (98,5)</td><td>575</td><td>0,25</td><td>–</td><td>2510</td></tr>
+<tr><td>30 (98,5)</td><td>690<sup>1)</sup></td><td>1,13</td><td>1629</td><td>1150</td></tr>
+</table>
+</div>
 
 **Tableau 10.40 dU/dt Boîtiers E1-E2 et F1-F13, 525-690 V**
 
@@ -49,15 +51,16 @@ Les courants de fuite sont imputables aux courants capacitifs affectant le câbl
 
 ![](../_img/p0188-03.png){width=628px}
 
-|1|Fil de terre|Cs|Chemins de dérivation de capacitance parasite possibles|
-|---|---|---|---|
-||||(varient selon les installations)|
-|2|Blindage|I1|Courant de fuite de mode commun|
-|3|Alimentation secteur CA|I2|Câble de moteur blindé|
-|4|Variateur|I3|Terre de sécurité (quatrième conducteur dans les câbles de|
-||||moteur)|
-|5|Câble de moteur blindé|I4|Courant de mode commun imprévu|
-|6|Moteur|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Fil de terre</td><td>Cs</td><td>Chemins de dérivation de capacitance parasite possibles (varient selon les installations)</td></tr>
+<tr><td>2</td><td>Blindage</td><td>I1</td><td>Courant de fuite de mode commun</td></tr>
+<tr><td>3</td><td>Alimentation secteur CA</td><td>I2</td><td>Câble de moteur blindé</td></tr>
+<tr><td>4</td><td>Variateur</td><td>I3</td><td>Terre de sécurité (quatrième conducteur dans les câbles de moteur)</td></tr>
+<tr><td>5</td><td>Câble de moteur blindé</td><td>I4</td><td>Courant de mode commun imprévu</td></tr>
+<tr><td>6</td><td>Moteur</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Illustration 10.27 Modèle électrique montrant les courants de fuite possibles**
 
@@ -65,21 +68,27 @@ Les courants de fuite sont imputables aux courants capacitifs affectant le câbl
 
 Les résultats des essais suivants ont été obtenus avec un variateur (avec des options, le cas échéant), un câble de commande blindé, un boîtier de commande doté d'un potentiomètre, un moteur et un câble de moteur blindé.
 
-|**Filtre de type RFI**||**Émission transmise**|||**Émission par rayonnement**|||
-|---|---|---|---|---|---|---|---|
-|**Normes et**<br>**exigences**|**la norme EN**<br>**55011**|**Classe B**<br>Habitat,<br>commerce et<br>industrie<br>légère|**Classe A**<br>**groupe 1**<br>Environ-<br>nement<br>industriel|**Classe A**<br>**groupe 2**<br>Environ-<br>nement<br>industriel|**Classe B**<br>Habitat,<br>commerce et<br>industrie<br>légère|**Classe A groupe 1**<br>Environnement<br>industriel|**Classe A groupe 2**<br>Environnement<br>industriel|
-||**EN/CEI 61800-3**|**Catégorie C1**<br>Environ-<br>nement<br>premier,<br>habitat et<br>commerce|**Catégorie**<br>**C2**<br>Environ-<br>nement<br>premier,<br>habitat et<br>commerce|**Catégorie C3**<br>Environ-<br>nement<br>second,<br>industriel|**Catégorie C1**<br>Environnement<br>premier,<br>habitat et<br>commerce|**Catégorie C2**<br>Environnement<br>premier, habitat et<br>commerce|**Catégorie C3**<br>Environnement<br>premier, habitat et<br>commerce|
-|**H2**||||||||
-|FC 302|90-500 kW<br>380-500 V|Non|Non|150 m<br>(492 pi)|Non|Non|Oui|
-|**H4**|90-710 kW<br>525-690 V|Non|Non|150 m<br>(492 pi)|Non|Non|Oui|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Filtre de type RFI</strong></th><th></th><th colspan="3"><strong>Émission transmise</strong></th><th colspan="3"><strong>Émission par rayonnement</strong></th></tr>
+<tr><td rowspan="2"><strong>Normes et exigences</strong></td><td><strong>la norme EN 55011</strong></td><td><strong>Classe B</strong> Habitat, commerce et industrie légère</td><td><strong>Classe A groupe 1</strong> Environ-nement industriel</td><td><strong>Classe A groupe 2</strong> Environ-nement industriel</td><td><strong>Classe B</strong> Habitat, commerce et industrie légère</td><td><strong>Classe A groupe 1</strong> Environnement industriel</td><td><strong>Classe A groupe 2</strong> Environnement industriel</td></tr>
+<tr><td><strong>EN/CEI 61800-3</strong></td><td><strong>Catégorie C1</strong> Environ-nement premier, habitat et commerce</td><td><strong>Catégorie C2</strong> Environ-nement premier, habitat et commerce</td><td><strong>Catégorie C3</strong> Environ-nement second, industriel</td><td><strong>Catégorie C1</strong> Environnement premier, habitat et commerce</td><td><strong>Catégorie C2</strong> Environnement premier, habitat et commerce</td><td><strong>Catégorie C3</strong> Environnement premier, habitat et commerce</td></tr>
+<tr><td colspan="8"><strong>H2</strong></td></tr>
+<tr><td rowspan="2">FC 302</td><td>90-500 kW 380-500 V</td><td>Non</td><td>Non</td><td>150 m (492 pi)</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td>90-710 kW 525-690 V</td><td>Non</td><td>Non</td><td>150 m (492 pi)</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td colspan="8"><strong>H4</strong></td></tr>
+</table>
+</div>
 
 <span id="page-189"></span>
 
-|**Filtre de type RFI**||**Émission transmise**|||**Émission par rayonnement**|||
-|---|---|---|---|---|---|---|---|
-|FC 302|90-500 kW|Non|150 m|150 m|Non|Oui|Oui|
-||380-500 V||(492 pi)|(492 pi)||||
-||90-710 kW<br>525-690 V|–|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Filtre de type RFI</strong></th><th></th><th colspan="3"><strong>Émission transmise</strong></th><th colspan="3"><strong>Émission par rayonnement</strong></th></tr>
+<tr><td rowspan="2">FC 302</td><td>90-500 kW 380-500 V</td><td>Non</td><td>150 m (492 pi)</td><td>150 m (492 pi)</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td>90-710 kW 525-690 V</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 10.41 Résultats des essais CEM (émission, immunité)**
 
@@ -89,25 +98,27 @@ Conformément à la norme produit CEM EN/CEI 61800-3:2004 pour les variateurs à
 
 Le variateur satisfait aux exigences CEM décrites dans la norme CEI/EN 61800-3 (2004)+AM1 (2011), catégorie C3, pour les équipements ayant un appel de courant supérieur à 100 A par phase, installé dans l’environnement second. Les essais de conformité sont réalisés avec un câble de moteur blindé de 150 m (492 pi).
 
-|**Catégorie**<br>**(EN 61800-3)**|**Définition**|**Émission transmise**<br>**(EN 55011)**|
-|---|---|---|
-|C1|Environnement premier (habitat et commerce) avec une tension d’alimentation<br>inférieure à 1 000 V.|Classe B|
-|C2|Environnement premier (habitat et commerce) avec une tension d’alimentation<br>inférieure à 1 000 V, qui n’est ni enfichable ni amovible, et dans lequel il est prévu<br>que le système soit installé ou mis en service par un professionnel.|Classe A groupe 1|
-|C3|Environnement second (industriel) avec une tension d’alimentation inférieure à<br>1 000 V.|Classe A groupe 2|
-|C4|Environnement second avec les éléments suivants :<br>**•** <sup>tension d’alimentation supérieure ou égale à 1 000 V ;</sup><br>**•** <sup>courant nominal supérieur ou égal à 400 A ;</sup><br>**•** <sup>à utiliser dans des systèmes complexes.</sup>|Aucune limite.<br>Un plan CEM doit être effectué.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie (EN 61800-3)</strong></th><th><strong>Déﬁnition</strong></th><th><strong>Émission transmise</strong><br><strong>(EN 55011)</strong></th></tr>
+<tr><td>C1</td><td>Environnement premier (habitat et commerce) avec une tension d’alimentation inférieure à 1 000 V.</td><td>Classe B</td></tr>
+<tr><td>C2</td><td>Environnement premier (habitat et commerce) avec une tension d’alimentation inférieure à 1 000 V, qui n’est ni enﬁchable ni amovible, et dans lequel il est prévu que le système soit installé ou mis en service par un professionnel.</td><td>Classe A groupe 1</td></tr>
+<tr><td>C3</td><td>Environnement second (industriel) avec une tension d’alimentation inférieure à<br>1 000 V.</td><td>Classe A groupe 2</td></tr>
+<tr><td>C4</td><td>Environnement second avec les éléments suivants :<br><strong>•</strong> <sup>tension d’alimentation supérieure ou égale à 1 000 V ;</sup><br><strong>•</strong> <sup>courant nominal supérieur ou égal à 400 A ;</sup><br><strong>•</strong> <sup>à utiliser dans des systèmes complexes.</sup></td><td>Aucune limite.<br>Un plan CEM doit être eﬀectué.</td></tr>
+</table>
+</div>
 
 **Tableau 10.42 Conditions d’émission**
 
 Lorsque les normes d’émissions génériques sont utilisées, les variateurs doivent être conformes aux limites indiquées dans le Tableau 10.43.
 
-|**Environnement**|**Norme générique**|**Condition d’émission par conduction**|
-|---|---|---|
-|||**selon les limites indiquées dans la**|
-|||**norme EN 55011**|
-|Environnement premier|Norme EN/CEI 61000-6-3 concernant les émissions dans les|Classe B|
-|(habitat et commerce)|environnements résidentiels, commerciaux et de l’industrie légère.||
-|Environnement second|Norme EN/CEI 61000-6-4 concernant les émissions dans les|Classe A groupe 1|
-|(environnement industriel)|environnements industriels.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environnement</strong></th><th><strong>Norme générique</strong></th><th><strong>Condition d’émission par conduction selon les limites indiquées dans la norme EN 55011</strong></th></tr>
+<tr><td>Environnement premier (habitat et commerce)</td><td>Norme EN/CEI 61000-6-3 concernant les émissions dans les environnements résidentiels, commerciaux et de l’industrie légère.</td><td>Classe B</td></tr>
+<tr><td>Environnement second (environnement industriel)</td><td>Norme EN/CEI 61000-6-4 concernant les émissions dans les environnements industriels.</td><td>Classe A groupe 1</td></tr>
+</table>
+</div>
 
 **Tableau 10.43 Limites de la norme générique d’émission**
 
@@ -129,20 +140,23 @@ Pour documenter l'immunité contre les rafales transitoires, les essais suivants
 
 - **EN 61000-4-6 (CEI 61000-4-6) :** mode commun RF. simulation de l'influence d'équipement de transmission connecté par des câbles de raccordement.
 
-|**Norme de base**|**Salves**<br>**CEI 61000-4-4**|**Surtension**<br>**CEI 61000-4-5**|**Décharge**<br>**électro-**<br>**statique**<br>**CEI**<br>**61000-4-2**|**Champ**<br>**électromagnétique par**<br>**rayonnement**<br>**CEI 61000-4-3**|**Tension mode**<br>**commun RF**<br>**CEI 61000-4-6**|
-|---|---|---|---|---|---|
-|**Critère d'acceptation**|**B**|**B**|**B**|**A**|**A**|
-|Bus|4 kV CM|2 kV/2ΩDM<br>4 kV/12ΩCM|–|–|10 VRMS|
-|Moteur|4 kV CM|4 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Frein|4 kV CM|4 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Répartition de la charge|4 kV CM|4 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Fils de commande|2 kV CM|2 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Bus standard|2 kV CM|2 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Fils du relais|2 kV CM|2 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Options d'application/bus|2 kV CM|2 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Câble LCP|2 kV CM|2 kV/2Ω<sup>1)</sup>|–|–|10 VRMS|
-|Alimentation externe 24 V<br>CC|2 V CM|0,5 kV/2ΩDM<br>1 kV/12ΩCM|–|–|10 VRMS|
-|Boîtier|–|–|8 kV AD<br>6 kV CD|10 V/m|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Norme de base</strong></th><th><strong>Salves</strong><br><strong>CEI 61000-4-4</strong></th><th><strong>Surtension CEI 61000-4-5</strong></th><th><strong>Décharge électro-statique CEI 61000-4-2</strong></th><th><strong>Champ électromagnétique par rayonnement</strong><br><strong>CEI 61000-4-3</strong></th><th><strong>Tension mode commun RF CEI 61000-4-6</strong></th></tr>
+<tr><td><strong>Critère d'acceptation</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>A</strong></td><td><strong>A</strong></td></tr>
+<tr><td>Bus</td><td>4 kV CM</td><td>2 kV/2 Ω DM<br>4 kV/12 Ω CM</td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Moteur</td><td>4 kV CM</td><td>4 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Frein</td><td>4 kV CM</td><td>4 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Répartition de la charge</td><td>4 kV CM</td><td>4 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Fils de commande</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Bus standard</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Fils du relais</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Options d'application/bus</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Câble LCP</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Alimentation externe 24 V CC</td><td>2 V CM</td><td>0,5 kV/2 Ω DM 1 kV/12 Ω CM</td><td>–</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Boîtier</td><td>–</td><td>–</td><td>8 kV AD 6 kV CD</td><td>10 V/m</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 10.44 Schéma d'immunité CEM, plage de tension : 380-480/500 V, 525-600 V, 525-690 V**
 

@@ -89,74 +89,89 @@ The current rating tables show the ratings of the system modules at relevant vol
 
 **Figure 147: High Overload in the System Modules**
 
-|1<br>Drive current|2<br>Start current, Imax|
-|---|---|
-|3<br>Short-term low overload current, IH-OL|4<br>Nominal current with high overload (150%), IH|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Drive current</td><td>2</td><td>Start current, Imax</td></tr>
+<tr><td>3</td><td>Short-term low overload current, IH-OL</td><td>4</td><td>Nominal current with high overload (150%), IH</td></tr>
+</table>
+</div>
 
 ## 10.6.2 Current Ratings for NFE Module, 400 V AC
 
 **Table 73: Current Ratings for NFE Module, 400 V AC**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3N05-730A|NR11|506|746|730|605|854|451|374|
-|iC7-60SA3N05-869A|NR11|603|886|869|720|1013|537|445|
-|iC7-60SA3N05-1094|NR11|758|1117|1094|908|1280|676|562|
-|iC7-60SA3N05-1420|2xNR11|984|1450|1420|1180|1660|877|730|
-|iC7-60SA3N05-1600|2xNR11|1109|1634|1600|1330|1871|989|822|
-|iC7-60SA3N05-2090|2xNR11|1448|2134|2090|1730|2443|1291|1070|
-|iC7-60SA3N05-2450|3xNR11|1698|2501|2450|2030|2863|1514|1255|
-|iC7-60SA3N05-3130|3xNR11|2169|3196|3130|2600|3658|1934|1607|
-|iC7-60SA3N05-4170|4xNR11|2890|4257|4170|3460|4873|2577|2139|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3N05-730A</td><td>NR11</td><td>506</td><td>746</td><td>730</td><td>605</td><td>854</td><td>451</td><td>374</td></tr>
+<tr><td>iC7-60SA3N05-869A</td><td>NR11</td><td>603</td><td>886</td><td>869</td><td>720</td><td>1013</td><td>537</td><td>445</td></tr>
+<tr><td>iC7-60SA3N05-1094</td><td>NR11</td><td>758</td><td>1117</td><td>1094</td><td>908</td><td>1280</td><td>676</td><td>562</td></tr>
+<tr><td>iC7-60SA3N05-1420</td><td>2xNR11</td><td>984</td><td>1450</td><td>1420</td><td>1180</td><td>1660</td><td>877</td><td>730</td></tr>
+<tr><td>iC7-60SA3N05-1600</td><td>2xNR11</td><td>1109</td><td>1634</td><td>1600</td><td>1330</td><td>1871</td><td>989</td><td>822</td></tr>
+<tr><td>iC7-60SA3N05-2090</td><td>2xNR11</td><td>1448</td><td>2134</td><td>2090</td><td>1730</td><td>2443</td><td>1291</td><td>1070</td></tr>
+<tr><td>iC7-60SA3N05-2450</td><td>3xNR11</td><td>1698</td><td>2501</td><td>2450</td><td>2030</td><td>2863</td><td>1514</td><td>1255</td></tr>
+<tr><td>iC7-60SA3N05-3130</td><td>3xNR11</td><td>2169</td><td>3196</td><td>3130</td><td>2600</td><td>3658</td><td>1934</td><td>1607</td></tr>
+<tr><td>iC7-60SA3N05-4170</td><td>4xNR11</td><td>2890</td><td>4257</td><td>4170</td><td>3460</td><td>4873</td><td>2577</td><td>2139</td></tr>
+</table>
+</div>
 
 <span id="page-177"></span>
 
 **Table 73: Current Ratings for NFE Module, 400 V AC -** (continued)
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3N05-5210|5xNR11|3610|5319|5210|4330|6088|3219|2676|
-|iC7-60SA3N05-6260|6xNR11|4338|6391|6260|5200|7313|3868|3214|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3N05-5210</td><td>5xNR11</td><td>3610</td><td>5319</td><td>5210</td><td>4330</td><td>6088</td><td>3219</td><td>2676</td></tr>
+<tr><td>iC7-60SA3N05-6260</td><td>6xNR11</td><td>4338</td><td>6391</td><td>6260</td><td>5200</td><td>7313</td><td>3868</td><td>3214</td></tr>
+</table>
+</div>
 
 ## 10.6.3 Current Ratings for NFE Module, UL 480 V AC
 
 **Table 74: Current Ratings for NFE Module, UL 480 V AC**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH[kW]**|
-|iC7-60SA3N05-730A|NR11|607|746|730|605|854|541|449|
-|iC7-60SA3N05-869A|NR11|723|886|869|720|1014|644|534|
-|iC7-60SA3N05-1094|NR11|910|1117|1094|908|1280|811|674|
-|iC7-60SA3N05-1420|2xNR11|1181|1450|1420|1180|1659|1053|875|
-|iC7-60SA3N05-1600|2xNR11|1331|1637|1600|1330|1874|1186|987|
-|iC7-60SA3N05-2090|2xNR11|1738|2134|2090|1730|2442|1550|1283|
-|iC7-60SA3N05-2450|3xNR11|2037|2501|2450|2030|2863|1817|1506|
-|iC7-60SA3N05-3130|3xNR11|2603|3196|3130|2600|3658|2321|1928|
-|iC7-60SA3N05-4170|4xNR11|3467|4257|4170|3460|4872|3092|2566|
-|iC7-60SA3N05-5210|5xNR11|4332|5319|5210|4330|6087|3863|3211|
-|iC7-60SA3N05-6260|6xNR11|5205|6391|6260|5200|7314|4642|3856|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH[kW]</strong></td></tr>
+<tr><td>iC7-60SA3N05-730A</td><td>NR11</td><td>607</td><td>746</td><td>730</td><td>605</td><td>854</td><td>541</td><td>449</td></tr>
+<tr><td>iC7-60SA3N05-869A</td><td>NR11</td><td>723</td><td>886</td><td>869</td><td>720</td><td>1014</td><td>644</td><td>534</td></tr>
+<tr><td>iC7-60SA3N05-1094</td><td>NR11</td><td>910</td><td>1117</td><td>1094</td><td>908</td><td>1280</td><td>811</td><td>674</td></tr>
+<tr><td>iC7-60SA3N05-1420</td><td>2xNR11</td><td>1181</td><td>1450</td><td>1420</td><td>1180</td><td>1659</td><td>1053</td><td>875</td></tr>
+<tr><td>iC7-60SA3N05-1600</td><td>2xNR11</td><td>1331</td><td>1637</td><td>1600</td><td>1330</td><td>1874</td><td>1186</td><td>987</td></tr>
+<tr><td>iC7-60SA3N05-2090</td><td>2xNR11</td><td>1738</td><td>2134</td><td>2090</td><td>1730</td><td>2442</td><td>1550</td><td>1283</td></tr>
+<tr><td>iC7-60SA3N05-2450</td><td>3xNR11</td><td>2037</td><td>2501</td><td>2450</td><td>2030</td><td>2863</td><td>1817</td><td>1506</td></tr>
+<tr><td>iC7-60SA3N05-3130</td><td>3xNR11</td><td>2603</td><td>3196</td><td>3130</td><td>2600</td><td>3658</td><td>2321</td><td>1928</td></tr>
+<tr><td>iC7-60SA3N05-4170</td><td>4xNR11</td><td>3467</td><td>4257</td><td>4170</td><td>3460</td><td>4872</td><td>3092</td><td>2566</td></tr>
+<tr><td>iC7-60SA3N05-5210</td><td>5xNR11</td><td>4332</td><td>5319</td><td>5210</td><td>4330</td><td>6087</td><td>3863</td><td>3211</td></tr>
+<tr><td>iC7-60SA3N05-6260</td><td>6xNR11</td><td>5205</td><td>6391</td><td>6260</td><td>5200</td><td>7314</td><td>4642</td><td>3856</td></tr>
+</table>
+</div>
 
 ## 10.6.4 Current Ratings for NFE Module, 500 V AC
 
 **Table 75: Current Ratings for NFE Module, 500 V AC**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH[kW]**|
-|iC7-60SA3N05-730A|NR11|633|746|730|605|854|564|468|
-|iC7-60SA3N05-869A|NR11|753|886|869|720|1014|671|557|
-|iC7-60SA3N05-1094|NR11|948|1117|1094|908|1279|845|702|
-|iC7-60SA3N05-1420|2xNR11|1230|1447|1420|1180|1657|1097|912|
-|iC7-60SA3N05-1600|2xNR11|1386|1634|1600|1330|1870|1236|1028|
-|iC7-60SA3N05-2090|2xNR11|1810|2134|2090|1730|2442|1614|1337|
-|iC7-60SA3N05-2450|3xNR11|2122|2501|2450|2030|2863|1892|1568|
-|iC7-60SA3N05-3130|3xNR11|2711|3196|3130|2600|3657|2418|2009|
-|iC7-60SA3N05-4170|4xNR11|3612|4257|4170|3460|4872|3221|2673|
-|iC7-60SA3N05-5210|5xNR11|4512|5319|5210|4330|6086|4024|3345|
-|iC7-60SA3N05-6260|6xNR11|5422|6391|6260|5200|7313|4835|4017|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH[kW]</strong></td></tr>
+<tr><td>iC7-60SA3N05-730A</td><td>NR11</td><td>633</td><td>746</td><td>730</td><td>605</td><td>854</td><td>564</td><td>468</td></tr>
+<tr><td>iC7-60SA3N05-869A</td><td>NR11</td><td>753</td><td>886</td><td>869</td><td>720</td><td>1014</td><td>671</td><td>557</td></tr>
+<tr><td>iC7-60SA3N05-1094</td><td>NR11</td><td>948</td><td>1117</td><td>1094</td><td>908</td><td>1279</td><td>845</td><td>702</td></tr>
+<tr><td>iC7-60SA3N05-1420</td><td>2xNR11</td><td>1230</td><td>1447</td><td>1420</td><td>1180</td><td>1657</td><td>1097</td><td>912</td></tr>
+<tr><td>iC7-60SA3N05-1600</td><td>2xNR11</td><td>1386</td><td>1634</td><td>1600</td><td>1330</td><td>1870</td><td>1236</td><td>1028</td></tr>
+<tr><td>iC7-60SA3N05-2090</td><td>2xNR11</td><td>1810</td><td>2134</td><td>2090</td><td>1730</td><td>2442</td><td>1614</td><td>1337</td></tr>
+<tr><td>iC7-60SA3N05-2450</td><td>3xNR11</td><td>2122</td><td>2501</td><td>2450</td><td>2030</td><td>2863</td><td>1892</td><td>1568</td></tr>
+<tr><td>iC7-60SA3N05-3130</td><td>3xNR11</td><td>2711</td><td>3196</td><td>3130</td><td>2600</td><td>3657</td><td>2418</td><td>2009</td></tr>
+<tr><td>iC7-60SA3N05-4170</td><td>4xNR11</td><td>3612</td><td>4257</td><td>4170</td><td>3460</td><td>4872</td><td>3221</td><td>2673</td></tr>
+<tr><td>iC7-60SA3N05-5210</td><td>5xNR11</td><td>4512</td><td>5319</td><td>5210</td><td>4330</td><td>6086</td><td>4024</td><td>3345</td></tr>
+<tr><td>iC7-60SA3N05-6260</td><td>6xNR11</td><td>5422</td><td>6391</td><td>6260</td><td>5200</td><td>7313</td><td>4835</td><td>4017</td></tr>
+</table>
+</div>
 
 <span id="page-178"></span>
 
@@ -164,41 +179,47 @@ The current rating tables show the ratings of the system modules at relevant vol
 
 **Table 76: Current Ratings for NFE Module, 525 V AC**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH[kW]**|
-|iC7-60SA3N07-504A|NR11|459|515|504|420|590|409|341|
-|iC7-60SA3N07-605A|NR11|551|618|605|500|707|491|406|
-|iC7-60SA3N07-806A|NR11|733|823|806|670|943|654|544|
-|iC7-60SA3N07-1007|NR11|916|1028|1007|840|1177|817|682|
-|iC7-60SA3N07-1150|2xNR11|1046|1174|1150|950|1345|933|771|
-|iC7-60SA3N07-1500|2xNR11|1364|1532|1500|1250|1753|1217|1014|
-|iC7-60SA3N07-1960|2xNR11|1783|2001|1960|1630|2290|1590|1322|
-|iC7-60SA3N07-2300|3xNR11|2092|2348|2300|1900|2688|1866|1541|
-|iC7-60SA3N07-2900|3xNR11|2638|2961|2900|2400|3388|2352|1947|
-|iC7-60SA3N07-3850|4xNR11|3501|3931|3850|3200|4499|3123|2596|
-|iC7-60SA3N07-4800|5xNR11|4365|4900|4800|4000|5608|3893|3245|
-|iC7-60SA3N07-5750|6xNR11|5229|5870|5750|4750|6718|4664|3853|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH[kW]</strong></td></tr>
+<tr><td>iC7-60SA3N07-504A</td><td>NR11</td><td>459</td><td>515</td><td>504</td><td>420</td><td>590</td><td>409</td><td>341</td></tr>
+<tr><td>iC7-60SA3N07-605A</td><td>NR11</td><td>551</td><td>618</td><td>605</td><td>500</td><td>707</td><td>491</td><td>406</td></tr>
+<tr><td>iC7-60SA3N07-806A</td><td>NR11</td><td>733</td><td>823</td><td>806</td><td>670</td><td>943</td><td>654</td><td>544</td></tr>
+<tr><td>iC7-60SA3N07-1007</td><td>NR11</td><td>916</td><td>1028</td><td>1007</td><td>840</td><td>1177</td><td>817</td><td>682</td></tr>
+<tr><td>iC7-60SA3N07-1150</td><td>2xNR11</td><td>1046</td><td>1174</td><td>1150</td><td>950</td><td>1345</td><td>933</td><td>771</td></tr>
+<tr><td>iC7-60SA3N07-1500</td><td>2xNR11</td><td>1364</td><td>1532</td><td>1500</td><td>1250</td><td>1753</td><td>1217</td><td>1014</td></tr>
+<tr><td>iC7-60SA3N07-1960</td><td>2xNR11</td><td>1783</td><td>2001</td><td>1960</td><td>1630</td><td>2290</td><td>1590</td><td>1322</td></tr>
+<tr><td>iC7-60SA3N07-2300</td><td>3xNR11</td><td>2092</td><td>2348</td><td>2300</td><td>1900</td><td>2688</td><td>1866</td><td>1541</td></tr>
+<tr><td>iC7-60SA3N07-2900</td><td>3xNR11</td><td>2638</td><td>2961</td><td>2900</td><td>2400</td><td>3388</td><td>2352</td><td>1947</td></tr>
+<tr><td>iC7-60SA3N07-3850</td><td>4xNR11</td><td>3501</td><td>3931</td><td>3850</td><td>3200</td><td>4499</td><td>3123</td><td>2596</td></tr>
+<tr><td>iC7-60SA3N07-4800</td><td>5xNR11</td><td>4365</td><td>4900</td><td>4800</td><td>4000</td><td>5608</td><td>3893</td><td>3245</td></tr>
+<tr><td>iC7-60SA3N07-5750</td><td>6xNR11</td><td>5229</td><td>5870</td><td>5750</td><td>4750</td><td>6718</td><td>4664</td><td>3853</td></tr>
+</table>
+</div>
 
 ## 10.6.6 Current Ratings for NFE Module, UL 600 V AC
 
 **Table 77: Current Ratings for NFE Module, UL 600 V AC**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH[kW]**|
-|iC7-60SA3N07-504A|NR11|524|515|504|420|589|468|390|
-|iC7-60SA3N07-605A|NR11|629|618|605|500|708|561|464|
-|iC7-60SA3N07-806A|NR11|838|823|806|670|942|748|622|
-|iC7-60SA3N07-1007|NR11|1047|1028|1007|840|1177|934|779|
-|iC7-60SA3N07-1150|2xNR11|1196|1174|1150|950|1345|1066|881|
-|iC7-60SA3N07-1500|2xNR11|1559|1532|1500|1250|1754|1391|1159|
-|iC7-60SA3N07-1960|2xNR11|2037|2001|1960|1630|2291|1817|1511|
-|iC7-60SA3N07-2300|3xNR11|2391|2348|2300|1900|2688|2132|1762|
-|iC7-60SA3N07-2900|3xNR11|3014|2961|2900|2400|3388|2688|2225|
-|iC7-60SA3N07-3850|4xNR11|4002|3931|3850|3200|4498|3569|2967|
-|iC7-60SA3N07-4800|5xNR11|4989|4900|4800|4000|5608|4450|3708|
-|iC7-60SA3N07-5750|6xNR11|5976|5870|5750|4750|6718|5330|4403|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH[kW]</strong></td></tr>
+<tr><td>iC7-60SA3N07-504A</td><td>NR11</td><td>524</td><td>515</td><td>504</td><td>420</td><td>589</td><td>468</td><td>390</td></tr>
+<tr><td>iC7-60SA3N07-605A</td><td>NR11</td><td>629</td><td>618</td><td>605</td><td>500</td><td>708</td><td>561</td><td>464</td></tr>
+<tr><td>iC7-60SA3N07-806A</td><td>NR11</td><td>838</td><td>823</td><td>806</td><td>670</td><td>942</td><td>748</td><td>622</td></tr>
+<tr><td>iC7-60SA3N07-1007</td><td>NR11</td><td>1047</td><td>1028</td><td>1007</td><td>840</td><td>1177</td><td>934</td><td>779</td></tr>
+<tr><td>iC7-60SA3N07-1150</td><td>2xNR11</td><td>1196</td><td>1174</td><td>1150</td><td>950</td><td>1345</td><td>1066</td><td>881</td></tr>
+<tr><td>iC7-60SA3N07-1500</td><td>2xNR11</td><td>1559</td><td>1532</td><td>1500</td><td>1250</td><td>1754</td><td>1391</td><td>1159</td></tr>
+<tr><td>iC7-60SA3N07-1960</td><td>2xNR11</td><td>2037</td><td>2001</td><td>1960</td><td>1630</td><td>2291</td><td>1817</td><td>1511</td></tr>
+<tr><td>iC7-60SA3N07-2300</td><td>3xNR11</td><td>2391</td><td>2348</td><td>2300</td><td>1900</td><td>2688</td><td>2132</td><td>1762</td></tr>
+<tr><td>iC7-60SA3N07-2900</td><td>3xNR11</td><td>3014</td><td>2961</td><td>2900</td><td>2400</td><td>3388</td><td>2688</td><td>2225</td></tr>
+<tr><td>iC7-60SA3N07-3850</td><td>4xNR11</td><td>4002</td><td>3931</td><td>3850</td><td>3200</td><td>4498</td><td>3569</td><td>2967</td></tr>
+<tr><td>iC7-60SA3N07-4800</td><td>5xNR11</td><td>4989</td><td>4900</td><td>4800</td><td>4000</td><td>5608</td><td>4450</td><td>3708</td></tr>
+<tr><td>iC7-60SA3N07-5750</td><td>6xNR11</td><td>5976</td><td>5870</td><td>5750</td><td>4750</td><td>6718</td><td>5330</td><td>4403</td></tr>
+</table>
+</div>
 
 <span id="page-179"></span>
 
@@ -206,87 +227,99 @@ The current rating tables show the ratings of the system modules at relevant vol
 
 **Table 78: Current Ratings for NFE Module, 690 V AC**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH[kW]**|
-|iC7-60SA3N07-504A|NR11|603|515|504|420|590|538|448|
-|iC7-60SA3N07-605A|NR11|724|618|605|500|708|645|533|
-|iC7-60SA3N07-806A|NR11|964|823|806|670|942|860|715|
-|iC7-60SA3N07-1007|NR11|1204|1028|1007|840|1177|1074|896|
-|iC7-60SA3N07-1150|2xNR11|1375|1174|1150|950|1345|1226|1013|
-|iC7-60SA3N07-1500|2xNR11|1793|1532|1500|1250|1754|1599|1333|
-|iC7-60SA3N07-1960|2xNR11|2343|2001|1960|1630|2290|2090|1738|
-|iC7-60SA3N07-2300|3xNR11|2749|2348|2300|1900|2688|2452|2026|
-|iC7-60SA3N07-2900|3xNR11|3466|2961|2900|2400|3389|3092|2559|
-|iC7-60SA3N07-3850|4xNR11|4602|3931|3850|3200|4499|4104|3411|
-|iC7-60SA3N07-4800|5xNR11|5737|4900|4800|4000|5608|5117|4264|
-|iC7-60SA3N07-5750|6xNR11|6872|5870|5750|4750|6718|6130|5064|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH[kW]</strong></td></tr>
+<tr><td>iC7-60SA3N07-504A</td><td>NR11</td><td>603</td><td>515</td><td>504</td><td>420</td><td>590</td><td>538</td><td>448</td></tr>
+<tr><td>iC7-60SA3N07-605A</td><td>NR11</td><td>724</td><td>618</td><td>605</td><td>500</td><td>708</td><td>645</td><td>533</td></tr>
+<tr><td>iC7-60SA3N07-806A</td><td>NR11</td><td>964</td><td>823</td><td>806</td><td>670</td><td>942</td><td>860</td><td>715</td></tr>
+<tr><td>iC7-60SA3N07-1007</td><td>NR11</td><td>1204</td><td>1028</td><td>1007</td><td>840</td><td>1177</td><td>1074</td><td>896</td></tr>
+<tr><td>iC7-60SA3N07-1150</td><td>2xNR11</td><td>1375</td><td>1174</td><td>1150</td><td>950</td><td>1345</td><td>1226</td><td>1013</td></tr>
+<tr><td>iC7-60SA3N07-1500</td><td>2xNR11</td><td>1793</td><td>1532</td><td>1500</td><td>1250</td><td>1754</td><td>1599</td><td>1333</td></tr>
+<tr><td>iC7-60SA3N07-1960</td><td>2xNR11</td><td>2343</td><td>2001</td><td>1960</td><td>1630</td><td>2290</td><td>2090</td><td>1738</td></tr>
+<tr><td>iC7-60SA3N07-2300</td><td>3xNR11</td><td>2749</td><td>2348</td><td>2300</td><td>1900</td><td>2688</td><td>2452</td><td>2026</td></tr>
+<tr><td>iC7-60SA3N07-2900</td><td>3xNR11</td><td>3466</td><td>2961</td><td>2900</td><td>2400</td><td>3389</td><td>3092</td><td>2559</td></tr>
+<tr><td>iC7-60SA3N07-3850</td><td>4xNR11</td><td>4602</td><td>3931</td><td>3850</td><td>3200</td><td>4499</td><td>4104</td><td>3411</td></tr>
+<tr><td>iC7-60SA3N07-4800</td><td>5xNR11</td><td>5737</td><td>4900</td><td>4800</td><td>4000</td><td>5608</td><td>5117</td><td>4264</td></tr>
+<tr><td>iC7-60SA3N07-5750</td><td>6xNR11</td><td>6872</td><td>5870</td><td>5750</td><td>4750</td><td>6718</td><td>6130</td><td>5064</td></tr>
+</table>
+</div>
 
 ## 10.6.8 Current Ratings for Regenerative AFE Module, 400 V AC (465–650 V DC)
 
 **Table 79: Current Ratings for Regenerative AFE Module, 400 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL  [kVA]**|**IN  [A]**|**IL  [A]**|**IH  [A]**|**IN-DC [A]**|**PL  [kW]**|**PH  [kW]**|
-|iC7-60SA3A05-317A|AM10/|220|324|317|263|371|216|179|
-|iC7-60SA3A05-400A|AR10|278|409|400|327|469|272|223|
-|iC7-60SA3A05-514A||357|525|514|426|602|349|290|
-|iC7-60SA3A05-580A|AM11/|402|593|580|464|677|394|316|
-|iC7-60SA3A05-650A|AR11|451|664|650|525|760|442|357|
-|iC7-60SA3A05-730A||506|746|730|591|852|496|402|
-|iC7-60SA3A05-816A||566|833|816|678|953|555|461|
-|iC7-60SA3A05-920A|2 x AM10/|638|940|920|735|1075|625|500|
-|iC7-60SA3A05-1030|AR10|714|1052|1030|850|1203|700|578|
-|iC7-60SA3A05-1210|2 x AM11/|839|1236|1210|980|1413|822|666|
-|iC7-60SA3A05-1410|AR11|977|1440|1410|1140|1647|958|775|
-|iC7-60SA3A05-1630||1130|1664|1630|1360|1903|1107|924|
-|iC7-60SA3A05-1860|3 x AM11/|1289|1899|1860|1575|2172|1263|1070|
-|iC7-60SA3A05-2120|AR11|1469|2165|2120|1838|2475|1440|1248|
-|iC7-60SA3A05-2450||1698|2501|2450|2030|2861|1664|1379|
-|iC7-60SA3A05-2800|4 x AM11/|1940|2859|2800|2231|3268|1902|1515|
-|iC7-60SA3A05-3270|AR11|2266|3338|3270|2710|3817|2221|1840|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A05-317A</td><td rowspan="3">AM10/AR10</td><td>220</td><td>324</td><td>317</td><td>263</td><td>371</td><td>216</td><td>179</td></tr>
+<tr><td>iC7-60SA3A05-400A</td><td>278</td><td>409</td><td>400</td><td>327</td><td>469</td><td>272</td><td>223</td></tr>
+<tr><td>iC7-60SA3A05-514A</td><td>357</td><td>525</td><td>514</td><td>426</td><td>602</td><td>349</td><td>290</td></tr>
+<tr><td>iC7-60SA3A05-580A</td><td rowspan="4">AM11/AR11</td><td>402</td><td>593</td><td>580</td><td>464</td><td>677</td><td>394</td><td>316</td></tr>
+<tr><td>iC7-60SA3A05-650A</td><td>451</td><td>664</td><td>650</td><td>525</td><td>760</td><td>442</td><td>357</td></tr>
+<tr><td>iC7-60SA3A05-730A</td><td>506</td><td>746</td><td>730</td><td>591</td><td>852</td><td>496</td><td>402</td></tr>
+<tr><td>iC7-60SA3A05-816A</td><td>566</td><td>833</td><td>816</td><td>678</td><td>953</td><td>555</td><td>461</td></tr>
+<tr><td>iC7-60SA3A05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>638</td><td>940</td><td>920</td><td>735</td><td>1075</td><td>625</td><td>500</td></tr>
+<tr><td>iC7-60SA3A05-1030</td><td>714</td><td>1052</td><td>1030</td><td>850</td><td>1203</td><td>700</td><td>578</td></tr>
+<tr><td>iC7-60SA3A05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>839</td><td>1236</td><td>1210</td><td>980</td><td>1413</td><td>822</td><td>666</td></tr>
+<tr><td>iC7-60SA3A05-1410</td><td>977</td><td>1440</td><td>1410</td><td>1140</td><td>1647</td><td>958</td><td>775</td></tr>
+<tr><td>iC7-60SA3A05-1630</td><td>1130</td><td>1664</td><td>1630</td><td>1360</td><td>1903</td><td>1107</td><td>924</td></tr>
+<tr><td>iC7-60SA3A05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1289</td><td>1899</td><td>1860</td><td>1575</td><td>2172</td><td>1263</td><td>1070</td></tr>
+<tr><td>iC7-60SA3A05-2120</td><td>1469</td><td>2165</td><td>2120</td><td>1838</td><td>2475</td><td>1440</td><td>1248</td></tr>
+<tr><td>iC7-60SA3A05-2450</td><td>1698</td><td>2501</td><td>2450</td><td>2030</td><td>2861</td><td>1664</td><td>1379</td></tr>
+<tr><td>iC7-60SA3A05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>1940</td><td>2859</td><td>2800</td><td>2231</td><td>3268</td><td>1902</td><td>1515</td></tr>
+<tr><td>iC7-60SA3A05-3270</td><td>2266</td><td>3338</td><td>3270</td><td>2710</td><td>3817</td><td>2221</td><td>1840</td></tr>
+</table>
+</div>
 
 ![](../_img/p0179-07.png){width=720px}
 
 <span id="page-180"></span>
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL  [kVA]**|**IN  [A]**|**IL  [A]**|**IH  [A]**|**IN-DC [A]**|**PL  [kW]**|**PH  [kW]**|
-|iC7-60SA3A05-3650|5 x AM11/|2529|3726|3650|2888|4260|2479|1961|
-|iC7-60SA3A05-4080|AR11|2827|4165|4080|3390|4761|2771|2302|
-|iC7-60SA3A05-4500|6 x AM11/|3118|4594|4500|3544|5251|3056|2407|
-|iC7-60SA3A05-4900|AR11|3395|5002|4900|4070|5719|3327|2764|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2529</td><td>3726</td><td>3650</td><td>2888</td><td>4260</td><td>2479</td><td>1961</td></tr>
+<tr><td>iC7-60SA3A05-4080</td><td>2827</td><td>4165</td><td>4080</td><td>3390</td><td>4761</td><td>2771</td><td>2302</td></tr>
+<tr><td>iC7-60SA3A05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3118</td><td>4594</td><td>4500</td><td>3544</td><td>5251</td><td>3056</td><td>2407</td></tr>
+<tr><td>iC7-60SA3A05-4900</td><td>3395</td><td>5002</td><td>4900</td><td>4070</td><td>5719</td><td>3327</td><td>2764</td></tr>
+</table>
+</div>
 
 ## 10.6.9 Current Ratings for Regenerative AFE Module, UL 480 V AC (650–740 V DC)
 
 **Table 80: Current Ratings for Regenerative AFE Module, UL 480 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A05-317A|AM10/|257|316|309|256|361|252|209|
-|iC7-60SA3A05-400A|AR10|316|388|380|298|445|310|243|
-|iC7-60SA3A05-514A||385|473|463|385|542|378|314|
-|iC7-60SA3A05-580A|AM11/|433|531|520|424|608|424|346|
-|iC7-60SA3A05-650A|AR11|487|598|585|470|684|477|383|
-|iC7-60SA3A05-730A||541|664|650|511|759|530|417|
-|iC7-60SA3A05-816A||608|747|731|607|853|596|495|
-|iC7-60SA3A05-920A|2 x AM10/|686|843|825|639|964|673|521|
-|iC7-60SA3A05-1030|AR10|774|950|930|770|1086|758|628|
-|iC7-60SA3A05-1210|2 x AM11/|898|1103|1080|880|1262|880|717|
-|iC7-60SA3A05-1410|AR11|1040|1276|1250|1030|1460|1019|840|
-|iC7-60SA3A05-1630||1214|1491|1460|1210|1705|1190|986|
-|iC7-60SA3A05-1860|3 x AM11/|1389|1705|1670|1363|1949|1361|1111|
-|iC7-60SA3A05-2120|AR11|1588|1950|1910|1533|2230|1557|1250|
-|iC7-60SA3A05-2450||1821|2236|2190|1820|2557|1785|1483|
-|iC7-60SA3A05-2800|4 x AM11/|2087|2563|2510|1874|2930|2046|1527|
-|iC7-60SA3A05-3270|AR11|2428|2981|2920|2430|3408|2380|1980|
-|iC7-60SA3A05-3650|5 x AM11/|2736|3359|3290|2726|3840|2681|2222|
-|iC7-60SA3A05-4080|AR11|3035|3726|3650|3030|4260|2974|2469|
-|iC7-60SA3A05-4500|6 x AM11/|3334|4094|4010|3152|4681|3268|2569|
-|iC7-60SA3A05-4900|AR11|3650|4482|4390|3640|5124|3577|2966|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A05-317A</td><td rowspan="3">AM10/AR10</td><td>257</td><td>316</td><td>309</td><td>256</td><td>361</td><td>252</td><td>209</td></tr>
+<tr><td>iC7-60SA3A05-400A</td><td>316</td><td>388</td><td>380</td><td>298</td><td>445</td><td>310</td><td>243</td></tr>
+<tr><td>iC7-60SA3A05-514A</td><td>385</td><td>473</td><td>463</td><td>385</td><td>542</td><td>378</td><td>314</td></tr>
+<tr><td>iC7-60SA3A05-580A</td><td rowspan="4">AM11/AR11</td><td>433</td><td>531</td><td>520</td><td>424</td><td>608</td><td>424</td><td>346</td></tr>
+<tr><td>iC7-60SA3A05-650A</td><td>487</td><td>598</td><td>585</td><td>470</td><td>684</td><td>477</td><td>383</td></tr>
+<tr><td>iC7-60SA3A05-730A</td><td>541</td><td>664</td><td>650</td><td>511</td><td>759</td><td>530</td><td>417</td></tr>
+<tr><td>iC7-60SA3A05-816A</td><td>608</td><td>747</td><td>731</td><td>607</td><td>853</td><td>596</td><td>495</td></tr>
+<tr><td>iC7-60SA3A05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>686</td><td>843</td><td>825</td><td>639</td><td>964</td><td>673</td><td>521</td></tr>
+<tr><td>iC7-60SA3A05-1030</td><td>774</td><td>950</td><td>930</td><td>770</td><td>1086</td><td>758</td><td>628</td></tr>
+<tr><td>iC7-60SA3A05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>898</td><td>1103</td><td>1080</td><td>880</td><td>1262</td><td>880</td><td>717</td></tr>
+<tr><td>iC7-60SA3A05-1410</td><td>1040</td><td>1276</td><td>1250</td><td>1030</td><td>1460</td><td>1019</td><td>840</td></tr>
+<tr><td>iC7-60SA3A05-1630</td><td>1214</td><td>1491</td><td>1460</td><td>1210</td><td>1705</td><td>1190</td><td>986</td></tr>
+<tr><td>iC7-60SA3A05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1389</td><td>1705</td><td>1670</td><td>1363</td><td>1949</td><td>1361</td><td>1111</td></tr>
+<tr><td>iC7-60SA3A05-2120</td><td>1588</td><td>1950</td><td>1910</td><td>1533</td><td>2230</td><td>1557</td><td>1250</td></tr>
+<tr><td>iC7-60SA3A05-2450</td><td>1821</td><td>2236</td><td>2190</td><td>1820</td><td>2557</td><td>1785</td><td>1483</td></tr>
+<tr><td>iC7-60SA3A05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>2087</td><td>2563</td><td>2510</td><td>1874</td><td>2930</td><td>2046</td><td>1527</td></tr>
+<tr><td>iC7-60SA3A05-3270</td><td>2428</td><td>2981</td><td>2920</td><td>2430</td><td>3408</td><td>2380</td><td>1980</td></tr>
+<tr><td>iC7-60SA3A05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2736</td><td>3359</td><td>3290</td><td>2726</td><td>3840</td><td>2681</td><td>2222</td></tr>
+<tr><td>iC7-60SA3A05-4080</td><td>3035</td><td>3726</td><td>3650</td><td>3030</td><td>4260</td><td>2974</td><td>2469</td></tr>
+<tr><td>iC7-60SA3A05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3334</td><td>4094</td><td>4010</td><td>3152</td><td>4681</td><td>3268</td><td>2569</td></tr>
+<tr><td>iC7-60SA3A05-4900</td><td>3650</td><td>4482</td><td>4390</td><td>3640</td><td>5124</td><td>3577</td><td>2966</td></tr>
+</table>
+</div>
 
 <span id="page-181"></span>
 
@@ -294,218 +327,248 @@ The current rating tables show the ratings of the system modules at relevant vol
 
 **Table 81: Current Ratings for Regenerative AFE Module, 500 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A05-317A|AM10/|268|316|309|256|361|263|218|
-|iC7-60SA3A05-400A|AR10|330|388|380|298|445|323|253|
-|iC7-60SA3A05-514A||401|473|463|385|542|393|327|
-|iC7-60SA3A05-580A|AM11/|451|531|520|424|608|442|360|
-|iC7-60SA3A05-650A|AR11|507|598|585|470|683|497|399|
-|iC7-60SA3A05-730A||563|664|650|511|760|552|434|
-|iC7-60SA3A05-816A||634|747|731|607|854|621|516|
-|iC7-60SA3A05-920A|2 x AM10/|715|843|825|639|963|701|543|
-|iC7-60SA3A05-1030|AR10|806|950|930|770|1086|790|654|
-|iC7-60SA3A05-1210|2 x AM11/|936|1103|1080|880|1261|917|747|
-|iC7-60SA3A05-1410|AR11|1083|1276|1250|1030|1459|1061|875|
-|iC7-60SA3A05-1630||1265|1491|1460|1210|1704|1240|1027|
-|iC7-60SA3A05-1860|3 x AM11/|1447|1705|1670|1363|1949|1418|1157|
-|iC7-60SA3A05-2120|AR11|1655|1950|1910|1533|2229|1622|1302|
-|iC7-60SA3A05-2450||1897|2236|2190|1820|2557|1859|1545|
-|iC7-60SA3A05-2800|4 x AM11/|2174|2563|2510|1874|2930|2131|1591|
-|iC7-60SA3A05-3270|AR11|2529|2981|2920|2430|3408|2479|2063|
-|iC7-60SA3A05-3650|5 x AM11/|2850|3359|3290|2726|3840|2793|2314|
-|iC7-60SA3A05-4080|AR11|3161|3726|3650|3030|4260|3098|2572|
-|iC7-60SA3A05-4500|6 x AM11/|3473|4094|4010|3152|4681|3404|2676|
-|iC7-60SA3A05-4900|AR11|3802|4482|4390|3640|5124|3726|3090|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A05-317A</td><td rowspan="3">AM10/AR10</td><td>268</td><td>316</td><td>309</td><td>256</td><td>361</td><td>263</td><td>218</td></tr>
+<tr><td>iC7-60SA3A05-400A</td><td>330</td><td>388</td><td>380</td><td>298</td><td>445</td><td>323</td><td>253</td></tr>
+<tr><td>iC7-60SA3A05-514A</td><td>401</td><td>473</td><td>463</td><td>385</td><td>542</td><td>393</td><td>327</td></tr>
+<tr><td>iC7-60SA3A05-580A</td><td rowspan="4">AM11/AR11</td><td>451</td><td>531</td><td>520</td><td>424</td><td>608</td><td>442</td><td>360</td></tr>
+<tr><td>iC7-60SA3A05-650A</td><td>507</td><td>598</td><td>585</td><td>470</td><td>683</td><td>497</td><td>399</td></tr>
+<tr><td>iC7-60SA3A05-730A</td><td>563</td><td>664</td><td>650</td><td>511</td><td>760</td><td>552</td><td>434</td></tr>
+<tr><td>iC7-60SA3A05-816A</td><td>634</td><td>747</td><td>731</td><td>607</td><td>854</td><td>621</td><td>516</td></tr>
+<tr><td>iC7-60SA3A05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>715</td><td>843</td><td>825</td><td>639</td><td>963</td><td>701</td><td>543</td></tr>
+<tr><td>iC7-60SA3A05-1030</td><td>806</td><td>950</td><td>930</td><td>770</td><td>1086</td><td>790</td><td>654</td></tr>
+<tr><td>iC7-60SA3A05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>936</td><td>1103</td><td>1080</td><td>880</td><td>1261</td><td>917</td><td>747</td></tr>
+<tr><td>iC7-60SA3A05-1410</td><td>1083</td><td>1276</td><td>1250</td><td>1030</td><td>1459</td><td>1061</td><td>875</td></tr>
+<tr><td>iC7-60SA3A05-1630</td><td>1265</td><td>1491</td><td>1460</td><td>1210</td><td>1704</td><td>1240</td><td>1027</td></tr>
+<tr><td>iC7-60SA3A05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1447</td><td>1705</td><td>1670</td><td>1363</td><td>1949</td><td>1418</td><td>1157</td></tr>
+<tr><td>iC7-60SA3A05-2120</td><td>1655</td><td>1950</td><td>1910</td><td>1533</td><td>2229</td><td>1622</td><td>1302</td></tr>
+<tr><td>iC7-60SA3A05-2450</td><td>1897</td><td>2236</td><td>2190</td><td>1820</td><td>2557</td><td>1859</td><td>1545</td></tr>
+<tr><td>iC7-60SA3A05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>2174</td><td>2563</td><td>2510</td><td>1874</td><td>2930</td><td>2131</td><td>1591</td></tr>
+<tr><td>iC7-60SA3A05-3270</td><td>2529</td><td>2981</td><td>2920</td><td>2430</td><td>3408</td><td>2479</td><td>2063</td></tr>
+<tr><td>iC7-60SA3A05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2850</td><td>3359</td><td>3290</td><td>2726</td><td>3840</td><td>2793</td><td>2314</td></tr>
+<tr><td>iC7-60SA3A05-4080</td><td>3161</td><td>3726</td><td>3650</td><td>3030</td><td>4260</td><td>3098</td><td>2572</td></tr>
+<tr><td>iC7-60SA3A05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3473</td><td>4094</td><td>4010</td><td>3152</td><td>4681</td><td>3404</td><td>2676</td></tr>
+<tr><td>iC7-60SA3A05-4900</td><td>3802</td><td>4482</td><td>4390</td><td>3640</td><td>5124</td><td>3726</td><td>3090</td></tr>
+</table>
+</div>
 
 ## 10.6.11 Current Ratings for Regenerative AFE Module, 525 V AC (640–900 V DC)
 
 **Table 82: Current Ratings for Regenerative AFE Module, 525 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A07-236A|AM10/|215|241|236|196|276|211|175|
-|iC7-60SA3A07-300A|AR10|273|307|300|249|351|268|222|
-|iC7-60SA3A07-334A||304|341|334|278|390|298|248|
-|iC7-60SA3A07-380A||346|388|380|316|444|339|282|
-|iC7-60SA3A07-425A|AM11/|387|434|425|353|497|379|315|
-|iC7-60SA3A07-475A|AR11|432|485|475|394|556|424|352|
-|iC7-60SA3A07-530A||482|542|530|440|620|473|393|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A07-236A</td><td rowspan="4">AM10/AR10</td><td>215</td><td>241</td><td>236</td><td>196</td><td>276</td><td>211</td><td>175</td></tr>
+<tr><td>iC7-60SA3A07-300A</td><td>273</td><td>307</td><td>300</td><td>249</td><td>351</td><td>268</td><td>222</td></tr>
+<tr><td>iC7-60SA3A07-334A</td><td>304</td><td>341</td><td>334</td><td>278</td><td>390</td><td>298</td><td>248</td></tr>
+<tr><td>iC7-60SA3A07-380A</td><td>346</td><td>388</td><td>380</td><td>316</td><td>444</td><td>339</td><td>282</td></tr>
+<tr><td>iC7-60SA3A07-425A</td><td rowspan="3">AM11/AR11</td><td>387</td><td>434</td><td>425</td><td>353</td><td>497</td><td>379</td><td>315</td></tr>
+<tr><td>iC7-60SA3A07-475A</td><td>432</td><td>485</td><td>475</td><td>394</td><td>556</td><td>424</td><td>352</td></tr>
+<tr><td>iC7-60SA3A07-530A</td><td>482</td><td>542</td><td>530</td><td>440</td><td>620</td><td>473</td><td>393</td></tr>
+</table>
+</div>
 
 <span id="page-182"></span>
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A07-595A|2 x AM10/|542|608|595|494|696|531|441|
-|iC7-60SA3A07-670A|AR10|610|684|670|556|783|598|496|
-|iC7-60SA3A07-760A||692|776|760|631|888|678|563|
-|iC7-60SA3A07-850A|2 x AM11/|773|868|850|706|993|758|630|
-|iC7-60SA3A07-945A|AR11|860|965|945|784|1104|843|699|
-|iC7-60SA3A07-1060||964|1083|1060|863|1238|945|770|
-|iC7-60SA3A07-1190|3 x AM11/|1083|1215|1190|988|1390|1061|881|
-|iC7-60SA3A07-1325|AR11|1205|1353|1325|1100|1547|1181|981|
-|iC7-60SA3A07-1590||1446|1624|1590|1295|1857|1417|1155|
-|iC7-60SA3A07-1780|4 x AM11/|1619|1817|1780|1477|2078|1587|1317|
-|iC7-60SA3A07-2120|AR11|1928|2165|2120|1725|2475|1890|1538|
-|iC7-60SA3A07-2380|5 x AM11/|2165|2430|2380|1975|2777|2121|1761|
-|iC7-60SA3A07-2650|AR11|2410|2706|2650|2160|3093|2362|1925|
-|iC7-60SA3A07-2970|6 x AM11/|2701|3032|2970|2465|3466|2647|2197|
-|iC7-60SA3A07-3180|AR11|2892|3247|3180|2590|3711|2834|2309|
-|iC7-60SA3A07-3350|7 x AM11/|3047|3420|3350|2781|3910|2986|2479|
-|iC7-60SA3A07-3710|AR11|3374|3788|3710|2988|4330|3307|2663|
-|iC7-60SA3A07-4000|8 x AM11/|3638|4084|4000|3320|4668|3565|2959|
-|iC7-60SA3A07-4240|AR11|3856|4329|4240|3403|4948|3779|3033|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A07-595A</td><td rowspan="3">2 x AM10/AR10</td><td>542</td><td>608</td><td>595</td><td>494</td><td>696</td><td>531</td><td>441</td></tr>
+<tr><td>iC7-60SA3A07-670A</td><td>610</td><td>684</td><td>670</td><td>556</td><td>783</td><td>598</td><td>496</td></tr>
+<tr><td>iC7-60SA3A07-760A</td><td>692</td><td>776</td><td>760</td><td>631</td><td>888</td><td>678</td><td>563</td></tr>
+<tr><td>iC7-60SA3A07-850A</td><td rowspan="3">2 x AM11/AR11</td><td>773</td><td>868</td><td>850</td><td>706</td><td>993</td><td>758</td><td>630</td></tr>
+<tr><td>iC7-60SA3A07-945A</td><td>860</td><td>965</td><td>945</td><td>784</td><td>1104</td><td>843</td><td>699</td></tr>
+<tr><td>iC7-60SA3A07-1060</td><td>964</td><td>1083</td><td>1060</td><td>863</td><td>1238</td><td>945</td><td>770</td></tr>
+<tr><td>iC7-60SA3A07-1190</td><td rowspan="3">3 x AM11/AR11</td><td>1083</td><td>1215</td><td>1190</td><td>988</td><td>1390</td><td>1061</td><td>881</td></tr>
+<tr><td>iC7-60SA3A07-1325</td><td>1205</td><td>1353</td><td>1325</td><td>1100</td><td>1547</td><td>1181</td><td>981</td></tr>
+<tr><td>iC7-60SA3A07-1590</td><td>1446</td><td>1624</td><td>1590</td><td>1295</td><td>1857</td><td>1417</td><td>1155</td></tr>
+<tr><td>iC7-60SA3A07-1780</td><td rowspan="2">4 x AM11/AR11</td><td>1619</td><td>1817</td><td>1780</td><td>1477</td><td>2078</td><td>1587</td><td>1317</td></tr>
+<tr><td>iC7-60SA3A07-2120</td><td>1928</td><td>2165</td><td>2120</td><td>1725</td><td>2475</td><td>1890</td><td>1538</td></tr>
+<tr><td>iC7-60SA3A07-2380</td><td rowspan="2">5 x AM11/AR11</td><td>2165</td><td>2430</td><td>2380</td><td>1975</td><td>2777</td><td>2121</td><td>1761</td></tr>
+<tr><td>iC7-60SA3A07-2650</td><td>2410</td><td>2706</td><td>2650</td><td>2160</td><td>3093</td><td>2362</td><td>1925</td></tr>
+<tr><td>iC7-60SA3A07-2970</td><td rowspan="2">6 x AM11/AR11</td><td>2701</td><td>3032</td><td>2970</td><td>2465</td><td>3466</td><td>2647</td><td>2197</td></tr>
+<tr><td>iC7-60SA3A07-3180</td><td>2892</td><td>3247</td><td>3180</td><td>2590</td><td>3711</td><td>2834</td><td>2309</td></tr>
+<tr><td>iC7-60SA3A07-3350</td><td rowspan="2">7 x AM11/AR11</td><td>3047</td><td>3420</td><td>3350</td><td>2781</td><td>3910</td><td>2986</td><td>2479</td></tr>
+<tr><td>iC7-60SA3A07-3710</td><td>3374</td><td>3788</td><td>3710</td><td>2988</td><td>4330</td><td>3307</td><td>2663</td></tr>
+<tr><td>iC7-60SA3A07-4000</td><td rowspan="2">8 x AM11/AR11</td><td>3638</td><td>4084</td><td>4000</td><td>3320</td><td>4668</td><td>3565</td><td>2959</td></tr>
+<tr><td>iC7-60SA3A07-4240</td><td>3856</td><td>4329</td><td>4240</td><td>3403</td><td>4948</td><td>3779</td><td>3033</td></tr>
+</table>
+</div>
 
 ## 10.6.12 Current Ratings for Regenerative AFE Module, UL 600 V AC (640–980 V DC)
 
 **Table 83: Current Ratings for Regenerative AFE Module, UL 600 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A07-236A|AM10/|246|241|236|196|277|241|200|
-|iC7-60SA3A07-300A|AR10|312|307|300|249|351|306|254|
-|iC7-60SA3A07-334A||348|341|334|278|391|341|284|
-|iC7-60SA3A07-380A||395|388|380|316|445|388|322|
-|iC7-60SA3A07-425A|AM11/|442|434|425|353|497|433|360|
-|iC7-60SA3A07-475A|AR11|494|485|475|394|555|484|402|
-|iC7-60SA3A07-530A||551|542|530|440|619|540|449|
-|iC7-60SA3A07-595A|2 x AM10/|619|608|595|494|695|606|504|
-|iC7-60SA3A07-670A|AR10|697|684|670|556|783|683|567|
-|iC7-60SA3A07-760A||790|776|760|631|888|775|643|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A07-236A</td><td rowspan="4">AM10/AR10</td><td>246</td><td>241</td><td>236</td><td>196</td><td>277</td><td>241</td><td>200</td></tr>
+<tr><td>iC7-60SA3A07-300A</td><td>312</td><td>307</td><td>300</td><td>249</td><td>351</td><td>306</td><td>254</td></tr>
+<tr><td>iC7-60SA3A07-334A</td><td>348</td><td>341</td><td>334</td><td>278</td><td>391</td><td>341</td><td>284</td></tr>
+<tr><td>iC7-60SA3A07-380A</td><td>395</td><td>388</td><td>380</td><td>316</td><td>445</td><td>388</td><td>322</td></tr>
+<tr><td>iC7-60SA3A07-425A</td><td rowspan="3">AM11/AR11</td><td>442</td><td>434</td><td>425</td><td>353</td><td>497</td><td>433</td><td>360</td></tr>
+<tr><td>iC7-60SA3A07-475A</td><td>494</td><td>485</td><td>475</td><td>394</td><td>555</td><td>484</td><td>402</td></tr>
+<tr><td>iC7-60SA3A07-530A</td><td>551</td><td>542</td><td>530</td><td>440</td><td>619</td><td>540</td><td>449</td></tr>
+<tr><td>iC7-60SA3A07-595A</td><td rowspan="3">2 x AM10/AR10</td><td>619</td><td>608</td><td>595</td><td>494</td><td>695</td><td>606</td><td>504</td></tr>
+<tr><td>iC7-60SA3A07-670A</td><td>697</td><td>684</td><td>670</td><td>556</td><td>783</td><td>683</td><td>567</td></tr>
+<tr><td>iC7-60SA3A07-760A</td><td>790</td><td>776</td><td>760</td><td>631</td><td>888</td><td>775</td><td>643</td></tr>
+</table>
+</div>
 
 <span id="page-183"></span>
 
 **Table 83: Current Ratings for Regenerative AFE Module, UL 600 V AC (at Nominal DC Voltage) -** (continued)
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A07-850A|2 x AM11/|884|868|850|706|993|866|720|
-|iC7-60SA3A07-945A|AR11|983|965|945|784|1104|963|799|
-|iC7-60SA3A07-1060||1102|1083|1060|863|1237|1080|879|
-|iC7-60SA3A07-1190|3 x AM11/|1237|1215|1190|988|1390|1212|1007|
-|iC7-60SA3A07-1325|AR11|1377|1353|1325|1100|1547|1350|1121|
-|iC7-60SA3A07-1590||1653|1624|1590|1295|1856|1620|1319|
-|iC7-60SA3A07-1780|4 x AM11/|1850|1817|1780|1477|2078|1813|1505|
-|iC7-60SA3A07-2120|AR11|2204|2165|2120|1725|2474|2160|1757|
-|iC7-60SA3A07-2380|5 x AM11/|2474|2430|2380|1975|2778|2424|2012|
-|iC7-60SA3A07-2650|AR11|2754|2706|2650|2160|3093|2699|2200|
-|iC7-60SA3A07-2970|6 x AM11/|3087|3032|2970|2465|3466|3025|2511|
-|iC7-60SA3A07-3180|AR11|3305|3247|3180|2590|3711|3239|2638|
-|iC7-60SA3A07-3350|7 x AM11/|3482|3420|3350|2781|3910|3412|2833|
-|iC7-60SA3A07-3710|AR11|3856|3788|3710|2988|4329|3779|3044|
-|iC7-60SA3A07-4000|8 x AM11/|4157|4084|4000|3320|4668|4074|3382|
-|iC7-60SA3A07-4240|AR11|4407|4329|4240|3403|4948|4319|3466|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A07-850A</td><td rowspan="3">2 x AM11/AR11</td><td>884</td><td>868</td><td>850</td><td>706</td><td>993</td><td>866</td><td>720</td></tr>
+<tr><td>iC7-60SA3A07-945A</td><td>983</td><td>965</td><td>945</td><td>784</td><td>1104</td><td>963</td><td>799</td></tr>
+<tr><td>iC7-60SA3A07-1060</td><td>1102</td><td>1083</td><td>1060</td><td>863</td><td>1237</td><td>1080</td><td>879</td></tr>
+<tr><td>iC7-60SA3A07-1190</td><td rowspan="3">3 x AM11/AR11</td><td>1237</td><td>1215</td><td>1190</td><td>988</td><td>1390</td><td>1212</td><td>1007</td></tr>
+<tr><td>iC7-60SA3A07-1325</td><td>1377</td><td>1353</td><td>1325</td><td>1100</td><td>1547</td><td>1350</td><td>1121</td></tr>
+<tr><td>iC7-60SA3A07-1590</td><td>1653</td><td>1624</td><td>1590</td><td>1295</td><td>1856</td><td>1620</td><td>1319</td></tr>
+<tr><td>iC7-60SA3A07-1780</td><td rowspan="2">4 x AM11/AR11</td><td>1850</td><td>1817</td><td>1780</td><td>1477</td><td>2078</td><td>1813</td><td>1505</td></tr>
+<tr><td>iC7-60SA3A07-2120</td><td>2204</td><td>2165</td><td>2120</td><td>1725</td><td>2474</td><td>2160</td><td>1757</td></tr>
+<tr><td>iC7-60SA3A07-2380</td><td rowspan="2">5 x AM11/AR11</td><td>2474</td><td>2430</td><td>2380</td><td>1975</td><td>2778</td><td>2424</td><td>2012</td></tr>
+<tr><td>iC7-60SA3A07-2650</td><td>2754</td><td>2706</td><td>2650</td><td>2160</td><td>3093</td><td>2699</td><td>2200</td></tr>
+<tr><td>iC7-60SA3A07-2970</td><td rowspan="2">6 x AM11/AR11</td><td>3087</td><td>3032</td><td>2970</td><td>2465</td><td>3466</td><td>3025</td><td>2511</td></tr>
+<tr><td>iC7-60SA3A07-3180</td><td>3305</td><td>3247</td><td>3180</td><td>2590</td><td>3711</td><td>3239</td><td>2638</td></tr>
+<tr><td>iC7-60SA3A07-3350</td><td rowspan="2">7 x AM11/AR11</td><td>3482</td><td>3420</td><td>3350</td><td>2781</td><td>3910</td><td>3412</td><td>2833</td></tr>
+<tr><td>iC7-60SA3A07-3710</td><td>3856</td><td>3788</td><td>3710</td><td>2988</td><td>4329</td><td>3779</td><td>3044</td></tr>
+<tr><td>iC7-60SA3A07-4000</td><td rowspan="2">8 x AM11/AR11</td><td>4157</td><td>4084</td><td>4000</td><td>3320</td><td>4668</td><td>4074</td><td>3382</td></tr>
+<tr><td>iC7-60SA3A07-4240</td><td>4407</td><td>4329</td><td>4240</td><td>3403</td><td>4948</td><td>4319</td><td>3466</td></tr>
+</table>
+</div>
 
 ## 10.6.13 Current Ratings for Regenerative AFE Module, 690 V AC (690–1100 V DC)
 
 **Table 84: Current Ratings for Regenerative AFE Module, 690 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A07-236A|AM10/|283|241|236|196|277|277|230|
-|iC7-60SA3A07-300A|AR10|359|307|300|249|351|352|292|
-|iC7-60SA3A07-334A||400|341|334|278|391|392|326|
-|iC7-60SA3A07-380A||455|388|380|316|445|446|371|
-|iC7-60SA3A07-425A|AM11/|508|434|425|353|497|498|414|
-|iC7-60SA3A07-475A|AR11|568|485|475|394|555|557|462|
-|iC7-60SA3A07-530A||634|542|530|440|619|621|516|
-|iC7-60SA3A07-595A|2 x AM10/|712|608|595|494|695|697|579|
-|iC7-60SA3A07-670A|AR10|801|684|670|556|783|785|652|
-|iC7-60SA3A07-760A||909|776|760|631|888|891|740|
-|iC7-60SA3A07-850A|2 x AM11/|1016|868|850|706|993|996|827|
-|iC7-60SA3A07-945A|AR11|1130|965|945|784|1103|1107|919|
-|iC7-60SA3A07-1060||1267|1083|1060|863|1238|1242|1011|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A07-236A</td><td rowspan="4">AM10/AR10</td><td>283</td><td>241</td><td>236</td><td>196</td><td>277</td><td>277</td><td>230</td></tr>
+<tr><td>iC7-60SA3A07-300A</td><td>359</td><td>307</td><td>300</td><td>249</td><td>351</td><td>352</td><td>292</td></tr>
+<tr><td>iC7-60SA3A07-334A</td><td>400</td><td>341</td><td>334</td><td>278</td><td>391</td><td>392</td><td>326</td></tr>
+<tr><td>iC7-60SA3A07-380A</td><td>455</td><td>388</td><td>380</td><td>316</td><td>445</td><td>446</td><td>371</td></tr>
+<tr><td>iC7-60SA3A07-425A</td><td rowspan="3">AM11/AR11</td><td>508</td><td>434</td><td>425</td><td>353</td><td>497</td><td>498</td><td>414</td></tr>
+<tr><td>iC7-60SA3A07-475A</td><td>568</td><td>485</td><td>475</td><td>394</td><td>555</td><td>557</td><td>462</td></tr>
+<tr><td>iC7-60SA3A07-530A</td><td>634</td><td>542</td><td>530</td><td>440</td><td>619</td><td>621</td><td>516</td></tr>
+<tr><td>iC7-60SA3A07-595A</td><td rowspan="3">2 x AM10/AR10</td><td>712</td><td>608</td><td>595</td><td>494</td><td>695</td><td>697</td><td>579</td></tr>
+<tr><td>iC7-60SA3A07-670A</td><td>801</td><td>684</td><td>670</td><td>556</td><td>783</td><td>785</td><td>652</td></tr>
+<tr><td>iC7-60SA3A07-760A</td><td>909</td><td>776</td><td>760</td><td>631</td><td>888</td><td>891</td><td>740</td></tr>
+<tr><td>iC7-60SA3A07-850A</td><td rowspan="3">2 x AM11/AR11</td><td>1016</td><td>868</td><td>850</td><td>706</td><td>993</td><td>996</td><td>827</td></tr>
+<tr><td>iC7-60SA3A07-945A</td><td>1130</td><td>965</td><td>945</td><td>784</td><td>1103</td><td>1107</td><td>919</td></tr>
+<tr><td>iC7-60SA3A07-1060</td><td>1267</td><td>1083</td><td>1060</td><td>863</td><td>1238</td><td>1242</td><td>1011</td></tr>
+</table>
+</div>
 
 <span id="page-184"></span>
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3A07-1190|3 x AM11/|1423|1215|1190|988|1389|1394|1158|
-|iC7-60SA3A07-1325|AR11|1584|1353|1325|1100|1547|1552|1289|
-|iC7-60SA3A07-1590||1901|1624|1590|1295|1856|1863|1517|
-|iC7-60SA3A07-1780|4 x AM11/|2128|1817|1780|1477|2078|2085|1730|
-|iC7-60SA3A07-2120|AR11|2534|2165|2120|1725|2475|2483|2021|
-|iC7-60SA3A07-2380|5 x AM11/|2845|2430|2380|1975|2778|2788|2314|
-|iC7-60SA3A07-2650|AR11|3168|2706|2650|2160|3093|3104|2530|
-|iC7-60SA3A07-2970|6 x AM11/|3550|3032|2970|2465|3466|3479|2888|
-|iC7-60SA3A07-3180|AR11|3801|3247|3180|2590|3711|3725|3034|
-|iC7-60SA3A07-3350|7 x AM11/|4004|3420|3350|2781|3910|3924|3258|
-|iC7-60SA3A07-3710|AR11|4434|3788|3710|2988|4330|4346|3500|
-|iC7-60SA3A07-4000|8 x AM11/|4781|4084|4000|3320|4668|4685|3889|
-|iC7-60SA3A07-4240|AR11|5068|4329|4240|3403|4949|4966|3986|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3A07-1190</td><td rowspan="3">3 x AM11/AR11</td><td>1423</td><td>1215</td><td>1190</td><td>988</td><td>1389</td><td>1394</td><td>1158</td></tr>
+<tr><td>iC7-60SA3A07-1325</td><td>1584</td><td>1353</td><td>1325</td><td>1100</td><td>1547</td><td>1552</td><td>1289</td></tr>
+<tr><td>iC7-60SA3A07-1590</td><td>1901</td><td>1624</td><td>1590</td><td>1295</td><td>1856</td><td>1863</td><td>1517</td></tr>
+<tr><td>iC7-60SA3A07-1780</td><td rowspan="2">4 x AM11/AR11</td><td>2128</td><td>1817</td><td>1780</td><td>1477</td><td>2078</td><td>2085</td><td>1730</td></tr>
+<tr><td>iC7-60SA3A07-2120</td><td>2534</td><td>2165</td><td>2120</td><td>1725</td><td>2475</td><td>2483</td><td>2021</td></tr>
+<tr><td>iC7-60SA3A07-2380</td><td rowspan="2">5 x AM11/AR11</td><td>2845</td><td>2430</td><td>2380</td><td>1975</td><td>2778</td><td>2788</td><td>2314</td></tr>
+<tr><td>iC7-60SA3A07-2650</td><td>3168</td><td>2706</td><td>2650</td><td>2160</td><td>3093</td><td>3104</td><td>2530</td></tr>
+<tr><td>iC7-60SA3A07-2970</td><td rowspan="2">6 x AM11/AR11</td><td>3550</td><td>3032</td><td>2970</td><td>2465</td><td>3466</td><td>3479</td><td>2888</td></tr>
+<tr><td>iC7-60SA3A07-3180</td><td>3801</td><td>3247</td><td>3180</td><td>2590</td><td>3711</td><td>3725</td><td>3034</td></tr>
+<tr><td>iC7-60SA3A07-3350</td><td rowspan="2">7 x AM11/AR11</td><td>4004</td><td>3420</td><td>3350</td><td>2781</td><td>3910</td><td>3924</td><td>3258</td></tr>
+<tr><td>iC7-60SA3A07-3710</td><td>4434</td><td>3788</td><td>3710</td><td>2988</td><td>4330</td><td>4346</td><td>3500</td></tr>
+<tr><td>iC7-60SA3A07-4000</td><td rowspan="2">8 x AM11/AR11</td><td>4781</td><td>4084</td><td>4000</td><td>3320</td><td>4668</td><td>4685</td><td>3889</td></tr>
+<tr><td>iC7-60SA3A07-4240</td><td>5068</td><td>4329</td><td>4240</td><td>3403</td><td>4949</td><td>4966</td><td>3986</td></tr>
+</table>
+</div>
 
 ## 10.6.14 Current Ratings for Low-harmonic AFE Module, 400 V AC (465–650 V DC)
 
 **Table 85: Current Ratings for Low-harmonic AFE Module, 400 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H05-317A|AM10/|220|324|317|263|371|216|179|
-|iC7-60SA3H05-400A|AR10|278|409|400|327|469|272|223|
-|iC7-60SA3H05-514A||357|525|514|426|602|349|290|
-|iC7-60SA3H05-580A|AM11/|402|593|580|464|677|394|316|
-|iC7-60SA3H05-650A|AR11|451|664|650|525|760|442|357|
-|iC7-60SA3H05-730A||506|746|730|591|852|496|402|
-|iC7-60SA3H05-816A||566|833|816|678|953|555|461|
-|iC7-60SA3H05-920A|2 x AM10/|638|940|920|735|1075|625|500|
-|iC7-60SA3H05-1030|AR10|714|1052|1030|850|1203|700|578|
-|iC7-60SA3H05-1210|2 x AM11/|839|1236|1210|980|1413|822|666|
-|iC7-60SA3H05-1410|AR11|977|1440|1410|1140|1647|958|775|
-|iC7-60SA3H05-1630||1130|1664|1630|1360|1903|1107|924|
-|iC7-60SA3H05-1860|3 x AM11/|1289|1899|1860|1575|2172|1263|1070|
-|iC7-60SA3H05-2120|AR11|1469|2165|2120|1838|2475|1440|1248|
-|iC7-60SA3H05-2450||1698|2501|2450|2030|2861|1664|1379|
-|iC7-60SA3H05-2800|4 x AM11/|1940|2859|2800|2231|3268|1902|1515|
-|iC7-60SA3H05-3270|AR11|2266|3338|3270|2710|3817|2221|1840|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H05-317A</td><td rowspan="3">AM10/AR10</td><td>220</td><td>324</td><td>317</td><td>263</td><td>371</td><td>216</td><td>179</td></tr>
+<tr><td>iC7-60SA3H05-400A</td><td>278</td><td>409</td><td>400</td><td>327</td><td>469</td><td>272</td><td>223</td></tr>
+<tr><td>iC7-60SA3H05-514A</td><td>357</td><td>525</td><td>514</td><td>426</td><td>602</td><td>349</td><td>290</td></tr>
+<tr><td>iC7-60SA3H05-580A</td><td rowspan="4">AM11/AR11</td><td>402</td><td>593</td><td>580</td><td>464</td><td>677</td><td>394</td><td>316</td></tr>
+<tr><td>iC7-60SA3H05-650A</td><td>451</td><td>664</td><td>650</td><td>525</td><td>760</td><td>442</td><td>357</td></tr>
+<tr><td>iC7-60SA3H05-730A</td><td>506</td><td>746</td><td>730</td><td>591</td><td>852</td><td>496</td><td>402</td></tr>
+<tr><td>iC7-60SA3H05-816A</td><td>566</td><td>833</td><td>816</td><td>678</td><td>953</td><td>555</td><td>461</td></tr>
+<tr><td>iC7-60SA3H05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>638</td><td>940</td><td>920</td><td>735</td><td>1075</td><td>625</td><td>500</td></tr>
+<tr><td>iC7-60SA3H05-1030</td><td>714</td><td>1052</td><td>1030</td><td>850</td><td>1203</td><td>700</td><td>578</td></tr>
+<tr><td>iC7-60SA3H05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>839</td><td>1236</td><td>1210</td><td>980</td><td>1413</td><td>822</td><td>666</td></tr>
+<tr><td>iC7-60SA3H05-1410</td><td>977</td><td>1440</td><td>1410</td><td>1140</td><td>1647</td><td>958</td><td>775</td></tr>
+<tr><td>iC7-60SA3H05-1630</td><td>1130</td><td>1664</td><td>1630</td><td>1360</td><td>1903</td><td>1107</td><td>924</td></tr>
+<tr><td>iC7-60SA3H05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1289</td><td>1899</td><td>1860</td><td>1575</td><td>2172</td><td>1263</td><td>1070</td></tr>
+<tr><td>iC7-60SA3H05-2120</td><td>1469</td><td>2165</td><td>2120</td><td>1838</td><td>2475</td><td>1440</td><td>1248</td></tr>
+<tr><td>iC7-60SA3H05-2450</td><td>1698</td><td>2501</td><td>2450</td><td>2030</td><td>2861</td><td>1664</td><td>1379</td></tr>
+<tr><td>iC7-60SA3H05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>1940</td><td>2859</td><td>2800</td><td>2231</td><td>3268</td><td>1902</td><td>1515</td></tr>
+<tr><td>iC7-60SA3H05-3270</td><td>2266</td><td>3338</td><td>3270</td><td>2710</td><td>3817</td><td>2221</td><td>1840</td></tr>
+</table>
+</div>
 
 ![](../_img/p0184-06.png){width=701px}
 
 <span id="page-185"></span>
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H05-3650|5 x AM11/|2529|3726|3650|2888|4260|2479|1961|
-|iC7-60SA3H05-4080|AR11|2827|4165|4080|3390|4761|2771|2302|
-|iC7-60SA3H05-4500|6 x AM11/|3118|4594|4500|3544|5251|3056|2407|
-|iC7-60SA3H05-4900|AR11|3395|5002|4900|4070|5719|3327|2764|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2529</td><td>3726</td><td>3650</td><td>2888</td><td>4260</td><td>2479</td><td>1961</td></tr>
+<tr><td>iC7-60SA3H05-4080</td><td>2827</td><td>4165</td><td>4080</td><td>3390</td><td>4761</td><td>2771</td><td>2302</td></tr>
+<tr><td>iC7-60SA3H05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3118</td><td>4594</td><td>4500</td><td>3544</td><td>5251</td><td>3056</td><td>2407</td></tr>
+<tr><td>iC7-60SA3H05-4900</td><td>3395</td><td>5002</td><td>4900</td><td>4070</td><td>5719</td><td>3327</td><td>2764</td></tr>
+</table>
+</div>
 
 ## 10.6.15 Current Ratings for Low-harmonic AFE Module, UL 480 V AC (650–740 V DC)
 
 **Table 86: Current Ratings for Low-harmonic AFE Module, UL 480 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H05-317A|AM10/|257|316|309|256|361|252|209|
-|iC7-60SA3H05-400A|AR10|316|388|380|298|445|310|243|
-|iC7-60SA3H05-514A||385|473|463|385|542|378|314|
-|iC7-60SA3H05-580A|AM11/|433|531|520|424|608|424|346|
-|iC7-60SA3H05-650A|AR11|487|598|585|470|684|477|383|
-|iC7-60SA3H05-730A||541|664|650|511|759|530|417|
-|iC7-60SA3H05-816A||608|747|731|607|853|596|495|
-|iC7-60SA3H05-920A|2 x AM10/|686|843|825|639|964|673|521|
-|iC7-60SA3H05-1030|AR10|774|950|930|770|1086|758|628|
-|iC7-60SA3H05-1210|2 x AM11/|898|1103|1080|880|1262|880|717|
-|iC7-60SA3H05-1410|AR11|1040|1276|1250|1030|1460|1019|840|
-|iC7-60SA3H05-1630||1214|1491|1460|1210|1705|1190|986|
-|iC7-60SA3H05-1860|3 x AM11/|1389|1705|1670|1363|1949|1361|1111|
-|iC7-60SA3H05-2120|AR11|1588|1950|1910|1533|2230|1557|1250|
-|iC7-60SA3H05-2450||1821|2236|2190|1820|2557|1785|1483|
-|iC7-60SA3H05-2800|4 x AM11/|2087|2563|2510|1874|2930|2046|1527|
-|iC7-60SA3H05-3270|AR11|2428|2981|2920|2430|3408|2380|1980|
-|iC7-60SA3H05-3650|5 x AM11/|2736|3359|3290|2726|3840|2681|2222|
-|iC7-60SA3H05-4080|AR11|3035|3726|3650|3030|4260|2974|2469|
-|iC7-60SA3H05-4500|6 x AM11/|3334|4094|4010|3152|4681|3268|2569|
-|iC7-60SA3H05-4900|AR11|3650|4482|4390|3640|5124|3577|2966|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H05-317A</td><td rowspan="3">AM10/AR10</td><td>257</td><td>316</td><td>309</td><td>256</td><td>361</td><td>252</td><td>209</td></tr>
+<tr><td>iC7-60SA3H05-400A</td><td>316</td><td>388</td><td>380</td><td>298</td><td>445</td><td>310</td><td>243</td></tr>
+<tr><td>iC7-60SA3H05-514A</td><td>385</td><td>473</td><td>463</td><td>385</td><td>542</td><td>378</td><td>314</td></tr>
+<tr><td>iC7-60SA3H05-580A</td><td rowspan="4">AM11/AR11</td><td>433</td><td>531</td><td>520</td><td>424</td><td>608</td><td>424</td><td>346</td></tr>
+<tr><td>iC7-60SA3H05-650A</td><td>487</td><td>598</td><td>585</td><td>470</td><td>684</td><td>477</td><td>383</td></tr>
+<tr><td>iC7-60SA3H05-730A</td><td>541</td><td>664</td><td>650</td><td>511</td><td>759</td><td>530</td><td>417</td></tr>
+<tr><td>iC7-60SA3H05-816A</td><td>608</td><td>747</td><td>731</td><td>607</td><td>853</td><td>596</td><td>495</td></tr>
+<tr><td>iC7-60SA3H05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>686</td><td>843</td><td>825</td><td>639</td><td>964</td><td>673</td><td>521</td></tr>
+<tr><td>iC7-60SA3H05-1030</td><td>774</td><td>950</td><td>930</td><td>770</td><td>1086</td><td>758</td><td>628</td></tr>
+<tr><td>iC7-60SA3H05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>898</td><td>1103</td><td>1080</td><td>880</td><td>1262</td><td>880</td><td>717</td></tr>
+<tr><td>iC7-60SA3H05-1410</td><td>1040</td><td>1276</td><td>1250</td><td>1030</td><td>1460</td><td>1019</td><td>840</td></tr>
+<tr><td>iC7-60SA3H05-1630</td><td>1214</td><td>1491</td><td>1460</td><td>1210</td><td>1705</td><td>1190</td><td>986</td></tr>
+<tr><td>iC7-60SA3H05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1389</td><td>1705</td><td>1670</td><td>1363</td><td>1949</td><td>1361</td><td>1111</td></tr>
+<tr><td>iC7-60SA3H05-2120</td><td>1588</td><td>1950</td><td>1910</td><td>1533</td><td>2230</td><td>1557</td><td>1250</td></tr>
+<tr><td>iC7-60SA3H05-2450</td><td>1821</td><td>2236</td><td>2190</td><td>1820</td><td>2557</td><td>1785</td><td>1483</td></tr>
+<tr><td>iC7-60SA3H05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>2087</td><td>2563</td><td>2510</td><td>1874</td><td>2930</td><td>2046</td><td>1527</td></tr>
+<tr><td>iC7-60SA3H05-3270</td><td>2428</td><td>2981</td><td>2920</td><td>2430</td><td>3408</td><td>2380</td><td>1980</td></tr>
+<tr><td>iC7-60SA3H05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2736</td><td>3359</td><td>3290</td><td>2726</td><td>3840</td><td>2681</td><td>2222</td></tr>
+<tr><td>iC7-60SA3H05-4080</td><td>3035</td><td>3726</td><td>3650</td><td>3030</td><td>4260</td><td>2974</td><td>2469</td></tr>
+<tr><td>iC7-60SA3H05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3334</td><td>4094</td><td>4010</td><td>3152</td><td>4681</td><td>3268</td><td>2569</td></tr>
+<tr><td>iC7-60SA3H05-4900</td><td>3650</td><td>4482</td><td>4390</td><td>3640</td><td>5124</td><td>3577</td><td>2966</td></tr>
+</table>
+</div>
 
 <span id="page-186"></span>
 
@@ -513,191 +576,218 @@ The current rating tables show the ratings of the system modules at relevant vol
 
 **Table 87: Current Ratings for Low-harmonic AFE Module, 500 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H05-317A|AM10/|268|316|309|256|361|263|218|
-|iC7-60SA3H05-400A|AR10|330|388|380|298|445|323|253|
-|iC7-60SA3H05-514A||401|473|463|385|542|393|327|
-|iC7-60SA3H05-580A|AM11/|451|531|520|424|608|442|360|
-|iC7-60SA3H05-650A|AR11|507|598|585|470|683|497|399|
-|iC7-60SA3H05-730A||563|664|650|511|760|552|434|
-|iC7-60SA3H05-816A||634|747|731|607|854|621|516|
-|iC7-60SA3H05-920A|2 x AM10/|715|843|825|639|963|701|543|
-|iC7-60SA3H05-1030|AR10|806|950|930|770|1086|790|654|
-|iC7-60SA3H05-1210|2 x AM11/|936|1103|1080|880|1261|917|747|
-|iC7-60SA3H05-1410|AR11|1083|1276|1250|1030|1459|1061|875|
-|iC7-60SA3H05-1630||1265|1491|1460|1210|1704|1240|1027|
-|iC7-60SA3H05-1860|3 x AM11/|1447|1705|1670|1363|1949|1418|1157|
-|iC7-60SA3H05-2120|AR11|1655|1950|1910|1533|2229|1622|1302|
-|iC7-60SA3H05-2450||1897|2236|2190|1820|2557|1859|1545|
-|iC7-60SA3H05-2800|4 x AM11/|2174|2563|2510|1874|2930|2131|1591|
-|iC7-60SA3H05-3270|AR11|2529|2981|2920|2430|3408|2479|2063|
-|iC7-60SA3H05-3650|5 x AM11/|2850|3359|3290|2726|3840|2793|2314|
-|iC7-60SA3H05-4080|AR11|3161|3726|3650|3030|4260|3098|2572|
-|iC7-60SA3H05-4500|6 x AM11/|3473|4094|4010|3152|4681|3404|2676|
-|iC7-60SA3H05-4900|AR11|3802|4482|4390|3640|5124|3726|3090|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H05-317A</td><td rowspan="3">AM10/AR10</td><td>268</td><td>316</td><td>309</td><td>256</td><td>361</td><td>263</td><td>218</td></tr>
+<tr><td>iC7-60SA3H05-400A</td><td>330</td><td>388</td><td>380</td><td>298</td><td>445</td><td>323</td><td>253</td></tr>
+<tr><td>iC7-60SA3H05-514A</td><td>401</td><td>473</td><td>463</td><td>385</td><td>542</td><td>393</td><td>327</td></tr>
+<tr><td>iC7-60SA3H05-580A</td><td rowspan="4">AM11/AR11</td><td>451</td><td>531</td><td>520</td><td>424</td><td>608</td><td>442</td><td>360</td></tr>
+<tr><td>iC7-60SA3H05-650A</td><td>507</td><td>598</td><td>585</td><td>470</td><td>683</td><td>497</td><td>399</td></tr>
+<tr><td>iC7-60SA3H05-730A</td><td>563</td><td>664</td><td>650</td><td>511</td><td>760</td><td>552</td><td>434</td></tr>
+<tr><td>iC7-60SA3H05-816A</td><td>634</td><td>747</td><td>731</td><td>607</td><td>854</td><td>621</td><td>516</td></tr>
+<tr><td>iC7-60SA3H05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>715</td><td>843</td><td>825</td><td>639</td><td>963</td><td>701</td><td>543</td></tr>
+<tr><td>iC7-60SA3H05-1030</td><td>806</td><td>950</td><td>930</td><td>770</td><td>1086</td><td>790</td><td>654</td></tr>
+<tr><td>iC7-60SA3H05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>936</td><td>1103</td><td>1080</td><td>880</td><td>1261</td><td>917</td><td>747</td></tr>
+<tr><td>iC7-60SA3H05-1410</td><td>1083</td><td>1276</td><td>1250</td><td>1030</td><td>1459</td><td>1061</td><td>875</td></tr>
+<tr><td>iC7-60SA3H05-1630</td><td>1265</td><td>1491</td><td>1460</td><td>1210</td><td>1704</td><td>1240</td><td>1027</td></tr>
+<tr><td>iC7-60SA3H05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1447</td><td>1705</td><td>1670</td><td>1363</td><td>1949</td><td>1418</td><td>1157</td></tr>
+<tr><td>iC7-60SA3H05-2120</td><td>1655</td><td>1950</td><td>1910</td><td>1533</td><td>2229</td><td>1622</td><td>1302</td></tr>
+<tr><td>iC7-60SA3H05-2450</td><td>1897</td><td>2236</td><td>2190</td><td>1820</td><td>2557</td><td>1859</td><td>1545</td></tr>
+<tr><td>iC7-60SA3H05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>2174</td><td>2563</td><td>2510</td><td>1874</td><td>2930</td><td>2131</td><td>1591</td></tr>
+<tr><td>iC7-60SA3H05-3270</td><td>2529</td><td>2981</td><td>2920</td><td>2430</td><td>3408</td><td>2479</td><td>2063</td></tr>
+<tr><td>iC7-60SA3H05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2850</td><td>3359</td><td>3290</td><td>2726</td><td>3840</td><td>2793</td><td>2314</td></tr>
+<tr><td>iC7-60SA3H05-4080</td><td>3161</td><td>3726</td><td>3650</td><td>3030</td><td>4260</td><td>3098</td><td>2572</td></tr>
+<tr><td>iC7-60SA3H05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3473</td><td>4094</td><td>4010</td><td>3152</td><td>4681</td><td>3404</td><td>2676</td></tr>
+<tr><td>iC7-60SA3H05-4900</td><td>3802</td><td>4482</td><td>4390</td><td>3640</td><td>5124</td><td>3726</td><td>3090</td></tr>
+</table>
+</div>
 
 ## 10.6.17 Current Ratings for Low-harmonic AFE Module, 525 V AC (640–900 V DC)
 
 **Table 88: Current Ratings for Low-harmonic AFE Module, 525 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H07-236A|AM10/|215|241|236|196|276|211|175|
-|iC7-60SA3H07-300A|AR10|273|307|300|249|351|268|222|
-|iC7-60SA3H07-334A||304|341|334|278|390|298|248|
-|iC7-60SA3H07-380A||346|388|380|316|444|339|282|
-|iC7-60SA3H07-425A|AM11/|387|434|425|353|497|379|315|
-|iC7-60SA3H07-475A|AR11|432|485|475|394|556|424|352|
-|iC7-60SA3H07-530A||482|542|530|440|620|473|393|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H07-236A</td><td rowspan="4">AM10/AR10</td><td>215</td><td>241</td><td>236</td><td>196</td><td>276</td><td>211</td><td>175</td></tr>
+<tr><td>iC7-60SA3H07-300A</td><td>273</td><td>307</td><td>300</td><td>249</td><td>351</td><td>268</td><td>222</td></tr>
+<tr><td>iC7-60SA3H07-334A</td><td>304</td><td>341</td><td>334</td><td>278</td><td>390</td><td>298</td><td>248</td></tr>
+<tr><td>iC7-60SA3H07-380A</td><td>346</td><td>388</td><td>380</td><td>316</td><td>444</td><td>339</td><td>282</td></tr>
+<tr><td>iC7-60SA3H07-425A</td><td rowspan="3">AM11/AR11</td><td>387</td><td>434</td><td>425</td><td>353</td><td>497</td><td>379</td><td>315</td></tr>
+<tr><td>iC7-60SA3H07-475A</td><td>432</td><td>485</td><td>475</td><td>394</td><td>556</td><td>424</td><td>352</td></tr>
+<tr><td>iC7-60SA3H07-530A</td><td>482</td><td>542</td><td>530</td><td>440</td><td>620</td><td>473</td><td>393</td></tr>
+</table>
+</div>
 
 <span id="page-187"></span>
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H07-595A|2 x AM10/|542|608|595|494|696|531|441|
-|iC7-60SA3H07-670A|AR10|610|684|670|556|783|598|496|
-|iC7-60SA3H07-760A||692|776|760|631|888|678|563|
-|iC7-60SA3H07-850A|2 x AM11/|773|868|850|706|993|758|630|
-|iC7-60SA3H07-945A|AR11|860|965|945|784|1104|843|699|
-|iC7-60SA3H07-1060||964|1083|1060|863|1238|945|770|
-|iC7-60SA3H07-1190|3 x AM11/|1083|1215|1190|988|1390|1061|881|
-|iC7-60SA3H07-1325|AR11|1205|1353|1325|1100|1547|1181|981|
-|iC7-60SA3H07-1590||1446|1624|1590|1295|1857|1417|1155|
-|iC7-60SA3H07-1780|4 x AM11/|1619|1817|1780|1477|2078|1587|1317|
-|iC7-60SA3H07-2120|AR11|1928|2165|2120|1725|2475|1890|1538|
-|iC7-60SA3H07-2380|5 x AM11/|2165|2430|2380|1975|2777|2121|1761|
-|iC7-60SA3H07-2650|AR11|2410|2706|2650|2160|3093|2362|1925|
-|iC7-60SA3H07-2970|6 x AM11/|2701|3032|2970|2465|3466|2647|2197|
-|iC7-60SA3H07-3180|AR11|2892|3247|3180|2590|3711|2834|2309|
-|iC7-60SA3H07-3350|7 x AM11/|3047|3420|3350|2781|3910|2986|2479|
-|iC7-60SA3H07-3710|AR11|3374|3788|3710|2988|4330|3307|2663|
-|iC7-60SA3H07-4000|8 x AM11/|3638|4084|4000|3320|4668|3565|2959|
-|iC7-60SA3H07-4240|AR11|3856|4329|4240|3403|4948|3779|3033|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H07-595A</td><td rowspan="3">2 x AM10/AR10</td><td>542</td><td>608</td><td>595</td><td>494</td><td>696</td><td>531</td><td>441</td></tr>
+<tr><td>iC7-60SA3H07-670A</td><td>610</td><td>684</td><td>670</td><td>556</td><td>783</td><td>598</td><td>496</td></tr>
+<tr><td>iC7-60SA3H07-760A</td><td>692</td><td>776</td><td>760</td><td>631</td><td>888</td><td>678</td><td>563</td></tr>
+<tr><td>iC7-60SA3H07-850A</td><td rowspan="3">2 x AM11/AR11</td><td>773</td><td>868</td><td>850</td><td>706</td><td>993</td><td>758</td><td>630</td></tr>
+<tr><td>iC7-60SA3H07-945A</td><td>860</td><td>965</td><td>945</td><td>784</td><td>1104</td><td>843</td><td>699</td></tr>
+<tr><td>iC7-60SA3H07-1060</td><td>964</td><td>1083</td><td>1060</td><td>863</td><td>1238</td><td>945</td><td>770</td></tr>
+<tr><td>iC7-60SA3H07-1190</td><td rowspan="3">3 x AM11/AR11</td><td>1083</td><td>1215</td><td>1190</td><td>988</td><td>1390</td><td>1061</td><td>881</td></tr>
+<tr><td>iC7-60SA3H07-1325</td><td>1205</td><td>1353</td><td>1325</td><td>1100</td><td>1547</td><td>1181</td><td>981</td></tr>
+<tr><td>iC7-60SA3H07-1590</td><td>1446</td><td>1624</td><td>1590</td><td>1295</td><td>1857</td><td>1417</td><td>1155</td></tr>
+<tr><td>iC7-60SA3H07-1780</td><td rowspan="2">4 x AM11/AR11</td><td>1619</td><td>1817</td><td>1780</td><td>1477</td><td>2078</td><td>1587</td><td>1317</td></tr>
+<tr><td>iC7-60SA3H07-2120</td><td>1928</td><td>2165</td><td>2120</td><td>1725</td><td>2475</td><td>1890</td><td>1538</td></tr>
+<tr><td>iC7-60SA3H07-2380</td><td rowspan="2">5 x AM11/AR11</td><td>2165</td><td>2430</td><td>2380</td><td>1975</td><td>2777</td><td>2121</td><td>1761</td></tr>
+<tr><td>iC7-60SA3H07-2650</td><td>2410</td><td>2706</td><td>2650</td><td>2160</td><td>3093</td><td>2362</td><td>1925</td></tr>
+<tr><td>iC7-60SA3H07-2970</td><td rowspan="2">6 x AM11/AR11</td><td>2701</td><td>3032</td><td>2970</td><td>2465</td><td>3466</td><td>2647</td><td>2197</td></tr>
+<tr><td>iC7-60SA3H07-3180</td><td>2892</td><td>3247</td><td>3180</td><td>2590</td><td>3711</td><td>2834</td><td>2309</td></tr>
+<tr><td>iC7-60SA3H07-3350</td><td rowspan="2">7 x AM11/AR11</td><td>3047</td><td>3420</td><td>3350</td><td>2781</td><td>3910</td><td>2986</td><td>2479</td></tr>
+<tr><td>iC7-60SA3H07-3710</td><td>3374</td><td>3788</td><td>3710</td><td>2988</td><td>4330</td><td>3307</td><td>2663</td></tr>
+<tr><td>iC7-60SA3H07-4000</td><td rowspan="2">8 x AM11/AR11</td><td>3638</td><td>4084</td><td>4000</td><td>3320</td><td>4668</td><td>3565</td><td>2959</td></tr>
+<tr><td>iC7-60SA3H07-4240</td><td>3856</td><td>4329</td><td>4240</td><td>3403</td><td>4948</td><td>3779</td><td>3033</td></tr>
+</table>
+</div>
 
 ## 10.6.18 Current Ratings for Low-harmonic AFE Module, UL 600 V AC (640–980 V DC)
 
 **Table 89: Current Ratings for Low-harmonic AFE Module, UL 600 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H07-236A|AM10/|246|241|236|196|277|241|200|
-|iC7-60SA3H07-300A|AR10|312|307|300|249|351|306|254|
-|iC7-60SA3H07-334A||348|341|334|278|391|341|284|
-|iC7-60SA3H07-380A||395|388|380|316|445|388|322|
-|iC7-60SA3H07-425A|AM11/|442|434|425|353|497|433|360|
-|iC7-60SA3H07-475A|AR11|494|485|475|394|555|484|402|
-|iC7-60SA3H07-530A||551|542|530|440|619|540|449|
-|iC7-60SA3H07-595A|2 x AM10/|619|608|595|494|695|606|504|
-|iC7-60SA3H07-670A|AR10|697|684|670|556|783|683|567|
-|iC7-60SA3H07-760A||790|776|760|631|888|775|643|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H07-236A</td><td rowspan="4">AM10/AR10</td><td>246</td><td>241</td><td>236</td><td>196</td><td>277</td><td>241</td><td>200</td></tr>
+<tr><td>iC7-60SA3H07-300A</td><td>312</td><td>307</td><td>300</td><td>249</td><td>351</td><td>306</td><td>254</td></tr>
+<tr><td>iC7-60SA3H07-334A</td><td>348</td><td>341</td><td>334</td><td>278</td><td>391</td><td>341</td><td>284</td></tr>
+<tr><td>iC7-60SA3H07-380A</td><td>395</td><td>388</td><td>380</td><td>316</td><td>445</td><td>388</td><td>322</td></tr>
+<tr><td>iC7-60SA3H07-425A</td><td rowspan="3">AM11/AR11</td><td>442</td><td>434</td><td>425</td><td>353</td><td>497</td><td>433</td><td>360</td></tr>
+<tr><td>iC7-60SA3H07-475A</td><td>494</td><td>485</td><td>475</td><td>394</td><td>555</td><td>484</td><td>402</td></tr>
+<tr><td>iC7-60SA3H07-530A</td><td>551</td><td>542</td><td>530</td><td>440</td><td>619</td><td>540</td><td>449</td></tr>
+<tr><td>iC7-60SA3H07-595A</td><td rowspan="3">2 x AM10/AR10</td><td>619</td><td>608</td><td>595</td><td>494</td><td>695</td><td>606</td><td>504</td></tr>
+<tr><td>iC7-60SA3H07-670A</td><td>697</td><td>684</td><td>670</td><td>556</td><td>783</td><td>683</td><td>567</td></tr>
+<tr><td>iC7-60SA3H07-760A</td><td>790</td><td>776</td><td>760</td><td>631</td><td>888</td><td>775</td><td>643</td></tr>
+</table>
+</div>
 
 <span id="page-188"></span>
 
 **Table 89: Current Ratings for Low-harmonic AFE Module, UL 600 V AC (at Nominal DC Voltage) -** (continued)
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H07-850A|2 x AM11/|884|868|850|706|993|866|720|
-|iC7-60SA3H07-945A|AR11|983|965|945|784|1104|963|799|
-|iC7-60SA3H07-1060||1102|1083|1060|863|1237|1080|879|
-|iC7-60SA3H07-1190|3 x AM11/|1237|1215|1190|988|1390|1212|1007|
-|iC7-60SA3H07-1325|AR11|1377|1353|1325|1100|1547|1350|1121|
-|iC7-60SA3H07-1590||1653|1624|1590|1295|1856|1620|1319|
-|iC7-60SA3H07-1780|4 x AM11/|1850|1817|1780|1477|2078|1813|1505|
-|iC7-60SA3H07-2120|AR11|2204|2165|2120|1725|2474|2160|1757|
-|iC7-60SA3H07-2380|5 x AM11/|2474|2430|2380|1975|2778|2424|2012|
-|iC7-60SA3H07-2650|AR11|2754|2706|2650|2160|3093|2699|2200|
-|iC7-60SA3H07-2970|6 x AM11/|3087|3032|2970|2465|3466|3025|2511|
-|iC7-60SA3H07-3180|AR11|3305|3247|3180|2590|3711|3239|2638|
-|iC7-60SA3H07-3350|7 x AM11/|3482|3420|3350|2781|3910|3412|2833|
-|iC7-60SA3H07-3710|AR11|3856|3788|3710|2988|4329|3779|3044|
-|iC7-60SA3H07-4000|8 x AM11/|4157|4084|4000|3320|4668|4074|3382|
-|iC7-60SA3H07-4240|AR11|4407|4329|4240|3403|4948|4319|3466|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H07-850A</td><td rowspan="3">2 x AM11/AR11</td><td>884</td><td>868</td><td>850</td><td>706</td><td>993</td><td>866</td><td>720</td></tr>
+<tr><td>iC7-60SA3H07-945A</td><td>983</td><td>965</td><td>945</td><td>784</td><td>1104</td><td>963</td><td>799</td></tr>
+<tr><td>iC7-60SA3H07-1060</td><td>1102</td><td>1083</td><td>1060</td><td>863</td><td>1237</td><td>1080</td><td>879</td></tr>
+<tr><td>iC7-60SA3H07-1190</td><td rowspan="3">3 x AM11/AR11</td><td>1237</td><td>1215</td><td>1190</td><td>988</td><td>1390</td><td>1212</td><td>1007</td></tr>
+<tr><td>iC7-60SA3H07-1325</td><td>1377</td><td>1353</td><td>1325</td><td>1100</td><td>1547</td><td>1350</td><td>1121</td></tr>
+<tr><td>iC7-60SA3H07-1590</td><td>1653</td><td>1624</td><td>1590</td><td>1295</td><td>1856</td><td>1620</td><td>1319</td></tr>
+<tr><td>iC7-60SA3H07-1780</td><td rowspan="2">4 x AM11/AR11</td><td>1850</td><td>1817</td><td>1780</td><td>1477</td><td>2078</td><td>1813</td><td>1505</td></tr>
+<tr><td>iC7-60SA3H07-2120</td><td>2204</td><td>2165</td><td>2120</td><td>1725</td><td>2474</td><td>2160</td><td>1757</td></tr>
+<tr><td>iC7-60SA3H07-2380</td><td rowspan="2">5 x AM11/AR11</td><td>2474</td><td>2430</td><td>2380</td><td>1975</td><td>2778</td><td>2424</td><td>2012</td></tr>
+<tr><td>iC7-60SA3H07-2650</td><td>2754</td><td>2706</td><td>2650</td><td>2160</td><td>3093</td><td>2699</td><td>2200</td></tr>
+<tr><td>iC7-60SA3H07-2970</td><td rowspan="2">6 x AM11/AR11</td><td>3087</td><td>3032</td><td>2970</td><td>2465</td><td>3466</td><td>3025</td><td>2511</td></tr>
+<tr><td>iC7-60SA3H07-3180</td><td>3305</td><td>3247</td><td>3180</td><td>2590</td><td>3711</td><td>3239</td><td>2638</td></tr>
+<tr><td>iC7-60SA3H07-3350</td><td rowspan="2">7 x AM11/AR11</td><td>3482</td><td>3420</td><td>3350</td><td>2781</td><td>3910</td><td>3412</td><td>2833</td></tr>
+<tr><td>iC7-60SA3H07-3710</td><td>3856</td><td>3788</td><td>3710</td><td>2988</td><td>4329</td><td>3779</td><td>3044</td></tr>
+<tr><td>iC7-60SA3H07-4000</td><td rowspan="2">8 x AM11/AR11</td><td>4157</td><td>4084</td><td>4000</td><td>3320</td><td>4668</td><td>4074</td><td>3382</td></tr>
+<tr><td>iC7-60SA3H07-4240</td><td>4407</td><td>4329</td><td>4240</td><td>3403</td><td>4948</td><td>4319</td><td>3466</td></tr>
+</table>
+</div>
 
 ## 10.6.19 Current Ratings for Low-harmonic AFE Module, 690 V AC (690–1100 V DC)
 
 **Table 90: Current Ratings for Low-harmonic AFE Module, 690 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H07-236A|AM10/|283|241|236|196|277|277|230|
-|iC7-60SA3H07-300A|AR10|359|307|300|249|351|352|292|
-|iC7-60SA3H07-334A||400|341|334|278|391|392|326|
-|iC7-60SA3H07-380A||455|388|380|316|445|446|371|
-|iC7-60SA3H07-425A|AM11/|508|434|425|353|497|498|414|
-|iC7-60SA3H07-475A|AR11|568|485|475|394|555|557|462|
-|iC7-60SA3H07-530A||634|542|530|440|619|621|516|
-|iC7-60SA3H07-595A|2 x AM10/|712|608|595|494|695|697|579|
-|iC7-60SA3H07-670A|AR10|801|684|670|556|783|785|652|
-|iC7-60SA3H07-760A||909|776|760|631|888|891|740|
-|iC7-60SA3H07-850A|2 x AM11/|1016|868|850|706|993|996|827|
-|iC7-60SA3H07-945A|AR11|1130|965|945|784|1103|1107|919|
-|iC7-60SA3H07-1060||1267|1083|1060|863|1238|1242|1011|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H07-236A</td><td rowspan="4">AM10/AR10</td><td>283</td><td>241</td><td>236</td><td>196</td><td>277</td><td>277</td><td>230</td></tr>
+<tr><td>iC7-60SA3H07-300A</td><td>359</td><td>307</td><td>300</td><td>249</td><td>351</td><td>352</td><td>292</td></tr>
+<tr><td>iC7-60SA3H07-334A</td><td>400</td><td>341</td><td>334</td><td>278</td><td>391</td><td>392</td><td>326</td></tr>
+<tr><td>iC7-60SA3H07-380A</td><td>455</td><td>388</td><td>380</td><td>316</td><td>445</td><td>446</td><td>371</td></tr>
+<tr><td>iC7-60SA3H07-425A</td><td rowspan="3">AM11/AR11</td><td>508</td><td>434</td><td>425</td><td>353</td><td>497</td><td>498</td><td>414</td></tr>
+<tr><td>iC7-60SA3H07-475A</td><td>568</td><td>485</td><td>475</td><td>394</td><td>555</td><td>557</td><td>462</td></tr>
+<tr><td>iC7-60SA3H07-530A</td><td>634</td><td>542</td><td>530</td><td>440</td><td>619</td><td>621</td><td>516</td></tr>
+<tr><td>iC7-60SA3H07-595A</td><td rowspan="3">2 x AM10/AR10</td><td>712</td><td>608</td><td>595</td><td>494</td><td>695</td><td>697</td><td>579</td></tr>
+<tr><td>iC7-60SA3H07-670A</td><td>801</td><td>684</td><td>670</td><td>556</td><td>783</td><td>785</td><td>652</td></tr>
+<tr><td>iC7-60SA3H07-760A</td><td>909</td><td>776</td><td>760</td><td>631</td><td>888</td><td>891</td><td>740</td></tr>
+<tr><td>iC7-60SA3H07-850A</td><td rowspan="3">2 x AM11/AR11</td><td>1016</td><td>868</td><td>850</td><td>706</td><td>993</td><td>996</td><td>827</td></tr>
+<tr><td>iC7-60SA3H07-945A</td><td>1130</td><td>965</td><td>945</td><td>784</td><td>1103</td><td>1107</td><td>919</td></tr>
+<tr><td>iC7-60SA3H07-1060</td><td>1267</td><td>1083</td><td>1060</td><td>863</td><td>1238</td><td>1242</td><td>1011</td></tr>
+</table>
+</div>
 
 <span id="page-189"></span>
 
-|**Model code**|**Frame**|**AC ratings**||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IN-DC [A]**|**PL [kW]**|**PH [kW]**|
-|iC7-60SA3H07-1190|3 x AM11/|1423|1215|1190|988|1389|1394|1158|
-|iC7-60SA3H07-1325|AR11|1584|1353|1325|1100|1547|1552|1289|
-|iC7-60SA3H07-1590||1901|1624|1590|1295|1856|1863|1517|
-|iC7-60SA3H07-1780|4 x AM11/|2128|1817|1780|1477|2078|2085|1730|
-|iC7-60SA3H07-2120|AR11|2534|2165|2120|1725|2475|2483|2021|
-|iC7-60SA3H07-2380|5 x AM11/|2845|2430|2380|1975|2778|2788|2314|
-|iC7-60SA3H07-2650|AR11|3168|2706|2650|2160|3093|3104|2530|
-|iC7-60SA3H07-2970|6 x AM11/|3550|3032|2970|2465|3466|3479|2888|
-|iC7-60SA3H07-3180|AR11|3801|3247|3180|2590|3711|3725|3034|
-|iC7-60SA3H07-3350|7 x AM11/|4004|3420|3350|2781|3910|3924|3258|
-|iC7-60SA3H07-3710|AR11|4434|3788|3710|2988|4330|4346|3500|
-|iC7-60SA3H07-4000|8 x AM11/|4781|4084|4000|3320|4668|4685|3889|
-|iC7-60SA3H07-4240|AR11|5068|4329|4240|3403|4949|4966|3986|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="4"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td></tr>
+<tr><td>iC7-60SA3H07-1190</td><td rowspan="3">3 x AM11/AR11</td><td>1423</td><td>1215</td><td>1190</td><td>988</td><td>1389</td><td>1394</td><td>1158</td></tr>
+<tr><td>iC7-60SA3H07-1325</td><td>1584</td><td>1353</td><td>1325</td><td>1100</td><td>1547</td><td>1552</td><td>1289</td></tr>
+<tr><td>iC7-60SA3H07-1590</td><td>1901</td><td>1624</td><td>1590</td><td>1295</td><td>1856</td><td>1863</td><td>1517</td></tr>
+<tr><td>iC7-60SA3H07-1780</td><td rowspan="2">4 x AM11/AR11</td><td>2128</td><td>1817</td><td>1780</td><td>1477</td><td>2078</td><td>2085</td><td>1730</td></tr>
+<tr><td>iC7-60SA3H07-2120</td><td>2534</td><td>2165</td><td>2120</td><td>1725</td><td>2475</td><td>2483</td><td>2021</td></tr>
+<tr><td>iC7-60SA3H07-2380</td><td rowspan="2">5 x AM11/AR11</td><td>2845</td><td>2430</td><td>2380</td><td>1975</td><td>2778</td><td>2788</td><td>2314</td></tr>
+<tr><td>iC7-60SA3H07-2650</td><td>3168</td><td>2706</td><td>2650</td><td>2160</td><td>3093</td><td>3104</td><td>2530</td></tr>
+<tr><td>iC7-60SA3H07-2970</td><td rowspan="2">6 x AM11/AR11</td><td>3550</td><td>3032</td><td>2970</td><td>2465</td><td>3466</td><td>3479</td><td>2888</td></tr>
+<tr><td>iC7-60SA3H07-3180</td><td>3801</td><td>3247</td><td>3180</td><td>2590</td><td>3711</td><td>3725</td><td>3034</td></tr>
+<tr><td>iC7-60SA3H07-3350</td><td rowspan="2">7 x AM11/AR11</td><td>4004</td><td>3420</td><td>3350</td><td>2781</td><td>3910</td><td>3924</td><td>3258</td></tr>
+<tr><td>iC7-60SA3H07-3710</td><td>4434</td><td>3788</td><td>3710</td><td>2988</td><td>4330</td><td>4346</td><td>3500</td></tr>
+<tr><td>iC7-60SA3H07-4000</td><td rowspan="2">8 x AM11/AR11</td><td>4781</td><td>4084</td><td>4000</td><td>3320</td><td>4668</td><td>4685</td><td>3889</td></tr>
+<tr><td>iC7-60SA3H07-4240</td><td>5068</td><td>4329</td><td>4240</td><td>3403</td><td>4949</td><td>4966</td><td>3986</td></tr>
+</table>
+</div>
 
 ## 10.6.20 Current Ratings for Inverter Module, 400 V AC (465–650 V DC)
 
 **Table 91: Current Ratings for Inverter Module, 400 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 4**|**otor**<br>**00 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN05-385A|IM/IR10|394|385|424|320|480|544|200|160|410|
-|iC7-60SAIN05-480A|IM/IR10|490|480|528|399|599|679|250|200|510|
-|iC7-60SAIN05-590A|IM/IR10|603|590|649|490|735|833|315|250|641|
-|iC7-60SAIN05-658A|IM/IR11|672|658|724|547|821|930|355|250|721|
-|iC7-60SAIN05-730A|IM/IR11|746|730|803|606|909|1031|400|315|813|
-|iC7-60SAIN05-820A|IM/IR11|838|820|902|681|1022|1158|450|355|913|
-|iC7-60SAIN05-880A|IM/IR11|899|880|968|731|1097|1243|500|400|1015|
-|iC7-60SAIN05-1000|2xIM/<br>IR10|1021|1000|1100|830|1245|1411|560|450|1138|
-|iC7-60SAIN05-1100|2xIM/<br>IR10|1123|1100|1210|913|1370|1553|630|500|1280|
-|iC7-60SAIN05-1260|2xIM/<br>IR11|1287|1260|1386|1050|1575|1785|710|560|1441|
-|iC7-60SAIN05-1450|2xIM/<br>IR11|1481|1450|1595|1210|1815|2057|800|630|1625|
-|iC7-60SAIN05-1710<sup>(1)</sup>|2xIM/<br>IR11|1746|1710|1881|1420|2130|2414|900|710|1826|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 400 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN05-385A</td><td>IM/IR10</td><td>394</td><td>385</td><td>424</td><td>320</td><td>480</td><td>544</td><td>200</td><td>160</td><td>410</td></tr>
+<tr><td>iC7-60SAIN05-480A</td><td>IM/IR10</td><td>490</td><td>480</td><td>528</td><td>399</td><td>599</td><td>679</td><td>250</td><td>200</td><td>510</td></tr>
+<tr><td>iC7-60SAIN05-590A</td><td>IM/IR10</td><td>603</td><td>590</td><td>649</td><td>490</td><td>735</td><td>833</td><td>315</td><td>250</td><td>641</td></tr>
+<tr><td>iC7-60SAIN05-658A</td><td>IM/IR11</td><td>672</td><td>658</td><td>724</td><td>547</td><td>821</td><td>930</td><td>355</td><td>250</td><td>721</td></tr>
+<tr><td>iC7-60SAIN05-730A</td><td>IM/IR11</td><td>746</td><td>730</td><td>803</td><td>606</td><td>909</td><td>1031</td><td>400</td><td>315</td><td>813</td></tr>
+<tr><td>iC7-60SAIN05-820A</td><td>IM/IR11</td><td>838</td><td>820</td><td>902</td><td>681</td><td>1022</td><td>1158</td><td>450</td><td>355</td><td>913</td></tr>
+<tr><td>iC7-60SAIN05-880A</td><td>IM/IR11</td><td>899</td><td>880</td><td>968</td><td>731</td><td>1097</td><td>1243</td><td>500</td><td>400</td><td>1015</td></tr>
+<tr><td>iC7-60SAIN05-1000</td><td>2xIM/IR10</td><td>1021</td><td>1000</td><td>1100</td><td>830</td><td>1245</td><td>1411</td><td>560</td><td>450</td><td>1138</td></tr>
+<tr><td>iC7-60SAIN05-1100</td><td>2xIM/IR10</td><td>1123</td><td>1100</td><td>1210</td><td>913</td><td>1370</td><td>1553</td><td>630</td><td>500</td><td>1280</td></tr>
+<tr><td>iC7-60SAIN05-1260</td><td>2xIM/IR11</td><td>1287</td><td>1260</td><td>1386</td><td>1050</td><td>1575</td><td>1785</td><td>710</td><td>560</td><td>1441</td></tr>
+<tr><td>iC7-60SAIN05-1450</td><td>2xIM/IR11</td><td>1481</td><td>1450</td><td>1595</td><td>1210</td><td>1815</td><td>2057</td><td>800</td><td>630</td><td>1625</td></tr>
+<tr><td>iC7-60SAIN05-1710<sup>(1)</sup></td><td>2xIM/IR11</td><td>1746</td><td>1710</td><td>1881</td><td>1420</td><td>2130</td><td>2414</td><td>900</td><td>710</td><td>1826</td></tr>
+</table>
+</div>
 
 ![](../_img/p0189-06.png){width=720px}
 
 <span id="page-190"></span>
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 4**|**otor**<br>**00 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN05-1760|3xIM/<br>IR11|1797|1760|1936|1470|2205|2499|1000|800|2030|
-|iC7-60SAIN05-1960|3xIM/<br>IR11|2001|1960|2156|1630|2445|2771|1100|900|2234|
-|iC7-60SAIN05-2150|3xIM/<br>IR11|2195|2150|2365|1790|2685|3043|1200|1000|2436|
-|iC7-60SAIN05-2510<sup>(1)</sup>|3xIM/<br>IR11|2563|2510|2761|2090|3135|3553|1400|1100|2841|
-|iC7-60SAIN05-2640|4xIM/<br>IR11|2695|2640|2904|2200|3300|3740|1500|1200|3045|
-|iC7-60SAIN05-2880|4xIM/<br>IR11|2940|2880|3168|2400|3600|4080|1600|1300|3247|
-|iC7-60SAIN05-3280<sup>(1)</sup>|4xIM/<br>IR11|3349|3280|3608|2730|4095|4641|1800|1500|3652|
-|iC7-60SAIN05-3600|5xIM/<br>IR11|3675|3600|3960|2990|4485|5083|2000|1600|4058|
-|iC7-60SAIN05-4060|5xIM/<br>IR11|4145|4060|4466|3370|5055|5729|2200|1800|4465|
-|iC7-60SAIN05-4320|6xIM/<br>IR11|4410|4320|4752|3590|5385|6103|2400|1900|4871|
-|iC7-60SAIN05-4870|6xIM/<br>IR11|4972|4870|5357|4050|6075|6885|2700|2200|5478|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 400 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN05-1760</td><td>3xIM/IR11</td><td>1797</td><td>1760</td><td>1936</td><td>1470</td><td>2205</td><td>2499</td><td>1000</td><td>800</td><td>2030</td></tr>
+<tr><td>iC7-60SAIN05-1960</td><td>3xIM/IR11</td><td>2001</td><td>1960</td><td>2156</td><td>1630</td><td>2445</td><td>2771</td><td>1100</td><td>900</td><td>2234</td></tr>
+<tr><td>iC7-60SAIN05-2150</td><td>3xIM/IR11</td><td>2195</td><td>2150</td><td>2365</td><td>1790</td><td>2685</td><td>3043</td><td>1200</td><td>1000</td><td>2436</td></tr>
+<tr><td>iC7-60SAIN05-2510<sup>(1)</sup></td><td>3xIM/IR11</td><td>2563</td><td>2510</td><td>2761</td><td>2090</td><td>3135</td><td>3553</td><td>1400</td><td>1100</td><td>2841</td></tr>
+<tr><td>iC7-60SAIN05-2640</td><td>4xIM/IR11</td><td>2695</td><td>2640</td><td>2904</td><td>2200</td><td>3300</td><td>3740</td><td>1500</td><td>1200</td><td>3045</td></tr>
+<tr><td>iC7-60SAIN05-2880</td><td>4xIM/IR11</td><td>2940</td><td>2880</td><td>3168</td><td>2400</td><td>3600</td><td>4080</td><td>1600</td><td>1300</td><td>3247</td></tr>
+<tr><td>iC7-60SAIN05-3280<sup>(1)</sup></td><td>4xIM/IR11</td><td>3349</td><td>3280</td><td>3608</td><td>2730</td><td>4095</td><td>4641</td><td>1800</td><td>1500</td><td>3652</td></tr>
+<tr><td>iC7-60SAIN05-3600</td><td>5xIM/IR11</td><td>3675</td><td>3600</td><td>3960</td><td>2990</td><td>4485</td><td>5083</td><td>2000</td><td>1600</td><td>4058</td></tr>
+<tr><td>iC7-60SAIN05-4060</td><td>5xIM/IR11</td><td>4145</td><td>4060</td><td>4466</td><td>3370</td><td>5055</td><td>5729</td><td>2200</td><td>1800</td><td>4465</td></tr>
+<tr><td>iC7-60SAIN05-4320</td><td>6xIM/IR11</td><td>4410</td><td>4320</td><td>4752</td><td>3590</td><td>5385</td><td>6103</td><td>2400</td><td>1900</td><td>4871</td></tr>
+<tr><td>iC7-60SAIN05-4870</td><td>6xIM/IR11</td><td>4972</td><td>4870</td><td>5357</td><td>4050</td><td>6075</td><td>6885</td><td>2700</td><td>2200</td><td>5478</td></tr>
+</table>
+</div>
 
 _1) For high overload ratings, derating starts from 35 °C (95 °F) in combinations with +AEU1, +AEU2._
 
@@ -705,238 +795,274 @@ _1) For high overload ratings, derating starts from 35 °C (95 °F) in combinati
 
 **Table 92: Current Ratings for Inverter Module, UL 460 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 4**|**otor**<br>**60 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL**<br>**(1/5)**<sup>**[A]**</sup>|**IH [A]**|**IH-OL (1/5)**|**Imax [A]**|**PL [Hp]**|**PH [Hp]**|**IN-DC [A]**|
-|iC7-60SAIN05-385A|IM/IR10|394|385|424|320|480|544|300|250|380|
-|iC7-60SAIN05-480A||490|480|528|399|599|679|350|300|443|
-|iC7-60SAIN05-590A||543|531|585|441|662|750|450|350|570|
-|iC7-60SAIN05-658A|IM/IR11|603|590|649|490|735|833|500|350|632|
-|iC7-60SAIN05-730A||672|658|724|547|821|930|550|450|695|
-|iC7-60SAIN05-820A||746|730|803|606|909|1031|600|500|758|
-|iC7-60SAIN05-880A||838|820|902|681|1022|1158|700|550|883|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 460 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL</strong><br><strong>(1/5) <sup>[A]</sup></strong></td><td><strong>IH [A]</strong></td><td><strong>IH-OL (1/5)</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [Hp]</strong></td><td><strong>PH [Hp]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN05-385A</td><td rowspan="3">IM/IR10</td><td>394</td><td>385</td><td>424</td><td>320</td><td>480</td><td>544</td><td>300</td><td>250</td><td>380</td></tr>
+<tr><td>iC7-60SAIN05-480A</td><td>490</td><td>480</td><td>528</td><td>399</td><td>599</td><td>679</td><td>350</td><td>300</td><td>443</td></tr>
+<tr><td>iC7-60SAIN05-590A</td><td>543</td><td>531</td><td>585</td><td>441</td><td>662</td><td>750</td><td>450</td><td>350</td><td>570</td></tr>
+<tr><td>iC7-60SAIN05-658A</td><td rowspan="4">IM/IR11</td><td>603</td><td>590</td><td>649</td><td>490</td><td>735</td><td>833</td><td>500</td><td>350</td><td>632</td></tr>
+<tr><td>iC7-60SAIN05-730A</td><td>672</td><td>658</td><td>724</td><td>547</td><td>821</td><td>930</td><td>550</td><td>450</td><td>695</td></tr>
+<tr><td>iC7-60SAIN05-820A</td><td>746</td><td>730</td><td>803</td><td>606</td><td>909</td><td>1031</td><td>600</td><td>500</td><td>758</td></tr>
+<tr><td>iC7-60SAIN05-880A</td><td>838</td><td>820</td><td>902</td><td>681</td><td>1022</td><td>1158</td><td>700</td><td>550</td><td>883</td></tr>
+</table>
+</div>
 
 <span id="page-191"></span>
 
 **Table 92: Current Ratings for Inverter Module, UL 460 V AC (at Nominal DC Voltage) -** (continued)
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 4**|**otor**<br>**60 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL**<br>**(1/5)**<sup>**[A]**</sup>|**IH [A]**|**IH-OL (1/5)**|**Imax [A]**|**PL [Hp]**|**PH [Hp]**|**IN-DC [A]**|
-|iC7-60SAIN05-1000|2xIM/|940|920|1012|764|1146|1299|750|550|948|
-|iC7-60SAIN05-1100|IR10|1052|1030|1133|855|1283|1454|850|650|1073|
-|iC7-60SAIN05-1260|2xIM/|1174|1150|1265|960|1440|1632|950|750|1200|
-|iC7-60SAIN05-1450|IR11|1328|1300|1430|1080|1620|1836|1100|850|1389|
-|iC7-60SAIN05-1710||1603|1570|1727|1310|1965|2227|1300|1100|1641|
-|iC7-60SAIN05-1760|3xIM/|1787|1750|1925|1470|2205|2499|1500|1200|1892|
-|iC7-60SAIN05-1960|IR11|1940|1900|2090|1580|2370|2686|1600|1300|2021|
-|iC7-60SAIN05-2150||2083|2040|2244|1700|2550|2890|1700|1300|2146|
-|iC7-60SAIN05-2510||2389|2340|2574|1950|2925|3315|1900|1600|2397|
-|iC7-60SAIN05-2640|4xIM/|2532|2480|2728|2060|3090|3502|2100|1700|2650|
-|iC7-60SAIN05-2880|IR11|2685|2630|2893|2190|3285|3723|2200|1800|2775|
-|iC7-60SAIN05-3280||3114|3050|3355|2540|3810|4318|2500|2100|3155|
-|iC7-60SAIN05-3600|5xIM/|3573|3500|3850|2910|4365|4947|2900|2300|3658|
-|iC7-60SAIN05-4060|IR11|3859|3780|4158|3140|4710|5338|3200|2500|4036|
-|iC7-60SAIN05-4320|6xIM/|4176|4090|4499|3400|5100|5780|3400|2700|4289|
-|iC7-60SAIN05-4870|IR11|4625|4530|4983|3760|5640|6392|3700|2900|4667|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 460 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL</strong><br><strong>(1/5) <sup>[A]</sup></strong></td><td><strong>IH [A]</strong></td><td><strong>IH-OL (1/5)</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [Hp]</strong></td><td><strong>PH [Hp]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN05-1000</td><td rowspan="2">2xIM/IR10</td><td>940</td><td>920</td><td>1012</td><td>764</td><td>1146</td><td>1299</td><td>750</td><td>550</td><td>948</td></tr>
+<tr><td>iC7-60SAIN05-1100</td><td>1052</td><td>1030</td><td>1133</td><td>855</td><td>1283</td><td>1454</td><td>850</td><td>650</td><td>1073</td></tr>
+<tr><td>iC7-60SAIN05-1260</td><td rowspan="3">2xIM/IR11</td><td>1174</td><td>1150</td><td>1265</td><td>960</td><td>1440</td><td>1632</td><td>950</td><td>750</td><td>1200</td></tr>
+<tr><td>iC7-60SAIN05-1450</td><td>1328</td><td>1300</td><td>1430</td><td>1080</td><td>1620</td><td>1836</td><td>1100</td><td>850</td><td>1389</td></tr>
+<tr><td>iC7-60SAIN05-1710</td><td>1603</td><td>1570</td><td>1727</td><td>1310</td><td>1965</td><td>2227</td><td>1300</td><td>1100</td><td>1641</td></tr>
+<tr><td>iC7-60SAIN05-1760</td><td rowspan="4">3xIM/IR11</td><td>1787</td><td>1750</td><td>1925</td><td>1470</td><td>2205</td><td>2499</td><td>1500</td><td>1200</td><td>1892</td></tr>
+<tr><td>iC7-60SAIN05-1960</td><td>1940</td><td>1900</td><td>2090</td><td>1580</td><td>2370</td><td>2686</td><td>1600</td><td>1300</td><td>2021</td></tr>
+<tr><td>iC7-60SAIN05-2150</td><td>2083</td><td>2040</td><td>2244</td><td>1700</td><td>2550</td><td>2890</td><td>1700</td><td>1300</td><td>2146</td></tr>
+<tr><td>iC7-60SAIN05-2510</td><td>2389</td><td>2340</td><td>2574</td><td>1950</td><td>2925</td><td>3315</td><td>1900</td><td>1600</td><td>2397</td></tr>
+<tr><td>iC7-60SAIN05-2640</td><td rowspan="3">4xIM/IR11</td><td>2532</td><td>2480</td><td>2728</td><td>2060</td><td>3090</td><td>3502</td><td>2100</td><td>1700</td><td>2650</td></tr>
+<tr><td>iC7-60SAIN05-2880</td><td>2685</td><td>2630</td><td>2893</td><td>2190</td><td>3285</td><td>3723</td><td>2200</td><td>1800</td><td>2775</td></tr>
+<tr><td>iC7-60SAIN05-3280</td><td>3114</td><td>3050</td><td>3355</td><td>2540</td><td>3810</td><td>4318</td><td>2500</td><td>2100</td><td>3155</td></tr>
+<tr><td>iC7-60SAIN05-3600</td><td rowspan="2">5xIM/IR11</td><td>3573</td><td>3500</td><td>3850</td><td>2910</td><td>4365</td><td>4947</td><td>2900</td><td>2300</td><td>3658</td></tr>
+<tr><td>iC7-60SAIN05-4060</td><td>3859</td><td>3780</td><td>4158</td><td>3140</td><td>4710</td><td>5338</td><td>3200</td><td>2500</td><td>4036</td></tr>
+<tr><td>iC7-60SAIN05-4320</td><td rowspan="2">6xIM/IR11</td><td>4176</td><td>4090</td><td>4499</td><td>3400</td><td>5100</td><td>5780</td><td>3400</td><td>2700</td><td>4289</td></tr>
+<tr><td>iC7-60SAIN05-4870</td><td>4625</td><td>4530</td><td>4983</td><td>3760</td><td>5640</td><td>6392</td><td>3700</td><td>2900</td><td>4667</td></tr>
+</table>
+</div>
 
 ## 10.6.22 Current Ratings for Inverter Module, 500 V AC (650–740 V DC)
 
 **Table 93: Current Ratings for Inverter Module, 500 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 5**|**otor**<br>**00 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN05-385A|IM/IR10|394|385|424|320|480|544|250|200|408|
-|iC7-60SAIN05-480A||490|480|528|399|599|679|315|250|513|
-|iC7-60SAIN05-590A||543|531|585|441|662|750|355|250|577|
-|iC7-60SAIN05-658A|IM/IR11|603|590|649|490|735|833|400|315|651|
-|iC7-60SAIN05-730A||672|658|724|547|821|930|450|355|731|
-|iC7-60SAIN05-820A||746|730|803|606|909|1031|500|400|812|
-|iC7-60SAIN05-880A||838|820|902|681|1022|1158|560|450|910|
-|iC7-60SAIN05-1000|2xIM/|940|920|1012|764|1146|1299|630|500|1024|
-|iC7-60SAIN05-1100|IR10|1052|1030|1133|855|1283|1454|710|560|1153|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 500 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN05-385A</td><td rowspan="3">IM/IR10</td><td>394</td><td>385</td><td>424</td><td>320</td><td>480</td><td>544</td><td>250</td><td>200</td><td>408</td></tr>
+<tr><td>iC7-60SAIN05-480A</td><td>490</td><td>480</td><td>528</td><td>399</td><td>599</td><td>679</td><td>315</td><td>250</td><td>513</td></tr>
+<tr><td>iC7-60SAIN05-590A</td><td>543</td><td>531</td><td>585</td><td>441</td><td>662</td><td>750</td><td>355</td><td>250</td><td>577</td></tr>
+<tr><td>iC7-60SAIN05-658A</td><td rowspan="4">IM/IR11</td><td>603</td><td>590</td><td>649</td><td>490</td><td>735</td><td>833</td><td>400</td><td>315</td><td>651</td></tr>
+<tr><td>iC7-60SAIN05-730A</td><td>672</td><td>658</td><td>724</td><td>547</td><td>821</td><td>930</td><td>450</td><td>355</td><td>731</td></tr>
+<tr><td>iC7-60SAIN05-820A</td><td>746</td><td>730</td><td>803</td><td>606</td><td>909</td><td>1031</td><td>500</td><td>400</td><td>812</td></tr>
+<tr><td>iC7-60SAIN05-880A</td><td>838</td><td>820</td><td>902</td><td>681</td><td>1022</td><td>1158</td><td>560</td><td>450</td><td>910</td></tr>
+<tr><td>iC7-60SAIN05-1000</td><td rowspan="2">2xIM/IR10</td><td>940</td><td>920</td><td>1012</td><td>764</td><td>1146</td><td>1299</td><td>630</td><td>500</td><td>1024</td></tr>
+<tr><td>iC7-60SAIN05-1100</td><td>1052</td><td>1030</td><td>1133</td><td>855</td><td>1283</td><td>1454</td><td>710</td><td>560</td><td>1153</td></tr>
+</table>
+</div>
 
 <span id="page-192"></span>
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 5**|**otor**<br>**00 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN05-1260|2xIM/|1174|1150|1265|960|1440|1632|800|630|1300|
-|iC7-60SAIN05-1450|IR11|1328|1300|1430|1080|1620|1836|900|710|1461|
-|iC7-60SAIN05-1710||1603|1570|1727|1310|1965|2227|1100|900|1787|
-|iC7-60SAIN05-1760|3xIM/|1787|1750|1925|1470|2205|2499|1200|1000|1949|
-|iC7-60SAIN05-1960|IR11|1940|1900|2090|1580|2370|2686|1300|1100|2112|
-|iC7-60SAIN05-2150||2083|2040|2244|1700|2550|2890|1400|1100|2273|
-|iC7-60SAIN05-2510||2389|2340|2574|1950|2925|3315|1600|1300|2598|
-|iC7-60SAIN05-2640|4xIM/|2532|2480|2728|2060|3090|3502|1700|1400|2760|
-|iC7-60SAIN05-2880|IR11|2685|2630|2893|2190|3285|3723|1800|1500|2922|
-|iC7-60SAIN05-3280||3114|3050|3355|2540|3810|4318|2000|1700|3246|
-|iC7-60SAIN05-3600|5xIM/|3573|3500|3850|2910|4365|4947|2400|1900|3897|
-|iC7-60SAIN05-4060|IR11|3859|3780|4158|3140|4710|5338|2600|2100|4221|
-|iC7-60SAIN05-4320|6xIM/|4176|4090|4499|3400|5100|5780|2800|2300|4546|
-|iC7-60SAIN05-4870|IR11|4625|4530|4983|3760|5640|6392|3100|2600|5033|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 500 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN05-1260</td><td rowspan="3">2xIM/IR11</td><td>1174</td><td>1150</td><td>1265</td><td>960</td><td>1440</td><td>1632</td><td>800</td><td>630</td><td>1300</td></tr>
+<tr><td>iC7-60SAIN05-1450</td><td>1328</td><td>1300</td><td>1430</td><td>1080</td><td>1620</td><td>1836</td><td>900</td><td>710</td><td>1461</td></tr>
+<tr><td>iC7-60SAIN05-1710</td><td>1603</td><td>1570</td><td>1727</td><td>1310</td><td>1965</td><td>2227</td><td>1100</td><td>900</td><td>1787</td></tr>
+<tr><td>iC7-60SAIN05-1760</td><td rowspan="4">3xIM/IR11</td><td>1787</td><td>1750</td><td>1925</td><td>1470</td><td>2205</td><td>2499</td><td>1200</td><td>1000</td><td>1949</td></tr>
+<tr><td>iC7-60SAIN05-1960</td><td>1940</td><td>1900</td><td>2090</td><td>1580</td><td>2370</td><td>2686</td><td>1300</td><td>1100</td><td>2112</td></tr>
+<tr><td>iC7-60SAIN05-2150</td><td>2083</td><td>2040</td><td>2244</td><td>1700</td><td>2550</td><td>2890</td><td>1400</td><td>1100</td><td>2273</td></tr>
+<tr><td>iC7-60SAIN05-2510</td><td>2389</td><td>2340</td><td>2574</td><td>1950</td><td>2925</td><td>3315</td><td>1600</td><td>1300</td><td>2598</td></tr>
+<tr><td>iC7-60SAIN05-2640</td><td rowspan="3">4xIM/IR11</td><td>2532</td><td>2480</td><td>2728</td><td>2060</td><td>3090</td><td>3502</td><td>1700</td><td>1400</td><td>2760</td></tr>
+<tr><td>iC7-60SAIN05-2880</td><td>2685</td><td>2630</td><td>2893</td><td>2190</td><td>3285</td><td>3723</td><td>1800</td><td>1500</td><td>2922</td></tr>
+<tr><td>iC7-60SAIN05-3280</td><td>3114</td><td>3050</td><td>3355</td><td>2540</td><td>3810</td><td>4318</td><td>2000</td><td>1700</td><td>3246</td></tr>
+<tr><td>iC7-60SAIN05-3600</td><td rowspan="2">5xIM/IR11</td><td>3573</td><td>3500</td><td>3850</td><td>2910</td><td>4365</td><td>4947</td><td>2400</td><td>1900</td><td>3897</td></tr>
+<tr><td>iC7-60SAIN05-4060</td><td>3859</td><td>3780</td><td>4158</td><td>3140</td><td>4710</td><td>5338</td><td>2600</td><td>2100</td><td>4221</td></tr>
+<tr><td>iC7-60SAIN05-4320</td><td rowspan="2">6xIM/IR11</td><td>4176</td><td>4090</td><td>4499</td><td>3400</td><td>5100</td><td>5780</td><td>2800</td><td>2300</td><td>4546</td></tr>
+<tr><td>iC7-60SAIN05-4870</td><td>4625</td><td>4530</td><td>4983</td><td>3760</td><td>5640</td><td>6392</td><td>3100</td><td>2600</td><td>5033</td></tr>
+</table>
+</div>
 
 ## 10.6.23 Current Ratings for Inverter Module, 525 V AC (640–900 V DC)
 
 **Table 94: Current Ratings for Inverter Module, 525 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 5**|**otor**<br>**25 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN07-261A|IM/IR10|267|261|288|217|326|369|160|132|249|
-|iC7-60SAIN07-325A||332|325|358|270|405|459|200|160|311|
-|iC7-60SAIN07-365A||373|365|402|300|450|510|250|200|387|
-|iC7-60SAIN07-416A||425|416|458|345|518|587|315|250|489|
-|iC7-60SAIN07-465A|IM/IR11|475|465|512|386|579|657|315|250|489|
-|iC7-60SAIN07-525A||536|525|578|436|654|742|355|315|549|
-|iC7-60SAIN07-590A||603|590|649|490|735|833|400|355|620|
-|iC7-60SAIN07-650A|2xIM/|664|650|715|540|810|918|450|400|696|
-|iC7-60SAIN07-730A|IR10|746|730|803|605|908|1029|500|450|774|
-|iC7-60SAIN07-820A||838|820|902|680|1020|1156|560|500|867|
-|iC7-60SAIN07-945A|2xIM/|965|945|1040|785|1178|1335|710|560|1098|
-|iC7-60SAIN07-1060|IR11|1083|1060|1166|880|1320|1496|800|630|1238|
-|iC7-60SAIN07-1180||1205|1180|1298|980|1470|1666|900|710|1392|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 525 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN07-261A</td><td rowspan="4">IM/IR10</td><td>267</td><td>261</td><td>288</td><td>217</td><td>326</td><td>369</td><td>160</td><td>132</td><td>249</td></tr>
+<tr><td>iC7-60SAIN07-325A</td><td>332</td><td>325</td><td>358</td><td>270</td><td>405</td><td>459</td><td>200</td><td>160</td><td>311</td></tr>
+<tr><td>iC7-60SAIN07-365A</td><td>373</td><td>365</td><td>402</td><td>300</td><td>450</td><td>510</td><td>250</td><td>200</td><td>387</td></tr>
+<tr><td>iC7-60SAIN07-416A</td><td>425</td><td>416</td><td>458</td><td>345</td><td>518</td><td>587</td><td>315</td><td>250</td><td>489</td></tr>
+<tr><td>iC7-60SAIN07-465A</td><td rowspan="3">IM/IR11</td><td>475</td><td>465</td><td>512</td><td>386</td><td>579</td><td>657</td><td>315</td><td>250</td><td>489</td></tr>
+<tr><td>iC7-60SAIN07-525A</td><td>536</td><td>525</td><td>578</td><td>436</td><td>654</td><td>742</td><td>355</td><td>315</td><td>549</td></tr>
+<tr><td>iC7-60SAIN07-590A</td><td>603</td><td>590</td><td>649</td><td>490</td><td>735</td><td>833</td><td>400</td><td>355</td><td>620</td></tr>
+<tr><td>iC7-60SAIN07-650A</td><td rowspan="3">2xIM/IR10</td><td>664</td><td>650</td><td>715</td><td>540</td><td>810</td><td>918</td><td>450</td><td>400</td><td>696</td></tr>
+<tr><td>iC7-60SAIN07-730A</td><td>746</td><td>730</td><td>803</td><td>605</td><td>908</td><td>1029</td><td>500</td><td>450</td><td>774</td></tr>
+<tr><td>iC7-60SAIN07-820A</td><td>838</td><td>820</td><td>902</td><td>680</td><td>1020</td><td>1156</td><td>560</td><td>500</td><td>867</td></tr>
+<tr><td>iC7-60SAIN07-945A</td><td rowspan="3">2xIM/IR11</td><td>965</td><td>945</td><td>1040</td><td>785</td><td>1178</td><td>1335</td><td>710</td><td>560</td><td>1098</td></tr>
+<tr><td>iC7-60SAIN07-1060</td><td>1083</td><td>1060</td><td>1166</td><td>880</td><td>1320</td><td>1496</td><td>800</td><td>630</td><td>1238</td></tr>
+<tr><td>iC7-60SAIN07-1180</td><td>1205</td><td>1180</td><td>1298</td><td>980</td><td>1470</td><td>1666</td><td>900</td><td>710</td><td>1392</td></tr>
+</table>
+</div>
 
 ![](../_img/p0192-06.png){width=701px}
 
 <span id="page-193"></span>
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 5**|**otor**<br>**25 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN07-1300|3xIM/|1328|1300|1430|1080|1620|1836|1000|800|1547|
-|iC7-60SAIN07-1500|IR11|1532|1500|1650|1245|1868|2117|1100|900|1702|
-|iC7-60SAIN07-1770||1807|1770|1947|1470|2205|2499|1300|1100|2011|
-|iC7-60SAIN07-1950|4xIM/|1991|1950|2145|1620|2430|2754|1400|1200|2165|
-|iC7-60SAIN07-2360|IR11|2410|2360|2596|1960|2940|3332|1700|1400|2629|
-|iC7-60SAIN07-2600|5xIM/|2655|2600|2860|2160|3240|3672|1900|1600|2938|
-|iC7-60SAIN07-2950|IR11|3012|2950|3245|2450|3675|4165|2200|1800|3402|
-|iC7-60SAIN07-3250|6xIM/|3318|3250|3575|2700|4050|4590|2400|2000|3711|
-|iC7-60SAIN07-3540|IR11|3614|3540|3894|2940|4410|4998|2600|2200|4020|
-|iC7-60SAIN07-3800|7xIM/|3879|3800|4180|3150|4725|5355|2800|2300|4329|
-|iC7-60SAIN07-4130|IR11|4216|4130|4543|3430|5145|5831|3100|2500|4793|
-|iC7-60SAIN07-4400|8xIM/|4492|4400|4840|3650|5475|6205|3300|2700|5102|
-|iC7-60SAIN07-4720|IR11|4819|4720|5192|3920|5880|6664|3500|2900|5411|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 525 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN07-1300</td><td rowspan="3">3xIM/IR11</td><td>1328</td><td>1300</td><td>1430</td><td>1080</td><td>1620</td><td>1836</td><td>1000</td><td>800</td><td>1547</td></tr>
+<tr><td>iC7-60SAIN07-1500</td><td>1532</td><td>1500</td><td>1650</td><td>1245</td><td>1868</td><td>2117</td><td>1100</td><td>900</td><td>1702</td></tr>
+<tr><td>iC7-60SAIN07-1770</td><td>1807</td><td>1770</td><td>1947</td><td>1470</td><td>2205</td><td>2499</td><td>1300</td><td>1100</td><td>2011</td></tr>
+<tr><td>iC7-60SAIN07-1950</td><td rowspan="2">4xIM/IR11</td><td>1991</td><td>1950</td><td>2145</td><td>1620</td><td>2430</td><td>2754</td><td>1400</td><td>1200</td><td>2165</td></tr>
+<tr><td>iC7-60SAIN07-2360</td><td>2410</td><td>2360</td><td>2596</td><td>1960</td><td>2940</td><td>3332</td><td>1700</td><td>1400</td><td>2629</td></tr>
+<tr><td>iC7-60SAIN07-2600</td><td rowspan="2">5xIM/IR11</td><td>2655</td><td>2600</td><td>2860</td><td>2160</td><td>3240</td><td>3672</td><td>1900</td><td>1600</td><td>2938</td></tr>
+<tr><td>iC7-60SAIN07-2950</td><td>3012</td><td>2950</td><td>3245</td><td>2450</td><td>3675</td><td>4165</td><td>2200</td><td>1800</td><td>3402</td></tr>
+<tr><td>iC7-60SAIN07-3250</td><td rowspan="2">6xIM/IR11</td><td>3318</td><td>3250</td><td>3575</td><td>2700</td><td>4050</td><td>4590</td><td>2400</td><td>2000</td><td>3711</td></tr>
+<tr><td>iC7-60SAIN07-3540</td><td>3614</td><td>3540</td><td>3894</td><td>2940</td><td>4410</td><td>4998</td><td>2600</td><td>2200</td><td>4020</td></tr>
+<tr><td>iC7-60SAIN07-3800</td><td rowspan="2">7xIM/IR11</td><td>3879</td><td>3800</td><td>4180</td><td>3150</td><td>4725</td><td>5355</td><td>2800</td><td>2300</td><td>4329</td></tr>
+<tr><td>iC7-60SAIN07-4130</td><td>4216</td><td>4130</td><td>4543</td><td>3430</td><td>5145</td><td>5831</td><td>3100</td><td>2500</td><td>4793</td></tr>
+<tr><td>iC7-60SAIN07-4400</td><td rowspan="2">8xIM/IR11</td><td>4492</td><td>4400</td><td>4840</td><td>3650</td><td>5475</td><td>6205</td><td>3300</td><td>2700</td><td>5102</td></tr>
+<tr><td>iC7-60SAIN07-4720</td><td>4819</td><td>4720</td><td>5192</td><td>3920</td><td>5880</td><td>6664</td><td>3500</td><td>2900</td><td>5411</td></tr>
+</table>
+</div>
 
 ## 10.6.24 Current Ratings for Inverter Module, UL 575 V AC (640–980 V DC)
 
 **Table 95: Current Ratings for Inverter Module, UL 575 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC current**||||||**Typical**<br>**power, 5**|**motor**<br>**75 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [Hp]**|**PH [Hp]**|**IN-DC [A]**|
-|iC7-60SAIN07-261A|IM/IR10|267|261|288|217|326|369|250|200|255|
-|iC7-60SAIN07-325A||332|325|358|270|405|459|300|250|304|
-|iC7-60SAIN07-365A||373|365|402|300|450|510|350|300|354|
-|iC7-60SAIN07-416A||425|416|458|345|518|587|400|350|404|
-|iC7-60SAIN07-465A|IM/IR11|475|465|512|386|579|657|450|400|456|
-|iC7-60SAIN07-525A||536|525|578|436|654|742|500|450|505|
-|iC7-60SAIN07-590A||603|590|649|490|735|833|600|500|607|
-|iC7-60SAIN07-650A|2xIM/|664|650|715|540|810|918|650|550|657|
-|iC7-60SAIN07-730A|IR10|746|730|803|605|908|1029|750|600|759|
-|iC7-60SAIN07-820A||838|820|902|680|1020|1156|800|700|809|
-|iC7-60SAIN07-945A|2xIM/|965|945|1040|785|1178|1335|950|800|960|
-|iC7-60SAIN07-1060|IR11|1083|1060|1166|880|1320|1496|1100|900|1112|
-|iC7-60SAIN07-1180||1205|1180|1298|980|1470|1666|1200|1000|1212|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 575 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [Hp]</strong></td><td><strong>PH [Hp]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN07-261A</td><td rowspan="4">IM/IR10</td><td>267</td><td>261</td><td>288</td><td>217</td><td>326</td><td>369</td><td>250</td><td>200</td><td>255</td></tr>
+<tr><td>iC7-60SAIN07-325A</td><td>332</td><td>325</td><td>358</td><td>270</td><td>405</td><td>459</td><td>300</td><td>250</td><td>304</td></tr>
+<tr><td>iC7-60SAIN07-365A</td><td>373</td><td>365</td><td>402</td><td>300</td><td>450</td><td>510</td><td>350</td><td>300</td><td>354</td></tr>
+<tr><td>iC7-60SAIN07-416A</td><td>425</td><td>416</td><td>458</td><td>345</td><td>518</td><td>587</td><td>400</td><td>350</td><td>404</td></tr>
+<tr><td>iC7-60SAIN07-465A</td><td rowspan="3">IM/IR11</td><td>475</td><td>465</td><td>512</td><td>386</td><td>579</td><td>657</td><td>450</td><td>400</td><td>456</td></tr>
+<tr><td>iC7-60SAIN07-525A</td><td>536</td><td>525</td><td>578</td><td>436</td><td>654</td><td>742</td><td>500</td><td>450</td><td>505</td></tr>
+<tr><td>iC7-60SAIN07-590A</td><td>603</td><td>590</td><td>649</td><td>490</td><td>735</td><td>833</td><td>600</td><td>500</td><td>607</td></tr>
+<tr><td>iC7-60SAIN07-650A</td><td rowspan="3">2xIM/IR10</td><td>664</td><td>650</td><td>715</td><td>540</td><td>810</td><td>918</td><td>650</td><td>550</td><td>657</td></tr>
+<tr><td>iC7-60SAIN07-730A</td><td>746</td><td>730</td><td>803</td><td>605</td><td>908</td><td>1029</td><td>750</td><td>600</td><td>759</td></tr>
+<tr><td>iC7-60SAIN07-820A</td><td>838</td><td>820</td><td>902</td><td>680</td><td>1020</td><td>1156</td><td>800</td><td>700</td><td>809</td></tr>
+<tr><td>iC7-60SAIN07-945A</td><td rowspan="3">2xIM/IR11</td><td>965</td><td>945</td><td>1040</td><td>785</td><td>1178</td><td>1335</td><td>950</td><td>800</td><td>960</td></tr>
+<tr><td>iC7-60SAIN07-1060</td><td>1083</td><td>1060</td><td>1166</td><td>880</td><td>1320</td><td>1496</td><td>1100</td><td>900</td><td>1112</td></tr>
+<tr><td>iC7-60SAIN07-1180</td><td>1205</td><td>1180</td><td>1298</td><td>980</td><td>1470</td><td>1666</td><td>1200</td><td>1000</td><td>1212</td></tr>
+</table>
+</div>
 
 <span id="page-194"></span>
 
 **Table 95: Current Ratings for Inverter Module, UL 575 V AC (at Nominal DC Voltage) -** (continued)
 
-|**Model code**|**Frame**|**AC current**||||||**Typical**<br>**power, 5**|**motor**<br>**75 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [Hp]**|**PH [Hp]**|**IN-DC [A]**|
-|iC7-60SAIN07-1300|3xIM/|1328|1300|1430|1080|1620|1836|1300|1100|1313|
-|iC7-60SAIN07-1500|IR11|1532|1500|1650|1245|1868|2117|1500|1300|1514|
-|iC7-60SAIN07-1770||1807|1770|1947|1470|2205|2499|1800|1500|1818|
-|iC7-60SAIN07-1950|4xIM/|1991|1950|2145|1620|2430|2754|2000|1700|2019|
-|iC7-60SAIN07-2360|IR11|2410|2360|2596|1960|2940|3332|2400|2000|2421|
-|iC7-60SAIN07-2600|5xIM/|2655|2600|2860|2160|3240|3672|2700|2200|2725|
-|iC7-60SAIN07-2950|IR11|3012|2950|3245|2450|3675|4165|3100|2600|3129|
-|iC7-60SAIN07-3250|6xIM/|3318|3250|3575|2700|4050|4590|3400|2800|3431|
-|iC7-60SAIN07-3540|IR11|3614|3540|3894|2940|4410|4998|3700|3100|3734|
-|iC7-60SAIN07-3800|7xIM/|3879|3800|4180|3150|4725|5355|4000|3300|4036|
-|iC7-60SAIN07-4130|IR11|4216|4130|4543|3430|5145|5831|4300|3600|4340|
-|iC7-60SAIN07-4400|8xIM/|4492|4400|4840|3650|5475|6205|4600|3800|4642|
-|iC7-60SAIN07-4720|IR11|4819|4720|5192|3920|5880|6664|5000|4100|5046|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 575 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [Hp]</strong></td><td><strong>PH [Hp]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN07-1300</td><td rowspan="3">3xIM/IR11</td><td>1328</td><td>1300</td><td>1430</td><td>1080</td><td>1620</td><td>1836</td><td>1300</td><td>1100</td><td>1313</td></tr>
+<tr><td>iC7-60SAIN07-1500</td><td>1532</td><td>1500</td><td>1650</td><td>1245</td><td>1868</td><td>2117</td><td>1500</td><td>1300</td><td>1514</td></tr>
+<tr><td>iC7-60SAIN07-1770</td><td>1807</td><td>1770</td><td>1947</td><td>1470</td><td>2205</td><td>2499</td><td>1800</td><td>1500</td><td>1818</td></tr>
+<tr><td>iC7-60SAIN07-1950</td><td rowspan="2">4xIM/IR11</td><td>1991</td><td>1950</td><td>2145</td><td>1620</td><td>2430</td><td>2754</td><td>2000</td><td>1700</td><td>2019</td></tr>
+<tr><td>iC7-60SAIN07-2360</td><td>2410</td><td>2360</td><td>2596</td><td>1960</td><td>2940</td><td>3332</td><td>2400</td><td>2000</td><td>2421</td></tr>
+<tr><td>iC7-60SAIN07-2600</td><td rowspan="2">5xIM/IR11</td><td>2655</td><td>2600</td><td>2860</td><td>2160</td><td>3240</td><td>3672</td><td>2700</td><td>2200</td><td>2725</td></tr>
+<tr><td>iC7-60SAIN07-2950</td><td>3012</td><td>2950</td><td>3245</td><td>2450</td><td>3675</td><td>4165</td><td>3100</td><td>2600</td><td>3129</td></tr>
+<tr><td>iC7-60SAIN07-3250</td><td rowspan="2">6xIM/IR11</td><td>3318</td><td>3250</td><td>3575</td><td>2700</td><td>4050</td><td>4590</td><td>3400</td><td>2800</td><td>3431</td></tr>
+<tr><td>iC7-60SAIN07-3540</td><td>3614</td><td>3540</td><td>3894</td><td>2940</td><td>4410</td><td>4998</td><td>3700</td><td>3100</td><td>3734</td></tr>
+<tr><td>iC7-60SAIN07-3800</td><td rowspan="2">7xIM/IR11</td><td>3879</td><td>3800</td><td>4180</td><td>3150</td><td>4725</td><td>5355</td><td>4000</td><td>3300</td><td>4036</td></tr>
+<tr><td>iC7-60SAIN07-4130</td><td>4216</td><td>4130</td><td>4543</td><td>3430</td><td>5145</td><td>5831</td><td>4300</td><td>3600</td><td>4340</td></tr>
+<tr><td>iC7-60SAIN07-4400</td><td rowspan="2">8xIM/IR11</td><td>4492</td><td>4400</td><td>4840</td><td>3650</td><td>5475</td><td>6205</td><td>4600</td><td>3800</td><td>4642</td></tr>
+<tr><td>iC7-60SAIN07-4720</td><td>4819</td><td>4720</td><td>5192</td><td>3920</td><td>5880</td><td>6664</td><td>5000</td><td>4100</td><td>5046</td></tr>
+</table>
+</div>
 
 ## 10.6.25 Current Ratings for Inverter Module, 690 V AC (690–1100 V DC)
 
 **Table 96: Current Ratings for Inverter Module, 690 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 6**|**otor**<br>**90 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN07-261A|IM/IR10|267|261|288|217|326|369|250|200|296|
-|iC7-60SAIN07-325A||332|325|358|270|405|459|315|250|372|
-|iC7-60SAIN07-365A||373|365|402|300|450|510|355|250|418|
-|iC7-60SAIN07-416A||425|416|458|345|518|587|400|315|472|
-|iC7-60SAIN07-465A|IM/IR11|475|465|512|386|579|657|450|355|530|
-|iC7-60SAIN07-525A||536|525|578|436|654|742|500|400|589|
-|iC7-60SAIN07-590A||603|590|649|490|735|833|560|450|660|
-|iC7-60SAIN07-650A|2xIM/|664|650|715|540|810|918|630|500|742|
-|iC7-60SAIN07-730A|IR10|746|730|803|605|908|1029|710|560|836|
-|iC7-60SAIN07-820A||838|820|902|680|1020|1156|800|630|942|
-|iC7-60SAIN07-945A|2xIM/|965|945|1040|785|1178|1335|900|710|1059|
-|iC7-60SAIN07-1060|IR11|1083|1060|1166|880|1320|1496|1000|800|1177|
-|iC7-60SAIN07-1180||1205|1180|1298|980|1470|1666|1100|900|1295|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 690 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN07-261A</td><td rowspan="4">IM/IR10</td><td>267</td><td>261</td><td>288</td><td>217</td><td>326</td><td>369</td><td>250</td><td>200</td><td>296</td></tr>
+<tr><td>iC7-60SAIN07-325A</td><td>332</td><td>325</td><td>358</td><td>270</td><td>405</td><td>459</td><td>315</td><td>250</td><td>372</td></tr>
+<tr><td>iC7-60SAIN07-365A</td><td>373</td><td>365</td><td>402</td><td>300</td><td>450</td><td>510</td><td>355</td><td>250</td><td>418</td></tr>
+<tr><td>iC7-60SAIN07-416A</td><td>425</td><td>416</td><td>458</td><td>345</td><td>518</td><td>587</td><td>400</td><td>315</td><td>472</td></tr>
+<tr><td>iC7-60SAIN07-465A</td><td rowspan="3">IM/IR11</td><td>475</td><td>465</td><td>512</td><td>386</td><td>579</td><td>657</td><td>450</td><td>355</td><td>530</td></tr>
+<tr><td>iC7-60SAIN07-525A</td><td>536</td><td>525</td><td>578</td><td>436</td><td>654</td><td>742</td><td>500</td><td>400</td><td>589</td></tr>
+<tr><td>iC7-60SAIN07-590A</td><td>603</td><td>590</td><td>649</td><td>490</td><td>735</td><td>833</td><td>560</td><td>450</td><td>660</td></tr>
+<tr><td>iC7-60SAIN07-650A</td><td rowspan="3">2xIM/IR10</td><td>664</td><td>650</td><td>715</td><td>540</td><td>810</td><td>918</td><td>630</td><td>500</td><td>742</td></tr>
+<tr><td>iC7-60SAIN07-730A</td><td>746</td><td>730</td><td>803</td><td>605</td><td>908</td><td>1029</td><td>710</td><td>560</td><td>836</td></tr>
+<tr><td>iC7-60SAIN07-820A</td><td>838</td><td>820</td><td>902</td><td>680</td><td>1020</td><td>1156</td><td>800</td><td>630</td><td>942</td></tr>
+<tr><td>iC7-60SAIN07-945A</td><td rowspan="3">2xIM/IR11</td><td>965</td><td>945</td><td>1040</td><td>785</td><td>1178</td><td>1335</td><td>900</td><td>710</td><td>1059</td></tr>
+<tr><td>iC7-60SAIN07-1060</td><td>1083</td><td>1060</td><td>1166</td><td>880</td><td>1320</td><td>1496</td><td>1000</td><td>800</td><td>1177</td></tr>
+<tr><td>iC7-60SAIN07-1180</td><td>1205</td><td>1180</td><td>1298</td><td>980</td><td>1470</td><td>1666</td><td>1100</td><td>900</td><td>1295</td></tr>
+</table>
+</div>
 
 <span id="page-195"></span>
 
-|**Model code**|**Frame**|**AC current**||||||**Typical m**<br>**power, 6**|**otor**<br>**90 V AC**|**DC cur-**<br>**rent**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|||**IN [A]**|**IL(1/5) [A]**|**IL-OL (1/5)**<br>**[A]**|**IH (1/5) [A]**|**IH-OL (1/5)**<br>**[A]**|**Imax [A]**|**PL [kW]**|**PH [kW]**|**IN-DC [A]**|
-|iC7-60SAIN07-1300|3xIM/|1328|1300|1430|1080|1620|1836|1200|1000|1412|
-|iC7-60SAIN07-1500|IR11|1532|1500|1650|1245|1868|2117|1400|1200|1647|
-|iC7-60SAIN07-1770||1807|1770|1947|1470|2205|2499|1600|1400|1882|
-|iC7-60SAIN07-1950|4xIM/|1991|1950|2145|1620|2430|2754|1800|1500|2118|
-|iC7-60SAIN07-2360|IR11|2410|2360|2596|1960|2940|3332|2200|1800|2589|
-|iC7-60SAIN07-2600|5xIM/|2655|2600|2860|2160|3240|3672|2400|2000|2824|
-|iC7-60SAIN07-2950|IR11|3012|2950|3245|2450|3675|4165|2800|2300|3294|
-|iC7-60SAIN07-3250|6xIM/|3318|3250|3575|2700|4050|4590|3000|2600|3529|
-|iC7-60SAIN07-3540|IR11|3614|3540|3894|2940|4410|4998|3300|2800|3882|
-|iC7-60SAIN07-3800|7xIM/|3879|3800|4180|3150|4725|5355|3600|3000|4235|
-|iC7-60SAIN07-4130|IR11|4216|4130|4543|3430|5145|5831|3900|3300|4588|
-|iC7-60SAIN07-4400|8xIM/|4492|4400|4840|3650|5475|6205|4200|3500|4941|
-|iC7-60SAIN07-4720|IR11|4819|4720|5192|3920|5880|6664|4500|3700|5293|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="6"><strong>AC current</strong></th><th colspan="2"><strong>Typical motor power, 690 V AC</strong></th><th><strong>DC cur-rent</strong></th></tr>
+<tr><td><strong>IN [A]</strong></td><td><strong>IL(1/5) [A]</strong></td><td><strong>IL-OL (1/5) [A]</strong></td><td><strong>IH (1/5) [A]</strong></td><td><strong>IH-OL (1/5) [A]</strong></td><td><strong>Imax [A]</strong></td><td><strong>PL [kW]</strong></td><td><strong>PH [kW]</strong></td><td><strong>IN-DC [A]</strong></td></tr>
+<tr><td>iC7-60SAIN07-1300</td><td rowspan="3">3xIM/IR11</td><td>1328</td><td>1300</td><td>1430</td><td>1080</td><td>1620</td><td>1836</td><td>1200</td><td>1000</td><td>1412</td></tr>
+<tr><td>iC7-60SAIN07-1500</td><td>1532</td><td>1500</td><td>1650</td><td>1245</td><td>1868</td><td>2117</td><td>1400</td><td>1200</td><td>1647</td></tr>
+<tr><td>iC7-60SAIN07-1770</td><td>1807</td><td>1770</td><td>1947</td><td>1470</td><td>2205</td><td>2499</td><td>1600</td><td>1400</td><td>1882</td></tr>
+<tr><td>iC7-60SAIN07-1950</td><td rowspan="2">4xIM/IR11</td><td>1991</td><td>1950</td><td>2145</td><td>1620</td><td>2430</td><td>2754</td><td>1800</td><td>1500</td><td>2118</td></tr>
+<tr><td>iC7-60SAIN07-2360</td><td>2410</td><td>2360</td><td>2596</td><td>1960</td><td>2940</td><td>3332</td><td>2200</td><td>1800</td><td>2589</td></tr>
+<tr><td>iC7-60SAIN07-2600</td><td rowspan="2">5xIM/IR11</td><td>2655</td><td>2600</td><td>2860</td><td>2160</td><td>3240</td><td>3672</td><td>2400</td><td>2000</td><td>2824</td></tr>
+<tr><td>iC7-60SAIN07-2950</td><td>3012</td><td>2950</td><td>3245</td><td>2450</td><td>3675</td><td>4165</td><td>2800</td><td>2300</td><td>3294</td></tr>
+<tr><td>iC7-60SAIN07-3250</td><td rowspan="2">6xIM/IR11</td><td>3318</td><td>3250</td><td>3575</td><td>2700</td><td>4050</td><td>4590</td><td>3000</td><td>2600</td><td>3529</td></tr>
+<tr><td>iC7-60SAIN07-3540</td><td>3614</td><td>3540</td><td>3894</td><td>2940</td><td>4410</td><td>4998</td><td>3300</td><td>2800</td><td>3882</td></tr>
+<tr><td>iC7-60SAIN07-3800</td><td rowspan="2">7xIM/IR11</td><td>3879</td><td>3800</td><td>4180</td><td>3150</td><td>4725</td><td>5355</td><td>3600</td><td>3000</td><td>4235</td></tr>
+<tr><td>iC7-60SAIN07-4130</td><td>4216</td><td>4130</td><td>4543</td><td>3430</td><td>5145</td><td>5831</td><td>3900</td><td>3300</td><td>4588</td></tr>
+<tr><td>iC7-60SAIN07-4400</td><td rowspan="2">8xIM/IR11</td><td>4492</td><td>4400</td><td>4840</td><td>3650</td><td>5475</td><td>6205</td><td>4200</td><td>3500</td><td>4941</td></tr>
+<tr><td>iC7-60SAIN07-4720</td><td>4819</td><td>4720</td><td>5192</td><td>3920</td><td>5880</td><td>6664</td><td>4500</td><td>3700</td><td>5293</td></tr>
+</table>
+</div>
 
 ## 10.6.26 Current Ratings for Grid Converter Module, 400 V AC (465–650 V DC)
 
 **Table 97: Current Ratings for Grid Converter Module, 400 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**|||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IS2**<br>(1)**[A]**|**IN-DC [A]**|**PL-DC**<br>**[kW]**|**PH-DC**<br>**[kW]**|
-|iC7-60SAGC05-317A|AM10/|220|324|317|263|492|371|216|179|
-|iC7-60SAGC05-400A|AR10|278|409|400|327|620|469|272|223|
-|iC7-60SAGC05-514A||357|525|514|426|797|602|349|290|
-|iC7-60SAGC05-580A|AM11/|402|593|580|464|899|677|394|316|
-|iC7-60SAGC05-650A|AR11|451|664|650|525|1008|760|442|357|
-|iC7-60SAGC05-730A||506|746|730|591|1132|852|496|402|
-|iC7-60SAGC05-816A||566|833|816|678|1265|953|555|461|
-|iC7-60SAGC05-920A|2 x|638|940|920|735|1426|1075|625|500|
-|iC7-60SAGC05-1030|AM10/<br>AR10|714|1052|1030|850|1597|1203|700|578|
-|iC7-60SAGC05-1210|2 x|839|1236|1210|980|1876|1413|822|666|
-|iC7-60SAGC05-1410|AM11/<br>AR11|977|1440|1410|1140|2186|1647|958|775|
-|iC7-60SAGC05-1630||1130|1664|1630|1360|2527|1903|1107|924|
-|iC7-60SAGC05-1860|3 x|1289|1899|1860|1575|2883|2172|1263|1070|
-|iC7-60SAGC05-2120|AM11/<br>AR11|1469|2165|2120|1838|3286|2475|1440|1248|
-|iC7-60SAGC05-2450||1698|2501|2450|2030|3798|2861|1664|1379|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="5"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IS2</strong>(1) <strong>[A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL-DC [kW]</strong></td><td><strong>PH-DC [kW]</strong></td></tr>
+<tr><td>iC7-60SAGC05-317A</td><td rowspan="3">AM10/AR10</td><td>220</td><td>324</td><td>317</td><td>263</td><td>492</td><td>371</td><td>216</td><td>179</td></tr>
+<tr><td>iC7-60SAGC05-400A</td><td>278</td><td>409</td><td>400</td><td>327</td><td>620</td><td>469</td><td>272</td><td>223</td></tr>
+<tr><td>iC7-60SAGC05-514A</td><td>357</td><td>525</td><td>514</td><td>426</td><td>797</td><td>602</td><td>349</td><td>290</td></tr>
+<tr><td>iC7-60SAGC05-580A</td><td rowspan="4">AM11/AR11</td><td>402</td><td>593</td><td>580</td><td>464</td><td>899</td><td>677</td><td>394</td><td>316</td></tr>
+<tr><td>iC7-60SAGC05-650A</td><td>451</td><td>664</td><td>650</td><td>525</td><td>1008</td><td>760</td><td>442</td><td>357</td></tr>
+<tr><td>iC7-60SAGC05-730A</td><td>506</td><td>746</td><td>730</td><td>591</td><td>1132</td><td>852</td><td>496</td><td>402</td></tr>
+<tr><td>iC7-60SAGC05-816A</td><td>566</td><td>833</td><td>816</td><td>678</td><td>1265</td><td>953</td><td>555</td><td>461</td></tr>
+<tr><td>iC7-60SAGC05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>638</td><td>940</td><td>920</td><td>735</td><td>1426</td><td>1075</td><td>625</td><td>500</td></tr>
+<tr><td>iC7-60SAGC05-1030</td><td>714</td><td>1052</td><td>1030</td><td>850</td><td>1597</td><td>1203</td><td>700</td><td>578</td></tr>
+<tr><td>iC7-60SAGC05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>839</td><td>1236</td><td>1210</td><td>980</td><td>1876</td><td>1413</td><td>822</td><td>666</td></tr>
+<tr><td>iC7-60SAGC05-1410</td><td>977</td><td>1440</td><td>1410</td><td>1140</td><td>2186</td><td>1647</td><td>958</td><td>775</td></tr>
+<tr><td>iC7-60SAGC05-1630</td><td>1130</td><td>1664</td><td>1630</td><td>1360</td><td>2527</td><td>1903</td><td>1107</td><td>924</td></tr>
+<tr><td>iC7-60SAGC05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1289</td><td>1899</td><td>1860</td><td>1575</td><td>2883</td><td>2172</td><td>1263</td><td>1070</td></tr>
+<tr><td>iC7-60SAGC05-2120</td><td>1469</td><td>2165</td><td>2120</td><td>1838</td><td>3286</td><td>2475</td><td>1440</td><td>1248</td></tr>
+<tr><td>iC7-60SAGC05-2450</td><td>1698</td><td>2501</td><td>2450</td><td>2030</td><td>3798</td><td>2861</td><td>1664</td><td>1379</td></tr>
+</table>
+</div>
 
 <span id="page-196"></span>
 
 **Table 97: Current Ratings for Grid Converter Module, 400 V AC (at Nominal DC Voltage) -** (continued)
 
-|**Model code**|**Frame**|**AC ratings**|||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IS2**<br>(1)**[A]**|**IN-DC [A]**|**PL-DC**<br>**[kW]**|**PH-DC**<br>**[kW]**|
-|iC7-60SAGC05-2800|4 x|1940|2859|2800|2231|4340|3268|1902|1515|
-|iC7-60SAGC05-3270|AM11/<br>AR11|2266|3338|3270|2710|5069|3817|2221|1840|
-|iC7-60SAGC05-3650|5 x|2529|3726|3650|2888|5658|4260|2479|1961|
-|iC7-60SAGC05-4080|AM11/<br>AR11|2827|4165|4080|3390|6324|4761|2771|2302|
-|iC7-60SAGC05-4500|6 x|3118|4594|4500|3544|6975|5251|3056|2407|
-|iC7-60SAGC05-4900|AM11/<br>AR11|3395|5002|4900|4070|7595|5719|3327|2764|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="5"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IS2</strong>(1) <strong>[A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL-DC [kW]</strong></td><td><strong>PH-DC [kW]</strong></td></tr>
+<tr><td>iC7-60SAGC05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>1940</td><td>2859</td><td>2800</td><td>2231</td><td>4340</td><td>3268</td><td>1902</td><td>1515</td></tr>
+<tr><td>iC7-60SAGC05-3270</td><td>2266</td><td>3338</td><td>3270</td><td>2710</td><td>5069</td><td>3817</td><td>2221</td><td>1840</td></tr>
+<tr><td>iC7-60SAGC05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2529</td><td>3726</td><td>3650</td><td>2888</td><td>5658</td><td>4260</td><td>2479</td><td>1961</td></tr>
+<tr><td>iC7-60SAGC05-4080</td><td>2827</td><td>4165</td><td>4080</td><td>3390</td><td>6324</td><td>4761</td><td>2771</td><td>2302</td></tr>
+<tr><td>iC7-60SAGC05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3118</td><td>4594</td><td>4500</td><td>3544</td><td>6975</td><td>5251</td><td>3056</td><td>2407</td></tr>
+<tr><td>iC7-60SAGC05-4900</td><td>3395</td><td>5002</td><td>4900</td><td>4070</td><td>7595</td><td>5719</td><td>3327</td><td>2764</td></tr>
+</table>
+</div>
 
 _1) Pending validation._
 
@@ -944,30 +1070,33 @@ _1) Pending validation._
 
 **Table 98: Current Ratings for Grid Converter Module, 500 V AC (at Nominal DC Voltage)**
 
-|**Model code**|**Frame**|**AC ratings**|||||**DC ratings**|||
-|---|---|---|---|---|---|---|---|---|---|
-|||**SL [kVA]**|**IN [A]**|**IL [A]**|**IH [A]**|**IS2**<br>(1)**[A]**|**IN-DC [A]**|**PL-DC [kW]**|**PH-DC [kW]**|
-|iC7-60SAGC05-317A|AM10/|268|316|309|256|479|361|263|218|
-|iC7-60SAGC05-400A|AR10|330|388|380|298|589|445|323|253|
-|iC7-60SAGC05-514A||401|473|463|385|718|542|393|327|
-|iC7-60SAGC05-580A|AM11/|451|531|520|424|806|608|442|360|
-|iC7-60SAGC05-650A|AR11|507|598|585|470|907|683|497|399|
-|iC7-60SAGC05-730A||563|664|650|511|1008|760|552|434|
-|iC7-60SAGC05-816A||634|747|731|607|1134|854|621|516|
-|iC7-60SAGC05-920A|2 x AM10/|715|843|825|639|1279|963|701|543|
-|iC7-60SAGC05-1030|AR10|806|950|930|770|1442|1086|790|654|
-|iC7-60SAGC05-1210|2 x AM11/|936|1103|1080|880|1674|1261|917|747|
-|iC7-60SAGC05-1410|AR11|1083|1276|1250|1030|1938|1459|1061|875|
-|iC7-60SAGC05-1630||1265|1491|1460|1210|2263|1704|1240|1027|
-|iC7-60SAGC05-1860|3 x AM11/|1447|1705|1670|1363|2589|1949|1418|1157|
-|iC7-60SAGC05-2120|AR11|1655|1950|1910|1533|2961|2229|1622|1302|
-|iC7-60SAGC05-2450||1897|2236|2190|1820|3395|2557|1859|1545|
-|iC7-60SAGC05-2800|4 x AM11/|2174|2563|2510|1874|3891|2930|2131|1591|
-|iC7-60SAGC05-3270|AR11|2529|2981|2920|2430|4526|3408|2479|2063|
-|iC7-60SAGC05-3650|5 x AM11/|2850|3359|3290|2726|5100|3840|2793|2314|
-|iC7-60SAGC05-4080|AR11|3161|3726|3650|3030|5658|4260|3098|2572|
-|iC7-60SAGC05-4500|6 x AM11/|3473|4094|4010|3152|6216|4681|3404|2676|
-|iC7-60SAGC05-4900|AR11|3802|4482|4390|3640|6805|5124|3726|3090|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th colspan="5"><strong>AC ratings</strong></th><th colspan="3"><strong>DC ratings</strong></th></tr>
+<tr><td><strong>SL [kVA]</strong></td><td><strong>IN [A]</strong></td><td><strong>IL [A]</strong></td><td><strong>IH [A]</strong></td><td><strong>IS2</strong>(1) <strong>[A]</strong></td><td><strong>IN-DC [A]</strong></td><td><strong>PL-DC [kW]</strong></td><td><strong>PH-DC [kW]</strong></td></tr>
+<tr><td>iC7-60SAGC05-317A</td><td rowspan="3">AM10/AR10</td><td>268</td><td>316</td><td>309</td><td>256</td><td>479</td><td>361</td><td>263</td><td>218</td></tr>
+<tr><td>iC7-60SAGC05-400A</td><td>330</td><td>388</td><td>380</td><td>298</td><td>589</td><td>445</td><td>323</td><td>253</td></tr>
+<tr><td>iC7-60SAGC05-514A</td><td>401</td><td>473</td><td>463</td><td>385</td><td>718</td><td>542</td><td>393</td><td>327</td></tr>
+<tr><td>iC7-60SAGC05-580A</td><td rowspan="4">AM11/AR11</td><td>451</td><td>531</td><td>520</td><td>424</td><td>806</td><td>608</td><td>442</td><td>360</td></tr>
+<tr><td>iC7-60SAGC05-650A</td><td>507</td><td>598</td><td>585</td><td>470</td><td>907</td><td>683</td><td>497</td><td>399</td></tr>
+<tr><td>iC7-60SAGC05-730A</td><td>563</td><td>664</td><td>650</td><td>511</td><td>1008</td><td>760</td><td>552</td><td>434</td></tr>
+<tr><td>iC7-60SAGC05-816A</td><td>634</td><td>747</td><td>731</td><td>607</td><td>1134</td><td>854</td><td>621</td><td>516</td></tr>
+<tr><td>iC7-60SAGC05-920A</td><td rowspan="2">2 x AM10/AR10</td><td>715</td><td>843</td><td>825</td><td>639</td><td>1279</td><td>963</td><td>701</td><td>543</td></tr>
+<tr><td>iC7-60SAGC05-1030</td><td>806</td><td>950</td><td>930</td><td>770</td><td>1442</td><td>1086</td><td>790</td><td>654</td></tr>
+<tr><td>iC7-60SAGC05-1210</td><td rowspan="3">2 x AM11/AR11</td><td>936</td><td>1103</td><td>1080</td><td>880</td><td>1674</td><td>1261</td><td>917</td><td>747</td></tr>
+<tr><td>iC7-60SAGC05-1410</td><td>1083</td><td>1276</td><td>1250</td><td>1030</td><td>1938</td><td>1459</td><td>1061</td><td>875</td></tr>
+<tr><td>iC7-60SAGC05-1630</td><td>1265</td><td>1491</td><td>1460</td><td>1210</td><td>2263</td><td>1704</td><td>1240</td><td>1027</td></tr>
+<tr><td>iC7-60SAGC05-1860</td><td rowspan="3">3 x AM11/AR11</td><td>1447</td><td>1705</td><td>1670</td><td>1363</td><td>2589</td><td>1949</td><td>1418</td><td>1157</td></tr>
+<tr><td>iC7-60SAGC05-2120</td><td>1655</td><td>1950</td><td>1910</td><td>1533</td><td>2961</td><td>2229</td><td>1622</td><td>1302</td></tr>
+<tr><td>iC7-60SAGC05-2450</td><td>1897</td><td>2236</td><td>2190</td><td>1820</td><td>3395</td><td>2557</td><td>1859</td><td>1545</td></tr>
+<tr><td>iC7-60SAGC05-2800</td><td rowspan="2">4 x AM11/AR11</td><td>2174</td><td>2563</td><td>2510</td><td>1874</td><td>3891</td><td>2930</td><td>2131</td><td>1591</td></tr>
+<tr><td>iC7-60SAGC05-3270</td><td>2529</td><td>2981</td><td>2920</td><td>2430</td><td>4526</td><td>3408</td><td>2479</td><td>2063</td></tr>
+<tr><td>iC7-60SAGC05-3650</td><td rowspan="2">5 x AM11/AR11</td><td>2850</td><td>3359</td><td>3290</td><td>2726</td><td>5100</td><td>3840</td><td>2793</td><td>2314</td></tr>
+<tr><td>iC7-60SAGC05-4080</td><td>3161</td><td>3726</td><td>3650</td><td>3030</td><td>5658</td><td>4260</td><td>3098</td><td>2572</td></tr>
+<tr><td>iC7-60SAGC05-4500</td><td rowspan="2">6 x AM11/AR11</td><td>3473</td><td>4094</td><td>4010</td><td>3152</td><td>6216</td><td>4681</td><td>3404</td><td>2676</td></tr>
+<tr><td>iC7-60SAGC05-4900</td><td>3802</td><td>4482</td><td>4390</td><td>3640</td><td>6805</td><td>5124</td><td>3726</td><td>3090</td></tr>
+</table>
+</div>
 
 _1) Pending validation._
 

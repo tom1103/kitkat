@@ -6,20 +6,26 @@ P 5.17.1.1 Home Status
 
 Shows the status of homing.
 
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5103|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5103</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Idle||
-|1|Active||
-|2|Done|FeatureStatusDoneText.|
-|3|Error|FeatureStatusErrorText.|
-|4|Aborted|FeatureStatusAbortedText.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Idle</td><td></td></tr>
+<tr><td>1</td><td>Active</td><td></td></tr>
+<tr><td>2</td><td>Done</td><td>FeatureStatusDoneText.</td></tr>
+<tr><td>3</td><td>Error</td><td>FeatureStatusErrorText.</td></tr>
+<tr><td>4</td><td>Aborted</td><td>FeatureStatusAbortedText.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0293-16.png){width=720px}
 
@@ -29,10 +35,13 @@ The following are the selections for the parameter.
 
 Select a digital output to signal that homing is active.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5105|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5105</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -40,10 +49,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a digital output to signal that homing is done.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>5106|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5106</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -51,10 +63,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a digital output to signal that homing is incomplete due to an error.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>5107|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5107</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -62,19 +77,25 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Shows the set home search speed reference in position units per second.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|861|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>861</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.17.1.6 Home Acceleration
 
 Shows the set homing acceleration in position units per second².
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|862|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>862</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.17.1.7 Home Deceleration
 
@@ -82,19 +103,25 @@ Shows the set homing deceleration in position units per second².
 
 <span id="page-295"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|863|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>863</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.17.1.9 Home Aborted Output
 
 Select a digital output to signal that homing was interrupted before the home position is reached.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5108|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5108</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -102,20 +129,26 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Shows the status of homing on the fly.
 
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5109|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5109</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Idle||
-|1|Active||
-|2|Done|FeatureStatusDoneText.|
-|3|Error|FeatureStatusErrorText.|
-|4|Aborted|FeatureStatusAbortedText.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Idle</td><td></td></tr>
+<tr><td>1</td><td>Active</td><td></td></tr>
+<tr><td>2</td><td>Done</td><td>FeatureStatusDoneText.</td></tr>
+<tr><td>3</td><td>Error</td><td>FeatureStatusErrorText.</td></tr>
+<tr><td>4</td><td>Aborted</td><td>FeatureStatusAbortedText.</td></tr>
+</table>
+</div>
 
 ## 8.7.17.2 Group 5.17.2 Configuration
 
@@ -123,10 +156,13 @@ The following are the selections for the parameter.
 
 Select a digital input for activating the selected home function.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>850|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>850</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -134,14 +170,20 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a digital input for connection of the home sensor.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-296"></span>
 
-|**Parameter Number:**|840|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>840</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -149,36 +191,48 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a homing function.
 
-|**Default Value:**|4 (Home Direct)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|851|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>4 (Home Direct)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>851</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Home on Switch (Rising Edge)|Performs a search for the home sensor connected to the input<br>selected with parameter "Home Sensor Input". Detection is done<br>at the rising edge.|
-|1|Home on Switch (Falling Edge)|Performs a search for the home sensor connected to the input<br>selected with parameter "Home Sensor Input". Detection is done<br>at the falling edge.|
-|2|Home on Block|Homing without a sensor for machines that can run against an<br>end, mechanically blocking the movement. Home is detected by<br>reaching the torque set with parameter Home Torque Limit.|
-|3|Home on Zero Pulse|Performs a search for the zero pulse from the encoder as home<br>sensor.|
-|4|Home Direct|Sets Actual Position and Demanded Position to the value of<br>parameter "Home Position".|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Home on Switch (Rising Edge)</td><td>Performs a search for the home sensor connected to the input selected with parameter "Home Sensor Input". Detection is done at the rising edge.</td></tr>
+<tr><td>1</td><td>Home on Switch (Falling Edge)</td><td>Performs a search for the home sensor connected to the input selected with parameter "Home Sensor Input". Detection is done at the falling edge.</td></tr>
+<tr><td>2</td><td>Home on Block</td><td>Homing without a sensor for machines that can run against an end, mechanically blocking the movement. Home is detected by reaching the torque set with parameter Home Torque Limit.</td></tr>
+<tr><td>3</td><td>Home on Zero Pulse</td><td>Performs a search for the zero pulse from the encoder as home sensor.</td></tr>
+<tr><td>4</td><td>Home Direct</td><td>Sets Actual Position and Demanded Position to the value of parameter "Home Position".</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.4 Home Search Direction
 
 Select the direction in which the search for home event is started.
 
-|**Default Value:**|0 (Positive Direction)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|853|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Positive Direction)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>853</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Positive Direction|Search for home event is started in the positive direction.|
-|1|Negative Direction|Search for home event is started in the negative direction.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Positive Direction</td><td>Search for home event is started in the positive direction.</td></tr>
+<tr><td>1</td><td>Negative Direction</td><td>Search for home event is started in the negative direction.</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.5 Home Position
 
@@ -186,59 +240,75 @@ Set the home position which is set as actual position at the found home position
 
 <span id="page-297"></span>
 
-|**Default Value:**|0|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|855|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>855</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.6 Home Speed
 
 Set the speed reference for home search.
 
-|**Default Value:**|10|**Parameter Type:**|Range (0.000000001 —|
-|---|---|---|---|
-||||16777216)|
-|**Parameter Number:**|852|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0.000000001 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>852</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.7 Home Speed Low
 
 Set the low homing speed reference for accurate detection of the home position after the sensor is found. If set to 0, home speed is used.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|866|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>866</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.8 Home Ramp Selection
 
 Select the set of ramp type and ramp times for homing.
 
-|**Default Value:**|0 (Ramp 1)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|793|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ramp 1)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>793</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|4|Bit Selection|Use digital inputs to select ramp.|
-|0|Ramp 1|Use ramp 1.|
-|1|Ramp 2|Use ramp 2.|
-|2|Ramp 3|Use ramp 3.|
-|3|Ramp 4|Use ramp 4.|
-|5|Variable Ramp.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>4</td><td>Bit Selection</td><td>Use digital inputs to select ramp.</td></tr>
+<tr><td>0</td><td>Ramp 1</td><td>Use ramp 1.</td></tr>
+<tr><td>1</td><td>Ramp 2</td><td>Use ramp 2.</td></tr>
+<tr><td>2</td><td>Ramp 3</td><td>Use ramp 3.</td></tr>
+<tr><td>3</td><td>Ramp 4</td><td>Use ramp 4.</td></tr>
+<tr><td>5</td><td>Variable Ramp.</td><td></td></tr>
+</table>
+</div>
 
 ### P 5.17.2.9 Home Torque Limit
 
 Torque limit in Homing mode in percent of motor nominal torque. Homing torque limit is only valid during the homing procedure "Homing on block".
 
-|**Default Value:**|80|**Parameter Type:**|Range (0 — 500)|
-|---|---|---|---|
-|**Parameter Number:**|858|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>80</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 500)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>858</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-298"></span>
 
@@ -246,28 +316,37 @@ Torque limit in Homing mode in percent of motor nominal torque. Homing torque li
 
 Set a timeout for finding the home position. A fault is raised if time runs out before home has been found. 0 disables time limit monitoring.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|859|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>859</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.11 Home Distance Limit
 
 Set a distance limit for finding the home position. A fault is raised if the home position is not found within the distance limit. 0 disables distance limit monitoring.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 2147483647)|
-|---|---|---|---|
-|**Parameter Number:**|860|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>860</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.12 Function After Home Found
 
 Select the function that is executed after home position is found.
 
-|**Default Value:**|0 (Position Stop)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5101|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Position Stop)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5101</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
@@ -277,60 +356,78 @@ The following are the selections for the parameter.
 
 Set the position offset relative to the home position which is used for position stop after home found. Stop position = Home position + Home offset.
 
-|**Default Value:**|0|**Parameter Type:**|Range (-16777216 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|5102|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (-16777216 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5102</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.14 Reset of Home Done
 
 Select when homing done is reset.
 
-|**Default Value:**|0 (Power Down)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|854|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Power Down)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>854</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-299"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Power Down|"Home done" is cleared at power down. The option is a typical<br>selection when using incremental encoder and position tracking is<br>lost at power down only.|
-|1|Coast|"Home done" is cleared every time the motor coasts. The option is<br>a typical selection for sensorless control, as position tracking is lost<br>when the motor is coasted.|
-|2|Coast Running|"Home done" is cleared when the motor coasts only while the<br>motor is running. The option is a typical selection for sensorless<br>control with a mechanical brake holding the position at standstill.|
-|3|Homing Only|"Home done" is cleared at a new start of the homing procedure.<br>The option is a typical selection for absolute encoders.|
-|4|Coast Running or Homing|'Home Done' is cleared when motor coasts only while the motor is<br>running or at the new start of the homing procedure. The option<br>is a typical selection for sensorless control using a mechanical<br>brake and position recovery.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Power Down</td><td>"Home done" is cleared at power down. The option is a typical selection when using incremental encoder and position tracking is lost at power down only.</td></tr>
+<tr><td>1</td><td>Coast</td><td>"Home done" is cleared every time the motor coasts. The option is a typical selection for sensorless control, as position tracking is lost when the motor is coasted.</td></tr>
+<tr><td>2</td><td>Coast Running</td><td>"Home done" is cleared when the motor coasts only while the motor is running. The option is a typical selection for sensorless control with a mechanical brake holding the position at standstill.</td></tr>
+<tr><td>3</td><td>Homing Only</td><td>"Home done" is cleared at a new start of the homing procedure. The option is a typical selection for absolute encoders.</td></tr>
+<tr><td>4</td><td>Coast Running or Homing</td><td>'Home Done' is cleared when motor coasts only while the motor is running or at the new start of the homing procedure. The option is a typical selection for sensorless control using a mechanical brake and position recovery.</td></tr>
+</table>
+</div>
 
 ### P 5.17.2.15 Homing On The Fly
 
 Activate the desired homing on the fly function.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|856|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>856</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled||
-|1|1st time after power up|Actual Position is set to Home Position at first passing of the home<br>sensor after powering up. Can be used instead of executing a one-<br>time homing function before starting.|
-|2|1st time after power up (running in positive<br>direction)|Actual Position is set to Home Position at first passing of the home<br>sensor in positive direction after power up. Can be used instead of<br>executing a one-time homing function before starting.|
-|3|1st time after power up (running in<br>negative direction)|Actual Position is set to Home Position at first passing of the home<br>sensor in the negative direction after powering up. Can be used<br>instead of executing a one-time homing function before starting.|
-|4|1st time after start|Actual Position is set to Home Position at first passing of the home<br>sensor after coasting. Can be used instead of executing a one-time<br>homing function before starting.|
-|5|1st time after start (running in positive<br>direction)|Actual Position is set to Home Position at first passing of the home<br>sensor in the positive direction after starting. Can be used instead<br>of executing a one-time homing function before starting.|
-|6|1st time after start (running in negative<br>direction)|Actual Position is set to Home Position at first passing of the home<br>sensor in the negative direction after start. Can be used instead of<br>executing a one-time homing function before starting.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td></td></tr>
+<tr><td>1</td><td>1st time after power up</td><td>Actual Position is set to Home Position at first passing of the home sensor after powering up. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>2</td><td>1st time after power up (running in positive direction)</td><td>Actual Position is set to Home Position at first passing of the home sensor in positive direction after power up. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>3</td><td>1st time after power up (running in negative direction)</td><td>Actual Position is set to Home Position at first passing of the home sensor in the negative direction after powering up. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>4</td><td>1st time after start</td><td>Actual Position is set to Home Position at first passing of the home sensor after coasting. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>5</td><td>1st time after start (running in positive direction)</td><td>Actual Position is set to Home Position at first passing of the home sensor in the positive direction after starting. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>6</td><td>1st time after start (running in negative direction)</td><td>Actual Position is set to Home Position at first passing of the home sensor in the negative direction after start. Can be used instead of executing a one-time homing function before starting.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0299-07.png){width=720px}
 
 <span id="page-300"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|7|1st time after coast|Actual Position is set to Home Position at first passing of the home<br>sensor after coasting. Can be used instead of executing a one-time<br>homing function before starting.|
-|8|1st time after coast (running in positive<br>direction)|Actual Position is set to Home Position at first passing of the home<br>sensor in the positive direction after coasting. Can be used instead<br>of executing a one-time homing function before starting.|
-|9|1st time after coast (running in negative<br>direction)|Actual Position is set to Home Position at first passing of the<br>home sensor in the negative direction after coasting. Can be used<br>instead of executing a one-time homing function before starting.|
-|10|Every time|Actual Position is set to Home Position at every passing of the<br>home sensor to avoid position drifting in sensorless mode.|
-|11|Every time (running in positive direction)|Actual Position is set to Home Position at every passing of the<br>home sensor in the positive direction to avoid position drifting in<br>sensorless mode.|
-|12|Every time (running in negative direction)|Actual Position is set to Home Position at every passing of the<br>home sensor in the negative direction to avoid position drifting in<br>sensorless mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>7</td><td>1st time after coast</td><td>Actual Position is set to Home Position at first passing of the home sensor after coasting. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>8</td><td>1st time after coast (running in positive direction)</td><td>Actual Position is set to Home Position at first passing of the home sensor in the positive direction after coasting. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>9</td><td>1st time after coast (running in negative direction)</td><td>Actual Position is set to Home Position at first passing of the home sensor in the negative direction after coasting. Can be used instead of executing a one-time homing function before starting.</td></tr>
+<tr><td>10</td><td>Every time</td><td>Actual Position is set to Home Position at every passing of the home sensor to avoid position drifting in sensorless mode.</td></tr>
+<tr><td>11</td><td>Every time (running in positive direction)</td><td>Actual Position is set to Home Position at every passing of the home sensor in the positive direction to avoid position drifting in sensorless mode.</td></tr>
+<tr><td>12</td><td>Every time (running in negative direction)</td><td>Actual Position is set to Home Position at every passing of the home sensor in the negative direction to avoid position drifting in sensorless mode.</td></tr>
+</table>
+</div>

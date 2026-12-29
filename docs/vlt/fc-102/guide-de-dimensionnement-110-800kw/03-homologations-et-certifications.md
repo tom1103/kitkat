@@ -18,14 +18,17 @@ Le marquage CE (Communauté européenne) indique que le fabricant du produit se 
 
 **Le marquage CE ne fournit aucune information sur la qualité du produit. Les spécifications techniques ne peuvent pas être déduites du marquage CE.**
 
-|**Directive UE**|**Version**|
-|---|---|
-|Directive Basse Tension|2014/35/EU|
-|Directive CEM|2014/30/EU|
-|Directive Machines<sup>1)</sup>|2014/32/EU|
-|Directive ErP|2009/125/EC|
-|Directive ATEX|2014/34/EU|
-|Directive RoHS|2002/95/EC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Directive UE</strong></th><th><strong>Version</strong></th></tr>
+<tr><td>Directive Basse Tension</td><td>2014/35/EU</td></tr>
+<tr><td>Directive CEM</td><td>2014/30/EU</td></tr>
+<tr><td>Directive Machines<sup>1)</sup></td><td>2014/32/EU</td></tr>
+<tr><td>Directive ErP</td><td>2009/125/EC</td></tr>
+<tr><td>Directive ATEX</td><td>2014/34/EU</td></tr>
+<tr><td>Directive RoHS</td><td>2002/95/EC</td></tr>
+</table>
+</div>
 
 **Tableau 3.1 Directives UE applicables aux variateurs**
 
@@ -143,35 +146,41 @@ Il ne doit pas y avoir de trous dans le boîtier, ni d'alvéoles défonçables o
 
 Le Tableau 3.2 donne les références croisées des 2 normes. Le Tableau 3.3 indique comment lire le numéro IP et définit les niveaux de protection. Les variateurs satisfont aux exigences des deux.
 
-|**NEMA et UL**|**IP**|
-|---|---|
-|Châssis|IP00|
-|Châssis protégé|IP20|
-|Type 1|IP21|
-|Type 12|IP54|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>NEMA et UL</strong></th><th><strong>IP</strong></th></tr>
+<tr><td>Châssis</td><td>IP00</td></tr>
+<tr><td>Châssis protégé</td><td>IP20</td></tr>
+<tr><td>Type 1</td><td>IP21</td></tr>
+<tr><td>Type 12</td><td>IP54</td></tr>
+</table>
+</div>
 
 **Tableau 3.2 Références croisées des numéros IP et NEMA**
 
 <span id="page-12"></span>
 
-|**1**<sup>**er**</sup>**chiffre**|**2**<sup>**e**</sup>**chiffre**|**Niveau de protection**|
-|---|---|---|
-|0|–|Aucune protection.|
-|1|–|Protégé sur 50 mm (2,0 po). Impossible de passer les mains dans le boîtier.|
-|2|–|Protégé sur 12,5 mm (0,5 po). Impossible de passer les doigts dans le boîtier.|
-|3|–|Protégé sur 2,5 mm (0,1 po). Impossible de passer des outils dans le boîtier.|
-|4|–|Protégé sur 1,0 mm (0,04 po). Impossible de passer des fils dans le boîtier.|
-|5|–|Protégé contre la poussière – pénétration limitée.|
-|6|–|Totalement protégé contre la poussière.|
-|–|0|Aucune protection.|
-|–|1|Protégé contre les chutes verticales de gouttes d'eau.|
-|–|2|Protégé contre les chutes de gouttes d'eau suivant un angle de 15°.|
-|–|3|Protégé contre les chutes d'eau suivant un angle de 60°.|
-|–|4|Protégé contre les projections d'eau.|
-|–|5|Protégé contre les jets d'eau.|
-|–|6|Protégé contre les jets d'eau forts.|
-|–|7|Protégé contre l'immersion temporaire.|
-|–|8|Protégé contre l'immersion permanente.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>1<sup>er</sup> chiﬀre</strong></th><th><strong>2<sup>e</sup> chiﬀre</strong></th><th><strong>Niveau de protection</strong></th></tr>
+<tr><td>0</td><td>–</td><td>Aucune protection.</td></tr>
+<tr><td>1</td><td>–</td><td>Protégé sur 50 mm (2,0 po). Impossible de passer les mains dans le boîtier.</td></tr>
+<tr><td>2</td><td>–</td><td>Protégé sur 12,5 mm (0,5 po). Impossible de passer les doigts dans le boîtier.</td></tr>
+<tr><td>3</td><td>–</td><td>Protégé sur 2,5 mm (0,1 po). Impossible de passer des outils dans le boîtier.</td></tr>
+<tr><td>4</td><td>–</td><td>Protégé sur 1,0 mm (0,04 po). Impossible de passer des ﬁls dans le boîtier.</td></tr>
+<tr><td>5</td><td>–</td><td>Protégé contre la poussière – pénétration limitée.</td></tr>
+<tr><td>6</td><td>–</td><td>Totalement protégé contre la poussière.</td></tr>
+<tr><td>–</td><td>0</td><td>Aucune protection.</td></tr>
+<tr><td>–</td><td>1</td><td>Protégé contre les chutes verticales de gouttes d'eau.</td></tr>
+<tr><td>–</td><td>2</td><td>Protégé contre les chutes de gouttes d'eau suivant un angle de 15°.</td></tr>
+<tr><td>–</td><td>3</td><td>Protégé contre les chutes d'eau suivant un angle de 60°.</td></tr>
+<tr><td>–</td><td>4</td><td>Protégé contre les projections d'eau.</td></tr>
+<tr><td>–</td><td>5</td><td>Protégé contre les jets d'eau.</td></tr>
+<tr><td>–</td><td>6</td><td>Protégé contre les jets d'eau forts.</td></tr>
+<tr><td>–</td><td>7</td><td>Protégé contre l'immersion temporaire.</td></tr>
+<tr><td>–</td><td>8</td><td>Protégé contre l'immersion permanente.</td></tr>
+</table>
+</div>
 
 **Tableau 3.3 Ventilation des numéros IP**
 

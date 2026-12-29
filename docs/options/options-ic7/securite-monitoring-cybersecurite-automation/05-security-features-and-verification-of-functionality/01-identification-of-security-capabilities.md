@@ -4,10 +4,13 @@ The following sections introduce the security features of the iC7-Automation and
 
 **Table 7: Minimum Firmware/Software Versions Required for Security Capabilities**
 
-|**Product**|**Minimum firmware version**|**Minimum software version**|
-|---|---|---|
-|iC7-Automation frequency converters.|FW 5.44.3 or newer|iC7-Automation-2026.5.28-26A.2 or newer|
-|iC7-Automation system modules|FW 5.36.13 or newer|iC7-Automation_SM-2026.9.1-26B.4 or<br>newer|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Product</strong></th><th><strong>Minimum firmware version</strong></th><th><strong>Minimum software version</strong></th></tr>
+<tr><td>iC7-Automation frequency converters.</td><td>FW 5.44.3 or newer</td><td>iC7-Automation-2026.5.28-26A.2 or newer</td></tr>
+<tr><td>iC7-Automation system modules</td><td>FW 5.36.13 or newer</td><td>iC7-Automation_SM-2026.9.1-26B.4 or newer</td></tr>
+</table>
+</div>
 
 Firmware versions can also be examined using MyDrive® Insight in the _About this device_ menu.
 

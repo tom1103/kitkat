@@ -1001,29 +1001,33 @@ C3 IP20
 
 ## A, B and C enclosures
 
-||||||||||**VLT® Refrigeration Drive**|||||||||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Enclosure**||||**A2**||**A3**||**A4**|**A5**|**B1**|**B2**|**B3**||**B4**||**C1**||**C2**||**C3**|**C4**|
-|**Protection rating**|||**IP20**||**IP21**|**IP20**|**IP21**|**IP55/IP66**||**IP21/IP55/**|**IP66**||**IP20**|||**IP21/IP55/**|**IP66**|||**IP20**||
-|**H mm**<br>Height of back plate|||268||375|268|375|390|420|480|650|399||520||680||770||550|660|
-|With de-coupling plate for ﬁeldbus cables<br>**H1 mm**|||374||–|374|–|–|–|–|–|420||595||–||–||630|800|
-|Distance to mounting holes<br>**H2 mm**|||254||350|257|350|401|402|454|624|380||495||648||739||521|631|
-|**W mm**|||90||90|130|130|200|242|242|242|165||230||308||370||308|370|
-|**W1 mm**<br>With one C option|||130||130|170|170|–|242|242|242|205||230||308||370||308|370|
-|**W2 mm**<br>With two C options|||150||150|190|190|–|242|242|242|225||230||308||370||308|370|
-|**W3 mm**<br>Distance between mounting holes|||70||70|110|110|171|215|210|210|140||200||272||334||270|330|
-|**D mm**<br>Depth without option A/B|||205||207|205|207|175|195|260|260|249||242||310||335||333|333|
-|**D1 mm**<br>With mains disconnect|||–||–|–|–|206|224|289|290|–||–||344||378||–|–|
-|**D2 mm**<br>With option A/B|||220||222|220|222|175|195|260|260|262||242||310||335||333|333|
-|**Air**<br>**cooling**|**O (air space outlet)**<br>**mm**<br>**I (air space inlet)**<br>**mm**||100<br>100||100<br>100|100<br>100|100<br>100|100<br>100|100<br>100|200<br>200|200<br>200|200<br>200||200<br>200||200<br>200||225<br>225||200<br>200|225<br>225|
-|**Weight (kg)**|||4.9||5.3|6.6|7|9.7|13.5/<br>14.2|23|27|12||23.5||45||65||35|50|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"></th><th colspan="14"><strong>VLT® Refrigeration Drive</strong></th></tr>
+<tr><td colspan="2"><strong>Enclosure</strong></td><td colspan="2"><strong>A2</strong></td><td colspan="2"><strong>A3</strong></td><td><strong>A4</strong></td><td><strong>A5</strong></td><td><strong>B1</strong></td><td><strong>B2</strong></td><td><strong>B3</strong></td><td><strong>B4</strong></td><td><strong>C1</strong></td><td><strong>C2</strong></td><td><strong>C3</strong></td><td><strong>C4</strong></td></tr>
+<tr><td colspan="2"><strong>Protection rating</strong></td><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td colspan="2"><strong>IP55/IP66</strong></td><td colspan="2"><strong>IP21/IP55/IP66</strong></td><td colspan="2"><strong>IP20</strong></td><td colspan="2"><strong>IP21/IP55/IP66</strong></td><td colspan="2"><strong>IP20</strong></td></tr>
+<tr><td colspan="2"><strong>H mm</strong><br>Height of back plate</td><td>268</td><td>375</td><td>268</td><td>375</td><td>390</td><td>420</td><td>480</td><td>650</td><td>399</td><td>520</td><td>680</td><td>770</td><td>550</td><td>660</td></tr>
+<tr><td colspan="2"><strong>H1 mm</strong><br>With de-coupling plate for ﬁeldbus cables</td><td>374</td><td>–</td><td>374</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>420</td><td>595</td><td>–</td><td>–</td><td>630</td><td>800</td></tr>
+<tr><td colspan="2"><strong>H2 mm</strong><br>Distance to mounting holes</td><td>254</td><td>350</td><td>257</td><td>350</td><td>401</td><td>402</td><td>454</td><td>624</td><td>380</td><td>495</td><td>648</td><td>739</td><td>521</td><td>631</td></tr>
+<tr><td colspan="2"><strong>W mm</strong></td><td>90</td><td>90</td><td>130</td><td>130</td><td>200</td><td>242</td><td>242</td><td>242</td><td>165</td><td>230</td><td>308</td><td>370</td><td>308</td><td>370</td></tr>
+<tr><td colspan="2"><strong>W1 mm</strong><br>With one C option</td><td>130</td><td>130</td><td>170</td><td>170</td><td>–</td><td>242</td><td>242</td><td>242</td><td>205</td><td>230</td><td>308</td><td>370</td><td>308</td><td>370</td></tr>
+<tr><td colspan="2"><strong>W2 mm</strong><br>With two C options</td><td>150</td><td>150</td><td>190</td><td>190</td><td>–</td><td>242</td><td>242</td><td>242</td><td>225</td><td>230</td><td>308</td><td>370</td><td>308</td><td>370</td></tr>
+<tr><td colspan="2"><strong>W3 mm</strong><br>Distance between mounting holes</td><td>70</td><td>70</td><td>110</td><td>110</td><td>171</td><td>215</td><td>210</td><td>210</td><td>140</td><td>200</td><td>272</td><td>334</td><td>270</td><td>330</td></tr>
+<tr><td colspan="2"><strong>D mm</strong><br>Depth without option A/B</td><td>205</td><td>207</td><td>205</td><td>207</td><td>175</td><td>195</td><td>260</td><td>260</td><td>249</td><td>242</td><td>310</td><td>335</td><td>333</td><td>333</td></tr>
+<tr><td colspan="2"><strong>D1 mm</strong><br>With mains disconnect</td><td>–</td><td>–</td><td>–</td><td>–</td><td>206</td><td>224</td><td>289</td><td>290</td><td>–</td><td>–</td><td>344</td><td>378</td><td>–</td><td>–</td></tr>
+<tr><td colspan="2"><strong>D2 mm</strong><br>With option A/B</td><td>220</td><td>222</td><td>220</td><td>222</td><td>175</td><td>195</td><td>260</td><td>260</td><td>262</td><td>242</td><td>310</td><td>335</td><td>333</td><td>333</td></tr>
+<tr><td rowspan="2">Air cooling</td><td><strong>I (air space inlet)</strong><br><strong>mm</strong></td><td rowspan="2">100 100</td><td rowspan="2">100 100</td><td rowspan="2">100 100</td><td rowspan="2">100 100</td><td rowspan="2">100 100</td><td rowspan="2">100 100</td><td rowspan="2">200 200</td><td rowspan="2">200 200</td><td rowspan="2">200 200</td><td rowspan="2">200 200</td><td rowspan="2">200 200</td><td rowspan="2">225 225</td><td rowspan="2">200 200</td><td rowspan="2">225 225</td></tr>
+<tr><td><strong>O (air space outlet)</strong><br><strong>mm</strong></td></tr>
+<tr><td colspan="2"><strong>Weight (kg)</strong></td><td>4.9</td><td>5.3</td><td>6.6</td><td>7</td><td>9.7</td><td>13.5/14.2</td><td>23</td><td>27</td><td>12</td><td>23.5</td><td>45</td><td>65</td><td>35</td><td>50</td></tr>
+</table>
+</div>
 
 A3 IP20 with option C
 
-|||W3<br>W<br>Width|W1|W2||||||A4 IP55 with mains disconnect|Air space outlet|||||||Air space<br>outlet|O|||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|H2||||||H||H1||||||||||||||
-|Height||||||Height||Height||Air space inlet||||D<br>Depth|D2||||Air space<br>outlet<br>D1|I<br>Depth||
+||W3<br>W<br>Width|W1|W2|||A4 IP55 with mains disconnect|Air space outlet|||Air space<br>outlet|O||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|H2||||H|H1||||||||
+|Height||||Height|Height|Air space inlet||D<br>Depth|D2||Air space<br>outlet<br>D1|I<br>Depth|
 
 ![](_img/p0047-03.png){width=348px}
 
@@ -1039,20 +1043,23 @@ A3 IP20 with option C
 
 ## D enclosures
 
-|||||**VLT® Refrigeration Drive**|||||
-|---|---|---|---|---|---|---|---|---|
-|**Enclosure**|**D1h**|**D2h**|**D3h**|**D4h**|**D5h**|**D6h**|**D7h**|**D8h**|
-|**Protection rating**|**IP21/**|**IP54**|**IP2**|**0**||**IP21/**|**IP54**||
-|**H mm**<br>Height of backplate|901|1107|909|1122|1324|1665|1978|2284|
-|**H1 mm**<br>Height ofproduct|844|1050|844|1050|1277|1617|1931|2236|
-|**W mm**|325|420|250|350|325|325|420|420|
-|**D mm**|378|378|375|375|381|381|384|402|
-|**D1 mm**<br>With mains disconnect|–|–|–|–|426|426|429|447|
-|**Door swing A mm**|298|395|n/a|n/a|298|298|395|395|
-|**I (air space inlet) mm**|225|225|225|225|225|225|225|225|
-|**oling**<br>**O (air space outlet) mm**|225|225|225|225|225|225|225|225|
-|**Air co**<br>**C1**|102 m<sup>3</sup>/hr<br>(60 cfm)|204 m<sup>3</sup>/hr<br>(120 cfm)|102 m<sup>3</sup>/hr<br>(60 cfm)|204 m<sup>3</sup>/hr<br>(120 cfm)|102 m<br>(60 c|<sup>3</sup>/hr<br>fm)|204<br>(120|m<sup>3</sup>/hr<br>cfm)|
-|**C2**|420 m<sup>3</sup>/hr<br>(250 cfm)|840 m<sup>3</sup>/hr<br>(500 cfm)|420 m<sup>3</sup>/hr<br>(250 cfm)|840 m<sup>3</sup>/hr<br>(500 cfm)|420 m<br>(250 c|<sup>3</sup>/hr<br>fm)|840<br>(500|m<sup>3</sup>/hr<br>cfm)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"></th><th></th><th colspan="8"><strong>VLT® Refrigeration Drive</strong></th></tr>
+<tr><td colspan="2"><strong>Enclosure</strong></td><td></td><td><strong>D1h</strong></td><td><strong>D2h</strong></td><td><strong>D3h</strong></td><td><strong>D4h</strong></td><td><strong>D5h</strong></td><td><strong>D6h</strong></td><td><strong>D7h</strong></td><td><strong>D8h</strong></td></tr>
+<tr><td colspan="2"><strong>Protection rating</strong></td><td></td><td colspan="2"><strong>IP21/IP54</strong></td><td colspan="2"><strong>IP20</strong></td><td colspan="4"><strong>IP21/IP54</strong></td></tr>
+<tr><td colspan="2"><strong>H mm</strong><br>Height of back plate</td><td colspan="2">901</td><td>1107</td><td>909</td><td>1122</td><td>1324</td><td>1665</td><td>1978</td><td>2284</td></tr>
+<tr><td colspan="2"><strong>H1 mm</strong><br>Height of product</td><td colspan="2">844</td><td>1050</td><td>844</td><td>1050</td><td>1277</td><td>1617</td><td>1931</td><td>2236</td></tr>
+<tr><td colspan="2"><strong>W mm</strong></td><td colspan="2">325</td><td>420</td><td>250</td><td>350</td><td>325</td><td>325</td><td>420</td><td>420</td></tr>
+<tr><td colspan="2"><strong>D mm</strong></td><td colspan="2">378</td><td>378</td><td>375</td><td>375</td><td>381</td><td>381</td><td>384</td><td>402</td></tr>
+<tr><td colspan="2"><strong>D1 mm</strong><br>With mains disconnect</td><td colspan="2">–</td><td>–</td><td>–</td><td>–</td><td>426</td><td>426</td><td>429</td><td>447</td></tr>
+<tr><td colspan="2"><strong>Door swing A mm</strong></td><td colspan="2">298</td><td>395</td><td>n/a</td><td>n/a</td><td>298</td><td>298</td><td>395</td><td>395</td></tr>
+<tr><td rowspan="4">Air cooling</td><td><strong>I (air space inlet) mm</strong></td><td rowspan="4" colspan="2">225 225 102 m<sup>3</sup>/hr (60 cfm) 420 m<sup>3</sup>/hr (250 cfm)</td><td rowspan="4">225 225 204 m<sup>3</sup>/hr (120 cfm) 840 m<sup>3</sup>/hr (500 cfm)</td><td rowspan="4">225 225 102 m<sup>3</sup>/hr (60 cfm) 420 m<sup>3</sup>/hr (250 cfm)</td><td rowspan="4">225 225 204 m<sup>3</sup>/hr (120 cfm) 840 m<sup>3</sup>/hr (500 cfm)</td><td rowspan="4" colspan="2">225 225 225 225 102 m<sup>3</sup>/hr<br>(60 cfm)<br>420 m<sup>3</sup>/hr<br>(250 cfm)</td><td rowspan="4" colspan="2">225 225 225 225 204 m<sup>3</sup>/hr<br>(120 cfm)<br>840 m<sup>3</sup>/hr<br>(500 cfm)</td></tr>
+<tr><td><strong>O (air space outlet) mm</strong></td></tr>
+<tr><td><strong>C1</strong></td></tr>
+<tr><td><strong>C2</strong></td></tr>
+</table>
+</div>
 
 ![](_img/p0049-02.png){width=682px}
 

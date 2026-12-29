@@ -104,10 +104,13 @@ l Switch off the drive or converter before installing, removing, or replacing op
 
 **Figure 2: Installing a Board to the Modular Control Unit Mounting Plate**
 
-|1<br>Option connector|2<br>Option terminal cover|
-|---|---|
-|3<br>Option board|4<br>Fixing point at the top|
-|5<br>Fixing point at the middle|6<br>Fixing point at the bottom|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Option connector</td><td>2</td><td>Option terminal cover</td></tr>
+<tr><td>3</td><td>Option board</td><td>4</td><td>Fixing point at the top</td></tr>
+<tr><td>5</td><td>Fixing point at the middle</td><td>6</td><td>Fixing point at the bottom</td></tr>
+</table>
+</div>
 
 3. Use the screw to attach the board to the fixing point at the top.
 

@@ -138,19 +138,22 @@ Az üzembehelyezési tesztnek két típusa van attól függően, hogy az STO par
 
 **Táblázat 1: Az STO funkció üzembehelyezési tesztje**
 
-|**Teszt típusa**|**Az üzembe helyezés lépései**<br>**X**|
-|---|---|
-|M/A|A frekvenciaváltó be van kapcsolva.|
-|M/A|Győződjön meg róla, hogy nincsenek biztonsági hibák.|
-|M/A|Indítsa el a motort.|
-|M/A|A hálózati táp megszakítása nélkül távolítsa el a 24 V-os egyenfeszültséget mindkét STO beme-<br>neti csatlakozóról a biztonsági berendezés segítségével.|
-|M/A|Győződjön meg róla, hogy a motor szabadon fut. Ez a folyamat némi időt igényelhet.|
-|M/A|Győződjön meg róla, hogy a kijelző- és kezelőegységen vagy az eseménynaplóban megjelenik<br>az STO aktiválásának jelzése.|
-|M/A|Az STO-visszacsatolás használata esetén az STO Feedback állapota alapján ellenőrizze, hogy akti-<br>válva van-e az STO.|
-|M/A|Kapcsolja vissza a 24 V-os egyenfeszültséget mindkét STO bemeneti csatlakozóra.|
-|M/–|Győződjön meg róla, hogy a motor szabadonfutás állapotban marad, és a csatlakoztatott relék<br>aktiválva maradnak.|
-|M/–|Küldjön hibatörlés jelet terepi busz, digitális I/O vagy a kijelző- és kezelőegység segítségével.|
-|M/A|Győződjön meg róla, hogy a motor elindul és az eredeti fordulatszám-tartományban működik.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Teszt típusa</strong></th><th><strong>Az üzembe helyezés lépései</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>A frekvenciaváltó be van kapcsolva.</td><td></td></tr>
+<tr><td>M/A</td><td>Győződjön meg róla, hogy nincsenek biztonsági hibák.</td><td></td></tr>
+<tr><td>M/A</td><td>Indítsa el a motort.</td><td></td></tr>
+<tr><td>M/A</td><td>A hálózati táp megszakítása nélkül távolítsa el a 24 V-os egyenfeszültséget mindkét STO beme-neti csatlakozóról a biztonsági berendezés segítségével.</td><td></td></tr>
+<tr><td>M/A</td><td>Győződjön meg róla, hogy a motor szabadon fut. Ez a folyamat némi időt igényelhet.</td><td></td></tr>
+<tr><td>M/A</td><td>Győződjön meg róla, hogy a kijelző- és kezelőegységen vagy az eseménynaplóban megjelenik az STO aktiválásának jelzése.</td><td></td></tr>
+<tr><td>M/A</td><td>Az STO-visszacsatolás használata esetén az STO Feedback állapota alapján ellenőrizze, hogy akti-válva van-e az STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Kapcsolja vissza a 24 V-os egyenfeszültséget mindkét STO bemeneti csatlakozóra.</td><td></td></tr>
+<tr><td>M/–</td><td>Győződjön meg róla, hogy a motor szabadonfutás állapotban marad, és a csatlakoztatott relék aktiválva maradnak.</td><td></td></tr>
+<tr><td>M/–</td><td>Küldjön hibatörlés jelet terepi busz, digitális I/O vagy a kijelző- és kezelőegység segítségével.</td><td></td></tr>
+<tr><td>M/A</td><td>Győződjön meg róla, hogy a motor elindul és az eredeti fordulatszám-tartományban működik.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Teljesítményveszteség és hatásfok
 

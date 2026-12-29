@@ -52,65 +52,90 @@ La fonction sert si les affichages de valeur du signal de retour de la vitesse s
 |[15]|État IN33|Le bit indique l'état de la borne 33.<br>"0" indique que la borne est basse<br>"1" indiqueque la borne est élevée|
 |[16]|État T37 DI|Le bit indique l'état de la borne 37.<br>"0" indique que T37 est bas (arrêt de<br>sécurité)<br>"1" indiqueque T37 est élevé (normal)|
 
-|8-1|3  Mot état configurable||
-|---|---|---|
-|Option:||Fonction:|
-|[21]|Avertis.<br>thermiq.|L'avertissement thermique s'allume<br>lorsque la limite de température est<br>dépassée dans le moteur, le variateur de<br>fréquence, la résistance de freinage ou la<br>thermistance.|
-|[30]|Défaut frein.<br>(IGBT)|La sortie est de niveau logique 1 en cas<br>de court-circuit de l'IGBT frein. Cette<br>fonction sert à protéger le variateur de<br>fréquence en cas de panne des modules<br>de freinage. Utiliser la sortie/le relais pour<br>couper la tension secteur du variateur de<br>fréquence.|
-|[40]|Horsplage réf.||
-|[60]|Comparateur 0|Voir groupe de paramètres 13-1*. Si<br>Comparateur 0 est évalué comme étant<br>TRUE (VRAI), la sortie augmente. Sinon,<br>elle est basse.|
-|[61]|Comparateur 1|Voir groupe de paramètres 13-1*. Si<br>Comparateur 1 est évalué comme étant<br>TRUE (VRAI), la sortie augmente. Sinon,<br>elle est basse.|
-|[62]|Comparateur 2|Voir groupe de paramètres 13-1*. Si<br>Comparateur 2 est évalué comme étant<br>TRUE (VRAI), la sortie augmente. Sinon,<br>elle est basse.|
-|[63]|Comparateur 3|Voir groupe de paramètres 13-1*. Si<br>Comparateur 3 est évalué comme étant<br>TRUE (VRAI), la sortie augmente. Sinon,<br>elle est basse.|
-|[64]|Comparateur 4|Voir groupe de paramètres 13-1*. Si<br>Comparateur 4 est évalué comme étant<br>TRUE (VRAI), la sortie augmente. Sinon,<br>elle est basse.|
-|[65]|Comparateur 5|Voir groupe de paramètres 13-1*. Si<br>Comparateur 5 est évalué comme étant<br>TRUE (VRAI), la sortie augmente. Sinon,<br>elle est basse.|
-|[70]|Règle logique 0|Voir groupe de paramètres 13-4*. Si Règle<br>logique 0 est évaluée comme étant TRUE<br>(VRAI), la sortie augmente. Sinon, elle est<br>basse.|
-|[71]|Règle logique 1|Voir groupe de paramètres 13-4*. Si Règle<br>logique 1 est évaluée comme étant TRUE<br>(VRAI), la sortie augmente. Sinon, elle est<br>basse.|
-|[72]|Règle logique 2|Voir groupe de paramètres 13-4*. Si Règle<br>logique 2 est évaluée comme étant TRUE<br>(VRAI), la sortie augmente. Sinon, elle est<br>basse.|
-|[73]|Règle logique 3|Voir groupe de paramètres 13-4*. Si Règle<br>logique 3 est évaluée comme étant TRUE<br>(VRAI), la sortie augmente. Sinon, elle est<br>basse.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[21]</td><td>Avertis. thermiq.</td><td>L'avertissement thermique s'allume lorsque la limite de température est dépassée dans le moteur, le variateur de fréquence, la résistance de freinage ou la thermistance.</td></tr>
+<tr><td>[30]</td><td>Défaut frein. (IGBT)</td><td>La sortie est de niveau logique 1 en cas de court-circuit de l'IGBT frein. Cette fonction sert à protéger le variateur de fréquence en cas de panne des modules de freinage. Utiliser la sortie/le relais pour couper la tension secteur du variateur de fréquence.</td></tr>
+<tr><td>[40]</td><td>Hors plage réf.</td><td></td></tr>
+<tr><td>[60]</td><td>Comparateur 0</td><td>Voir groupe de paramètres 13-1*. Si Comparateur 0 est évalué comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[61]</td><td>Comparateur 1</td><td>Voir groupe de paramètres 13-1*. Si Comparateur 1 est évalué comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[62]</td><td>Comparateur 2</td><td>Voir groupe de paramètres 13-1*. Si Comparateur 2 est évalué comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[63]</td><td>Comparateur 3</td><td>Voir groupe de paramètres 13-1*. Si Comparateur 3 est évalué comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[64]</td><td>Comparateur 4</td><td>Voir groupe de paramètres 13-1*. Si Comparateur 4 est évalué comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[65]</td><td>Comparateur 5</td><td>Voir groupe de paramètres 13-1*. Si Comparateur 5 est évalué comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[70]</td><td>Règle logique 0</td><td>Voir groupe de paramètres 13-4*. Si Règle logique 0 est évaluée comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[71]</td><td>Règle logique 1</td><td>Voir groupe de paramètres 13-4*. Si Règle logique 1 est évaluée comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[72]</td><td>Règle logique 2</td><td>Voir groupe de paramètres 13-4*. Si Règle logique 2 est évaluée comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[73]</td><td>Règle logique 3</td><td>Voir groupe de paramètres 13-4*. Si Règle logique 3 est évaluée comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[0] *</td><td>Profil FC</td><td></td></tr>
+<tr><td>[7]</td><td>CANopen DSP 402</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
-|8-13|Mot état configurable||8-14|Mot contrôle configurable||
-|---|---|---|---|---|---|
-|Option:||Fonction:|Option:||Fonction:|
-|[74]|Règle logique 4|Voir groupe de paramètres 13-4*. Si Règle<br>logique 4 est évaluée comme étant TRUE<br>(VRAI), la sortie augmente. Sinon, elle est|[2]|CTW OK<br>actif état<br>bas||
-|||basse.|[3]|Safe Option||
-|[75]|Règle logique 5|Voir groupe de paramètres 13-4*. Si Règle||Reset||
-|||logique 5 est évaluée comme étant TRUE<br>(VRAI), la sortie augmente. Sinon, elle est|[4]|PID error<br>inverse|Si l'option est activée, elle inverse l'erreur<br>résultante du régulateur PID de process.|
-|||basse.|||Disponible uniquement si Mode Config. est|
-|[80]|Sortie digitale A|Voir le par.13-52 Action contr. logique<br>avancé. La sortie augmente dès lors que<br>|||réglé sur Bobin. enroul. surface, Boucl.ouv.<br>vit. PID ét. ou Boucl.ferm.vit.PID ét.|
-|||l'action de logique avancée[38] Déf. sort.<br>dig. A hautest exécutée. La sortie diminue<br>dès lors ue l'action de loiue avancée|[5]|PID reset I<br>part|Si l'option est activée, elle réinitialise le<br>facteur I du régulateur PID de process.<br>|
-|||q   gq|||Équivalent à7-40 PID proc./Reset facteur I.|
-|||[32] Déf. sort. dig. A basest exécutée.|||<br>Disponible uniquement si Mode Config. est|
-|[81]|Sortie digitale B|Voir le par.13-52 Action contr. logique<br>avancé. L'entrée augmente dès lors que<br>l'action de loiue avancée[39] Déf sort|||<br>réglé sur Bobin. enroul. surface, Boucl.ouv.<br>vit. PID ét. ou Boucl.ferm.vit.PID ét.|
-|||gq. .<br>dig. B hautest exécutée. L'entrée diminue<br>dès lors que l'action de logique avancée<br>[33] Déf. sort. dig. B basest exécutée.|[6]|PID enable|Si l'option est activée, elle active le<br>régulateur PID de process étendu. Équivalent<br>à7-50 PID proc./PID étendu. Disponible|
-|[82]|Sortie digitale C|Voir le par.13-52 Action contr. logique|||uniquement si Mode Config. est réglé sur|
-|||<br>avancé. L'entrée augmente dès lors que|||Boucl.ouv. vit. PID ét. ou Boucl.ferm.vit.PID ét.|
-|||l'action de logique avancée[40] Déf. sort.||||
-|||dig. C hautest exécutée. L'entrée diminue|8-50|Sélect.roue libre||
-|||dès lors que l'action de logique avancée|Option:||Fonction:|
-|||[34] Déf. sort. dig. C basest exécutée.|||Sélectionner la commande de la fonction roue|
-|[83]|Sortie digitale D|Voir le par.13-52 Action contr. logique<br>avancé. L'entrée augmente dès lors que|||libre via les bornes (entrées digitales) et/ou via<br>le bus de terrain.|
-|||l'action de logique avancée[41] Déf. sort.<br>dig. D hautest exécutée. L'entrée diminue<br>dès lors que l'action de logique avancée|[0]|Entrée dig.|Active l'ordre de démarrage via une entrée<br>digitale.|
-|||<br>[35] Déf. sort. dig. D basest exécutée.|[1]|Bus|Active la commande de démarrage via le port|
-|[84]|Sortie digitale E|Voir le par.13-52 Action contr. logique|||de communication série ou l'option bus.|
-|||avancé. L'entrée augmente dès lors que<br>l'action de logique avancée[42] Déf. sort.<br>dig. E hautest exécutée. L'entrée diminue<br>|[2]|Digital et<br>bus|Active la commande de démarrage via le bus<br>de terrain/port de communication série ET en<br>supplément via l'une des entrées digitales.|
-|||dès lors que l'action de logique avancée<br>|[3]*|Digital ou|Active la commande de démarrage via le bus|
-|||[36] Déf. sort. dig. E basest exécutée.||<br>|<br>|
-|[85]|Sortie digitale F|Voir le par.13-52 Action contr. logique||bus|de terrain/port de communication série OU via<br>'|
-|||'|||lune des entrées digitales.|
-|||avancé. Lentrée augmente dès lors que||||
-|||l'action de logique avancée[43] Déf. sort.|8-51|Sélect. arrêt rapide||
-|||dig. F hautest exécutée. L'entrée diminue<br>dès lors que l'action de logique avancée|<br>Sélec|<br>tionner la co|<br>mmande de la fonction d'arrêt rapide via les|
-|||<br>|bornes (entrées digitales) et/ou le bus de terrain.|||
-|||[37] Déf. sort. dig. F basest exécutée.|<br>Oti|<br>on:|<br>Fonction:|
-|8-14|Mot contrôle|configurable|p<br>[0]||Entrée di|
-|Option:<br>Fonction:|||[1]||g.<br>Bus|
-||Sé<br>|lection du mot de contrôle bit 10 s'il est<br>|[2]||Digital et bus|
-||actif à l'état bas ou haut.||[3]*||Digital ou bus|
-|[0]|Aucun|||||
-|[1]*|Profil par<br>défaut|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="3">8-14 Mot contrôle configurable</td></tr>
+<tr><td colspan="2">Option:</td><td>Fonction:</td></tr>
+<tr><td>[2]</td><td>CTW OK actif état bas</td><td></td></tr>
+<tr><td>[3]</td><td>Safe Option Reset</td><td></td></tr>
+<tr><td>[4]</td><td>PID error inverse</td><td>Si l'option est activée, elle inverse l'erreur résultante du régulateur PID de process. Disponible uniquement si Mode Config. est réglé sur Bobin. enroul. surface, Boucl.ouv. vit. PID ét. ou Boucl.ferm.vit.PID ét.</td></tr>
+<tr><td>[5]</td><td>PID reset I part</td><td>Si l'option est activée, elle réinitialise le facteur I du régulateur PID de process. Équivalent à 7-40 PID proc./Reset facteur I. Disponible uniquement si Mode Config. est réglé sur Bobin. enroul. surface, Boucl.ouv. vit. PID ét. ou Boucl.ferm.vit.PID ét.</td></tr>
+<tr><td>[6]</td><td>PID enable</td><td>Si l'option est activée, elle active le régulateur PID de process étendu. Équivalent à 7-50 PID proc./PID étendu. Disponible uniquement si Mode Config. est réglé sur Boucl.ouv. vit. PID ét. ou Boucl.ferm.vit.PID ét.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[74]</td><td>Règle logique 4</td><td>Voir groupe de paramètres 13-4*. Si Règle logique 4 est évaluée comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[75]</td><td>Règle logique 5</td><td>Voir groupe de paramètres 13-4*. Si Règle logique 5 est évaluée comme étant TRUE (VRAI), la sortie augmente. Sinon, elle est basse.</td></tr>
+<tr><td>[80]</td><td>Sortie digitale A</td><td>Voir le par. 13-52 Action contr. logique avancé. La sortie augmente dès lors que l'action de logique avancée [38] Déf. sort. dig. A haut est exécutée. La sortie diminue dès lors que l'action de logique avancée [32] Déf. sort. dig. A bas est exécutée.</td></tr>
+<tr><td>[81]</td><td>Sortie digitale B</td><td>Voir le par. 13-52 Action contr. logique avancé. L'entrée augmente dès lors que l'action de logique avancée [39] Déf. sort. dig. B haut est exécutée. L'entrée diminue dès lors que l'action de logique avancée [33] Déf. sort. dig. B bas est exécutée.</td></tr>
+<tr><td>[82]</td><td>Sortie digitale C</td><td>Voir le par. 13-52 Action contr. logique avancé. L'entrée augmente dès lors que l'action de logique avancée [40] Déf. sort. dig. C haut est exécutée. L'entrée diminue dès lors que l'action de logique avancée [34] Déf. sort. dig. C bas est exécutée.</td></tr>
+<tr><td>[83]</td><td>Sortie digitale D</td><td>Voir le par. 13-52 Action contr. logique avancé. L'entrée augmente dès lors que l'action de logique avancée [41] Déf. sort. dig. D haut est exécutée. L'entrée diminue dès lors que l'action de logique avancée [35] Déf. sort. dig. D bas est exécutée.</td></tr>
+<tr><td>[84]</td><td>Sortie digitale E</td><td>Voir le par. 13-52 Action contr. logique avancé. L'entrée augmente dès lors que l'action de logique avancée [42] Déf. sort. dig. E haut est exécutée. L'entrée diminue dès lors que l'action de logique avancée [36] Déf. sort. dig. E bas est exécutée.</td></tr>
+<tr><td>[85]</td><td>Sortie digitale F</td><td>Voir le par. 13-52 Action contr. logique avancé. L'entrée augmente dès lors que l'action de logique avancée [43] Déf. sort. dig. F haut est exécutée. L'entrée diminue dès lors que l'action de logique avancée [37] Déf. sort. dig. F bas est exécutée.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="3">8-50 Sélect.roue libre</td></tr>
+<tr><td colspan="2">Option:</td><td>Fonction:</td></tr>
+<tr><td></td><td></td><td>Sélectionner la commande de la fonction roue libre via les bornes (entrées digitales) et/ou via le bus de terrain.</td></tr>
+<tr><td>[0]</td><td>Entrée dig.</td><td>Active l'ordre de démarrage via une entrée digitale.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>Active la commande de démarrage via le port de communication série ou l'option bus.</td></tr>
+<tr><td>[2]</td><td>Digital et bus</td><td>Active la commande de démarrage via le bus de terrain/port de communication série ET en supplément via l'une des entrées digitales.</td></tr>
+<tr><td>[3] *</td><td>Digital ou bus</td><td>Active la commande de démarrage via le bus de terrain/port de communication série OU via l'une des entrées digitales.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="3">8-51 Sélect. arrêt rapide</td></tr>
+<tr><td colspan="3">Sélectionner la commande de la fonction d'arrêt rapide via les bornes (entrées digitales) et/ou le bus de terrain. Option: Fonction:</td></tr>
+<tr><td>[0]</td><td>Entrée dig.</td><td></td></tr>
+<tr><td>[1]</td><td>Bus</td><td></td></tr>
+<tr><td>[2]</td><td>Digital et bus</td><td></td></tr>
+<tr><td>[3] *</td><td>Digital ou bus</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="3">8-14 Mot contrôle configurable</td></tr>
+<tr><td colspan="2">Option:</td><td>Fonction:</td></tr>
+<tr><td></td><td></td><td>Sélection du mot de contrôle bit 10 s'il est actif à l'état bas ou haut.</td></tr>
+<tr><td>[0]</td><td>Aucun</td><td></td></tr>
+<tr><td>[1] *</td><td>Profil par défaut</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-36"></span>
 
@@ -168,73 +193,75 @@ La fonction Diagnostic câble n'est émise que sur les ports sans lien (voir par
 
 ## 8.4 Liste des paramètres spécifiques à EtherCAT
 
-|Paramètre|Valeur par défaut|Plage|Indice de<br>conversion|Type de<br>données|
-|---|---|---|---|---|
-|8-01 Type contrôle|[0] Digital. et mot ctrl.|[0-2]|-|Uint8|
-|8-02 Source mot de contrôle|[0] FC RS485|[0-4]|-|Uint8|
-|8-03 Mot de ctrl.Action dépas.tps|1|0.1-18000|-1|Uint32|
-|8-04 Mot de ctrl.Fonct.dépas.tps|[0] Inactif|[0-10]|-|Uint8|
-|8-05 Fonction fin dépass.tps.|[0] Maintienproc.|[0-1]|-|Uint8|
-|8-06 Reset dépas. temps|[0] Pas de reset|[0-1]|-|Uint8|
-|8-07 Activation diagnostic|[0] Inactif|[0-3]|-|Uint8|
-|8-10 Profil mot contrôle|[0] Profil FC|[0-x]|-|Uint8|
-|8-13 Mot état configurable|||||
-|8-50 Sélect.roue libre|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-51 Sélect. arrêt rapide|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-52 Sélect.frein CC|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-53 Sélect.dém.|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-54 Sélect.Invers.|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-55 Sélect.proc.|[3] Digital ou bus|[0-3]|-|Uint8|
-|8-56 Sélect. réf.par défaut|[3] Digital ou bus|[0-3]|-|Uint8|
-|||0-4-13 Vit. mot., limite supér.|||
-|8-90 Vitesse Bus Jog1|100 tr/min|<br>[tr/min]|67|Uint16|
-|||0-4-13 Vit. mot., limite supér.|||
-|8-91 Vitesse Bus Jog2|200 tr/min|[tr/min]|67|Uint16|
-|12-00 Attribution adresse IP|0.0.0.0|-|-|Non signé 8 bits|
-|12-01 Adresse IP|0.0.0.0|-|-|Non signé 32<br>bits|
-|12-02 Masque sous-réseau|0.0.0.0|-|-|Non signé 32<br>bits|
-|12-03 Passerellepar défaut|0.0.0.0|-|-|Non signé 32<br>bits|
-|12-04 Serveur DHCP|0.0.0.0|-|-|Non signé 32<br>bits|
-|12-05 Bail expire|0|-|-|Non signé 32<br>bits|
-|||||Non signé 32|
-|12-06 Serveurs nom|0.0.0.0|-|-|bits|
-|12-07 Nom de domaine||-|-|Chaîne|
-|12-08 Nom d'hôte||-|-|Chaîne|
-|12-09 Adressephysique|00:1B:08:00:00:00|-|-|Chaîne visible 17|
-|12-10 État lien|[0] Pas de lien|[0-1]|-|Non signé 8 bits|
-|||||Diff. de temps|
-|12-11 Durée lien|00:00:00:00|-|-|avec date|
-|12-12 Négociation auto|[1] Actif|[0-1]|-|Non signé 8 bits|
-|12-13 Vitesse lien|[0] Aucun|[0-2]|-|Non signé 8 bits|
-|12-14 Lien duplex|[1] Duplex intégral|[0-1]|-|Non signé 8 bits|
-|12-20 Instance de ctrl|Dépend de l'application|0-255|||
-|12-21 Proc./Ecrit.config.données|Dépend de l'application||||
-|12-22 Proc./Lect.config.données|16|1-32|||
-|12-23 Process Data ConfigWrite Size|16|1-32|||
-|12-24 Process Data ConfigRead Size|0|0-4294967295|||
-|12-27 Master Address|[0] Inactif||||
-|12-28 Stock.val.données|||||
-|12-29 Toujours stocker|[0] Inactif||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Paramètre</td><td>Valeur par défaut</td><td>Plage</td><td>Indice de conversion</td><td>Type de données</td></tr>
+<tr><td>8-01 Type contrôle</td><td>[0] Digital. et mot ctrl.</td><td>[0-2]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-02 Source mot de contrôle</td><td>[0] FC RS485</td><td>[0-4]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-03 Mot de ctrl.Action dépas.tps</td><td>1</td><td>0.1-18000</td><td>-1</td><td>Uint32</td></tr>
+<tr><td>8-04 Mot de ctrl.Fonct.dépas.tps</td><td>[0] Inactif</td><td>[0-10]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-05 Fonction fin dépass.tps.</td><td>[0] Maintien proc.</td><td>[0-1]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-06 Reset dépas. temps</td><td>[0] Pas de reset</td><td>[0-1]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-07 Activation diagnostic</td><td>[0] Inactif</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-10 Profil mot contrôle</td><td>[0] Profil FC</td><td>[0-x]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-13 Mot état configurable</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-50 Sélect.roue libre</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-51 Sélect. arrêt rapide</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-52 Sélect.frein CC</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-53 Sélect.dém.</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-54 Sélect.Invers.</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-55 Sélect.proc.</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-56 Sélect. réf. par défaut</td><td>[3] Digital ou bus</td><td>[0-3]</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-90 Vitesse Bus Jog 1</td><td>100 tr/min</td><td>0-4-13 Vit. mot., limite supér. [tr/min]</td><td>67</td><td>Uint16</td></tr>
+<tr><td>8-91 Vitesse Bus Jog 2</td><td>200 tr/min</td><td>0-4-13 Vit. mot., limite supér. [tr/min]</td><td>67</td><td>Uint16</td></tr>
+<tr><td>12-00 Attribution adresse IP</td><td>0.0.0.0</td><td>-</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-01 Adresse IP</td><td>0.0.0.0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-02 Masque sous-réseau</td><td>0.0.0.0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-03 Passerelle par défaut</td><td>0.0.0.0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-04 Serveur DHCP</td><td>0.0.0.0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-05 Bail expire</td><td>0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-06 Serveurs nom</td><td>0.0.0.0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-07 Nom de domaine</td><td></td><td>-</td><td>-</td><td>Chaîne</td></tr>
+<tr><td>12-08 Nom d'hôte</td><td></td><td>-</td><td>-</td><td>Chaîne</td></tr>
+<tr><td>12-09 Adresse physique</td><td>00:1B:08:00:00:00</td><td>-</td><td>-</td><td>Chaîne visible 17</td></tr>
+<tr><td>12-10 État lien</td><td>[0] Pas de lien</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-11 Durée lien</td><td>00:00:00:00</td><td>-</td><td>-</td><td>Diff. de temps avec date</td></tr>
+<tr><td>12-12 Négociation auto</td><td>[1] Actif</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-13 Vitesse lien</td><td>[0] Aucun</td><td>[0-2]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-14 Lien duplex</td><td>[1] Duplex intégral</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-20 Instance de ctrl</td><td>Dépend de l'application</td><td>0-255</td><td></td><td></td></tr>
+<tr><td>12-21 Proc./Ecrit.config.données</td><td>Dépend de l'application</td><td></td><td></td><td></td></tr>
+<tr><td>12-22 Proc./Lect.config.données</td><td>16</td><td>1-32</td><td></td><td></td></tr>
+<tr><td>12-23 Process Data Config Write Size</td><td>16</td><td>1-32</td><td></td><td></td></tr>
+<tr><td>12-24 Process Data Config Read Size</td><td>0</td><td>0-4294967295</td><td></td><td></td></tr>
+<tr><td>12-27 Master Address</td><td>[0] Inactif</td><td></td><td></td><td></td></tr>
+<tr><td>12-28 Stock.val.données</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-29 Toujours stocker</td><td>[0] Inactif</td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
-|Paramètre|Valeur par défaut|Plage|Indice de<br>conversion|Type de<br>données|
-|---|---|---|---|---|
-|12-50 Configured Station Alias|0|-|-|Non signé 16<br>bits|
-|12-51 Configured Station Address|0|-|-|Non signé 16<br>bits|
-|12-59 EtherCAT Status|0|-|-|Non signé 32<br>bits|
-|12-80 Serveur FTP|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-81 Serveur HTTP|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-82 Service SMTP|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-89 Port canal fiche transparent|[0] Inactif|[0–1]|-|Non signé 8 bits|
-|12-90 Diagnostic câble|[0] Inactif|[0-1]|-|Non signé 8 bits|
-|12-91 MDI-X|[0] Activé|[0-1]|-|Non signé 8 bits|
-|12-93 Longueur erreur câble|0|0-200|0|Non signé 16<br>bits|
-|12-98 Compteurs interface|0|0-65535|-|Non signé 16<br>bits|
-|12-99 Compteurs médias|0|0-65535|-|Non signé 16<br>bits|
-|16-84 Impulsion démarrage|0|0-FFFF|0|V2|
-|16-90 Mot d'alarme|0|0-FFFF|0|Uint32|
-|16-92 Mot avertis.|0|0-FFFF|0|Uint32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Paramètre</td><td>Valeur par défaut</td><td>Plage</td><td>Indice de conversion</td><td>Type de données</td></tr>
+<tr><td>12-50 Configured Station Alias</td><td>0</td><td>-</td><td>-</td><td>Non signé 16 bits</td></tr>
+<tr><td>12-51 Configured Station Address</td><td>0</td><td>-</td><td>-</td><td>Non signé 16 bits</td></tr>
+<tr><td>12-59 EtherCAT Status</td><td>0</td><td>-</td><td>-</td><td>Non signé 32 bits</td></tr>
+<tr><td>12-80 Serveur FTP</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-81 Serveur HTTP</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-82 Service SMTP</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-89 Port canal fiche transparent</td><td>[0] Inactif</td><td>[0–1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-90 Diagnostic câble</td><td>[0] Inactif</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-91 MDI-X</td><td>[0] Activé</td><td>[0-1]</td><td>-</td><td>Non signé 8 bits</td></tr>
+<tr><td>12-93 Longueur erreur câble</td><td>0</td><td>0-200</td><td>0</td><td>Non signé 16 bits</td></tr>
+<tr><td>12-98 Compteurs interface</td><td>0</td><td>0-65535</td><td>-</td><td>Non signé 16 bits</td></tr>
+<tr><td>12-99 Compteurs médias</td><td>0</td><td>0-65535</td><td>-</td><td>Non signé 16 bits</td></tr>
+<tr><td>16-84 Impulsion démarrage</td><td>0</td><td>0-FFFF</td><td>0</td><td>V2</td></tr>
+<tr><td>16-90 Mot d'alarme</td><td>0</td><td>0-FFFF</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-92 Mot avertis.</td><td>0</td><td>0-FFFF</td><td>0</td><td>Uint32</td></tr>
+</table>
+</div>
 
 Se reporter au Manuel d'utilisation concerné pour obtenir une liste complète des paramètres.
 

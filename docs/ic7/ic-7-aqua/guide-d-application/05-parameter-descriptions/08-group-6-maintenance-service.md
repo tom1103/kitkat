@@ -12,19 +12,25 @@ This parameter group contains parameters exclusively related to status, events, 
 
 Shows the number of the most recent active fault.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|1610|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1610</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.1.1.2 Last Warning Number
 
 Shows the number of the most recent active warning.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|1609|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1609</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.1.1.3 Control Unit Temperature
 
@@ -32,10 +38,13 @@ Shows the temperature of the control unit.
 
 <span id="page-277"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-50 — 200)|
-|---|---|---|---|
-|**Parameter Number:**|2952|**Unit:**|°C|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-50 — 200)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2952</td><td><strong>Unit:</strong></td><td>°C</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## Group 6.2 Software Information
 
@@ -43,10 +52,13 @@ Shows the temperature of the control unit.
 
 Shows the version of the application software.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|151|**Unit:**|–|
-|**Data Type:**|STRING|**Access Type:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>151</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 #### S 6.2.4 Manifest
 
@@ -58,26 +70,32 @@ Shows the version of the application software.
 
 Select a response to trigger a simulated event.
 
-|**Default Value:**|0 (No Action)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1400|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No Action)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1400</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No Action|No event is triggered.|
-|1|Response 1|Activate event response 1.|
-|2|Response 2|Activate event response 2.|
-|3|Response 3|Activate event response 3.|
-|4|Response 4|Activate event response 4.|
-|5|Response 5|Activate event response 5.|
-|6|Response 6|Activate event response 6.|
-|7|Response 7|Activate event response 7.|
-|8|Response 8|Activate event response 8.|
-|9|Response 9|Activate event response 9.|
-|10|Response 10|Activate event response 10.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No Action</td><td>No event is triggered.</td></tr>
+<tr><td>1</td><td>Response 1</td><td>Activate event response 1.</td></tr>
+<tr><td>2</td><td>Response 2</td><td>Activate event response 2.</td></tr>
+<tr><td>3</td><td>Response 3</td><td>Activate event response 3.</td></tr>
+<tr><td>4</td><td>Response 4</td><td>Activate event response 4.</td></tr>
+<tr><td>5</td><td>Response 5</td><td>Activate event response 5.</td></tr>
+<tr><td>6</td><td>Response 6</td><td>Activate event response 6.</td></tr>
+<tr><td>7</td><td>Response 7</td><td>Activate event response 7.</td></tr>
+<tr><td>8</td><td>Response 8</td><td>Activate event response 8.</td></tr>
+<tr><td>9</td><td>Response 9</td><td>Activate event response 9.</td></tr>
+<tr><td>10</td><td>Response 10</td><td>Activate event response 10.</td></tr>
+</table>
+</div>
 
 #### P 6.4.3.2 Simulate Persisting Event
 
@@ -85,35 +103,44 @@ Select a response to trigger a persisting simulated event. Set back to 0 to allo
 
 <span id="page-278"></span>
 
-|**Default Value:**|0 (No Action)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1401|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No Action)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1401</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No Action|No event is triggered.|
-|1|Response 1|Activate event response 1.|
-|2|Response 2|Activate event response 2.|
-|3|Response 3|Activate event response 3.|
-|4|Response 4|Activate event response 4.|
-|5|Response 5|Activate event response 5.|
-|6|Response 6|Activate event response 6.|
-|7|Response 7|Activate event response 7.|
-|8|Response 8|Activate event response 8.|
-|9|Response 9|Activate event response 9.|
-|10|Response 10|Activate event response 10.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No Action</td><td>No event is triggered.</td></tr>
+<tr><td>1</td><td>Response 1</td><td>Activate event response 1.</td></tr>
+<tr><td>2</td><td>Response 2</td><td>Activate event response 2.</td></tr>
+<tr><td>3</td><td>Response 3</td><td>Activate event response 3.</td></tr>
+<tr><td>4</td><td>Response 4</td><td>Activate event response 4.</td></tr>
+<tr><td>5</td><td>Response 5</td><td>Activate event response 5.</td></tr>
+<tr><td>6</td><td>Response 6</td><td>Activate event response 6.</td></tr>
+<tr><td>7</td><td>Response 7</td><td>Activate event response 7.</td></tr>
+<tr><td>8</td><td>Response 8</td><td>Activate event response 8.</td></tr>
+<tr><td>9</td><td>Response 9</td><td>Activate event response 9.</td></tr>
+<tr><td>10</td><td>Response 10</td><td>Activate event response 10.</td></tr>
+</table>
+</div>
 
 #### P 6.4.3.3 Simulate Event Number
 
 Set the number of the event to be simulated.
 
-|**Default Value:**|5260|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|1402|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5260</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1402</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Group 6.4.4 Auto Reset
 
@@ -135,35 +162,47 @@ Before activating any automatic fault reset functions or changing limit values, 
 
 Enable the automatic resetting of faults.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1405|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1405</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 #### P 6.4.4.2 Auto Reset Max Attempts
 
 Set the maximum number of automatic resets that is allowed before a manual reset is required. 0 means the drive will auto reset infinite times. Some events can not be auto reset due to hardware protection or for safety reasons.
 
-|**Default Value:**|3|**Parameter Type:**|Range (0 — 20)|
-|---|---|---|---|
-|**Parameter Number:**|1406|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 20)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1406</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.4.4.3 Auto Reset Time Interval
 
 Set the time interval from when an event happens to when it is automatically reset.
 
-|**Default Value:**|10|**Parameter Type:**|Range (1 — 600)|
-|---|---|---|---|
-|**Parameter Number:**|1407|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 600)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1407</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## Group 6.5 Operational Counters
 
@@ -171,79 +210,106 @@ Set the time interval from when an event happens to when it is automatically res
 
 Shows the total operating time for the control unit.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|2000|**Unit:**|h|
-|**Data Type:**|UDINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2000</td><td><strong>Unit:</strong></td><td>h</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.2 Power Unit On Time
 
 Shows the total operating time for the power unit. The counter only increments if the DC link is powered.
 
-|**Default Value:**<br>0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|
-|**Parameter Number:**<br>2001|**Unit:**|h|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2001</td><td><strong>Unit:</strong></td><td>h</td></tr>
+</table>
+</div>
 
 ![](../_img/p0279-20.png){width=720px}
 
 <span id="page-280"></span>
 
-|**Data Type:**|UDINT|**Access Type:**|Read Only|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.3 Energy Consumption
 
 Shows the energy consumed.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|2002|**Unit:**|kWh|
-|**Data Type:**|UDINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2002</td><td><strong>Unit:</strong></td><td>kWh</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.4 Ground Faults
 
 Shows the total number of ground faults.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 50000)|
-|---|---|---|---|
-|**Parameter Number:**|2004|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2004</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.5 Overvoltage Faults
 
 Shows the total number of overvoltage faults.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 50000)|
-|---|---|---|---|
-|**Parameter Number:**|2005|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2005</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.6 Overcurrent Faults
 
 Shows the total number of overcurrent faults.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 50000)|
-|---|---|---|---|
-|**Parameter Number:**|2006|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2006</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.7 Short Circuit Faults
 
 Shows the total number of short-circuit faults.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 50000)|
-|---|---|---|---|
-|**Parameter Number:**|2007|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2007</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.8 Number Of Starts
 
 Shows the number of starts of the motor.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|2008|**Unit:**|–|
-|**Data Type:**|UDINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2008</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 <span id="page-281"></span>
 
@@ -251,19 +317,25 @@ Shows the number of starts of the motor.
 
 Shows the total number of active running hours of the motor.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|2009|**Unit:**|h|
-|**Data Type:**|UDINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2009</td><td><strong>Unit:</strong></td><td>h</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.5.10 Motor Operation Below 10 Hz
 
 Shows the number of hours of running below 10 Hz output frequency. Low speed operation with full load may decrease motor lifetime.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 4294967295)|
-|---|---|---|---|
-|**Parameter Number:**|2010|**Unit:**|h|
-|**Data Type:**|UDINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 4294967295)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2010</td><td><strong>Unit:</strong></td><td>h</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## Group 6.7 Backup & Restore
 
@@ -335,19 +407,25 @@ To remove the maintenance request, the notification must be acknowledged by clic
 
 Shows the current status of the preventive maintenance services. Bit 0 represents item 1, bit 1 represents item 2, and so on.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|7042|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7042</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.8.1.2 Preventive Maintenance acknowledge word
 
 Acknowledge a preventive maintenance service request. To acknowledge request 1, set bit 0, for request 2, set bit 1, and so on. The bits are automatically reset.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|7043|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7043</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Maintenance Request Notification and Acknowledging by Fieldbus
 
@@ -355,57 +433,69 @@ Preventive maintenance triggers and maintenance interval parameters can be set v
 
 **Table 42: Fieldbus Trigger Parameters**
 
-|**Parameter name**|**Parameter number**|
-|---|---|
-|Preventive Maintenance Trigger 1|7002|
-|Preventive Maintenance Trigger 2|7026|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>Preventive Maintenance Trigger 1</td><td>7002</td></tr>
+<tr><td>Preventive Maintenance Trigger 2</td><td>7026</td></tr>
+</table>
+</div>
 
 <span id="page-284"></span>
 
 **Table 42: Fieldbus Trigger Parameters -** (continued)
 
-|**Parameter name**|**Parameter number**|
-|---|---|
-|Preventive Maintenance Trigger 3|7013|
-|Preventive Maintenance Trigger 4|7014|
-|Preventive Maintenance Trigger 5|7029|
-|Preventive Maintenance Trigger 6|7031|
-|Preventive Maintenance Trigger 7|7032|
-|Preventive Maintenance Trigger 8|7033|
-|Preventive Maintenance Trigger 9|7034|
-|Preventive Maintenance Trigger 10|7035|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>Preventive Maintenance Trigger 3</td><td>7013</td></tr>
+<tr><td>Preventive Maintenance Trigger 4</td><td>7014</td></tr>
+<tr><td>Preventive Maintenance Trigger 5</td><td>7029</td></tr>
+<tr><td>Preventive Maintenance Trigger 6</td><td>7031</td></tr>
+<tr><td>Preventive Maintenance Trigger 7</td><td>7032</td></tr>
+<tr><td>Preventive Maintenance Trigger 8</td><td>7033</td></tr>
+<tr><td>Preventive Maintenance Trigger 9</td><td>7034</td></tr>
+<tr><td>Preventive Maintenance Trigger 10</td><td>7035</td></tr>
+</table>
+</div>
 
 **Table 43: Fieldbus Maintenance Interval Parameters**
 
-|**Parameter name**|**Parameter number**|
-|---|---|
-|Preventive Maintenance Interval 1|7003|
-|Preventive Maintenance Interval 2|7025|
-|Preventive Maintenance Interval 3|7017|
-|Preventive Maintenance Interval 4|7018|
-|Preventive Maintenance Interval 5|7019|
-|Preventive Maintenance Interval 6|7037|
-|Preventive Maintenance Interval 7|7038|
-|Preventive Maintenance Interval 8|7039|
-|Preventive Maintenance Interval 9|7040|
-|Preventive Maintenance Interval 10|7041|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>Preventive Maintenance Interval 1</td><td>7003</td></tr>
+<tr><td>Preventive Maintenance Interval 2</td><td>7025</td></tr>
+<tr><td>Preventive Maintenance Interval 3</td><td>7017</td></tr>
+<tr><td>Preventive Maintenance Interval 4</td><td>7018</td></tr>
+<tr><td>Preventive Maintenance Interval 5</td><td>7019</td></tr>
+<tr><td>Preventive Maintenance Interval 6</td><td>7037</td></tr>
+<tr><td>Preventive Maintenance Interval 7</td><td>7038</td></tr>
+<tr><td>Preventive Maintenance Interval 8</td><td>7039</td></tr>
+<tr><td>Preventive Maintenance Interval 9</td><td>7040</td></tr>
+<tr><td>Preventive Maintenance Interval 10</td><td>7041</td></tr>
+</table>
+</div>
 
 The maintenance request can also be read via the fieldbus with the Preventive Maintenance Status Word (No. 7042) parameter. The bits of the word represent each of the 10 maintenance items.
 
 **Table 44: Preventive Maintenance Status Word Parameter**
 
-|**Bit**|**Description**|
-|---|---|
-|0|Service request item 1|
-|1|Service request item 2|
-|2|Service request item 3|
-|3|Service request item 4|
-|4|Service request item 5|
-|5|Service request item 6|
-|6|Service request item 7|
-|7|Service request item 8|
-|8|Service request item 9|
-|9|Service request item 10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Service request item 1</td></tr>
+<tr><td>1</td><td>Service request item 2</td></tr>
+<tr><td>2</td><td>Service request item 3</td></tr>
+<tr><td>3</td><td>Service request item 4</td></tr>
+<tr><td>4</td><td>Service request item 5</td></tr>
+<tr><td>5</td><td>Service request item 6</td></tr>
+<tr><td>6</td><td>Service request item 7</td></tr>
+<tr><td>7</td><td>Service request item 8</td></tr>
+<tr><td>8</td><td>Service request item 9</td></tr>
+<tr><td>9</td><td>Service request item 10</td></tr>
+</table>
+</div>
 
 <span id="page-285"></span>
 
@@ -425,39 +515,51 @@ This guide will initiate the collection of baseline data. Thresholds will be cal
 
 Shows the current status of the monitor.
 
-|**Default Value:**|0 (Operational)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29001|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Operational)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29001</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Operational|Monitor is enabled but not actively monitoring data yet.|
-|1|Operational at Steady State|Monitor is enabled and monitoring data.|
-|2|Ready|Monitor is ready to be enabled.|
-|3|Unavailable|Monitor is currently unavailable.|
-|4|Unavailable Missing Thresholds|Monitor is unavailable because no thresholds have been<br>configured. Run a baseline to generate thresholds.|
-|255|Unknown|The monitor is currently in an unknown state.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Operational</td><td>Monitor is enabled but not actively monitoring data yet.</td></tr>
+<tr><td>1</td><td>Operational at Steady State</td><td>Monitor is enabled and monitoring data.</td></tr>
+<tr><td>2</td><td>Ready</td><td>Monitor is ready to be enabled.</td></tr>
+<tr><td>3</td><td>Unavailable</td><td>Monitor is currently unavailable.</td></tr>
+<tr><td>4</td><td>Unavailable Missing Thresholds</td><td>Monitor is unavailable because no thresholds have been configured. Run a baseline to generate thresholds.</td></tr>
+<tr><td>255</td><td>Unknown</td><td>The monitor is currently in an unknown state.</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.1.2 Monitor Event Status
 
 Shows the current event level of the monitor.
 
-|**Default Value:**|0 (None)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29006|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (None)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29006</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|None|No event is active.|
-|1|Info|The condition for an info event is currently active.|
-|2|Warning|The condition for a warning event is currently active.|
-|3|Fault|The condition for a fault event is currently active.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>None</td><td>No event is active.</td></tr>
+<tr><td>1</td><td>Info</td><td>The condition for an info event is currently active.</td></tr>
+<tr><td>2</td><td>Warning</td><td>The condition for a warning event is currently active.</td></tr>
+<tr><td>3</td><td>Fault</td><td>The condition for a fault event is currently active.</td></tr>
+</table>
+</div>
 
 P 6.9.1.1.3 Monitor Actual Value
 
@@ -465,50 +567,65 @@ P 6.9.1.1.3 Monitor Actual Value
 
 Shows the actual value (Y-axis value) of the monitor, if the monitor is in running state.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29004|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29004</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.1.4 Monitor Actual Reference Value
 
 Shows the actual reference value (X-axis) of the monitor, if the monitor is in running state.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|29005|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29005</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.1.5 Baseline Status
 
 Shows the current status of the baseline.
 
-|**Default Value:**|0 (Ready)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29002|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ready)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29002</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Ready|Baseline is ready to be started.|
-|1|Running|Baseline is currently running but not collecting data yet.|
-|2|Running with Auto Stop|Baseline is currently running with auto stop enabled but not<br>collecting data yet.|
-|3|Paused|Baseline is currently paused.|
-|4|Unavailable|Baseline is currently unavailable.|
-|5|Running at Steady State|Baseline is currently running and collecting data.|
-|6|Running with Auto Stop at Steady State|Baseline is currently running with auto stop enabled and<br>collecting data.|
-|255|Unknown|The baseline is currently in an unknown state.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Ready</td><td>Baseline is ready to be started.</td></tr>
+<tr><td>1</td><td>Running</td><td>Baseline is currently running but not collecting data yet.</td></tr>
+<tr><td>2</td><td>Running with Auto Stop</td><td>Baseline is currently running with auto stop enabled but not collecting data yet.</td></tr>
+<tr><td>3</td><td>Paused</td><td>Baseline is currently paused.</td></tr>
+<tr><td>4</td><td>Unavailable</td><td>Baseline is currently unavailable.</td></tr>
+<tr><td>5</td><td>Running at Steady State</td><td>Baseline is currently running and collecting data.</td></tr>
+<tr><td>6</td><td>Running with Auto Stop at Steady State</td><td>Baseline is currently running with auto stop enabled and collecting data.</td></tr>
+<tr><td>255</td><td>Unknown</td><td>The baseline is currently in an unknown state.</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.1.6 Baseline Remaining Time
 
 Shows the remaining time for the baseline.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29003|**Unit:**|–|
-|**Data Type:**|TIME|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29003</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>TIME</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### Group 6.9.1.2 Configuration
 
@@ -518,53 +635,71 @@ Enables or disables the monitor.
 
 <span id="page-287"></span>
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29007|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29007</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disable the current parameter.|
-|1|Enabled|Enable the current parameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disable the current parameter.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enable the current parameter.</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.2.2 Steady State Delay
 
 Time delay before the monitor enters steady state. Samples are only collected in the steady state. Increase the delay to prevent fluctuations in the condition indicator after ramping.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|29011|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29011</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.2.3 Condition Indicator
 
 Shows the name of the signal being used for condition status.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29008|**Unit:**|–|
-|**Data Type:**|STRING|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29008</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.2.4 Reference Indicator
 
 Shows the name of the signal being used as the reference for condition monitoring.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29009|**Unit:**|–|
-|**Data Type:**|STRING|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29009</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.2.5 Custom Monitor Name
 
 Shows the configured name for the monitor.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29010|**Unit:**|–|
-|**Data Type:**|STRING|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29010</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### Group 6.9.1.3 Baseline Settings
 
@@ -572,117 +707,153 @@ Shows the configured name for the monitor.
 
 Select an operation to perform on the baseline (edge-triggered).
 
-|**Default Value:**|0 (No Operation)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29015|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No Operation)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29015</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0287-20.png){width=720px}
 
 <span id="page-288"></span>
 
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|No Operation|Operations are edge-triggered. When reading this parameter, the<br>value will always be 'No Operation'.||
-|1|Start|Starts the baseline operation.||
-|2|Start with Auto Stop|Starts the baseline operation with auto stop enabled, which<br>automatically stops the baseline and generates thresholds when<br>the configured duration has elapsed.||
-|11|Stop|Stops the baseline operation and saves the results to history.||
-|12|Stop and Calculate|Stops the baseline operation, saves the results to history, and<br>calculates thresholds based on the collected data.||
-|13|Cancel|Cancels the baseline operation and discards any collected data.||
-|21|Pause|Pauses the baseline operation.||
-|22|Resume|Resumes a paused baseline operation.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No Operation</td><td>Operations are edge-triggered. When reading this parameter, the value will always be 'No Operation'.</td></tr>
+<tr><td>1</td><td>Start</td><td>Starts the baseline operation.</td></tr>
+<tr><td>2</td><td>Start with Auto Stop</td><td>Starts the baseline operation with auto stop enabled, which automatically stops the baseline and generates thresholds when the configured duration has elapsed.</td></tr>
+<tr><td>11</td><td>Stop</td><td>Stops the baseline operation and saves the results to history.</td></tr>
+<tr><td>12</td><td>Stop and Calculate</td><td>Stops the baseline operation, saves the results to history, and calculates thresholds based on the collected data.</td></tr>
+<tr><td>13</td><td>Cancel</td><td>Cancels the baseline operation and discards any collected data.</td></tr>
+<tr><td>21</td><td>Pause</td><td>Pauses the baseline operation.</td></tr>
+<tr><td>22</td><td>Resume</td><td>Resumes a paused baseline operation.</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.3.2 Baseline Status
 
 Shows the current status of the baseline.
 
-|**Default Value:**|0 (Ready)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29002|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ready)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29002</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Ready|Baseline is ready to be started.|
-|1|Running|Baseline is currently running but not collecting data yet.|
-|2|Running with Auto Stop|Baseline is currently running with auto stop enabled but not<br>collecting data yet.|
-|3|Paused|Baseline is currently paused.|
-|4|Unavailable|Baseline is currently unavailable.|
-|5|Running at Steady State|Baseline is currently running and collecting data.|
-|6|Running with Auto Stop at Steady State|Baseline is currently running with auto stop enabled and<br>collecting data.|
-|255|Unknown|The baseline is currently in an unknown state.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Ready</td><td>Baseline is ready to be started.</td></tr>
+<tr><td>1</td><td>Running</td><td>Baseline is currently running but not collecting data yet.</td></tr>
+<tr><td>2</td><td>Running with Auto Stop</td><td>Baseline is currently running with auto stop enabled but not collecting data yet.</td></tr>
+<tr><td>3</td><td>Paused</td><td>Baseline is currently paused.</td></tr>
+<tr><td>4</td><td>Unavailable</td><td>Baseline is currently unavailable.</td></tr>
+<tr><td>5</td><td>Running at Steady State</td><td>Baseline is currently running and collecting data.</td></tr>
+<tr><td>6</td><td>Running with Auto Stop at Steady State</td><td>Baseline is currently running with auto stop enabled and collecting data.</td></tr>
+<tr><td>255</td><td>Unknown</td><td>The baseline is currently in an unknown state.</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.3.3 Baseline Duration
 
 Select the duration for which baseline data will be collected.
 
-|**Default Value:**|0 (Manual Stop)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29016|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Manual Stop)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29016</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0288-11.png){width=701px}
 
 <span id="page-289"></span>
 
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Manual Stop|The baseline aquisition must be interrupted manually.||
-|7200|2 Hours|||
-|14400|4 Hours|||
-|28800|8 Hours|||
-|86400|1 Day|||
-|172800|2 Days|||
-|432000|5 Days|||
-|604800|1 Week|||
-|1209600|2 Weeks|||
-|2592000|1 Month|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Manual Stop</td><td>The baseline aquisition must be interrupted manually.</td></tr>
+<tr><td>7200</td><td>2 Hours</td><td></td></tr>
+<tr><td>14400</td><td>4 Hours</td><td></td></tr>
+<tr><td>28800</td><td>8 Hours</td><td></td></tr>
+<tr><td>86400</td><td>1 Day</td><td></td></tr>
+<tr><td>172800</td><td>2 Days</td><td></td></tr>
+<tr><td>432000</td><td>5 Days</td><td></td></tr>
+<tr><td>604800</td><td>1 Week</td><td></td></tr>
+<tr><td>1209600</td><td>2 Weeks</td><td></td></tr>
+<tr><td>2592000</td><td>1 Month</td><td></td></tr>
+</table>
+</div>
 
 #### P 6.9.1.3.4 Baseline Steady State Delay
 
 Time delay before the monitor enters steady state. Samples are only collected at steady state. Increase the delay to avoid fluctuations in the condition indicator after ramping.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|29017|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29017</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.3.5 Baseline Start
 
 Configure the start position of the reference value range for which baseline samples are to be collected.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|29012|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29012</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.3.6 Baseline End
 
 Configure the end position of the reference value range for which baseline samples are to be collected.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|29013|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29013</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.9.1.3.7 Baseline Split Count
 
 Configure the number of segments to split the reference value range into for baseline data collection.
 
-|**Default Value:**|0|**Parameter Type:**|Range (1 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|29014|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29014</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../_img/p0289-15.png){width=720px}
 
@@ -696,118 +867,163 @@ P 6.9.1.5.1.1 Monitor Type
 
 Select the behavior type of the monitor.
 
-|**Default Value:**|0 (Probability-based)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29018|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Probability-based)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29018</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Probability-based||
-|1|Event-based Staircase|Thresholds are staircase-shaped from split to split.|
-|2|Event-based Linear Interpolation|Thresholds are linearly interpolated from split to split.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Probability-based</td><td></td></tr>
+<tr><td>1</td><td>Event-based Staircase</td><td>Thresholds are staircase-shaped from split to split.</td></tr>
+<tr><td>2</td><td>Event-based Linear Interpolation</td><td>Thresholds are linearly interpolated from split to split.</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.1.2 Enable Over Fault
 
 Enable or disable the over fault threshold.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29019|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29019</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disable the current parameter.|
-|1|Enabled|Enable the current parameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disable the current parameter.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enable the current parameter.</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.1.3 Enable Over Warning
 
 Enable or disable the over warning threshold.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29020|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29020</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disable the current parameter.|
-|1|Enabled|Enable the current parameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disable the current parameter.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enable the current parameter.</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.1.4 Enable Over Info
 
 Enable or disable the over info threshold.
 
-|**Default Value:**<br>0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-291"></span>
 
-|**Parameter Number:**|29021|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>29021</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Disabled|Disable the current parameter.||
-|1|Enabled|Enable the current parameter.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disable the current parameter.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enable the current parameter.</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.1.5 Enable Under Info
 
 Enable or disable the under info threshold.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29022|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29022</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disable the current parameter.|
-|1|Enabled|Enable the current parameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disable the current parameter.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enable the current parameter.</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.1.6 Enable Under Warning
 
 Enable or disable the under warning threshold.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29023|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29023</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disable the current parameter.|
-|1|Enabled|Enable the current parameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disable the current parameter.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enable the current parameter.</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.1.7 Enable Under Fault
 
 Enable or disable the under fault threshold.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|29024|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29024</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disable the current parameter.|
-|1|Enabled|Enable the current parameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disable the current parameter.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enable the current parameter.</td></tr>
+</table>
+</div>
 
 <span id="page-292"></span>
 
@@ -817,55 +1033,73 @@ The following are the selections for the parameter.
 
 All of the other threshold configuration debug readouts are based on this value. This parameter can be used to sweep through the entire reference indicator range to see the corresponding threshold values.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|29033|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29033</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 P 6.9.1.5.2.2 Split Start Debug
 
 This is the starting value for the split that contains the reference indicator debug value.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|29034|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29034</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.2.3 Split End Debug
 
 This is the ending value for the split that contains the reference indicator debug value.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|29035|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29035</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.2.4 Over Fault Debug
 
 This is the over fault threshold for the current reference indicator debug value.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29036|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29036</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.2.5 Over Warning Debug
 
 This is the over warning threshold for the current reference indicator debug value.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29037|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29037</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 P 6.9.1.5.2.6 Over Info Debug
 
 This is the over info threshold for the current reference indicator debug value.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29038|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29038</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.2.7 Under Info Debug
 
@@ -873,28 +1107,37 @@ This is the under info threshold for the current reference indicator debug value
 
 <span id="page-293"></span>
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29039|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29039</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.2.8 Under Warning Debug
 
 This is the under warning threshold for the current reference indicator debug value.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29040|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29040</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.2.9 Under Fault Debug
 
 This is the under fault threshold for the current reference indicator debug value.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|29041|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29041</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### Group 6.9.1.5.3 Probability-based Settings
 
@@ -902,19 +1145,25 @@ P 6.9.1.5.3.1 Threshold Sensitivity
 
 Sensitivity is a tuning parameter that limits the effects of variance in the windowed samples of fault determination.
 
-|**Default Value:**|0|**Parameter Type:**|Range (1 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|29026|**Unit:**|%|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29026</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.3.2 Threshold Window
 
 Window size is the length of the window of samples that is observed to determine the fault condition. The larger the window size, the greater the confidence in the prediction, but the longer the observing will take.
 
-|**Default Value:**|0|**Parameter Type:**|Range (500 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|29025|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (500 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29025</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### Group 6.9.1.5.4 Event-based Settings
 
@@ -922,59 +1171,80 @@ P 6.9.1.5.4.1 Delay Over Fault
 
 Configure the event-based delay for the over fault threshold. Increase delay time to reduce the sensitivity and vice versa.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100000)|
-|---|---|---|---|
-|**Parameter Number:**|29027|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29027</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.4.2 Delay Over Warning
 
 Configure the event-based delay for the over warning threshold. Increase delay time to reduce the sensitivity and vice versa.
 
-|**Default Value:**<br>–<br>**Parameter Type:**|Range (0 — 100000)|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100000)</td></tr>
+</table>
+</div>
 
 <span id="page-294"></span>
 
-|**Parameter Number:**|29028|**Unit:**|s|
-|---|---|---|---|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>29028</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.4.3 Delay Over Info
 
 Configure the event-based delay for the over info threshold. Increase delay time to reduce the sensitivity and vice versa.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100000)|
-|---|---|---|---|
-|**Parameter Number:**|29029|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29029</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.4.4 Delay Under Info
 
 Configure the event-based delay for the under info threshold. Increase delay time to reduce the sensitivity and vice versa.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100000)|
-|---|---|---|---|
-|**Parameter Number:**|29030|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29030</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.4.5 Delay Under Warning
 
 Configure the event-based delay for the under warning threshold. Increase delay time to reduce the sensitivity and vice versa.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100000)|
-|---|---|---|---|
-|**Parameter Number:**|29031|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29031</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ##### P 6.9.1.5.4.6 Delay Under Fault
 
 Configure the event-based delay for the under fault threshold. Increase to time delay reduce the sensitivity and vice versa.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100000)|
-|---|---|---|---|
-|**Parameter Number:**|29032|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>29032</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## Group 6.10 Expert Tools
 
@@ -984,61 +1254,82 @@ Group 6.10.2 Cyber Security
 
 Set the maximum number of failed login attempts before lockout.
 
-|**Default Value:**|10|**Parameter Type:**|Range (0 — 255)|
-|---|---|---|---|
-|**Parameter Number:**|5900|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 255)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5900</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.10.2.2 Login Cooldown Time
 
 Set the time period during which all login attempts are blocked after an excessive number of failed attempts.
 
-|**Default Value:**<br>5|**Parameter Type:**|Range (1 — 1440)|
-|---|---|---|
-|**Parameter Number:**<br>5901|**Unit:**|min|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 1440)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5901</td><td><strong>Unit:</strong></td><td>min</td></tr>
+</table>
+</div>
 
 ![](../_img/p0294-22.png){width=701px}
 
 <span id="page-295"></span>
 
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.10.2.3 Security Event Log IP
 
 Set the IP address of the server to which a security event is logged.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|5902|**Unit:**|–|
-|**Data Type:**|STRING|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5902</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.10.2.4 Security Event Log Port
 
 Set the server port used for security event log transmissions.
 
-|**Default Value:**|6514|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|5903|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>6514</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5903</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.10.2.5 System Use Notification
 
 Enter the system use notification message that is displayed on the login screen.
 
-|**Default Value:**|–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|5908|**Unit:**|–|
-|**Data Type:**|STRING|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5908</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>STRING</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 6.10.2.6 HMI inactivity time
 
 Set the HMI session inactivity timeout in minutes. If the logged-in HMI session is inactive for longer than this value, the user is automatically logged out. 0 disables the timeout.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 1440)|
-|---|---|---|---|
-|**Parameter Number:**|5909|**Unit:**|min|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1440)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5909</td><td><strong>Unit:</strong></td><td>min</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Group 6.10.3 Troubleshooting
 
@@ -1046,17 +1337,23 @@ Set the HMI session inactivity timeout in minutes. If the logged-in HMI session 
 
 Select whether to save internal logs persistently for debugging. It is important to disable this parameter when troubleshooting is complete.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5905|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5905</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 <span id="page-296"></span>
 
@@ -1064,14 +1361,20 @@ The following are the selections for the parameter.
 
 Temporarily enable special debug or service interfaces for maintenance. Automatically disabled after power cycle. Use with care: May expose sensitive functions and information.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5906|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5906</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>

@@ -230,21 +230,26 @@ Le schéma de câblage montre un exemple avec le contrôleur de cascade BASIC in
 
 Voir 5-1* Entrées digitales.
 
-|**Commandes d'entrées digitales**|**Pompe à vitesse variable (principale)**|**Pompes à vitesse fixe (décalée)**|
-|---|---|---|
-|Démarrage (démarrage/arrêt du système)|Accélère (si arrêtée et s'il y a une demande)|Démarrage (si arrêtées et s'il y a une<br>demande)|
-|Démarragepompeprincipale|Accélère si DÉMARRAGE SYSTÈME est actif|Non affectées|
-|Roue libre (ARRÊT D'URGENCE)|Arrêt en roue libre|Arrêt (correspond aux relais, bornes 27/29 et|
-|||42/45)|
-|Verrouillage externe|Arrêt en roue libre|Arrêt (relais intégrés mis hors tension)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Commandes d'entrées digitales</strong></th><th><strong>Pompe à vitesse variable (principale)</strong></th><th><strong>Pompes à vitesse fixe (décalée)</strong></th></tr>
+<tr><td>Démarrage (démarrage/arrêt du système)</td><td>Accélère (si arrêtée et s'il y a une demande)</td><td>Démarrage (si arrêtées et s'il y a une demande)</td></tr>
+<tr><td>Démarrage pompe principale</td><td>Accélère si DÉMARRAGE SYSTÈME est actif</td><td>Non affectées</td></tr>
+<tr><td>Roue libre (ARRÊT D'URGENCE)</td><td>Arrêt en roue libre</td><td>Arrêt (correspond aux relais, bornes 27/29 et 42/45)</td></tr>
+<tr><td>Verrouillage externe</td><td>Arrêt en roue libre</td><td>Arrêt (relais intégrés mis hors tension)</td></tr>
+</table>
+</div>
 
 **Tableau 7.1 Commandes affectées aux entrées digitales**
 
-|**Touches du LCP**|**Pompe à vitesse variable (principale)**|**Pompes à vitesse fixe (décalée)**|
-|---|---|---|
-|[Hand On]|Accélère (si arrêté par un ordre d'arrêt<br>normal) ou reste en exploitation si<br>fonctionne déjà|Arrêt (si elles fonctionnent)|
-|[Off]|Décélère|Arrêt|
-|[Auto On]|Les démarrages et arrêts selon les ordres via<br>les bornes ou le contrôleur de cascade de<br>bus série ne peuvent fonctionner que<br>lorsque le variateur est en mode Auto ON.|Démarrage/arrêt|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Touches du LCP</strong></th><th><strong>Pompe à vitesse variable (principale)</strong></th><th><strong>Pompes à vitesse fixe (décalée)</strong></th></tr>
+<tr><td>[Hand On]</td><td>Accélère (si arrêté par un ordre d'arrêt normal) ou reste en exploitation si fonctionne déjà</td><td>Arrêt (si elles fonctionnent)</td></tr>
+<tr><td>[Off]</td><td>Décélère</td><td>Arrêt</td></tr>
+<tr><td>[Auto On]</td><td>Les démarrages et arrêts selon les ordres via les bornes ou le contrôleur de cascade de bus série ne peuvent fonctionner que lorsque le variateur est en mode Auto ON.</td><td>Démarrage/arrêt</td></tr>
+</table>
+</div>
 
 **Tableau 7.2 Fonctions des touches du LCP**
 

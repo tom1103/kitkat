@@ -2,40 +2,43 @@
 
 ## 10.1 Symboles, abréviations et conventions
 
-|°C|Degrés Celsius|
-|---|---|
-|°F|Degrés Fahrenheit|
-|CA|Courant alternatif|
-|AEO|Optimisation automatique de l’énergie|
-|AWG|American Wire Gauge (calibre américain des fils)|
-|AMA|Adaptation automatique au moteur|
-|CC|Courant continu|
-|CEM|Compatibilité électromagnétique|
-|ETR|Relais thermique électronique|
-|fM,N|Fréquence nominale du moteur|
-|FC|Variateur de fréquence|
-|IINV|Courant de sortie nominal onduleur|
-|ILIM|Limite courant|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
-|IVLT,N|Courant nominal de sortie fourni par le variateur de fréquence|
-|IP|Protection contre les infiltrations|
-|LCP|Panneau de commande local|
-|MCT|Outil de contrôle du mouvement|
-|MM|Module de mémoire|
-|MMP|Programmateur du module de mémoire|
-|ns|Vitesse moteur synchrone|
-|PM,N|Puissance nominale du moteur|
-|PELV|Protective extra low voltage (très basse tension de protection)|
-|PCB|Carte à circuits imprimés|
-|Moteur PM|Moteur à aimant permanent|
-|PUD|Données de l'unité d'alimentation|
-|PWM|Modulation par largeur d’impulsion|
-|Tr/min|Tours par minute|
-|SIVP|Valeurs d'initialisation et protection spécifiques|
-|STO|Safe Torque Of|
-|TLIM|Limite couple|
-|UM,N|Tension nominale du moteur|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>°F</td><td>Degrés Fahrenheit</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AEO</td><td>Optimisation automatique de l’énergie</td></tr>
+<tr><td>AWG</td><td>American Wire Gauge (calibre américain des ﬁls)</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>FC</td><td>Variateur de fréquence</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>ILIM</td><td>Limite courant</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur de fréquence</td></tr>
+<tr><td>IP</td><td>Protection contre les inﬁltrations</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>MCT</td><td>Outil de contrôle du mouvement</td></tr>
+<tr><td>MM</td><td>Module de mémoire</td></tr>
+<tr><td>MMP</td><td>Programmateur du module de mémoire</td></tr>
+<tr><td>ns</td><td>Vitesse moteur synchrone</td></tr>
+<tr><td>PM,N</td><td>Puissance nominale du moteur</td></tr>
+<tr><td>PELV</td><td>Protective extra low voltage (très basse tension de protection)</td></tr>
+<tr><td>PCB</td><td>Carte à circuits imprimés</td></tr>
+<tr><td>Moteur PM</td><td>Moteur à aimant permanent</td></tr>
+<tr><td>PUD</td><td>Données de l'unité d'alimentation</td></tr>
+<tr><td>PWM</td><td>Modulation par largeur d’impulsion</td></tr>
+<tr><td>Tr/min</td><td>Tours par minute</td></tr>
+<tr><td>SIVP</td><td>Valeurs d'initialisation et protection spéciﬁques</td></tr>
+<tr><td>STO</td><td>Safe Torque Oﬀ</td></tr>
+<tr><td>TLIM</td><td>Limite couple</td></tr>
+<tr><td>UM,N</td><td>Tension nominale du moteur</td></tr>
+</table>
+</div>
 
 **Tableau 10.1 Symboles et abréviations**
 

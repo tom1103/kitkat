@@ -6,14 +6,16 @@
 
 Avant d'installer l'option, s'assurer que la révision du micrologiciel installé prend en charge l'option POWERLINK. Il faut au moins les versions suivantes du micrologiciel du variateur de fréquence :
 
-|Version du micrologiciel|Version minimale du micrologiciel du|
-|---|---|
-|de l'option POWERLINK|variateur de fréquence|
-|101|FC 301 6.72|
-|.|FC 302 6.72|
-|1.12|FC 301 6.81|
-||FC 302 6.81|
-||FCD 302 6.81|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Version du micrologiciel de l'option POWERLINK</td><td>Version minimale du micrologiciel du variateur de fréquence</td></tr>
+<tr><td rowspan="2">1.01</td><td>FC 301 6.72</td></tr>
+<tr><td>FC 302 6.72</td></tr>
+<tr><td rowspan="3">1.12</td><td>FC 301 6.81</td></tr>
+<tr><td>FC 302 6.81</td></tr>
+<tr><td>FCD 302 6.81</td></tr>
+</table>
+</div>
 
 Tableau 2.1 Versions minimales du micrologiciel
 
@@ -61,13 +63,14 @@ Après l'installation de l'option POWERLINK MCA 123, régler le par. 8-01 Type c
 
 L'option dispose de trois voyants bicolores qui permettent un diagnostic rapide et détaillé. Chacune des trois LED est reliée à une partie unique de l'option POWERLINK :
 
-|Étiquette du<br>voyant|Description|
-|---|---|
-|État/Erreur|L'état du module reflète l'activité sur l'esclave<br>POWERLINK.|
-|Port 1 Liaison/|Le port 1 Liaison/Collision reflète l'activité sur le|
-|Collision|port 1 POWERLINK.|
-|Port 2 Liaison/|Le port 2 Liaison/Collision reflète l'activité sur le|
-|Collision|port 2 POWERLINK.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Étiquette du voyant</td><td>Description</td></tr>
+<tr><td>État/Erreur</td><td>L'état du module reflète l'activité sur l'esclave POWERLINK.</td></tr>
+<tr><td>Port 1 Liaison/Collision</td><td>Le port 1 Liaison/Collision reflète l'activité sur le port 1 POWERLINK.</td></tr>
+<tr><td>Port 2 Liaison/Collision</td><td>Le port 2 Liaison/Collision reflète l'activité sur le port 2 POWERLINK.</td></tr>
+</table>
+</div>
 
 8-02 Source mot de contrôle sur : [3] Option A
 
@@ -85,24 +88,29 @@ Illustration 2.3 Aperçu de l'option
 
 ### 2.1.3 Câbles POWERLINK
 
-|Type de câble|Spécifications|
-|---|---|
-|Norme Ethernet|Norme Ethernet (conforme à la norme<br>IEEE 802.3), 100Base-TX (FastEthernet)|
-|Type de câbleS/FTP (paire torsadée blindée et<br>écrantée, ISO (CEI 11801 ou EN 50173)),<br>CAT 5e||
-|Amortissement|23,2 dB (à 100 MHz et 100 m chacun)|
-|Amortissement<br>diaphonique|24 dB (à 100 MHz et 100 m chacun)|
-|Affaiblissement de<br>réflexion|10 dB (100 m chacun)|
-|Impédance caracté-<br>ristique|100Ω|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de câble</td><td>Spécifications</td></tr>
+<tr><td>Norme Ethernet</td><td>Norme Ethernet (conforme à la norme IEEE 802.3), 100Base-TX (FastEthernet)</td></tr>
+<tr><td>Type de câble</td><td>S/FTP (paire torsadée blindée et écrantée, ISO (CEI 11801 ou EN 50173)), CAT 5e</td></tr>
+<tr><td>Amortissement</td><td>23,2 dB (à 100 MHz et 100 m chacun)</td></tr>
+<tr><td>Amortissement diaphonique</td><td>24 dB (à 100 MHz et 100 m chacun)</td></tr>
+<tr><td>Affaiblissement de réflexion</td><td>10 dB (100 m chacun)</td></tr>
+<tr><td>Impédance caracté-ristique</td><td>100 Ω</td></tr>
+</table>
+</div>
 
-|Élémen|Description|
-|---|---|
-|t #||
-|1|Port 1 POWERLINK|
-|2|Port 2 POWERLINK|
-|3|État/Erreur|
-|4|Port 1 Liaison/Collision|
-|5|Port 2 Liaison/Collision|
-|6|Commutateurs DIPpour l'identifiant du nœud|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Élémen t #</td><td>Description</td></tr>
+<tr><td>1</td><td>Port 1 POWERLINK</td></tr>
+<tr><td>2</td><td>Port 2 POWERLINK</td></tr>
+<tr><td>3</td><td>État/Erreur</td></tr>
+<tr><td>4</td><td>Port 1 Liaison/Collision</td></tr>
+<tr><td>5</td><td>Port 2 Liaison/Collision</td></tr>
+<tr><td>6</td><td>Commutateurs DIP pour l'identifiant du nœud</td></tr>
+</table>
+</div>
 
 Tableau 2.4 Légende de l'Illustration 2.3
 

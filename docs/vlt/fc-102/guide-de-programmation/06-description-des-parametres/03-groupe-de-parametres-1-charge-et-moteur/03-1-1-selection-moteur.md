@@ -2,26 +2,31 @@
 
 ### 1-10 Construction moteur
 
-|Valeur par défaut :|[0] Asynchrone|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Asynchrone</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Sélectionner le type de construction moteur.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Asynchrone|À utiliser pour les moteurs ASM/IM.|
-|[1]|PM, SPM non saillant|À utiliser pour les moteurs SPM, avec aimant monté en surface. Les<br>moteurs PM sont divisés en 2 groupes : avec aimants montés en<br>surface/non saillants (SPM) ou internes/saillants (IPM).|
-|[2]|PM, IPM saillant|À utiliser pour les moteurs IPM, avec aimant interne. Les moteurs<br>PM sont divisés en 2 groupes : avec aimants montés en surface/<br>non saillants (SPM) ou internes/saillants (IPM).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Asynchrone</td><td>À utiliser pour les moteurs ASM/IM.</td></tr>
+<tr><td>[1]</td><td>PM, SPM non saillant</td><td>À utiliser pour les moteurs SPM, avec aimant monté en surface. Les moteurs PM sont divisés en 2 groupes : avec aimants montés en surface/non saillants (SPM) ou internes/saillants (IPM).</td></tr>
+<tr><td>[2]</td><td>PM, IPM saillant</td><td>À utiliser pour les moteurs IPM, avec aimant interne. Les moteurs PM sont divisés en 2 groupes : avec aimants montés en surface/non saillants (SPM) ou internes/saillants (IPM).</td></tr>
+</table>
+</div>
 
 <span id="page-87"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[5]|SynRM|À utiliser pour les moteurs à réluctance synchrone SynRM.|
-|||**REMARQUE**|
-|||Cette option présente les limitations suivantes en fonction<br>de la version du micrologiciel :|
-|||l Version 4.2x ou inférieure – ne pas utiliser cette option.<br>Le variateur risque d’être endommagé.<br>l Version 4.3x et ultérieure – utiliser cette option<br>uniquement lorsque le démarrage à la volée est activé<br>au_paramètre 1-73 Démarr. volée_.|
-|[6]|PMaSynRM|À utiliser pour PMaSynRM, moteurs à réluctance synchrone à<br>magnétisation permanente.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[5]</td><td>SynRM</td><td>À utiliser pour les moteurs à réluctance synchrone SynRM.<br><strong>REMARQUE</strong><br>Cette option présente les limitations suivantes en fonction<br>de la version du micrologiciel :<br>• Version 4.2x ou inférieure – ne pas utiliser cette option.<br>Le variateur risque d’être endommagé.<br>• Version 4.3x et ultérieure – utiliser cette option uniquement lorsque le démarrage à la volée est activé<br>au paramètre 1-73 Démarr. volée.</td></tr>
+<tr><td>[6]</td><td>PMaSynRM</td><td>À utiliser pour PMaSynRM, moteurs à réluctance synchrone à magnétisation permanente.</td></tr>
+</table>
+</div>

@@ -22,18 +22,22 @@ The X1 and X2 interfaces are internally connected with an Ethernet switch and sh
 
 **Table 18: IPv4 Settings**
 
-|**Function**|**Value**|**Description**|
-|---|---|---|
-|Interface X1/X2 MAC<br>address|00:1B:08:xx:xx:xx|The MAC address of interface X1/X2. The value is read-only.|
-|IPv4 addressing|Disable|Only link-local IP address in the 169.254.xxx.xxx range is active.|
-|method|Static IP|A static IP address is entered manually.|
-||Automatic|IP address is assigned via a DHCP or BOOTP server.|
-||DCP (default)|DCP is used with PROFINET where a PLC assigns the IP address, subnet<br>mask, and other relevant parameters.|
-|Requested IPv4 ad-<br>dress|xxx.xxx.xxx.xxx|IfAutomaticis selected as the IPv4 addressing method and no DHCP/<br>BOOTP server is present, the X1/X2 interface automatically configures<br>an IP address and subnet mask in the 169.254.xxx.xxx range.|
-|Requested IPv4 sub-<br>net mask|xxx.xxx.xxx.xxx|The requested IPv4 subnet mask for the interface.|
-|Requested IPv4 gate-<br>way address|xxx.xxx.xxx.xxx|Requested IPv4 gateway address for the interface.|
-|Enable ACD|Enable<br>Disable (default)|Request to enable or disable Address Conflict Detection for the inter-<br>face.<br>The change does not take effect before a power cycle is performed. If<br>no conflicts are detected, ACD activity shows 0. If an address conflict oc-<br>curs, the ACD activity shows 1, and the IPv4 interface reverts to an auto-<br>matically assigned IP address in the 169.254.xxx.xxx range.<br>The recommended setting for PROFINET isDisable.|
-|DNS server 1, 2|xxx.xxx.xxx.xxx|The user-requested Domain Name Server 1 for the interface (for manual<br>IP addressing mode only).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Interface X1/X2 MAC address</td><td>00:1B:08:xx:xx:xx</td><td>The MAC address of interface X1/X2. The value is read-only.</td></tr>
+<tr><td rowspan="4">IPv4 addressing method</td><td>Disable</td><td>Only link-local IP address in the 169.254.xxx.xxx range is active.</td></tr>
+<tr><td>Static IP</td><td>A static IP address is entered manually.</td></tr>
+<tr><td>Automatic</td><td>IP address is assigned via a DHCP or BOOTP server.</td></tr>
+<tr><td>DCP (default)</td><td>DCP is used with PROFINET where a PLC assigns the IP address, subnet mask, and other relevant parameters.</td></tr>
+<tr><td>Requested IPv4 ad-dress</td><td>xxx.xxx.xxx.xxx</td><td>If Automatic is selected as the IPv4 addressing method and no DHCP/BOOTP server is present, the X1/X2 interface automatically configures an IP address and subnet mask in the 169.254.xxx.xxx range.</td></tr>
+<tr><td>Requested IPv4 sub-net mask</td><td>xxx.xxx.xxx.xxx</td><td>The requested IPv4 subnet mask for the interface.</td></tr>
+<tr><td>Requested IPv4 gate-way address</td><td>xxx.xxx.xxx.xxx</td><td>Requested IPv4 gateway address for the interface.</td></tr>
+<tr><td rowspan="2">Enable ACD</td><td>Enable</td><td rowspan="2">Request to enable or disable Address Conflict Detection for the inter-face.<br>The change does not take effect before a power cycle is performed. If no conflicts are detected, ACD activity shows 0. If an address conflict oc-curs, the ACD activity shows 1, and the IPv4 interface reverts to an auto-matically assigned IP address in the 169.254.xxx.xxx range.<br>The recommended setting for PROFINET is Disable.</td></tr>
+<tr><td>Disable (default)</td></tr>
+<tr><td>DNS server 1, 2</td><td>xxx.xxx.xxx.xxx</td><td>The user-requested Domain Name Server 1 for the interface (for manual IP addressing mode only).</td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 
@@ -58,23 +62,27 @@ The X1 and X2 interfaces are internally connected with an Ethernet switch and sh
 
 **Table 20: Event Descriptions for the Industry Application**
 
-|**Value**|**Description**||||
-|---|---|---|---|---|
-|Info|The event is logged in the event log.||||
-|Warning|The drive issues a warning. The motor can still be controlled, but with limited perfor-<br>mance.||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning. The motor can still be controlled, but with limited perfor-mance.</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
 **Table 20: Event Descriptions for the Industry Application -** (continued)
 
-|**Value**|**Description**|
-|---|---|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place|the timeout warning is active. The control place changes back to the original one when<br>the fieldbus process data returns.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place - Persistent|the timeout warning is active. The control place requires a reset command to change back<br>to the original one after the fieldbus process data returns.|
-|Fault, ramp to coast|The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.|
-|Fault|The drive issues a fault and coasts the motor. Motor control is no longer possible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original one when the fieldbus process data returns.</td></tr>
+<tr><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+<tr><td>Fault, ramp to coast</td><td>The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.</td></tr>
+<tr><td>Fault</td><td>The drive issues a fault and coasts the motor. Motor control is no longer possible.</td></tr>
+</table>
+</div>
 
 ## 4.4 Configuring Fieldbus Protection Settings for the Motion Application
 
@@ -101,15 +109,17 @@ The X1 and X2 interfaces are internally connected with an Ethernet switch and sh
 
 **Table 22: Event Descriptions for the Motion Application**
 
-|**Value**|**Description**|
-|---|---|
-|Info|The event is logged in the event log.|
-|Warning|The drive issues a warning. The motor can still be controlled, but with limited perfor-<br>mance.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place|the timeout warning is active. The control place changes back to the original one when<br>the fieldbus process data returns.|
-|Warning - Change Control<br>Place - Persistent|The drive issues a warning, and the control place changes to the selected alternative while<br>the timeout warning is active. The control place requires a reset command to change back<br>to the original one after the fieldbus process data returns.|
-|Fault, ramp to coast|The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.|
-|Fault|The drive issues a fault and coasts the motor. Motor control is no longer possible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning. The motor can still be controlled, but with limited perfor-mance.</td></tr>
+<tr><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original one when the fieldbus process data returns.</td></tr>
+<tr><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+<tr><td>Fault, ramp to coast</td><td>The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.</td></tr>
+<tr><td>Fault</td><td>The drive issues a fault and coasts the motor. Motor control is no longer possible.</td></tr>
+</table>
+</div>
 
 ## 4.5 Configuring Fieldbus Protection Settings for the Active Front End Application
 
@@ -137,22 +147,27 @@ When using the iC7 series Active Front End application, the fieldbus profile is 
 
 **Table 24: Event Descriptions**
 
-|**Value**|**Description**|
-|---|---|
-|No response|–|
-|Info|The event is logged in the event log.|
-|Warning|The drive or power converter issues a warning.|
-|Fault|The drive or power converter issues a fault and stops modulation.|
-|Fault, open MCB|The drive or power converter issues a fault, stops modulation, and opens the main circuit<br>breaker.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>No response</td><td>–</td></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive or power converter issues a warning.</td></tr>
+<tr><td>Fault</td><td>The drive or power converter issues a fault and stops modulation.</td></tr>
+<tr><td>Fault, open MCB</td><td>The drive or power converter issues a fault, stops modulation, and opens the main circuit breaker.</td></tr>
+</table>
+</div>
 
 ## 4.6 Configuring Name of Station
 
 1. Navigate to parameter Name of Station (7080).
 
-|**Parameter**<br>**name**|**Parameter**<br>**number**|**Value**|**Additional information**|
-|---|---|---|---|
-|Name of|7080|Accepted characters:|Each PROFINET device has a|
-|Station||l<br>Lower case letters (a–z)<br>l<br>Numbers (0–9)<br>l<br>Special characters: dash (–), full stop (.)<br>The value can be up to 127 characters or digits in<br>total. The maximum length for each component<br>separated by a full stop or dash is 63 characters or<br>digits. Spaces are not allowed.|unique Name of Station.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th><th><strong>Value</strong></th><th><strong>Additional information</strong></th></tr>
+<tr><td>Name of Station</td><td>7080</td><td>Accepted characters:<br>• Lower case letters (a–z)<br>• Numbers (0–9)<br>• Special characters: dash (–), full stop (.)<br>The value can be up to 127 characters or digits in total. The maximum length for each component separated by a full stop or dash is 63 characters or digits. Spaces are not allowed.</td><td>Each PROFINET device has a unique Name of Station.</td></tr>
+</table>
+</div>
 
 ## 4.7 GSDML File (Device Description File)
 
@@ -178,11 +193,14 @@ iC7-Automation PROFINET > Operating Guide > Configuration
 
 **Table 25: Reference Handling Parameters**
 
-|**Parameter**|**Parameter number**|**Unit**|**Range**|
-|---|---|---|---|
-|Nominal Speed|402|[RPM]|0–100000|
-|Positive Speed Limit|1729|[RPM]|0–35400|
-|Negative Speed Limit|1728|[RPM]|-35400–0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Parameter number</strong></th><th><strong>Unit</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>Nominal Speed</td><td>402</td><td>[RPM]</td><td>0–100000</td></tr>
+<tr><td>Positive Speed Limit</td><td>1729</td><td>[RPM]</td><td>0–35400</td></tr>
+<tr><td>Negative Speed Limit</td><td>1728</td><td>[RPM]</td><td>-35400–0</td></tr>
+</table>
+</div>
 
 For some applications, reversing is not wanted.
 

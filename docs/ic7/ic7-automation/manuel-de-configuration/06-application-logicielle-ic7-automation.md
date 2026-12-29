@@ -108,12 +108,15 @@ La commande de vitesse et de couple est incluse dans les applications logicielle
 
 **Tableau 4: Fonctions de commande dans l’application logicielle iC7-Automation**
 
-|**Caractéristiques**|**industrie**|**Motion**|
-|---|---|---|
-|Contrôle de vitesse|x|x|
-|Commande de couple|x|x|
-|Contrôle de process|x|–|
-|Positionnement|–|x|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Caractéristiques</strong></th><th><strong>industrie</strong></th><th><strong>Motion</strong></th></tr>
+<tr><td>Contrôle de vitesse</td><td>x</td><td>x</td></tr>
+<tr><td>Commande de couple</td><td>x</td><td>x</td></tr>
+<tr><td>Contrôle de process</td><td>x</td><td>–</td></tr>
+<tr><td>Positionnement</td><td>–</td><td>x</td></tr>
+</table>
+</div>
 
 ### 6.3.2 Contrôleur de vitesse
 

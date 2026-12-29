@@ -12,15 +12,18 @@ See <u>Table 1 for information on which functional extension option the differen
 
 **Table 1: Supported Options for iC7 Series Drives and Power Converters**
 
-|**Option**|**iC7-Aut**|**omation**|||**iC7-Mar**|**ine**|**iC7-Hyb**|**rid**||**iC7-**<br>**Aqua**|**iC7-**<br>**HVACR**|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-||**FC**<sup>(1)(1)</sup>|**INU**<sup>(2)(2)</sup>|**AFE**<sup>(3)(3)</sup>|**Enclosed**<br>**drives**|**INU**<sup>(4)(4)</sup>|**AFE**<sup>(5)</sup>|**GC**<sup>(6)</sup>|**DC/**<br>**DC**<sup>(7)</sup>|**INU**<sup>(4)(8)</sup>|**FC**<sup>(1)</sup>|**FC**<sup>(1)</sup>|
-|General Purpose<br>I/O OC7C0|x|x|–|x|x|–|–|–|x|x|x|
-|Digital 230 V AC<br>Input OC7D0|x|–|–|–|–|–|–|–|–|–|–|
-|Encoder/Resolver<br>Option OC7M0|x|x|–|x|x|–|–|–|x|–|–|
-|Relay Option<br>OC7R0|x|x|–|x|x|–|–|–|x|x|x|
-|Temperature<br>Measurement<br>OC7T0|x|x|x|x|x|x|x|x|x|–|–|
-|Temperature &<br>Analog I/O OC7T2|–|–|–|–|–|–|–|–|–|–|x|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Option</strong></th><th colspan="4"><strong>iC7-Automation</strong></th><th colspan="2"><strong>iC7-Marine</strong></th><th colspan="3"><strong>iC7-Hybrid</strong></th><th><strong>iC7-Aqua</strong></th><th><strong>iC7-HVACR</strong></th></tr>
+<tr><td><strong>FC</strong><sup>(1)(1)</sup></td><td><strong>INU</strong><sup>(2)(2)</sup></td><td><strong>AFE</strong><sup>(3)(3)</sup></td><td><strong>Enclosed drives</strong></td><td><strong>INU</strong><sup>(4)(4)</sup></td><td><strong>AFE</strong><sup>(5)</sup></td><td><strong>GC</strong><sup>(6)</sup></td><td><strong>DC/DC</strong><sup>(7)</sup></td><td><strong>INU</strong><sup>(4)(8)</sup></td><td><strong>FC</strong><sup>(1)</sup></td><td><strong>FC</strong><sup>(1)</sup></td></tr>
+<tr><td>General Purpose I/O OC7C0</td><td>x</td><td>x</td><td>–</td><td>x</td><td>x</td><td>–</td><td>–</td><td>–</td><td>x</td><td>x</td><td>x</td></tr>
+<tr><td>Digital 230 V AC Input OC7D0</td><td>x</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Encoder/Resolver Option OC7M0</td><td>x</td><td>x</td><td>–</td><td>x</td><td>x</td><td>–</td><td>–</td><td>–</td><td>x</td><td>–</td><td>–</td></tr>
+<tr><td>Relay Option OC7R0</td><td>x</td><td>x</td><td>–</td><td>x</td><td>x</td><td>–</td><td>–</td><td>–</td><td>x</td><td>x</td><td>x</td></tr>
+<tr><td>Temperature Measurement OC7T0</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td><td>–</td><td>–</td></tr>
+<tr><td>Temperature &amp; Analog I/O OC7T2</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>x</td></tr>
+</table>
+</div>
 
 _1) Frequency converter_
 
@@ -64,20 +67,23 @@ This guide is regularly reviewed and updated. All suggestions for improvement ar
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ390830267692, version 1301|Information on configuring Temperature & Analog I/O OC7T2 added.|
-|AQ390830267692, version 1201|Updates regarding Encoder/Resolver Option OC7M0 features.|
-|AQ390830267692, version 1101|Added information on configurations using digital inputs with PNP, NPN, and Pt100 sen-<br>sors with General Purpose Option OC7C0.<br>Added information on encoder termination and automatic readout of encoder data for<br>Encoder/Resolver Option OC7M0.|
-|AQ390830267692, version 1001|Added information on Digital 230 V AC Input OC7D0 option and on linear encoder sup-<br>port for Encoder/Resolver Option OC7M0.|
-|AQ390830267692, version 0901|Information on support for more Encoder/Resolver device types added.|
-|AQ390830267692, version 0801|Information on support for more Encoder/Resolver device types added.|
-|AQ390830267692, version 0701|Information on option slot addressing in systems with modular control and on configur-<br>ing Temperature Measurement OC7T0 added.|
-|AQ390830267692, version 0601|Information on configuring General Purpose Option OC7C0 added.<br>Information on support for more Encoder/Resolver device types added.|
-|AQ390830267692, version 0501|Information on configuring Relay Option OC7R0 added.|
-|AQ390830267692, version 0401|Information on support for SinCos encoders added.|
-|AQ390830267692, version 0301|Updates regarding electrical specifications, and the default value and available selections<br>of parameter9.6.6 BiSS/SSI Clock Rate.|
-|AQ390830267692, version 0201|Updates regarding Encoder/Resolver Option OC7M0 features.|
-|AQ390830267692, version 0101|First version.<br>The information in this version is valid for Encoder/Resolver Option OC7M0 installed<br>in iC7-Automation frequency converters.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ390830267692, version 1301</td><td>Information on configuring Temperature &amp; Analog I/O OC7T2 added.</td></tr>
+<tr><td>AQ390830267692, version 1201</td><td>Updates regarding Encoder/Resolver Option OC7M0 features.</td></tr>
+<tr><td>AQ390830267692, version 1101</td><td>Added information on configurations using digital inputs with PNP, NPN, and Pt100 sen-sors with General Purpose Option OC7C0.<br>Added information on encoder termination and automatic readout of encoder data for Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>AQ390830267692, version 1001</td><td>Added information on Digital 230 V AC Input OC7D0 option and on linear encoder sup-port for Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>AQ390830267692, version 0901</td><td>Information on support for more Encoder/Resolver device types added.</td></tr>
+<tr><td>AQ390830267692, version 0801</td><td>Information on support for more Encoder/Resolver device types added.</td></tr>
+<tr><td>AQ390830267692, version 0701</td><td>Information on option slot addressing in systems with modular control and on configur-ing Temperature Measurement OC7T0 added.</td></tr>
+<tr><td>AQ390830267692, version 0601</td><td>Information on configuring General Purpose Option OC7C0 added.<br>Information on support for more Encoder/Resolver device types added.</td></tr>
+<tr><td>AQ390830267692, version 0501</td><td>Information on configuring Relay Option OC7R0 added.</td></tr>
+<tr><td>AQ390830267692, version 0401</td><td>Information on support for SinCos encoders added.</td></tr>
+<tr><td>AQ390830267692, version 0301</td><td>Updates regarding electrical specifications, and the default value and available selections of parameter 9.6.6 BiSS/SSI Clock Rate.</td></tr>
+<tr><td>AQ390830267692, version 0201</td><td>Updates regarding Encoder/Resolver Option OC7M0 features.</td></tr>
+<tr><td>AQ390830267692, version 0101</td><td>First version.<br>The information in this version is valid for Encoder/Resolver Option OC7M0 installed<br>in iC7-Automation frequency converters.</td></tr>
+</table>
+</div>
 
 <span id="page-7"></span>

@@ -2,16 +2,22 @@
 
 ### 1-50 Motor Magnetization at Zero Speed
 
-|**Default value:**|100%|**Parameter type:**|Range,|0 - 300%|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 300%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0096-12.png){width=701px}
 
 <span id="page-97"></span>
 
-|**Data type:**<br>Uint16|**Change during operation:**|True|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Parameter 1-50 Motor Magnetization at Zero Speed has no effect when parameter 1-10 Motor Construction = [1] PM, nonsalient SPM.
 
@@ -23,10 +29,13 @@ Use this parameter along with parameter 1-51 Min Speed Normal Magnetizing [RPM] 
 
 ### 1-51 Min Speed Normal Magnetising [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 10 - 300 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 300 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Parameter 1-51 Min Speed Normal Magnetising [RPM] has no effect when parameter 1-10 Motor Construction = [1] PM, non-salient SPM.
 
@@ -34,10 +43,13 @@ Set the required speed for normal magnetizing current. If the speed is set lower
 
 ### 1-52 Min Speed Normal Magnetising [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.3 - 10.0 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.3 - 10.0 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Parameter 1-52 Min Speed Normal Magnetising [Hz] has no effect when parameter 1-10 Motor Construction = [1] PM, non-salient SPM.
 
@@ -45,10 +57,13 @@ Set the required frequency for normal magnetizing current. If the frequency is s
 
 ### 1-53 Model Shift Frequency
 
-|**Default value:**|Size related|**Parameter type:**|Range, 4 - 45 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 4 - 45 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0097-16.png){width=701px}
 
@@ -68,28 +83,37 @@ Set the required frequency for normal magnetizing current. If the frequency is s
 
 ### 1-54 Voltage Reduction in Fieldweakening
 
-|**Default value:**|0 V|**Parameter type:**|Range, -50 - 100 V|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 V</td><td><strong>Parameter type:</strong></td><td>Range, -50 - 100 V</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The value of this parameter reduces the maximum voltage available for the flux of the motor in field weakening, providing more voltage for torque. Increasing the value increases the risk of stalling at high speed. When reducing the voltage below 0, the output voltage is increased and at some point the current controller is forced into "Voltage Limit".
 
 ### 1-55 U/f Characteristic - U
 
-|**Default value:**|Size related|**Parameter type:**|Array [6]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [6]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the voltage at each frequency point to manually form a U/f characteristic matching the motor. The frequency points are defined in parameter 1-56 U/f Characteristic - F. This parameter is an array parameter [0-5] and is only accessible when parameter 1-01 Motor Control Principle is set to [0] U/f.
 
 ### 1-56 U/f Characteristic - F
 
-|**Default value:**|Size related|**Parameter type:**|Array [6]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [6]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-99"></span>
 
@@ -101,10 +125,13 @@ Enter the frequency points to form a U/f characteristic manually matching the mo
 
 ### 1-58 Flying Start Test Pulses Current
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is only available in VVC+.
 
@@ -114,10 +141,13 @@ Sets the current level for the flying start test pulses that are used to detect 
 
 ### 1-59 Flying Start Test Pulses
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 500%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 500%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 The parameter is active when parameter 1-73 Flying Start is enabled. The value range and function depend on parameter 1-10 Motor Construction: [0] Asynchron: [0-500%] Control the percentage of the frequency for the pulses used to detect the motor direction. Increasing this value reduces the generated torque. In this mode, 100% means 2 times the slip frequency. [1] PM non salient and [2] PM, salient IPM: [0-10%] This parameter defines the motor speed (in % of nominal motor speed) below which the parking function (see parameter 2-06 Parking Current and parameter 2-07 Parking Time) becomes active. This parameter is only active when parameter 1-70 Start Mode is set to [1] Parking and only after starting the motor.
 

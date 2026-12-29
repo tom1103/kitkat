@@ -4,140 +4,158 @@
 
 ### 8.1.1 Alimentation secteur 1 x 200-240 V CA
 
-|**Désignation du type**|**P1K1**|**P1K5**|**P2K2**|**P3K0**|**P3K7**|**P5K5**|**P7K5**|**P15K**|**P22K**|
-|---|---|---|---|---|---|---|---|---|---|
-|Sortie d'arbre typique [kW]|1,1|1,5|2,2|3,0|3,7|5,5|7,5|15|22|
-|Sortie d'arbre typique à 240 V [HP]|1,5|2,0|2,9|4,0|4,9|7,5|10|20|30|
-|Protection nominale IP20/châssis|A3|–|–|–|–|–|–|–|–|
-|Protection nominale IP21/Type 1|–|B1|B1|B1|B1|B1|B2|C1|C2|
-|Protection nominale IP55/Type 12|A5|B1|B1|B1|B1|B1|B2|C1|C2|
-|Protection nominale IP66/NEMA 4X|A5|B1|B1|B1|B1|B1|B2|C1|C2|
-|**Courant de sortie**||||||||||
-|Continu (3 x 200-240 V) [A]|6,6|7,5|10,6|12,5|16,7|24,2|30,8|59,4|88|
-|Intermittent (3 x 200-240 V) [A]|7,3|8,3|11,7|13,8|18,4|26,6|33,4|65,3|96,8|
-|kVA continu à 208 V [kVA]|2,4|2,7|3,8|4,5|6,0|8,7|11,1|21,4|31,7|
-|**Courant d'entrée maximal**||||||||||
-|Continu (1 x 200-240 V) [A]|12,5|15|20,5|24|32|46|59|111|172|
-|Intermittent (1 x 200-240 V) [A]|13,8|16,5|22,6|26,4|35,2|50,6|64,9|122,1|189,2|
-|Fusibles d'entrée max. [A]|20|30|40|40|60|80|100|150|200|
-|**Spécifications supplémentaires**||||||||||
-|Section max. de câble (secteur, moteur, frein)<br>[mm<sup>2</sup>(AWG)]||0,|2–4 (4–1|0)||10 (7)|35 (2)|50 (1/0)|95 (4/0)|
-|Section max. de câble pour secteur avec sectionneur<br>[mm2 (AWG)]|5,26<br>(10)|16 (6)|16 (6)|16 (6)|16 (6)|16 (6)|25 (3)|50 (1/0)|2 x 50 (2<br>x 1/0)<sup>9) 10)</sup>|
-|Section max. de câble pour secteur sans sectionneur<br>[mm2 (AWG)]|5,26<br>(10)|16 (6)|16 (6)|16 (6)|16 (6)|16 (6)|25 (3)|50 (1/0)|95 (4/0)|
-|Température nominale d'isolation du câble [°C (°F)]|75<br>(167)|75<br>(167)|75<br>(167)|75<br>(167)|75<br>(167)|75 (167)|75 (167)|75 (167)|75 (167)|
-|Perte de puissance estimée<sup>3)</sup>à charge nominale max.<br>[W]<sup>4)</sup>|44|30|44|60|74|110|150|300|440|
-|Rendement<sup>5)</sup>|0,98|0,98|0,98|0,98|0,98|0,98|0,98|0,98|0,98|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th><strong>P1K1</strong></th><th><strong>P1K5</strong></th><th><strong>P2K2</strong></th><th><strong>P3K0</strong></th><th><strong>P3K7</strong></th><th><strong>P5K5</strong></th><th><strong>P7K5</strong></th><th><strong>P15K</strong></th><th><strong>P22K</strong></th></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td>1,1</td><td>1,5</td><td>2,2</td><td>3,0</td><td>3,7</td><td>5,5</td><td>7,5</td><td>15</td><td>22</td></tr>
+<tr><td>Sortie d'arbre typique à 240 V [HP]</td><td>1,5</td><td>2,0</td><td>2,9</td><td>4,0</td><td>4,9</td><td>7,5</td><td>10</td><td>20</td><td>30</td></tr>
+<tr><td>Protection nominale IP20/châssis</td><td>A3</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Protection nominale IP21/Type 1</td><td>–</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B2</td><td>C1</td><td>C2</td></tr>
+<tr><td>Protection nominale IP55/Type 12</td><td>A5</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B2</td><td>C1</td><td>C2</td></tr>
+<tr><td>Protection nominale IP66/NEMA 4X</td><td>A5</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B1</td><td>B2</td><td>C1</td><td>C2</td></tr>
+<tr><td colspan="10"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>6,6</td><td>7,5</td><td>10,6</td><td>12,5</td><td>16,7</td><td>24,2</td><td>30,8</td><td>59,4</td><td>88</td></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>7,3</td><td>8,3</td><td>11,7</td><td>13,8</td><td>18,4</td><td>26,6</td><td>33,4</td><td>65,3</td><td>96,8</td></tr>
+<tr><td>kVA continu à 208 V [kVA]</td><td>2,4</td><td>2,7</td><td>3,8</td><td>4,5</td><td>6,0</td><td>8,7</td><td>11,1</td><td>21,4</td><td>31,7</td></tr>
+<tr><td colspan="10"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (1 x 200-240 V) [A]</td><td>12,5</td><td>15</td><td>20,5</td><td>24</td><td>32</td><td>46</td><td>59</td><td>111</td><td>172</td></tr>
+<tr><td>Intermittent (1 x 200-240 V) [A]</td><td>13,8</td><td>16,5</td><td>22,6</td><td>26,4</td><td>35,2</td><td>50,6</td><td>64,9</td><td>122,1</td><td>189,2</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td>20</td><td>30</td><td>40</td><td>40</td><td>60</td><td>80</td><td>100</td><td>150</td><td>200</td></tr>
+<tr><td colspan="10"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. de câble (secteur, moteur, frein)<br>[mm<sup>2</sup> (AWG)]</td><td colspan="5">0,2–4 (4–10)</td><td>10 (7)</td><td>35 (2)</td><td>50 (1/0)</td><td>95 (4/0)</td></tr>
+<tr><td>Section max. de câble pour secteur avec sectionneur [mm2 (AWG)]</td><td>5,26 (10)</td><td>16 (6)</td><td>16 (6)</td><td>16 (6)</td><td>16 (6)</td><td>16 (6)</td><td>25 (3)</td><td>50 (1/0)</td><td>2 x 50 (2 x 1/0)<sup>9) 10)</sup></td></tr>
+<tr><td>Section max. de câble pour secteur sans sectionneur [mm2 (AWG)]</td><td>5,26 (10)</td><td>16 (6)</td><td>16 (6)</td><td>16 (6)</td><td>16 (6)</td><td>16 (6)</td><td>25 (3)</td><td>50 (1/0)</td><td>95 (4/0)</td></tr>
+<tr><td>Température nominale d'isolation du câble [°C (°F)]</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup> à charge nominale max. [W]<sup>4)</sup></td><td>44</td><td>30</td><td>44</td><td>60</td><td>74</td><td>110</td><td>150</td><td>300</td><td>440</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+</table>
+</div>
 
 **Tableau 8.1 Alimentation secteur 1 x 200-240 V CA - Surcharge normale de 110 % pendant 1 minute, P1K1-P22K**
 
 ### 8.1.2 Alimentation secteur 3 x 200-240 V CA
 
-|**Désignation du type**|**PK2**|**5**|**PK3**|**7**|**PK5**|**5**|**PK75**|
-|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO<br>NO|
-|Sortie d'arbre typique [kW]|0,2|5|0,3|7|0,55||0,75|
-|Sortie d'arbre typique à 208 V [HP]|0,3|4|0,5||0,75||1|
-|Protection nominale IP20/châssis<sup>6)</sup><br>Protection nominale IP21/Type 1|A2||A2||A2||A2|
-|Protection nominale IP55/Type 12<br>Protection nominale IP66/NEMA 4X|A4/|A5|A4/A|5|A4/A|5|A4/A5|
-|**Courant de sortie**||||||||
-|Continu (3 x 200-240 V) [A]|1,8||2,4||3,5||4,6|
-|Intermittent (3 x 200-240 V) [A]|2,7|2,0|3,6|2,6|5,3|3,9|6,9<br>5,1|
-|kVA continu à 208 V [kVA]|0,6|5|0,8|6|1,26||1,66|
-|**Courant d'entrée maximal**||||||||
-|Continu (3 x 200-240 V) [A]|1,6||2,2||3,2||4,1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>PK25</strong></th><th colspan="2"><strong>PK37</strong></th><th colspan="2"><strong>PK55</strong></th><th colspan="2"><strong>PK75</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td colspan="2">0,25</td><td colspan="2">0,37</td><td colspan="2">0,55</td><td colspan="2">0,75</td></tr>
+<tr><td>Sortie d'arbre typique à 208 V [HP]</td><td colspan="2">0,34</td><td colspan="2">0,5</td><td colspan="2">0,75</td><td colspan="2">1</td></tr>
+<tr><td>Protection nominale IP20/châssis<sup>6)</sup><br>Protection nominale IP21/Type 1</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A2</td></tr>
+<tr><td>Protection nominale IP55/Type 12<br>Protection nominale IP66/NEMA 4X</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td></tr>
+<tr><td colspan="9"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td colspan="2">1,8</td><td colspan="2">2,4</td><td colspan="2">3,5</td><td colspan="2">4,6</td></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>2,7</td><td>2,0</td><td>3,6</td><td>2,6</td><td>5,3</td><td>3,9</td><td>6,9</td><td>5,1</td></tr>
+<tr><td>kVA continu à 208 V [kVA]</td><td colspan="2">0,65</td><td colspan="2">0,86</td><td colspan="2">1,26</td><td colspan="2">1,66</td></tr>
+<tr><td colspan="9"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td colspan="2">1,6</td><td colspan="2">2,2</td><td colspan="2">3,2</td><td colspan="2">4,1</td></tr>
+</table>
+</div>
 
 <span id="page-58"></span>
 
-|**Désignation du type**|**PK25**|**PK37**|**PK55**|**PK75**|
-|---|---|---|---|---|
-|Intermittent (3 x 200-240 V) [A]|2,4<br>1,8|3,3<br>2,4|4,8<br>3,5|6,2<br>4,5|
-|Fusibles d'entrée max. [A]|10|10|10|10|
-|**Spécifications supplémentaires**|||||
-|Section max. de câble<sup>2)</sup>pour secteur, moteur, frein et<br>répartition de la charge [mm<sup>2</sup>(AWG)]||4, 4, 4 (12<br>(minimum|, 12, 12)<br>0,2 (24))||
-|Section max. de câble<sup>2)</sup>pour sectionneur [mm<sup>2</sup>(AWG)]||6, 4, 4 (10|, 12, 12)||
-|Perte de puissance estimée<sup>3)</sup>à charge nominale max. [W<br>(HP)]<sup>4)</sup>|21 (0,03)|29 (0,04)|42 (0,06)|54 (0,07)|
-|Rendement<sup>5)</sup>|0,94|0,94|0,95|0,95|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>PK25</strong></th><th colspan="2"><strong>PK37</strong></th><th colspan="2"><strong>PK55</strong></th><th colspan="2"><strong>PK75</strong></th></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>2,4</td><td>1,8</td><td>3,3</td><td>2,4</td><td>4,8</td><td>3,5</td><td>6,2</td><td>4,5</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">10</td><td colspan="2">10</td><td colspan="2">10</td><td colspan="2">10</td></tr>
+<tr><td colspan="9"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="8">4, 4, 4 (12, 12, 12)<br>(minimum 0,2 (24))</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="8">6, 4, 4 (10, 12, 12)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup> à charge nominale max. [W (HP)]<sup>4)</sup></td><td colspan="2">21 (0,03)</td><td colspan="2">29 (0,04)</td><td colspan="2">42 (0,06)</td><td colspan="2">54 (0,07)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,94</td><td colspan="2">0,94</td><td colspan="2">0,95</td><td colspan="2">0,95</td></tr>
+</table>
+</div>
 
 **Tableau 8.2 Alimentation secteur 3 x 200-240 V CA, PK25-PK75**
 
-|**Désignation du type**|**P1K**|**1**|**P1**|**K5**|**P2**|**K2**|**P3**|**K0**|**P3K7**|
-|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO<br>NO|
-|Sortie d'arbre typique [kW]|1,1||1,|5|2,|2|3,|0|3,7|
-|Sortie d'arbre typique à 208 V [HP]|1,5||2||3||4||5|
-|Protection nominale IP20/châssis<sup>6)</sup><br>Protection nominale IP21/Type 1|A2||A|2|A|2|A|3|A3|
-|Protection nominale IP55/Type 12<br>|A4/|A5|A4/|A5|A4/|A5|A|5|A5|
-|Protection nominale IP66/NEMA 4X||||||||||
-|**Courant de sortie**||||||||||
-|Continu (3 x 200-240 V) [A]|6,6||7,|5|10|,6|12|,5|16,7|
-|Intermittent (3 x 200-240 V) [A]|9,9|7,3|11,3|8,3|15,9|11,7|18,8|13,8|25<br>18,4|
-|kVA continu à 208 V [kVA]|2,3|8|2,7|0|3,8|2|4,5|0|6,00|
-|**Courant d'entrée maximal**||||||||||
-|Continu (3 x 200-240 V) [A]|5,9||6,|8|9,|5|11|,3|15,0|
-|Intermittent (3 x 200-240 V) [A]|8,9|6,5|10,2|7,5|14,3|10,5|17,0|12,4|22,5<br>16,5|
-|Fusibles d'entrée max. [A]|20||2|0|2|0|3|2|32|
-|**Spécifications supplémentaires**||||||||||
-|Section max. de câble<sup>2)</sup>pour secteur, moteur, frein et<br>répartition de la charge [mm<sup>2</sup>(AWG)]||||4,<br>(m|4, 4 (12,<br>inimum|12, 12)<br>0,2 (24))||||
-|Section max. de câble<sup>2)</sup>pour sectionneur<br>[mm<sup>2</sup>] ([AWG])||||6,|4, 4 (10,|12, 12)||||
-|Perte de puissance estimée<sup>3)</sup>à charge nominale max.<br>[W (HP)]<sup>4)</sup>|63 (0|,09)|82 (0|,11)|116 (|0,16)|155 (|0,21)|185 (0,25)|
-|Rendement<sup>5)</sup>|0,9|6|0,9|6|0,9|6|0,9|6|0,96|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P1K1</strong></th><th colspan="2"><strong>P1K5</strong></th><th colspan="2"><strong>P2K2</strong></th><th colspan="2"><strong>P3K0</strong></th><th colspan="2"><strong>P3K7</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td colspan="2">1,1</td><td colspan="2">1,5</td><td colspan="2">2,2</td><td colspan="2">3,0</td><td colspan="2">3,7</td></tr>
+<tr><td>Sortie d'arbre typique à 208 V [HP]</td><td colspan="2">1,5</td><td colspan="2">2</td><td colspan="2">3</td><td colspan="2">4</td><td colspan="2">5</td></tr>
+<tr><td>Protection nominale IP20/châssis<sup>6)</sup><br>Protection nominale IP21/Type 1</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A3</td><td colspan="2">A3</td></tr>
+<tr><td>Protection nominale IP55/Type 12<br>Protection nominale IP66/NEMA 4X</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A5</td><td colspan="2">A5</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td colspan="2">6,6</td><td colspan="2">7,5</td><td colspan="2">10,6</td><td colspan="2">12,5</td><td colspan="2">16,7</td></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>9,9</td><td>7,3</td><td>11,3</td><td>8,3</td><td>15,9</td><td>11,7</td><td>18,8</td><td>13,8</td><td>25</td><td>18,4</td></tr>
+<tr><td>kVA continu à 208 V [kVA]</td><td colspan="2">2,38</td><td colspan="2">2,70</td><td colspan="2">3,82</td><td colspan="2">4,50</td><td colspan="2">6,00</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td colspan="2">5,9</td><td colspan="2">6,8</td><td colspan="2">9,5</td><td colspan="2">11,3</td><td colspan="2">15,0</td></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>8,9</td><td>6,5</td><td>10,2</td><td>7,5</td><td>14,3</td><td>10,5</td><td>17,0</td><td>12,4</td><td>22,5</td><td>16,5</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">20</td><td colspan="2">20</td><td colspan="2">20</td><td colspan="2">32</td><td colspan="2">32</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="10">4, 4, 4 (12, 12, 12)<br>(minimum 0,2 (24))</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur<br>[mm<sup>2</sup>] ([AWG])</td><td colspan="10">6, 4, 4 (10, 12, 12)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup> à charge nominale max. [W (HP)]<sup>4)</sup></td><td colspan="2">63 (0,09)</td><td colspan="2">82 (0,11)</td><td colspan="2">116 (0,16)</td><td colspan="2">155 (0,21)</td><td colspan="2">185 (0,25)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td></tr>
+</table>
+</div>
 
 **Tableau 8.3 Alimentation secteur 3 x 200-240 V CA, P1K1-P3K7**
 
-|**Désignation du type**|**P5**|**K5**|**P7**|**K5**|**P1**|**1K**|**P1**|**5K**|
-|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique [kW]|3,7|5,5|5,5|7,5|7,5|11|11|15|
-|Sortie d'arbre typique à 208 V [HP]|5,0|7,5|7,5|10|10|15|15|20|
-|IP20/Châssis<sup>7)</sup>|B|3|B|3|B|3|B|4|
-|Protection nominale IP21/Type 1<br>Protection nominale IP55/Type 12<br>Protection nominale IP66/NEMA 4X|B|1|B|1|B|1|B|2|
-|**Courant de sortie**|||||||||
-|Continu (3 x 200-240 V) [A]|16,7|24,2|24,2|30,8|30,8|46,2|46,2|59,4|
-|Intermittent (3 x 200-240 V) [A]|26,7|26,6|38,7|33,9|49,3|50,8|73,9|65,3|
-|kVA continu à 208 V [kVA]|6,0|8,7|8,7|11,1|11,1|16,6|16,6|21,4|
-|<br>**Courant d'entrée maximal**|||||||||
-|Continu (3 x 200-240 V) [A]|15,0|22,0|22,0|28,0|28,0|42,0|42,0|54,0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P5K5</strong></th><th colspan="2"><strong>P7K5</strong></th><th colspan="2"><strong>P11K</strong></th><th colspan="2"><strong>P15K</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td>3,7</td><td>5,5</td><td>5,5</td><td>7,5</td><td>7,5</td><td>11</td><td>11</td><td>15</td></tr>
+<tr><td>Sortie d'arbre typique à 208 V [HP]</td><td>5,0</td><td>7,5</td><td>7,5</td><td>10</td><td>10</td><td>15</td><td>15</td><td>20</td></tr>
+<tr><td>IP20/Châssis<sup>7)</sup></td><td colspan="2">B3</td><td colspan="2">B3</td><td colspan="2">B3</td><td colspan="2">B4</td></tr>
+<tr><td>Protection nominale IP21/Type 1<br>Protection nominale IP55/Type 12<br>Protection nominale IP66/NEMA 4X</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B2</td></tr>
+<tr><td colspan="9"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>16,7</td><td>24,2</td><td>24,2</td><td>30,8</td><td>30,8</td><td>46,2</td><td>46,2</td><td>59,4</td></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>26,7</td><td>26,6</td><td>38,7</td><td>33,9</td><td>49,3</td><td>50,8</td><td>73,9</td><td>65,3</td></tr>
+<tr><td>kVA continu à 208 V [kVA]</td><td>6,0</td><td>8,7</td><td>8,7</td><td>11,1</td><td>11,1</td><td>16,6</td><td>16,6</td><td>21,4</td></tr>
+<tr><td colspan="9"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>15,0</td><td>22,0</td><td>22,0</td><td>28,0</td><td>28,0</td><td>42,0</td><td>42,0</td><td>54,0</td></tr>
+</table>
+</div>
 
 <span id="page-59"></span>
 
-|**Désignation du type**|**P5**|**K5**|**P7**|**K5**|**P**|**11K**|**P1**|**5K**|
-|---|---|---|---|---|---|---|---|---|
-|Intermittent (3 x 200-240 V) [A]|24,0|24,2|35,2|30,8|44,8|46,2|67,2|59,4|
-|Fusibles d'entrée max. [A]|6|3|6|3||63||80|
-|**Spécifications supplémentaires**|||||||||
-|IP20, section max. de câble<sup>2)</sup>pour secteur, frein,<br>moteur et répartition de la charge [mm<sup>2</sup>(AWG)]|10, 10, –|(8, 8, –)|10, 10, –|(8, 8, –)|10, 10,|– (8, 8, –)|35, –, –|(2, –, –)|
-|Protection nominale IP21, section max. de câble<sup>2)</sup><br>pour secteur, frein et répartition de la charge [mm<sup>2</sup><br>(AWG)]|16, 10, 16|(6, 8, 6)|16, 10, 1|6 (6, 8, 6)|16, 10, 1|6 (6, 8, 6)|35, –, –|(2, –, –)|
-|Protection nominale IP21, section max. de câble<sup>2)</sup><br>pour moteur<br>[mm<sup>2</sup>(AWG)]|10, 10, –|(8, 8, –)|10, 10, –|(8, 8, –)|10, 10,|– (8, 8, –)|35, 25, 2|5 (2, 4, 4)|
-|Section max. de câble<sup>2)</sup>pour sectionneur<br>[mm<sup>2</sup>(AWG)]|||16, 10, 10|(6, 8, 8)|||35|(2)|
-|Perte de puissance estimée<sup>3)</sup>à charge nominale max.<br>[W (HP)]<sup>4)</sup>|239 (0,33)|310 (0,42)|239<br>(0,33)|310<br>(0,42)|371<br>(0,51)|514 (0,7)|463<br>(0,63)|602<br>(0,82)|
-|Rendement<sup>5)</sup>|0,|96|0,|96|0|,96|0|,96|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P5K5</strong></th><th colspan="2"><strong>P7K5</strong></th><th colspan="2"><strong>P11K</strong></th><th colspan="2"><strong>P15K</strong></th></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>24,0</td><td>24,2</td><td>35,2</td><td>30,8</td><td>44,8</td><td>46,2</td><td>67,2</td><td>59,4</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">63</td><td colspan="2">63</td><td colspan="2">63</td><td colspan="2">80</td></tr>
+<tr><td colspan="9"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>IP20, section max. de câble<sup>2)</sup> pour secteur, frein, moteur et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="2">10, 10, – (8, 8, –)</td><td colspan="2">10, 10, – (8, 8, –)</td><td colspan="2">10, 10, – (8, 8, –)</td><td colspan="2">35, –, – (2, –, –)</td></tr>
+<tr><td>Protection nominale IP21, section max. de câble<sup>2)</sup> pour secteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="2">16, 10, 16 (6, 8, 6)</td><td colspan="2">16, 10, 16 (6, 8, 6)</td><td colspan="2">16, 10, 16 (6, 8, 6)</td><td colspan="2">35, –, – (2, –, –)</td></tr>
+<tr><td>Protection nominale IP21, section max. de câble<sup>2)</sup> pour moteur<br>[mm<sup>2</sup> (AWG)]</td><td colspan="2">10, 10, – (8, 8, –)</td><td colspan="2">10, 10, – (8, 8, –)</td><td colspan="2">10, 10, – (8, 8, –)</td><td colspan="2">35, 25, 25 (2, 4, 4)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur<br>[mm<sup>2</sup> (AWG)]</td><td colspan="6">16, 10, 10 (6, 8, 8)</td><td colspan="2">35 (2)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup> à charge nominale max. [W (HP)]<sup>4)</sup></td><td>239 (0,33)</td><td>310 (0,42)</td><td>239 (0,33)</td><td>310 (0,42)</td><td>371 (0,51)</td><td>514 (0,7)</td><td>463 (0,63)</td><td>602 (0,82)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td></tr>
+</table>
+</div>
 
 **Tableau 8.4 Alimentation secteur 3 x 200-240 V CA, P5K5-P15K**
 
-|**Désignation du type**|**P1**|**8K**|**P2**|**2K**|**P3**|**0K**|**P3**|**7K**|**P4**|**5K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique [kW]|15|18,5|18,5|22|22|30|30|37|37|45|
-|Sortie d'arbre typique à 208 V [HP]|20|25|25|30|30|40|40|50|50|60|
-|Protection nominale IP20/châssis<sup>7)</sup>|B|4|C|3|C|3|C|4|C|4|
-|Protection nominale IP21/Type 1<br>Protection nominale IP55/Type 12|C|1|C|1|C|1|C|2|C|2|
-|Protection nominale IP66/NEMA 4X|||||||||||
-|**Courant de sortie**|||||||||||
-|Continu (3 x 200-240 V) [A]|59,4|74,8|74,8|88,0|88,0|115|115|143|143|170|
-|Intermittent (3 x 200-240 V) [A]|89,1|82,3|112|96,8|132|127|173|157|215|187|
-|kVA continu à 208 V [kVA]|21,4|26,9|26,9|31,7|31,7|41,4|41,4|51,5|51,5|61,2|
-|**Courant d'entrée maximal**|||||||||||
-|Continu (3 x 200-240 V) [A]|54,0|68,0|68,0|80,0|80,0|104|104|130|130|154,0|
-|Intermittent (3 x 200-240 V) [A]|81,0|74,8|102|88,0|120|114|156|143|195|169,0|
-|Fusibles d'entrée max. [A]|1|25|12|5|16|0|20|0|2|50|
-|**Spécifications supplémentaires**|||||||||||
-|Protection nominale IP20, section max. de<br>câble pour secteur, frein, moteur et<br>répartition de la charge<br>[mm<sup>2</sup>(AWG)]|35|(2)|50|(1)|50|(1)|150 (30|0 MCM)|150 (30|0 MCM)|
-|Protections nominales IP21, IP55, IP66,<br>section max. de câble pour secteur et<br>moteur [mm<sup>2</sup>(AWG)]|50|(1)|50|(1)|50|(1)|150 (30|0 MCM)|150 (30|0 MCM)|
-|Protections nominales IP21, IP55, IP66,<br>section max. de câble pour frein et<br>répartition de la charge [mm<sup>2</sup>(AWG)]|50|(1)|50|(1)|50|(1)|95 (|3/0)|95 (|3/0)|
-|Section max. de câble<sup>2)</sup>pour sectionneur<br>[mm<sup>2</sup>(AWG)]|||50, 35<br>(1, 2|, 35<br>, 2)|||95, 7<br>(3/0, 2/|0, 70<br>0, 2/0)|185, 1<br>(350 M<br>MCM|50, 120<br>CM, 300<br>, 4/0)|
-|Perte de puissance estimée<sup>3)</sup>à charge|624|737 (1)|740 (1)|845|874|1140|1143|1353|1400 (19)|1636 (22)|
-|nominale max. [W (HP)]<sup>4)</sup>|(0,85)|||(1,2)|(1,2)|(1,6)|(1,6)|(1,8)|,|,|
-|Rendement<sup>5)</sup>|0,|96|0,|97|0,9|7|0,9|7|0,|97|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P18K</strong></th><th colspan="2"><strong>P22K</strong></th><th colspan="2"><strong>P30K</strong></th><th colspan="2"><strong>P37K</strong></th><th colspan="2"><strong>P45K</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td>15</td><td>18,5</td><td>18,5</td><td>22</td><td>22</td><td>30</td><td>30</td><td>37</td><td>37</td><td>45</td></tr>
+<tr><td>Sortie d'arbre typique à 208 V [HP]</td><td>20</td><td>25</td><td>25</td><td>30</td><td>30</td><td>40</td><td>40</td><td>50</td><td>50</td><td>60</td></tr>
+<tr><td>Protection nominale IP20/châssis<sup>7)</sup></td><td colspan="2">B4</td><td colspan="2">C3</td><td colspan="2">C3</td><td colspan="2">C4</td><td colspan="2">C4</td></tr>
+<tr><td>Protection nominale IP21/Type 1<br>Protection nominale IP55/Type 12 Protection nominale IP66/NEMA 4X</td><td colspan="2">C1</td><td colspan="2">C1</td><td colspan="2">C1</td><td colspan="2">C2</td><td colspan="2">C2</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>59,4</td><td>74,8</td><td>74,8</td><td>88,0</td><td>88,0</td><td>115</td><td>115</td><td>143</td><td>143</td><td>170</td></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>89,1</td><td>82,3</td><td>112</td><td>96,8</td><td>132</td><td>127</td><td>173</td><td>157</td><td>215</td><td>187</td></tr>
+<tr><td>kVA continu à 208 V [kVA]</td><td>21,4</td><td>26,9</td><td>26,9</td><td>31,7</td><td>31,7</td><td>41,4</td><td>41,4</td><td>51,5</td><td>51,5</td><td>61,2</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>54,0</td><td>68,0</td><td>68,0</td><td>80,0</td><td>80,0</td><td>104</td><td>104</td><td>130</td><td>130</td><td>154,0</td></tr>
+<tr><td>Intermittent (3 x 200-240 V) [A]</td><td>81,0</td><td>74,8</td><td>102</td><td>88,0</td><td>120</td><td>114</td><td>156</td><td>143</td><td>195</td><td>169,0</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">125</td><td colspan="2">125</td><td colspan="2">160</td><td colspan="2">200</td><td colspan="2">250</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Protection nominale IP20, section max. de câble pour secteur, frein, moteur et répartition de la charge<br>[mm<sup>2</sup> (AWG)]</td><td colspan="2">35 (2)</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">150 (300 MCM)</td><td colspan="2">150 (300 MCM)</td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble pour secteur et moteur [mm<sup>2</sup> (AWG)]</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">150 (300 MCM)</td><td colspan="2">150 (300 MCM)</td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble pour frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">95 (3/0)</td><td colspan="2">95 (3/0)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="6">50, 35, 35<br>(1, 2, 2)</td><td colspan="2">95, 70, 70 (3/0, 2/0, 2/0)</td><td colspan="2">185, 150, 120 (350 MCM, 300 MCM, 4/0)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup> à charge nominale max. [W (HP)]<sup>4)</sup></td><td>624 (0,85)</td><td>737 (1)</td><td>740 (1)</td><td>845 (1,2)</td><td>874 (1,2)</td><td>1140 (1,6)</td><td>1143 (1,6)</td><td>1353 (1,8)</td><td>1400 (1,9)</td><td>1636 (2,2)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,96</td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td></tr>
+</table>
+</div>
 
 **Tableau 8.5 Alimentation secteur 3 x 200-240 V CA, P18K-P45K**
 
@@ -145,186 +163,204 @@
 
 ### 8.1.3 Alimentation secteur 1 x 380-480 V CA
 
-|**Désignation du type**|**P7K5**|**P11K**|**P18K**|**P37K**|
-|---|---|---|---|---|
-|Sortie d'arbre typique [kW]|7,5|11|18,5|37|
-|Sortie d'arbre typique à 240 V [HP]|10|15|25|50|
-|Protection nominale IP21/Type 1|B1|B2|C1|C2|
-|Protection nominale IP55/Type 12|B1|B2|C1|C2|
-|Protection nominale IP66/NEMA 4X|B1|B2|C1|C2|
-|**Courant de sortie**|||||
-|Continu (3 x 380-440 V) [A]|16|24|37,5|73|
-|Intermittent (3 x 380-440 V) [A]|17,6|26,4|41,2|80,3|
-|Continu (3 x 441-480 V) [A]|14,5|21|34|65|
-|Intermittent (3 x 441-480 V) [A]|15,4|23,1|37,4|71,5|
-|kVA continu à 400 V [kVA]|11,0|16,6|26|50,6|
-|kVA continu à 460 V [kVA]|11,6|16,7|27,1|51,8|
-|**Courant d'entrée maximal**|||||
-|Continu (1 x 380-440 V) [A]|33|48|78|151|
-|Intermittent (1 x 380-440 V) [A]|36|53|85,5|166|
-|Continu (1 x 441-480 V) [A]|30|41|72|135|
-|Intermittent (1 x 441-480 V) [A]|33|46|79,2|148|
-|Fusibles d'entrée max. [A]|63|80|160|250|
-|**Spécifications supplémentaires**|||||
-|Section max. du câble pour secteur, moteur et frein<br>[mm<sup>2</sup>(AWG)]|10 (7)|35 (2)|50 (1/0)|120 (4/0)|
-|Perte de puissance estimée<sup>3)</sup>à charge nominale max. [W (HP)]<sup>4)</sup>|300 (0,41)|440 (0,6)|740 (1)|1480 (2)|
-|Rendement<sup>5)</sup>|0,96|0,96|0,96|0,96|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th><strong>P7K5</strong></th><th><strong>P11K</strong></th><th><strong>P18K</strong></th><th><strong>P37K</strong></th></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td>7,5</td><td>11</td><td>18,5</td><td>37</td></tr>
+<tr><td>Sortie d'arbre typique à 240 V [HP]</td><td>10</td><td>15</td><td>25</td><td>50</td></tr>
+<tr><td>Protection nominale IP21/Type 1</td><td>B1</td><td>B2</td><td>C1</td><td>C2</td></tr>
+<tr><td>Protection nominale IP55/Type 12</td><td>B1</td><td>B2</td><td>C1</td><td>C2</td></tr>
+<tr><td>Protection nominale IP66/NEMA 4X</td><td>B1</td><td>B2</td><td>C1</td><td>C2</td></tr>
+<tr><td colspan="5"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>16</td><td>24</td><td>37,5</td><td>73</td></tr>
+<tr><td>Intermittent (3 x 380-440 V) [A]</td><td>17,6</td><td>26,4</td><td>41,2</td><td>80,3</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>14,5</td><td>21</td><td>34</td><td>65</td></tr>
+<tr><td>Intermittent (3 x 441-480 V) [A]</td><td>15,4</td><td>23,1</td><td>37,4</td><td>71,5</td></tr>
+<tr><td>kVA continu à 400 V [kVA]</td><td>11,0</td><td>16,6</td><td>26</td><td>50,6</td></tr>
+<tr><td>kVA continu à 460 V [kVA]</td><td>11,6</td><td>16,7</td><td>27,1</td><td>51,8</td></tr>
+<tr><td colspan="5"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (1 x 380-440 V) [A]</td><td>33</td><td>48</td><td>78</td><td>151</td></tr>
+<tr><td>Intermittent (1 x 380-440 V) [A]</td><td>36</td><td>53</td><td>85,5</td><td>166</td></tr>
+<tr><td>Continu (1 x 441-480 V) [A]</td><td>30</td><td>41</td><td>72</td><td>135</td></tr>
+<tr><td>Intermittent (1 x 441-480 V) [A]</td><td>33</td><td>46</td><td>79,2</td><td>148</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td>63</td><td>80</td><td>160</td><td>250</td></tr>
+<tr><td colspan="5"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. du câble pour secteur, moteur et frein<br>[mm<sup>2</sup> (AWG)]</td><td>10 (7)</td><td>35 (2)</td><td>50 (1/0)</td><td>120 (4/0)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup> à charge nominale max. [W (HP)]<sup>4)</sup></td><td>300 (0,41)</td><td>440 (0,6)</td><td>740 (1)</td><td>1480 (2)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td>0,96</td><td>0,96</td><td>0,96</td><td>0,96</td></tr>
+</table>
+</div>
 
 **Tableau 8.6 Alimentation secteur 1 x 380-480 V CA - Surcharge normale 110 % pendant 1 minute, P7K5-P37K**
 
 ### 8.1.4 Alimentation secteur 3 x 380-480 V CA
 
-|**Désignation du type**|**PK37**|**PK55**|**PK7**|**5**|**P1**|**K1**|**P1**|**K5**|
-|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO<br>NO|HO<br>NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique [kW]|0,37|0,55|0,7|5|1,|1|1|,5|
-|Sortie d'arbre typique à 460 V [HP]|0,5|0,75|1,|0|1,|5|2|,0|
-|Protection nominale IP20/châssis<sup>6)</sup>|A2|A2|A2||A|2|A|2|
-|Protection nominale IP55/Type 12<br>|A4/A5|A4/A5|A4/|A5|A4/|A5|A4|/A5|
-|Protection nominale IP66/NEMA 4X<br>**Courant de sortie**|||||||||
-|Continu (3 x 380-440 V) [A]|1,3|1,8|2,|4|3,|0|4|,1|
-|Intermittent (3 x 380-440 V) [A]|2,0<br>1,4|2,7<br>2,0|3,6|2,6|4,5|3,3|6,2|4,5|
-|Continu (3 x 441-480 V) [A]|1,2|1,6|2,|1|2,|7|3|,4|
-|Intermittent (3 x 441-480 V) [A]|1,8<br>1,3|2,4<br>1,8|3,2|2,3|4,1|3,0|5,1|3,7|
-|kVA continu à 400 V [kVA]|0,9|1,3|1,|7|2,|1|2|,8|
-|kVA continu à 460 V [kVA]|0,9|1,3|1,|7|2,|4|2|,7|
-|<br>**Courant d'entrée maximal**|||||||||
-|Continu (3 x 380-440 V) [A]|1,2|1,6|2,|2|2,|7|3|,7|
-|Intermittent (3 x 380-440 V) [A]|1,8<br>1,3|2,4<br>1,8|3,3|2,4|4,1|3,0|5,6|4,1|
-|Continu (3 x 441-480 V) [A]|1,0|1,4|1,|9|2,|7|3|,1|
-|Intermittent (3 x 441-480 V) [A]|1,5<br>1,1|2,1<br>1,5|2,9|2,1|4,1|3,0|4,7|3,4|
-|Fusibles d'entrée max. [A]|10|10|10||1|0|1|0|
-|**Spécifications supplémentaires**|||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>PK37</strong></th><th colspan="2"><strong>PK55</strong></th><th colspan="2"><strong>PK75</strong></th><th colspan="2"><strong>P1K1</strong></th><th colspan="2"><strong>P1K5</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td colspan="2">0,37</td><td colspan="2">0,55</td><td colspan="2">0,75</td><td colspan="2">1,1</td><td colspan="2">1,5</td></tr>
+<tr><td>Sortie d'arbre typique à 460 V [HP]</td><td colspan="2">0,5</td><td colspan="2">0,75</td><td colspan="2">1,0</td><td colspan="2">1,5</td><td colspan="2">2,0</td></tr>
+<tr><td>Protection nominale IP20/châssis<sup>6)</sup></td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A2</td></tr>
+<tr><td>Protection nominale IP55/Type 12 Protection nominale IP66/NEMA 4X</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td colspan="2">1,3</td><td colspan="2">1,8</td><td colspan="2">2,4</td><td colspan="2">3,0</td><td colspan="2">4,1</td></tr>
+<tr><td>Intermittent (3 x 380-440 V) [A]</td><td>2,0</td><td>1,4</td><td>2,7</td><td>2,0</td><td>3,6</td><td>2,6</td><td>4,5</td><td>3,3</td><td>6,2</td><td>4,5</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td colspan="2">1,2</td><td colspan="2">1,6</td><td colspan="2">2,1</td><td colspan="2">2,7</td><td colspan="2">3,4</td></tr>
+<tr><td>Intermittent (3 x 441-480 V) [A]</td><td>1,8</td><td>1,3</td><td>2,4</td><td>1,8</td><td>3,2</td><td>2,3</td><td>4,1</td><td>3,0</td><td>5,1</td><td>3,7</td></tr>
+<tr><td>kVA continu à 400 V [kVA]</td><td colspan="2">0,9</td><td colspan="2">1,3</td><td colspan="2">1,7</td><td colspan="2">2,1</td><td colspan="2">2,8</td></tr>
+<tr><td>kVA continu à 460 V [kVA]</td><td colspan="2">0,9</td><td colspan="2">1,3</td><td colspan="2">1,7</td><td colspan="2">2,4</td><td colspan="2">2,7</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td colspan="2">1,2</td><td colspan="2">1,6</td><td colspan="2">2,2</td><td colspan="2">2,7</td><td colspan="2">3,7</td></tr>
+<tr><td>Intermittent (3 x 380-440 V) [A]</td><td>1,8</td><td>1,3</td><td>2,4</td><td>1,8</td><td>3,3</td><td>2,4</td><td>4,1</td><td>3,0</td><td>5,6</td><td>4,1</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td colspan="2">1,0</td><td colspan="2">1,4</td><td colspan="2">1,9</td><td colspan="2">2,7</td><td colspan="2">3,1</td></tr>
+<tr><td>Intermittent (3 x 441-480 V) [A]</td><td>1,5</td><td>1,1</td><td>2,1</td><td>1,5</td><td>2,9</td><td>2,1</td><td>4,1</td><td>3,0</td><td>4,7</td><td>3,4</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">10</td><td colspan="2">10</td><td colspan="2">10</td><td colspan="2">10</td><td colspan="2">10</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+</table>
+</div>
 
 <span id="page-61"></span>
 
-|**Désignation du type**|**PK37**|**PK55**|**PK75**|**P1K1**|**P1K5**|
-|---|---|---|---|---|---|
-|Protections nominales IP20, IP21,<br>section max. de câble<sup>2)</sup>pour<br>secteur, moteur, frein et répartition|||4, 4, 4 (12, 12, 12)<br>(minimum 0,2 (24))|||
-|de la charge [mm<sup>2</sup>(AWG)]||||||
-|Protections nominales IP55, IP66,<br>section max. de câble<sup>2)</sup>pour<br>secteur, moteur, frein et répartition<br>de la charge [mm<sup>2</sup>(AWG)]|||4, 4, 4 (12, 12, 12)|||
-|Section max. de câble<sup>2)</sup>pour<br>sectionneur [mm<sup>2</sup>(AWG)]|||6, 4, 4 (10, 12, 12)|||
-|Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup>|35 (0,05)|42 (0,06)|46 (0,06)|58 (0,08)|62 (0,08)|
-|Rendement<sup>5)</sup>|0,93|0,95|0,96|0,96|0,97|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th><strong>PK37</strong></th><th><strong>PK55</strong></th><th><strong>PK75</strong></th><th><strong>P1K1</strong></th><th><strong>P1K5</strong></th></tr>
+<tr><td>Protections nominales IP20, IP21, section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="5">4, 4, 4 (12, 12, 12)<br>(minimum 0,2 (24))</td></tr>
+<tr><td>Protections nominales IP55, IP66, section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="5">4, 4, 4 (12, 12, 12)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="5">6, 4, 4 (10, 12, 12)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td>35 (0,05)</td><td>42 (0,06)</td><td>46 (0,06)</td><td>58 (0,08)</td><td>62 (0,08)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td>0,93</td><td>0,95</td><td>0,96</td><td>0,96</td><td>0,97</td></tr>
+</table>
+</div>
 
 **Tableau 8.7 Alimentation secteur 3 x 380-480 V CA, PK37-P1K5**
 
-|**Désignation du type**|**P2K**|**2**|**P3K**|**0**|**P4K**|**0**|**P5K**|**5**|**P7K**|**5**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique [kW]|2,2||3,0||4,0||5,5||7,5||
-|Sortie d'arbre typique à 460 V [HP]|2,9||4,0||5,3||7,5||10||
-|Protection nominale IP20/châssis<sup>6)</sup>|A2||A2||A2||A3||A3||
-|Protection nominale IP55/Type 12<br>|A4/A|5|A4/A|5|A4/A|5|A5||A5||
-|Protection nominale IP66/NEMA 4X|||||||||||
-|**Courant de sortie**|||||||||||
-|Continu (3 x 380-440 V) [A]|5,6||7,2||10||13||16||
-|Intermittent (3 x 380-440 V) [A]|8,4|6,2|10,8|7,9|15,0|11,0|19,5|14,3|24,0|17,6|
-|Continu (3 x 441-480 V) [A]|4,8||6,3||8,2||11||14,5||
-|Intermittent (3 x 441-480 V) [A]|7,2|5,3|9,5|6,9|12,3|9,0|16,5|12,1|21,8|16,0|
-|kVA continu à 400 V [kVA]|3,9||5,0||6,9||9,0||11,0||
-|kVA continu à 460 V [kVA]|3,8||5,0||6,5||8,8||11,6||
-|**Courant d'entrée maximal**|||||||||||
-|Continu (3 x 380-440 V) [A]|5,0||6,5||9,0||11,7||14,4||
-|Intermittent (3 x 380-440 V) [A]|7,5|5,5|9,8|7,2|13,5|9,9|17,6|12,9|21,6|15,8|
-|Continu (3 x 441-480 V) [A]|4,3||5,7||7,4||9,9||13,0||
-|Intermittent (3 x 441-480 V) [A]|6,5|4,7|8,6|6,3|11,1|8,1|14,9|10,9|19,5|14,3|
-|Fusibles d'entrée max. [A]|20||20||20||30||30||
-|**Spécifications supplémentaires**|||||||||||
-|Protections nominales IP20, IP21,<br>section max. de câble<sup>2)</sup>pour<br>secteur, moteur, frein et répartition<br>de la charge [mm<sup>2</sup>(AWG)]|||||4, 4, 4 (12,<br>(minimum|12, 12)<br>0,2 (24))|||||
-|Protections nominales IP55, IP66,<br>section max. de câble<sup>2)</sup>pour<br>secteur, moteur, frein et répartition<br>de la charge [mm<sup>2</sup>(AWG)]|||||4, 4, 4 (12,|12, 12)|||||
-|Section max. de câble<sup>2)</sup>pour<br>sectionneur [mm<sup>2</sup>(AWG)]<br>P d i ié<sup>3)</sup>|||||6, 4, 4 (10,|12, 12)|||||
-|erte e pussance estme<br>à charge nominale max. [W (HP)]<sup>4)</sup>|88 (0,|12)|116 (0,|16)|124 (0,|17)|187 (0,|25)|225 (0,|31)|
-|Rendement<sup>5)</sup>|0,9|7|0,97||0,97||0,97||0,97||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P2K2</strong></th><th colspan="2"><strong>P3K0</strong></th><th colspan="2"><strong>P4K0</strong></th><th colspan="2"><strong>P5K5</strong></th><th colspan="2"><strong>P7K5</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td colspan="2">2,2</td><td colspan="2">3,0</td><td colspan="2">4,0</td><td colspan="2">5,5</td><td colspan="2">7,5</td></tr>
+<tr><td>Sortie d'arbre typique à 460 V [HP]</td><td colspan="2">2,9</td><td colspan="2">4,0</td><td colspan="2">5,3</td><td colspan="2">7,5</td><td colspan="2">10</td></tr>
+<tr><td>Protection nominale IP20/châssis<sup>6)</sup></td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A3</td><td colspan="2">A3</td></tr>
+<tr><td>Protection nominale IP55/Type 12 Protection nominale IP66/NEMA 4X</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A4/A5</td><td colspan="2">A5</td><td colspan="2">A5</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td colspan="2">5,6</td><td colspan="2">7,2</td><td colspan="2">10</td><td colspan="2">13</td><td colspan="2">16</td></tr>
+<tr><td>Intermittent (3 x 380-440 V) [A]</td><td>8,4</td><td>6,2</td><td>10,8</td><td>7,9</td><td>15,0</td><td>11,0</td><td>19,5</td><td>14,3</td><td>24,0</td><td>17,6</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td colspan="2">4,8</td><td colspan="2">6,3</td><td colspan="2">8,2</td><td colspan="2">11</td><td colspan="2">14,5</td></tr>
+<tr><td>Intermittent (3 x 441-480 V) [A]</td><td>7,2</td><td>5,3</td><td>9,5</td><td>6,9</td><td>12,3</td><td>9,0</td><td>16,5</td><td>12,1</td><td>21,8</td><td>16,0</td></tr>
+<tr><td>kVA continu à 400 V [kVA]</td><td colspan="2">3,9</td><td colspan="2">5,0</td><td colspan="2">6,9</td><td colspan="2">9,0</td><td colspan="2">11,0</td></tr>
+<tr><td>kVA continu à 460 V [kVA]</td><td colspan="2">3,8</td><td colspan="2">5,0</td><td colspan="2">6,5</td><td colspan="2">8,8</td><td colspan="2">11,6</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td colspan="2">5,0</td><td colspan="2">6,5</td><td colspan="2">9,0</td><td colspan="2">11,7</td><td colspan="2">14,4</td></tr>
+<tr><td>Intermittent (3 x 380-440 V) [A]</td><td>7,5</td><td>5,5</td><td>9,8</td><td>7,2</td><td>13,5</td><td>9,9</td><td>17,6</td><td>12,9</td><td>21,6</td><td>15,8</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td colspan="2">4,3</td><td colspan="2">5,7</td><td colspan="2">7,4</td><td colspan="2">9,9</td><td colspan="2">13,0</td></tr>
+<tr><td>Intermittent (3 x 441-480 V) [A]</td><td>6,5</td><td>4,7</td><td>8,6</td><td>6,3</td><td>11,1</td><td>8,1</td><td>14,9</td><td>10,9</td><td>19,5</td><td>14,3</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">20</td><td colspan="2">20</td><td colspan="2">20</td><td colspan="2">30</td><td colspan="2">30</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Protections nominales IP20, IP21, section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="10">4, 4, 4 (12, 12, 12)<br>(minimum 0,2 (24))</td></tr>
+<tr><td>Protections nominales IP55, IP66, section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="10">4, 4, 4 (12, 12, 12)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="10">6, 4, 4 (10, 12, 12)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td colspan="2">88 (0,12)</td><td colspan="2">116 (0,16)</td><td colspan="2">124 (0,17)</td><td colspan="2">187 (0,25)</td><td colspan="2">225 (0,31)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td></tr>
+</table>
+</div>
 
 **Tableau 8.8 Alimentation secteur 3 x 380-480 V CA, P2K2-P7K5**
 
 <span id="page-62"></span>
 
-|**Désignation du type**|**P11**|**K**|**P1**|**5K**|**P1**|**8K**|**P2**|**2K**|**P3**|**0K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique [kW]|7,5|11|11|15|15|18,5|22,0|22,0|22,0|30|
-|Sortie d'arbre typique à 460 V [HP]|10|15|15|20|20|25|30|30|30|40|
-|Protection nominale IP20/châssis<sup>7)</sup>|B3||B|3|B|3|B|4||B4|
-|Protection nominale IP21/Type 1|B1||B|1|B|1|B|2|B|2|
-|Protection nominale IP55/Type 12<br>|B1||B|1|B|1|B|2|B|2|
-|Protection nominale IP66/NEMA 4X|||||||||||
-|**Courant de sortie**|||||||||||
-|Continu (3 x 380-440 V) [A]|–|24|24|32|32|37,5|37,5|44|44|61|
-|Intermittent (surcharge pendant 60<br>s) (3 x 380-440 V) [A]|–|26,4|38,4|35,2|51,2|41,3|60|48,4|70,4|67,1|
-|Continu (3 x 441-480 V) [A]|–|21|21|27|27|34|34|40|40|52|
-|Intermittent (surcharge pendant 60<br>s) (3 x 441-480 V) [A]|–|23,1|33,6|29,7|43,2|37,4|54,4|44|64|61,6|
-|kVA continu à 400 V [kVA]|–|16,6|16,6|22,2|22,2|26|26|30,5|30,5|42,3|
-|kVA continu à 460 V [kVA]|–|16,7|16,7|21,5|21,5|27,1|27,1|31,9|31,9|41,4|
-|**Courant d'entrée maximal**|||||||||||
-|Continu (3 x 380-440 V) [A]|–|22|22|29|29|34|34|40|40|55|
-|Intermittent (surcharge pendant 60<br>s) (3 x 380-440 V) [A]|–|24,2|35,2|31,9|46,4|37,4|54,4|44|64|60,5|
-|Continu (3 x 441-480 V) [A]|–|19|19|25|25|31|31|36|36|47|
-|Intermittent (surcharge pendant 60<br>s) (3 x 441-480 V) [A]|–|20,9|30,4|27,5|40|34,1|49,6|39,6|57,6|51,7|
-|Fusibles d'entrée max. [A]|–|63||63||63||63||80|
-|**Spécifications supplémentaires**|||||||||||
-|Protections nominales IP21, IP55,<br>IP66, section max. de câble<sup>2)</sup>pour<br>secteur, frein et répartition de la|||16, 10, 16|(6, 8, 6)||||35, –, –|(2, –, –)||
-|charge [mm<sup>2</sup>(AWG)]|||||||||||
-|Protections nominales IP21, IP55,<br>IP66, section max. de câble<sup>2)</sup>pour<br>moteur [mm<sup>2</sup>(AWG)]|||10, 10,–|(8, 8,–)||||35, 25, 2|5 (2, 4, 4)||
-|Protection nominale IP20, section<br>max. de câble<sup>2)</sup>pour secteur, frein,<br>moteur et répartition de la charge<br>[mm<sup>2</sup>(AWG)]|||10, 10,–|(8, 8,–)||||35, –, –|(2, –, –)||
-|Section max. de câble<sup>2)</sup>pour<br>sectionneur [mm<sup>2</sup>(AWG)]|||||16, 10, 10|(6, 8, 8)|||||
-|Perte de puissance estimée<sup>3)</sup>|291 04|392|291 04|392|379|465|444|525|547|739 1|
-|à charge nominale max. [W (HP)]<sup>4)</sup><br>Rendement<sup>5)</sup>|(,)<br>0,9|(0,53)<br>8|(,)<br>0,9|(0,53)<br>8|(0,52)<br>0,|(0,63)<br>98|(0,61)<br>0,|(0,72)<br>98|(0,75)<br>0,|()<br>98|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P11K</strong></th><th colspan="2"><strong>P15K</strong></th><th colspan="2"><strong>P18K</strong></th><th colspan="2"><strong>P22K</strong></th><th colspan="2"><strong>P30K</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td>7,5</td><td>11</td><td>11</td><td>15</td><td>15</td><td>18,5</td><td>22,0</td><td>22,0</td><td>22,0</td><td>30</td></tr>
+<tr><td>Sortie d'arbre typique à 460 V [HP]</td><td>10</td><td>15</td><td>15</td><td>20</td><td>20</td><td>25</td><td>30</td><td>30</td><td>30</td><td>40</td></tr>
+<tr><td>Protection nominale IP20/châssis<sup>7)</sup></td><td colspan="2">B3</td><td colspan="2">B3</td><td colspan="2">B3</td><td colspan="2">B4</td><td></td><td>B4</td></tr>
+<tr><td>Protection nominale IP21/Type 1</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B2</td><td colspan="2">B2</td></tr>
+<tr><td>Protection nominale IP55/Type 12 Protection nominale IP66/NEMA 4X</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B2</td><td colspan="2">B2</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>–</td><td>24</td><td>24</td><td>32</td><td>32</td><td>37,5</td><td>37,5</td><td>44</td><td>44</td><td>61</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 380-440 V) [A]</td><td>–</td><td>26,4</td><td>38,4</td><td>35,2</td><td>51,2</td><td>41,3</td><td>60</td><td>48,4</td><td>70,4</td><td>67,1</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>–</td><td>21</td><td>21</td><td>27</td><td>27</td><td>34</td><td>34</td><td>40</td><td>40</td><td>52</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 441-480 V) [A]</td><td>–</td><td>23,1</td><td>33,6</td><td>29,7</td><td>43,2</td><td>37,4</td><td>54,4</td><td>44</td><td>64</td><td>61,6</td></tr>
+<tr><td>kVA continu à 400 V [kVA]</td><td>–</td><td>16,6</td><td>16,6</td><td>22,2</td><td>22,2</td><td>26</td><td>26</td><td>30,5</td><td>30,5</td><td>42,3</td></tr>
+<tr><td>kVA continu à 460 V [kVA]</td><td>–</td><td>16,7</td><td>16,7</td><td>21,5</td><td>21,5</td><td>27,1</td><td>27,1</td><td>31,9</td><td>31,9</td><td>41,4</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>–</td><td>22</td><td>22</td><td>29</td><td>29</td><td>34</td><td>34</td><td>40</td><td>40</td><td>55</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 380-440 V) [A]</td><td>–</td><td>24,2</td><td>35,2</td><td>31,9</td><td>46,4</td><td>37,4</td><td>54,4</td><td>44</td><td>64</td><td>60,5</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>–</td><td>19</td><td>19</td><td>25</td><td>25</td><td>31</td><td>31</td><td>36</td><td>36</td><td>47</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 441-480 V) [A]</td><td>–</td><td>20,9</td><td>30,4</td><td>27,5</td><td>40</td><td>34,1</td><td>49,6</td><td>39,6</td><td>57,6</td><td>51,7</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td>–</td><td>63</td><td></td><td>63</td><td></td><td>63</td><td></td><td>63</td><td></td><td>80</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble<sup>2)</sup> pour secteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="6">16, 10, 16 (6, 8, 6)</td><td colspan="4">35, –, – (2, –, –)</td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble<sup>2)</sup> pour moteur [mm<sup>2</sup> (AWG)]</td><td colspan="6">10, 10,– (8, 8,–)</td><td colspan="4">35, 25, 25 (2, 4, 4)</td></tr>
+<tr><td>Protection nominale IP20, section max. de câble<sup>2)</sup> pour secteur, frein, moteur et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="6">10, 10,– (8, 8,–)</td><td colspan="4">35, –, – (2, –, –)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="10">16, 10, 10 (6, 8, 8)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td>291 (0,4)</td><td>392 (0,53)</td><td>291 (0,4)</td><td>392 (0,53)</td><td>379 (0,52)</td><td>465 (0,63)</td><td>444 (0,61)</td><td>525 (0,72)</td><td>547 (0,75)</td><td>739 (1)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td></tr>
+</table>
+</div>
 
 **Tableau 8.9 Alimentation secteur 3 x 380-480 V CA, P11K-P30K**
 
-|**Désignation du type**|**P3**|**7K**|**P4**|**5K**|**P55**|**K**|**P75**|**K**|**P**|**90K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique [kW]|30|37|37|45|45|55|55|75|75|90|
-|Sortie d'arbre typique à 460 V [HP]|40|50|50|60|60|75|75|100|100|125|
-|Protection nominale IP20/châssis<sup>6)</sup>|B|4|C|3|C3||C4|||C4|
-|Protection nominale IP21/Type 1|C|1|C|1|C1||C2|||C2|
-|Protection nominale IP55/Type 12<br>Protection nominale IP66/NEMA 4X<br>**Courant de sortie**|C|1|C|1|C1||C2|||C2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P37K</strong></th><th colspan="2"><strong>P45K</strong></th><th colspan="2"><strong>P55K</strong></th><th colspan="2"><strong>P75K</strong></th><th colspan="2"><strong>P90K</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td>30</td><td>37</td><td>37</td><td>45</td><td>45</td><td>55</td><td>55</td><td>75</td><td>75</td><td>90</td></tr>
+<tr><td>Sortie d'arbre typique à 460 V [HP]</td><td>40</td><td>50</td><td>50</td><td>60</td><td>60</td><td>75</td><td>75</td><td>100</td><td>100</td><td>125</td></tr>
+<tr><td>Protection nominale IP20/châssis<sup>6)</sup></td><td colspan="2">B4</td><td colspan="2">C3</td><td colspan="2">C3</td><td colspan="2">C4</td><td colspan="2">C4</td></tr>
+<tr><td>Protection nominale IP21/Type 1</td><td colspan="2">C1</td><td colspan="2">C1</td><td colspan="2">C1</td><td colspan="2">C2</td><td colspan="2">C2</td></tr>
+<tr><td>Protection nominale IP55/Type 12 Protection nominale IP66/NEMA 4X</td><td colspan="2">C1</td><td colspan="2">C1</td><td colspan="2">C1</td><td colspan="2">C2</td><td colspan="2">C2</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+</table>
+</div>
 
 <span id="page-63"></span>
 
-|**Désignation du type**|**P3**|**7K**|**P4**|**5K**|**P55**|**K**|**P7**|**5K**|**P**|**90K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Continu (3 x 380-440 V) [A]|61|73|73|90|90|106|106|147|147|177|
-|Intermittent (surcharge pendant 60<br>s) (3 x 380-440 V) [A]|91,5|80,3|110|99|135|117|159|162|221|195|
-|Continu (3 x 441-480 V) [A]|52|65|65|80|80|105|105|130|130|160|
-|Intermittent (surcharge pendant 60<br>s) (3 x 441-480 V) [A]|78|71,5|97,5|88|120|116|158|143|195|176|
-|kVA continu à 400 V [kVA]|42,3|50,6|50,6|62,4|62,4|73,4|73,4|102|102|123|
-|kVA continu à 460 V [kVA]|41,4|51,8|51,8|63,7|63,7|83,7|83,7|104|103,6|128|
-|**Courant d'entrée maximal**|||||||||||
-|Continu (3 x 380-440 V) [A]|55|66|66|82|82|96|96|133|133|161|
-|Intermittent (surcharge pendant 60<br>s) (3 x 380-440 V) [A]|82,5|72,6|99|90,2|123|106|144|146|200|177|
-|Continu (3 x 441-480 V) [A]|47|59|59|73|73|95|95|118|118|145|
-|Intermittent (surcharge pendant 60<br>|70,5|64,9|88,5|80,3|110|105|143|130|177|160|
-|s) (3 x 441-480 V) [A]|||||||||||
-|Fusibles d'entrée max. [A]|1|00|1|25|16|0|25|0|2|50|
-|**Spécifications supplémentaires**|||||||||||
-|Protection nominale IP20, section<br>max. de câble pour secteur et<br>moteur [mm<sup>2</sup>(AWG)]|35|(2)|50|(1)|50 (|1)|150 (30|0 MCM)|150 (3|00 MCM)|
-|Protection nominale IP20, section<br>max. de câble pour frein et<br>répartition de la charge<br>[mm<sup>2</sup>(AWG)]|35|(2)|50|(1)|50 (|1)|95 (|4/0)|95|(4/0)|
-|Protections nominales IP21, IP55,<br>IP66, section max. de câble pour<br>secteur et moteur<br>[mm<sup>2</sup>(AWG)]|50|(1)|50|(1)|50 (|1)|150 (30|0 MCM)|150 (3|00 MCM)|
-|Protections nominales IP21, IP55,<br>IP66, section max. de câble pour<br>frein et répartition de la charge|50|(1)|50|(1)|50 (|1)|95 (|3/0)|95|(3/0)|
-|[mm<sup>2</sup>(AWG)]|||||||||||
-|Section max. de câble<sup>2)</sup>pour<br>sectionneur<br>[mm<sup>2</sup>(AWG)]|||50,<br>(1,|35, 35<br>2, 2)|||95, 7<br>(3/0, 2/|0, 70<br>0, 2/0)|185, 1<br>(350 M<br>MCM|50, 120<br>CM, 300<br>, 4/0)|
-|Perte de puissance estimée<sup>3)</sup>|570|698|697|843 (11)|891 (12)|1083|1022|1384|1232|1474 (2)|
-|à charge nominale max. [W (HP)]<sup>4)</sup>|(0,78)|(0,95)|(0,95)|,|,|(1,5)|(1,4)|(1,9)|(1,7)||
-|Rendement<sup>5)</sup>|0,|98|0,|98|0,9|8|0,|98|0|,99|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P37K</strong></th><th colspan="2"><strong>P45K</strong></th><th colspan="2"><strong>P55K</strong></th><th colspan="2"><strong>P75K</strong></th><th colspan="2"><strong>P90K</strong></th></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>61</td><td>73</td><td>73</td><td>90</td><td>90</td><td>106</td><td>106</td><td>147</td><td>147</td><td>177</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 380-440 V) [A]</td><td>91,5</td><td>80,3</td><td>110</td><td>99</td><td>135</td><td>117</td><td>159</td><td>162</td><td>221</td><td>195</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>52</td><td>65</td><td>65</td><td>80</td><td>80</td><td>105</td><td>105</td><td>130</td><td>130</td><td>160</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 441-480 V) [A]</td><td>78</td><td>71,5</td><td>97,5</td><td>88</td><td>120</td><td>116</td><td>158</td><td>143</td><td>195</td><td>176</td></tr>
+<tr><td>kVA continu à 400 V [kVA]</td><td>42,3</td><td>50,6</td><td>50,6</td><td>62,4</td><td>62,4</td><td>73,4</td><td>73,4</td><td>102</td><td>102</td><td>123</td></tr>
+<tr><td>kVA continu à 460 V [kVA]</td><td>41,4</td><td>51,8</td><td>51,8</td><td>63,7</td><td>63,7</td><td>83,7</td><td>83,7</td><td>104</td><td>103,6</td><td>128</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>55</td><td>66</td><td>66</td><td>82</td><td>82</td><td>96</td><td>96</td><td>133</td><td>133</td><td>161</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 380-440 V) [A]</td><td>82,5</td><td>72,6</td><td>99</td><td>90,2</td><td>123</td><td>106</td><td>144</td><td>146</td><td>200</td><td>177</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>47</td><td>59</td><td>59</td><td>73</td><td>73</td><td>95</td><td>95</td><td>118</td><td>118</td><td>145</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 441-480 V) [A]</td><td>70,5</td><td>64,9</td><td>88,5</td><td>80,3</td><td>110</td><td>105</td><td>143</td><td>130</td><td>177</td><td>160</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">100</td><td colspan="2">125</td><td colspan="2">160</td><td colspan="2">250</td><td colspan="2">250</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Protection nominale IP20, section max. de câble pour secteur et moteur [mm<sup>2</sup> (AWG)]</td><td colspan="2">35 (2)</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">150 (300 MCM)</td><td colspan="2">150 (300 MCM)</td></tr>
+<tr><td>Protection nominale IP20, section max. de câble pour frein et répartition de la charge<br>[mm<sup>2</sup> (AWG)]</td><td colspan="2">35 (2)</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">95 (4/0)</td><td colspan="2">95 (4/0)</td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble pour secteur et moteur<br>[mm<sup>2</sup> (AWG)]</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">150 (300 MCM)</td><td colspan="2">150 (300 MCM)</td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble pour frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">50 (1)</td><td colspan="2">95 (3/0)</td><td colspan="2">95 (3/0)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur<br>[mm<sup>2</sup> (AWG)]</td><td colspan="6">50, 35, 35<br>(1, 2, 2)</td><td colspan="2">95, 70, 70 (3/0, 2/0, 2/0)</td><td colspan="2">185, 150, 120 (350 MCM, 300 MCM, 4/0)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td>570 (0,78)</td><td>698 (0,95)</td><td>697 (0,95)</td><td>843 (1,1)</td><td>891 (1,2)</td><td>1083 (1,5)</td><td>1022 (1,4)</td><td>1384 (1,9)</td><td>1232 (1,7)</td><td>1474 (2)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,99</td></tr>
+</table>
+</div>
 
 **Tableau 8.10 Alimentation secteur 3 x 380-480 V CA, P37K-P90K**
 
 ### 8.1.5 Alimentation secteur 3 x 525-600 V CA
 
-|**Désignation du type**|**PK75**||**P1K1**||**P1K5**||**P2K2**||
-|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique [kW]|0,75||1,1||1,5||2,2||
-|Sortie d'arbre typique [HP]|1||1,5||2||3||
-|Protection nominale IP20/châssis<br>Protection nominale IP21/Type 1|A3||A3||A3||A3||
-|Protection nominale IP55/Type 12|A5||A5||A5||A5||
-|**Courant de sortie**|||||||||
-|Continu (3 x 525-550 V) [A]|1,8||2,6||2,9||4,1||
-|Intermittent (3 x 525-550 V) [A]|2,7|2,0|3,9|2,9|4,4|3,2|6,2|4,5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>PK75</strong></th><th colspan="2"><strong>P1K1</strong></th><th colspan="2"><strong>P1K5</strong></th><th colspan="2"><strong>P2K2</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td colspan="2">0,75</td><td colspan="2">1,1</td><td colspan="2">1,5</td><td colspan="2">2,2</td></tr>
+<tr><td>Sortie d'arbre typique [HP]</td><td colspan="2">1</td><td colspan="2">1,5</td><td colspan="2">2</td><td colspan="2">3</td></tr>
+<tr><td>Protection nominale IP20/châssis Protection nominale IP21/Type 1</td><td colspan="2">A3</td><td colspan="2">A3</td><td colspan="2">A3</td><td colspan="2">A3</td></tr>
+<tr><td>Protection nominale IP55/Type 12</td><td colspan="2">A5</td><td colspan="2">A5</td><td colspan="2">A5</td><td colspan="2">A5</td></tr>
+<tr><td colspan="9"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 525-550 V) [A]</td><td colspan="2">1,8</td><td colspan="2">2,6</td><td colspan="2">2,9</td><td colspan="2">4,1</td></tr>
+<tr><td>Intermittent (3 x 525-550 V) [A]</td><td>2,7</td><td>2,0</td><td>3,9</td><td>2,9</td><td>4,4</td><td>3,2</td><td>6,2</td><td>4,5</td></tr>
+</table>
+</div>
 
 <span id="page-64"></span>
 
@@ -332,88 +368,87 @@
 
 #### VLT<sup>®</sup> AQUA Drive FC 202
 
-|**Désignation du type**|**PK75**|**P1K1**|**P1K5**||**P2K2**|
-|---|---|---|---|---|---|
-|Continu (3 x 551-600 V) [A]|1,7|2,4|2,7||3,9|
-|Intermittent (3 x 551-600 V) [A]|2,6<br>1,9|3,6<br>2,6|4,1|3,0|5,9<br>4,3|
-|kVA continu à 550 V [kVA]|1,7|2,5|2,8||3,9|
-|kVA continu à 550 V [kVA]|1,7|2,4|2,7||3,9|
-|**Courant d'entrée maximal**||||||
-|Continu (3 x 525-600 V) [A]|1,7|2,4|2,7||4,1|
-|Intermittent (3 x 525-600 V) [A]|2,6<br>1,9|3,6<br>2,6|4,1|3,0|6,2<br>4,5|
-|Fusibles d'entrée max. [A]|10|10|10||20|
-|**Spécifications supplémentaires**||||||
-|Section max. de câble<sup>2)</sup>pour secteur,<br>moteur, frein et répartition de la<br>charge<br>[mm<sup>2</sup>(AWG)]||4, 4, 4 (1<br>(minimu|2, 12, 12)<br>m 0,2 (24))|||
-|Section max. de câble<sup>2)</sup>pour<br>sectionneur [mm<sup>2</sup>(AWG)]||6, 4, 4 (1|0, 12, 12)|||
-|Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup>|35 (0,05)|50 (0,07)|65 (0,09|)|92 (0,13)|
-|Rendement<sup>5)</sup>|0,97|0,97|0,97||0,97|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>PK75</strong></th><th colspan="2"><strong>P1K1</strong></th><th colspan="2"><strong>P1K5</strong></th><th colspan="2"><strong>P2K2</strong></th></tr>
+<tr><td>Continu (3 x 551-600 V) [A]</td><td colspan="2">1,7</td><td colspan="2">2,4</td><td colspan="2">2,7</td><td colspan="2">3,9</td></tr>
+<tr><td>Intermittent (3 x 551-600 V) [A]</td><td>2,6</td><td>1,9</td><td>3,6</td><td>2,6</td><td>4,1</td><td>3,0</td><td>5,9</td><td>4,3</td></tr>
+<tr><td>kVA continu à 550 V [kVA]</td><td colspan="2">1,7</td><td colspan="2">2,5</td><td colspan="2">2,8</td><td colspan="2">3,9</td></tr>
+<tr><td>kVA continu à 550 V [kVA]</td><td colspan="2">1,7</td><td colspan="2">2,4</td><td colspan="2">2,7</td><td colspan="2">3,9</td></tr>
+<tr><td colspan="9"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 525-600 V) [A]</td><td colspan="2">1,7</td><td colspan="2">2,4</td><td colspan="2">2,7</td><td colspan="2">4,1</td></tr>
+<tr><td>Intermittent (3 x 525-600 V) [A]</td><td>2,6</td><td>1,9</td><td>3,6</td><td>2,6</td><td>4,1</td><td>3,0</td><td>6,2</td><td>4,5</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">10</td><td colspan="2">10</td><td colspan="2">10</td><td colspan="2">20</td></tr>
+<tr><td colspan="9"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge<br>[mm<sup>2</sup> (AWG)]</td><td colspan="8">4, 4, 4 (12, 12, 12)<br>(minimum 0,2 (24))</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="8">6, 4, 4 (10, 12, 12)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td colspan="2">35 (0,05)</td><td colspan="2">50 (0,07)</td><td colspan="2">65 (0,09)</td><td colspan="2">92 (0,13)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td></tr>
+</table>
+</div>
 
 **Tableau 8.11 Alimentation secteur 3 x 525-600 V CA, PK75–P2K2**
 
-|**Désignation du type**|**P3K0**||**P4K0**|**P5K5**||**P7K5**|
-|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO<br>NO|HO|NO|HO<br>NO|
-|Sortie d'arbre typique [kW]|3,0||4,0|5,5||7,5|
-|Sortie d'arbre typique [HP]|4||5|7,5||10|
-|Protection nominale IP20/châssis<br>Protection nominale IP21/Type 1|A2||A2|A3||A3|
-|IP55/Type 12|A5||A5|A5||A5|
-|**Courant de sortie**|||||||
-|Continu (3 x 525-550 V) [A]|5,2||6,4|9,5||11,5|
-|Intermittent (3 x 525-550 V) [A]|7,8|5,7|9,6<br>7,0|14,3|10,5|17,3<br>12,7|
-|Continu (3 x 551-600 V) [A]|4,9||6,1|9,0||11,0|
-|Intermittent (3 x 551-600 V) [A]|7,4|5,4|9,2<br>6,7|13,5|9,9|16,5<br>12,1|
-|kVA continu à 550 V [kVA]|5,0||6,1|9,0||11,0|
-|kVA continu à 550 V [kVA]|4,9||6,1|9,0||11,0|
-|**Courant d'entrée maximal**|||||||
-|Continu (3 x 525-600 V) [A]|5,2||5,8|8,6||10,4|
-|Intermittent (3 x 525-600 V) [A]|7,8|5,7|8,7<br>6,4|12,9|9,5|15,6<br>11,4|
-|Fusibles d'entrée max. [A]|20||20|32||32|
-|**Spécifications supplémentaires**|||||||
-|Section max. de câble<sup>2)</sup>pour secteur,<br>moteur, frein et répartition de la<br>charge<br>[mm<sup>2</sup>(AWG)]|||4, 4, 4 (1<br>(minimu|2, 12, 12)<br>m 0,2 (24))|||
-|Section max. de câble<sup>2)</sup>pour<br>sectionneur [mm<sup>2</sup>(AWG)]|||6, 4, 4 (1|0, 12, 12)|||
-|Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup>|122 (0,1|7)|145 (0,2)|195 (0,|27)|261 (0,36)|
-|Rendement<sup>5)</sup>|0,97||0,97|0,97||0,97|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P3K0</strong></th><th colspan="2"><strong>P4K0</strong></th><th colspan="2"><strong>P5K5</strong></th><th colspan="2"><strong>P7K5</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td colspan="2">3,0</td><td colspan="2">4,0</td><td colspan="2">5,5</td><td colspan="2">7,5</td></tr>
+<tr><td>Sortie d'arbre typique [HP]</td><td colspan="2">4</td><td colspan="2">5</td><td colspan="2">7,5</td><td colspan="2">10</td></tr>
+<tr><td>Protection nominale IP20/châssis Protection nominale IP21/Type 1</td><td colspan="2">A2</td><td colspan="2">A2</td><td colspan="2">A3</td><td colspan="2">A3</td></tr>
+<tr><td>IP55/Type 12</td><td colspan="2">A5</td><td colspan="2">A5</td><td colspan="2">A5</td><td colspan="2">A5</td></tr>
+<tr><td colspan="9"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 525-550 V) [A]</td><td colspan="2">5,2</td><td colspan="2">6,4</td><td colspan="2">9,5</td><td colspan="2">11,5</td></tr>
+<tr><td>Intermittent (3 x 525-550 V) [A]</td><td>7,8</td><td>5,7</td><td>9,6</td><td>7,0</td><td>14,3</td><td>10,5</td><td>17,3</td><td>12,7</td></tr>
+<tr><td>Continu (3 x 551-600 V) [A]</td><td colspan="2">4,9</td><td colspan="2">6,1</td><td colspan="2">9,0</td><td colspan="2">11,0</td></tr>
+<tr><td>Intermittent (3 x 551-600 V) [A]</td><td>7,4</td><td>5,4</td><td>9,2</td><td>6,7</td><td>13,5</td><td>9,9</td><td>16,5</td><td>12,1</td></tr>
+<tr><td>kVA continu à 550 V [kVA]</td><td colspan="2">5,0</td><td colspan="2">6,1</td><td colspan="2">9,0</td><td colspan="2">11,0</td></tr>
+<tr><td>kVA continu à 550 V [kVA]</td><td colspan="2">4,9</td><td colspan="2">6,1</td><td colspan="2">9,0</td><td colspan="2">11,0</td></tr>
+<tr><td colspan="9"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 525-600 V) [A]</td><td colspan="2">5,2</td><td colspan="2">5,8</td><td colspan="2">8,6</td><td colspan="2">10,4</td></tr>
+<tr><td>Intermittent (3 x 525-600 V) [A]</td><td>7,8</td><td>5,7</td><td>8,7</td><td>6,4</td><td>12,9</td><td>9,5</td><td>15,6</td><td>11,4</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">20</td><td colspan="2">20</td><td colspan="2">32</td><td colspan="2">32</td></tr>
+<tr><td colspan="9"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge<br>[mm<sup>2</sup> (AWG)]</td><td colspan="8">4, 4, 4 (12, 12, 12)<br>(minimum 0,2 (24))</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="8">6, 4, 4 (10, 12, 12)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td colspan="2">122 (0,17)</td><td colspan="2">145 (0,2)</td><td colspan="2">195 (0,27)</td><td colspan="2">261 (0,36)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td><td colspan="2">0,97</td></tr>
+</table>
+</div>
 
 **Tableau 8.12 Alimentation secteur 3 x 525-600 V CA, P3K0-P7K5**
 
 <span id="page-65"></span>
 
-|**Désignation du type**<br>|**P1**|**1K**|**P1**|**5K**|**P1**|**8K**|**P2**|**2K**|**P3**|**0K**|**P3**|**7K**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/<br>normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique<br>[kW]|7,5|11|11|15|15|18,5|18,5|22|22|30|30|37|
-|Sortie d'arbre typique [HP]|10|15|15|20|20|25|25|30|30|40|40|50|
-|Protection nominale IP20/<br>châssis|B|3|B|3|B|3|B|4|B|4|B|4|
-|Protection nominale IP21/<br>Type 1<br>Protection nominale IP55/<br>Type 12|B|1|B|1|B|1|B|2|B|2|C|1|
-|Protection nominale IP66/|||||||||||||
-|NEMA 4X|||||||||||||
-|**Courant de sortie**|||||||||||||
-|Continu (3 x 525-550 V)<br>[A]|11,5|19|19|23|23|28|28|36|36|43|43|54|
-|Intermittent (3 x 525-550<br>V) [A]|18,4|21|30|25|37|31|45|40|58|47|65|59|
-|Continu (3 x 551-600 V)<br>[A]|11|18|18|22|22|27|27|34|34|41|41|52|
-|Intermittent (3 x 551-600<br>V) [A]|17,6|20|29|24|35|30|43|37|54|45|62|57|
-|kVA continu à 550 V [kVA]|11|18,1|18,1|21,9|21,9|26,7|26,7|34,3|34,3|41,0|41,0|51,4|
-|kVA continu à 575 V [kVA]|11|17,9|17,9|21,9|21,9|26,9|26,9|33,9|33,9|40,8|40,8|51,8|
-|**Courant d'entrée maximal**|||||||||||||
-|Continu à 550 V [A]|10,4|17,2|17,2|20,9|20,9|25,4|25,4|32,7|32,7|39|39|49|
-|Intermittent à 550 V [A]|16,6|19|28|23|33|28|41|36|52|43|59|54|
-|Continu à 575 V [A]|9,8|16|16|20|20|24|24|31|31|37|37|47|
-|Intermittent à 575 V [A]|15,5|17,6|26|22|32|27|39|34|50|41|56|52|
-|Fusibles d'entrée max. [A]|4|0|4|0|5|0|6|0|8|0|1|00|
-|**Spécifications supplémentai**|**i res**||||||||||||
-|Protection nominale IP20,<br>section max. de câble<sup>2)</sup><br>pour secteur, frein, moteur|||10,<br>|10,–<br>|||||35,–<br>|,–<br>|||
-|<br>et répartition de la charge|||(8,|8,–)|||||(2,–|,–)|||
-|[mm<sup>2</sup>(AWG)]|||||||||||||
-|Protections nominales<br>IP21, IP55, IP66, section<br>max. de câble<sup>2)</sup>pour<br>secteur, frein et répartition|||16, 1<br>(6, 8|0, 10<br>, 8)|||||35,–<br>(2,–|,–<br>,–)|||
-|<br>de la charge [mm<sup>2</sup>(AWG)]|||||||||||||
-|<br>Protections nominales|||||||||||||
-|IP21, IP55, IP66, section|||10,|10,–|||||35, 25|, 25|||
-|max. de câble<sup>2)</sup>pour|||(8,|8,–)|||||(2, 4|, 4)|||
-|moteur [mm<sup>2</sup>(AWG)]|||||||||||||
-|Section max. de câble<sup>2)</sup><br>pour sectionneur [mm<sup>2</sup><br>(AWG)]|||||16, 10<br>(6, 8,|, 10<br>8)|||||50, 3<br>(1,|5, 35<br>2, 2)|
-|Perte de puissance|||||||||||||
-|<br>estimée<sup>3)</sup>|220|300|220|300|300|370|370|440|440|600|600|740 (1)|
-|à charge nominale max.<br>[W (HP)]<sup>4)</sup>|(0,3)|(0,41)|(0,3)|(0,41)|(0,41)|(0,5)|(0,5)|(0,6)|(0,6)|(0,82)|(0,82)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P11K</strong></th><th colspan="2"><strong>P15K</strong></th><th colspan="2"><strong>P18K</strong></th><th colspan="2"><strong>P22K</strong></th><th colspan="2"><strong>P30K</strong></th><th colspan="2"><strong>P37K</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td>7,5</td><td>11</td><td>11</td><td>15</td><td>15</td><td>18,5</td><td>18,5</td><td>22</td><td>22</td><td>30</td><td>30</td><td>37</td></tr>
+<tr><td>Sortie d'arbre typique [HP]</td><td>10</td><td>15</td><td>15</td><td>20</td><td>20</td><td>25</td><td>25</td><td>30</td><td>30</td><td>40</td><td>40</td><td>50</td></tr>
+<tr><td>Protection nominale IP20/châssis</td><td colspan="2">B3</td><td colspan="2">B3</td><td colspan="2">B3</td><td colspan="2">B4</td><td colspan="2">B4</td><td colspan="2">B4</td></tr>
+<tr><td>Protection nominale IP21/Type 1<br>Protection nominale IP55/Type 12<br>Protection nominale IP66/NEMA 4X</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B1</td><td colspan="2">B2</td><td colspan="2">B2</td><td colspan="2">C1</td></tr>
+<tr><td colspan="13"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 525-550 V) [A]</td><td>11,5</td><td>19</td><td>19</td><td>23</td><td>23</td><td>28</td><td>28</td><td>36</td><td>36</td><td>43</td><td>43</td><td>54</td></tr>
+<tr><td>Intermittent (3 x 525-550 V) [A]</td><td>18,4</td><td>21</td><td>30</td><td>25</td><td>37</td><td>31</td><td>45</td><td>40</td><td>58</td><td>47</td><td>65</td><td>59</td></tr>
+<tr><td>Continu (3 x 551-600 V) [A]</td><td>11</td><td>18</td><td>18</td><td>22</td><td>22</td><td>27</td><td>27</td><td>34</td><td>34</td><td>41</td><td>41</td><td>52</td></tr>
+<tr><td>Intermittent (3 x 551-600 V) [A]</td><td>17,6</td><td>20</td><td>29</td><td>24</td><td>35</td><td>30</td><td>43</td><td>37</td><td>54</td><td>45</td><td>62</td><td>57</td></tr>
+<tr><td>kVA continu à 550 V [kVA]</td><td>11</td><td>18,1</td><td>18,1</td><td>21,9</td><td>21,9</td><td>26,7</td><td>26,7</td><td>34,3</td><td>34,3</td><td>41,0</td><td>41,0</td><td>51,4</td></tr>
+<tr><td>kVA continu à 575 V [kVA]</td><td>11</td><td>17,9</td><td>17,9</td><td>21,9</td><td>21,9</td><td>26,9</td><td>26,9</td><td>33,9</td><td>33,9</td><td>40,8</td><td>40,8</td><td>51,8</td></tr>
+<tr><td colspan="13"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu à 550 V [A]</td><td>10,4</td><td>17,2</td><td>17,2</td><td>20,9</td><td>20,9</td><td>25,4</td><td>25,4</td><td>32,7</td><td>32,7</td><td>39</td><td>39</td><td>49</td></tr>
+<tr><td>Intermittent à 550 V [A]</td><td>16,6</td><td>19</td><td>28</td><td>23</td><td>33</td><td>28</td><td>41</td><td>36</td><td>52</td><td>43</td><td>59</td><td>54</td></tr>
+<tr><td>Continu à 575 V [A]</td><td>9,8</td><td>16</td><td>16</td><td>20</td><td>20</td><td>24</td><td>24</td><td>31</td><td>31</td><td>37</td><td>37</td><td>47</td></tr>
+<tr><td>Intermittent à 575 V [A]</td><td>15,5</td><td>17,6</td><td>26</td><td>22</td><td>32</td><td>27</td><td>39</td><td>34</td><td>50</td><td>41</td><td>56</td><td>52</td></tr>
+<tr><td>Fusibles d'entrée max. [A]</td><td colspan="2">40</td><td colspan="2">40</td><td colspan="2">50</td><td colspan="2">60</td><td colspan="2">80</td><td colspan="2">100</td></tr>
+<tr><td colspan="13"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Protection nominale IP20, section max. de câble<sup>2)</sup> pour secteur, frein, moteur et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="6">10, 10,–<br>(8, 8,–)</td><td colspan="6">35,–,–<br>(2,–,–)</td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble<sup>2)</sup> pour secteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="6">16, 10, 10<br>(6, 8, 8)</td><td colspan="6">35,–,–<br>(2,–,–)</td></tr>
+<tr><td>Protections nominales IP21, IP55, IP66, section max. de câble<sup>2)</sup> pour moteur [mm<sup>2</sup> (AWG)]</td><td colspan="6">10, 10,–<br>(8, 8,–)</td><td colspan="6">35, 25, 25<br>(2, 4, 4)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="10">16, 10, 10<br>(6, 8, 8)</td><td colspan="2">50, 35, 35 (1, 2, 2)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td>220 (0,3)</td><td>300 (0,41)</td><td>220 (0,3)</td><td>300 (0,41)</td><td>300 (0,41)</td><td>370 (0,5)</td><td>370 (0,5)</td><td>440 (0,6)</td><td>440 (0,6)</td><td>600 (0,82)</td><td>600 (0,82)</td><td>740 (1)</td></tr>
+</table>
+</div>
 
 <span id="page-66"></span>
 
@@ -461,96 +496,105 @@
 
 ### 8.1.6 Alimentation secteur 3 x 525-690 V CA
 
-|**Désignation du type**|**P1K**|**1**|**P1K**|**5**|**P2**|**K2**|**P3**|**K0**|**P4K**|**0**|**P5K**|**5**|**P7K5**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|HO<br>NO|
-|Sortie d'arbre typique [kW]|1,|1|1,5||2,|2|3,|0|4,0||5,5||7,5|
-|Sortie d'arbre typique [HP]|1,|5|2||3||4||5||7,5||10|
-|IP20/Châssis|A3||A3||A|3|A|3|A3||A3||A3|
-|**Courant de sortie**||||||||||||||
-|Continu (3 x 525-550 V) [A]|2,|1|2,7||3,|9|4,|9|6,1||9,0||11,0|
-|Intermittent (3 x 525-550 V) [A]|3,2|2,3|4,1|3,0|5,9|4,3|7,4|5,4|9,2|6,7|13,5|9,9|16,5<br>12,1|
-|Continu (3 x 551-690 V) [A]|1,|6|2,2||3,|2|4,|5|5,5||7,5||10,0|
-|Intermittent (3 x 551-690 V) [A]|2,4|1,8|3,3|2,4|4,8|3,5|6,8|5,0|8,3|6,1|11,3|8,3|15,0<br>11,0|
-|kVA continu à 525 V [kVA]|1,|9|2,5||3,|5|4,|5|5,5||8,2||10,0|
-|kVA continu à 690 V [kVA]|1,|9|2,6||3,|8|5,|4|6,6||9,0||12,0|
-|**Courant d'entrée maximal**||||||||||||||
-|Continu (3 x 525-550 V) [A]|1,|9|2,4||3,|5|4,|4|5,5||8,1||9,9|
-|Intermittent (3 x 525-550 V) [A]|2,9|2,1|3,6|2,6|5,3|3,9|6,6|4,8|8,3|6,1|12,2|8,9|14,9<br>10,9|
-|Continu (3 x 551-690 V) [A]|1,|4|2,0||2,|9|4,|0|4,9||6,7||9,0|
-|Intermittent (3 x 551-690 V) [A]|2,1|1,5|3,0|2,2|4,4|3,2|6,0|4,4|7,4|5,4|10,1|7,4|13,5<br>9,9|
-|**Spécifications supplémentaires**||||||||||||||
-|Section max. de câble<sup>2)</sup>pour<br>secteur, moteur, frein et<br>répartition de la charge [mm<sup>2</sup><br>(AWG)]|||||||4, 4<br>(12, 1<br>(minimu|, 4<br>2, 12)<br>m (24))||||||
-|Section max. de câble<sup>2)</sup>pour<br>sectionneur<br>[mm<sup>2</sup>(AWG)]|||||||6, 4<br>(10, 1|, 4<br>2, 12)||||||
-|Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W<br>(HP)]<sup>4)</sup>|44 (0|,06)|60 (0,|08)|88 (0|,12)|120 (|0,16)|160 (0|,22)|220 (|0,3)|300 (0,41)|
-|Rendement<sup>5)</sup>|0,9|6|0,9|6|0,|96|0,9|6|0,9|6|0,9|6|0,96|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P1K1</strong></th><th colspan="2"><strong>P1K5</strong></th><th colspan="2"><strong>P2K2</strong></th><th colspan="2"><strong>P3K0</strong></th><th colspan="2"><strong>P4K0</strong></th><th colspan="2"><strong>P5K5</strong></th><th colspan="2"><strong>P7K5</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique [kW]</td><td colspan="2">1,1</td><td colspan="2">1,5</td><td colspan="2">2,2</td><td colspan="2">3,0</td><td colspan="2">4,0</td><td colspan="2">5,5</td><td colspan="2">7,5</td></tr>
+<tr><td>Sortie d'arbre typique [HP]</td><td colspan="2">1,5</td><td colspan="2">2</td><td colspan="2">3</td><td colspan="2">4</td><td colspan="2">5</td><td colspan="2">7,5</td><td colspan="2">10</td></tr>
+<tr><td>IP20/Châssis</td><td colspan="2">A3</td><td colspan="2">A3</td><td colspan="2">A3</td><td colspan="2">A3</td><td colspan="2">A3</td><td colspan="2">A3</td><td colspan="2">A3</td></tr>
+<tr><td colspan="15"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 525-550 V) [A]</td><td colspan="2">2,1</td><td colspan="2">2,7</td><td colspan="2">3,9</td><td colspan="2">4,9</td><td colspan="2">6,1</td><td colspan="2">9,0</td><td colspan="2">11,0</td></tr>
+<tr><td>Intermittent (3 x 525-550 V) [A]</td><td>3,2</td><td>2,3</td><td>4,1</td><td>3,0</td><td>5,9</td><td>4,3</td><td>7,4</td><td>5,4</td><td>9,2</td><td>6,7</td><td>13,5</td><td>9,9</td><td>16,5</td><td>12,1</td></tr>
+<tr><td>Continu (3 x 551-690 V) [A]</td><td colspan="2">1,6</td><td colspan="2">2,2</td><td colspan="2">3,2</td><td colspan="2">4,5</td><td colspan="2">5,5</td><td colspan="2">7,5</td><td colspan="2">10,0</td></tr>
+<tr><td>Intermittent (3 x 551-690 V) [A]</td><td>2,4</td><td>1,8</td><td>3,3</td><td>2,4</td><td>4,8</td><td>3,5</td><td>6,8</td><td>5,0</td><td>8,3</td><td>6,1</td><td>11,3</td><td>8,3</td><td>15,0</td><td>11,0</td></tr>
+<tr><td>kVA continu à 525 V [kVA]</td><td colspan="2">1,9</td><td colspan="2">2,5</td><td colspan="2">3,5</td><td colspan="2">4,5</td><td colspan="2">5,5</td><td colspan="2">8,2</td><td colspan="2">10,0</td></tr>
+<tr><td>kVA continu à 690 V [kVA]</td><td colspan="2">1,9</td><td colspan="2">2,6</td><td colspan="2">3,8</td><td colspan="2">5,4</td><td colspan="2">6,6</td><td colspan="2">9,0</td><td colspan="2">12,0</td></tr>
+<tr><td colspan="15"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 525-550 V) [A]</td><td colspan="2">1,9</td><td colspan="2">2,4</td><td colspan="2">3,5</td><td colspan="2">4,4</td><td colspan="2">5,5</td><td colspan="2">8,1</td><td colspan="2">9,9</td></tr>
+<tr><td>Intermittent (3 x 525-550 V) [A]</td><td>2,9</td><td>2,1</td><td>3,6</td><td>2,6</td><td>5,3</td><td>3,9</td><td>6,6</td><td>4,8</td><td>8,3</td><td>6,1</td><td>12,2</td><td>8,9</td><td>14,9</td><td>10,9</td></tr>
+<tr><td>Continu (3 x 551-690 V) [A]</td><td colspan="2">1,4</td><td colspan="2">2,0</td><td colspan="2">2,9</td><td colspan="2">4,0</td><td colspan="2">4,9</td><td colspan="2">6,7</td><td colspan="2">9,0</td></tr>
+<tr><td>Intermittent (3 x 551-690 V) [A]</td><td>2,1</td><td>1,5</td><td>3,0</td><td>2,2</td><td>4,4</td><td>3,2</td><td>6,0</td><td>4,4</td><td>7,4</td><td>5,4</td><td>10,1</td><td>7,4</td><td>13,5</td><td>9,9</td></tr>
+<tr><td colspan="15"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="14">4, 4, 4<br>(12, 12, 12)<br>(minimum (24))</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur<br>[mm<sup>2</sup> (AWG)]</td><td colspan="14">6, 4, 4<br>(10, 12, 12)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td colspan="2">44 (0,06)</td><td colspan="2">60 (0,08)</td><td colspan="2">88 (0,12)</td><td colspan="2">120 (0,16)</td><td colspan="2">160 (0,22)</td><td colspan="2">220 (0,3)</td><td colspan="2">300 (0,41)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td><td colspan="2">0,96</td></tr>
+</table>
+</div>
 
 **Tableau 8.15 Protection A3, alimentation secteur 3 x 525-690 V CA IP20/châssis protégé, P1K1-P7K5**
 
-|**Désignation du type**|**P1**|**1K**|**P1**|**5K**|**P1**|**8K**|**P2**|**2K**|**P3**|**0K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique à 550 V [kW]|5,9|7,5|7,5|11|11|15|15|18,5|18,5|22|
-|Sortie d'arbre typique à 550 V [HP]|7,5|10|10|15|15|20|20|25|25|30|
-|Sortie d'arbre typique à 690 V [kW]|7,5|11|11|15|15|18,5|18,5|22|22|30|
-|Sortie d'arbre typique à 690 V [HP]|10|15|15|20|20|25|25|30|30|40|
-|IP20/Châssis|B|4|B|4|B|4|B|4|B|4|
-|IP21/Type 1<br>IP55/Type 12|B|2|B|2|B|2|B|2|B|2|
-|**Courant de sortie**|||||||||||
-|Continu (3 x 525-550 V) [A]|11|14|14,0|19,0|19,0|23,0|23,0|28,0|28,0|36,0|
-|Intermittent (surcharge pendant 60 s) (3 x<br>525-550 V) [A]|17,6|15,4|22,4|20,9|30,4|25,3|36,8|30,8|44,8|39,6|
-|Continu (3 x 551-690 V) [A]|10|13|13,0|18,0|18,0|22,0|22,0|27,0|27,0|34,0|
-|Intermittent (surcharge pendant 60 s) (3 x<br>551-690 V) [A]|16|14,3|20,8|19,8|28,8|24,2|35,2|29,7|43,2|37,4|
-|kVA continu à 550 V [kVA]|10|13,3|13,3|18,1|18,1|21,9|21,9|26,7|26,7|34,3|
-|kVA continu à 690 V [kVA]|12|15,5|15,5|21,5|21,5|26,3|26,3|32,3|32,3|40,6|
-|**Courant d'entrée maximal**|||||||||||
-|Continu à 550 V [A]|9,9|15|15,0|19,5|19,5|24,0|24,0|29,0|29,0|36,0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P11K</strong></th><th colspan="2"><strong>P15K</strong></th><th colspan="2"><strong>P18K</strong></th><th colspan="2"><strong>P22K</strong></th><th colspan="2"><strong>P30K</strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique à 550 V [kW]</td><td>5,9</td><td>7,5</td><td>7,5</td><td>11</td><td>11</td><td>15</td><td>15</td><td>18,5</td><td>18,5</td><td>22</td></tr>
+<tr><td>Sortie d'arbre typique à 550 V [HP]</td><td>7,5</td><td>10</td><td>10</td><td>15</td><td>15</td><td>20</td><td>20</td><td>25</td><td>25</td><td>30</td></tr>
+<tr><td>Sortie d'arbre typique à 690 V [kW]</td><td>7,5</td><td>11</td><td>11</td><td>15</td><td>15</td><td>18,5</td><td>18,5</td><td>22</td><td>22</td><td>30</td></tr>
+<tr><td>Sortie d'arbre typique à 690 V [HP]</td><td>10</td><td>15</td><td>15</td><td>20</td><td>20</td><td>25</td><td>25</td><td>30</td><td>30</td><td>40</td></tr>
+<tr><td>IP20/Châssis</td><td colspan="2">B4</td><td colspan="2">B4</td><td colspan="2">B4</td><td colspan="2">B4</td><td colspan="2">B4</td></tr>
+<tr><td>IP21/Type 1<br>IP55/Type 12</td><td colspan="2">B2</td><td colspan="2">B2</td><td colspan="2">B2</td><td colspan="2">B2</td><td colspan="2">B2</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 525-550 V) [A]</td><td>11</td><td>14</td><td>14,0</td><td>19,0</td><td>19,0</td><td>23,0</td><td>23,0</td><td>28,0</td><td>28,0</td><td>36,0</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 525-550 V) [A]</td><td>17,6</td><td>15,4</td><td>22,4</td><td>20,9</td><td>30,4</td><td>25,3</td><td>36,8</td><td>30,8</td><td>44,8</td><td>39,6</td></tr>
+<tr><td>Continu (3 x 551-690 V) [A]</td><td>10</td><td>13</td><td>13,0</td><td>18,0</td><td>18,0</td><td>22,0</td><td>22,0</td><td>27,0</td><td>27,0</td><td>34,0</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 551-690 V) [A]</td><td>16</td><td>14,3</td><td>20,8</td><td>19,8</td><td>28,8</td><td>24,2</td><td>35,2</td><td>29,7</td><td>43,2</td><td>37,4</td></tr>
+<tr><td>kVA continu à 550 V [kVA]</td><td>10</td><td>13,3</td><td>13,3</td><td>18,1</td><td>18,1</td><td>21,9</td><td>21,9</td><td>26,7</td><td>26,7</td><td>34,3</td></tr>
+<tr><td>kVA continu à 690 V [kVA]</td><td>12</td><td>15,5</td><td>15,5</td><td>21,5</td><td>21,5</td><td>26,3</td><td>26,3</td><td>32,3</td><td>32,3</td><td>40,6</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu à 550 V [A]</td><td>9,9</td><td>15</td><td>15,0</td><td>19,5</td><td>19,5</td><td>24,0</td><td>24,0</td><td>29,0</td><td>29,0</td><td>36,0</td></tr>
+</table>
+</div>
 
 <span id="page-68"></span>
 
-|**Désignation du type**|**P1**|**1K**|**P1**|**5K**|**P1**|**8K**|**P2**|**2K**|**P3**|**0K**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Intermittent (surcharge 60 s) à 550 V [A]|15,8|16,5|23,2|21,5|31,2|26,4|38,4|31,9|46,4|39,6|
-|Continu (à 690 V) [A]|9|14,5|14,5|19,5|19,5|24,0|24,0|29,0|29,0|36,0|
-|Intermittent (surcharge 60 s) à 690 V [A]|14,4|16|23,2|21,5|31,2|26,4|38,4|31,9|46,4|39,6|
-|**Spécifications supplémentaires**|||||||||||
-|Section max. de câble<sup>2)</sup>pour secteur,<br>moteur, frein et répartition de la charge<br>[mm<sup>2</sup>(AWG)]|||||35, 2<br>(2,|5, 25<br>4, 4)|||||
-|Section max. de câble<sup>2)</sup>pour sectionneur<br>[mm<sup>2</sup>(AWG)]|||||16,1<br>(6,|0,10<br>8, 8)|||||
-|Perte de puissance estimée<sup>3)</sup>|150|220|150|220|220|300|300|370|370|440|
-|à charge nominale max. [W (HP)]<sup>4)</sup>|(0,2)|(0,3)|(0,2)|(0,3)|(0,3)|(0,41)|(0,41)|(0,5)|(0,5)|(0,6)|
-|Rendement<sup>5)</sup>|0,|98|0,|98|0,|98|0,|98|0,9|8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P11K</strong></th><th colspan="2"><strong>P15K</strong></th><th colspan="2"><strong>P18K</strong></th><th colspan="2"><strong>P22K</strong></th><th colspan="2"><strong>P30K</strong></th></tr>
+<tr><td>Intermittent (surcharge 60 s) à 550 V [A]</td><td>15,8</td><td>16,5</td><td>23,2</td><td>21,5</td><td>31,2</td><td>26,4</td><td>38,4</td><td>31,9</td><td>46,4</td><td>39,6</td></tr>
+<tr><td>Continu (à 690 V) [A]</td><td>9</td><td>14,5</td><td>14,5</td><td>19,5</td><td>19,5</td><td>24,0</td><td>24,0</td><td>29,0</td><td>29,0</td><td>36,0</td></tr>
+<tr><td>Intermittent (surcharge 60 s) à 690 V [A]</td><td>14,4</td><td>16</td><td>23,2</td><td>21,5</td><td>31,2</td><td>26,4</td><td>38,4</td><td>31,9</td><td>46,4</td><td>39,6</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour secteur, moteur, frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="10">35, 25, 25<br>(2, 4, 4)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="10">16,10,10<br>(6, 8, 8)</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td>150 (0,2)</td><td>220 (0,3)</td><td>150 (0,2)</td><td>220 (0,3)</td><td>220 (0,3)</td><td>300 (0,41)</td><td>300 (0,41)</td><td>370 (0,5)</td><td>370 (0,5)</td><td>440 (0,6)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td></tr>
+</table>
+</div>
 
 **Tableau 8.16 Protection B2/B4, alimentation secteur 3 x 525-690 V CA IP20/IP21/IP55, châssis/NEMA 1/NEMA 12, P11K-P22K**
 
-|**Désignation du type**|**P3**|**7K**|**P4**|**5K**|**P5**|**5K**|**P75K/**|**N75K**<sup>**8)**</sup>|**P90K/**|**N90K**<sup>**8)**</sup>|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Surcharge élevée/normale<sup>1)</sup>|HO|NO|HO|NO|HO|NO|HO|NO|HO|NO|
-|Sortie d'arbre typique à 550 V [kW]|22|30|30|37|37|45|45|55|55|75|
-|Sortie d'arbre typique à 550 V [HP]|30|40|40|50|50|60|60|75|75|100|
-|Sortie d'arbre typique à 690 V [kW]|30|37|37|45|45|55|55|75|75|90|
-|Sortie d'arbre typique à 690 V [HP]|40|50|50|60|60|75|75|100|199|125|
-|IP20/Châssis||B4|C|3|C|3|D3|h|D|3h|
-|IP21/Type 1|||||||||||
-|IP55/Type 12||C2|C|2|C|2|C|2|C|2|
-|**Courant de sortie**|||||||||||
-|Continu (3 x 525-550 V) [A]|36,0|43,0|43,0|54,0|54,0|65,0|65,0|87,0|87,0|105|
-|Intermittent (surcharge pendant 60 s) (3 x<br>525-550 V) [A]|54,0|47,3|64,5|59,4|81,0|71,5|97,5|95,7|130,5|115,5|
-|Continu (3 x 551-690 V) [A]|34,0|41,0|41,0|52,0|52,0|62,0|62,0|83,0|83,0|100|
-|Intermittent (surcharge pendant 60 s) (3 x<br>551-690 V) [A]|51,0|45,1|61,5|57,2|78,0|68,2|93,0|91,3|124,5|110|
-|kVA continu à 550 V [kVA]|34,3|41,0|41,0|51,4|51,4|61,9|61,9|82,9|82,9|100|
-|kVA continu à 690 V [kVA]|40,6|49,0|49,0|62,1|62,1|74,1|74,1|99,2|99,2|119,5|
-|**Courant d'entrée maximal**|||||||||||
-|Continu à 550 V [A]|36,0|49,0|49,0|59,0|59,0|71,0|71,0|87,0|87,0|99,0|
-|Intermittent (surcharge 60 s) à 550 V [A]|54,0|53,9|72,0|64,9|87,0|78,1|105,0|95,7|129|108,9|
-|Continu à 690 V [A]|36,0|48,0|48,0|58,0|58,0|70,0|70,0|86,0|–|–|
-|Intermittent (surcharge 60 s) à 690 V [A]|54,0|52,8|72,0|63,8|87,0|77,0|105|94,6|–|–|
-|**Spécifications supplémentaires**|||||||||||
-|Section max. du câble pour secteur et<br>moteur [mm<sup>2</sup>(AWG)]|||||150 (30|0 MCM)|||||
-|Section max. de câble pour frein et<br>répartition de la charge [mm<sup>2</sup>(AWG)]|||||95 (|3/0)|||||
-|Section max. de câble<sup>2)</sup>pour sectionneur<br>[mm<sup>2</sup>(AWG)]|||95 (3|/0)|||185, 15<br>(350 MC<br>MCM|0, 120<br>M, 300<br>, 4/0)|–||
-|Perte de puissance estimée<sup>3)</sup>|600|740 (1)|740 (1)|900|900|1100|1100|1500|1500|1800|
-|à charge nominale max. [W (HP)]<sup>4)</sup>|(0,82)|||(1,2)|(1,2)|(1,5)|(1,5)|(2)|(2)|(2,5)|
-|Rendement<sup>5)</sup>|0|,98|0,9|8|0,|98|0,|98|0,|98|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du type</strong></th><th colspan="2"><strong>P37K</strong></th><th colspan="2"><strong>P45K</strong></th><th colspan="2"><strong>P55K</strong></th><th colspan="2"><strong>P75K/N75K<sup>8)</sup></strong></th><th colspan="2"><strong>P90K/N90K<sup>8)</sup></strong></th></tr>
+<tr><td>Surcharge élevée/normale<sup>1)</sup></td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td><td>HO</td><td>NO</td></tr>
+<tr><td>Sortie d'arbre typique à 550 V [kW]</td><td>22</td><td>30</td><td>30</td><td>37</td><td>37</td><td>45</td><td>45</td><td>55</td><td>55</td><td>75</td></tr>
+<tr><td>Sortie d'arbre typique à 550 V [HP]</td><td>30</td><td>40</td><td>40</td><td>50</td><td>50</td><td>60</td><td>60</td><td>75</td><td>75</td><td>100</td></tr>
+<tr><td>Sortie d'arbre typique à 690 V [kW]</td><td>30</td><td>37</td><td>37</td><td>45</td><td>45</td><td>55</td><td>55</td><td>75</td><td>75</td><td>90</td></tr>
+<tr><td>Sortie d'arbre typique à 690 V [HP]</td><td>40</td><td>50</td><td>50</td><td>60</td><td>60</td><td>75</td><td>75</td><td>100</td><td>199</td><td>125</td></tr>
+<tr><td>IP20/Châssis</td><td colspan="2">B4</td><td colspan="2">C3</td><td colspan="2">C3</td><td colspan="2">D3h</td><td colspan="2">D3h</td></tr>
+<tr><td>IP21/Type 1<br>IP55/Type 12</td><td colspan="2">C2</td><td colspan="2">C2</td><td colspan="2">C2</td><td colspan="2">C2</td><td colspan="2">C2</td></tr>
+<tr><td colspan="11"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 525-550 V) [A]</td><td>36,0</td><td>43,0</td><td>43,0</td><td>54,0</td><td>54,0</td><td>65,0</td><td>65,0</td><td>87,0</td><td>87,0</td><td>105</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 525-550 V) [A]</td><td>54,0</td><td>47,3</td><td>64,5</td><td>59,4</td><td>81,0</td><td>71,5</td><td>97,5</td><td>95,7</td><td>130,5</td><td>115,5</td></tr>
+<tr><td>Continu (3 x 551-690 V) [A]</td><td>34,0</td><td>41,0</td><td>41,0</td><td>52,0</td><td>52,0</td><td>62,0</td><td>62,0</td><td>83,0</td><td>83,0</td><td>100</td></tr>
+<tr><td>Intermittent (surcharge pendant 60 s) (3 x 551-690 V) [A]</td><td>51,0</td><td>45,1</td><td>61,5</td><td>57,2</td><td>78,0</td><td>68,2</td><td>93,0</td><td>91,3</td><td>124,5</td><td>110</td></tr>
+<tr><td>kVA continu à 550 V [kVA]</td><td>34,3</td><td>41,0</td><td>41,0</td><td>51,4</td><td>51,4</td><td>61,9</td><td>61,9</td><td>82,9</td><td>82,9</td><td>100</td></tr>
+<tr><td>kVA continu à 690 V [kVA]</td><td>40,6</td><td>49,0</td><td>49,0</td><td>62,1</td><td>62,1</td><td>74,1</td><td>74,1</td><td>99,2</td><td>99,2</td><td>119,5</td></tr>
+<tr><td colspan="11"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu à 550 V [A]</td><td>36,0</td><td>49,0</td><td>49,0</td><td>59,0</td><td>59,0</td><td>71,0</td><td>71,0</td><td>87,0</td><td>87,0</td><td>99,0</td></tr>
+<tr><td>Intermittent (surcharge 60 s) à 550 V [A]</td><td>54,0</td><td>53,9</td><td>72,0</td><td>64,9</td><td>87,0</td><td>78,1</td><td>105,0</td><td>95,7</td><td>129</td><td>108,9</td></tr>
+<tr><td>Continu à 690 V [A]</td><td>36,0</td><td>48,0</td><td>48,0</td><td>58,0</td><td>58,0</td><td>70,0</td><td>70,0</td><td>86,0</td><td>–</td><td>–</td></tr>
+<tr><td>Intermittent (surcharge 60 s) à 690 V [A]</td><td>54,0</td><td>52,8</td><td>72,0</td><td>63,8</td><td>87,0</td><td>77,0</td><td>105</td><td>94,6</td><td>–</td><td>–</td></tr>
+<tr><td colspan="11"><strong>Spéciﬁcations supplémentaires</strong></td></tr>
+<tr><td>Section max. du câble pour secteur et moteur [mm<sup>2</sup> (AWG)]</td><td colspan="10">150 (300 MCM)</td></tr>
+<tr><td>Section max. de câble pour frein et répartition de la charge [mm<sup>2</sup> (AWG)]</td><td colspan="10">95 (3/0)</td></tr>
+<tr><td>Section max. de câble<sup>2)</sup> pour sectionneur [mm<sup>2</sup> (AWG)]</td><td colspan="6">95 (3/0)</td><td colspan="2">185, 150, 120 (350 MCM, 300 MCM, 4/0)</td><td colspan="2">–</td></tr>
+<tr><td>Perte de puissance estimée<sup>3)</sup><br>à charge nominale max. [W (HP)]<sup>4)</sup></td><td>600 (0,82)</td><td>740 (1)</td><td>740 (1)</td><td>900 (1,2)</td><td>900 (1,2)</td><td>1100 (1,5)</td><td>1100 (1,5)</td><td>1500 (2)</td><td>1500 (2)</td><td>1800 (2,5)</td></tr>
+<tr><td>Rendement<sup>5)</sup></td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td></tr>
+</table>
+</div>
 
 **Tableau 8.17 Protection B4, C2, C3, alimentation secteur 3 x 525-690 V CA IP20/IP21/IP55, châssis/NEMA1/NEMA 12, P30K-P75K**
 
@@ -777,11 +821,14 @@ L'alimentation 10 V CC est isolée galvaniquement de la tension d'alimentation (
 
 #### Caractéristiques de contrôle
 
-|Résolution de fréquence de sortie à 0-590 Hz|±0,003 Hz|
-|---|---|
-|Temps de réponse système (bornes 18, 19, 27, 29, 32, 33)|≤2 ms|
-|Plage de commande de vitesse (boucle ouverte)|1:100 de la vitesse synchrone|
-|Précision de vitesse (boucle ouverte)|30-4000 tr/min : erreur maximum de±8 tr/min|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Résolution de fréquence de sortie à 0-590 Hz</td><td>±0,003 Hz</td></tr>
+<tr><td>Temps de réponse système (bornes 18, 19, 27, 29, 32, 33)</td><td>≤ 2 ms</td></tr>
+<tr><td>Plage de commande de vitesse (boucle ouverte)</td><td>1:100 de la vitesse synchrone</td></tr>
+<tr><td>Précision de vitesse (boucle ouverte)</td><td>30-4000 tr/min : erreur maximum de ±8 tr/min</td></tr>
+</table>
+</div>
 
 Toutes les caractéristiques de contrôle sont basées sur un moteur asynchrone 4 pôles.
 
@@ -795,21 +842,24 @@ Intervalle de balayage 5 ms Carte de commande, communication série USB Norme US
 
 ## 8.7 Couples de serrage des raccords
 
-||||**Couple [N**•**m (**|**po-lb)]**|||
-|---|---|---|---|---|---|---|
-|**Boîtier**|**Secteur**|**Moteur**|**Raccordement**<br>**CC**|**Frein**|**Terre**|**Terre**|
-|A2|1,8 (16)|1,8 (16)|1,8 (16)|1,8 (16)|3 (27)|0,6 (5)|
-|A3|1,8 (16)|1,8 (16)|1,8 (16)|1,8 (16)|3 (27)|0,6 (5)|
-|A4|1,8 (16)|1,8 (16)|1,8 (16)|1,8 (16)|3 (27)|0,6 (5)|
-|A5|1,8 (16)|1,8 (16)|1,8 (16)|1,8 (16)|3 (27)|0,6 (5)|
-|B1|1,8 (16)|1,8 (16)|1,5 (13)|1,5 (13,3)|3 (27)|0,6 (5)|
-|B2|4,5 (40)|4,5 (40)|3,7 (33)|3,7 (33)|3 (27)|0,6 (5)|
-|B3|1,8 (16)|1,8 (16)|1,8 (16)|1,8 (16)|3 (27)|0,6 (5)|
-|B4|4,5 (40)|4,5 (40)|4,5 (40)|4,5 (40)|3 (27)|0,6 (5)|
-|C1|10 (89)|10 (89)|10 (89)|10 (89)|3 (27)|0,6 (5)|
-|C2|14/24 (124/221)<sup>1) </sup>|14/24 (124/221)<sup>1)</sup>|14 (124)|14 (124)|3 (27)|0,6 (5)|
-|C3|10 (89)|10 (89)|10 (89)|10 (89)|3 (27)|0,6 (5)|
-|C4|14/24 (124/221)<sup>1) </sup>|14/24 (124/221)<sup>1)</sup>|14 (124)|14 (124)|3 (27)|0,6 (5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="6"><strong>Couple [N</strong>•<strong>m (po-lb)]</strong></th></tr>
+<tr><td><strong>Boîtier</strong></td><td><strong>Secteur</strong></td><td><strong>Moteur</strong></td><td><strong>Raccordement</strong><br><strong>CC</strong></td><td><strong>Frein</strong></td><td><strong>Terre</strong></td><td><strong>Terre</strong></td></tr>
+<tr><td>A2</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>A3</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>A4</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>A5</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>B1</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,5 (13)</td><td>1,5 (13,3)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>B2</td><td>4,5 (40)</td><td>4,5 (40)</td><td>3,7 (33)</td><td>3,7 (33)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>B3</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>1,8 (16)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>B4</td><td>4,5 (40)</td><td>4,5 (40)</td><td>4,5 (40)</td><td>4,5 (40)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>C1</td><td>10 (89)</td><td>10 (89)</td><td>10 (89)</td><td>10 (89)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>C2</td><td>14/24 (124/221)<sup>1)</sup></td><td>14/24 (124/221)<sup>1)</sup></td><td>14 (124)</td><td>14 (124)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>C3</td><td>10 (89)</td><td>10 (89)</td><td>10 (89)</td><td>10 (89)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+<tr><td>C4</td><td>14/24 (124/221)<sup>1)</sup></td><td>14/24 (124/221)<sup>1)</sup></td><td>14 (124)</td><td>14 (124)</td><td>3 (27)</td><td>0,6 (5)</td></tr>
+</table>
+</div>
 
 **Tableau 8.18 Couples de serrage des bornes**
 
@@ -837,85 +887,98 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 ### 8.8.1 Conformité CE
 
-|**Boîtier**|**Puissance [kW**<br>**(HP)]**|**Taille de fusible**<br>**recommandée**|**Fusible max.**<br>**recommandé**|**Disjoncteur**<br>**recommandé**<br>**Moeller**|**Seuil de déclen-**<br>**chement max. [A]**|
-|---|---|---|---|---|---|
-|A2|0,25–2,2<br>(0,34–3)|gG-10 (0,25-1,5)<br>gG-16 (2,2)|gG-25|PKZM0-25|25|
-|A3|3,0–3,7<br>(4–5)|gG-16 (3)<br>gG-20 (3,7)|gG-32|PKZM0-25|25|
-|A4|0,25–2,2<br>(0,34–3)|gG-10 (0,25-1,5)<br>gG-16 (2,2)|gG-32|PKZM0-25|25|
-|A5|0,25–3,7<br>(0,34–5)|gG-10 (0,25-1,5)<br>gG-16 (2,2-3)<br>gG-20 (3,7)|gG-32|PKZM0-25|25|
-|B1|5,5–11<br>(7,5–15)|gG-25 (5,5)<br>gG-32 (7,5)|gG-80|PKZM4-63|63|
-|B2|15 (20)|gG-50|gG-100|NZMB1-A100|100|
-|B3|5,5–11<br>(7,5–15)|gG-25|gG-63|PKZM4-50|50|
-|B4|15–18<br>(20–24)|gG-32 (7,5)<br>gG-50 (11)<br>gG-63 (15)|gG-125|NZMB1-A100|100|
-|C1|18,5–30<br>(25–40)|gG-63 (15)<br>gG-80 (18,5)<br>gG-100 (22)|gG-160 (15-18,5)<br>aR-160 (22)|NZMB2-A200|160|
-|C2|37–45<br>(50–60)|aR-160 (30)<br>aR-200 (37)|aR-200 (30)<br>aR-250 (37)|NZMB2-A250|250|
-|C3|22–30<br>(30–40)|gG-80 (18,5)<br>aR-125 (22)|gG-150 (18,5)<br>aR-160 (22)|NZMB2-A200|150|
-|C4|37–45<br>(50–60)|aR-160 (30)<br>aR-200 (37)|aR-200 (30)<br>aR-250 (37)|NZMB2-A250|250|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Taille de fusible recommandée</strong></th><th><strong>Fusible max. recommandé</strong></th><th><strong>Disjoncteur recommandé Moeller</strong></th><th><strong>Seuil de déclen-chement max. [A]</strong></th></tr>
+<tr><td>A2</td><td>0,25–2,2 (0,34–3)</td><td>gG-10 (0,25-1,5) gG-16 (2,2)</td><td>gG-25</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A3</td><td>3,0–3,7 (4–5)</td><td>gG-16 (3)<br>gG-20 (3,7)</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A4</td><td>0,25–2,2 (0,34–3)</td><td>gG-10 (0,25-1,5) gG-16 (2,2)</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A5</td><td>0,25–3,7 (0,34–5)</td><td>gG-10 (0,25-1,5) gG-16 (2,2-3)<br>gG-20 (3,7)</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>B1</td><td>5,5–11 (7,5–15)</td><td>gG-25 (5,5)<br>gG-32 (7,5)</td><td>gG-80</td><td>PKZM4-63</td><td>63</td></tr>
+<tr><td>B2</td><td>15 (20)</td><td>gG-50</td><td>gG-100</td><td>NZMB1-A100</td><td>100</td></tr>
+<tr><td>B3</td><td>5,5–11 (7,5–15)</td><td>gG-25</td><td>gG-63</td><td>PKZM4-50</td><td>50</td></tr>
+<tr><td>B4</td><td>15–18 (20–24)</td><td>gG-32 (7,5)<br>gG-50 (11)<br>gG-63 (15)</td><td>gG-125</td><td>NZMB1-A100</td><td>100</td></tr>
+<tr><td>C1</td><td>18,5–30 (25–40)</td><td>gG-63 (15)<br>gG-80 (18,5) gG-100 (22)</td><td>gG-160 (15-18,5) aR-160 (22)</td><td>NZMB2-A200</td><td>160</td></tr>
+<tr><td>C2</td><td>37–45 (50–60)</td><td>aR-160 (30)<br>aR-200 (37)</td><td>aR-200 (30)<br>aR-250 (37)</td><td>NZMB2-A250</td><td>250</td></tr>
+<tr><td>C3</td><td>22–30 (30–40)</td><td>gG-80 (18,5) aR-125 (22)</td><td>gG-150 (18,5) aR-160 (22)</td><td>NZMB2-A200</td><td>150</td></tr>
+<tr><td>C4</td><td>37–45 (50–60)</td><td>aR-160 (30)<br>aR-200 (37)</td><td>aR-200 (30)<br>aR-250 (37)</td><td>NZMB2-A250</td><td>250</td></tr>
+</table>
+</div>
 
 **Tableau 8.19 200-240 V, tailles de boîtier A, B et C**
 
 <span id="page-75"></span>
 
-|**Boîtier**|**Puissance [kW**<br>**(HP)]**|**Taille de fusible**<br>**recommandée**|**Fusible max.**<br>**recommandé**|**Disjoncteur**<br>**recommandé**<br>**Moeller**|**Seuil de déclen-**<br>**chement max. [A]**|
-|---|---|---|---|---|---|
-|A2|1,1–4,0<br>(1,5–5)|gG-10 (0,37-3)<br>gG-16 (4)|gG-25|PKZM0-25|25|
-|A3|5,5–7,5<br>(7,5–10)|gG-16|gG-32|PKZM0-25|25|
-|A4|1,1–4,0<br>(1,5–5)|gG-10 (0,37-3)<br>gG-16 (4)|gG-32|PKZM0-25|25|
-|A5|1,1–7,5<br>(1,5–10)|gG-10 (0,37-3)<br>gG-16 (4-7,5)|gG-32|PKZM0-25|25|
-|B1|11–18,5<br>(15–25)|gG-40|gG-80|PKZM4-63|63|
-|B2|22–30<br>(30–40)|gG-50 (18,5)<br>gG-63 (22)|gG-100|NZMB1-A100|100|
-|B3|11–18<br>(15–24)|gG-40|gG-63|PKZM4-50|50|
-|B4|22–37<br>(30–50)|gG-50 (18,5)<br>gG-63 (22)<br>gG-80 (30)|gG-125|NZMB1-A100|100|
-|C1|37–55<br>(50–75)|gG-80 (30)<br>gG-100 (37)<br>gG-160 (45)|gG-160|NZMB2-A200|160|
-|C2|75–90<br>(100–125)|aR-200 (55)<br>aR-250 (75)|aR-250|NZMB2-A250|250|
-|C3|45–55<br>(60–75)|gG-100 (37)<br>gG-160 (45)|gG-150 (37)<br>gG-160 (45)|NZMB2-A200|150|
-|C4|75–90<br>(100–125)|aR-200 (55)<br>aR-250 (75)|aR-250|NZMB2-A250|250|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Taille de fusible recommandée</strong></th><th><strong>Fusible max. recommandé</strong></th><th><strong>Disjoncteur recommandé Moeller</strong></th><th><strong>Seuil de déclen-chement max. [A]</strong></th></tr>
+<tr><td>A2</td><td>1,1–4,0 (1,5–5)</td><td>gG-10 (0,37-3) gG-16 (4)</td><td>gG-25</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A3</td><td>5,5–7,5 (7,5–10)</td><td>gG-16</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A4</td><td>1,1–4,0 (1,5–5)</td><td>gG-10 (0,37-3) gG-16 (4)</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A5</td><td>1,1–7,5 (1,5–10)</td><td>gG-10 (0,37-3) gG-16 (4-7,5)</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>B1</td><td>11–18,5 (15–25)</td><td>gG-40</td><td>gG-80</td><td>PKZM4-63</td><td>63</td></tr>
+<tr><td>B2</td><td>22–30 (30–40)</td><td>gG-50 (18,5)<br>gG-63 (22)</td><td>gG-100</td><td>NZMB1-A100</td><td>100</td></tr>
+<tr><td>B3</td><td>11–18 (15–24)</td><td>gG-40</td><td>gG-63</td><td>PKZM4-50</td><td>50</td></tr>
+<tr><td>B4</td><td>22–37 (30–50)</td><td>gG-50 (18,5)<br>gG-63 (22)<br>gG-80 (30)</td><td>gG-125</td><td>NZMB1-A100</td><td>100</td></tr>
+<tr><td>C1</td><td>37–55 (50–75)</td><td>gG-80 (30)<br>gG-100 (37) gG-160 (45)</td><td>gG-160</td><td>NZMB2-A200</td><td>160</td></tr>
+<tr><td>C2</td><td>75–90 (100–125)</td><td>aR-200 (55)<br>aR-250 (75)</td><td>aR-250</td><td>NZMB2-A250</td><td>250</td></tr>
+<tr><td>C3</td><td>45–55 (60–75)</td><td>gG-100 (37) gG-160 (45)</td><td>gG-150 (37) gG-160 (45)</td><td>NZMB2-A200</td><td>150</td></tr>
+<tr><td>C4</td><td>75–90 (100–125)</td><td>aR-200 (55)<br>aR-250 (75)</td><td>aR-250</td><td>NZMB2-A250</td><td>250</td></tr>
+</table>
+</div>
 
 **Tableau 8.20 380-480 V, tailles de boîtier A, B et C**
 
-|**Boîtier**|**Puissance [kW**<br>**(HP)]**|**Taille de fusible**<br>**recommandée**|**Fusible max.**<br>**recommandé**|**Disjoncteur**<br>**recommandé**<br>**Moeller**|**Seuil de déclen-**<br>**chement max. [A]**|
-|---|---|---|---|---|---|
-|A2|1,1–4,0<br>(1,5–5)|gG-10|gG-25|PKZM0-25|25|
-|A3|5,5–7,5<br>(7,5–10)|gG-10 (5,5)<br>gG-16 (7,5)|gG-32|PKZM0-25|25|
-|A5|1,1–7,5<br>(1,5–10)|gG-10 (0,75-5,5)<br>gG-16 (7,5)|gG-32|PKZM0-25|25|
-|B1|11–18<br>(15–24)|gG-25 (11)<br>gG-32 (15)<br>gG-40 (18,5)|gG-80|PKZM4-63|63|
-|B2|22–30<br>(30–40)|gG-50 (22)<br>gG-63 (30)|gG-100|NZMB1-A100|100|
-|B3|11–18,5<br>(15–25)|gG-25 (11)<br>gG-32 (15)|gG-63|PKZM4-50|50|
-|B4|22–37<br>(30–50)|gG-40 (18,5)<br>gG-50 (22)<br>gG-63 (30)|gG-125|NZMB1-A100|100|
-|C1|37–55<br>(50–75)|gG-63 (37)<br>gG-100 (45)<br>aR-160 (55)|gG-160 (37-45)<br>aR-250 (55)|NZMB2-A200|160|
-|C2|75–90<br>(100–125)|aR-200 (75)|aR-250|NZMB2-A250|250|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Taille de fusible recommandée</strong></th><th><strong>Fusible max. recommandé</strong></th><th><strong>Disjoncteur recommandé Moeller</strong></th><th><strong>Seuil de déclen-chement max. [A]</strong></th></tr>
+<tr><td>A2</td><td>1,1–4,0 (1,5–5)</td><td>gG-10</td><td>gG-25</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A3</td><td>5,5–7,5 (7,5–10)</td><td>gG-10 (5,5)<br>gG-16 (7,5)</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>A5</td><td>1,1–7,5 (1,5–10)</td><td>gG-10 (0,75-5,5) gG-16 (7,5)</td><td>gG-32</td><td>PKZM0-25</td><td>25</td></tr>
+<tr><td>B1</td><td>11–18 (15–24)</td><td>gG-25 (11)<br>gG-32 (15)<br>gG-40 (18,5)</td><td>gG-80</td><td>PKZM4-63</td><td>63</td></tr>
+<tr><td>B2</td><td>22–30 (30–40)</td><td>gG-50 (22)<br>gG-63 (30)</td><td>gG-100</td><td>NZMB1-A100</td><td>100</td></tr>
+<tr><td>B3</td><td>11–18,5 (15–25)</td><td>gG-25 (11)<br>gG-32 (15)</td><td>gG-63</td><td>PKZM4-50</td><td>50</td></tr>
+<tr><td>B4</td><td>22–37 (30–50)</td><td>gG-40 (18,5)<br>gG-50 (22)<br>gG-63 (30)</td><td>gG-125</td><td>NZMB1-A100</td><td>100</td></tr>
+<tr><td>C1</td><td>37–55 (50–75)</td><td>gG-63 (37)<br>gG-100 (45)<br>aR-160 (55)</td><td>gG-160 (37-45) aR-250 (55)</td><td>NZMB2-A200</td><td>160</td></tr>
+<tr><td>C2</td><td>75–90 (100–125)</td><td>aR-200 (75)</td><td>aR-250</td><td>NZMB2-A250</td><td>250</td></tr>
+</table>
+</div>
 
 <span id="page-76"></span>
 
-|**Boîtier**|**Puissance [kW**<br>**(HP)]**|**Taille de fusible**<br>**recommandée**|**Fusible max.**<br>**recommandé**|**Disjoncteur**<br>**recommandé**<br>**Moeller**|**Seuil de déclen-**<br>**chement max. [A]**|
-|---|---|---|---|---|---|
-|C3|45–55|gG-63 (37)|gG-150|NZMB2-A200|150|
-||(60–75)|gG-100 (45)||||
-|C4|75–90|aR-160 (55)|aR-250|NZMB2-A250|250|
-||(100–125)|aR-200 (75)||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Taille de fusible recommandée</strong></th><th><strong>Fusible max. recommandé</strong></th><th><strong>Disjoncteur recommandé Moeller</strong></th><th><strong>Seuil de déclen-chement max. [A]</strong></th></tr>
+<tr><td>C3</td><td>45–55 (60–75)</td><td>gG-63 (37)<br>gG-100 (45)</td><td>gG-150</td><td>NZMB2-A200</td><td>150</td></tr>
+<tr><td>C4</td><td>75–90 (100–125)</td><td>aR-160 (55)<br>aR-200 (75)</td><td>aR-250</td><td>NZMB2-A250</td><td>250</td></tr>
+</table>
+</div>
 
 **Tableau 8.21 525-600 V, tailles de boîtier A, B et C**
 
-|**Boîtier**|**Puissance [kW**<br>**(HP)]**|**Taille de fusible**<br>**recommandée**|**Fusible max.**<br>**recommandé**|**Disjoncteur**<br>**recommandé**<br>**Danfoss**|**Seuil de déclen-**<br>**chement max.**<br>**[A]**|
-|---|---|---|---|---|---|
-||1,1 (1,5)|gG-6|gG-25|CTI25M 10-16|16|
-||1,5 (2)|gG-6|gG-25|CTI25M 10-16|16|
-||2,2 (3)|gG-6|gG-25|CTI25M 10-16|16|
-|A3|3 (4)|gG-10|gG-25|CTI25M 10-16|16|
-||4 (5)|gG-10|gG-25|CTI25M 10-16|16|
-||5,5 (7,5)|gG-16|gG-25|CTI25M 10-16|16|
-||7,5 (10)|gG-16|gG-25|CTI25M 10-16|16|
-||11 (15)|gG-25|gG-63|–|–|
-|B2|15 (20)|gG-25|gG-63|–|–|
-||18 (24)|gG-32|–|–|–|
-||22 (30)|gG-32|–|–|–|
-||30 (40)|gG-40|–|–|–|
-||37 (50)|gG-63|gG-80|–|–|
-|C2|45 (60)|gG-63|gG-100|–|–|
-||55 (75)|gG-80|gG-125|–|–|
-||75 (100)|gG-100|gG-160|–|–|
-|C3|37 (50)|gG-100|gG-125|–|–|
-||45 (60)|gG-125|gG-160|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Taille de fusible recommandée</strong></th><th><strong>Fusible max. recommandé</strong></th><th><strong>Disjoncteur recommandé Danfoss</strong></th><th><strong>Seuil de déclen-chement max. [A]</strong></th></tr>
+<tr><td rowspan="7">A3</td><td>1,1 (1,5)</td><td>gG-6</td><td>gG-25</td><td>CTI25M 10-16</td><td>16</td></tr>
+<tr><td>1,5 (2)</td><td>gG-6</td><td>gG-25</td><td>CTI25M 10-16</td><td>16</td></tr>
+<tr><td>2,2 (3)</td><td>gG-6</td><td>gG-25</td><td>CTI25M 10-16</td><td>16</td></tr>
+<tr><td>3 (4)</td><td>gG-10</td><td>gG-25</td><td>CTI25M 10-16</td><td>16</td></tr>
+<tr><td>4 (5)</td><td>gG-10</td><td>gG-25</td><td>CTI25M 10-16</td><td>16</td></tr>
+<tr><td>5,5 (7,5)</td><td>gG-16</td><td>gG-25</td><td>CTI25M 10-16</td><td>16</td></tr>
+<tr><td>7,5 (10)</td><td>gG-16</td><td>gG-25</td><td>CTI25M 10-16</td><td>16</td></tr>
+<tr><td rowspan="4">B2</td><td>11 (15)</td><td>gG-25</td><td>gG-63</td><td>–</td><td>–</td></tr>
+<tr><td>15 (20)</td><td>gG-25</td><td>gG-63</td><td>–</td><td>–</td></tr>
+<tr><td>18 (24)</td><td>gG-32</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>22 (30)</td><td>gG-32</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="5">C2</td><td>30 (40)</td><td>gG-40</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>37 (50)</td><td>gG-63</td><td>gG-80</td><td>–</td><td>–</td></tr>
+<tr><td>45 (60)</td><td>gG-63</td><td>gG-100</td><td>–</td><td>–</td></tr>
+<tr><td>55 (75)</td><td>gG-80</td><td>gG-125</td><td>–</td><td>–</td></tr>
+<tr><td>75 (100)</td><td>gG-100</td><td>gG-160</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="2">C3</td><td>37 (50)</td><td>gG-100</td><td>gG-125</td><td>–</td><td>–</td></tr>
+<tr><td>45 (60)</td><td>gG-125</td><td>gG-160</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 8.22 525-690 V, tailles de boîtier A, B et C**
 
@@ -923,21 +986,21 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 ### 8.8.2 Conformité UL
 
-||||||**Taille de fusible max.**|||**recommandée**||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Puissa**<br>**nce**<br>**[kW**|**Taille**<br>**max**<br>**de**|**Buss-**<br>**mann**<br>**JFHR2**|**Buss-**<br>**mann**<br>**RK1**|**Buss-**<br>**mann**<br>**J**|**Buss-**<br>**mann**<br>**T**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**SIBA**<br>**RK1**|**LittelFu**<br>**se**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**CC**|**Ferraz-**<br>**Shawmut**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**J**|
-|**(HP)]**|**fusible**<br>**d'entré**<br>**e**<br>**[A]**|||||||||||||
-|1,1<br>(1,5)|15|FWX-15|KTN-R15|JKS-15|JJN-15|FNQ-<br>R-15|KTK-<br>R-15|LP-<br>CC-15|5017906-<br>016|KLN-<br>R15|ATM-R15|A2K-15R|HSJ15|
-|1,5 (2)|20|FWX-20|KTN-R20|JKS-20|JJN-20|FNQ-<br>R-20|KTK-<br>R-20|LP-<br>CC-20|5017906-<br>020|KLN-<br>R20|ATM-R20|A2K-20R|HSJ20|
-|2,2 (3)|30<sup>1)</sup>|FWX-30|KTN-R30|JKS-30|JJN-30|FNQ-<br>R-30|KTK-<br>R-30|LP-<br>CC-30|5012406-<br>032|KLN-<br>R30|ATM-R30|A2K-30R|HSJ30|
-|3,0 (4)|35|FWX-35|KTN-R35|JKS-35|JJN-35|–|–|–|–|KLN-<br>R35|–|A2K-35R|HSJ35|
-|3,7 (5)|50|FWX-50|KTN-R50|JKS-50|JJN-50|–|–|–|5014006-<br>050|KLN-<br>R50|–|A2K-50R|HSJ50|
-|5,5<br>(7,5)|60<sup>2)</sup>|FWX-60|KTN-R60|JKS-60|JJN-60|–|–|–|5014006-<br>063|KLN-<br>R60|–|A2K-60R|HSJ60|
-|7,5<br>(10)|80|FWX-80|KTN-R80|JKS-80|JJN-80|–|–|–|5014006-<br>080|KLN-<br>R80|–|A2K-80R|HSJ80|
-|15||FWX-|KTN-||||||2028220-|KLN-||||
-|(20)|150|150|R150|JKS-150|JJN-150|–|–|–|150|R150|–|A2K-150R|HSJ150|
-|22||FWX-|KTN-||||||2028220-|KLN-||||
-|(30)|200|200|R200|JKS-200|JJN-200|–|–|–|200|R200|–|A2K-200R|HSJ200|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="14"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissa nce [kW (HP)]</strong></td><td><strong>Taille max de fusible d'entré e [A]</strong></td><td><strong>Buss-mann JFHR2</strong></td><td><strong>Buss-mann RK1</strong></td><td><strong>Buss-mann J</strong></td><td><strong>Buss-mann T</strong></td><td><strong>Buss-mann CC</strong></td><td><strong>Buss-mann CC</strong></td><td><strong>Buss-mann CC</strong></td><td><strong>SIBA RK1</strong></td><td><strong>LittelFu se RK1</strong></td><td><strong>Ferraz-Shawmut CC</strong></td><td><strong>Ferraz-Shawmut RK1</strong></td><td><strong>Ferraz-Shawmut J</strong></td></tr>
+<tr><td>1,1 (1,5)</td><td>15</td><td>FWX-15</td><td>KTN-R15</td><td>JKS-15</td><td>JJN-15</td><td>FNQ-R-15</td><td>KTK-R-15</td><td>LP-CC-15</td><td>5017906-016</td><td>KLN-R15</td><td>ATM-R15</td><td>A2K-15R</td><td>HSJ15</td></tr>
+<tr><td>1,5 (2)</td><td>20</td><td>FWX-20</td><td>KTN-R20</td><td>JKS-20</td><td>JJN-20</td><td>FNQ-R-20</td><td>KTK-R-20</td><td>LP-CC-20</td><td>5017906-020</td><td>KLN-R20</td><td>ATM-R20</td><td>A2K-20R</td><td>HSJ20</td></tr>
+<tr><td>2,2 (3)</td><td>30<sup>1)</sup></td><td>FWX-30</td><td>KTN-R30</td><td>JKS-30</td><td>JJN-30</td><td>FNQ-R-30</td><td>KTK-R-30</td><td>LP-CC-30</td><td>5012406-032</td><td>KLN-R30</td><td>ATM-R30</td><td>A2K-30R</td><td>HSJ30</td></tr>
+<tr><td>3,0 (4)</td><td>35</td><td>FWX-35</td><td>KTN-R35</td><td>JKS-35</td><td>JJN-35</td><td>–</td><td>–</td><td>–</td><td>–</td><td>KLN-R35</td><td>–</td><td>A2K-35R</td><td>HSJ35</td></tr>
+<tr><td>3,7 (5)</td><td>50</td><td>FWX-50</td><td>KTN-R50</td><td>JKS-50</td><td>JJN-50</td><td>–</td><td>–</td><td>–</td><td>5014006-050</td><td>KLN-R50</td><td>–</td><td>A2K-50R</td><td>HSJ50</td></tr>
+<tr><td>5,5 (7,5)</td><td>60<sup>2)</sup></td><td>FWX-60</td><td>KTN-R60</td><td>JKS-60</td><td>JJN-60</td><td>–</td><td>–</td><td>–</td><td>5014006-063</td><td>KLN-R60</td><td>–</td><td>A2K-60R</td><td>HSJ60</td></tr>
+<tr><td>7,5 (10)</td><td>80</td><td>FWX-80</td><td>KTN-R80</td><td>JKS-80</td><td>JJN-80</td><td>–</td><td>–</td><td>–</td><td>5014006-080</td><td>KLN-R80</td><td>–</td><td>A2K-80R</td><td>HSJ80</td></tr>
+<tr><td>15 (20)</td><td>150</td><td>FWX-150</td><td>KTN-R150</td><td>JKS-150</td><td>JJN-150</td><td>–</td><td>–</td><td>–</td><td>2028220-150</td><td>KLN-R150</td><td>–</td><td>A2K-150R</td><td>HSJ150</td></tr>
+<tr><td>22 (30)</td><td>200</td><td>FWX-200</td><td>KTN-R200</td><td>JKS-200</td><td>JJN-200</td><td>–</td><td>–</td><td>–</td><td>2028220-200</td><td>KLN-R200</td><td>–</td><td>A2K-200R</td><td>HSJ200</td></tr>
+</table>
+</div>
 
 **Tableau 8.23 1 x 200-240 V, tailles de boîtier A, B et C**
 
@@ -945,16 +1008,16 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 2) Siba autorisé jusqu'à 63 A.
 
-||||||**Taille de fusible max.**|||**recommandée**||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Puissa**<br>**nce**<br>**[kW**|**Taille**<br>**de**<br>**fusibl**|**Buss-**<br>**mann**<br>**JFHR2**|**Buss-**<br>**mann**<br>**RK1**|**Buss-**<br>**mann**<br>**J**|**Buss-**<br>**mann**<br>**T**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**Buss-**<br>**mann**<br>**CC**|**SIBA**<br>**RK1**|**LittelFus**<br>**e**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**CC**|**Ferraz-**<br>**Shawmut**<br>**RK1**|**Ferraz-**<br>**Shawmut**<br>**J**|
-|**(HP)]**|**e**<br>**d'entr**<br>**ée**<br>**max.**<br>**[A]**|||||||||||||
-|7,5<br>(10)|60|FWH-60|KTS-R60|JKS-60|JJS-60|–|–|–|5014006-<br>063|KLS-R60|–|A6K-60R|HSJ60|
-|11 (15)|80|FWH-80|KTS-R80|JKS-80|JJS-80|–|–|–|2028220-<br>100|KLS-R80|–|A6K-80R|HSJ80|
-|||FWH-|KTS-||||||2028220-|||||
-|22 (30)|150|150|R150|JKS-150|JJS-150|–|–|–|160|KLS-R150|–|A6K-150R|HSJ150|
-|||FWH-|KTS-||||||2028220-|||||
-|37 (50)|200|200|R200|JKS-200|JJS-200|–|–|–|200|KLS-200|–|A6K-200R|HSJ200|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="14"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissa nce [kW (HP)]</strong></td><td><strong>Taille de fusibl e d'entr ée max. [A]</strong></td><td><strong>Buss-mann JFHR2</strong></td><td><strong>Buss-mann RK1</strong></td><td><strong>Buss-mann J</strong></td><td><strong>Buss-mann T</strong></td><td><strong>Buss-mann CC</strong></td><td><strong>Buss-mann CC</strong></td><td><strong>Buss-mann CC</strong></td><td><strong>SIBA RK1</strong></td><td><strong>LittelFus e RK1</strong></td><td><strong>Ferraz-Shawmut CC</strong></td><td><strong>Ferraz-Shawmut RK1</strong></td><td><strong>Ferraz-Shawmut J</strong></td></tr>
+<tr><td>7,5 (10)</td><td>60</td><td>FWH-60</td><td>KTS-R60</td><td>JKS-60</td><td>JJS-60</td><td>–</td><td>–</td><td>–</td><td>5014006-063</td><td>KLS-R60</td><td>–</td><td>A6K-60R</td><td>HSJ60</td></tr>
+<tr><td>11 (15)</td><td>80</td><td>FWH-80</td><td>KTS-R80</td><td>JKS-80</td><td>JJS-80</td><td>–</td><td>–</td><td>–</td><td>2028220-100</td><td>KLS-R80</td><td>–</td><td>A6K-80R</td><td>HSJ80</td></tr>
+<tr><td>22 (30)</td><td>150</td><td>FWH-150</td><td>KTS-R150</td><td>JKS-150</td><td>JJS-150</td><td>–</td><td>–</td><td>–</td><td>2028220-160</td><td>KLS-R150</td><td>–</td><td>A6K-150R</td><td>HSJ150</td></tr>
+<tr><td>37 (50)</td><td>200</td><td>FWH-200</td><td>KTS-R200</td><td>JKS-200</td><td>JJS-200</td><td>–</td><td>–</td><td>–</td><td>2028220-200</td><td>KLS-200</td><td>–</td><td>A6K-200R</td><td>HSJ200</td></tr>
+</table>
+</div>
 
 **Tableau 8.24 1 x 380-500 V, tailles de boîtier B et C**
 
@@ -970,41 +1033,47 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 - Les fusibles A6KR de Ferraz-Shawmut peuvent remplacer les fusibles A2KR pour les variateurs de fréquence de 240 V.
 
-||||**Taille de fusible**|**max. recommandée**|||
-|---|---|---|---|---|---|---|
-|**Puissance**<br>**[kW (HP)]**|**Bussmann**<br>**Type RK1**<sup>**1)**</sup>|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**|**Bussmann**<br>**Type CC**|
-|0,25–0,37<br>(0,34–0,5)|KTN-R-05|JKS-05|JJN-05|FNQ-R-5|KTK-R-5|LP-CC-5|
-|0,55–1,1<br>(0,75–1,5)|KTN-R-10|JKS-10|JJN-10|FNQ-R-10|KTK-R-10|LP-CC-10|
-|1,5 (2)|KTN-R-15|JKS-15|JJN-15|FNQ-R-15|KTK-R-15|LP-CC-15|
-|2,2 (3)|KTN-R-20|JKS-20|JJN-20|FNQ-R-20|KTK-R-20|LP-CC-20|
-|3,0 (4)|KTN-R-25|JKS-25|JJN-25|FNQ-R-25|KTK-R-25|LP-CC-25|
-|3,7 (5)|KTN-R-30|JKS-30|JJN-30|FNQ-R-30|KTK-R-30|LP-CC-30|
-|5,5–7,5<br>(7,5–10)|KTN-R-50|JKS-50|JJN-50|–|–|–|
-|11 (15)|KTN-R-60|JKS-60|JJN-60|–|–|–|
-|15 (20)|KTN-R-80|JKS-80|JJN-80|–|–|–|
-|18,5–22<br>(25–30)|KTN-R-125|JKS-125|JJN-125|–|–|–|
-|30 (40)|KTN-R-150|JKS-150|JJN-150|–|–|–|
-|37 (50)|KTN-R-200|JKS-200|JJN-200|–|–|–|
-|45 (60)|KTN-R-250|JKS-250|JJN-250|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="6"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissance [kW (HP)]</strong></td><td><strong>Bussmann Type RK1 <sup>1)</sup></strong></td><td><strong>Bussmann Type J</strong></td><td><strong>Bussmann Type T</strong></td><td><strong>Bussmann Type CC</strong></td><td><strong>Bussmann</strong></td><td><strong>Bussmann Type CC</strong></td></tr>
+<tr><td>0,25–0,37 (0,34–0,5)</td><td>KTN-R-05</td><td>JKS-05</td><td>JJN-05</td><td>FNQ-R-5</td><td>KTK-R-5</td><td>LP-CC-5</td></tr>
+<tr><td>0,55–1,1 (0,75–1,5)</td><td>KTN-R-10</td><td>JKS-10</td><td>JJN-10</td><td>FNQ-R-10</td><td>KTK-R-10</td><td>LP-CC-10</td></tr>
+<tr><td>1,5 (2)</td><td>KTN-R-15</td><td>JKS-15</td><td>JJN-15</td><td>FNQ-R-15</td><td>KTK-R-15</td><td>LP-CC-15</td></tr>
+<tr><td>2,2 (3)</td><td>KTN-R-20</td><td>JKS-20</td><td>JJN-20</td><td>FNQ-R-20</td><td>KTK-R-20</td><td>LP-CC-20</td></tr>
+<tr><td>3,0 (4)</td><td>KTN-R-25</td><td>JKS-25</td><td>JJN-25</td><td>FNQ-R-25</td><td>KTK-R-25</td><td>LP-CC-25</td></tr>
+<tr><td>3,7 (5)</td><td>KTN-R-30</td><td>JKS-30</td><td>JJN-30</td><td>FNQ-R-30</td><td>KTK-R-30</td><td>LP-CC-30</td></tr>
+<tr><td>5,5–7,5 (7,5–10)</td><td>KTN-R-50</td><td>JKS-50</td><td>JJN-50</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>11 (15)</td><td>KTN-R-60</td><td>JKS-60</td><td>JJN-60</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>15 (20)</td><td>KTN-R-80</td><td>JKS-80</td><td>JJN-80</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>18,5–22 (25–30)</td><td>KTN-R-125</td><td>JKS-125</td><td>JJN-125</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>30 (40)</td><td>KTN-R-150</td><td>JKS-150</td><td>JJN-150</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>37 (50)</td><td>KTN-R-200</td><td>JKS-200</td><td>JJN-200</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>45 (60)</td><td>KTN-R-250</td><td>JKS-250</td><td>JJN-250</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 8.25 3 x 200-240 V, tailles de boîtier A, B et C**
 
-||||**Taille**|**de fusible max.**|**recommandée**||||
-|---|---|---|---|---|---|---|---|---|
-|**Puissance**<br>**[kW (HP)]**|**SIBA**<br>**Type RK1**|**LittelFuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type CC**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**<sup>**2)**</sup>|**Bussmann**<br>**Type JFHR2**<sup>**3)**</sup>|**LittelFuse**<br>**JFHR2**|**Ferraz-**<br>**Shawmut**<br>**JFHR2**<sup>**4)**</sup>|**Ferraz-**<br>**Shawmut**<br>**J**|
-|0,25–0,37<br>(0,34–0,5)|5017906-005|KLN-R-05|ATM-R-05|A2K-05-R|FWX-5|–|–|HSJ-6|
-|0,55–1,1<br>(0,75–1,5)|5017906-010|KLN-R-10|ATM-R-10|A2K-10-R|FWX-10|–|–|HSJ-10|
-|1,5 (2)|5017906-016|KLN-R-15|ATM-R-15|A2K-15-R|FWX-15|–|–|HSJ-15|
-|2,2 (3)|5017906-020|KLN-R-20|ATM-R-20|A2K-20-R|FWX-20|–|–|HSJ-20|
-|3,0 (4)|5017906-025|KLN-R-25|ATM-R-25|A2K-25-R|FWX-25|–|–|HSJ-25|
-|3,7 (5)|5012406-032|KLN-R-30|ATM-R-30|A2K-30-R|FWX-30|–|–|HSJ-30|
-|5,5–7,5<br>(7,5–10)|5014006-050|KLN-R-50|–|A2K-50-R|FWX-50|–|–|HSJ-50|
-|11 (15)|5014006-063|KLN-R-60|–|A2K-60-R|FWX-60|–|–|HSJ-60|
-|15 (20)|5014006-080|KLN-R-80|–|A2K-80-R|FWX-80|–|–|HSJ-80|
-|18,5–22<br>(25–30)|2028220-125|KLN-R-125|–|A2K-125-R|FWX-125|–|–|HSJ-125|
-|30 (40)|2028220-150|KLN-R-150|–|A2K-150-R|FWX-150|L25S-150|A25X-150|HSJ-150|
-|37 (50)|2028220-200|KLN-R-200|–|A2K-200-R|FWX-200|L25S-200|A25X-200|HSJ-200|
-|45 (60)|2028220-250|KLN-R-250|–|A2K-250-R|FWX-250|L25S-250|A25X-250|HSJ-250|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="8"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissance [kW (HP)]</strong></td><td><strong>SIBA Type RK1</strong></td><td><strong>LittelFuse Type RK1</strong></td><td><strong>Ferraz-Shawmut Type CC</strong></td><td><strong>Ferraz-Shawmut Type RK1<sup>2)</sup></strong></td><td><strong>Bussmann Type JFHR2<sup>3)</sup></strong></td><td><strong>LittelFuse JFHR2</strong></td><td><strong>Ferraz-Shawmut JFHR2<sup>4)</sup></strong></td><td><strong>Ferraz-Shawmut J</strong></td></tr>
+<tr><td>0,25–0,37 (0,34–0,5)</td><td>5017906-005</td><td>KLN-R-05</td><td>ATM-R-05</td><td>A2K-05-R</td><td>FWX-5</td><td>–</td><td>–</td><td>HSJ-6</td></tr>
+<tr><td>0,55–1,1 (0,75–1,5)</td><td>5017906-010</td><td>KLN-R-10</td><td>ATM-R-10</td><td>A2K-10-R</td><td>FWX-10</td><td>–</td><td>–</td><td>HSJ-10</td></tr>
+<tr><td>1,5 (2)</td><td>5017906-016</td><td>KLN-R-15</td><td>ATM-R-15</td><td>A2K-15-R</td><td>FWX-15</td><td>–</td><td>–</td><td>HSJ-15</td></tr>
+<tr><td>2,2 (3)</td><td>5017906-020</td><td>KLN-R-20</td><td>ATM-R-20</td><td>A2K-20-R</td><td>FWX-20</td><td>–</td><td>–</td><td>HSJ-20</td></tr>
+<tr><td>3,0 (4)</td><td>5017906-025</td><td>KLN-R-25</td><td>ATM-R-25</td><td>A2K-25-R</td><td>FWX-25</td><td>–</td><td>–</td><td>HSJ-25</td></tr>
+<tr><td>3,7 (5)</td><td>5012406-032</td><td>KLN-R-30</td><td>ATM-R-30</td><td>A2K-30-R</td><td>FWX-30</td><td>–</td><td>–</td><td>HSJ-30</td></tr>
+<tr><td>5,5–7,5 (7,5–10)</td><td>5014006-050</td><td>KLN-R-50</td><td>–</td><td>A2K-50-R</td><td>FWX-50</td><td>–</td><td>–</td><td>HSJ-50</td></tr>
+<tr><td>11 (15)</td><td>5014006-063</td><td>KLN-R-60</td><td>–</td><td>A2K-60-R</td><td>FWX-60</td><td>–</td><td>–</td><td>HSJ-60</td></tr>
+<tr><td>15 (20)</td><td>5014006-080</td><td>KLN-R-80</td><td>–</td><td>A2K-80-R</td><td>FWX-80</td><td>–</td><td>–</td><td>HSJ-80</td></tr>
+<tr><td>18,5–22 (25–30)</td><td>2028220-125</td><td>KLN-R-125</td><td>–</td><td>A2K-125-R</td><td>FWX-125</td><td>–</td><td>–</td><td>HSJ-125</td></tr>
+<tr><td>30 (40)</td><td>2028220-150</td><td>KLN-R-150</td><td>–</td><td>A2K-150-R</td><td>FWX-150</td><td>L25S-150</td><td>A25X-150</td><td>HSJ-150</td></tr>
+<tr><td>37 (50)</td><td>2028220-200</td><td>KLN-R-200</td><td>–</td><td>A2K-200-R</td><td>FWX-200</td><td>L25S-200</td><td>A25X-200</td><td>HSJ-200</td></tr>
+<tr><td>45 (60)</td><td>2028220-250</td><td>KLN-R-250</td><td>–</td><td>A2K-250-R</td><td>FWX-250</td><td>L25S-250</td><td>A25X-250</td><td>HSJ-250</td></tr>
+</table>
+</div>
 
 **Tableau 8.26 3 x 200-240 V, tailles de boîtier A, B et C**
 
@@ -1018,45 +1087,51 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 <span id="page-79"></span>
 
-||||**Taille de fusible max. recommandée**||||
-|---|---|---|---|---|---|---|
-|**Puissance**<br>**[kW (HP)]**|**Bussmann**<br>**Type RK1**|**Bussmann**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|**Bussmann**<br>**Type CC**|
-|–|KTS-R-6|JKS-6|JJS-6|FNQ-R-6|KTK-R-6|LP-CC-6|
-|1,1–2,2<br>(1,5–3)|KTS-R-10|JKS-10|JJS-10|FNQ-R-10|KTK-R-10|LP-CC-10|
-|3 (4)|KTS-R-15|JKS-15|JJS-15|FNQ-R-15|KTK-R-15|LP-CC-15|
-|4 (5)|KTS-R-20|JKS-20|JJS-20|FNQ-R-20|KTK-R-20|LP-CC-20|
-|5,5 (7,5)|KTS-R-25|JKS-25|JJS-25|FNQ-R-25|KTK-R-25|LP-CC-25|
-|7,5 (10)|KTS-R-30|JKS-30|JJS-30|FNQ-R-30|KTK-R-30|LP-CC-30|
-|11 (15)|KTS-R-40|JKS-40|JJS-40|–|–|–|
-|15 (20)|KTS-R-50|JKS-50|JJS-50|–|–|–|
-|22 (30)|KTS-R-60|JKS-60|JJS-60|–|–|–|
-|30 (40)|KTS-R-80|JKS-80|JJS-80|–|–|–|
-|37 (50)|KTS-R-100|JKS-100|JJS-100|–|–|–|
-|45 (60)|KTS-R-125|JKS-125|JJS-125|–|–|–|
-|55 (75)|KTS-R-150|JKS-150|JJS-150|–|–|–|
-|75 (100)|KTS-R-200|JKS-200|JJS-200|–|–|–|
-|90 (125)|KTS-R-250|JKS-250|JJS-250|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="6"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissance [kW (HP)]</strong></td><td><strong>Bussmann Type RK1</strong></td><td><strong>Bussmann Type J</strong></td><td><strong>Bussmann Type T</strong></td><td><strong>Bussmann Type CC</strong></td><td><strong>Bussmann Type CC</strong></td><td><strong>Bussmann Type CC</strong></td></tr>
+<tr><td>–</td><td>KTS-R-6</td><td>JKS-6</td><td>JJS-6</td><td>FNQ-R-6</td><td>KTK-R-6</td><td>LP-CC-6</td></tr>
+<tr><td>1,1–2,2 (1,5–3)</td><td>KTS-R-10</td><td>JKS-10</td><td>JJS-10</td><td>FNQ-R-10</td><td>KTK-R-10</td><td>LP-CC-10</td></tr>
+<tr><td>3 (4)</td><td>KTS-R-15</td><td>JKS-15</td><td>JJS-15</td><td>FNQ-R-15</td><td>KTK-R-15</td><td>LP-CC-15</td></tr>
+<tr><td>4 (5)</td><td>KTS-R-20</td><td>JKS-20</td><td>JJS-20</td><td>FNQ-R-20</td><td>KTK-R-20</td><td>LP-CC-20</td></tr>
+<tr><td>5,5 (7,5)</td><td>KTS-R-25</td><td>JKS-25</td><td>JJS-25</td><td>FNQ-R-25</td><td>KTK-R-25</td><td>LP-CC-25</td></tr>
+<tr><td>7,5 (10)</td><td>KTS-R-30</td><td>JKS-30</td><td>JJS-30</td><td>FNQ-R-30</td><td>KTK-R-30</td><td>LP-CC-30</td></tr>
+<tr><td>11 (15)</td><td>KTS-R-40</td><td>JKS-40</td><td>JJS-40</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>15 (20)</td><td>KTS-R-50</td><td>JKS-50</td><td>JJS-50</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>22 (30)</td><td>KTS-R-60</td><td>JKS-60</td><td>JJS-60</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>30 (40)</td><td>KTS-R-80</td><td>JKS-80</td><td>JJS-80</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>37 (50)</td><td>KTS-R-100</td><td>JKS-100</td><td>JJS-100</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>45 (60)</td><td>KTS-R-125</td><td>JKS-125</td><td>JJS-125</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>55 (75)</td><td>KTS-R-150</td><td>JKS-150</td><td>JJS-150</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>75 (100)</td><td>KTS-R-200</td><td>JKS-200</td><td>JJS-200</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>90 (125)</td><td>KTS-R-250</td><td>JKS-250</td><td>JJS-250</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 8.27 3 x 380-480 V, tailles de boîtier A, B et C**
 
-||||**Taille**|**de fusible max.**|**recommandée**||||
-|---|---|---|---|---|---|---|---|---|
-|**Puissanc**<br>**e [kW**<br>**(HP)]**|**SIBA**<br>**Type RK1**|**LittelFuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type CC**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**|**Bussmann**<br>**JFHR2**|**Ferraz-**<br>**Shawmut**<br>**J**|**Ferraz-**<br>**Shawmut**<br>**JFHR2**<sup>**1)**</sup>|**LittelFuse**<br>**JFHR2**|
-|–|5017906-006|KLS-R-6|ATM-R-6|A6K-6-R|FWH-6|HSJ-6|–|–|
-|1,1–2,2<br>(1,5–3)|5017906-010|KLS-R-10|ATM-R-10|A6K-10-R|FWH-10|HSJ-10|–|–|
-|3 (4)|5017906-016|KLS-R-15|ATM-R-15|A6K-15-R|FWH-15|HSJ-15|–|–|
-|4 (5)|5017906-020|KLS-R-20|ATM-R-20|A6K-20-R|FWH-20|HSJ-20|–|–|
-|5,5 (7,5)|5017906-025|KLS-R-25|ATM-R-25|A6K-25-R|FWH-25|HSJ-25|–|–|
-|7,5 (10)|5012406-032|KLS-R-30|ATM-R-30|A6K-30-R|FWH-30|HSJ-30|–|–|
-|11 (15)|5014006-040|KLS-R-40|–|A6K-40-R|FWH-40|HSJ-40|–|–|
-|15 (20)|5014006-050|KLS-R-50|–|A6K-50-R|FWH-50|HSJ-50|–|–|
-|22 (30)|5014006-063|KLS-R-60|–|A6K-60-R|FWH-60|HSJ-60|–|–|
-|30 (40)|2028220-100|KLS-R-80|–|A6K-80-R|FWH-80|HSJ-80|–|–|
-|37 (50)|2028220-125|KLS-R-100|–|A6K-100-R|FWH-100|HSJ-100|–|–|
-|45 (60)|2028220-125|KLS-R-125|–|A6K-125-R|FWH-125|HSJ-125|–|–|
-|55 (75)|2028220-160|KLS-R-150|–|A6K-150-R|FWH-150|HSJ-150|–|–|
-|75 (100)|2028220-200|KLS-R-200|–|A6K-200-R|FWH-200|HSJ-200|A50-P-225|L50-S-225|
-|90 (125)|2028220-250|KLS-R-250|–|A6K-250-R|FWH-250|HSJ-250|A50-P-250|L50-S-250|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="8"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissanc e [kW (HP)]</strong></td><td><strong>SIBA Type RK1</strong></td><td><strong>LittelFuse Type RK1</strong></td><td><strong>Ferraz-Shawmut Type CC</strong></td><td><strong>Ferraz-Shawmut Type RK1</strong></td><td><strong>Bussmann JFHR2</strong></td><td><strong>Ferraz-Shawmut J</strong></td><td><strong>Ferraz-Shawmut JFHR2<sup>1)</sup></strong></td><td><strong>LittelFuse JFHR2</strong></td></tr>
+<tr><td>–</td><td>5017906-006</td><td>KLS-R-6</td><td>ATM-R-6</td><td>A6K-6-R</td><td>FWH-6</td><td>HSJ-6</td><td>–</td><td>–</td></tr>
+<tr><td>1,1–2,2 (1,5–3)</td><td>5017906-010</td><td>KLS-R-10</td><td>ATM-R-10</td><td>A6K-10-R</td><td>FWH-10</td><td>HSJ-10</td><td>–</td><td>–</td></tr>
+<tr><td>3 (4)</td><td>5017906-016</td><td>KLS-R-15</td><td>ATM-R-15</td><td>A6K-15-R</td><td>FWH-15</td><td>HSJ-15</td><td>–</td><td>–</td></tr>
+<tr><td>4 (5)</td><td>5017906-020</td><td>KLS-R-20</td><td>ATM-R-20</td><td>A6K-20-R</td><td>FWH-20</td><td>HSJ-20</td><td>–</td><td>–</td></tr>
+<tr><td>5,5 (7,5)</td><td>5017906-025</td><td>KLS-R-25</td><td>ATM-R-25</td><td>A6K-25-R</td><td>FWH-25</td><td>HSJ-25</td><td>–</td><td>–</td></tr>
+<tr><td>7,5 (10)</td><td>5012406-032</td><td>KLS-R-30</td><td>ATM-R-30</td><td>A6K-30-R</td><td>FWH-30</td><td>HSJ-30</td><td>–</td><td>–</td></tr>
+<tr><td>11 (15)</td><td>5014006-040</td><td>KLS-R-40</td><td>–</td><td>A6K-40-R</td><td>FWH-40</td><td>HSJ-40</td><td>–</td><td>–</td></tr>
+<tr><td>15 (20)</td><td>5014006-050</td><td>KLS-R-50</td><td>–</td><td>A6K-50-R</td><td>FWH-50</td><td>HSJ-50</td><td>–</td><td>–</td></tr>
+<tr><td>22 (30)</td><td>5014006-063</td><td>KLS-R-60</td><td>–</td><td>A6K-60-R</td><td>FWH-60</td><td>HSJ-60</td><td>–</td><td>–</td></tr>
+<tr><td>30 (40)</td><td>2028220-100</td><td>KLS-R-80</td><td>–</td><td>A6K-80-R</td><td>FWH-80</td><td>HSJ-80</td><td>–</td><td>–</td></tr>
+<tr><td>37 (50)</td><td>2028220-125</td><td>KLS-R-100</td><td>–</td><td>A6K-100-R</td><td>FWH-100</td><td>HSJ-100</td><td>–</td><td>–</td></tr>
+<tr><td>45 (60)</td><td>2028220-125</td><td>KLS-R-125</td><td>–</td><td>A6K-125-R</td><td>FWH-125</td><td>HSJ-125</td><td>–</td><td>–</td></tr>
+<tr><td>55 (75)</td><td>2028220-160</td><td>KLS-R-150</td><td>–</td><td>A6K-150-R</td><td>FWH-150</td><td>HSJ-150</td><td>–</td><td>–</td></tr>
+<tr><td>75 (100)</td><td>2028220-200</td><td>KLS-R-200</td><td>–</td><td>A6K-200-R</td><td>FWH-200</td><td>HSJ-200</td><td>A50-P-225</td><td>L50-S-225</td></tr>
+<tr><td>90 (125)</td><td>2028220-250</td><td>KLS-R-250</td><td>–</td><td>A6K-250-R</td><td>FWH-250</td><td>HSJ-250</td><td>A50-P-250</td><td>L50-S-250</td></tr>
+</table>
+</div>
 
 **Tableau 8.28 3 x 380-480 V, tailles de boîtier A, B et C**
 
@@ -1064,39 +1139,44 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 <span id="page-80"></span>
 
-|||||**Taille de fusible**||**max. recommandée**|||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Puissan**<br>**ce [kW**<br>**(HP)]**|**Bussmann**<br>**Type RK1**|**Bussman**<br>**n**<br>**Type J**|**Bussmann**<br>**Type T**|**Bussmann**<br>**Type CC**|**Bussman**<br>**n**<br>**Type CC**|**Bussman**<br>**n**<br>**Type CC**|**SIBA**<br>**Type RK1**|**LittelFuse**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**Type RK1**|**Ferraz-**<br>**Shawmut**<br>**J**|
-|0,75–<br>1,1<br>(1–1,5)|KTS-R-5|JKS-5|JJS-6|FNQ-R-5|KTK-R-5|LP-CC-5|5017906-005|KLS-R-005|A6K-5-R|HSJ-6|
-|1,5–2,2<br>(2–3)|KTS-R-10|JKS-10|JJS-10|FNQ-R-10|KTK-R-10|LP-CC-10|5017906-010|KLS-R-010|A6K-10-R|HSJ-10|
-|3 (4)|KTS-R15|JKS-15|JJS-15|FNQ-R-15|KTK-R-15|LP-CC-15|5017906-016|KLS-R-015|A6K-15-R|HSJ-15|
-|4 (5)|KTS-R20|JKS-20|JJS-20|FNQ-R-20|KTK-R-20|LP-CC-20|5017906-020|KLS-R-020|A6K-20-R|HSJ-20|
-|5,5<br>(7,5)|KTS-R-25|JKS-25|JJS-25|FNQ-R-25|KTK-R-25|LP-CC-25|5017906-025|KLS-R-025|A6K-25-R|HSJ-25|
-|7,5 (10)|KTS-R-30|JKS-30|JJS-30|FNQ-R-30|KTK-R-30|LP-CC-30|5017906-030|KLS-R-030|A6K-30-R|HSJ-30|
-|11–15<br>(15–20)|KTS-R-35|JKS-35|JJS-35|–|–|–|5014006-040|KLS-R-035|A6K-35-R|HSJ-35|
-|18 (24)|KTS-R-45|JKS-45|JJS-45|–|–|–|5014006-050|KLS-R-045|A6K-45-R|HSJ-45|
-|22 (30)|KTS-R-50|JKS-50|JJS-50|–|–|–|5014006-050|KLS-R-050|A6K-50-R|HSJ-50|
-|30 (40)|KTS-R-60|JKS-60|JJS-60|–|–|–|5014006-063|KLS-R-060|A6K-60-R|HSJ-60|
-|37 (50)|KTS-R-80|JKS-80|JJS-80|–|–|–|5014006-080|KLS-R-075|A6K-80-R|HSJ-80|
-|45 (60)|KTS-R-100|JKS-100|JJS-100|–|–|–|5014006-100|KLS-R-100|A6K-100-R|HSJ-100|
-|55 (75)|KTS-R-125|JKS-125|JJS-125|–|–|–|2028220-125|KLS-R-125|A6K-125-R|HSJ-125|
-|75<br>(100)|KTS-R-150|JKS-150|JJS-150|–|–|–|2028220-150|KLS-R-150|A6K-150-R|HSJ-150|
-|90<br>(125)|KTS-R-175|JKS-175|JJS-175|–|–|–|2028220-200|KLS-R-175|A6K-175-R|HSJ-175|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="10"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissan ce [kW (HP)]</strong></td><td><strong>Bussmann Type RK1</strong></td><td><strong>Bussman n Type J</strong></td><td><strong>Bussmann Type T</strong></td><td><strong>Bussmann Type CC</strong></td><td><strong>Bussman n Type CC</strong></td><td><strong>Bussman n Type CC</strong></td><td><strong>SIBA Type RK1</strong></td><td><strong>LittelFuse Type RK1</strong></td><td><strong>Ferraz-Shawmut Type RK1</strong></td><td><strong>Ferraz-Shawmut J</strong></td></tr>
+<tr><td>0,75– 1,1 (1–1,5)</td><td>KTS-R-5</td><td>JKS-5</td><td>JJS-6</td><td>FNQ-R-5</td><td>KTK-R-5</td><td>LP-CC-5</td><td>5017906-005</td><td>KLS-R-005</td><td>A6K-5-R</td><td>HSJ-6</td></tr>
+<tr><td>1,5–2,2 (2–3)</td><td>KTS-R-10</td><td>JKS-10</td><td>JJS-10</td><td>FNQ-R-10</td><td>KTK-R-10</td><td>LP-CC-10</td><td>5017906-010</td><td>KLS-R-010</td><td>A6K-10-R</td><td>HSJ-10</td></tr>
+<tr><td>3 (4)</td><td>KTS-R15</td><td>JKS-15</td><td>JJS-15</td><td>FNQ-R-15</td><td>KTK-R-15</td><td>LP-CC-15</td><td>5017906-016</td><td>KLS-R-015</td><td>A6K-15-R</td><td>HSJ-15</td></tr>
+<tr><td>4 (5)</td><td>KTS-R20</td><td>JKS-20</td><td>JJS-20</td><td>FNQ-R-20</td><td>KTK-R-20</td><td>LP-CC-20</td><td>5017906-020</td><td>KLS-R-020</td><td>A6K-20-R</td><td>HSJ-20</td></tr>
+<tr><td>5,5 (7,5)</td><td>KTS-R-25</td><td>JKS-25</td><td>JJS-25</td><td>FNQ-R-25</td><td>KTK-R-25</td><td>LP-CC-25</td><td>5017906-025</td><td>KLS-R-025</td><td>A6K-25-R</td><td>HSJ-25</td></tr>
+<tr><td>7,5 (10)</td><td>KTS-R-30</td><td>JKS-30</td><td>JJS-30</td><td>FNQ-R-30</td><td>KTK-R-30</td><td>LP-CC-30</td><td>5017906-030</td><td>KLS-R-030</td><td>A6K-30-R</td><td>HSJ-30</td></tr>
+<tr><td>11–15 (15–20)</td><td>KTS-R-35</td><td>JKS-35</td><td>JJS-35</td><td>–</td><td>–</td><td>–</td><td>5014006-040</td><td>KLS-R-035</td><td>A6K-35-R</td><td>HSJ-35</td></tr>
+<tr><td>18 (24)</td><td>KTS-R-45</td><td>JKS-45</td><td>JJS-45</td><td>–</td><td>–</td><td>–</td><td>5014006-050</td><td>KLS-R-045</td><td>A6K-45-R</td><td>HSJ-45</td></tr>
+<tr><td>22 (30)</td><td>KTS-R-50</td><td>JKS-50</td><td>JJS-50</td><td>–</td><td>–</td><td>–</td><td>5014006-050</td><td>KLS-R-050</td><td>A6K-50-R</td><td>HSJ-50</td></tr>
+<tr><td>30 (40)</td><td>KTS-R-60</td><td>JKS-60</td><td>JJS-60</td><td>–</td><td>–</td><td>–</td><td>5014006-063</td><td>KLS-R-060</td><td>A6K-60-R</td><td>HSJ-60</td></tr>
+<tr><td>37 (50)</td><td>KTS-R-80</td><td>JKS-80</td><td>JJS-80</td><td>–</td><td>–</td><td>–</td><td>5014006-080</td><td>KLS-R-075</td><td>A6K-80-R</td><td>HSJ-80</td></tr>
+<tr><td>45 (60)</td><td>KTS-R-100</td><td>JKS-100</td><td>JJS-100</td><td>–</td><td>–</td><td>–</td><td>5014006-100</td><td>KLS-R-100</td><td>A6K-100-R</td><td>HSJ-100</td></tr>
+<tr><td>55 (75)</td><td>KTS-R-125</td><td>JKS-125</td><td>JJS-125</td><td>–</td><td>–</td><td>–</td><td>2028220-125</td><td>KLS-R-125</td><td>A6K-125-R</td><td>HSJ-125</td></tr>
+<tr><td>75 (100)</td><td>KTS-R-150</td><td>JKS-150</td><td>JJS-150</td><td>–</td><td>–</td><td>–</td><td>2028220-150</td><td>KLS-R-150</td><td>A6K-150-R</td><td>HSJ-150</td></tr>
+<tr><td>90 (125)</td><td>KTS-R-175</td><td>JKS-175</td><td>JJS-175</td><td>–</td><td>–</td><td>–</td><td>2028220-200</td><td>KLS-R-175</td><td>A6K-175-R</td><td>HSJ-175</td></tr>
+</table>
+</div>
 
 **Tableau 8.29 3 x 525-600 V, tailles de boîtier A, B et C**
 
-|||||**Taille de fusible max. recommandée**|||||
-|---|---|---|---|---|---|---|---|---|
-|**Puissan**<br>**ce [kW**<br>**(HP)]**|**Fusible**<br>**d'entrée**<br>**max. [A]**|**Bussmann**<br>**E52273**<br>**RK1/JDDZ**|**Bussmann**<br>**E4273**<br>**J/JDDZ**|**Bussmann**<br>**E4273**<br>**T/JDDZ**|**SIBA**<br>**E180276**<br>**RK1/JDDZ**|**LittelFuse**<br>**E81895**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E163267/E2137**<br>**RK1/JDDZ**|**Ferraz-**<br>**Shawmut**<br>**E2137**<br>**J/HSJ**|
-|11–15|30|KTS-R-30|JKS-30|JJS-30|5017906-030|KLS-R-030|A6K-30-R|HST-30|
-|(15–20)|||||||||
-|22 (30)|45|KTS-R-45|JKS-45|JJS-45|5014006-050|KLS-R-045|A6K-45-R|HST-45|
-|30 (40)|60|KTS-R-60|JKS-60|JJS-60|5014006-063|KLS-R-060|A6K-60-R|HST-60|
-|37 (50)|80|KTS-R-80|JKS-80|JJS-80|5014006-080|KLS-R-075|A6K-80-R|HST-80|
-|45 (60)|90|KTS-R-90|JKS-90|JJS-90|5014006-100|KLS-R-090|A6K-90-R|HST-90|
-|55 (75)|100|KTS-R-100|JKS-100|JJS-100|5014006-100|KLS-R-100|A6K-100-R|HST-100|
-|75 (100)|125|KTS-R-125|JKS-125|JJS-125|2028220-125|KLS-150|A6K-125-R|HST-125|
-|90 (125)|150|KTS-R-150|JKS-150|JJS-150|2028220-150|KLS-175|A6K-150-R|HST-150|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="8"><strong>Taille de fusible max. recommandée</strong></th></tr>
+<tr><td><strong>Puissan ce [kW (HP)]</strong></td><td><strong>Fusible d'entrée max. [A]</strong></td><td><strong>Bussmann E52273 RK1/JDDZ</strong></td><td><strong>Bussmann E4273 J/JDDZ</strong></td><td><strong>Bussmann E4273 T/JDDZ</strong></td><td><strong>SIBA E180276 RK1/JDDZ</strong></td><td><strong>LittelFuse E81895 RK1/JDDZ</strong></td><td><strong>Ferraz-Shawmut E163267/E2137 RK1/JDDZ</strong></td><td><strong>Ferraz-Shawmut E2137 J/HSJ</strong></td></tr>
+<tr><td>11–15 (15–20)</td><td>30</td><td>KTS-R-30</td><td>JKS-30</td><td>JJS-30</td><td>5017906-030</td><td>KLS-R-030</td><td>A6K-30-R</td><td>HST-30</td></tr>
+<tr><td>22 (30)</td><td>45</td><td>KTS-R-45</td><td>JKS-45</td><td>JJS-45</td><td>5014006-050</td><td>KLS-R-045</td><td>A6K-45-R</td><td>HST-45</td></tr>
+<tr><td>30 (40)</td><td>60</td><td>KTS-R-60</td><td>JKS-60</td><td>JJS-60</td><td>5014006-063</td><td>KLS-R-060</td><td>A6K-60-R</td><td>HST-60</td></tr>
+<tr><td>37 (50)</td><td>80</td><td>KTS-R-80</td><td>JKS-80</td><td>JJS-80</td><td>5014006-080</td><td>KLS-R-075</td><td>A6K-80-R</td><td>HST-80</td></tr>
+<tr><td>45 (60)</td><td>90</td><td>KTS-R-90</td><td>JKS-90</td><td>JJS-90</td><td>5014006-100</td><td>KLS-R-090</td><td>A6K-90-R</td><td>HST-90</td></tr>
+<tr><td>55 (75)</td><td>100</td><td>KTS-R-100</td><td>JKS-100</td><td>JJS-100</td><td>5014006-100</td><td>KLS-R-100</td><td>A6K-100-R</td><td>HST-100</td></tr>
+<tr><td>75 (100)</td><td>125</td><td>KTS-R-125</td><td>JKS-125</td><td>JJS-125</td><td>2028220-125</td><td>KLS-150</td><td>A6K-125-R</td><td>HST-125</td></tr>
+<tr><td>90 (125)</td><td>150</td><td>KTS-R-150</td><td>JKS-150</td><td>JJS-150</td><td>2028220-150</td><td>KLS-175</td><td>A6K-150-R</td><td>HST-150</td></tr>
+</table>
+</div>
 
 **Tableau 8.30 3 x 525-690 V, tailles de boîtier B et C**
 
@@ -1141,36 +1221,37 @@ L'utilisation des fusibles mentionnés du chapitre 8.8.1 Conformité CE au chapi
 
 <span id="page-82"></span>
 
-|**Taille de boîtier [kW (HP)]**||**B1**|**B2**|**B3**|**B4**|**C1**|**C2**|**C3**|**C4**|
-|---|---|---|---|---|---|---|---|---|---|
-|3 x 525–690 V|T7|–|11–30<br>(15–40)|–|–|–|37–90<br>(50–125)|–|–|
-|3 x 525–600 V|T6|11–18,5<br>(15–25)|22–30<br>(30–40)|11–18,5<br>(15–25)|22–37<br>(30–50)|37–55<br>(50–75)|75–90<br>(100–125)|45–55<br>(60–75)|75–90<br>(100–<br>125)|
-|3 x 380–480 V|T4|11–18,5<br>(15–25)|22–30<br>(30–40)|11–18,5<br>(15–25)|22–37<br>(30–50)|37–55<br>(50–75)|75–90<br>(100–125)|45–55<br>(60–75)|75–90<br>(100–<br>125)|
-|1 x 380–480 V|S4|7,5 (10)|11 (15)|–|–|18 (24)|37 (50)|–|–|
-|3 x 200–240 V|T2|5,5–11<br>(7,5–15)|15 (20)|5,5–11<br>(7,5–15)|15–18,5<br>(20–25)|18,5–30<br>(25–40)|37–45<br>(50–60)|22–30<br>(30–40)|37–45<br>(50–60)|
-|1 x 200–240 V|S2|1,5–3,7<br>(2–5)|7,5 (10)|–|–|15 (20)|22 (30)|–|–|
-|IP<br>NEMA||21/55/66<br>Type 1/12/4X|21/55/66<br>Type|20<br>Châssis|20<br>Châssis|21/55/66<br>Type|21/55/66<br>Type|20<br>Châssis|20<br>Châssis|
-||||1/12/4X|||1/12/4X|1/12/4X|||
-|**Hauteur [mm (po)]**||||||||||
-|Hauteur de la plaque arrière|A<sup>1)</sup>|480 (18,9)|650 (25,6)|399 (15,7)|520 (20,5)|680 (26,8)|770 (30,3)|550<br>(21,7)|660 (26)|
-|Hauteur avec plaque de<br>découplage pour câbles de bus<br>de terrain|A|–|–|419 (16,5)|595 (23,4)|–|–|630<br>(24,8)|800<br>(31,5)|
-|Distance entre les trous de|a|454 (179)|624 (246)|380 (15)|495 (195)|648 (255)|739 (291)|521|631|
-|fixation||,|,||,|,|,|(20,5)|(24,8)|
-|**Largeur [mm (po)]**||||||||||
-|Largeur de la plaque arrière|B|242 (9,5)|242 (9,5)|165 (6,5)|231 (9,1)|308 (12,1)|370 (14,6)|308<br>(12,1)|370<br>(14,6)|
-|Largeur de plaque arrière avec<br>une option C|B|242 (9,5)|242 (9,5)|205 (8,1)|231 (9,1)|308 (12,1)|370 (14,6)|308<br>(12,1)|370<br>(14,6)|
-|Largeur de plaque arrière avec 2<br>options C|B|242 (9,5)|242 (9,5)|165 (6,5)|231 (9,1)|308 (12,1)|370 (14,6)|308<br>(12,1)|370<br>(14,6)|
-|Distance entre les trous de|f|210 (83)|210 (83)|140 (55)|200 (79)|272 (107)|334 (131)|270|330 (13)|
-|fixation||,|,|,|,|,|,|(10,6)||
-|**Profondeur**<sup>**2)**</sup>**[mm (po)]**||||||||||
-|Sans option A/B|C|260 (10,2)|260 (10,2)|248 (9,8)|242 (9,5)|310 (12,2)|335 (13,2)|333<br>(13,1)|333<br>(13,1)|
-|Avec option A/B|C|260 (10,2)|260 (10,2)|262 (10,3)|242 (9,5)|310 (12,2)|335 (13,2)|333<br>(13,1)|333<br>(13,1)|
-|**Trous de vis [mm (po)]**||||||||||
-||c|12 (0,47)|12 (0,47)|8 (0,32)|–|12 (0,47)|12 (0,47)|–|–|
-||d|ø19 (0,75)|ø19 (0,75)|12 (0,47)|–|ø19 (0,75)|ø19 (0,75)|–|–|
-||e|ø9 (0,35)|ø9 (0,35)|6,8 (0,27)|8,5 (0,33)|ø9 (0,35)|ø9 (0,35)|8,5 (0,33)|8,5<br>(0,33)|
-||f|9 (0,35)|9 (0,35)|7,9 (0,31)|15 (0,59)|9,8 (0,39)|9,8 (0,39)|17 (0,67)|17<br>(0,67)|
-|**Poids maximal [kg (lb)]**<br>1) Voir l'Illustration 3.4et l'Illustrati|on 3.5i|23 (51)<br>pour les trous de i|27 (60)<br>fixation supé|12 (26,5)<br>i rieurs et infé|23,5 (52)<br>i   rieurs.|45 (99)|65 (143)|35 (77)|50 (110)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier [kW (HP)]</strong></th><th></th><th><strong>B1</strong></th><th><strong>B2</strong></th><th><strong>B3</strong></th><th><strong>B4</strong></th><th><strong>C1</strong></th><th><strong>C2</strong></th><th><strong>C3</strong></th><th><strong>C4</strong></th></tr>
+<tr><td>3 x 525–690 V</td><td>T7</td><td>–</td><td>11–30 (15–40)</td><td>–</td><td>–</td><td>–</td><td>37–90 (50–125)</td><td>–</td><td>–</td></tr>
+<tr><td>3 x 525–600 V</td><td>T6</td><td>11–18,5 (15–25)</td><td>22–30 (30–40)</td><td>11–18,5 (15–25)</td><td>22–37 (30–50)</td><td>37–55 (50–75)</td><td>75–90 (100–125)</td><td>45–55 (60–75)</td><td>75–90 (100– 125)</td></tr>
+<tr><td>3 x 380–480 V</td><td>T4</td><td>11–18,5 (15–25)</td><td>22–30 (30–40)</td><td>11–18,5 (15–25)</td><td>22–37 (30–50)</td><td>37–55 (50–75)</td><td>75–90 (100–125)</td><td>45–55 (60–75)</td><td>75–90 (100– 125)</td></tr>
+<tr><td>1 x 380–480 V</td><td>S4</td><td>7,5 (10)</td><td>11 (15)</td><td>–</td><td>–</td><td>18 (24)</td><td>37 (50)</td><td>–</td><td>–</td></tr>
+<tr><td>3 x 200–240 V</td><td>T2</td><td>5,5–11 (7,5–15)</td><td>15 (20)</td><td>5,5–11 (7,5–15)</td><td>15–18,5 (20–25)</td><td>18,5–30 (25–40)</td><td>37–45 (50–60)</td><td>22–30 (30–40)</td><td>37–45 (50–60)</td></tr>
+<tr><td>1 x 200–240 V</td><td>S2</td><td>1,5–3,7 (2–5)</td><td>7,5 (10)</td><td>–</td><td>–</td><td>15 (20)</td><td>22 (30)</td><td>–</td><td>–</td></tr>
+<tr><td>IP<br>NEMA</td><td></td><td>21/55/66 Type 1/12/4X</td><td>21/55/66 Type 1/12/4X</td><td>20 Châssis</td><td>20 Châssis</td><td>21/55/66 Type 1/12/4X</td><td>21/55/66 Type 1/12/4X</td><td>20 Châssis</td><td>20 Châssis</td></tr>
+<tr><td colspan="10"><strong>Hauteur [mm (po)]</strong></td></tr>
+<tr><td>Hauteur de la plaque arrière</td><td>A<sup>1)</sup></td><td>480 (18,9)</td><td>650 (25,6)</td><td>399 (15,7)</td><td>520 (20,5)</td><td>680 (26,8)</td><td>770 (30,3)</td><td>550 (21,7)</td><td>660 (26)</td></tr>
+<tr><td>Hauteur avec plaque de découplage pour câbles de bus de terrain</td><td>A</td><td>–</td><td>–</td><td>419 (16,5)</td><td>595 (23,4)</td><td>–</td><td>–</td><td>630 (24,8)</td><td>800 (31,5)</td></tr>
+<tr><td>Distance entre les trous de ﬁxation</td><td>a</td><td>454 (17,9)</td><td>624 (24,6)</td><td>380 (15)</td><td>495 (19,5)</td><td>648 (25,5)</td><td>739 (29,1)</td><td>521 (20,5)</td><td>631 (24,8)</td></tr>
+<tr><td colspan="10"><strong>Largeur [mm (po)]</strong></td></tr>
+<tr><td>Largeur de la plaque arrière</td><td>B</td><td>242 (9,5)</td><td>242 (9,5)</td><td>165 (6,5)</td><td>231 (9,1)</td><td>308 (12,1)</td><td>370 (14,6)</td><td>308 (12,1)</td><td>370 (14,6)</td></tr>
+<tr><td>Largeur de plaque arrière avec une option C</td><td>B</td><td>242 (9,5)</td><td>242 (9,5)</td><td>205 (8,1)</td><td>231 (9,1)</td><td>308 (12,1)</td><td>370 (14,6)</td><td>308 (12,1)</td><td>370 (14,6)</td></tr>
+<tr><td>Largeur de plaque arrière avec 2 options C</td><td>B</td><td>242 (9,5)</td><td>242 (9,5)</td><td>165 (6,5)</td><td>231 (9,1)</td><td>308 (12,1)</td><td>370 (14,6)</td><td>308 (12,1)</td><td>370 (14,6)</td></tr>
+<tr><td>Distance entre les trous de ﬁxation</td><td>f</td><td>210 (8,3)</td><td>210 (8,3)</td><td>140 (5,5)</td><td>200 (7,9)</td><td>272 (10,7)</td><td>334 (13,1)</td><td>270 (10,6)</td><td>330 (13)</td></tr>
+<tr><td colspan="10"><strong>Profondeur<sup>2)</sup>[mm (po)]</strong></td></tr>
+<tr><td>Sans option A/B</td><td>C</td><td>260 (10,2)</td><td>260 (10,2)</td><td>248 (9,8)</td><td>242 (9,5)</td><td>310 (12,2)</td><td>335 (13,2)</td><td>333 (13,1)</td><td>333 (13,1)</td></tr>
+<tr><td>Avec option A/B</td><td>C</td><td>260 (10,2)</td><td>260 (10,2)</td><td>262 (10,3)</td><td>242 (9,5)</td><td>310 (12,2)</td><td>335 (13,2)</td><td>333 (13,1)</td><td>333 (13,1)</td></tr>
+<tr><td colspan="10"><strong>Trous de vis [mm (po)]</strong></td></tr>
+<tr><td></td><td>c</td><td>12 (0,47)</td><td>12 (0,47)</td><td>8 (0,32)</td><td>–</td><td>12 (0,47)</td><td>12 (0,47)</td><td>–</td><td>–</td></tr>
+<tr><td></td><td>d</td><td>ø19 (0,75)</td><td>ø19 (0,75)</td><td>12 (0,47)</td><td>–</td><td>ø19 (0,75)</td><td>ø19 (0,75)</td><td>–</td><td>–</td></tr>
+<tr><td></td><td>e</td><td>ø9 (0,35)</td><td>ø9 (0,35)</td><td>6,8 (0,27)</td><td>8,5 (0,33)</td><td>ø9 (0,35)</td><td>ø9 (0,35)</td><td>8,5 (0,33)</td><td>8,5 (0,33)</td></tr>
+<tr><td></td><td>f</td><td>9 (0,35)</td><td>9 (0,35)</td><td>7,9 (0,31)</td><td>15 (0,59)</td><td>9,8 (0,39)</td><td>9,8 (0,39)</td><td>17 (0,67)</td><td>17 (0,67)</td></tr>
+<tr><td><strong>Poids maximal [kg (lb)]</strong></td><td></td><td>23 (51)</td><td>27 (60)</td><td>12 (26,5)</td><td>23,5 (52)</td><td>45 (99)</td><td>65 (143)</td><td>35 (77)</td><td>50 (110)</td></tr>
+<tr><td colspan="10">1) Voir l'Illustration 3.4 et l'Illustration 3.5 pour les trous de ﬁxation supérieurs et inférieurs.<br>2) La profondeur du boîtier varie selon les options installées.</td></tr>
+</table>
+</div>
 
 2) La profondeur du boîtier varie selon les options installées.
 

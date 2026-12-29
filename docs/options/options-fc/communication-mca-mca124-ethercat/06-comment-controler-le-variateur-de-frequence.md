@@ -70,17 +70,20 @@ Le par. 4-19 Frq.sort.lim.hte définit la vitesse limite finale.
 
 La référence et la MAV ont le format repris dans le Tableau 6.3.
 
-|MRV/MAV|Entier au format<br>hexa|Entier au format<br>décimal|
-|---|---|---|
-|100%|4000|16,384|
-|75%|3000|12,288|
-|50%|2000|8,192|
-|25%|1000|4,096|
-|0%|0|0|
-|-25%|F000|-4,096|
-|-50%|E000|-8,192|
-|-75%|D000|-12,288|
-|-100%|C000|-16,384|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>MRV/MAV</td><td>Entier au format hexa</td><td>Entier au format décimal</td></tr>
+<tr><td>100%</td><td>4000</td><td>16,384</td></tr>
+<tr><td>75%</td><td>3000</td><td>12,288</td></tr>
+<tr><td>50%</td><td>2000</td><td>8,192</td></tr>
+<tr><td>25%</td><td>1000</td><td>4,096</td></tr>
+<tr><td>0%</td><td>0</td><td>0</td></tr>
+<tr><td>-25%</td><td>F000</td><td>-4,096</td></tr>
+<tr><td>-50%</td><td>E000</td><td>-8,192</td></tr>
+<tr><td>-75%</td><td>D000</td><td>-12,288</td></tr>
+<tr><td>-100%</td><td>C000</td><td>-16,384</td></tr>
+</table>
+</div>
 
 Tableau 6.3 Formats de la référence et de la MAV
 
@@ -106,13 +109,16 @@ Le type de données pour les MRV et MAV est une valeur standardisée à 16 bits 
 
 <span id="page-17"></span>
 
-||MRV/MAV|Vitesse effective|
-|---|---|---|
-|0%|0 hex|100 tr/min|
-|25%|1000 hex|825 tr/min|
-|50%|2000 hex|1550 tr/min|
-|75%|3000 hex|2275 tr/min|
-|100%|4000 hex|3000 tr/min|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">MRV/MAV</td><td>Vitesse effective</td></tr>
+<tr><td>0%</td><td>0 hex</td><td>100 tr/min</td></tr>
+<tr><td>25%</td><td>1000 hex</td><td>825 tr/min</td></tr>
+<tr><td>50%</td><td>2000 hex</td><td>1550 tr/min</td></tr>
+<tr><td>75%</td><td>3000 hex</td><td>2275 tr/min</td></tr>
+<tr><td>100%</td><td>4000 hex</td><td>3000 tr/min</td></tr>
+</table>
+</div>
 
 Tableau 6.4
 
@@ -156,24 +162,27 @@ Bit no.: 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0
 
 Illustration 6.4
 
-|Bit|Valeur de bit = 0|Valeur de bit = 1|
-|---|---|---|
-|00|Mise sous tension|Mise hors tension|
-|01|Tension inactive|Tension active|
-|02|Arrêt rapide|Marche|
-|03|Exploitation inactive|Exploitation active|
-|04|Rampe inactive|Rampe active|
-|05|Gel|Marche active|
-|06|Arrêt rampe|Démarrage|
-|07|Pas de fonction|Reset|
-|08|Réservé||
-|09|Réservé||
-|10|Réservé||
-|11|Jog1 OFF|Jog1 ON|
-|12|Réservé||
-|13|Sélection de|process (LSB)|
-|14|Sélection dep|rocess (MSB)|
-|15|Sens avant|Inversion|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit</td><td>Valeur de bit = 0</td><td>Valeur de bit = 1</td></tr>
+<tr><td>00</td><td>Mise sous tension</td><td>Mise hors tension</td></tr>
+<tr><td>01</td><td>Tension inactive</td><td>Tension active</td></tr>
+<tr><td>02</td><td>Arrêt rapide</td><td>Marche</td></tr>
+<tr><td>03</td><td>Exploitation inactive</td><td>Exploitation active</td></tr>
+<tr><td>04</td><td>Rampe inactive</td><td>Rampe active</td></tr>
+<tr><td>05</td><td>Gel</td><td>Marche active</td></tr>
+<tr><td>06</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>07</td><td>Pas de fonction</td><td>Reset</td></tr>
+<tr><td>08</td><td colspan="2">Réservé</td></tr>
+<tr><td>09</td><td colspan="2">Réservé</td></tr>
+<tr><td>10</td><td colspan="2">Réservé</td></tr>
+<tr><td>11</td><td>Jog 1 OFF</td><td>Jog 1 ON</td></tr>
+<tr><td>12</td><td colspan="2">Réservé</td></tr>
+<tr><td>13</td><td colspan="2">Sélection de process (LSB)</td></tr>
+<tr><td>14</td><td colspan="2">Sélection de process (MSB)</td></tr>
+<tr><td>15</td><td>Sens avant</td><td>Inversion</td></tr>
+</table>
+</div>
 
 Tableau 6.5
 
@@ -237,12 +246,15 @@ Réservé à Danfoss.
 
 Les bits 13 et 14 sont utilisés pour choisir entre les quatre process selon le Tableau 6.6 :
 
-|Process|Bit 14|Bit 13|
-|---|---|---|
-|0|0|1|
-|0|1|2|
-|1|0|3|
-|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Process</td><td>Bit 14</td><td>Bit 13</td></tr>
+<tr><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 Bit 00, Pas prêt/prêt à la mise sous tensionBit 00 = "0" : état inférieur à Prêt à la mise sous tension. Bit 00 = "1" : état au moins égal à Prêt à la mise sous tension.
 Bit 01, Mise hors tension/sous tensionBit 00 = "0" : état inférieur à Mis sous tension. Bit 00 = "1" : état au moins égal à Mis sous tension.
@@ -305,27 +317,30 @@ Illustration 6.6 Machine d'état DSP 402
 
 ### 6.4.3 Transitions d'état DSP 402
 
-|Transition|État|Mot de<br>contrôle|Mot d'état|Action|
-|---|---|---|---|---|
-|-|Condition de démarrage|0000|0000|-|
-|0|Démarrage⇒Pasprêt à la mise sous tension|0000|0200|-|
-|1|Mise sous tension désactivée⇒Mise sous tension<br>désactivée|0000, 0001|0240|-|
-|2|Pasprêt à la mise sous tension⇒Mis sous tension|0006|0231|-|
-|3|Prêt à la mise sous tension⇒Mis sous tension|0007|0233|-|
-|4|Mis sous tension⇒Prêt à la mise sous tension|000F|0237|-|
-|5|Exploitation activée⇒Mis sous tension|0007|0233|Le moteur décélère jusqu'à 0 tr/min grâce au<br>paramètre de rampe de décélération<br>programmé.|
-|6|Mis sous tension⇒Prêt à la mise sous tension|0006|0231|-|
-|7|Prêt à la mise sous tension⇒Mise sous tension<br>inactive|0001, 0000|0240|-|
-|8|Exploitation active⇒Prêt à la mise sous tension|0006|0231|Si le moteur n'est pas freiné et que la partie<br>puissance est immédiatement éteinte, le<br>moteurpeut tourner librement.|
-|9|Exploitation active⇒Mise sous tension inactive|0001, 0000|0240|Si le moteur n'est pas freiné et que la partie<br>puissance est immédiatement éteinte, le<br>moteur peut tourner librement.|
-|10|Mis sous tension⇒Mise sous tension inactive|0001, 0000|0240|Si le moteur n'est pas freiné et que la partie<br>puissance est immédiatement éteinte, le<br>moteurpeut tourner librement.|
-|11|Exploitation activée⇒Arrêt rapide activé|0002|0207|Le moteur décélère jusqu'à 0 tr/min grâce au<br>paramètre d'arrêt rapideprogrammé.|
-|11|Exploitation activée⇒Arrêt rapide activé|0003|0217|Le moteur décélère jusqu'à 0 tr/min grâce au<br>paramètre d'arrêt rapideprogrammé.|
-|12|Arrêt rapide activé⇒Mise sous tension désactivée|0001, 0000|0240|Si le moteur n'est pas freiné et que la partie<br>puissance est immédiatement éteinte, le<br>moteurpeut tourner librement.|
-|13|Tous les états⇒Réaction à lapanne activée|xxxx|023F|-|
-|14|Réaction à lapanne activée⇒Panne|xxxx|023F|-|
-|15|Panne⇒Mise sous tension désactivée|0000|0240|-|
-|16|Arrête rapide activé⇒Exploitation active (non pris<br>en charge)|-|-|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Transition</td><td>État</td><td>Mot de contrôle</td><td>Mot d'état</td><td>Action</td></tr>
+<tr><td>-</td><td>Condition de démarrage</td><td>0000</td><td>0000</td><td>-</td></tr>
+<tr><td>0</td><td>Démarrage ⇒ Pas prêt à la mise sous tension</td><td>0000</td><td>0200</td><td>-</td></tr>
+<tr><td>1</td><td>Mise sous tension désactivée ⇒ Mise sous tension désactivée</td><td>0000, 0001</td><td>0240</td><td>-</td></tr>
+<tr><td>2</td><td>Pas prêt à la mise sous tension ⇒ Mis sous tension</td><td>0006</td><td>0231</td><td>-</td></tr>
+<tr><td>3</td><td>Prêt à la mise sous tension ⇒ Mis sous tension</td><td>0007</td><td>0233</td><td>-</td></tr>
+<tr><td>4</td><td>Mis sous tension ⇒ Prêt à la mise sous tension</td><td>000F</td><td>0237</td><td>-</td></tr>
+<tr><td>5</td><td>Exploitation activée ⇒ Mis sous tension</td><td>0007</td><td>0233</td><td>Le moteur décélère jusqu'à 0 tr/min grâce au paramètre de rampe de décélération programmé.</td></tr>
+<tr><td>6</td><td>Mis sous tension ⇒ Prêt à la mise sous tension</td><td>0006</td><td>0231</td><td>-</td></tr>
+<tr><td>7</td><td>Prêt à la mise sous tension ⇒ Mise sous tension inactive</td><td>0001, 0000</td><td>0240</td><td>-</td></tr>
+<tr><td>8</td><td>Exploitation active ⇒ Prêt à la mise sous tension</td><td>0006</td><td>0231</td><td>Si le moteur n'est pas freiné et que la partie puissance est immédiatement éteinte, le moteur peut tourner librement.</td></tr>
+<tr><td>9</td><td>Exploitation active ⇒ Mise sous tension inactive</td><td>0001, 0000</td><td>0240</td><td>Si le moteur n'est pas freiné et que la partie puissance est immédiatement éteinte, le moteur peut tourner librement.</td></tr>
+<tr><td>10</td><td>Mis sous tension ⇒ Mise sous tension inactive</td><td>0001, 0000</td><td>0240</td><td>Si le moteur n'est pas freiné et que la partie puissance est immédiatement éteinte, le moteur peut tourner librement.</td></tr>
+<tr><td>11</td><td>Exploitation activée ⇒ Arrêt rapide activé</td><td>0002</td><td>0207</td><td>Le moteur décélère jusqu'à 0 tr/min grâce au paramètre d'arrêt rapide programmé.</td></tr>
+<tr><td>11</td><td>Exploitation activée ⇒ Arrêt rapide activé</td><td>0003</td><td>0217</td><td>Le moteur décélère jusqu'à 0 tr/min grâce au paramètre d'arrêt rapide programmé.</td></tr>
+<tr><td>12</td><td>Arrêt rapide activé ⇒ Mise sous tension désactivée</td><td>0001, 0000</td><td>0240</td><td>Si le moteur n'est pas freiné et que la partie puissance est immédiatement éteinte, le moteur peut tourner librement.</td></tr>
+<tr><td>13</td><td>Tous les états ⇒ Réaction à la panne activée</td><td>xxxx</td><td>023F</td><td>-</td></tr>
+<tr><td>14</td><td>Réaction à la panne activée ⇒ Panne</td><td>xxxx</td><td>023F</td><td>-</td></tr>
+<tr><td>15</td><td>Panne ⇒ Mise sous tension désactivée</td><td>0000</td><td>0240</td><td>-</td></tr>
+<tr><td>16</td><td>Arrête rapide activé ⇒ Exploitation active (non pris en charge)</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
+</div>
 
 <span id="page-22"></span>
 
@@ -335,24 +350,27 @@ Illustration 6.6 Machine d'état DSP 402
 
 Pour sélectionner le protocole FC Danfoss dans le mot de contrôle, le par. 8-10 Profil mot contrôle doit être réglé sur le protocole FC Danfoss [0]. Le mot de contrôle est utilisé pour envoyer des ordres d'un maître (PLC ou PC) à un esclave (variateur de fréquence).
 
-|Bit|Valeur de bit = 0|Valeur de bit = 1|
-|---|---|---|
-|00|Valeur de référence|Sélection externe lsb|
-|01|Valeur de référence|Sélection externe msb|
-|02|Freinage par injection de<br>courant continu|Rampe|
-|03|Roue libre|Pas de roue libre|
-|04|Arrêt rapide|Rampe|
-|05|Maintien fréquence de<br>sortie|Utiliser rampe|
-|06|Arrêt rampe|Démarrage|
-|07|Pas de fonction|Reset|
-|08|Pas de fonction|Jogging|
-|09|Rampe 1|Rampe 2|
-|10|Données non valides|Données valides|
-|11|Pas de fonction|Relais 01 actif|
-|12|Pas de fonction|Relais 04 actif|
-|13|Configuration des<br>paramètres|Sélection lsb|
-|14|Configuration des<br>paramètres|Sélection msb|
-|15|Pas de fonction|Inversion|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit</td><td>Valeur de bit = 0</td><td>Valeur de bit = 1</td></tr>
+<tr><td>00</td><td>Valeur de référence</td><td>Sélection externe lsb</td></tr>
+<tr><td>01</td><td>Valeur de référence</td><td>Sélection externe msb</td></tr>
+<tr><td>02</td><td>Freinage par injection de courant continu</td><td>Rampe</td></tr>
+<tr><td>03</td><td>Roue libre</td><td>Pas de roue libre</td></tr>
+<tr><td>04</td><td>Arrêt rapide</td><td>Rampe</td></tr>
+<tr><td>05</td><td>Maintien fréquence de sortie</td><td>Utiliser rampe</td></tr>
+<tr><td>06</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>07</td><td>Pas de fonction</td><td>Reset</td></tr>
+<tr><td>08</td><td>Pas de fonction</td><td>Jogging</td></tr>
+<tr><td>09</td><td>Rampe 1</td><td>Rampe 2</td></tr>
+<tr><td>10</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>11</td><td>Pas de fonction</td><td>Relais 01 actif</td></tr>
+<tr><td>12</td><td>Pas de fonction</td><td>Relais 04 actif</td></tr>
+<tr><td>13</td><td>Configuration des paramètres</td><td>Sélection lsb</td></tr>
+<tr><td>14</td><td>Configuration des paramètres</td><td>Sélection msb</td></tr>
+<tr><td>15</td><td>Pas de fonction</td><td>Inversion</td></tr>
+</table>
+</div>
 
 Bit 02, Freinage par injection de CC
 
@@ -392,13 +410,15 @@ Si Gel sortie est actif, arrêter le variateur de fréquence avec
 
 Faire une sélection au par. 8-56 Sélect. réf. par défaut afin d'établir la liaison entre les bits 00/01 et la fonction correspondante des entrées digitales.
 
-|Bit 01|Bit 00|Valeur de réf.|Paramètre|
-|---|---|---|---|
-|||programmée||
-|0|0|1|[0]3-10 Réf.prédéfinie|
-|0|1|2|[1]3-10 Réf.prédéfinie|
-|1|0|3|[2]3-10 Réf.prédéfinie|
-|1|1|4|[3]3-10 Réf.prédéfinie|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit 01</td><td>Bit 00</td><td>Valeur de réf. programmée</td><td>Paramètre</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>[0] 3-10 Réf.prédéfinie</td></tr>
+<tr><td>0</td><td>1</td><td>2</td><td>[1] 3-10 Réf.prédéfinie</td></tr>
+<tr><td>1</td><td>0</td><td>3</td><td>[2] 3-10 Réf.prédéfinie</td></tr>
+<tr><td>1</td><td>1</td><td>4</td><td>[3] 3-10 Réf.prédéfinie</td></tr>
+</table>
+</div>
 
 ######Bit 06, Arrêt/marche rampe
 
@@ -412,12 +432,15 @@ Bit 06 = "1" signifie que le variateur de fréquence peut démarrer le moteur si
 
 Le par. 8-53 Sélect.dém. permet de sélectionner comment établir la liaison entre le bit 06 et la fonction correspondante d'une entrée digitale.
 
-|Process|Bit 14|Bit 13|
-|---|---|---|
-|1|0|0|
-|2|0|1|
-|3|1|0|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Process</td><td>Bit 14</td><td>Bit 13</td></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 ######Bit 07, Reset
 
@@ -483,24 +506,27 @@ Cette fonction n'est possible que lorsque Multi process est sélectionné au par
 
 <span id="page-24"></span>
 
-|Bit|Bit = 0|Bit = 1|
-|---|---|---|
-|00|Commande nonprête|Commandeprête|
-|01|Variateur de fréquence<br>nonprêt|Variateur de fréquence prêt|
-|02|Roue libre|Activé|
-|03|Pas d'erreur|Alarme|
-|04|Pas d'erreur|Erreur (pas de déclenchement)|
-|05|Réservé|-|
-|06|Pas d'erreur|Alarme verrouillée|
-|07|Absence d'avertis-<br>sement|Avertissement|
-|08|Référence de vitesse|Vitesse = référence|
-|09|Commande locale|Contrôlepar bus|
-|10|Hors limite fréquence|Limite de fréquence OK|
-|11|Pas d'exploitation|Exploitation|
-|12|Variateur de fréquence<br>OK|Arrêté, démarrage automatique|
-|13|Tension OK|Tension dépassée|
-|14|Couple OK|Couple dépassé|
-|15|Temporisation OK|Temporisation dépassée|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit</td><td>Bit = 0</td><td>Bit = 1</td></tr>
+<tr><td>00</td><td>Commande non prête</td><td>Commande prête</td></tr>
+<tr><td>01</td><td>Variateur de fréquence non prêt</td><td>Variateur de fréquence prêt</td></tr>
+<tr><td>02</td><td>Roue libre</td><td>Activé</td></tr>
+<tr><td>03</td><td>Pas d'erreur</td><td>Alarme</td></tr>
+<tr><td>04</td><td>Pas d'erreur</td><td>Erreur (pas de déclenchement)</td></tr>
+<tr><td>05</td><td>Réservé</td><td>-</td></tr>
+<tr><td>06</td><td>Pas d'erreur</td><td>Alarme verrouillée</td></tr>
+<tr><td>07</td><td>Absence d'avertis-sement</td><td>Avertissement</td></tr>
+<tr><td>08</td><td>Référence de vitesse</td><td>Vitesse = référence</td></tr>
+<tr><td>09</td><td>Commande locale</td><td>Contrôle par bus</td></tr>
+<tr><td>10</td><td>Hors limite fréquence</td><td>Limite de fréquence OK</td></tr>
+<tr><td>11</td><td>Pas d'exploitation</td><td>Exploitation</td></tr>
+<tr><td>12</td><td>Variateur de fréquence OK</td><td>Arrêté, démarrage automatique</td></tr>
+<tr><td>13</td><td>Tension OK</td><td>Tension dépassée</td></tr>
+<tr><td>14</td><td>Couple OK</td><td>Couple dépassé</td></tr>
+<tr><td>15</td><td>Temporisation OK</td><td>Temporisation dépassée</td></tr>
+</table>
+</div>
 
 Tableau 6.12
 

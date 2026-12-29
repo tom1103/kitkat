@@ -108,10 +108,13 @@ Pour des conditions de refroidissement optimales, il convient de veiller à ce q
 
 **Illustration 8.2 Dégagement**
 
-|**Type de**<br>**protection**|**A1*/A2/A3/A4/**<br>**A5/B1**|**B2/B3/B4/**<br>**C1/C3**|**C2/C4**|
-|---|---|---|---|
-|a [mm]|100|200|225|
-|b [mm]|100|200|225|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de protection</strong></th><th><strong>A1*/A2/A3/A4/A5/B1</strong></th><th><strong>B2/B3/B4/C1/C3</strong></th><th><strong>C2/C4</strong></th></tr>
+<tr><td>a [mm]</td><td>100</td><td>200</td><td>225</td></tr>
+<tr><td>b [mm]</td><td>100</td><td>200</td><td>225</td></tr>
+</table>
+</div>
 
 **Tableau 8.4 Passage d'air pour les différents types de protection**
 

@@ -12,28 +12,31 @@ Les éléments fournis peuvent varier en fonction de la configuration du produit
 
 ![](_img/p0013-08.png){width=308px}
 
-|1|Logo du produit|
-|---|---|
-|2|Nom du produit|
-|3|Mise au rebut|
-|4|Marquage CE|
-|5|Numéro de série|
-|6|Logo TÜV|
-|7|Logo UkrSEPRO|
-|8|Code-barres|
-|9|Pays d'origine|
-|10|Référence au type de boîtier|
-|11|Logo EAC|
-|12|Logo RCM|
-|13|Référence UL|
-|14|Spécifications d'avertissement|
-|15|Logo UL|
-|16|Classe IP|
-|17|Tension, fréquence et courant de sortie (à basse/haute<br>tension)|
-|18|Tension, fréquence et courant d’entrée (à basse/haute<br>tension)|
-|19|Dimensionnement puissance|
-|20|Référence|
-|21|Code de type|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Logo du produit</td></tr>
+<tr><td>2</td><td>Nom du produit</td></tr>
+<tr><td>3</td><td>Mise au rebut</td></tr>
+<tr><td>4</td><td>Marquage CE</td></tr>
+<tr><td>5</td><td>Numéro de série</td></tr>
+<tr><td>6</td><td>Logo TÜV</td></tr>
+<tr><td>7</td><td>Logo UkrSEPRO</td></tr>
+<tr><td>8</td><td>Code-barres</td></tr>
+<tr><td>9</td><td>Pays d'origine</td></tr>
+<tr><td>10</td><td>Référence au type de boîtier</td></tr>
+<tr><td>11</td><td>Logo EAC</td></tr>
+<tr><td>12</td><td>Logo RCM</td></tr>
+<tr><td>13</td><td>Référence UL</td></tr>
+<tr><td>14</td><td>Spéciﬁcations d'avertissement</td></tr>
+<tr><td>15</td><td>Logo UL</td></tr>
+<tr><td>16</td><td>Classe IP</td></tr>
+<tr><td>17</td><td>Tension, fréquence et courant de sortie (à basse/haute tension)</td></tr>
+<tr><td>18</td><td>Tension, fréquence et courant d’entrée (à basse/haute tension)</td></tr>
+<tr><td>19</td><td>Dimensionnement puissance</td></tr>
+<tr><td>20</td><td>Référence</td></tr>
+<tr><td>21</td><td>Code de type</td></tr>
+</table>
+</div>
 
 **3 3**
 

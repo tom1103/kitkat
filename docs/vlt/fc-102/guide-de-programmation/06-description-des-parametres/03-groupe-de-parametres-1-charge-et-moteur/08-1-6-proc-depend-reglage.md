@@ -2,11 +2,13 @@
 
 ### 1-60 Comp.charge à vit.basse
 
-|Valeur par défaut :|100 %|Type de paramètre :|Plage, 0 à 300 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 %</td><td>Type de paramètre :</td><td>Plage, 0 à 300 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -26,11 +28,13 @@ Saisir la valeur en % pour compenser la tension en fonction de la charge quand l
 
 ### 1-61 Compens. de charge à vitesse élevée
 
-|Valeur par défaut :|100 %|Type de paramètre :|Plage, 0 à 300 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 %</td><td>Type de paramètre :</td><td>Plage, 0 à 300 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -38,19 +42,24 @@ Le paramètre 1-61 Compens. de charge à vitesse élevée n’a d’effet que lo
 
 Saisir la valeur en % pour compenser la tension en fonction de la charge quand le moteur tourne à vitesse élevée et obtenir la caractéristique U/f optimale. La taille du moteur détermine la plage de fréquences à laquelle ce paramètre est actif.
 
-|**Taille du moteur**|**Inversion**|
-|---|---|
-|0,25 à 7,5 kW|> 10 Hz|
-|11 à 45 kW|>5 Hz|
-|55 à puissance maximaleHz taille kW|>3 à 4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille du moteur</strong></th><th><strong>Inversion</strong></th></tr>
+<tr><td>0,25 à 7,5 kW</td><td>&gt; 10 Hz</td></tr>
+<tr><td>11 à 45 kW</td><td>&gt;5 Hz</td></tr>
+<tr><td>55 à puissance maximaleHz taille kW</td><td>&gt;3 à 4</td></tr>
+</table>
+</div>
 
 ### 1-62 Comp. gliss.
 
-|Valeur par défaut :|0 %|Type de paramètre :|Plage, -500 à 500 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 %</td><td>Type de paramètre :</td><td>Plage, -500 à 500 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0104-14.png){width=701px}
 
@@ -64,10 +73,13 @@ Saisir la valeur en % de la compensation du glissement pour corriger les toléra
 
 ### 1-63 Cste tps comp.gliss.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,05 à 5 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,05 à 5 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -77,10 +89,13 @@ Saisir le temps de réaction de la compensation du glissement. Une valeur élev�
 
 ### 1-64 Amort. résonance
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 500 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 500 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -90,11 +105,13 @@ Saisir la valeur d’atténuation des résonances. Régler le paramètre 1-64 Am
 
 ### 1-65 Tps amort.résonance
 
-|Valeur par défaut :|5 ms|Type de paramètre :|Plage, 1 à 50 ms|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>5 ms</td><td>Type de paramètre :</td><td>Plage, 1 à 50 ms</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -106,10 +123,13 @@ Régler le paramètre 1-64 Amort. résonance et le paramètre 1-65 Tps amort.res
 
 ### 1-66 Courant min. à faible vitesse
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 1 à 200 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1 à 200 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -119,33 +139,50 @@ Saisir le courant du moteur minimal à faible vitesse, voir le paramètre 1-53 C
 
 ### 1-67 Type de charge
 
-|Réglage par défaut :|[0] Charge passive|Type de paramètre :<br>Option|
-|---|---|---|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Vrai|
-|**Option**|**Nom**|**Description**|
-|[0]*|Charge passive|Pour convoyeurs, ventilateurs et applications de pompage.|
-|[1]|Charge active|Pour les applications de levage. Cette option permet au variateur<br>d’accélérer à partir de 0 tr/min. Lorsque[1] Charge activeest<br>sélectionné, régler leparamètre 1-66 Courant min. à faible vitesse<br>à un niveau correspondant au couple maximal.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Réglage par défaut :</td><td>[0] Charge passive</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Charge passive</td><td>Pour convoyeurs, ventilateurs et applications de pompage.</td></tr>
+<tr><td>[1]</td><td>Charge active</td><td>Pour les applications de levage. Cette option permet au variateur d’accélérer à partir de 0 tr/min. Lorsque [1] Charge active est sélectionné, régler le paramètre 1-66 Courant min. à faible vitesse à un niveau correspondant au couple maximal.</td></tr>
+</table>
+</div>
 
 1-68 Inertie min.
 
-|Valeur par défaut :|0 kgm|Type de paramètre :|Plage, 0,0000<br>à10000,0000 kgm<sup>2</sup>|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 kgm</td><td>Type de paramètre :</td><td>Plage, 0,0000<br>à10000,0000 kgm<sup>2</sup></td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Saisir l’inertie du moteur pour obtenir une meilleure valeur de couple et par conséquent une meilleure estimation du couple mécanique sur l’arbre. Disponible en principe de contrôle de flux uniquement.
 
 ### 1-69 Inertie maximale
 
-|Valeur par défaut :<br>Dépend de la taille|Type de paramètre :|Plage, 0000 à 10000,0000 kgm<sup>2</sup>|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0000 à 10000,0000 kgm<sup>2</sup></td></tr>
+</table>
+</div>
 
 <span id="page-107"></span>
 
-|Process :|Tous les process|Indice de conversion :|-4|
-|---|---|---|---|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 

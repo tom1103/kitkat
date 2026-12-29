@@ -2,581 +2,609 @@
 
 ## 9.1 Listes des paramètres
 
-|**Indice du**<br>**groupe**|**Nom du groupe**|**Indice de para-**<br>**mètre**|**Nom du paramètre**|**Numéro de para-**<br>**mètre**|**Type**|
-|---|---|---|---|---|---|
-|1|Réseau|||||
-|1.2|Réglages réseau|||||
-|||1.2.1|Réglages régionaux|3|enum|
-|||1.2.2|Type de réseau|6|enum|
-|1.3|Protection du réseau|||||
-|||1.3.1|Action déséq. réseau|1412|enum|
-|2|Conversion de puissance et<br>bus CC|||||
-|2.1|État|||||
-|||2.1.1|Tension bus CC|1630|uint32|
-|||2.1.2|Thermique onduleur|1635|uint8|
-|||2.1.3|Courant nominal unité|1636|uint16|
-|||2.1.5|Limite de courant de sortie|1637|uint16|
-|||2.1.9|Température du radiateur|1634|int8|
-|||2.1.10|Fréquence de commutation en<br>temps réel|1866|int8|
-|2.3|Protection|||||
-|||2.3.1|Activation du contrôleur de surten-<br>sion|217|enum|
-|||2.3.2|Contrôleur de surtension Kp|219|uint16|
-|||2.3.6|Action perte de puissance|1410|enum|
-|||2.3.7|Limite perte de puissance du contrô-<br>leur|1411|uint16|
-|||2.3.8|Niveau récup. Sauvegarde cin.&arrêt|1415|uint32|
-|||2.3.9|Niveau de perte de phase réseau ra-<br>pide|1417|uint16|
-|||2.3.10|Puissance min. de perte de phase ré-<br>seau rapide|1418|uint16|
-|||2.3.13|Freinage CC auto|7|enum|
-|||2.3.14|Frq.sort.lim.hte|419|uint16|
-|||2.3.15|Action en U limit.|1427|enum|
-|||2.3.16|Fonct. en surcharge onduleur|1461|enum|
-|||2.3.17|Avertissement température réglable|442|uint8|
-|2.4|Modulation|||||
-|||2.4.2|Fréquence de commutation min.|1463|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>1</td><td>Réseau</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1.2</td><td>Réglages réseau</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>1.2.1</td><td>Réglages régionaux</td><td>3</td><td>enum</td></tr>
+<tr><td></td><td></td><td>1.2.2</td><td>Type de réseau</td><td>6</td><td>enum</td></tr>
+<tr><td>1.3</td><td>Protection du réseau</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>1.3.1</td><td>Action déséq. réseau</td><td>1412</td><td>enum</td></tr>
+<tr><td>2</td><td>Conversion de puissance et bus CC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2.1</td><td>État</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>2.1.1</td><td>Tension bus CC</td><td>1630</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>2.1.2</td><td>Thermique onduleur</td><td>1635</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>2.1.3</td><td>Courant nominal unité</td><td>1636</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.1.5</td><td>Limite de courant de sortie</td><td>1637</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.1.9</td><td>Température du radiateur</td><td>1634</td><td>int8</td></tr>
+<tr><td></td><td></td><td>2.1.10</td><td>Fréquence de commutation en temps réel</td><td>1866</td><td>int8</td></tr>
+<tr><td>2.3</td><td>Protection</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>2.3.1</td><td>Activation du contrôleur de surten-sion</td><td>217</td><td>enum</td></tr>
+<tr><td></td><td></td><td>2.3.2</td><td>Contrôleur de surtension Kp</td><td>219</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.3.6</td><td>Action perte de puissance</td><td>1410</td><td>enum</td></tr>
+<tr><td></td><td></td><td>2.3.7</td><td>Limite perte de puissance du contrô-leur</td><td>1411</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.3.8</td><td>Niveau récup. Sauvegarde cin.&amp;arrêt</td><td>1415</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>2.3.9</td><td>Niveau de perte de phase réseau ra-pide</td><td>1417</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.3.10</td><td>Puissance min. de perte de phase ré-seau rapide</td><td>1418</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.3.13</td><td>Freinage CC auto</td><td>7</td><td>enum</td></tr>
+<tr><td></td><td></td><td>2.3.14</td><td>Frq.sort.lim.hte</td><td>419</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.3.15</td><td>Action en U limit.</td><td>1427</td><td>enum</td></tr>
+<tr><td></td><td></td><td>2.3.16</td><td>Fonct. en surcharge onduleur</td><td>1461</td><td>enum</td></tr>
+<tr><td></td><td></td><td>2.3.17</td><td>Avertissement température réglable</td><td>442</td><td>uint8</td></tr>
+<tr><td>2.4</td><td>Modulation</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>2.4.2</td><td>Fréquence de commutation min.</td><td>1463</td><td>enum</td></tr>
+</table>
+</div>
 
 ![](_img/p0275-04.png){width=720px}
 
 <span id="page-276"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**|**Nom du paramètre**|**Numéro de para-**|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|||2.4.3|Fréquence de commutation|1401|enum|
-|||2.4.5|Surmodulation|1403|enum|
-|2.5|Contrôle du bus CC|||||
-|||2.5.1|Facteur gain amort.|1408|uint8|
-|||2.5.2|Compensation bus CC|1451|enum|
-|2.7|Limite de courant de sortie|||||
-|||2.7.1|Limite de courant de sortie %|418|uint16|
-|||2.7.2|Limite de courant Kp|1430|uint16|
-|||2.7.3|Limite de courant Ti|1431|uint16|
-|||2.7.4|Ctrl.I limite, tps filtre|1432|uint16|
-|||2.7.5|Délais Al./Limit.C|1424|uint8|
-|3|Filtres et hacheur de freinage|||||
-|3.1|État|||||
-|||3.1.1|Énergie de freinage|1633|uint32|
-|3.2|Hacheur de freinage|||||
-|||3.2.1|Activation du hacheur de freinage|215|enum|
-|||3.2.2|Réduction de la tension du hacheur<br>de freinage|214|uint16|
-|3.3|Résistance de freinage|||||
-|||3.3.2|Valeur de résistance de freinage|211|uint16|
-|||3.3.3|Limite de puissance résistance de<br>freinage|212|uint32|
-|4|Moteur|||||
-|4.1|État|||||
-|||4.1.1|Courant du moteur|1614|uint16|
-|||4.1.2|Tension du moteur|1612|uint32|
-|||4.1.3|Puissance électrique du moteur|1610|uint32|
-|||4.1.4|Puissance moteur ch|1611|uint32|
-|||4.1.5|Charge thermique du moteur|1618|uint8|
-|||4.1.6|Fréquence|1613|uint32|
-|||4.1.7|Fréquence %|1615|uint16|
-|||4.1.8|Vitesse de l’arbre moteur|1617|int32|
-|||4.1.10|Couple moteur|1616|int32|
-|||4.1.11|Couple moteur %|1622|int16|
-|4.2|Données moteur|||||
-|4.2.1|Régl. généraux|||||
-|||4.2.1.1|Type de moteur|110|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>2.4.3</td><td>Fréquence de commutation</td><td>1401</td><td>enum</td></tr>
+<tr><td></td><td></td><td>2.4.5</td><td>Surmodulation</td><td>1403</td><td>enum</td></tr>
+<tr><td>2.5</td><td>Contrôle du bus CC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>2.5.1</td><td>Facteur gain amort.</td><td>1408</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>2.5.2</td><td>Compensation bus CC</td><td>1451</td><td>enum</td></tr>
+<tr><td>2.7</td><td>Limite de courant de sortie</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>2.7.1</td><td>Limite de courant de sortie %</td><td>418</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.7.2</td><td>Limite de courant Kp</td><td>1430</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.7.3</td><td>Limite de courant Ti</td><td>1431</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.7.4</td><td>Ctrl.I limite, tps filtre</td><td>1432</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>2.7.5</td><td>Délais Al./Limit.C</td><td>1424</td><td>uint8</td></tr>
+<tr><td>3</td><td>Filtres et hacheur de freinage</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3.1</td><td>État</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>3.1.1</td><td>Énergie de freinage</td><td>1633</td><td>uint32</td></tr>
+<tr><td>3.2</td><td>Hacheur de freinage</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>3.2.1</td><td>Activation du hacheur de freinage</td><td>215</td><td>enum</td></tr>
+<tr><td></td><td></td><td>3.2.2</td><td>Réduction de la tension du hacheur de freinage</td><td>214</td><td>uint16</td></tr>
+<tr><td>3.3</td><td>Résistance de freinage</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>3.3.2</td><td>Valeur de résistance de freinage</td><td>211</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>3.3.3</td><td>Limite de puissance résistance de freinage</td><td>212</td><td>uint32</td></tr>
+<tr><td>4</td><td>Moteur</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4.1</td><td>État</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.1.1</td><td>Courant du moteur</td><td>1614</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.1.2</td><td>Tension du moteur</td><td>1612</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.1.3</td><td>Puissance électrique du moteur</td><td>1610</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.1.4</td><td>Puissance moteur ch</td><td>1611</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.1.5</td><td>Charge thermique du moteur</td><td>1618</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>4.1.6</td><td>Fréquence</td><td>1613</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.1.7</td><td>Fréquence %</td><td>1615</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.1.8</td><td>Vitesse de l’arbre moteur</td><td>1617</td><td>int32</td></tr>
+<tr><td></td><td></td><td>4.1.10</td><td>Couple moteur</td><td>1616</td><td>int32</td></tr>
+<tr><td></td><td></td><td>4.1.11</td><td>Couple moteur %</td><td>1622</td><td>int16</td></tr>
+<tr><td>4.2</td><td>Données moteur</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4.2.1</td><td>Régl. généraux</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.2.1.1</td><td>Type de moteur</td><td>110</td><td>enum</td></tr>
+</table>
+</div>
 
 <span id="page-277"></span>
 
-|**Indice du**<br>**groupe**|**Nom du groupe**|**Indice de para-**<br>**mètre**|**Nom du paramètre**|**Numéro de para-**<br>**mètre**|**Type**|
-|---|---|---|---|---|---|
-|||4.2.1.2|Nombre de pôles|139|uint8|
-|||4.2.1.3|Mode AMA|129|enum|
-|||4.2.1.4|Longueur câble moteur|142|uint8|
-|||4.2.1.5|Longueur câble moteur (pieds)|143|uint16|
-|4.2.2|Données de la plaque signalé-<br>tique|||||
-|||4.2.2.1|Puissance nominale|120|uint16|
-|||4.2.2.2|Tension nominale|122|uint16|
-|||4.2.2.3|Courant nominal|124|uint32|
-|||4.2.2.4|Fréquence nominale|123|uint16|
-|||4.2.2.5|Vitesse nominale|125|uint16|
-|4.2.3|Moteur à induction asyn.|||||
-|||4.2.3.1|Résistance du stator Rs|130|uint32|
-|||4.2.3.2|Résistance du rotor Rr|131|uint32|
-|||4.2.3.4|Réactance de fuite du stator - Xls|133|uint32|
-|||4.2.3.6|Réactance de magnétisation - Xm|135|uint32|
-|||4.2.3.7|Couple nominal cont. moteur|126|uint32|
-|4.2.4|Moteur à magnétisation per-<br>manente|||||
-|||4.2.4.1|FCEM à 1000 tr/min|140|uint16|
-|||4.2.4.3|Inductance axe d Ld|137|int32|
-|||4.2.4.4|Inductance axe d LdSat|144|int32|
-|||4.2.4.6|Point de courant Ld|148|int16|
-|||4.2.4.7|Inductance axe q Lq|138|int32|
-|||4.2.4.8|Inductance axe q LqSat|145|int32|
-|||4.2.4.10|Point de courant Lq|149|uint16|
-|4.4|Contrôle moteur|||||
-|4.4.1|Réglages généraux|||||
-|||4.4.1.2|Magnétisation minimale AEO|1441|uint8|
-|||4.4.1.3|Caractéristique de couple|103|enum|
-|||4.4.1.4|Sens horaire|106|enum|
-|||4.4.1.5|Largeur de bande de commande<br>moteur|108|enum|
-|4.4.2|Frein CA|||||
-|||4.4.2.1|Activation du frein CA|210|enum|
-|||4.4.2.2|Courant max. frein CA|216|uint16|
-|||4.4.2.3|Contrôle de la tension de freinage<br>CA Kp|188|uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>4.2.1.2</td><td>Nombre de pôles</td><td>139</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>4.2.1.3</td><td>Mode AMA</td><td>129</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.2.1.4</td><td>Longueur câble moteur</td><td>142</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>4.2.1.5</td><td>Longueur câble moteur (pieds)</td><td>143</td><td>uint16</td></tr>
+<tr><td>4.2.2</td><td>Données de la plaque signalé-tique</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.2.2.1</td><td>Puissance nominale</td><td>120</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.2.2.2</td><td>Tension nominale</td><td>122</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.2.2.3</td><td>Courant nominal</td><td>124</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.2.2.4</td><td>Fréquence nominale</td><td>123</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.2.2.5</td><td>Vitesse nominale</td><td>125</td><td>uint16</td></tr>
+<tr><td>4.2.3</td><td>Moteur à induction asyn.</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.2.3.1</td><td>Résistance du stator Rs</td><td>130</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.2.3.2</td><td>Résistance du rotor Rr</td><td>131</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.2.3.4</td><td>Réactance de fuite du stator - Xls</td><td>133</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.2.3.6</td><td>Réactance de magnétisation - Xm</td><td>135</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.2.3.7</td><td>Couple nominal cont. moteur</td><td>126</td><td>uint32</td></tr>
+<tr><td>4.2.4</td><td>Moteur à magnétisation per-manente</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.2.4.1</td><td>FCEM à 1000 tr/min</td><td>140</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.2.4.3</td><td>Inductance axe d Ld</td><td>137</td><td>int32</td></tr>
+<tr><td></td><td></td><td>4.2.4.4</td><td>Inductance axe d LdSat</td><td>144</td><td>int32</td></tr>
+<tr><td></td><td></td><td>4.2.4.6</td><td>Point de courant Ld</td><td>148</td><td>int16</td></tr>
+<tr><td></td><td></td><td>4.2.4.7</td><td>Inductance axe q Lq</td><td>138</td><td>int32</td></tr>
+<tr><td></td><td></td><td>4.2.4.8</td><td>Inductance axe q LqSat</td><td>145</td><td>int32</td></tr>
+<tr><td></td><td></td><td>4.2.4.10</td><td>Point de courant Lq</td><td>149</td><td>uint16</td></tr>
+<tr><td>4.4</td><td>Contrôle moteur</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4.4.1</td><td>Réglages généraux</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.4.1.2</td><td>Magnétisation minimale AEO</td><td>1441</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>4.4.1.3</td><td>Caractéristique de couple</td><td>103</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.4.1.4</td><td>Sens horaire</td><td>106</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.4.1.5</td><td>Largeur de bande de commande moteur</td><td>108</td><td>enum</td></tr>
+<tr><td>4.4.2</td><td>Frein CA</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.4.2.1</td><td>Activation du frein CA</td><td>210</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.4.2.2</td><td>Courant max. frein CA</td><td>216</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.2.3</td><td>Contrôle de la tension de freinage CA Kp</td><td>188</td><td>uint16</td></tr>
+</table>
+</div>
 
 <span id="page-278"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**|**Nom du paramètre**|**Numéro de para-**|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|4.4.3|Courbe U/F|||||
-|||4.4.3.1|Point de tension|155|uint16|
-|||4.4.3.2|Point de fréquence|156|uint16|
-|4.4.4|Réglage dépendant|||||
-|||4.4.4.1|Gain comp. glissement|162|int16|
-|||4.4.4.2|Cste tps comp.gliss.|163|uint16|
-|||4.4.4.3|Comp. charge à vitesse haute|161|int16|
-|||4.4.4.4|Comp. charge à vit. basse|160|int16|
-|||4.4.4.5|Gain att. rés.|164|uint16|
-|||4.4.4.6|Cste tps passe-haut att. rés.|165|uint16|
-|||4.4.4.7|Gain d’amortissement|114|int16|
-|||4.4.4.8|Const. temps de filtre vitesse élevée|116|uint16|
-|||4.4.4.9|Const. temps de filtre faible vitesse|115|uint16|
-|||4.4.4.10|Const. temps de filtre tension|117|uint16|
-|||4.4.4.11|Magnétisation à vitesse nulle pour<br>couple variable|150|uint16|
-|||4.4.4.12|Magnétis. normale vitesse min [Hz]|152|uint16|
-|||4.4.4.13|Niveau VT|1440|uint8|
-|||4.4.4.14|Courant min. à faible vitesse|166|uint32|
-|4.4.5|Compensation temps mort|||||
-|||4.4.5.1|Niveau de compensation temps<br>mort|1407|uint8|
-|||4.4.5.2|Niveau de courant polar. temps mort|1409|uint8|
-|||4.4.5.3|Comp. temps mort Niveau de cou-<br>rant 0|1464|enum|
-|||4.4.5.4|Compensation temps mort Déclass.<br>vitesse|1465|uint16|
-|4.6|Protection|||||
-|||4.6.1|Avertissement fréq. haute|441|uint16|
-|||4.6.2|Avertissement fréq. basse|440|uint16|
-|||4.6.3|Avertis. courant haut|451|uint32|
-|||4.6.4|Avertis. courant bas|450|uint32|
-|||4.6.7|Protection thermique du moteur|190|enum|
-|||4.6.8|Source Thermistance|193|enum|
-|||4.6.9|Ventil. ext. mot.|191|enum|
-|||4.6.12|Surv. phase mot.|458|enum|
-|||4.6.13|Niveau panne|1490|enum|
-|||4.6.14|Sync. protec. rotor bloq.|3022|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>4.4.3</td><td>Courbe U/F</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.4.3.1</td><td>Point de tension</td><td>155</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.3.2</td><td>Point de fréquence</td><td>156</td><td>uint16</td></tr>
+<tr><td>4.4.4</td><td>Réglage dépendant</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.4.4.1</td><td>Gain comp. glissement</td><td>162</td><td>int16</td></tr>
+<tr><td></td><td></td><td>4.4.4.2</td><td>Cste tps comp.gliss.</td><td>163</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.3</td><td>Comp. charge à vitesse haute</td><td>161</td><td>int16</td></tr>
+<tr><td></td><td></td><td>4.4.4.4</td><td>Comp. charge à vit. basse</td><td>160</td><td>int16</td></tr>
+<tr><td></td><td></td><td>4.4.4.5</td><td>Gain att. rés.</td><td>164</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.6</td><td>Cste tps passe-haut att. rés.</td><td>165</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.7</td><td>Gain d’amortissement</td><td>114</td><td>int16</td></tr>
+<tr><td></td><td></td><td>4.4.4.8</td><td>Const. temps de filtre vitesse élevée</td><td>116</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.9</td><td>Const. temps de filtre faible vitesse</td><td>115</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.10</td><td>Const. temps de filtre tension</td><td>117</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.11</td><td>Magnétisation à vitesse nulle pour couple variable</td><td>150</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.12</td><td>Magnétis. normale vitesse min [Hz]</td><td>152</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.4.4.13</td><td>Niveau VT</td><td>1440</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>4.4.4.14</td><td>Courant min. à faible vitesse</td><td>166</td><td>uint32</td></tr>
+<tr><td>4.4.5</td><td>Compensation temps mort</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.4.5.1</td><td>Niveau de compensation temps mort</td><td>1407</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>4.4.5.2</td><td>Niveau de courant polar. temps mort</td><td>1409</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>4.4.5.3</td><td>Comp. temps mort Niveau de cou-rant 0</td><td>1464</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.4.5.4</td><td>Compensation temps mort Déclass. vitesse</td><td>1465</td><td>uint16</td></tr>
+<tr><td>4.6</td><td>Protection</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>4.6.1</td><td>Avertissement fréq. haute</td><td>441</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.6.2</td><td>Avertissement fréq. basse</td><td>440</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>4.6.3</td><td>Avertis. courant haut</td><td>451</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.6.4</td><td>Avertis. courant bas</td><td>450</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>4.6.7</td><td>Protection thermique du moteur</td><td>190</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.6.8</td><td>Source Thermistance</td><td>193</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.6.9</td><td>Ventil. ext. mot.</td><td>191</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.6.12</td><td>Surv. phase mot.</td><td>458</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.6.13</td><td>Niveau panne</td><td>1490</td><td>enum</td></tr>
+<tr><td></td><td></td><td>4.6.14</td><td>Sync. protec. rotor bloq.</td><td>3022</td><td>enum</td></tr>
+</table>
+</div>
 
 <span id="page-279"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**<br>|**Nom du paramètre**|**Numéro de para-**<br>|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|||4.6.15|Sync. tps détect° rotor bloqué [s]|3023|uint8|
-|5|Application|||||
-|5.1|État|||||
-|||5.1.1|Mot défaut 1|1690|uint32|
-|||5.1.2|Mot défaut 2|1691|uint32|
-|||5.1.3|Mot défaut 3|1697|uint32|
-|||5.1.4|Mot d’avertissement 1|1692|uint32|
-|||5.1.5|Mot d’avertissement 2|1693|uint32|
-|||5.1.6|Mot d’avertissement 3|1698|uint32|
-|||5.1.7|Mot de contrôle actif|1600|uint16|
-|||5.1.8|Mot d’état du variateur|1603|uint16|
-|||5.1.9|Mot d’état élargi|1694|uint32|
-|||5.1.10|Mot d’état élargi 2|1695|uint32|
-|||5.1.11|Numéro défaut actif|1855|uint16|
-|||5.1.12|Active Warning Number|1856|uint16|
-|||5.1.16|Référence [unité]|1601|int32|
-|||5.1.17|Réf. [%]|1602|int16|
-|||5.1.18|Réf. externe|1650|int16|
-|||5.1.19|Valeur réelle princ. [%]|1605|int16|
-|||5.1.20|Speed Error [RPM]|1644|int32|
-|||5.1.21|Réf. vitesse après rampe [tr/min]|1648|int32|
-|||5.1.26|Mot ctrl.1 port FC|1685|uint16|
-|||5.1.27|Réf.1 port FC|1686|int16|
-|5.2|Protection|||||
-|||5.2.1|Avertis. référence haute|455|int32|
-|||5.2.2|Avertis. référence basse|454|int32|
-|||5.2.3|Avertis.retour haut|457|int32|
-|||5.2.4|Avertis.retour bas|456|int32|
-|||5.2.9|Fonction perte de charge|2260|enum|
-|||5.2.10|Niveau de couple de détection de<br>perte de charge|2261|uint8|
-|||5.2.11|Temporisation de détection de perte<br>de charge|2262|uint16|
-|||5.2.16|Réponse chien de garde|804|enum|
-|||5.2.17|Temporisation chien de garde|803|uint16|
-|5.4|Mod. exploitation|||||
-|||5.4.1|Sélection d’application|16|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>4.6.15</td><td>Sync. tps détect° rotor bloqué [s]</td><td>3023</td><td>uint8</td></tr>
+<tr><td>5</td><td>Application</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5.1</td><td>État</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.1.1</td><td>Mot défaut 1</td><td>1690</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.2</td><td>Mot défaut 2</td><td>1691</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.3</td><td>Mot défaut 3</td><td>1697</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.4</td><td>Mot d’avertissement 1</td><td>1692</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.5</td><td>Mot d’avertissement 2</td><td>1693</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.6</td><td>Mot d’avertissement 3</td><td>1698</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.7</td><td>Mot de contrôle actif</td><td>1600</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.1.8</td><td>Mot d’état du variateur</td><td>1603</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.1.9</td><td>Mot d’état élargi</td><td>1694</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.10</td><td>Mot d’état élargi 2</td><td>1695</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.1.11</td><td>Numéro défaut actif</td><td>1855</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.1.12</td><td>Active Warning Number</td><td>1856</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.1.16</td><td>Référence [unité]</td><td>1601</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.1.17</td><td>Réf. [%]</td><td>1602</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.1.18</td><td>Réf. externe</td><td>1650</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.1.19</td><td>Valeur réelle princ. [%]</td><td>1605</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.1.20</td><td>Speed Error [RPM]</td><td>1644</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.1.21</td><td>Réf. vitesse après rampe [tr/min]</td><td>1648</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.1.26</td><td>Mot ctrl.1 port FC</td><td>1685</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.1.27</td><td>Réf.1 port FC</td><td>1686</td><td>int16</td></tr>
+<tr><td>5.2</td><td>Protection</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.2.1</td><td>Avertis. référence haute</td><td>455</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.2.2</td><td>Avertis. référence basse</td><td>454</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.2.3</td><td>Avertis.retour haut</td><td>457</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.2.4</td><td>Avertis.retour bas</td><td>456</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.2.9</td><td>Fonction perte de charge</td><td>2260</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.2.10</td><td>Niveau de couple de détection de perte de charge</td><td>2261</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>5.2.11</td><td>Temporisation de détection de perte de charge</td><td>2262</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.2.16</td><td>Réponse chien de garde</td><td>804</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.2.17</td><td>Temporisation chien de garde</td><td>803</td><td>uint16</td></tr>
+<tr><td>5.4</td><td>Mod. exploitation</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.4.1</td><td>Sélection d’application</td><td>16</td><td>enum</td></tr>
+</table>
+</div>
 
 <span id="page-280"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**|**Nom du paramètre**|**Numéro de para-**|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|||5.4.2|Mod. exploitation|100|enum|
-|||5.4.3|Principe Contrôle Moteur|101|enum|
-|||5.4.4|Configuration mode Local|105|enum|
-|5.5|Commande|||||
-|5.5.1|Régl. généraux|||||
-|||5.5.1.1|Sélection source de commande|801|enum|
-|||5.5.1.2|Source contrôle|802|enum|
-|||5.5.1.6|Mot état configurable|813|enum|
-|||5.5.1.7|Mot contrôle configurable|814|enum|
-|||5.5.1.10|État exploi. à mise ss tension|4|enum|
-|||5.5.1.15|Bouton [REM/LOC]|46|enum|
-|||5.5.1.16|Bouton [Arrêt/Reset]|44|enum|
-|5.5.2|Digital/Bus|||||
-|||5.5.2.1|Sélect.roue libre|850|enum|
-|||5.5.2.2|Sélect. arrêt rapide|851|enum|
-|||5.5.2.3|Sélect.frein CC|852|enum|
-|||5.5.2.4|Sélect.dém.|853|enum|
-|||5.5.2.5|Sélect.Invers.|854|enum|
-|||5.5.2.6|Sélect.proc.|855|enum|
-|||5.5.2.7|Sélect. réf. prédéfinie|856|enum|
-|5.5.3|Référence|||||
-|||5.5.3.1|Plage de réf.|300|enum|
-|||5.5.3.2|Réf/Unité retour|301|enum|
-|||5.5.3.3|Référence maximale|303|int32|
-|||5.5.3.4|Référence minimale|302|int32|
-|||5.5.3.5|Fonction référence|304|enum|
-|||5.5.3.6|Emplacement de la référence|313|enum|
-|||5.5.3.7|Source référence 1|315|enum|
-|||5.5.3.8|Source référence 2|316|enum|
-|||5.5.3.9|Source référence 3|317|enum|
-|||5.5.3.10|Référence prédéfinie|310|int16|
-|||5.5.3.11|Réf. prédéf. relative|314|int16|
-|||5.5.3.12|Source réf. mise à éch. relative|318|enum|
-|||5.5.3.13|Gel delta progressif haut/bas|312|int16|
-|||5.5.3.14|On Reference Window|305|int32|
-|||5.5.3.20|Activer potentiomètre|45|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>5.4.2</td><td>Mod. exploitation</td><td>100</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.4.3</td><td>Principe Contrôle Moteur</td><td>101</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.4.4</td><td>Configuration mode Local</td><td>105</td><td>enum</td></tr>
+<tr><td>5.5</td><td>Commande</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5.5.1</td><td>Régl. généraux</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.5.1.1</td><td>Sélection source de commande</td><td>801</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.1.2</td><td>Source contrôle</td><td>802</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.1.6</td><td>Mot état configurable</td><td>813</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.1.7</td><td>Mot contrôle configurable</td><td>814</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.1.10</td><td>État exploi. à mise ss tension</td><td>4</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.1.15</td><td>Bouton [REM/LOC]</td><td>46</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.1.16</td><td>Bouton [Arrêt/Reset]</td><td>44</td><td>enum</td></tr>
+<tr><td>5.5.2</td><td>Digital/Bus</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.5.2.1</td><td>Sélect.roue libre</td><td>850</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.2.2</td><td>Sélect. arrêt rapide</td><td>851</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.2.3</td><td>Sélect.frein CC</td><td>852</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.2.4</td><td>Sélect.dém.</td><td>853</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.2.5</td><td>Sélect.Invers.</td><td>854</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.2.6</td><td>Sélect.proc.</td><td>855</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.2.7</td><td>Sélect. réf. prédéfinie</td><td>856</td><td>enum</td></tr>
+<tr><td>5.5.3</td><td>Référence</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.5.3.1</td><td>Plage de réf.</td><td>300</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.2</td><td>Réf/Unité retour</td><td>301</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.3</td><td>Référence maximale</td><td>303</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.5.3.4</td><td>Référence minimale</td><td>302</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.5.3.5</td><td>Fonction référence</td><td>304</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.6</td><td>Emplacement de la référence</td><td>313</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.7</td><td>Source référence 1</td><td>315</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.8</td><td>Source référence 2</td><td>316</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.9</td><td>Source référence 3</td><td>317</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.10</td><td>Référence prédéfinie</td><td>310</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.5.3.11</td><td>Réf. prédéf. relative</td><td>314</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.5.3.12</td><td>Source réf. mise à éch. relative</td><td>318</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.3.13</td><td>Gel delta progressif haut/bas</td><td>312</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.5.3.14</td><td>On Reference Window</td><td>305</td><td>int32</td></tr>
+<tr><td></td><td></td><td>5.5.3.20</td><td>Activer potentiomètre</td><td>45</td><td>enum</td></tr>
+</table>
+</div>
 
 ![](_img/p0280-02.png){width=701px}
 
 <span id="page-281"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**<br>|**Nom du paramètre**|**Numéro de para-**<br>|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|5.5.4|Rampe|||||
-|||5.5.4.1|Sélect. type rampe 1|340|enum|
-|||5.5.4.2|Temps d’accél. rampe 1|341|uint32|
-|||5.5.4.3|Temps de décél. rampe 1|342|uint32|
-|||5.5.4.8|Sélect. type rampe 2|350|enum|
-|||5.5.4.9|Temps d’accél. rampe 2|351|uint32|
-|||5.5.4.10|Temps de décél. rampe 2|352|uint32|
-|5.6|Réglages de démarrage|||||
-|||5.6.1|Temps de démarrage à vitesse nulle|171|uint8|
-|||5.6.2|Fonction au démar.|172|enum|
-|||5.6.3|Activer démarrage à la volée|173|enum|
-|||5.6.4|Vit.de dém.[Hz]|175|uint16|
-|||5.6.5|Courant Démar.|176|uint32|
-|||5.6.6|Boost du courant de démarrage|422|enum|
-|||5.6.7|Vit. max. démar. [Hz]|178|uint16|
-|||5.6.8|Temps maxi démarrage avant dé-<br>clenchement|179|uint8|
-|||5.6.9|Tps rampe accél. démar.|382|uint32|
-|||5.6.11|Sync. mode démar. moteur|170|enum|
-|||5.6.12|Sync. courant détection moteur %|146|uint16|
-|||5.6.13|Sync. temps de parking moteur|207|uint16|
-|||5.6.14|Sync. courant de parking moteur %|206|uint16|
-|||5.6.15|Sync. tps couple dém. élevé [s]|3020|uint16|
-|||5.6.16|Sync. courant couple dém. élevé [%]|3021|uint32|
-|5.7|Réglages d’arrêt|||||
-|||5.7.1|Fonction à l’arrêt|180|enum|
-|||5.7.2|Vit. min. pour fonct. à l’arrêt [Hz]|182|uint16|
-|||5.7.3|Durée freinage CC|202|uint16|
-|||5.7.4|Courant frein CC %|201|uint16|
-|||5.7.5|Fréquence freinage CC|204|uint16|
-|||5.7.6|I maintien CC %|200|uint16|
-|||5.7.7|Temps rampe arrêt rapide|381|uint32|
-|5.8|Commande de vitesse|||||
-|||5.8.1|Sens de rotation|410|enum|
-|||5.8.2|Vitesse moteur limite haute [Hz]|414|uint16|
-|||5.8.3|Vitesse moteur limite basse [Hz]|412|uint16|
-|||5.8.4|Mode Limites directionnelles|490|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>5.5.4</td><td>Rampe</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.5.4.1</td><td>Sélect. type rampe 1</td><td>340</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.4.2</td><td>Temps d’accél. rampe 1</td><td>341</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.5.4.3</td><td>Temps de décél. rampe 1</td><td>342</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.5.4.8</td><td>Sélect. type rampe 2</td><td>350</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.5.4.9</td><td>Temps d’accél. rampe 2</td><td>351</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.5.4.10</td><td>Temps de décél. rampe 2</td><td>352</td><td>uint32</td></tr>
+<tr><td>5.6</td><td>Réglages de démarrage</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.6.1</td><td>Temps de démarrage à vitesse nulle</td><td>171</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>5.6.2</td><td>Fonction au démar.</td><td>172</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.6.3</td><td>Activer démarrage à la volée</td><td>173</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.6.4</td><td>Vit.de dém.[Hz]</td><td>175</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.6.5</td><td>Courant Démar.</td><td>176</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.6.6</td><td>Boost du courant de démarrage</td><td>422</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.6.7</td><td>Vit. max. démar. [Hz]</td><td>178</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.6.8</td><td>Temps maxi démarrage avant dé-clenchement</td><td>179</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>5.6.9</td><td>Tps rampe accél. démar.</td><td>382</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.6.11</td><td>Sync. mode démar. moteur</td><td>170</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.6.12</td><td>Sync. courant détection moteur %</td><td>146</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.6.13</td><td>Sync. temps de parking moteur</td><td>207</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.6.14</td><td>Sync. courant de parking moteur %</td><td>206</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.6.15</td><td>Sync. tps couple dém. élevé [s]</td><td>3020</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.6.16</td><td>Sync. courant couple dém. élevé [%]</td><td>3021</td><td>uint32</td></tr>
+<tr><td>5.7</td><td>Réglages d’arrêt</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.7.1</td><td>Fonction à l’arrêt</td><td>180</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.7.2</td><td>Vit. min. pour fonct. à l’arrêt [Hz]</td><td>182</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.7.3</td><td>Durée freinage CC</td><td>202</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.7.4</td><td>Courant frein CC %</td><td>201</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.7.5</td><td>Fréquence freinage CC</td><td>204</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.7.6</td><td>I maintien CC %</td><td>200</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.7.7</td><td>Temps rampe arrêt rapide</td><td>381</td><td>uint32</td></tr>
+<tr><td>5.8</td><td>Commande de vitesse</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.8.1</td><td>Sens de rotation</td><td>410</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.8.2</td><td>Vitesse moteur limite haute [Hz]</td><td>414</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.8.3</td><td>Vitesse moteur limite basse [Hz]</td><td>412</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.8.4</td><td>Mode Limites directionnelles</td><td>490</td><td>enum</td></tr>
+</table>
+</div>
 
 <span id="page-282"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**|**Nom du paramètre**|**Numéro de para-**|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|||5.8.5|Vitesse limite positive [Hz]|492|uint16|
-|||5.8.6|Vitesse limite négative [Hz]|494|uint16|
-|||5.8.8|Comm.vitesse mode limite couple|420|enum|
-|||5.8.11|Bande, limite haute|463|uint16|
-|||5.8.12|Bande, limite basse|461|uint16|
-|5.9|Marche par à-coups|||||
-|||5.9.1|Tps rampe Jog.|380|uint32|
-|||5.9.2|Réf. jogging 1|311|uint16|
-|5.10|Commande de couple|||||
-|||5.10.1|Limite couple moteur|416|uint16|
-|||5.10.2|Limite couple régénérateur|417|uint16|
-|||5.10.3|Com.couple mode limite vit.|421|enum|
-|||5.10.4|Gain proportionnel PID couple|712|uint16|
-|||5.10.5|Tps intégr. PI couple|713|uint16|
-|||5.10.6|Délais Al./C.limit ?|1425|uint8|
-|5.11|Commande de frein méca-<br>nique|||||
-|||5.11.1|Vit. fermeture frein|222|uint16|
-|||5.11.2|Temporisation de fermeture frein|223|uint8|
-|||5.11.3|Activation courant frein|220|uint32|
-|||5.11.4|Frein méc. av. changement sens|239|enum|
-|5.12|Contrôle de process|||||
-|5.12.1|État|||||
-|||5.12.1.1|PID proc./Erreur|1890|int16|
-|||5.12.1.2|PID proc./Sortie|1891|int16|
-|||5.12.1.3|PID proc./Sortie lim. verr.|1892|int16|
-|||5.12.1.4|PID proc./Sortie à l’éch. gain|1893|int16|
-|||5.12.1.5|Valeur de retour|1652|int32|
-|5.12.4|Retour|||||
-|||5.12.4.1|Source retour 1|720|enum|
-|||5.12.4.2|Source retour 2|722|enum|
-|||5.12.4.3|Conversion retour 1|760|enum|
-|||5.12.4.4|Conversion retour 2|762|enum|
-|5.12.5|Contrôleur du PID|||||
-|||5.12.5.1|Gain proportionnel PID|733|uint16|
-|||5.12.5.2|Tps intégral PID|734|uint32|
-|||5.12.5.4|Anti-enroulement activé|731|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>5.8.5</td><td>Vitesse limite positive [Hz]</td><td>492</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.8.6</td><td>Vitesse limite négative [Hz]</td><td>494</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.8.8</td><td>Comm.vitesse mode limite couple</td><td>420</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.8.11</td><td>Bande, limite haute</td><td>463</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.8.12</td><td>Bande, limite basse</td><td>461</td><td>uint16</td></tr>
+<tr><td>5.9</td><td>Marche par à-coups</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.9.1</td><td>Tps rampe Jog.</td><td>380</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.9.2</td><td>Réf. jogging 1</td><td>311</td><td>uint16</td></tr>
+<tr><td>5.10</td><td>Commande de couple</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.10.1</td><td>Limite couple moteur</td><td>416</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.10.2</td><td>Limite couple régénérateur</td><td>417</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.10.3</td><td>Com.couple mode limite vit.</td><td>421</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.10.4</td><td>Gain proportionnel PID couple</td><td>712</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.10.5</td><td>Tps intégr. PI couple</td><td>713</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.10.6</td><td>Délais Al./C.limit ?</td><td>1425</td><td>uint8</td></tr>
+<tr><td>5.11</td><td>Commande de frein méca-nique</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.11.1</td><td>Vit. fermeture frein</td><td>222</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.11.2</td><td>Temporisation de fermeture frein</td><td>223</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>5.11.3</td><td>Activation courant frein</td><td>220</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.11.4</td><td>Frein méc. av. changement sens</td><td>239</td><td>enum</td></tr>
+<tr><td>5.12</td><td>Contrôle de process</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5.12.1</td><td>État</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.12.1.1</td><td>PID proc./Erreur</td><td>1890</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.12.1.2</td><td>PID proc./Sortie</td><td>1891</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.12.1.3</td><td>PID proc./Sortie lim. verr.</td><td>1892</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.12.1.4</td><td>PID proc./Sortie à l’éch. gain</td><td>1893</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.12.1.5</td><td>Valeur de retour</td><td>1652</td><td>int32</td></tr>
+<tr><td>5.12.4</td><td>Retour</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.12.4.1</td><td>Source retour 1</td><td>720</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.12.4.2</td><td>Source retour 2</td><td>722</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.12.4.3</td><td>Conversion retour 1</td><td>760</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.12.4.4</td><td>Conversion retour 2</td><td>762</td><td>enum</td></tr>
+<tr><td>5.12.5</td><td>Contrôleur du PID</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.12.5.1</td><td>Gain proportionnel PID</td><td>733</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.5.2</td><td>Tps intégral PID</td><td>734</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>5.12.5.4</td><td>Anti-enroulement activé</td><td>731</td><td>enum</td></tr>
+</table>
+</div>
 
 <span id="page-283"></span>
 
-|**Indice du**<br>**groupe**|**Nom du groupe**|**Indice de para-**<br>**mètre**|**Nom du paramètre**|**Numéro de para-**<br>**mètre**|**Type**|
-|---|---|---|---|---|---|
-|||5.12.5.5|Temps de dérivée du PID|735|uint16|
-|||5.12.5.6|PID limite gain diff.|736|uint16|
-|||5.12.5.7|Contrôle normal/inversé PID|730|enum|
-|||5.12.5.8|Vit. de dém. PID|732|uint16|
-|||5.12.5.9|Largeur de bande sur réf.|739|uint8|
-|5.12.6|Anticipation|||||
-|||5.12.6.1|Facteur d’anticipation PID|738|uint16|
-|5.12.7|Mode veille|||||
-|||5.12.7.1|Mode veille en mode process en<br>boucle fermée|2202|enum|
-|||5.12.7.2|Tps de fct min.|2240|uint16|
-|||5.12.7.3|Tps de veille min.|2241|uint16|
-|||5.12.7.4|Vit. réveil [Hz]|2243|uint16|
-|||5.12.7.5|Différence réf/ret. réveil|2244|uint8|
-|||5.12.7.6|Consign.surpres.|2245|int8|
-|||5.12.7.7|Tps surpression max.|2246|uint16|
-|||5.12.7.8|Vitesse veille [Hz]|2247|uint16|
-|||5.12.7.9|Délai tempo. veille|2248|uint16|
-|||5.12.7.10|Délai tempo. réveil|2249|uint16|
-|5.13|Potentiomètre digital|||||
-|5.13.1|État du potentiomètre digital|||||
-|||5.13.1.1|Référence pot. digital|1653|int16|
-|5.13.2|Contrôle potentiomètre digi-<br>tal|||||
-|||5.13.2.1|Dimension de pas|390|uint16|
-|||5.13.2.2|Restauration de puissance|392|enum|
-|||5.13.2.3|Limite maximale|393|int16|
-|||5.13.2.4|Limite minimale|394|int16|
-|||5.13.2.5|Retard de rampe|395|uint32|
-|5.27|Données du bus de terrain|||||
-|||5.27.1|Sélection écriture PCD|842|enum|
-|||5.27.2|Sélection lecture PCD|843|enum|
-|||5.27.3|Déf. par utilis. PCD|844|uint16|
-|6|Maintenance et Entretien|||||
-|6.1|État|||||
-|||6.1.1|N° dernier défaut|1530|uint8|
-|||6.1.2|Heures mises ss tension|1500|uint32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>5.12.5.5</td><td>Temps de dérivée du PID</td><td>735</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.5.6</td><td>PID limite gain diff.</td><td>736</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.5.7</td><td>Contrôle normal/inversé PID</td><td>730</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.12.5.8</td><td>Vit. de dém. PID</td><td>732</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.5.9</td><td>Largeur de bande sur réf.</td><td>739</td><td>uint8</td></tr>
+<tr><td>5.12.6</td><td>Anticipation</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.12.6.1</td><td>Facteur d’anticipation PID</td><td>738</td><td>uint16</td></tr>
+<tr><td>5.12.7</td><td>Mode veille</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.12.7.1</td><td>Mode veille en mode process en boucle fermée</td><td>2202</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.12.7.2</td><td>Tps de fct min.</td><td>2240</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.7.3</td><td>Tps de veille min.</td><td>2241</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.7.4</td><td>Vit. réveil [Hz]</td><td>2243</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.7.5</td><td>Différence réf/ret. réveil</td><td>2244</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>5.12.7.6</td><td>Consign.surpres.</td><td>2245</td><td>int8</td></tr>
+<tr><td></td><td></td><td>5.12.7.7</td><td>Tps surpression max.</td><td>2246</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.7.8</td><td>Vitesse veille [Hz]</td><td>2247</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.7.9</td><td>Délai tempo. veille</td><td>2248</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.12.7.10</td><td>Délai tempo. réveil</td><td>2249</td><td>uint16</td></tr>
+<tr><td>5.13</td><td>Potentiomètre digital</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5.13.1</td><td>État du potentiomètre digital</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.13.1.1</td><td>Référence pot. digital</td><td>1653</td><td>int16</td></tr>
+<tr><td>5.13.2</td><td>Contrôle potentiomètre digi-tal</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.13.2.1</td><td>Dimension de pas</td><td>390</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>5.13.2.2</td><td>Restauration de puissance</td><td>392</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.13.2.3</td><td>Limite maximale</td><td>393</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.13.2.4</td><td>Limite minimale</td><td>394</td><td>int16</td></tr>
+<tr><td></td><td></td><td>5.13.2.5</td><td>Retard de rampe</td><td>395</td><td>uint32</td></tr>
+<tr><td>5.27</td><td>Données du bus de terrain</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5.27.1</td><td>Sélection écriture PCD</td><td>842</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.27.2</td><td>Sélection lecture PCD</td><td>843</td><td>enum</td></tr>
+<tr><td></td><td></td><td>5.27.3</td><td>Déf. par utilis. PCD</td><td>844</td><td>uint16</td></tr>
+<tr><td>6</td><td>Maintenance et Entretien</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6.1</td><td>État</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>6.1.1</td><td>N° dernier défaut</td><td>1530</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>6.1.2</td><td>Heures mises ss tension</td><td>1500</td><td>uint32</td></tr>
+</table>
+</div>
 
 <span id="page-284"></span>
 
-|**Indice du**<br>**groupe**|**Nom du groupe**|**Indice de para-**<br>**mètre**|**Nom du paramètre**|**Numéro de para-**<br>**mètre**|**Type**|
-|---|---|---|---|---|---|
-|||6.1.3|Heures fonction.|1501|uint32|
-|||6.1.4|Compteur kWh|1502|uint32|
-|||6.1.5|Mise sous tension|1503|uint32|
-|||6.1.6|Surtemp.|1504|uint16|
-|||6.1.7|Surtension|1505|uint16|
-|||6.1.8|Reset comp. kWh|1506|enum|
-|||6.1.9|Reset compt. heures de fonction.|1507|enum|
-|||6.1.10|Cause du défaut interne|1531|int16|
-|||6.1.11|Mémoire déf. : rampe 1|1532|uint32|
-|6.2|Informations sur le logiciel|||||
-|||6.2.1|Version application|1543|Visi-<br>bleS-|
-||||||tring|
-|||6.2.2|N°logic.carte ctrl.|1549|Visi-<br>bleS-|
-||||||tring|
-|||6.2.3|N°logic.carte puis|1550|Visi-<br>bleS-<br>tring|
-|||6.2.7|Vers.logic. ECP|1548|Visi-<br>bleS-<br>tring|
-|6.5|Ventilateur de refroidissement|||||
-|||6.5.1|Mode de commande du ventilateur|1452|enum|
-|6.6|Gestion des paramètres|||||
-|||6.6.1|Process actuel|10|enum|
-|||6.6.2|Programmation process|11|enum|
-|||6.6.3|Liens process|12|enum|
-|||6.6.4|Copie process|51|enum|
-|||6.6.6|Mode reset|1420|enum|
-|||6.6.7|Temps redémar. auto.|1421|uint16|
-|||6.6.8|Mod. exploitation|1422|enum|
-|||6.6.9|Code service|1429|uint32|
-|||6.6.12|Copie ECP|50|enum|
-|||6.6.20|Mot de passe|60|uint16|
-|||6.6.21|Réglages production|1428|enum|
-|||6.6.22|Paramètres définis|1592|uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>6.1.3</td><td>Heures fonction.</td><td>1501</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>6.1.4</td><td>Compteur kWh</td><td>1502</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>6.1.5</td><td>Mise sous tension</td><td>1503</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>6.1.6</td><td>Surtemp.</td><td>1504</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>6.1.7</td><td>Surtension</td><td>1505</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>6.1.8</td><td>Reset comp. kWh</td><td>1506</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.1.9</td><td>Reset compt. heures de fonction.</td><td>1507</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.1.10</td><td>Cause du défaut interne</td><td>1531</td><td>int16</td></tr>
+<tr><td></td><td></td><td>6.1.11</td><td>Mémoire déf. : rampe 1</td><td>1532</td><td>uint32</td></tr>
+<tr><td>6.2</td><td>Informations sur le logiciel</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>6.2.1</td><td>Version application</td><td>1543</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.2.2</td><td>N°logic.carte ctrl.</td><td>1549</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.2.3</td><td>N°logic.carte puis</td><td>1550</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.2.7</td><td>Vers.logic. ECP</td><td>1548</td><td>Visi-bleS-tring</td></tr>
+<tr><td>6.5</td><td>Ventilateur de refroidissement</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>6.5.1</td><td>Mode de commande du ventilateur</td><td>1452</td><td>enum</td></tr>
+<tr><td>6.6</td><td>Gestion des paramètres</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>6.6.1</td><td>Process actuel</td><td>10</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.2</td><td>Programmation process</td><td>11</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.3</td><td>Liens process</td><td>12</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.4</td><td>Copie process</td><td>51</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.6</td><td>Mode reset</td><td>1420</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.7</td><td>Temps redémar. auto.</td><td>1421</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>6.6.8</td><td>Mod. exploitation</td><td>1422</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.9</td><td>Code service</td><td>1429</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>6.6.12</td><td>Copie ECP</td><td>50</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.20</td><td>Mot de passe</td><td>60</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>6.6.21</td><td>Réglages production</td><td>1428</td><td>enum</td></tr>
+<tr><td></td><td></td><td>6.6.22</td><td>Paramètres définis</td><td>1592</td><td>uint16</td></tr>
+</table>
+</div>
 
 <span id="page-285"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**|**Nom du paramètre**|**Numéro de para-**|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|||6.6.23|Identification du variateur|1598|Visi-<br>bleS-<br>tring|
-|||6.6.26|Langue|1|enum|
-|6.7|Identification du variateur|||||
-|||6.7.1|Type variateur|1540|Visi-<br>bleS-|
-||||||tring|
-|||6.7.2|Partie puiss.|1541|Visi-<br>bleS-|
-||||||tring|
-|||6.7.3|Tension|1542|Visi-<br>bleS-<br>tring|
-|||6.7.4|Code de modèle commandé|1544|Visi-<br>bleS-|
-||||||tring|
-|||6.7.6|Code variateur|1546|Visi-<br>bleS-|
-||||||tring|
-|||6.7.7|N° série variateur|1551|Visi-<br>bleS-|
-||||||tring|
-|||6.7.9|N° série carte puissance|1553|Visi-<br>bleS-|
-||||||tring|
-|8|Personnalisation|||||
-|8.1|Lect.Paramétr|||||
-|||8.1.1|Lect.Paramétr|1609|int32|
-|||8.1.2|Unité lect. déf. par utilisateur|30|enum|
-|||8.1.3|Val.min.lecture déf.par utilis.|31|int32|
-|||8.1.4|Val.max. déf. par utilis.|32|int32|
-|8.4|Contrôleur logique avancé|||||
-|8.4.1|État|||||
-|||8.4.1.1|État contr.|1638|uint8|
-|||8.4.1.2|Compteur A|1672|int16|
-|||8.4.1.3|Compteur B|1673|int16|
-|8.4.2|Réglages SLC|||||
-|||8.4.2.1|Activer contrôleur|1300|enum|
-|||8.4.2.2|Démarrer contrôleur|1301|enum|
-|||8.4.2.3|Arrêter contrôleur|1302|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>6.6.23</td><td>Identification du variateur</td><td>1598</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.6.26</td><td>Langue</td><td>1</td><td>enum</td></tr>
+<tr><td>6.7</td><td>Identification du variateur</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>6.7.1</td><td>Type variateur</td><td>1540</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.7.2</td><td>Partie puiss.</td><td>1541</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.7.3</td><td>Tension</td><td>1542</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.7.4</td><td>Code de modèle commandé</td><td>1544</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.7.6</td><td>Code variateur</td><td>1546</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.7.7</td><td>N° série variateur</td><td>1551</td><td>Visi-bleS-tring</td></tr>
+<tr><td></td><td></td><td>6.7.9</td><td>N° série carte puissance</td><td>1553</td><td>Visi-bleS-tring</td></tr>
+<tr><td>8</td><td>Personnalisation</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8.1</td><td>Lect.Paramétr</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>8.1.1</td><td>Lect.Paramétr</td><td>1609</td><td>int32</td></tr>
+<tr><td></td><td></td><td>8.1.2</td><td>Unité lect. déf. par utilisateur</td><td>30</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.1.3</td><td>Val.min.lecture déf.par utilis.</td><td>31</td><td>int32</td></tr>
+<tr><td></td><td></td><td>8.1.4</td><td>Val.max. déf. par utilis.</td><td>32</td><td>int32</td></tr>
+<tr><td>8.4</td><td>Contrôleur logique avancé</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8.4.1</td><td>État</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>8.4.1.1</td><td>État contr.</td><td>1638</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>8.4.1.2</td><td>Compteur A</td><td>1672</td><td>int16</td></tr>
+<tr><td></td><td></td><td>8.4.1.3</td><td>Compteur B</td><td>1673</td><td>int16</td></tr>
+<tr><td>8.4.2</td><td>Réglages SLC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>8.4.2.1</td><td>Activer contrôleur</td><td>1300</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.2.2</td><td>Démarrer contrôleur</td><td>1301</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.2.3</td><td>Arrêter contrôleur</td><td>1302</td><td>enum</td></tr>
+</table>
+</div>
 
 <span id="page-286"></span>
 
-|**Indice du**<br>**groupe**|**Nom du groupe**|**Indice de para-**<br>**mètre**|**Nom du paramètre**|**Numéro de para-**<br>**mètre**|**Type**|
-|---|---|---|---|---|---|
-|||8.4.2.4|Reset contrôleur|1303|enum|
-|8.4.3|Comparateurs|||||
-|||8.4.3.1|Opérande comparateur|1310|enum|
-|||8.4.3.2|Opérateur comparateur|1311|enum|
-|||8.4.3.3|Valeur comparateur|1312|int32|
-|8.4.4|Temporisations|||||
-|||8.4.4.1|Temporisation|1320|uint32|
-|8.4.5|Règles logiques|||||
-|||8.4.5.1|Règle logique booléenne 1|1340|enum|
-|||8.4.5.2|Opérateur de règle logique 1|1341|enum|
-|||8.4.5.3|Règle logique booléenne 2|1342|enum|
-|||8.4.5.4|Opérateur de règle logique 2|1343|enum|
-|||8.4.5.5|Règle logique booléenne 3|1344|enum|
-|8.4.6|États|||||
-|||8.4.6.1|Événement|1351|enum|
-|||8.4.6.2|Action|1352|enum|
-|9|E/S|||||
-|9.3|État E/S|||||
-|||9.3.1|État des entrées digitales|1660|uint16|
-|||9.3.2|État des sorties digitales|1666|uint16|
-|||9.3.3|Sortie ANA T31 [mA]|1665|uint16|
-|||9.3.4|Réglage T33|1661|enum|
-|||9.3.5|Entrée ANA T33|1662|uint16|
-|||9.3.6|Réglage T34|1663|enum|
-|||9.3.7|Entrée ANA T34|1664|uint16|
-|||9.3.8|Entrée impulsions T18 [Hz]|1668|int32|
-|||9.3.9|Sortie impulsions T15 [Hz]|1669|int32|
-|||9.3.10|Sortie relais|1671|uint16|
-|9.4|Entrées/sorties digitales|||||
-|9.4.1|Réglage de l’entrée digitale|||||
-|||9.4.1.1|Mode E/S digitales|500|enum|
-|||9.4.1.2|Entrée DIG T13|510|enum|
-|||9.4.1.3|Entrée DIG T14|511|enum|
-|||9.4.1.4|Entrée DIG T15|512|enum|
-|||9.4.1.5|Entrée DIG T17|513|enum|
-|||9.4.1.6|Entrée DIG T18|515|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>8.4.2.4</td><td>Reset contrôleur</td><td>1303</td><td>enum</td></tr>
+<tr><td>8.4.3</td><td>Comparateurs</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>8.4.3.1</td><td>Opérande comparateur</td><td>1310</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.3.2</td><td>Opérateur comparateur</td><td>1311</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.3.3</td><td>Valeur comparateur</td><td>1312</td><td>int32</td></tr>
+<tr><td>8.4.4</td><td>Temporisations</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>8.4.4.1</td><td>Temporisation</td><td>1320</td><td>uint32</td></tr>
+<tr><td>8.4.5</td><td>Règles logiques</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>8.4.5.1</td><td>Règle logique booléenne 1</td><td>1340</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.5.2</td><td>Opérateur de règle logique 1</td><td>1341</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.5.3</td><td>Règle logique booléenne 2</td><td>1342</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.5.4</td><td>Opérateur de règle logique 2</td><td>1343</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.5.5</td><td>Règle logique booléenne 3</td><td>1344</td><td>enum</td></tr>
+<tr><td>8.4.6</td><td>États</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>8.4.6.1</td><td>Événement</td><td>1351</td><td>enum</td></tr>
+<tr><td></td><td></td><td>8.4.6.2</td><td>Action</td><td>1352</td><td>enum</td></tr>
+<tr><td>9</td><td>E/S</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>9.3</td><td>État E/S</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.3.1</td><td>État des entrées digitales</td><td>1660</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.3.2</td><td>État des sorties digitales</td><td>1666</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.3.3</td><td>Sortie ANA T31 [mA]</td><td>1665</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.3.4</td><td>Réglage T33</td><td>1661</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.3.5</td><td>Entrée ANA T33</td><td>1662</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.3.6</td><td>Réglage T34</td><td>1663</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.3.7</td><td>Entrée ANA T34</td><td>1664</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.3.8</td><td>Entrée impulsions T18 [Hz]</td><td>1668</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.3.9</td><td>Sortie impulsions T15 [Hz]</td><td>1669</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.3.10</td><td>Sortie relais</td><td>1671</td><td>uint16</td></tr>
+<tr><td>9.4</td><td>Entrées/sorties digitales</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>9.4.1</td><td>Réglage de l’entrée digitale</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.4.1.1</td><td>Mode E/S digitales</td><td>500</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.1.2</td><td>Entrée DIG T13</td><td>510</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.1.3</td><td>Entrée DIG T14</td><td>511</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.1.4</td><td>Entrée DIG T15</td><td>512</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.1.5</td><td>Entrée DIG T17</td><td>513</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.1.6</td><td>Entrée DIG T18</td><td>515</td><td>enum</td></tr>
+</table>
+</div>
 
 ![](_img/p0286-02.png){width=701px}
 
 <span id="page-287"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**<br>|**Nom du paramètre**|**Numéro de para-**<br>|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|9.4.2|T15 comme sortie digitale|||||
-|||9.4.2.1|Mode T15|501|enum|
-|||9.4.2.2|Sortie DIG T15|530|enum|
-|||9.4.2.3|T15 DO, retard ON|534|uint16|
-|||9.4.2.4|T15 DO, retard OFF|535|uint16|
-|9.4.3|Relais|||||
-|||9.4.3.1|Fonction relais|540|enum|
-|||9.4.3.2|Relais, retard ON|541|uint16|
-|||9.4.3.3|Relais, retard OFF|542|uint16|
-|9.4.4|T18 comme entrée impulsions|||||
-|||9.4.4.1|F.haut. born.18|556|uint32|
-|||9.4.4.2|F.bas. born.18|555|uint32|
-|||9.4.4.3|Val.ret./réf.haut.born. 18|558|int32|
-|||9.4.4.4|Val.ret./réf.bas.born. 18|557|int32|
-|||9.4.4.5|Tps filtre pulses/18|559|uint16|
-|||9.4.4.6|Polarité PWM T18|505|enum|
-|||9.4.4.7|T18 Utilisation élevée|507|uint16|
-|||9.4.4.8|T18 Utilisation faible|506|uint16|
-|9.4.5|T15 comme sortie impulsions|||||
-|||9.4.5.1|Fréq.puls./S.born.15|560|enum|
-|||9.4.5.2|Fréq. max. sortie impulsions born.15|562|uint32|
-|9.4.6|Ctrl par bus|||||
-|||9.4.6.1|Ctrl bus sortie dig.&relais|590|uint32|
-|||9.4.6.2|Ctrl par bus sortie impulsions<br>born.15|593|uint16|
-|||9.4.6.3|Tempo. prédéfinie sortie impulsions<br>born.15|594|uint16|
-|9.5|Entrées/sorties analogiques|||||
-|9.5.1|Borne de sortie 31|||||
-|||9.5.1.1|Mode T31|690|enum|
-|||9.5.1.2|Sortie ANA T31|691|enum|
-|||9.5.1.3|Échelle max. sortie T31|694|uint16|
-|||9.5.1.4|Échelle min. sortie T31|693|uint16|
-|||9.5.1.5|Sortie contrôle par bus T31|696|uint16|
-|9.5.2|Borne d’entrée 33|||||
-|||9.5.2.1|Mode T33|619|enum|
-|||9.5.2.2|Ech.max.U/born.33|611|uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>9.4.2</td><td>T15 comme sortie digitale</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.4.2.1</td><td>Mode T15</td><td>501</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.2.2</td><td>Sortie DIG T15</td><td>530</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.2.3</td><td>T15 DO, retard ON</td><td>534</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.4.2.4</td><td>T15 DO, retard OFF</td><td>535</td><td>uint16</td></tr>
+<tr><td>9.4.3</td><td>Relais</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.4.3.1</td><td>Fonction relais</td><td>540</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.3.2</td><td>Relais, retard ON</td><td>541</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.4.3.3</td><td>Relais, retard OFF</td><td>542</td><td>uint16</td></tr>
+<tr><td>9.4.4</td><td>T18 comme entrée impulsions</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.4.4.1</td><td>F.haut. born.18</td><td>556</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>9.4.4.2</td><td>F.bas. born.18</td><td>555</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>9.4.4.3</td><td>Val.ret./réf.haut.born. 18</td><td>558</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.4.4.4</td><td>Val.ret./réf.bas.born. 18</td><td>557</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.4.4.5</td><td>Tps filtre pulses/18</td><td>559</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.4.4.6</td><td>Polarité PWM T18</td><td>505</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.4.7</td><td>T18 Utilisation élevée</td><td>507</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.4.4.8</td><td>T18 Utilisation faible</td><td>506</td><td>uint16</td></tr>
+<tr><td>9.4.5</td><td>T15 comme sortie impulsions</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.4.5.1</td><td>Fréq.puls./S.born.15</td><td>560</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.4.5.2</td><td>Fréq. max. sortie impulsions born.15</td><td>562</td><td>uint32</td></tr>
+<tr><td>9.4.6</td><td>Ctrl par bus</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.4.6.1</td><td>Ctrl bus sortie dig.&amp;relais</td><td>590</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>9.4.6.2</td><td>Ctrl par bus sortie impulsions born.15</td><td>593</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.4.6.3</td><td>Tempo. prédéfinie sortie impulsions born.15</td><td>594</td><td>uint16</td></tr>
+<tr><td>9.5</td><td>Entrées/sorties analogiques</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>9.5.1</td><td>Borne de sortie 31</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.5.1.1</td><td>Mode T31</td><td>690</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.5.1.2</td><td>Sortie ANA T31</td><td>691</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.5.1.3</td><td>Échelle max. sortie T31</td><td>694</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.1.4</td><td>Échelle min. sortie T31</td><td>693</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.1.5</td><td>Sortie contrôle par bus T31</td><td>696</td><td>uint16</td></tr>
+<tr><td>9.5.2</td><td>Borne d’entrée 33</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.5.2.1</td><td>Mode T33</td><td>619</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.5.2.2</td><td>Ech.max.U/born.33</td><td>611</td><td>uint16</td></tr>
+</table>
+</div>
 
 <span id="page-288"></span>
 
-|**Indice du**|**Nom du groupe**|**Indice de para-**|**Nom du paramètre**|**Numéro de para-**|**Type**|
-|---|---|---|---|---|---|
-|**groupe**||**mètre**||**mètre**||
-|||9.5.2.3|Ech.min.U/born.33|610|uint16|
-|||9.5.2.4|Ech.max.I/born.33|613|uint16|
-|||9.5.2.5|Ech.min.I/born.33|612|uint16|
-|||9.5.2.6|Val.ret./réf.haut.born. 33|615|int32|
-|||9.5.2.7|Val.ret./réf.bas.born. 33|614|int32|
-|||9.5.2.8|Tps filtre borne 33|616|uint16|
-|||9.5.2.9|Échelle bande morte tension T33|617|uint16|
-|||9.5.2.10|Échelle bande morte courant<br>born.33|618|uint16|
-|||9.5.2.15|Zéro signal born.33|603|enum|
-|9.5.3|Borne d’entrée 34|||||
-|||9.5.3.1|Mode T34|629|enum|
-|||9.5.3.2|Ech.max.U/born.34|621|uint16|
-|||9.5.3.3|Ech.min.U/born.34|620|uint16|
-|||9.5.3.4|Ech.max.I/born.34|623|uint16|
-|||9.5.3.5|Ech.min.I/born.34|622|uint16|
-|||9.5.3.6|Val.ret./réf.haut.born. 34|625|int32|
-|||9.5.3.7|Val.ret./réf.bas.born. 34|624|int32|
-|||9.5.3.8|Tps filtre borne 34|626|uint16|
-|||9.5.3.9|Échelle bande morte tension T34|627|uint16|
-|||9.5.3.10|Échelle bande morte courant T34|628|uint16|
-|||9.5.3.15|Zéro signal born.34|604|enum|
-|9.5.4|Référence du potentiomètre|||||
-|||9.5.4.1|Réf.haut. potentiomètre|682|int32|
-|||9.5.4.2|Réf.bas. potentiomètre|681|int32|
-|9.5.6|Zéro signal|||||
-|||9.5.6.1|Réponse zéro signal|600|uint8|
-|||9.5.6.2|Fonction/Tempo60|601|enum|
-|10|Connectivité|||||
-|10.1|Réglage Port FC|||||
-|||10.1.1|Protocole|830|enum|
-|||10.1.2|Adresse|831|uint8|
-|||10.1.3|Vit. transmission|832|enum|
-|||10.1.4|Parité/bits arrêt|833|enum|
-|||10.1.5|Retard réponse max|836|uint16|
-|||10.1.6|Retard réponse min.|835|uint16|
-|10,2|Diagnostics port FC|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>9.5.2.3</td><td>Ech.min.U/born.33</td><td>610</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.2.4</td><td>Ech.max.I/born.33</td><td>613</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.2.5</td><td>Ech.min.I/born.33</td><td>612</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.2.6</td><td>Val.ret./réf.haut.born. 33</td><td>615</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.5.2.7</td><td>Val.ret./réf.bas.born. 33</td><td>614</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.5.2.8</td><td>Tps filtre borne 33</td><td>616</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.2.9</td><td>Échelle bande morte tension T33</td><td>617</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.2.10</td><td>Échelle bande morte courant born.33</td><td>618</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.2.15</td><td>Zéro signal born.33</td><td>603</td><td>enum</td></tr>
+<tr><td>9.5.3</td><td>Borne d’entrée 34</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.5.3.1</td><td>Mode T34</td><td>629</td><td>enum</td></tr>
+<tr><td></td><td></td><td>9.5.3.2</td><td>Ech.max.U/born.34</td><td>621</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.3.3</td><td>Ech.min.U/born.34</td><td>620</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.3.4</td><td>Ech.max.I/born.34</td><td>623</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.3.5</td><td>Ech.min.I/born.34</td><td>622</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.3.6</td><td>Val.ret./réf.haut.born. 34</td><td>625</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.5.3.7</td><td>Val.ret./réf.bas.born. 34</td><td>624</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.5.3.8</td><td>Tps filtre borne 34</td><td>626</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.3.9</td><td>Échelle bande morte tension T34</td><td>627</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.3.10</td><td>Échelle bande morte courant T34</td><td>628</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>9.5.3.15</td><td>Zéro signal born.34</td><td>604</td><td>enum</td></tr>
+<tr><td>9.5.4</td><td>Référence du potentiomètre</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.5.4.1</td><td>Réf.haut. potentiomètre</td><td>682</td><td>int32</td></tr>
+<tr><td></td><td></td><td>9.5.4.2</td><td>Réf.bas. potentiomètre</td><td>681</td><td>int32</td></tr>
+<tr><td>9.5.6</td><td>Zéro signal</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>9.5.6.1</td><td>Réponse zéro signal</td><td>600</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>9.5.6.2</td><td>Fonction/Tempo60</td><td>601</td><td>enum</td></tr>
+<tr><td>10</td><td>Connectivité</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10.1</td><td>Réglage Port FC</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>10.1.1</td><td>Protocole</td><td>830</td><td>enum</td></tr>
+<tr><td></td><td></td><td>10.1.2</td><td>Adresse</td><td>831</td><td>uint8</td></tr>
+<tr><td></td><td></td><td>10.1.3</td><td>Vit. transmission</td><td>832</td><td>enum</td></tr>
+<tr><td></td><td></td><td>10.1.4</td><td>Parité/bits arrêt</td><td>833</td><td>enum</td></tr>
+<tr><td></td><td></td><td>10.1.5</td><td>Retard réponse max</td><td>836</td><td>uint16</td></tr>
+<tr><td></td><td></td><td>10.1.6</td><td>Retard réponse min.</td><td>835</td><td>uint16</td></tr>
+<tr><td>10,2</td><td>Diagnostics port FC</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-289"></span>
 
 Variateurs de fréquence iC2-Micro > Guide d’application > Annexe
 
-|**Indice du**<br>**groupe**|**Nom du groupe**|**Indice de para-**<br>**mètre**|**Nom du paramètre**|**Numéro de para-**<br>**mètre**|**Type**|
-|---|---|---|---|---|---|
-|||10.2.1|Compt.message bus|880|uint32|
-|||10.2.2|Compt.erreur bus|881|uint32|
-|||10.2.3|Compt.message suiveur|882|uint32|
-|||10.2.4|Compt.erreur suiveur|883|uint32|
-|||10.2.5|Mess. suiveurs envoyés|884|uint32|
-|||10.2.6|Erreurs tempo suiveur|885|uint32|
-|||10.2.7|Reset diagnostics port FC|888|enum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
+<tr><td></td><td></td><td>10.2.1</td><td>Compt.message bus</td><td>880</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>10.2.2</td><td>Compt.erreur bus</td><td>881</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>10.2.3</td><td>Compt.message suiveur</td><td>882</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>10.2.4</td><td>Compt.erreur suiveur</td><td>883</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>10.2.5</td><td>Mess. suiveurs envoyés</td><td>884</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>10.2.6</td><td>Erreurs tempo suiveur</td><td>885</td><td>uint32</td></tr>
+<tr><td></td><td></td><td>10.2.7</td><td>Reset diagnostics port FC</td><td>888</td><td>enum</td></tr>
+</table>
+</div>
 
 <span id="page-290"></span>
 

@@ -42,23 +42,27 @@ The values in Table 5 are measured for different load currents, using a harmonic
 
 **Table 5: Example of Load Currents**
 
-|**Iline RMS [A]**|**Basic current at 50 Hz I**<sup>(1)</sup>**RMS [A]**|**THDi [%]**|**Total harmonic current Ih RMS**|
-|---|---|---|---|
-||||**[A]**|
-|9.6|9.59|5.45|0.52|
-|15.24|15.09|13.78|2.07|
-|20.24|20.08|12.46|2.5|
-|25.17|25|11.56|2.89|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Iline RMS [A]</strong></th><th><strong>Basic current at 50 Hz I</strong><sup>(1)</sup> <strong>RMS [A]</strong></th><th><strong>THDi [%]</strong></th><th><strong>Total harmonic current Ih RMS [A]</strong></th></tr>
+<tr><td>9.6</td><td>9.59</td><td>5.45</td><td>0.52</td></tr>
+<tr><td>15.24</td><td>15.09</td><td>13.78</td><td>2.07</td></tr>
+<tr><td>20.24</td><td>20.08</td><td>12.46</td><td>2.5</td></tr>
+<tr><td>25.17</td><td>25</td><td>11.56</td><td>2.89</td></tr>
+</table>
+</div>
 
 <span id="page-22"></span>
 
 **Table 5: Example of Load Currents -** (continued)
 
-|**Iline RMS [A]**|**Basic current at 50 Hz I**<sup>(1)</sup>**RMS [A]**|**THDi [%]**|**Total harmonic current Ih RMS**|
-|---|---|---|---|
-||||**[A]**|
-|30.27|30.1|10.5|3.15|
-|34.2|34.03|9.95|3.39|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Iline RMS [A]</strong></th><th><strong>Basic current at 50 Hz I</strong><sup>(1)</sup> <strong>RMS [A]</strong></th><th><strong>THDi [%]</strong></th><th><strong>Total harmonic current Ih RMS [A]</strong></th></tr>
+<tr><td>30.27</td><td>30.1</td><td>10.5</td><td>3.15</td></tr>
+<tr><td>34.2</td><td>34.03</td><td>9.95</td><td>3.39</td></tr>
+</table>
+</div>
 
 _1) The total harmonic current has been calculated. The THDi versus load plot is shown in Figure 9._
 

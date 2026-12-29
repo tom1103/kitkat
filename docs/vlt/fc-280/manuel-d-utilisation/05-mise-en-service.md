@@ -244,13 +244,15 @@ L'information affichée sur le LCP peut être personnalisée pour les applicatio
 
 Les touches de menu permettent d'accéder aux menus, de configurer des paramètres, de naviguer parmi les modes d'affichage d'état en fonctionnement normal et de visualiser des données de la mémoire des défauts.
 
-||**Touche**|**Fonction**|
-|---|---|---|
-|6|Status|Indique les informations d’exploitation.|
-|7|Quick<br>Menu|Permet d'accéder aux paramètres de<br>programmation pour des instructions de<br>configuration initiale et de nombreuses<br>instructions détaillées pour l'application.|
-|8|Main Menu|<sup>Permet d'accéder à tous les paramètres de</sup><br>programmation.|
-|||Affiche une liste des avertissements actuels,|
-|9|Alarm Log|les 10 dernières alarmes et le journal de<br>maintenance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>6</td><td>Status</td><td>Indique les informations d’exploitation.</td></tr>
+<tr><td>7</td><td>Quick Menu</td><td>Permet d'accéder aux paramètres de programmation pour des instructions de conﬁguration initiale et de nombreuses instructions détaillées pour l'application.</td></tr>
+<tr><td>8</td><td>Main Menu</td><td><sup>Permet d'accéder à tous les paramètres de</sup> programmation.</td></tr>
+<tr><td>9</td><td>Alarm Log</td><td>Aﬃche une liste des avertissements actuels, les 10 dernières alarmes et le journal de maintenance.</td></tr>
+</table>
+</div>
 
 **Tableau 5.9 Légende de l'Illustration 5.8, Touches de menu de l'affichage**
 
@@ -282,14 +284,15 @@ Les touches de navigation servent à programmer des fonctions et à déplacer le
 
 Les touches d'exploitation se trouvent en bas du LCP.
 
-||**Touche**|**Fonction**|
-|---|---|---|
-|||Démarre le variateur de fréquence en mode<br>Hand On.|
-|18|Hand On|**•**<br>Un signal d'arrêt externe via une<br>entrée de commande ou la<br>communication série annule la<br>commande locale (Hand On).|
-|19|Off|Arrête le moteur, mais ne coupe pas la<br>tension appliquée au variateur de fréquence.|
-|||Met le système en mode d'exploitation à<br>distance.|
-|20|Auto On|**•** <sup>Répond à un ordre de démarrage externe</sup><br>via des bornes de commande ou la<br>communication série.|
-|21|Reset|Réinitialise le variateur de fréquence manuel-<br>lement après qu'une panne a été corrigée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>18</td><td>Hand On</td><td>Démarre le variateur de fréquence en mode Hand On.<br><strong>•</strong> Un signal d'arrêt externe via une entrée de commande ou la communication série annule la commande locale (Hand On).</td></tr>
+<tr><td>19</td><td>Oﬀ</td><td>Arrête le moteur, mais ne coupe pas la tension appliquée au variateur de fréquence.</td></tr>
+<tr><td>20</td><td>Auto On</td><td>Met le système en mode d'exploitation à distance.<br><strong>•</strong> <sup>Répond à un ordre de démarrage externe</sup> via des bornes de commande ou la communication série.</td></tr>
+<tr><td>21</td><td>Reset</td><td>Réinitialise le variateur de fréquence manuel-lement après qu'une panne a été corrigée.</td></tr>
+</table>
+</div>
 
 **Tableau 5.12 Légende de l'Illustration 5.8, Touches d'exploitation et reset**
 
@@ -495,13 +498,15 @@ Cette fonction est recommandée pour les applications où le moteur tourne à fa
 
 Démarrer le moteur à vitesse nominale. Si l'application ne fonctionne pas bien, vérifier les réglages PM VVC<sup>+</sup> . Le Tableau 5.13 donne des recommandations en fonction des applications.
 
-|**Application**|**Réglages**|
-|---|---|
-|Applications à faible<br>inertie|**•** <sup>Multiplier la valeur du</sup><br>paramétre 1-17 Const. temps de|
-|Icharge/Imoteur< 5|filtre tensionpar un facteur<br>compris entre 5 et 10.<br>**•** <sup>Réduire la valeur du</sup><br>paramétre 1-14 Amort. facteur<br>gain.<br>**•** <sup>Réduire la valeur (< 100 %) du</sup><br>paramétre 1-66 Courant min. à<br>faible vitesse.|
-|Applications à inertie<br>moyenne<br>50 > Icharge/Imoteur> 5|Conserver les valeurs calculées.|
-|Applications à forte inertie<br>Icharge/Imoteur> 50|Augmenter les valeurs du<br>paramétre 1-14 Amort. facteur gain,<br>duparamétre 1-15 Const. temps de<br>filtre faible vitesseet du<br>paramétre 1-16 Const. temps de filtre<br>vitesse élevée.|
-|Charge élevée à basse<br>vitesse<br>< 30 % (vitesse nominale)|Augmenter la valeur du<br>paramétre 1-17 Const. temps de filtre<br>tension.<br>Augmenter la valeur du<br>paramétre 1-66 Courant min. à faible<br>vitesse(s'il est > 100 % trop<br>longtemps, cela peut provoquer une<br>surchauffe du moteur).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Réglages</strong></th></tr>
+<tr><td>Applications à faible inertie<br>Icharge/Imoteur &lt; 5</td><td><strong>•</strong> <sup>Multiplier la valeur du</sup><br>paramétre 1-17 Const. temps de ﬁltre tension par un facteur compris entre 5 et 10.<br><strong>•</strong> <sup>Réduire la valeur du</sup><br>paramétre 1-14 Amort. facteur gain.<br><strong>•</strong> <sup>Réduire la valeur (&lt; 100 %) du</sup> paramétre 1-66 Courant min. à faible vitesse.</td></tr>
+<tr><td>Applications à inertie moyenne<br>50 &gt; Icharge/Imoteur &gt; 5</td><td>Conserver les valeurs calculées.</td></tr>
+<tr><td>Applications à forte inertie Icharge/Imoteur &gt; 50</td><td>Augmenter les valeurs du<br>paramétre 1-14 Amort. facteur gain, du paramétre 1-15 Const. temps de ﬁltre faible vitesse et du<br>paramétre 1-16 Const. temps de ﬁltre vitesse élevée.</td></tr>
+<tr><td>Charge élevée à basse vitesse<br>&lt; 30 % (vitesse nominale)</td><td>Augmenter la valeur du<br>paramétre 1-17 Const. temps de ﬁltre tension.<br>Augmenter la valeur du<br>paramétre 1-66 Courant min. à faible vitesse (s'il est &gt; 100 % trop longtemps, cela peut provoquer une surchauﬀe du moteur).</td></tr>
+</table>
+</div>
 
 **Tableau 5.13 Recommandations en fonction des applications**
 
@@ -629,9 +634,12 @@ Le VLT<sup>®</sup> Memory Module MCM est un petit dispositif de mémoire conten
 
 - Micrologiciel pour le variateur de fréquence (n'inclut pas le micrologiciel pour la communication sur la carte de commande).
 
-|**Paramétre 31-40 Memory**<br>**Module Function**|**Description**|
-|---|---|
-|[3] Allow Both Download<br>and Upload|Si cette option est sélectionnée, le<br>variateur de fréquence télécharge<br>d'abord les données du module de<br>mémoire, puis charge les données<br>du variateur de fréquence vers le<br>module de mémoire.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramétre 31-40 Memory Module Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3] Allow Both Download and Upload</td><td>Si cette option est sélectionnée, le variateur de fréquence télécharge d'abord les données du module de mémoire, puis charge les données du variateur de fréquence vers le module de mémoire.</td></tr>
+</table>
+</div>
 
 - Fichier PUD.
 
@@ -643,10 +651,13 @@ Le VLT<sup>®</sup> Memory Module MCM est un petit dispositif de mémoire conten
 
 Le VLT<sup>®</sup> Memory Module MCM est un accessoire. Le variateur de fréquence est fourni sans module de mémoire installé en usine. Un nouveau module de mémoire peut être commandé à l'aide des références suivantes.
 
-|**Description**|**Référence**|
-|---|---|
-|VLT<sup>®</sup>Memory Module MCM 102|132B0359|
-|VLT<sup>®</sup>Memory Module MCM 103|132B0466|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Référence</strong></th></tr>
+<tr><td>VLT<sup>®</sup> Memory Module MCM 102</td><td>132B0359</td></tr>
+<tr><td>VLT<sup>®</sup> Memory Module MCM 103</td><td>132B0466</td></tr>
+</table>
+</div>
 
 **Tableau 5.14 Référence**
 
@@ -658,11 +669,14 @@ Chaque module de mémoire a un numéro de série unique qui ne peut être modifi
 
 Sélectionner les options adéquates pour le paramétre 31-40 Memory Module Function avant de procéder à la configuration à l'aide du module de mémoire.
 
-|**Paramétre 31-40 Memory**<br>**Module Function**|**Description**|
-|---|---|
-|[0] Disabled|La fonction de téléchargement ou<br>de chargement de données est<br>désactivée.|
-|*[1] Only Allow Download|Autoriser uniquement le téléchar-<br>gement de données à partir du<br>module de mémoire vers le<br>variateur de fréquence. Il s'agit du<br>réglage par défaut du<br>paramétre 31-40 Memory Module<br>Function.|
-|[2] Only Allow Upload|Autoriser uniquement le<br>chargement de données à partir du<br>variateur de fréquence vers le<br>module de mémoire.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramétre 31-40 Memory Module Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0] Disabled</td><td>La fonction de téléchargement ou de chargement de données est désactivée.</td></tr>
+<tr><td>*[1] Only Allow Download</td><td>Autoriser uniquement le téléchar-gement de données à partir du module de mémoire vers le variateur de fréquence. Il s'agit du réglage par défaut du<br>paramétre 31-40 Memory Module Function.</td></tr>
+<tr><td>[2] Only Allow Upload</td><td>Autoriser uniquement le chargement de données à partir du variateur de fréquence vers le module de mémoire.</td></tr>
+</table>
+</div>
 
 **AVIS!**
 
@@ -758,11 +772,14 @@ Si deux variateurs de fréquence ont la même tension et la même puissance, les
 
 Le temps nécessaire au transfert de différentes données entre le variateur de fréquence et le module de mémoire varie, consulter le Tableau 5.16.
 
-|**Fichier de données**|**Temps**|
-|---|---|
-|Fichier du microlo-<br>giciel|**•** <sup>Il faut environ 2 minutes pour charger</sup><br>des données du variateur de fréquence<br>vers le module de mémoire.<br>**•** <sup>Il faut environ 6 minutes pour</sup><br>télécharger des données du module de<br>mémoire vers le variateur de<br>fréquence.|
-|Fichier SIVP|Environ 10 s.|
-|Fichier de<br>paramètres<sup>1)</sup>|Environ 5 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fichier de données</strong></th><th><strong>Temps</strong></th></tr>
+<tr><td>Fichier du microlo-giciel</td><td><strong>•</strong> <sup>Il faut environ 2 minutes pour charger</sup> des données du variateur de fréquence vers le module de mémoire.<br><strong>•</strong> <sup>Il faut environ 6 minutes pour</sup> télécharger des données du module de mémoire vers le variateur de fréquence.</td></tr>
+<tr><td>Fichier SIVP</td><td>Environ 10 s.</td></tr>
+<tr><td>Fichier de paramètres<sup>1)</sup></td><td>Environ 5 s.</td></tr>
+</table>
+</div>
 
 **Tableau 5.16 Transfert de performances**
 
@@ -780,13 +797,15 @@ Le module de mémoire peut être formaté en réglant le paramétre 31-43 Erase_
 
 1) Si un paramètre est modifié dans le variateur de fréquence, attendre au moins 5 s avant la mise hors tension pour charger le paramètre mis à jour.
 
-|**Fichier de**||**Indications**||
-|---|---|---|---|
-|**données**|**GLCP**|**NLCP**|**Voyant**<sup>**1)**</sup>|
-|Fichier|« Synchronisation||Le voyant|
-|de microlo-<br>giciel|avec module de<br>mémoire » s'affiche||clignote<br>lentement|
-|Fichier SIVP|pendant le<br>transfert.|Aucun<br>texte.|pendant le<br>transfert.|
-|Fichier<br>de<br>paramètres|Aucun texte.||Le voyant ne<br>clignote pas.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Fichier de données</strong></th><th colspan="3"><strong>Indications</strong></th></tr>
+<tr><td><strong>GLCP</strong></td><td><strong>NLCP</strong></td><td><strong>Voyant<sup>1)</sup></strong></td></tr>
+<tr><td>Fichier<br>de microlo-giciel</td><td rowspan="2">« Synchronisation avec module de mémoire » s'aﬃche pendant le transfert.</td><td rowspan="3">Aucun texte.</td><td rowspan="2">Le voyant clignote lentement pendant le transfert.</td></tr>
+<tr><td>Fichier SIVP</td></tr>
+<tr><td>Fichier<br>de paramètres</td><td>Aucun texte.</td><td>Le voyant ne clignote pas.</td></tr>
+</table>
+</div>
 
 **Tableau 5.17 Indications de transfert**
 
@@ -800,13 +819,16 @@ Pour activer le convertisseur PROFIBUS, choisir la version au paramétre 14-70 C
 
 <span id="page-44"></span>
 
-|**Paramétre 14-70 Compatibility**<br>**Selections**|**Description**|
-|---|---|
-|*[0] No Function|La sélection de la fonction de<br>compatibilité est désactivée.|
-|[12] VLT2800 3M|Sélectionner le mode de<br>compatibilité VLT2800 3M pour<br>le variateur de fréquence.|
-|[13] VLT2800 3M incl. MAV|Sélectionner le mode de<br>compatibilité VLT2800 3M incl.<br>MAV pour le variateur de<br>fréquence.|
-|[14] VLT2800 12M|Sélectionner le mode de<br>compatibilité VLT2800 12M<br>pour le variateur de fréquence.|
-|[15] VLT2800 12M incl. MAV|Sélectionner le mode de<br>compatibilité VLT2800 12M incl.<br>MAV pour le variateur de<br>fréquence.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramétre 14-70 Compatibility Selections</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>*[0] No Function</td><td>La sélection de la fonction de compatibilité est désactivée.</td></tr>
+<tr><td>[12] VLT2800 3M</td><td>Sélectionner le mode de compatibilité VLT2800 3M pour le variateur de fréquence.</td></tr>
+<tr><td>[13] VLT2800 3M incl. MAV</td><td>Sélectionner le mode de compatibilité VLT2800 3M incl. MAV pour le variateur de fréquence.</td></tr>
+<tr><td>[14] VLT2800 12M</td><td>Sélectionner le mode de compatibilité VLT2800 12M pour le variateur de fréquence.</td></tr>
+<tr><td>[15] VLT2800 12M incl. MAV</td><td>Sélectionner le mode de compatibilité VLT2800 12M incl. MAV pour le variateur de fréquence.</td></tr>
+</table>
+</div>
 
 **Tableau 5.18 Description du paramétre 14-70 Compatibility Selections**
 

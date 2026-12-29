@@ -50,10 +50,13 @@ A current continuously monitors the resistance of the sensors. In cold state, th
 
 Depending on the number of sensors, the following tripping and release temperatures are achieved with respect to TNF (nominal response temperature of the sensors).
 
-||**Trip temperatures**|**Release temperatures**|
-|---|---|---|
-|3 sensors in series|TNF+5 K|TNF-5 K|
-|6 sensors in series|TNF|TNF-20 K|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Trip temperatures</strong></th><th><strong>Release temperatures</strong></th></tr>
+<tr><td>3 sensors in series</td><td>TNF+5 K</td><td>TNF-5 K</td></tr>
+<tr><td>6 sensors in series</td><td>TNF</td><td>TNF-20 K</td></tr>
+</table>
+</div>
 
 ## 4.3 Parameter Setup
 

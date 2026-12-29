@@ -38,61 +38,71 @@ tb est le temps de freinage en secondes (du temps de cycle)
 
 <span id="page-160"></span>
 
-||||**Modèle**||||
-|---|---|---|---|---|---|---|
-||**N90K**|**N110**|**N132**|**N160**|**N200**|**N250**|
-|Temps de cycle (s)|600|600|600|600|600|600|
-|Cycle d'utilisation du|Continu|Continu|Continu|Continu|Continu|Continu|
-|freinage au couple de<br>100 %|||||||
-|Cycle d'utilisation du|10%|10%|10%|10%|10%|10%|
-|freinage au couple de<br>150/160 %|||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="6"><strong>Modèle</strong></th></tr>
+<tr><td><strong>N90K</strong></td><td><strong>N110</strong></td><td><strong>N132</strong></td><td><strong>N160</strong></td><td><strong>N200</strong></td><td><strong>N250</strong></td></tr>
+<tr><td>Temps de cycle (s)</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td></tr>
+<tr><td>Cycle d'utilisation du freinage au couple de<br>100 %</td><td>Continu</td><td>Continu</td><td>Continu</td><td>Continu</td><td>Continu</td><td>Continu</td></tr>
+<tr><td>Cycle d'utilisation du freinage au couple de 150/160 %</td><td>10%</td><td>10%</td><td>10%</td><td>10%</td><td>10%</td><td>10%</td></tr>
+</table>
+</div>
 
 **Tableau 10.19 Capacité de freinage D1h-D8h, 380-500 V**
 
-|||||**Modèle**|||
-|---|---|---|---|---|---|---|
-|||**N315**|**N355**|**N400**|**N450**|**N500**|
-|Freinage nominal|Temps de cycle (s)|600|600|600|600|600|
-|[45°C (113°F)]|Courant (%)|100|70|62|56|80|
-||Temps de freinage (s)|240|240|240|240|240|
-|Freinage de surcharge|Temps de cycle (s)|300|300|300|300|300|
-|[45°C (113°F)]|Courant (%)|136|92|81|72|107|
-||Temps de freinage (s)|30|30|30|30|30|
-|Freinage nominal|Temps de cycle (s)|600|600|600|600|600|
-|[25°C (77°F)]|Courant (%)|100|92|81|89|80|
-||Temps de freinage (s)|240|240|240|240|240|
-|Freinage de surcharge|Temps de cycle (s)|300|300|300|300|300|
-|[25°C (77°F)]|Courant (%)|136|113|100|72|107|
-||Temps de freinage (s)|30|10|10|30|30|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="2"></th><th colspan="5"><strong>Modèle</strong></th></tr>
+<tr><td><strong>N315</strong></td><td><strong>N355</strong></td><td><strong>N400</strong></td><td><strong>N450</strong></td><td><strong>N500</strong></td></tr>
+<tr><td rowspan="3">Freinage nominal<br>[45 °C (113 °F)]</td><td>Temps de cycle (s)</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td></tr>
+<tr><td>Courant (%)</td><td>100</td><td>70</td><td>62</td><td>56</td><td>80</td></tr>
+<tr><td>Temps de freinage (s)</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td></tr>
+<tr><td rowspan="3">Freinage de surcharge [45 °C (113 °F)]</td><td>Temps de cycle (s)</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td></tr>
+<tr><td>Courant (%)</td><td>136</td><td>92</td><td>81</td><td>72</td><td>107</td></tr>
+<tr><td>Temps de freinage (s)</td><td>30</td><td>30</td><td>30</td><td>30</td><td>30</td></tr>
+<tr><td rowspan="3">Freinage nominal<br>[25 °C (77 °F)]</td><td>Temps de cycle (s)</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td></tr>
+<tr><td>Courant (%)</td><td>100</td><td>92</td><td>81</td><td>89</td><td>80</td></tr>
+<tr><td>Temps de freinage (s)</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td></tr>
+<tr><td rowspan="3">Freinage de surcharge [25 °C (77 °F)]</td><td>Temps de cycle (s)</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td></tr>
+<tr><td>Courant (%)</td><td>136</td><td>113</td><td>100</td><td>72</td><td>107</td></tr>
+<tr><td>Temps de freinage (s)</td><td>30</td><td>10</td><td>10</td><td>30</td><td>30</td></tr>
+</table>
+</div>
 
 **Tableau 10.20 Capacité de freinage E1h-E4h, 380-500 V**
 
-||||||**Modèle**|||||
-|---|---|---|---|---|---|---|---|---|---|
-||**N55K**|**N75K**|**N90K**|**N110**|**N132**|**N160**|**N200**|**N250**|**N315**|
-|Temps de cycle<br>(s)|600|600|600|600|600|600|600|600|600|
-|Cycle d'utili-<br>sation du<br>freinage au<br>couple de 100 %|40|40|40|40|40|40|40|40|40|
-|Cycle d'utili-<br>sation du<br>freinage au<br>couple de<br>150/160 %|10|10|10|10|10|10|10|10|10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th colspan="9"><strong>Modèle</strong></th></tr>
+<tr><td><strong>N55K</strong></td><td><strong>N75K</strong></td><td><strong>N90K</strong></td><td><strong>N110</strong></td><td><strong>N132</strong></td><td><strong>N160</strong></td><td><strong>N200</strong></td><td><strong>N250</strong></td><td><strong>N315</strong></td></tr>
+<tr><td>Temps de cycle (s)</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td></tr>
+<tr><td>Cycle d'utili-sation du freinage au couple de 100 %</td><td>40</td><td>40</td><td>40</td><td>40</td><td>40</td><td>40</td><td>40</td><td>40</td><td>40</td></tr>
+<tr><td>Cycle d'utili-sation du freinage au couple de 150/160 %</td><td>10</td><td>10</td><td>10</td><td>10</td><td>10</td><td>10</td><td>10</td><td>10</td><td>10</td></tr>
+</table>
+</div>
 
 **Tableau 10.21 Capacité de freinage D1h-D8h, 525-690 V**
 
 <span id="page-161"></span>
 
-|||||**Modèle**||||
-|---|---|---|---|---|---|---|---|
-|||**N355**|**N400**|**N500**|**N560**|**N630**|**N710**|
-|Freinage nominal|Temps de cycle (s)|600|600|600|600|600|600|
-|[45°C (113°F)]|Courant (%)|89|79|63|63|71|63|
-||Temps de freinage<br>(s)|240|240|240|240|240|240|
-|Freinage de surcharge|Temps de cycle (s)|300|300|300|300|300|300|
-|[45°C (113°F)]|Courant (%)|113|100|80|80|94|84|
-||Temps de freinage<br>(s)|30|30|30|30|30|30|
-|Freinage nominal|Temps de cycle (s)|600|600|600|600|600|60|
-|[25°C (77°F)]|Courant (%)|89|79|63|63|71|63|
-||Temps de freinage<br>(s)|240|240|240|240|240|240|
-|Freinage de surcharge|Temps de cycle (s)|300|300|300|300|300|300|
-|[25°C (77°F)]|Courant (%)|113|100|80|80|94|84|
-||Temps de freinage<br>(s)|30|30|30|30|30|30|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="2"></th><th colspan="6"><strong>Modèle</strong></th></tr>
+<tr><td><strong>N355</strong></td><td><strong>N400</strong></td><td><strong>N500</strong></td><td><strong>N560</strong></td><td><strong>N630</strong></td><td><strong>N710</strong></td></tr>
+<tr><td rowspan="3">Freinage nominal<br>[45 °C (113 °F)]</td><td>Temps de cycle (s)</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td></tr>
+<tr><td>Courant (%)</td><td>89</td><td>79</td><td>63</td><td>63</td><td>71</td><td>63</td></tr>
+<tr><td>Temps de freinage (s)</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td></tr>
+<tr><td rowspan="3">Freinage de surcharge [45 °C (113 °F)]</td><td>Temps de cycle (s)</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td></tr>
+<tr><td>Courant (%)</td><td>113</td><td>100</td><td>80</td><td>80</td><td>94</td><td>84</td></tr>
+<tr><td>Temps de freinage (s)</td><td>30</td><td>30</td><td>30</td><td>30</td><td>30</td><td>30</td></tr>
+<tr><td rowspan="3">Freinage nominal<br>[25 °C (77 °F)]</td><td>Temps de cycle (s)</td><td>600</td><td>600</td><td>600</td><td>600</td><td>600</td><td>60</td></tr>
+<tr><td>Courant (%)</td><td>89</td><td>79</td><td>63</td><td>63</td><td>71</td><td>63</td></tr>
+<tr><td>Temps de freinage (s)</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td></tr>
+<tr><td rowspan="3">Freinage de surcharge [25 °C (77 °F)]</td><td>Temps de cycle (s)</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td></tr>
+<tr><td>Courant (%)</td><td>113</td><td>100</td><td>80</td><td>80</td><td>94</td><td>84</td></tr>
+<tr><td>Temps de freinage (s)</td><td>30</td><td>30</td><td>30</td><td>30</td><td>30</td><td>30</td></tr>
+</table>
+</div>
 
 **Tableau 10.22 Capacité de freinage E1h-E4h, 525-690 V**
 
@@ -118,11 +128,13 @@ Ppointe = Pmoteur x Mfr [%] x ηmoteur x ηVLT [W]
 
 Comme indiqué, la résistance de freinage dépend de la tension du circuit intermédiaire (Ucc).
 
-|**Tension**|**Frein**|**Avertissement avant**|**Déclen-**|
-|---|---|---|---|
-||**actif**|**coupure**|**chement**|
-|380-500 V<sup>1)</sup>|810 V|828 V|855 V|
-|525-690 V|1 084 V|1 109 V|1 130 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension</strong></th><th><strong>Frein actif</strong></th><th><strong>Avertissement avant coupure</strong></th><th><strong>Déclen-chement</strong></th></tr>
+<tr><td>380-500 V<sup>1)</sup></td><td>810 V</td><td>828 V</td><td>855 V</td></tr>
+<tr><td>525-690 V</td><td>1 084 V</td><td>1 109 V</td><td>1 130 V</td></tr>
+</table>
+</div>
 
 Pour les variateurs 200 V, 480 V, 500 V et 600 V, Rrec à un couple de freinage de 160 % s'écrit comme suit :
 

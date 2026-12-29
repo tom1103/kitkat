@@ -12,17 +12,18 @@ If frames FK09a, FK09b, FK10a, and FB10a are installed on the floor, a dedicated
 
 **Table 65: Mounting Surfaces for Drives**
 
-|**Frame**|**Cabinet**|**Wall**|**Structure**|**Floor**|
-|---|---|---|---|---|
-|FA02–FA12, FA10b<sup>(1)</sup>|X|–|–|–|
-|FK03–FK08|–|X|X|–|
-|FK09a, FK09c, FK10a,|–|X|–|X<sup>(2)(2)</sup>|
-|FK10b|||||
-|FK10c, FK11, FK12|–|–|–|X|
-|FB03–FB08|–|X|X|–|
-|FB09a, FB09c, FB10a,|–|X|–|X<sup>(2)</sup>|
-|FB10b|||||
-|FB10c, FB11, FB12|–|–|–|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Cabinet</strong></th><th><strong>Wall</strong></th><th><strong>Structure</strong></th><th><strong>Floor</strong></th></tr>
+<tr><td>FA02–FA12, FA10b<sup>(1)</sup></td><td>X</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FK03–FK08</td><td>–</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>FK09a, FK09c, FK10a, FK10b</td><td>–</td><td>X</td><td>–</td><td>X<sup>(2)(2)</sup></td></tr>
+<tr><td>FK10c, FK11, FK12</td><td>–</td><td>–</td><td>–</td><td>X</td></tr>
+<tr><td>FB03–FB08</td><td>–</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>FB09a, FB09c, FB10a, FB10b</td><td>–</td><td>X</td><td>–</td><td>X<sup>(2)</sup></td></tr>
+<tr><td>FB10c, FB11, FB12</td><td>–</td><td>–</td><td>–</td><td>X</td></tr>
+</table>
+</div>
 
 _1) This BDM/CDM/PDS does not provide comprehensive mitigation for fire hazards. IP20/UL Open Type drives must be installed inside a supplementary enclosure, or in a restricted access area which provides appropriate protection against the spread of fire._
 
@@ -100,26 +101,30 @@ The drive can be mounted in different directions, depending on the frame. Mounti
 
 **Table 66: Mounting Orientations and Effects on Performance for IP20/UL Open Type Drives (FA02–FA12)**
 
-|**Orientation**|**Allowed for frame**|**Effects on performance**|
-|---|---|---|
-|1 – Vertical installation|FA02–FA12|None|
-|2 – Horizontal installation (rotated 90°)|FA02–FA08|l<br>Limited robustness to vibration and<br>shock<br>l<br>Side-by-side mounting not possible|
-||FA09–FA12|None|
-|3 – Turned upside down|No|–|
-|4 – Mounted on back side|FA02–FA08|l<br>Protection reduced to IP00<br>l<br>Limited robustness to vibration and<br>shock<br>l<br>Side-by-side mounting not possible|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Orientation</strong></th><th><strong>Allowed for frame</strong></th><th><strong>Effects on performance</strong></th></tr>
+<tr><td>1 – Vertical installation</td><td>FA02–FA12</td><td>None</td></tr>
+<tr><td rowspan="2">2 – Horizontal installation (rotated 90°)</td><td>FA02–FA08</td><td>• Limited robustness to vibration and shock<br>• Side-by-side mounting not possible</td></tr>
+<tr><td>FA09–FA12</td><td>None</td></tr>
+<tr><td>3 – Turned upside down</td><td>No</td><td>–</td></tr>
+<tr><td>4 – Mounted on back side</td><td>FA02–FA08</td><td>• Protection reduced to IP00<br>• Limited robustness to vibration and shock<br>• Side-by-side mounting not possible</td></tr>
+</table>
+</div>
 
 **Table 67: Mounting Orientations and Effects on Performance for IP21/UL Type 1 and IP54/IP55/UL Type 12 Drives (FK03–FK12/FB03–FB12)**
 
-|**Orientation**|**Allowed for frames**|**Effects on performance**|
-|---|---|---|
-|1 – Vertical installation|FK03–FK12|None|
-||FB03–FB12||
-|2 – Horizontal installation (rotated 90°)|No|–|
-|3 – Turned upside down|No|–|
-|4 – Mounted on back side|FK06–FK08|l<br>Complies only to IP20/UL Open Type, as|
-||FB06–FB08|water may drip inside the drive through<br>the control panel slot.|
-|||l<br>Not protected against dripping water<br>l<br>Limited robustness to vibration and<br>shock|
-|||l<br>Side-by-side mounting not possible|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Orientation</strong></th><th><strong>Allowed for frames</strong></th><th><strong>Effects on performance</strong></th></tr>
+<tr><td rowspan="2">1 – Vertical installation</td><td>FK03–FK12</td><td rowspan="2">None</td></tr>
+<tr><td>FB03–FB12</td></tr>
+<tr><td>2 – Horizontal installation (rotated 90°)</td><td>No</td><td>–</td></tr>
+<tr><td>3 – Turned upside down</td><td>No</td><td>–</td></tr>
+<tr><td rowspan="2">4 – Mounted on back side</td><td>FK06–FK08</td><td rowspan="2">• Complies only to IP20/UL Open Type, as water may drip inside the drive through the control panel slot.<br>• Not protected against dripping water<br>• Limited robustness to vibration and shock<br>• Side-by-side mounting not possible</td></tr>
+<tr><td>FB06–FB08</td></tr>
+</table>
+</div>
 
 ## 10.8.5 Recommended Fasteners
 
@@ -127,62 +132,74 @@ Check the recommended sizes of screws, bolts, or studs for mounting the drive in
 
 **Table 68: Recommended Screws, Bolts, and Studs for IP20/UL Open Type Frames**
 
-|**Frame**|**Drive weight [kg (lb)]**|**Screw/Bolt/Stud size**|
-|---|---|---|
-|FA02|4.7 (10.4)|4 x M5 (3/16'')<sup>(1)(1)</sup>|
-|FA04|11.6 (25.6)|4 x M6 (3/16'')|
-|FA05|14.1 (31.1)|4 x M6 (3/16'')|
-|FA06|26 (57)|4 x M8 (5/16'')|
-|FA07|38 (84)|4 x M8 (5/16'')|
-|FA08|55 (121)|4 x M8 (5/16'')|
-|FA09|81 (179)|4 x M10 (3/8'')|
-|FA10|127 (280)|4 x M10 (3/8'')|
-|FA10b|158 kg (348 lb)|6 x M10 (3/8'')|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drive weight [kg (lb)]</strong></th><th><strong>Screw/Bolt/Stud size</strong></th></tr>
+<tr><td>FA02</td><td>4.7 (10.4)</td><td>4 x M5 (3/16'')<sup>(1)(1)</sup></td></tr>
+<tr><td>FA04</td><td>11.6 (25.6)</td><td>4 x M6 (3/16'')</td></tr>
+<tr><td>FA05</td><td>14.1 (31.1)</td><td>4 x M6 (3/16'')</td></tr>
+<tr><td>FA06</td><td>26 (57)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FA07</td><td>38 (84)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FA08</td><td>55 (121)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FA09</td><td>81 (179)</td><td>4 x M10 (3/8'')</td></tr>
+<tr><td>FA10</td><td>127 (280)</td><td>4 x M10 (3/8'')</td></tr>
+<tr><td>FA10b</td><td>158 kg (348 lb)</td><td>6 x M10 (3/8'')</td></tr>
+</table>
+</div>
 
 <span id="page-153"></span>
 
 **Table 68: Recommended Screws, Bolts, and Studs for IP20/UL Open Type Frames -** (continued)
 
-|**Frame**|**Drive weight [kg (lb)]**|**Screw/Bolt/Stud size**|
-|---|---|---|
-|FA11|225 (496)|6 x M12 (1/2'')|
-|FA12|298 (657)|6 x M12 (1/2'')|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drive weight [kg (lb)]</strong></th><th><strong>Screw/Bolt/Stud size</strong></th></tr>
+<tr><td>FA11</td><td>225 (496)</td><td>6 x M12 (1/2'')</td></tr>
+<tr><td>FA12</td><td>298 (657)</td><td>6 x M12 (1/2'')</td></tr>
+</table>
+</div>
 
 _1) If the installation site is not exposed to vibration or shock, frames FA02–FA03 can be mounted with 3 screws. For more information, see 10.8.6.2 Drilling Patterns for Wall-mounted Frames (FA02–FA12)._
 
 **Table 69: Recommended Screws, Bolts, and Studs for IP21/UL Type 1 Frames**
 
-|**Frame**|**Drive weight [kg (lb)]**|**Screw/Bolt/Stud size**|
-|---|---|---|
-|FK03|9 (20)|4 x M6 (3/16")|
-|FK05|14 (31)|4 x M6 (3/16")|
-|FK06|28 (62)|4 x M8 (5/16'')|
-|FK07|38 (84)|4 x M8 (5/16'')|
-|FK08|62 (137)|4 x M8 (5/16'')|
-|FK09a|89 (196)|4 x M10 (3/8'')|
-|FK09c|107 (236)|4 x M10 (3/8")|
-|FK10a|139 (306)|4 x M10 (3/8'')|
-|FK10b|162 (357)|6 x M10 (3/8'')|
-|FK10c|178 (392)|2 x M10 (3/8") and 8 x M12 (1/2")|
-|FK11|244 (538)|9 x M12 (1/2")|
-|FK12|327 (721)|9 x M12 (1/2")|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drive weight [kg (lb)]</strong></th><th><strong>Screw/Bolt/Stud size</strong></th></tr>
+<tr><td>FK03</td><td>9 (20)</td><td>4 x M6 (3/16")</td></tr>
+<tr><td>FK05</td><td>14 (31)</td><td>4 x M6 (3/16")</td></tr>
+<tr><td>FK06</td><td>28 (62)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FK07</td><td>38 (84)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FK08</td><td>62 (137)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FK09a</td><td>89 (196)</td><td>4 x M10 (3/8'')</td></tr>
+<tr><td>FK09c</td><td>107 (236)</td><td>4 x M10 (3/8")</td></tr>
+<tr><td>FK10a</td><td>139 (306)</td><td>4 x M10 (3/8'')</td></tr>
+<tr><td>FK10b</td><td>162 (357)</td><td>6 x M10 (3/8'')</td></tr>
+<tr><td>FK10c</td><td>178 (392)</td><td>2 x M10 (3/8") and 8 x M12 (1/2")</td></tr>
+<tr><td>FK11</td><td>244 (538)</td><td>9 x M12 (1/2")</td></tr>
+<tr><td>FK12</td><td>327 (721)</td><td>9 x M12 (1/2")</td></tr>
+</table>
+</div>
 
 **Table 70: Recommended Screws, Bolts, and Studs for IP54/IP55/UL Type 12 Frames**
 
-|**Frame**|**Drive weight [kg (lb)]**|**Screw/Bolt/Stud size**|
-|---|---|---|
-|FB03|9 (20)|4 x M6 (3/16")|
-|FB05|14 (31)|4 x M6 (3/16")|
-|FB06|29 (64)|4 x M8 (5/16'')|
-|FB07|35 (77)|4 x M8 (5/16'')|
-|FB08|60 (132)|4 x M8 (5/16'')|
-|FB09a|89 (196)|4 x M10 (3/8'')|
-|FB09c|107 (236)|4 x M10 (3/8")|
-|FB10a|139 (306)|4 x M10 (3/8'')|
-|FB10b|162 (357)|6 x M10 (3/8'')|
-|FB10c|178 (392)|2 x M10 (3/8") and 8 x M12 (1/2")|
-|FB11|244 (538)|9 x M12 (1/2")|
-|FB12|327 (721)|9 x M12 (1/2")|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drive weight [kg (lb)]</strong></th><th><strong>Screw/Bolt/Stud size</strong></th></tr>
+<tr><td>FB03</td><td>9 (20)</td><td>4 x M6 (3/16")</td></tr>
+<tr><td>FB05</td><td>14 (31)</td><td>4 x M6 (3/16")</td></tr>
+<tr><td>FB06</td><td>29 (64)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FB07</td><td>35 (77)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FB08</td><td>60 (132)</td><td>4 x M8 (5/16'')</td></tr>
+<tr><td>FB09a</td><td>89 (196)</td><td>4 x M10 (3/8'')</td></tr>
+<tr><td>FB09c</td><td>107 (236)</td><td>4 x M10 (3/8")</td></tr>
+<tr><td>FB10a</td><td>139 (306)</td><td>4 x M10 (3/8'')</td></tr>
+<tr><td>FB10b</td><td>162 (357)</td><td>6 x M10 (3/8'')</td></tr>
+<tr><td>FB10c</td><td>178 (392)</td><td>2 x M10 (3/8") and 8 x M12 (1/2")</td></tr>
+<tr><td>FB11</td><td>244 (538)</td><td>9 x M12 (1/2")</td></tr>
+<tr><td>FB12</td><td>327 (721)</td><td>9 x M12 (1/2")</td></tr>
+</table>
+</div>
 
 <span id="page-154"></span>
 
@@ -210,28 +227,33 @@ For total space needed, see the drawings in External and Terminal Dimensions.
 
 **Table 71: Drilling Pattern Dimensions for Wall-mounted Frames (FA02–FA12)**
 
-|**Frame**|**Drilling pat-**|**A [mm (in)]**|**A1 [mm (in)]**|**A2 [mm (in)]**|**B [mm (in)]**|**B1 [mm (in)]**|**C [mm (in)]**|**C1 [mm (in)]**|
-|---|---|---|---|---|---|---|---|---|
-||**tern**||||||||
-|FA02|1|257 (10.1)|6.5 (0.26)|6.5 (0.26)|70 (2.8)|10 (0.4)|–|–|
-|FA03|1|257 (10.1)|6.5 (0.26)|6.5 (0.26)|94 (3.7)|10 (0.4)|–|–|
-|FA04|2|380 (15)|8 (0.32)|11 (0.43)|105 (4.1)|12.5 (0.5)|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drilling pat-tern</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>A1 [mm (in)]</strong></th><th><strong>A2 [mm (in)]</strong></th><th><strong>B [mm (in)]</strong></th><th><strong>B1 [mm (in)]</strong></th><th><strong>C [mm (in)]</strong></th><th><strong>C1 [mm (in)]</strong></th></tr>
+<tr><td>FA02</td><td>1</td><td>257 (10.1)</td><td>6.5 (0.26)</td><td>6.5 (0.26)</td><td>70 (2.8)</td><td>10 (0.4)</td><td>–</td><td>–</td></tr>
+<tr><td>FA03</td><td>1</td><td>257 (10.1)</td><td>6.5 (0.26)</td><td>6.5 (0.26)</td><td>94 (3.7)</td><td>10 (0.4)</td><td>–</td><td>–</td></tr>
+<tr><td>FA04</td><td>2</td><td>380 (15)</td><td>8 (0.32)</td><td>11 (0.43)</td><td>105 (4.1)</td><td>12.5 (0.5)</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-155"></span>
 
 **Table 71: Drilling Pattern Dimensions for Wall-mounted Frames (FA02–FA12) -** (continued)
 
-|**Frame**|**Drilling pat-**<br>**tern**|**A [mm (in)]**|**A1 [mm (in)]**|**A2 [mm (in)]**|**B [mm (in)]**|**B1 [mm (in)]**|**C [mm (in)]**|**C1 [mm (in)]**|
-|---|---|---|---|---|---|---|---|---|
-|FA05|2|380 (15)|8 (0.32)|11 (0.43)|140 (5.5)|12.5 (0.5)|–|–|
-|FA06|2|535 (21.1)|12 (0.47)|8 (0.32)|170 (6.7)|15 (0.6)|–|–|
-|FA07|2|580 (22.1)|12 (0.47)|8 (0.32)|200 (7.9)|15 (0.6)|–|–|
-|FA08|2|721 (28.4)|12 (0.47)|10 (0.39)|200 (7.9)|27.5 (1.08)|–|–|
-|FA09|3|844 (33.2)|25 (0.98)|20 (0.79)|180 (7.1)|33.1 (1.3)|200 (7.9)|25 (0.98)|
-|FA10|3|1051 (41.4)|25 (0.98)|20 (0.79)|280 (11.0)|33 (1.3)|271 (10.7)|39.5 (1.56)|
-|FA10b<sup>(1)</sup>|4|1150 (45.2)|18 (0.71)|15 (0.59)|277 (10.9)|35 (1.4)|277 (10.9)|35 (1.4)|
-|FA11|4|1545 (60.8)|17.6 (0.69)|15 (0.59)|412 (16.2)|45.6 (1.8)|430 (16.9)|38.5 (1.52)|
-|FA12|4|1545 (60.8)|17.6 (0.69)|15 (0.59)|508 (20.0)|45.6 (1.8)|526 (20.7)|38.5 (1.52)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drilling pat-tern</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>A1 [mm (in)]</strong></th><th><strong>A2 [mm (in)]</strong></th><th><strong>B [mm (in)]</strong></th><th><strong>B1 [mm (in)]</strong></th><th><strong>C [mm (in)]</strong></th><th><strong>C1 [mm (in)]</strong></th></tr>
+<tr><td>FA05</td><td>2</td><td>380 (15)</td><td>8 (0.32)</td><td>11 (0.43)</td><td>140 (5.5)</td><td>12.5 (0.5)</td><td>–</td><td>–</td></tr>
+<tr><td>FA06</td><td>2</td><td>535 (21.1)</td><td>12 (0.47)</td><td>8 (0.32)</td><td>170 (6.7)</td><td>15 (0.6)</td><td>–</td><td>–</td></tr>
+<tr><td>FA07</td><td>2</td><td>580 (22.1)</td><td>12 (0.47)</td><td>8 (0.32)</td><td>200 (7.9)</td><td>15 (0.6)</td><td>–</td><td>–</td></tr>
+<tr><td>FA08</td><td>2</td><td>721 (28.4)</td><td>12 (0.47)</td><td>10 (0.39)</td><td>200 (7.9)</td><td>27.5 (1.08)</td><td>–</td><td>–</td></tr>
+<tr><td>FA09</td><td>3</td><td>844 (33.2)</td><td>25 (0.98)</td><td>20 (0.79)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>25 (0.98)</td></tr>
+<tr><td>FA10</td><td>3</td><td>1051 (41.4)</td><td>25 (0.98)</td><td>20 (0.79)</td><td>280 (11.0)</td><td>33 (1.3)</td><td>271 (10.7)</td><td>39.5 (1.56)</td></tr>
+<tr><td>FA10b<sup>(1)</sup></td><td>4</td><td>1150 (45.2)</td><td>18 (0.71)</td><td>15 (0.59)</td><td>277 (10.9)</td><td>35 (1.4)</td><td>277 (10.9)</td><td>35 (1.4)</td></tr>
+<tr><td>FA11</td><td>4</td><td>1545 (60.8)</td><td>17.6 (0.69)</td><td>15 (0.59)</td><td>412 (16.2)</td><td>45.6 (1.8)</td><td>430 (16.9)</td><td>38.5 (1.52)</td></tr>
+<tr><td>FA12</td><td>4</td><td>1545 (60.8)</td><td>17.6 (0.69)</td><td>15 (0.59)</td><td>508 (20.0)</td><td>45.6 (1.8)</td><td>526 (20.7)</td><td>38.5 (1.52)</td></tr>
+</table>
+</div>
 
 _1) Drilling template included in the shipment._
 
@@ -239,17 +261,20 @@ _1) Drilling template included in the shipment._
 
 **Table 72: Drilling Pattern Dimensions for Wall-mounted Frames (FB03–FB12)**
 
-|**Frame**|**Drilling pat-**<br>**tern**|**A [mm (in)]**|**A1 [mm (in)]**|**A2 [mm (in)]**|**B [mm (in)]**|**B1 [mm (in)]**|**C [mm (in)]**|**C1 [mm (in)]**|
-|---|---|---|---|---|---|---|---|---|
-|FB03<sup>(1)(1)</sup>|2|460 (18.11)|8 (0.32)|7.5 (0.3)|150 (5.91)|12.4 (0.49)|–|–|
-|FB05<sup>(1)</sup>|2|557 (21.93)|8 (0.32)|10 (0.39)|187 (7.36)|10.5 (0.41)|–|–|
-|FB06|2|535 (21.1)|12 (0.47)|8 (0.32)|170 (6.69)|19.5 (0.77)|–|–|
-|FB07|2|580 (22.8)|12 (0.47)|8 (0.32)|200 (7.9)|19.5 (0.77)|–|–|
-|FB08|2|721 (28.4)|12 (0.47)|10 (0.39)|200 (7.9)|33.5 (1.3)|–|–|
-|FB09a|3|944 (37.2)|25 (0.98)|20 (0.79)|180 (7.1)|33.1 (1.3)|200 (7.9)|63.5 (2.5)|
-|FB09c|3|1380 (54.3)|25 (0.98)|18.7 (0.74)|180 (7.1)|33.1 (1.3)|200 (7.9)|62.5 (2.5)|
-|FB10a|3|1176 (46.3)|25 (0.98)|24.5 (0.96)|280 (11)|33.1 (1.3)|271 (10.7)|74.5 (2.93)|
-|FB10b<sup>(1)</sup>|3|1150 (45.2)|15 (0.6)|15 (0.6)|277 (10.9)|35 (1.4)|277 (10.9)|35 (1.4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drilling pat-tern</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>A1 [mm (in)]</strong></th><th><strong>A2 [mm (in)]</strong></th><th><strong>B [mm (in)]</strong></th><th><strong>B1 [mm (in)]</strong></th><th><strong>C [mm (in)]</strong></th><th><strong>C1 [mm (in)]</strong></th></tr>
+<tr><td>FB03<sup>(1)(1)</sup></td><td>2</td><td>460 (18.11)</td><td>8 (0.32)</td><td>7.5 (0.3)</td><td>150 (5.91)</td><td>12.4 (0.49)</td><td>–</td><td>–</td></tr>
+<tr><td>FB05<sup>(1)</sup></td><td>2</td><td>557 (21.93)</td><td>8 (0.32)</td><td>10 (0.39)</td><td>187 (7.36)</td><td>10.5 (0.41)</td><td>–</td><td>–</td></tr>
+<tr><td>FB06</td><td>2</td><td>535 (21.1)</td><td>12 (0.47)</td><td>8 (0.32)</td><td>170 (6.69)</td><td>19.5 (0.77)</td><td>–</td><td>–</td></tr>
+<tr><td>FB07</td><td>2</td><td>580 (22.8)</td><td>12 (0.47)</td><td>8 (0.32)</td><td>200 (7.9)</td><td>19.5 (0.77)</td><td>–</td><td>–</td></tr>
+<tr><td>FB08</td><td>2</td><td>721 (28.4)</td><td>12 (0.47)</td><td>10 (0.39)</td><td>200 (7.9)</td><td>33.5 (1.3)</td><td>–</td><td>–</td></tr>
+<tr><td>FB09a</td><td>3</td><td>944 (37.2)</td><td>25 (0.98)</td><td>20 (0.79)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>63.5 (2.5)</td></tr>
+<tr><td>FB09c</td><td>3</td><td>1380 (54.3)</td><td>25 (0.98)</td><td>18.7 (0.74)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>62.5 (2.5)</td></tr>
+<tr><td>FB10a</td><td>3</td><td>1176 (46.3)</td><td>25 (0.98)</td><td>24.5 (0.96)</td><td>280 (11)</td><td>33.1 (1.3)</td><td>271 (10.7)</td><td>74.5 (2.93)</td></tr>
+<tr><td>FB10b<sup>(1)</sup></td><td>3</td><td>1150 (45.2)</td><td>15 (0.6)</td><td>15 (0.6)</td><td>277 (10.9)</td><td>35 (1.4)</td><td>277 (10.9)</td><td>35 (1.4)</td></tr>
+</table>
+</div>
 
 _1) Drilling template included in the shipment._
 
@@ -257,25 +282,30 @@ _1) Drilling template included in the shipment._
 
 **Table 73: Drilling Pattern Dimensions for Wall-mounted Frames (FK03–FK12)**
 
-|**Frame**|**Drilling pat-**<br>**tern**|**A [mm (in)]**|**A1 [mm (in)]**|**A2 [mm (in)]**|**B [mm (in)]**|**B1 [mm (in)]**|**C [mm (in)]**|**C1 [mm (in)]**|
-|---|---|---|---|---|---|---|---|---|
-|FK03<sup>(1)(1)</sup>|2|460 (18.11)|8 (0.32)|7.5 (0.3)|150 (5.91)|12.4 (0.49)|–|–|
-|FK05<sup>(1)</sup>|2|557 (21.93)|8 (0.32)|10 (0.39)|187 (7.36)|10.5 (0.41)|–|–|
-|FK06|2|535 (21.1)|12 (0.47)|8 (0.32)|170 (6.69)|19.5 (0.77)|–|–|
-|FK07|2|580 (22.8)|12 (0.47)|8 (0.32)|200 (7.9)|19.5 (0.77)|–|–|
-|FK08|2|721 (28.4)|12 (0.47)|10 (0.39)|200 (7.9)|33.5 (1.3)|–|–|
-|FK09a|3|944 (37.2)|25 (0.98)|20 (0.79)|180 (7.1)|33.1 (1.3)|200 (7.9)|63.5 (2.5)|
-|FK09c|3|1380 (54.3)|25 (0.98)|18.7 (0.74)|180 (7.1)|33.1 (1.3)|200 (7.9)|62.5 (2.5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drilling pat-tern</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>A1 [mm (in)]</strong></th><th><strong>A2 [mm (in)]</strong></th><th><strong>B [mm (in)]</strong></th><th><strong>B1 [mm (in)]</strong></th><th><strong>C [mm (in)]</strong></th><th><strong>C1 [mm (in)]</strong></th></tr>
+<tr><td>FK03<sup>(1)(1)</sup></td><td>2</td><td>460 (18.11)</td><td>8 (0.32)</td><td>7.5 (0.3)</td><td>150 (5.91)</td><td>12.4 (0.49)</td><td>–</td><td>–</td></tr>
+<tr><td>FK05<sup>(1)</sup></td><td>2</td><td>557 (21.93)</td><td>8 (0.32)</td><td>10 (0.39)</td><td>187 (7.36)</td><td>10.5 (0.41)</td><td>–</td><td>–</td></tr>
+<tr><td>FK06</td><td>2</td><td>535 (21.1)</td><td>12 (0.47)</td><td>8 (0.32)</td><td>170 (6.69)</td><td>19.5 (0.77)</td><td>–</td><td>–</td></tr>
+<tr><td>FK07</td><td>2</td><td>580 (22.8)</td><td>12 (0.47)</td><td>8 (0.32)</td><td>200 (7.9)</td><td>19.5 (0.77)</td><td>–</td><td>–</td></tr>
+<tr><td>FK08</td><td>2</td><td>721 (28.4)</td><td>12 (0.47)</td><td>10 (0.39)</td><td>200 (7.9)</td><td>33.5 (1.3)</td><td>–</td><td>–</td></tr>
+<tr><td>FK09a</td><td>3</td><td>944 (37.2)</td><td>25 (0.98)</td><td>20 (0.79)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>63.5 (2.5)</td></tr>
+<tr><td>FK09c</td><td>3</td><td>1380 (54.3)</td><td>25 (0.98)</td><td>18.7 (0.74)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>62.5 (2.5)</td></tr>
+</table>
+</div>
 
 <span id="page-156"></span>
 
 **Table 73: Drilling Pattern Dimensions for Wall-mounted Frames (FK03–FK12) -** (continued)
 
-|**Frame**|**Drilling pat-**|**A [mm (in)]**|**A1 [mm (in)]**|**A2 [mm (in)]**|**B [mm (in)]**|**B1 [mm (in)]**|**C [mm (in)]**|**C1 [mm (in)]**|
-|---|---|---|---|---|---|---|---|---|
-||**tern**||||||||
-|FK10a|3|1176 (46.3)|25 (0.98)|24.5 (0.96)|280 (11)|33.1 (1.3)|271 (10.7)|74.5 (2.93)|
-|FK10b<sup>(1)</sup>|4|1150 (45.2)|15 (0.6)|15 (0.6)|277 (10.9)|35 (1.4)|277 (10.9)|35 (1.4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Drilling pat-tern</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>A1 [mm (in)]</strong></th><th><strong>A2 [mm (in)]</strong></th><th><strong>B [mm (in)]</strong></th><th><strong>B1 [mm (in)]</strong></th><th><strong>C [mm (in)]</strong></th><th><strong>C1 [mm (in)]</strong></th></tr>
+<tr><td>FK10a</td><td>3</td><td>1176 (46.3)</td><td>25 (0.98)</td><td>24.5 (0.96)</td><td>280 (11)</td><td>33.1 (1.3)</td><td>271 (10.7)</td><td>74.5 (2.93)</td></tr>
+<tr><td>FK10b<sup>(1)</sup></td><td>4</td><td>1150 (45.2)</td><td>15 (0.6)</td><td>15 (0.6)</td><td>277 (10.9)</td><td>35 (1.4)</td><td>277 (10.9)</td><td>35 (1.4)</td></tr>
+</table>
+</div>
 
 _1) Drilling template included in the shipment._
 
@@ -331,63 +361,75 @@ All drives are air-cooled by forced airflow. For proper cooling, ensure that the
 
 **Table 74: Cooling Clearances for IP20/UL Open Type Frames**
 
-|**Frame**|**A [mm (in)]**|**B [mm (in)]**<sup>(1)</sup>|**C [mm (in)]**|
-|---|---|---|---|
-|FA02|100 (3.9)|100 (3.9)|0 (0)|
-|FA03|100 (3.9)|100 (3.9)|0 (0)|
-|FA04|100 (3.9)|100 (3.9)|0 (0)|
-|FA05|100 (3.9)|100 (3.9)|0 (0)|
-|FA06|200 (7.9)|200 (7.9)|0 (0)|
-|FA07|200 (7.9)|200 (7.9)|0 (0)|
-|FA08|200 (7.9)|200 (7.9)|0 (0)|
-|FA09|225 (8.9)|225 (8.9)|0 (0)|
-|FA10|225 (8.9)|225 (8.9)|0 (0)|
-|FA10b|225 (8.9)|225 (8.9)|0 (0)|
-|FA11|225 (8.9)|225 (8.9)|0 (0)|
-|FA12|225 (8.9)|225 (8.9)|0 (0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>B [mm (in)]</strong><sup>(1)</sup></th><th><strong>C [mm (in)]</strong></th></tr>
+<tr><td>FA02</td><td>100 (3.9)</td><td>100 (3.9)</td><td>0 (0)</td></tr>
+<tr><td>FA03</td><td>100 (3.9)</td><td>100 (3.9)</td><td>0 (0)</td></tr>
+<tr><td>FA04</td><td>100 (3.9)</td><td>100 (3.9)</td><td>0 (0)</td></tr>
+<tr><td>FA05</td><td>100 (3.9)</td><td>100 (3.9)</td><td>0 (0)</td></tr>
+<tr><td>FA06</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FA07</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FA08</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FA09</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FA10</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FA10b</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FA11</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FA12</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+</table>
+</div>
 
 _1) Distance does not include the EMC plate._
 
 **Table 75: Cooling Clearances for IP21/UL Type 1 Frames**
 
-|**Frame**|**A [mm (in)]**|**B [mm (in)]**<sup>(1)</sup>|**C [mm (in)]**|
-|---|---|---|---|
-|FK03|200 (7.9)|200 (7.9)|0 (0)|
-|FK05|200 (7.9)|200 (7.9)|0 (0)|
-|FK06|200 (7.9)|200 (7.9)|0 (0)|
-|FK07|200 (7.9)|200 (7.9)|0 (0)|
-|FK08|200 (7.9)|200 (7.9)|0 (0)|
-|FK09|225 (8.9)|225 (8.9)|0 (0)|
-|FK10a|225 (8.9)|225 (8.9)|0 (0)|
-|FK10b|225 (8.9)|225 (8.9)|0 (0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>B [mm (in)]</strong><sup>(1)</sup></th><th><strong>C [mm (in)]</strong></th></tr>
+<tr><td>FK03</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FK05</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FK06</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FK07</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FK08</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FK09</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FK10a</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FK10b</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+</table>
+</div>
 
 <span id="page-159"></span>
 
 **Table 75: Cooling Clearances for IP21/UL Type 1 Frames -** (continued)
 
-|**Frame**|**A [mm (in)]**|**B [mm (in)]**<sup>(1)</sup>|**C [mm (in)]**|
-|---|---|---|---|
-|FK10c|225 (8.9)|–|0 (0)|
-|FK11|225 (8.9)|–|0 (0)|
-|FK12|225 (8.9)|–|0 (0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>B [mm (in)]</strong><sup>(1)</sup></th><th><strong>C [mm (in)]</strong></th></tr>
+<tr><td>FK10c</td><td>225 (8.9)</td><td>–</td><td>0 (0)</td></tr>
+<tr><td>FK11</td><td>225 (8.9)</td><td>–</td><td>0 (0)</td></tr>
+<tr><td>FK12</td><td>225 (8.9)</td><td>–</td><td>0 (0)</td></tr>
+</table>
+</div>
 
 _1) Distance does not include the EMC plate._
 
 **Table 76: Cooling Clearances for IP54/IP55/UL Type 12 Frames**
 
-|**Frame**|**A [mm (in)]**|**B [mm (in)]**<sup>(1)</sup>|**C [mm (in)]**|
-|---|---|---|---|
-|FB03|200 (7.9)|200 (7.9)|0 (0)|
-|FB05|200 (7.9)|200 (7.9)|0 (0)|
-|FB06|200 (7.9)|200 (7.9)|0 (0)|
-|FB07|200 (7.9)|200 (7.9)|0 (0)|
-|FB08|200 (7.9)|200 (7.9)|0 (0)|
-|FB09|225 (8.9)|225 (8.9)|0 (0)|
-|FB10a|225 (8.9)|225 (8.9)|0 (0)|
-|FB10b|225 (8.9)|225 (8.9)|0 (0)|
-|FB10c|225 (8.9)|–|0 (0)|
-|FB11|225 (8.9)|–|0 (0)|
-|FB12|225 (8.9)|–|0 (0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>A [mm (in)]</strong></th><th><strong>B [mm (in)]</strong><sup>(1)</sup></th><th><strong>C [mm (in)]</strong></th></tr>
+<tr><td>FB03</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FB05</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FB06</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FB07</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FB08</td><td>200 (7.9)</td><td>200 (7.9)</td><td>0 (0)</td></tr>
+<tr><td>FB09</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FB10a</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FB10b</td><td>225 (8.9)</td><td>225 (8.9)</td><td>0 (0)</td></tr>
+<tr><td>FB10c</td><td>225 (8.9)</td><td>–</td><td>0 (0)</td></tr>
+<tr><td>FB11</td><td>225 (8.9)</td><td>–</td><td>0 (0)</td></tr>
+<tr><td>FB12</td><td>225 (8.9)</td><td>–</td><td>0 (0)</td></tr>
+</table>
+</div>
 
 _1) Distance does not include the EMC plate._
 
@@ -431,24 +473,27 @@ The general recommendations include:
 
 **Table 77: Clearances for Service Access**
 
-|**Frame**<sup>(1)</sup>|**Recommended space for access**|||
-|---|---|---|---|
-||**Above (A) [mm (in)]**|**Below (B) [mm (in)]**|**Front (C) [mm (in)]**|
-|FA02|200 (7.9)<sup>(2)(2)</sup>|200 (7.9)<sup>(2)</sup>|100 (3.9)|
-|FA03|200 (7.9)<sup>(2)</sup>|200 (7.9)<sup>(2)</sup>|100 (3.9)|
-|FK03|200 (7.9)|200 (7.9)|400 (15.7)|
-|FB03|200 (7.9)|200 (7.9)|400 (15.7)|
-|FA04|200 (7.9)<sup>(2)</sup>|200 (7.9)<sup>(2)</sup>|100 (3.9)|
-|FA05|200 (7.9)<sup>(2)</sup>|200 (7.9)<sup>(2)</sup>|100 (3.9)|
-|FK05|200 (7.9)|200 (7.9)|400 (15.7)|
-|FB05|200 (7.9)|200 (7.9)|400 (15.7)|
-|Fx06|200 (7.9)|200 (7.9)|400 (15.7)<sup>(3)(3)</sup>|
-|Fx07|200 (7.9)|200 (7.9)|400 (15.7)<sup>(3)</sup>|
-|Fx08|250 (9.8)|300 (11.8)|400 (15.7)<sup>(3)</sup>|
-|Fx09|225 (8.8)|225 (8.8)|400 (15.7)<sup>(4)(4)</sup>|
-|Fx10|225 (8.8)|225 (8.8)|600 (23.6)<sup>(4)</sup>|
-|Fx11|225 (8.8)|225 (8.8)|800 (31.5)<sup>(4)</sup>|
-|Fx12|225 (8.8)|225 (8.8)|800 (31.5)<sup>(4)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Frame</strong><sup>(1)</sup></th><th colspan="3"><strong>Recommended space for access</strong></th></tr>
+<tr><td><strong>Above (A) [mm (in)]</strong></td><td><strong>Below (B) [mm (in)]</strong></td><td><strong>Front (C) [mm (in)]</strong></td></tr>
+<tr><td>FA02</td><td>200 (7.9)<sup>(2)(2)</sup></td><td>200 (7.9)<sup>(2)</sup></td><td>100 (3.9)</td></tr>
+<tr><td>FA03</td><td>200 (7.9)<sup>(2)</sup></td><td>200 (7.9)<sup>(2)</sup></td><td>100 (3.9)</td></tr>
+<tr><td>FK03</td><td>200 (7.9)</td><td>200 (7.9)</td><td>400 (15.7)</td></tr>
+<tr><td>FB03</td><td>200 (7.9)</td><td>200 (7.9)</td><td>400 (15.7)</td></tr>
+<tr><td>FA04</td><td>200 (7.9)<sup>(2)</sup></td><td>200 (7.9)<sup>(2)</sup></td><td>100 (3.9)</td></tr>
+<tr><td>FA05</td><td>200 (7.9)<sup>(2)</sup></td><td>200 (7.9)<sup>(2)</sup></td><td>100 (3.9)</td></tr>
+<tr><td>FK05</td><td>200 (7.9)</td><td>200 (7.9)</td><td>400 (15.7)</td></tr>
+<tr><td>FB05</td><td>200 (7.9)</td><td>200 (7.9)</td><td>400 (15.7)</td></tr>
+<tr><td>Fx06</td><td>200 (7.9)</td><td>200 (7.9)</td><td>400 (15.7)<sup>(3)(3)</sup></td></tr>
+<tr><td>Fx07</td><td>200 (7.9)</td><td>200 (7.9)</td><td>400 (15.7)<sup>(3)</sup></td></tr>
+<tr><td>Fx08</td><td>250 (9.8)</td><td>300 (11.8)</td><td>400 (15.7)<sup>(3)</sup></td></tr>
+<tr><td>Fx09</td><td>225 (8.8)</td><td>225 (8.8)</td><td>400 (15.7)<sup>(4)(4)</sup></td></tr>
+<tr><td>Fx10</td><td>225 (8.8)</td><td>225 (8.8)</td><td>600 (23.6)<sup>(4)</sup></td></tr>
+<tr><td>Fx11</td><td>225 (8.8)</td><td>225 (8.8)</td><td>800 (31.5)<sup>(4)</sup></td></tr>
+<tr><td>Fx12</td><td>225 (8.8)</td><td>225 (8.8)</td><td>800 (31.5)<sup>(4)</sup></td></tr>
+</table>
+</div>
 
 _1) When referring to the entire series instead of a specific variant, Fx is used. For example, when describing FA02 and FK02 as a series, Fx02 is used._
 

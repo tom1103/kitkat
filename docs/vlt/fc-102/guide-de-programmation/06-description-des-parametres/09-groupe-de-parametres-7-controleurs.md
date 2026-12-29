@@ -70,28 +70,37 @@ Si des codeurs séparés sont utilisés, ajuster les paramètres liés à la ram
 
 #### 7-02 PID vit.gain P
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 1|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 1</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir gain proportionnel du contrôleur de vitesse. Le gain proportionnel amplifie l’erreur (c.-à-d. l’écart entre le signal de retour et la consigne). Ce paramètre est utilisé avec le paramètre 1-00 Mode Config. [0] Boucle ouverte et [1] Ctrl vit boucle fermée. Une régulation rapide est obtenue à une amplification élevée. L’accroissement de l’amplification déstabilise le process. Pour les valeurs avec quatre décimales, utiliser le paramètre 30-83 Speed PID Proportional Gain.
 
 #### 7-03 PID vit.tps intég.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 1,0 à 20000 ms|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1,0 à 20000 ms</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le temps d’intégration du contrôleur de vitesse, qui détermine la durée mise par le contrôleur du PID interne pour corriger les erreurs. Plus l’erreur est importante, plus le gain augmente rapidement. Le temps d’intégration entraîne une temporisation du signal et donc une atténuation ; il peut être utilisé pour éliminer l’erreur de vitesse en état stable. Un temps d’intégration de courte durée se traduit par une régulation rapide, mais si cette durée est trop courte, le process devient instable. Un temps d’intégration excessivement long désactive l’action intégrale, entraînant des écarts importants par rapport à la référence souhaitée du fait que le régulateur process met trop de temps à réguler les erreurs. Ce paramètre est utilisé avec [0] Boucle ouverte et [1] Ctrl vit boucle fermée, réglé dans le paramètre 1-00 Mode Config.
 
 #### 7-04 PID vit.tps diff.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 200 ms|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 200 ms</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le temps de dérivée du contrôleur de vitesse. Le différenciateur ne réagit pas à erreur constante. Il fournit un gain proportionnel à la vitesse de modification du retour vitesse. Plus l’erreur change rapidement, plus le gain du différenciateur est important. Le gain est proportionnel à la vitesse à laquelle l’erreur change. Lorsque ce paramètre est réglé sur 0, le différenciateur est désactivé. Ce paramètre est utilisé avec le paramètre 1-00 Mode Config., [1] Ctrl vit boucle fermée.
 
@@ -99,20 +108,25 @@ Saisir le temps de dérivée du contrôleur de vitesse. Le différenciateur ne r
 
 #### 7-05 PID vit.limit gain diff.
 
-|Valeur par défaut :|5|Type de paramètre :|Plage, 1 à 20|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>5</td><td>Type de paramètre :</td><td>Plage, 1 à 20</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la limite pour le gain différentiel fourni par le différenciateur. Envisager de limiter le gain à des fréquences supérieures. Par exemple, configurer une partie purement différentielle à faibles fréquences et une partie différentielle constante à fréquences élevées. Ce paramètre est utilisé avec le paramètre 1-00 Mode Config., [1] Ctrl vit boucle fermée.
 
 #### 7-06 PID vit.tps filtre
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,1 à 100 ms|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,1 à 100 ms</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -122,12 +136,15 @@ Régler une constante de temps pour le filtre passe-bas de la commande de vitess
 
 **Tableau 34: PID vit.tps filtre**
 
-|**Codeur PPR**|_Paramètre 7-06 PID vit.tps filtre_**[ms]**|
-|---|---|
-|512|10|
-|1024|5|
-|2048|2|
-|4096|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Codeur PPR</strong></td><td>Paramètre 7-06 PID vit.tps filtre <strong>[ms]</strong></td></tr>
+<tr><td>512</td><td>10</td></tr>
+<tr><td>1024</td><td>5</td></tr>
+<tr><td>2048</td><td>2</td></tr>
+<tr><td>4096</td><td>1</td></tr>
+</table>
+</div>
 
 <span id="page-223"></span>
 
@@ -137,11 +154,13 @@ Régler une constante de temps pour le filtre passe-bas de la commande de vitess
 
 #### 7-08 Facteur d’anticipation PID vitesse
 
-|Valeur par défaut :|0 %|Type de paramètre :|Plage, 0 à 500 %|
-|---|---|---|---|
-|Process|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 %</td><td>Type de paramètre :</td><td>Plage, 0 à 500 %</td></tr>
+<tr><td>Process</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Le signal de référence contourne le contrôleur de vitesse de la valeur spécifiée. Cette fonction augmente la performance dynamique de la boucle de contrôle de la vitesse.
 

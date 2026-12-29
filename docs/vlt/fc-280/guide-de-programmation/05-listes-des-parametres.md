@@ -12,40 +12,46 @@ TRUE (vrai) signifie que le paramètre peut être modifié alors que le variateu
 
 Tous les process : Le paramètre peut être réglé séparément dans chacun des 4 process. Un même paramètre peut donc avoir 4 valeurs de données différentes. 1 process : la valeur des données est la même dans tous les process.
 
-|**Type de**<br>**données**|**Description**|**Type**|
-|---|---|---|
-|2|Nombre entier 8 bits|Int8|
-|3|Nombre entier 16 bits|Int16|
-|4|Nombre entier 32 bits|Int32|
-|5|Non signé 8 bits|Uint8|
-|6|Non signé 16 bits|Uint16|
-|7|Non signé 32 bits|Uint32|
-|9|Chaîne visible|VisStr|
-|33|Valeur normalisée 2 octets|N2|
-|35|Séquence de bits de 16 variables<br>booléennes|V2|
-|54|Différence de temps sans date|TimD|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de données</strong></th><th><strong>Description</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>2</td><td>Nombre entier 8 bits</td><td>Int8</td></tr>
+<tr><td>3</td><td>Nombre entier 16 bits</td><td>Int16</td></tr>
+<tr><td>4</td><td>Nombre entier 32 bits</td><td>Int32</td></tr>
+<tr><td>5</td><td>Non signé 8 bits</td><td>Uint8</td></tr>
+<tr><td>6</td><td>Non signé 16 bits</td><td>Uint16</td></tr>
+<tr><td>7</td><td>Non signé 32 bits</td><td>Uint32</td></tr>
+<tr><td>9</td><td>Chaîne visible</td><td>VisStr</td></tr>
+<tr><td>33</td><td>Valeur normalisée 2 octets</td><td>N2</td></tr>
+<tr><td>35</td><td>Séquence de bits de 16 variables booléennes</td><td>V2</td></tr>
+<tr><td>54</td><td>Diﬀérence de temps sans date</td><td>TimD</td></tr>
+</table>
+</div>
 
-|**Indice de conversion**|**Facteur de conversion**|
-|---|---|
-|100|1|
-|75|3600000|
-|74|3600|
-|70|60|
-|67|1/60|
-|6|1000000|
-|5|100000|
-|4|10000|
-|3|1000|
-|2|100|
-|1|10|
-|0|1|
-|-1|0,1|
-|-2|0,01|
-|-3|0,001|
-|-4|0,0001|
-|-5|0,00001|
-|-6|0,000001|
-|-7|0,0000001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de conversion</strong></th><th><strong>Facteur de conversion</strong></th></tr>
+<tr><td>100</td><td>1</td></tr>
+<tr><td>75</td><td>3600000</td></tr>
+<tr><td>74</td><td>3600</td></tr>
+<tr><td>70</td><td>60</td></tr>
+<tr><td>67</td><td>1/60</td></tr>
+<tr><td>6</td><td>1000000</td></tr>
+<tr><td>5</td><td>100000</td></tr>
+<tr><td>4</td><td>10000</td></tr>
+<tr><td>3</td><td>1000</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0,1</td></tr>
+<tr><td>-2</td><td>0,01</td></tr>
+<tr><td>-3</td><td>0,001</td></tr>
+<tr><td>-4</td><td>0,0001</td></tr>
+<tr><td>-5</td><td>0,00001</td></tr>
+<tr><td>-6</td><td>0,000001</td></tr>
+<tr><td>-7</td><td>0,0000001</td></tr>
+</table>
+</div>
 
 **Tableau 5.2 Tableau de conversion**
 
@@ -73,28 +79,31 @@ Exemples :
 
 - indique que le paramètre est inactif sous ce mode.
 
-|**Paramétre 1-10 Motor Construction**|**Moteur CA**|
-|---|---|
-|**Paramétre 1-01 Motor Control Principle**|**Mode U/f**<br>**VVC**<sup>**+**</sup>|
-|Paramétre 1-00 Mode Config.||
-|[0] Boucle ouverte vitesse|+<br>+|
-|[1] Boucle fermée vit.|-<br>+|
-|[2] Couple|-<br>+|
-|[3] Boucle fermée|+<br>+|
-|[4] Boucl.ouverte couple|-<br>+|
-|[7] Boucl.ouv. vit. PID ét.|+<br>+|
-|Paramétre 1-03 Caract.couple|-<br>+<sup>1, 2, 3)</sup>|
-|Paramétre 1-06 Sens horaire|+<br>+|
-|Paramétre 1-20 Puissance moteur [kW]<br>(paramétre 0-03 Regional Settings=[0] International)|+<br>+|
-|Paramétre 1-22 Tension moteur|+<br>+|
-|Paramétre 1-23 Fréq. moteur|+<br>+|
-|Paramétre 1-24 Courant moteur|+<br>+|
-|Paramétre 1-25 Vit.nom.moteur|+<br>+|
-|Paramétre 1-29 Adaptation auto. au moteur (AMA)|+<br>+|
-|Paramétre 1-30 Résistance stator (Rs)|+<br>+|
-|Paramétre 1-33 Réactance fuite stator (X1)|+<br>+|
-|Paramétre 1-35 Réactance principale (Xh)|+<br>+|
-|Paramétre 1-39 Pôles moteur|+<br>+|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramétre 1-10 Motor Construction</strong></th><th colspan="2"><strong>Moteur CA</strong></th></tr>
+<tr><td><strong>Paramétre 1-01 Motor Control Principle</strong></td><td><strong>Mode U/f</strong></td><td><strong>VVC<sup>+</sup></strong></td></tr>
+<tr><td colspan="3">Paramétre 1-00 Mode Conﬁg.</td></tr>
+<tr><td>[0] Boucle ouverte vitesse</td><td>+</td><td>+</td></tr>
+<tr><td>[1] Boucle fermée vit.</td><td>-</td><td>+</td></tr>
+<tr><td>[2] Couple</td><td>-</td><td>+</td></tr>
+<tr><td>[3] Boucle fermée</td><td>+</td><td>+</td></tr>
+<tr><td>[4] Boucl.ouverte couple</td><td>-</td><td>+</td></tr>
+<tr><td>[7] Boucl.ouv. vit. PID ét.</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-03 Caract.couple</td><td>-</td><td>+<sup>1, 2, 3)</sup></td></tr>
+<tr><td>Paramétre 1-06 Sens horaire</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-20 Puissance moteur [kW]<br>(paramétre 0-03 Regional Settings = [0] International)</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-22 Tension moteur</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-23 Fréq. moteur</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-24 Courant moteur</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-25 Vit.nom.moteur</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-29 Adaptation auto. au moteur (AMA)</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-30 Résistance stator (Rs)</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-33 Réactance fuite stator (X1)</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-35 Réactance principale (Xh)</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-39 Pôles moteur</td><td>+</td><td>+</td></tr>
+</table>
+</div>
 
 **Tableau 5.3 Paramètres actifs/inactifs**
 
@@ -104,24 +113,27 @@ Exemples :
 
 3) AEO
 
-|**Paramétre 1-10 Construction moteur**|**Moteur**|**CA**|
-|---|---|---|
-|**Paramétre 1-01 Principe Contrôle Moteur**|**Mode U/f**|**VVC**<sup>**+**</sup>|
-|Paramétre 1-50 Magnétisation moteur à vitesse nulle|-|+|
-|Paramétre 1-52 Magnétis. normale vitesse min [Hz]|-|+|
-|Paramétre 1-55 Caract. V/f - U|+|-|
-|Paramétre 1-56 Caract. V/f - f|+|-|
-|Paramétre 1-60 Comp.charge à vit.basse|-|+|
-|Paramétre 1-61 Compens. de charge à vitesse élevée|-|+|
-|Paramétre 1-62 Comp. gliss.|-|+<sup>4)</sup>|
-|Paramétre 1-63 Cste tps comp.gliss.|+<sup>5)</sup>|+|
-|Paramétre 1-64 Amort. résonance|+|+|
-|Paramétre 1-65 Tps amort.resonance|+|+|
-|Paramétre 1-71 Retard démar.|+|+|
-|Paramétre 1-72 Fonction au démar.|+|+|
-|Paramétre 1-73 Démarr. volée|-|+|
-|Paramétre 1-75 Vit.de dém.[Hz]|-|+|
-|Paramétre 1-76 Courant Démar.|-|+|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramétre 1-10 Construction moteur</strong></th><th colspan="2"><strong>Moteur CA</strong></th></tr>
+<tr><td><strong>Paramétre 1-01 Principe Contrôle Moteur</strong></td><td><strong>Mode U/f</strong></td><td><strong>VVC<sup>+</sup></strong></td></tr>
+<tr><td>Paramétre 1-50 Magnétisation moteur à vitesse nulle</td><td>-</td><td>+</td></tr>
+<tr><td>Paramétre 1-52 Magnétis. normale vitesse min [Hz]</td><td>-</td><td>+</td></tr>
+<tr><td>Paramétre 1-55 Caract. V/f - U</td><td>+</td><td>-</td></tr>
+<tr><td>Paramétre 1-56 Caract. V/f - f</td><td>+</td><td>-</td></tr>
+<tr><td>Paramétre 1-60 Comp.charge à vit.basse</td><td>-</td><td>+</td></tr>
+<tr><td>Paramétre 1-61 Compens. de charge à vitesse élevée</td><td>-</td><td>+</td></tr>
+<tr><td>Paramétre 1-62 Comp. gliss.</td><td>-</td><td>+<sup>4)</sup></td></tr>
+<tr><td>Paramétre 1-63 Cste tps comp.gliss.</td><td>+<sup>5)</sup></td><td>+</td></tr>
+<tr><td>Paramétre 1-64 Amort. résonance</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-65 Tps amort.resonance</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-71 Retard démar.</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-72 Fonction au démar.</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-73 Démarr. volée</td><td>-</td><td>+</td></tr>
+<tr><td>Paramétre 1-75 Vit.de dém.[Hz]</td><td>-</td><td>+</td></tr>
+<tr><td>Paramétre 1-76 Courant Démar.</td><td>-</td><td>+</td></tr>
+</table>
+</div>
 
 **Tableau 5.4 Paramètres actifs/inactifs**
 
@@ -133,25 +145,28 @@ Exemples :
 
 ### Listes des paramètres
 
-|**Paramétre 1-10 Construction moteur**|**Moteur CA**|
-|---|---|
-|**Paramétre 1-01 Principe Contrôle Moteur**|**Mode U/f**<br>**VVC**<sup>**+**</sup>|
-|Paramétre 1-80 Fonction à l'arrêt|+<br>+|
-|Paramétre 1-82 Vit. min. pour fonct. à l'arrêt [Hz]|+<br>+|
-|Paramétre 1-90 Protect. thermique mot.|+<br>+|
-|Paramétre 1-93 Source Thermistance|+<br>+|
-|Paramétre 2-00 I maintien CC|+<br>+|
-|Paramétre 2-01 Courant frein CC|+<br>+|
-|Paramétre 2-02 Temps frein CC|+<br>+|
-|Paramétre 2-04 Vitesse frein CC [Hz]|+<br>+|
-|Paramétre 2-10 Fonction Frein et Surtension|+<sup>6)</sup><br>+|
-|Paramétre 2-11 Frein Res (ohm)|+<br>+|
-|Paramétre 2-12 P. kW Frein Res.|+<br>+|
-|Paramétre 2-16 Courant max. frein CA|-<br>+|
-|Paramétre 2-17 Contrôle Surtension|+<br>+|
-|Paramétre 2-19 Gain surtension|+<br>+|
-|Paramétre 2-20 Activation courant frein.|+<br>+|
-|Paramétre 2-22 Activation vit. Frein[Hz]|+<br>+|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramétre 1-10 Construction moteur</strong></th><th colspan="2"><strong>Moteur CA</strong></th></tr>
+<tr><td><strong>Paramétre 1-01 Principe Contrôle Moteur</strong></td><td><strong>Mode U/f</strong></td><td><strong>VVC<sup>+</sup></strong></td></tr>
+<tr><td>Paramétre 1-80 Fonction à l'arrêt</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-82 Vit. min. pour fonct. à l'arrêt [Hz]</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-90 Protect. thermique mot.</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 1-93 Source Thermistance</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-00 I maintien CC</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-01 Courant frein CC</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-02 Temps frein CC</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-04 Vitesse frein CC [Hz]</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-10 Fonction Frein et Surtension</td><td>+<sup>6)</sup></td><td>+</td></tr>
+<tr><td>Paramétre 2-11 Frein Res (ohm)</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-12 P. kW Frein Res.</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-16 Courant max. frein CA</td><td>-</td><td>+</td></tr>
+<tr><td>Paramétre 2-17 Contrôle Surtension</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-19 Gain surtension</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-20 Activation courant frein.</td><td>+</td><td>+</td></tr>
+<tr><td>Paramétre 2-22 Activation vit. Frein[Hz]</td><td>+</td><td>+</td></tr>
+</table>
+</div>
 
 **Tableau 5.5 Paramètres actifs/inactifs**
 
@@ -207,426 +222,463 @@ Exemples :
 
 ### 5.2.2 1- Charge et moteur
 
-|**Numé**<br>**ro de**<br>**para**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**mètre**||||**nement**|||
-|**1-0* Réglages généraux**|||||||
-|1-00|Mode Config.|[0] Boucle ouverte vitesse|All set-ups|TRUE|-|Uint8|
-|1-01|Principe Contrôle Moteur|[1] VVCplus|All set-ups|FALSE|-|Uint8|
-|1-03|Caract.couple|[0] Compresseur CT|All set-ups|FALSE|-|Uint8|
-|1-06|Sens horaire|[0] Normal|1 set-up|FALSE|-|Uint8|
-|1-08|Motor Control Bandwidth|ExpressionLimit|1 set-up|FALSE|-|Uint8|
-|**1-1* Sélection Moteur**|||||||
-|1-10|Construction moteur|[0] Asynchron|1 set-up|FALSE|-|Uint8|
-|1-14|Amort. facteur gain|120 %|All set-ups|TRUE|0|Int16|
-|1-15|Const. temps de filtre faible vitesse|ExpressionLimit|All set-ups|TRUE|-2|Uint16|
-|1-16|Const. temps de filtre vitesse élevée|ExpressionLimit|All set-ups|TRUE|-2|Uint16|
-|1-17|Const. temps de filtre tension|ExpressionLimit|All set-ups|TRUE|-3|Uint16|
-|**1-2* Motor Data**|||||||
-|1-20|Puissance moteur [kW]|ExpressionLimit|All set-ups|FALSE|-|Uint8|
-|1-22|Tension moteur|ExpressionLimit|All set-ups|FALSE|0|Uint16|
-|1-23|Fréq. moteur|ExpressionLimit|All set-ups|FALSE|0|Uint16|
-|1-24|Courant moteur|ExpressionLimit|All set-ups|FALSE|-2|Uint32|
-|1-25|Vit.nom.moteur|ExpressionLimit|All set-ups|FALSE|67|Uint16|
-|1-26|Couple nominal cont. moteur|ExpressionLimit|All set-ups|FALSE|-1|Uint32|
-|1-29|Adaptation auto. au moteur (AMA)|[0] Inactif|All set-ups|FALSE|-|Uint8|
-|**1-3* Données mot. av. I**|||||||
-|1-30|Résistance stator (Rs)|ExpressionLimit|All set-ups|FALSE|-3|Uint32|
-|1-31|Résistance rotor (Rr)|ExpressionLimit|All set-ups|FALSE|-3|Uint32|
-|1-33|Réactance fuite stator (X1)|ExpressionLimit|All set-ups|FALSE|-3|Uint32|
-|1-35|Réactance principale (Xh)|ExpressionLimit|All set-ups|FALSE|-2|Uint32|
-|1-37|Inductance axe d (Ld)|ExpressionLimit|All set-ups|FALSE|-6|Int32|
-|1-38|Inductance axe q(Lq)|ExpressionLimit|All set-ups|FALSE|-6|Int32|
-|1-39|Pôles moteur|ExpressionLimit|All set-ups|FALSE|0|Uint8|
-|**1-4* Données mot. av. II**|||||||
-|1-40|FCEM à 1000 tr/min.|ExpressionLimit|All set-ups|FALSE|0|Uint16|
-|1-42|Longueur câble moteur|50 m|All set-ups|FALSE|0|Uint8|
-|1-43|Longueur câble moteur (pieds)|164 ft|All set-ups|FALSE|0|Uint16|
-|1-44|d-axis Inductance Sat. (LdSat)|ExpressionLimit|All set-ups|FALSE|-6|Int32|
-|1-45|q-axis Inductance Sat. (LqSat)|ExpressionLimit|All set-ups|FALSE|-6|Int32|
-|1-46|Gain détection position|100 %|All set-ups|TRUE|0|Uint16|
-|1-48|Current at Min Inductance for d-axis|100 %|All set-ups|FALSE|0|Int16|
-|1-49|Courant à inductance min.|100 %|All set-ups|FALSE|0|Uint16|
-|**1-5* Load Indep. Setting**|||||||
-|1-50|Magnétisation moteur à vitesse nulle|100 %|All set-ups|TRUE|0|Uint16|
-|1-52|Magnétis. normale vitesse min [Hz]|1 Hz|All set-ups|TRUE|-1|Uint16|
-|1-55|<br>Caract. V/f - U|ExpressionLimit|<br>All set-ups|FALSE|-1|Uint16|
-|1-56|Caract. V/f - f|ExpressionLimit|<br>All set-ups|FALSE|-1|Uint16|
-|**1-6* Load Depen. Setting**|||||||
-|1-60|Comp.charge à vit.basse|100 %|All set-ups|TRUE|0|Int16|
-|1-61|Compens. de charge à vitesse élevée|100 %|All set-ups|TRUE|0|Int16|
-|1-62|Comp. gliss.|ExpressionLimit|All set-ups|TRUE|0|Int16|
-|1-63|Cste tps comp.gliss.|0.1 s|All set-ups|TRUE|-2|Uint16|
-|1-64|<br>Amort. résonance|100 %|<br>All set-ups|TRUE|0|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>1-0* Réglages généraux</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-00</td><td>Mode Conﬁg.</td><td>[0] Boucle ouverte vitesse</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-01</td><td>Principe Contrôle Moteur</td><td>[1] VVCplus</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-03</td><td>Caract.couple</td><td>[0] Compresseur CT</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-06</td><td>Sens horaire</td><td>[0] Normal</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-08</td><td>Motor Control Bandwidth</td><td>ExpressionLimit</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>1-1* Sélection Moteur</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-10</td><td>Construction moteur</td><td>[0] Asynchron</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-14</td><td>Amort. facteur gain</td><td>120 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>1-15</td><td>Const. temps de ﬁltre faible vitesse</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>1-16</td><td>Const. temps de ﬁltre vitesse élevée</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>1-17</td><td>Const. temps de ﬁltre tension</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>1-2* Motor Data</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-20</td><td>Puissance moteur [kW]</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-22</td><td>Tension moteur</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>1-23</td><td>Fréq. moteur</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>1-24</td><td>Courant moteur</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>1-25</td><td>Vit.nom.moteur</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>67</td><td>Uint16</td></tr>
+<tr><td>1-26</td><td>Couple nominal cont. moteur</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Uint32</td></tr>
+<tr><td>1-29</td><td>Adaptation auto. au moteur (AMA)</td><td>[0] Inactif</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>1-3* Données mot. av. I</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-30</td><td>Résistance stator (Rs)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-3</td><td>Uint32</td></tr>
+<tr><td>1-31</td><td>Résistance rotor (Rr)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-3</td><td>Uint32</td></tr>
+<tr><td>1-33</td><td>Réactance fuite stator (X1)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-3</td><td>Uint32</td></tr>
+<tr><td>1-35</td><td>Réactance principale (Xh)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>1-37</td><td>Inductance axe d (Ld)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-6</td><td>Int32</td></tr>
+<tr><td>1-38</td><td>Inductance axe q(Lq)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-6</td><td>Int32</td></tr>
+<tr><td>1-39</td><td>Pôles moteur</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>1-4* Données mot. av. II</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-40</td><td>FCEM à 1000 tr/min.</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>1-42</td><td>Longueur câble moteur</td><td>50 m</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>1-43</td><td>Longueur câble moteur (pieds)</td><td>164 ft</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>1-44</td><td>d-axis Inductance Sat. (LdSat)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-6</td><td>Int32</td></tr>
+<tr><td>1-45</td><td>q-axis Inductance Sat. (LqSat)</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-6</td><td>Int32</td></tr>
+<tr><td>1-46</td><td>Gain détection position</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>1-48</td><td>Current at Min Inductance for d-axis</td><td>100 %</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Int16</td></tr>
+<tr><td>1-49</td><td>Courant à inductance min.</td><td>100 %</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>1-5* Load Indep. Setting</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-50</td><td>Magnétisation moteur à vitesse nulle</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>1-52</td><td>Magnétis. normale vitesse min [Hz]</td><td>1 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>1-55</td><td>Caract. V/f - U</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>1-56</td><td>Caract. V/f - f</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>1-6* Load Depen. Setting</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-60</td><td>Comp.charge à vit.basse</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>1-61</td><td>Compens. de charge à vitesse élevée</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>1-62</td><td>Comp. gliss.</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>1-63</td><td>Cste tps comp.gliss.</td><td>0.1 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>1-64</td><td>Amort. résonance</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+</table>
+</div>
 
 <span id="page-117"></span>
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|1-65|Tps amort.resonance|0.005 s|All set-ups|TRUE|-3|Uint16|
-|1-66|Courant min. à faible vitesse|50 %|All set-ups|TRUE|0|Uint32|
-|**1-7* Start Adjustments**|||||||
-|||[0] Détection position|||||
-|1-70|Mode de démarrage PM|rotor|All set-ups|TRUE|-|Uint8|
-|1-71|Retard démar.|0 s|All set-ups|TRUE|-1|Uint8|
-|1-72|Fonction au démar.|[2] Roue libre temporisé|All set-ups|TRUE|-|Uint8|
-|1-73|Démarr. volée|[0] Désactivé|All set-ups|TRUE|-|Uint8|
-|1-75|Vit.de dém.[Hz]|ExpressionLimit|All set-ups|TRUE|-1|Uint16|
-|1-76|Courant Démar.|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|1-78|Vit. max. démar. compress. [Hz]|0 Hz|All set-ups|TRUE|-1|Uint16|
-|1-79|Tps max. démar. comp. avant arrêt|5 s|All set-ups|TRUE|-1|Uint8|
-|**1-8* Stop Adjustments**|||||||
-|1-80|Fonction à l'arrêt|[0] Roue libre|All set-ups|TRUE|-|Uint8|
-|1-82|Vit. min. pour fonct. à l'arrêt [Hz]|0 Hz|All set-ups|TRUE|-1|Uint16|
-|1-83|Fonction de stop précis|[0] Stop précis rampe|All set-ups|FALSE|-|Uint8|
-|1-84|Valeur compteur stop précis|100000 N/A|All set-ups|TRUE|0|Uint32|
-|1-85|Tempo. arrêt compensé en vitesse|10 ms|All set-ups|TRUE|-3|Uint8|
-|1-88|AC Brake Gain|1.4 N/A|All set-ups|TRUE|-1|Uint16|
-|**1-9* T°**|**moteur**||||||
-|1-90|Protect. thermique mot.|[0] Absence protection|All set-ups|TRUE|-|Uint8|
-|1-93|Source Thermistance|[0] Aucun|All set-ups|FALSE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>1-65</td><td>Tps amort.resonance</td><td>0.005 s</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td>1-66</td><td>Courant min. à faible vitesse</td><td>50 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>1-7* Start Adjustments</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-70</td><td>Mode de démarrage PM</td><td>[0] Détection position rotor</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-71</td><td>Retard démar.</td><td>0 s</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint8</td></tr>
+<tr><td>1-72</td><td>Fonction au démar.</td><td>[2] Roue libre temporisé</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-73</td><td>Démarr. volée</td><td>[0] Désactivé</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-75</td><td>Vit.de dém.[Hz]</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>1-76</td><td>Courant Démar.</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>1-78</td><td>Vit. max. démar. compress. [Hz]</td><td>0 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>1-79</td><td>Tps max. démar. comp. avant arrêt</td><td>5 s</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>1-8* Stop Adjustments</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-80</td><td>Fonction à l'arrêt</td><td>[0] Roue libre</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-82</td><td>Vit. min. pour fonct. à l'arrêt [Hz]</td><td>0 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>1-83</td><td>Fonction de stop précis</td><td>[0] Stop précis rampe</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-84</td><td>Valeur compteur stop précis</td><td>100000 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>1-85</td><td>Tempo. arrêt compensé en vitesse</td><td>10 ms</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint8</td></tr>
+<tr><td>1-88</td><td>AC Brake Gain</td><td>1.4 N/A</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>1-9* T° moteur</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1-90</td><td>Protect. thermique mot.</td><td>[0] Absence protection</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>1-93</td><td>Source Thermistance</td><td>[0] Aucun</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 ### 5.2.3 2- Freins
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modifi-**<br>**cation en**<br>**cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**2-0* Frein-CC**|||||||
-|2-00|I maintien/préchauff.CC|50 %|All set-ups|TRUE|0|Uint16|
-|2-01|Courant frein CC|50 %|All set-ups|TRUE|0|Uint16|
-|2-02|Temps frein CC|10 s|All set-ups|TRUE|-1|Uint16|
-|2-04|Vitesse frein CC [Hz]|0 Hz|All set-ups|TRUE|-1|Uint16|
-|2-06|Courant de parking|100 %|All set-ups|TRUE|0|Uint16|
-|2-07|Temps de parking|3 s|All set-ups|TRUE|-1|Uint16|
-|**2-1* Brake Energy Funct.**|||||||
-|2-10|Fonction Frein et Surtension|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|2-11|Frein Res (ohm)|ExpressionLimit|All set-ups|FALSE|-1|Uint16|
-|2-12|P. kW Frein Res.|ExpressionLimit|All set-ups|TRUE|0|Uint32|
-|2-14|Réduc tens frein|0 V|All set-ups|FALSE|0|uint16|
-|2-16|Courant max. frein CA|100 %|All set-ups|TRUE|-1|Uint16|
-|2-17|Contrôle Surtension|[0] Désactivé|All set-ups|TRUE|-|Uint8|
-|2-19|Gain surtension|100 %|All set-ups|TRUE|0|Uint16|
-|**2-2* Mechanical Brake**|||||||
-|2-20|Activation courant frein.|0 A|All set-ups|TRUE|-2|Uint32|
-|2-22|Activation vit. Frein[Hz]|0 Hz|All set-ups|TRUE|-1|Uint16|
-|2-23|Activation retard frein|0 s|All set-ups|TRUE|-1|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁ-cation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>2-0* Frein-CC</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2-00</td><td>I maintien/préchauﬀ.CC</td><td></td><td>50 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>2-01</td><td>Courant frein CC</td><td></td><td>50 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>2-02</td><td>Temps frein CC</td><td></td><td>10 s</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>2-04</td><td>Vitesse frein CC [Hz]</td><td></td><td>0 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>2-06</td><td>Courant de parking</td><td></td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>2-07</td><td>Temps de parking</td><td></td><td>3 s</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>2-1* Brake Energy Funct.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2-10</td><td>Fonction Frein et Surtension</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>2-11</td><td>Frein Res (ohm)</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>2-12</td><td>P. kW Frein Res.</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>2-14</td><td>Réduc tens frein</td><td></td><td>0 V</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>uint16</td></tr>
+<tr><td>2-16</td><td>Courant max. frein CA</td><td></td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>2-17</td><td>Contrôle Surtension</td><td></td><td>[0] Désactivé</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>2-19</td><td>Gain surtension</td><td></td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>2-2* Mechanical Brake</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2-20</td><td>Activation courant frein.</td><td></td><td>0 A</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>2-22</td><td>Activation vit. Frein[Hz]</td><td></td><td>0 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>2-23</td><td>Activation retard frein</td><td></td><td>0 s</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint8</td></tr>
+</table>
+</div>
 
 <span id="page-118"></span>
 
 ### 5.2.4 3- Référence / rampes
 
-|**Numé**<br>**ro de**<br>**para**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**mètre**||||**nement**|||
-|**3-0* Limites de réf.**|||||||
-|3-00|Plage de réf.|[0] Min - Max|All set-ups|TRUE|-|Uint8|
-|3-01|Réf/Unité retour|ExpressionLimit|All set-ups|TRUE|-|Uint8|
-|||0 ReferenceFeed-|||||
-|3-02|Référence minimale|backUnit|All set-ups|TRUE|-3|Int32|
-|3-03|Réf. max.|ExpressionLimit|All set-ups|TRUE|-3|Int32|
-|3-04|Fonction référence|[0] Somme|All set-ups|TRUE|-|Uint8|
-|**3-1* Consignes**|||||||
-|3-10|Réf.prédéfinie|0 %|All set-ups|TRUE|-2|Int16|
-|3-11|Fréq.Jog. [Hz]|5 Hz|All set-ups|TRUE|-1|Uint16|
-|3-12|Rattrap/ralentiss|0 %|All set-ups|TRUE|-2|Int16|
-|3-14|Réf.prédéf.relative|0 %|All set-ups|TRUE|-2|Int16|
-|3-15|Source référence 1|[1] Entrée ANA 53|All set-ups|TRUE|-|Uint8|
-|3-16|Source référence 2|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|3-17|Source référence 3|[11] Référence bus<br>locale|All set-ups|TRUE|-|Uint8|
-|3-18|Echelle réf.relative|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|**3-4* Rampe 1**|||||||
-|3-40|Type rampe 1|[0] Linéaire|All set-ups|TRUE|-|Uint8|
-|3-41|Temps d'accél. rampe 1|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|3-42|Temps décél. rampe 1|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|**3-5* Rampe 2**|||||||
-|3-50|Type rampe 2|[0] Linéaire|All set-ups|TRUE|-|Uint8|
-|3-51|Temps d'accél. rampe 2|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|3-52|Temps décél. rampe 2|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|**3-6* Ramp 3**|||||||
-|3-60|Type rampe 3|[0] Linéaire|All set-ups|TRUE|-|Uint8|
-|3-61|Temps d'accél. rampe 3|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|3-62|Temps décél. rampe 3|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|**3-7* Ramp 4**|||||||
-|3-70|Type rampe 4|[0] Linéaire|All set-ups|TRUE|-|Uint8|
-|3-71|Temps d'accél. rampe 4|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|3-72|Temps décél. rampe 4|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|**3-8* Autres rampes**|||||||
-|3-80|Tps rampe Jog.|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|3-81|Temps rampe arrêt rapide|ExpressionLimit|1 set-up|TRUE|-2|Uint32|
-|**3-9* Digital Pot.Meter**|||||||
-|3-90|Dimension de pas|0.10 %|All set-ups|TRUE|-2|Uint16|
-|3-92|Restauration de puissance|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|3-93|Limite maximale|100 %|All set-ups|TRUE|0|Int16|
-|3-94|Limite minimale|-100 %|All set-ups|TRUE|0|Int16|
-|3-95|Retard de rampe|1000 ms|All set-ups|TRUE|-3|uint32|
-|3-96|Maximum Limit Switch Reference|25 %|All set-ups|TRUE|0|Int16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>3-0* Limites de réf.</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-00</td><td>Plage de réf.</td><td>[0] Min - Max</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-01</td><td>Réf/Unité retour</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-02</td><td>Référence minimale</td><td>0 ReferenceFeed-backUnit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>3-03</td><td>Réf. max.</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>3-04</td><td>Fonction référence</td><td>[0] Somme</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>3-1* Consignes</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-10</td><td>Réf.prédéﬁnie</td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Int16</td></tr>
+<tr><td>3-11</td><td>Fréq.Jog. [Hz]</td><td>5 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>3-12</td><td>Rattrap/ralentiss</td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Int16</td></tr>
+<tr><td>3-14</td><td>Réf.prédéf.relative</td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Int16</td></tr>
+<tr><td>3-15</td><td>Source référence 1</td><td>[1] Entrée ANA 53</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-16</td><td>Source référence 2</td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-17</td><td>Source référence 3</td><td>[11] Référence bus locale</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-18</td><td>Echelle réf.relative</td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>3-4* Rampe 1</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-40</td><td>Type rampe 1</td><td>[0] Linéaire</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-41</td><td>Temps d'accél. rampe 1</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>3-42</td><td>Temps décél. rampe 1</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>3-5* Rampe 2</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-50</td><td>Type rampe 2</td><td>[0] Linéaire</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-51</td><td>Temps d'accél. rampe 2</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>3-52</td><td>Temps décél. rampe 2</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>3-6* Ramp 3</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-60</td><td>Type rampe 3</td><td>[0] Linéaire</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-61</td><td>Temps d'accél. rampe 3</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>3-62</td><td>Temps décél. rampe 3</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>3-7* Ramp 4</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-70</td><td>Type rampe 4</td><td>[0] Linéaire</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-71</td><td>Temps d'accél. rampe 4</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>3-72</td><td>Temps décél. rampe 4</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>3-8* Autres rampes</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-80</td><td>Tps rampe Jog.</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>3-81</td><td>Temps rampe arrêt rapide</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>3-9* Digital Pot.Meter</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3-90</td><td>Dimension de pas</td><td>0.10 %</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>3-92</td><td>Restauration de puissance</td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>3-93</td><td>Limite maximale</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>3-94</td><td>Limite minimale</td><td>-100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>3-95</td><td>Retard de rampe</td><td>1000 ms</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>uint32</td></tr>
+<tr><td>3-96</td><td>Maximum Limit Switch Reference</td><td>25 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+</table>
+</div>
 
 <span id="page-119"></span>
 
 ### 5.2.5 4- Limites/avertis.
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**4-1* Limites moteur**|||||||
-|4-10|Direction vit. moteur|[0] Sens horaire|All set-ups|FALSE|-|Uint8|
-|4-11|Vit. mot., limite infér. [tr/min]|ExpressionLimit|All set-ups|TRUE|67|Uint16|
-|4-12|Vitesse moteur limite basse [Hz]|0 Hz|All set-ups|TRUE|-1|Uint16|
-|4-13|Vit.mot., limite supér. [tr/min]|ExpressionLimit|All set-ups|TRUE|67|Uint16|
-|4-14|Vitesse moteur limite haute [Hz]|65 Hz|All set-ups|TRUE|-1|Uint16|
-|4-16|Mode moteur limite couple|ExpressionLimit|All set-ups|TRUE|0|Uint16|
-|4-17|Mode générateur limite couple|100 %|All set-ups|TRUE|0|Uint16|
-|4-18|Limite courant|ExpressionLimit|All set-ups|TRUE|0|Uint16|
-|4-19|Frq.sort.lim.hte|ExpressionLimit|All set-ups|FALSE|-1|Uint16|
-|**4-2* Limit Factors**|||||||
-|4-20|Source facteur limite de couple|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|4-21|Source facteur vitesse limite|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|4-22|Break Away Boost|[0] Off|All set-ups|FALSE|-|Uint8|
-|**4-3* Surv. retour mot.**|||||||
-|4-30|Fonction perte signal de retour moteur|[2] Alarme|All set-ups|TRUE|-|Uint8|
-|4-31|Erreur vitesse signal de retour moteur|20 Hz|All set-ups|TRUE|0|Uint16|
-|4-32|Fonction tempo. signal de retour moteur|0.05 s|All set-ups|TRUE|-2|Uint16|
-|**4-4* Adj. Warnings 2**|||||||
-|4-40|Warning Freq. Low|ExpressionLimit|All set-ups|TRUE|-1|uint16|
-|4-41|Warning Freq. High|ExpressionLimit|All set-ups|TRUE|-1|uint16|
-|4-42|Adjustable Temperature Warning|0 N/A|All set-ups|TRUE|0|Uint8|
-|**4-5* Ré**|**g.Avertis.**||||||
-|4-50|Avertis. courant bas|0 A|All set-ups|TRUE|-2|Uint32|
-|4-51|Avertis. courant haut|ExpressionLimit|All set-ups|TRUE|-2|Uint32|
-|4-54|Avertis. référence basse|-4999 N/A|All set-ups|TRUE|-3|Int32|
-|4-55|Avertis. référence haute|4999 N/A|All set-ups|TRUE|-3|Int32|
-|4-56|Avertis.retour bas|-4999 ProcessCtrlUnit|All set-ups|TRUE|-3|Int32|
-|4-57|Avertis.retour haut|4999 ProcessCtrlUnit|All set-ups|TRUE|-3|Int32|
-|4-58|Surv. phase mot.|[1] Alarme 100 ms|All set-ups|FALSE|-|Uint8|
-|**4-6* Bipasse vit.**|||||||
-|4-61|Bipasse vitesse de [Hz]|0 Hz|All set-ups|TRUE|-1|Uint16|
-|4-63|Bipasse vitesse à [Hz]|0 Hz|All set-ups|TRUE|-1|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>4-1* Limites moteur</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4-10</td><td>Direction vit. moteur</td><td>[0] Sens horaire</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>4-11</td><td>Vit. mot., limite infér. [tr/min]</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>67</td><td>Uint16</td></tr>
+<tr><td>4-12</td><td>Vitesse moteur limite basse [Hz]</td><td>0 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>4-13</td><td>Vit.mot., limite supér. [tr/min]</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>67</td><td>Uint16</td></tr>
+<tr><td>4-14</td><td>Vitesse moteur limite haute [Hz]</td><td>65 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>4-16</td><td>Mode moteur limite couple</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>4-17</td><td>Mode générateur limite couple</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>4-18</td><td>Limite courant</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>4-19</td><td>Frq.sort.lim.hte</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>4-2* Limit Factors</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4-20</td><td>Source facteur limite de couple</td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>4-21</td><td>Source facteur vitesse limite</td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>4-22</td><td>Break Away Boost</td><td>[0] Oﬀ</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>4-3* Surv. retour mot.</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4-30</td><td>Fonction perte signal de retour moteur</td><td>[2] Alarme</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>4-31</td><td>Erreur vitesse signal de retour moteur</td><td>20 Hz</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>4-32</td><td>Fonction tempo. signal de retour moteur</td><td>0.05 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>4-4* Adj. Warnings 2</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4-40</td><td>Warning Freq. Low</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>uint16</td></tr>
+<tr><td>4-41</td><td>Warning Freq. High</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>uint16</td></tr>
+<tr><td>4-42</td><td>Adjustable Temperature Warning</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>4-5* Rég.Avertis.</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4-50</td><td>Avertis. courant bas</td><td>0 A</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>4-51</td><td>Avertis. courant haut</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>4-54</td><td>Avertis. référence basse</td><td>-4999 N/A</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>4-55</td><td>Avertis. référence haute</td><td>4999 N/A</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>4-56</td><td>Avertis.retour bas</td><td>-4999 ProcessCtrlUnit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>4-57</td><td>Avertis.retour haut</td><td>4999 ProcessCtrlUnit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>4-58</td><td>Surv. phase mot.</td><td>[1] Alarme 100 ms</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>4-6* Bipasse vit.</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4-61</td><td>Bipasse vitesse de [Hz]</td><td>0 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>4-63</td><td>Bipasse vitesse à [Hz]</td><td>0 Hz</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+</table>
+</div>
 
 ### 5.2.6 5- E/S Digitale
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**5-0* Mode E/S digitales**|||||||
-|5-00|Mode E/S digital|[0] PNP|1 set-up|FALSE|-|Uint8|
-|5-01|Mode born.27|[0] Entrée|All set-ups|TRUE|-|Uint8|
-|**5-1* Entrées digitales**|||||||
-|5-10|E.digit.born.18|[8] Démarrage|All set-ups|TRUE|-|Uint8|
-|5-11|E.digit.born.19|[10] Inversion|All set-ups|TRUE|-|Uint8|
-|5-12|E.digit.born.27|ExpressionLimit|All set-ups|TRUE|-|Uint8|
-|5-13|E.digit.born.29|[14] Jogging|All set-ups|TRUE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>5-0* Mode E/S digitales</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-00</td><td>Mode E/S digital</td><td></td><td>[0] PNP</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-01</td><td>Mode born.27</td><td></td><td>[0] Entrée</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>5-1* Entrées digitales</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-10</td><td>E.digit.born.18</td><td></td><td>[8] Démarrage</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-11</td><td>E.digit.born.19</td><td></td><td>[10] Inversion</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-12</td><td>E.digit.born.27</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-13</td><td>E.digit.born.29</td><td></td><td>[14] Jogging</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 <span id="page-120"></span>
 
 ### Listes des paramètres
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|5-14|E.digit.born.32|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|5-15|E.digit.born.33|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|5-19|Arrêt de sécurité borne 37|[1] Arrêt sécurité alarme|1 set-up|TRUE|-|Uint8|
-|**5-3* Sorties digitales**|||||||
-|5-30|S.digit.born.27|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|5-34|On Delay, Digital Output|0.01 s|All set-ups|TRUE|-2|uint16|
-|5-35|Off Delay, Digital Output|0.01 s|All set-ups|TRUE|-2|uint16|
-|**5-4* Relais**|||||||
-|5-40|Fonction relais|[1] Comm.prete|All set-ups|TRUE|-|Uint8|
-|5-41|Relais, retard ON|0.01 s|All set-ups|TRUE|-2|Uint16|
-|5-42|Relais, retard OFF|0.01 s|All set-ups|TRUE|-2|Uint16|
-|**5-5* Entrée impulsions**|||||||
-|5-50|F.bas born.29|4 Hz|All set-ups|TRUE|0|Uint32|
-|5-51|F.haute born.29|32000 Hz|All set-ups|TRUE|0|Uint32|
-|5-52|Val.ret./Réf.bas.born.29|0 N/A|All set-ups|TRUE|-3|Int32|
-|5-53|Val.ret./Réf.haut.born.29|ExpressionLimit|All set-ups|TRUE|-3|Int32|
-|5-55|F.bas born.33|4 Hz|All set-ups|TRUE|0|Uint32|
-|5-56|F.haute born.33|32000 Hz|All set-ups|TRUE|0|Uint32|
-|5-57|Val.ret./Réf.bas.born.33|0 N/A|All set-ups|TRUE|-3|Int32|
-|5-58|Val.ret./Réf.haut.born.33|ExpressionLimit|All set-ups|TRUE|-3|Int32|
-|**5-6* Sortie impulsions**|||||||
-|5-60|Fréq.puls./S.born.27|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|5-62|Fréq. max. sortie impulsions 27|5000 Hz|All set-ups|TRUE|0|Uint32|
-|**5-7* Entrée cod. 24V**|||||||
-|5-70|Pts/tr cod.born.32 33|1024 N/A|All set-ups|FALSE|0|Uint16|
-|5-71|Sens cod.born.32 33|[0] Sens horaire|All set-ups|FALSE|-|Uint8|
-|**5-9* Contrôle par bus**|||||||
-|5-90|Ctrl bus sortie dig.&relais|0 N/A|All set-ups|TRUE|0|Uint32|
-|5-93|Ctrl par bus sortie impulsions 27|0 %|All set-ups|TRUE|-2|Uint16|
-|5-94|Tempo. prédéfinie sortie impulsions 27|0 %|1 set-up|TRUE|-2|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>5-14</td><td>E.digit.born.32</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-15</td><td>E.digit.born.33</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-19</td><td>Arrêt de sécurité borne 37</td><td></td><td>[1] Arrêt sécurité alarme</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>5-3* Sorties digitales</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-30</td><td>S.digit.born.27</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-34</td><td>On Delay, Digital Output</td><td></td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>uint16</td></tr>
+<tr><td>5-35</td><td>Oﬀ Delay, Digital Output</td><td></td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>uint16</td></tr>
+<tr><td colspan="2"><strong>5-4* Relais</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-40</td><td>Fonction relais</td><td></td><td>[1] Comm.prete</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-41</td><td>Relais, retard ON</td><td></td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>5-42</td><td>Relais, retard OFF</td><td></td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>5-5* Entrée impulsions</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-50</td><td>F.bas born.29</td><td></td><td>4 Hz</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>5-51</td><td>F.haute born.29</td><td></td><td>32000 Hz</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>5-52</td><td>Val.ret./Réf.bas.born.29</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>5-53</td><td>Val.ret./Réf.haut.born.29</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>5-55</td><td>F.bas born.33</td><td></td><td>4 Hz</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>5-56</td><td>F.haute born.33</td><td></td><td>32000 Hz</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>5-57</td><td>Val.ret./Réf.bas.born.33</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>5-58</td><td>Val.ret./Réf.haut.born.33</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td colspan="2"><strong>5-6* Sortie impulsions</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-60</td><td>Fréq.puls./S.born.27</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>5-62</td><td>Fréq. max. sortie impulsions 27</td><td></td><td>5000 Hz</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td colspan="2"><strong>5-7* Entrée cod. 24V</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-70</td><td>Pts/tr cod.born.32 33</td><td></td><td>1024 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>5-71</td><td>Sens cod.born.32 33</td><td></td><td>[0] Sens horaire</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>5-9* Contrôle par bus</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5-90</td><td>Ctrl bus sortie dig.&amp;relais</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>5-93</td><td>Ctrl par bus sortie impulsions 27</td><td></td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>5-94</td><td>Tempo. prédéﬁnie sortie impulsions 27</td><td></td><td>0 %</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+</table>
+</div>
 
 ### 5.2.7 6- E/S ana.
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**6-0* Mode E/S ana.**|||||||
-|6-00|Temporisation/60|10 s|All set-ups|TRUE|0|Uint8|
-|6-01|Fonction/Tempo60|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|**6-1* Entrée ANA 53**|||||||
-|6-10|Ech.min.U/born.53|0.07 V|All set-ups|TRUE|-2|Uint16|
-|6-11|Ech.max.U/born.53|10 V|All set-ups|TRUE|-2|Uint16|
-|6-14|Val.ret./Réf.bas.born.53|0 N/A|All set-ups|TRUE|-3|Int32|
-|6-15|Val.ret./Réf.haut.born.53|ExpressionLimit|All set-ups|TRUE|-3|Int32|
-|6-16|Const.tps.fil.born.53|0.01 s|All set-ups|TRUE|-2|Uint16|
-|6-18|Terminal 53 Digital Input|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|6-19|Terminal 53 mode|[1] Tension|1 set-up|TRUE|-|Uint8|
-|**6-2* Entrée ANA 54**|||||||
-|6-20|Ech.min.U/born.54|0.07 V|All set-ups|TRUE|-2|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>6-0* Mode E/S ana.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6-00</td><td>Temporisation/60</td><td></td><td>10 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>6-01</td><td>Fonction/Tempo60</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>6-1* Entrée ANA 53</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6-10</td><td>Ech.min.U/born.53</td><td></td><td>0.07 V</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>6-11</td><td>Ech.max.U/born.53</td><td></td><td>10 V</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>6-14</td><td>Val.ret./Réf.bas.born.53</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>6-15</td><td>Val.ret./Réf.haut.born.53</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>6-16</td><td>Const.tps.ﬁl.born.53</td><td></td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>6-18</td><td>Terminal 53 Digital Input</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>6-19</td><td>Terminal 53 mode</td><td></td><td>[1] Tension</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>6-2* Entrée ANA 54</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6-20</td><td>Ech.min.U/born.54</td><td></td><td>0.07 V</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+</table>
+</div>
 
 <span id="page-121"></span>
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|6-21|Ech.max.U/born.54|10 V|All set-ups|TRUE|-2|Uint16|
-|6-22|Ech.min.I/born.54|4 mA|All set-ups|TRUE|-5|Uint16|
-|6-23|Ech.max.I/born.54|20 mA|All set-ups|TRUE|-5|Uint16|
-|6-24|Val.ret./Réf.bas.born.54|0 N/A|All set-ups|TRUE|-3|Int32|
-|6-25|Val.ret./Réf.haut.born.54|ExpressionLimit|All set-ups|TRUE|-3|Int32|
-|6-26|Const.tps.fil.born.54|0.01 s|All set-ups|TRUE|-2|Uint16|
-|6-29|Mode born.54|[1] Tension|1 set-up|TRUE|-|Uint8|
-|**6-9* Sortie analog./dig. 42**|||||||
-|6-90|Terminal 42 Mode|[0] 0-20 mA|All set-ups|TRUE|-|Uint8|
-|6-91|Sortie ANA borne 42|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|6-92|Terminal 42 Digital Output|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|6-93|Echelle min s.born.42|0 %|All set-ups|TRUE|-2|Uint16|
-|6-94|Echelle max s.born.42|100 %|All set-ups|TRUE|-2|Uint16|
-|6-96|Ctrl bus sortie born. 42|0 N/A|All set-ups|TRUE|0|Uint16|
-|6-98|Type variateur|0 N/A|1 set-up|FALSE|0|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>6-21</td><td>Ech.max.U/born.54</td><td></td><td>10 V</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>6-22</td><td>Ech.min.I/born.54</td><td></td><td>4 mA</td><td>All set-ups</td><td>TRUE</td><td>-5</td><td>Uint16</td></tr>
+<tr><td>6-23</td><td>Ech.max.I/born.54</td><td></td><td>20 mA</td><td>All set-ups</td><td>TRUE</td><td>-5</td><td>Uint16</td></tr>
+<tr><td>6-24</td><td>Val.ret./Réf.bas.born.54</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>6-25</td><td>Val.ret./Réf.haut.born.54</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>6-26</td><td>Const.tps.ﬁl.born.54</td><td></td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>6-29</td><td>Mode born.54</td><td></td><td>[1] Tension</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>6-9* Sortie analog./dig. 42</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6-90</td><td>Terminal 42 Mode</td><td></td><td>[0] 0-20 mA</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>6-91</td><td>Sortie ANA borne 42</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>6-92</td><td>Terminal 42 Digital Output</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>6-93</td><td>Echelle min s.born.42</td><td></td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>6-94</td><td>Echelle max s.born.42</td><td></td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>6-96</td><td>Ctrl bus sortie born. 42</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>6-98</td><td>Type variateur</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+</table>
+</div>
 
 ### 5.2.8 7- Contrôleurs
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**7-0* Speed PID Ctrl.**|||||||
-|7-00|PID vit.source ret.|[20] None|All set-ups|FALSE|-|Uint8|
-|7-02|PID vit.gain P|0.015 N/A|All set-ups|TRUE|-3|Uint16|
-|7-03|PID vit.tps intég.|8 ms|All set-ups|TRUE|-4|Uint32|
-|7-04|PID vit.tps diff.|30 ms|All set-ups|TRUE|-4|Uint16|
-|7-05|PID vit.limit gain D|5 N/A|All set-ups|TRUE|-1|Uint16|
-|7-06|PID vit.tps filtre|10 ms|All set-ups|TRUE|-4|Uint16|
-|7-07|Speed PID Feedback Gear Ratio|1 N/A|All set-ups|FALSE|-4|Uint32|
-|7-08|Speed PID Feed Forward Factor|0 %|All set-ups|FALSE|0|Uint16|
-|**7-1* Torque PID Ctrl.**|||||||
-|7-12|PI couple/Gain P|100 %|All set-ups|TRUE|0|Uint16|
-|7-13|Tps intégr. PI couple|0.020 s|All set-ups|TRUE|-3|Uint16|
-|**7-2* PI**|**Dproc/ctrl retour**||||||
-|7-20|PID proc./1 retour|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|7-22|PID proc./2 retours|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|**7-3* PI**|**D proc./Régul.**||||||
-|7-30|PID proc./Norm.Inv.|[0] Normal|All set-ups|TRUE|-|Uint8|
-|7-31|Anti-satur. PID|[1] Actif|All set-ups|TRUE|-|Uint8|
-|7-32|PID proc./Fréq.dém.|0 RPM|All set-ups|TRUE|67|Uint16|
-|7-33|PID proc./Gain P|0.01 N/A|All set-ups|TRUE|-2|Uint16|
-|7-34|PID proc./Tps intégral.|9999 s|All set-ups|TRUE|-2|Uint32|
-|7-35|PID proc./Tps diff.|0 s|All set-ups|TRUE|-2|Uint16|
-|7-36|PID proc./ Limit.gain D.|5 N/A|All set-ups|TRUE|-1|Uint16|
-|7-38|Facteur d'anticipation PID process|0 %|All set-ups|TRUE|0|Uint16|
-|7-39|Largeur de bande sur réf.|5 %|All set-ups|TRUE|0|Uint8|
-|**7-4* Process PID av. I**|||||||
-|7-40|Process PID I-part Reset|[0] Non|All set-ups|TRUE|-|Uint8|
-|7-41|Process PID Output Neg. Clamp|-100 %|All set-ups|TRUE|0|Int16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>7-0* Speed PID Ctrl.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7-00</td><td>PID vit.source ret.</td><td></td><td>[20] None</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-02</td><td>PID vit.gain P</td><td></td><td>0.015 N/A</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td>7-03</td><td>PID vit.tps intég.</td><td></td><td>8 ms</td><td>All set-ups</td><td>TRUE</td><td>-4</td><td>Uint32</td></tr>
+<tr><td>7-04</td><td>PID vit.tps diﬀ.</td><td></td><td>30 ms</td><td>All set-ups</td><td>TRUE</td><td>-4</td><td>Uint16</td></tr>
+<tr><td>7-05</td><td>PID vit.limit gain D</td><td></td><td>5 N/A</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>7-06</td><td>PID vit.tps ﬁltre</td><td></td><td>10 ms</td><td>All set-ups</td><td>TRUE</td><td>-4</td><td>Uint16</td></tr>
+<tr><td>7-07</td><td>Speed PID Feedback Gear Ratio</td><td></td><td>1 N/A</td><td>All set-ups</td><td>FALSE</td><td>-4</td><td>Uint32</td></tr>
+<tr><td>7-08</td><td>Speed PID Feed Forward Factor</td><td></td><td>0 %</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>7-1* Torque PID Ctrl.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7-12</td><td>PI couple/Gain P</td><td></td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>7-13</td><td>Tps intégr. PI couple</td><td></td><td>0.020 s</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>7-2* PIDproc/ctrl retour</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7-20</td><td>PID proc./1 retour</td><td></td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-22</td><td>PID proc./2 retours</td><td></td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>7-3* PID proc./Régul.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7-30</td><td>PID proc./Norm.Inv.</td><td></td><td>[0] Normal</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-31</td><td>Anti-satur. PID</td><td></td><td>[1] Actif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-32</td><td>PID proc./Fréq.dém.</td><td></td><td>0 RPM</td><td>All set-ups</td><td>TRUE</td><td>67</td><td>Uint16</td></tr>
+<tr><td>7-33</td><td>PID proc./Gain P</td><td></td><td>0.01 N/A</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>7-34</td><td>PID proc./Tps intégral.</td><td></td><td>9999 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>7-35</td><td>PID proc./Tps diﬀ.</td><td></td><td>0 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>7-36</td><td>PID proc./ Limit.gain D.</td><td></td><td>5 N/A</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>7-38</td><td>Facteur d'anticipation PID process</td><td></td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>7-39</td><td>Largeur de bande sur réf.</td><td></td><td>5 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>7-4* Process PID av. I</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7-40</td><td>Process PID I-part Reset</td><td></td><td>[0] Non</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-41</td><td>Process PID Output Neg. Clamp</td><td></td><td>-100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+</table>
+</div>
 
 <span id="page-122"></span>
 
 ### Listes des paramètres
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|7-42|Process PID Output Pos. Clamp|100 %|All set-ups|TRUE|0|Int16|
-|7-43|Process PID Gain Scale at Min. Ref.|100 %|All set-ups|TRUE|0|Int16|
-|7-44|Process PID Gain Scale at Max. Ref.|100 %|All set-ups|TRUE|0|Int16|
-|7-45|Process PID Feed Fwd Resource|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|7-46|Process PID Feed Fwd Normal/ Inv. Ctrl.|[0] Normal|All set-ups|TRUE|-|Uint8|
-|7-48|PCD Feed Forward|0 N/A|All set-ups|TRUE|0|Uint16|
-|7-49|Process PID Output Normal/ Inv. Ctrl.|[0] Normal|All set-ups|TRUE|-|Uint8|
-|**7-5* Process PID av. II**|||||||
-|7-50|PID proc./PID étendu|[1] Activé|All set-ups|TRUE|-|Uint8|
-|7-51|Process PID Feed Fwd Gain|1 N/A|All set-ups|TRUE|-2|Uint16|
-|7-52|Controls dynamics of the feed-forward signal<br>when ramping up.|0.01 s|All set-ups|TRUE|-2|Uint32|
-|7-53|Process PID Feed Fwd Ramp down|0.01 s|All set-ups|TRUE|-2|Uint32|
-|7-56|Process PID Ref. Filter Time|0.001 s|All set-ups|TRUE|-3|Uint16|
-|7-57|Process PID Fb. Filter Time|0.001 s|All set-ups|TRUE|-3|Uint16|
-|**7-6* Conv. sign. retour**|||||||
-|7-60|Conversion retour 1|[0] Linéaire|All set-ups|TRUE|-|Uint8|
-|7-62|Conversion retour 2|[0] Linéaire|All set-ups|TRUE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>7-42</td><td>Process PID Output Pos. Clamp</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>7-43</td><td>Process PID Gain Scale at Min. Ref.</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>7-44</td><td>Process PID Gain Scale at Max. Ref.</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>7-45</td><td>Process PID Feed Fwd Resource</td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-46</td><td>Process PID Feed Fwd Normal/ Inv. Ctrl.</td><td>[0] Normal</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-48</td><td>PCD Feed Forward</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>7-49</td><td>Process PID Output Normal/ Inv. Ctrl.</td><td>[0] Normal</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>7-5* Process PID av. II</strong></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7-50</td><td>PID proc./PID étendu</td><td>[1] Activé</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-51</td><td>Process PID Feed Fwd Gain</td><td>1 N/A</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>7-52</td><td>Controls dynamics of the feed-forward signal when ramping up.</td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>7-53</td><td>Process PID Feed Fwd Ramp down</td><td>0.01 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>7-56</td><td>Process PID Ref. Filter Time</td><td>0.001 s</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td>7-57</td><td>Process PID Fb. Filter Time</td><td>0.001 s</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>7-6* Conv. sign. retour</strong></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7-60</td><td>Conversion retour 1</td><td>[0] Linéaire</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>7-62</td><td>Conversion retour 2</td><td>[0] Linéaire</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 ### 5.2.9 8- Comm. et options
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**8-0* General Settings**|||||||
-|8-01|Type contrôle|[0] Digital. et mot ctrl.|All set-ups|TRUE|-|Uint8|
-|8-02|Source mot de contrôle|ExpressionLimit|All set-ups|TRUE|-|Uint8|
-|8-03|Ctrl.Action dépas.tps|1 s|1 set-up|TRUE|-1|Uint16|
-|8-04|Mot de ctrl.Fonct.dépas.tps|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|8-07|Activation diagnostic|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|**8-1* Ctrl. Word Settings**|||||||
-|8-10|Profil de ctrl|[0] Profil FC|All set-ups|TRUE|-|Uint8|
-|8-14|Mot contrôle configurable|[1] Profil par défaut|All set-ups|TRUE|-|Uint8|
-|8-19|Product Code|ExpressionLimit|1 set-up|TRUE|0|Uint32|
-|**8-3* FC**|**Port Settings**||||||
-|8-30|Protocole|[0] FC|1 set-up|TRUE|-|Uint8|
-|8-31|Adresse|1 N/A|1 set-up|TRUE|0|Uint8|
-|8-32|Vit. transmission|ExpressionLimit|1 set-up|TRUE|-|Uint8|
-|8-33|Parité/bits arrêt|ExpressionLimit|1 set-up|TRUE|-|Uint8|
-|8-35|Retard réponse min.|0.01 s|1 set-up|TRUE|-3|Uint16|
-|8-36|Retard réponse max|ExpressionLimit|1 set-up|TRUE|-3|Uint16|
-|8-37|Retard inter-char max|0.025 s|1 set-up|TRUE|-3|Uint16|
-|**8-4* FC**|**MC protocol set**||||||
-|8-42|Config. écriture PCD|ExpressionLimit|2 set-ups|TRUE|-|Uint8|
-|8-43|Config. lecture PCD|ExpressionLimit|1 set-up|TRUE|-|uint8|
-|**8-5* Digital/Bus**|||||||
-|8-50|Sélect.roue libre|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|8-51|Sélect. arrêt rapide|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|8-52|Sélect.frein CC|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>8-0* General Settings</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-01</td><td>Type contrôle</td><td>[0] Digital. et mot ctrl.</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-02</td><td>Source mot de contrôle</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-03</td><td>Ctrl.Action dépas.tps</td><td>1 s</td><td>1 set-up</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>8-04</td><td>Mot de ctrl.Fonct.dépas.tps</td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-07</td><td>Activation diagnostic</td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>8-1* Ctrl. Word Settings</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-10</td><td>Proﬁl de ctrl</td><td>[0] Proﬁl FC</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-14</td><td>Mot contrôle conﬁgurable</td><td>[1] Proﬁl par défaut</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-19</td><td>Product Code</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>8-3* FC Port Settings</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-30</td><td>Protocole</td><td>[0] FC</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-31</td><td>Adresse</td><td>1 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>8-32</td><td>Vit. transmission</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-33</td><td>Parité/bits arrêt</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-35</td><td>Retard réponse min.</td><td>0.01 s</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td>8-36</td><td>Retard réponse max</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td>8-37</td><td>Retard inter-char max</td><td>0.025 s</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>8-4* FC MC protocol set</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-42</td><td>Conﬁg. écriture PCD</td><td>ExpressionLimit</td><td>2 set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-43</td><td>Conﬁg. lecture PCD</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>uint8</td></tr>
+<tr><td colspan="3"><strong>8-5* Digital/Bus</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-50</td><td>Sélect.roue libre</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-51</td><td>Sélect. arrêt rapide</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-52</td><td>Sélect.frein CC</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 <span id="page-123"></span>
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|8-53|Sélect.dém.|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|8-54|Sélect.Invers.|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|8-55|Sélect.proc.|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|8-56|Sélect. réf. par défaut|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|8-57|Sélect OFF2 Profidrive|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|8-58|Profidrive OFF3 Select|[3] Digital ou bus|All set-ups|TRUE|-|Uint8|
-|**8-7* Protocol SW Version**|||||||
-|8-79|Protocol Firmware version|ExpressionLimit|1 set-up|FALSE|-2|Uint16|
-|**8-8* Diagnostics port FC**|||||||
-|8-80|Compt.message bus|0 N/A|1 set-up|TRUE|0|Uint32|
-|8-81|Compt.erreur bus|0 N/A|1 set-up|TRUE|0|Uint32|
-|8-82|Compt.message esclave|0 N/A|1 set-up|TRUE|0|Uint32|
-|8-83|Compt.erreur esclave|0 N/A|1 set-up|TRUE|0|Uint32|
-|8-84|Mess. esclaves envoyés|0 N/A|1 set-up|TRUE|0|Uint32|
-|8-85|Erreurs tempo esclave|0 N/A|1 set-up|TRUE|0|Uint32|
-|8-88|Reset diagnostics port FC|[0] Pas de reset|1 set-up|TRUE|-|Uint8|
-|**8-9* Retour bus**|||||||
-|8-90|Vitesse Bus Jog 1|100 RPM|All set-ups|TRUE|67|Uint16|
-|8-91|Vitesse Bus Jog 2|200 RPM|All set-ups|TRUE|67|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>8-53</td><td>Sélect.dém.</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-54</td><td>Sélect.Invers.</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-55</td><td>Sélect.proc.</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-56</td><td>Sélect. réf. par défaut</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-57</td><td>Sélect OFF2 Proﬁdrive</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>8-58</td><td>Proﬁdrive OFF3 Select</td><td>[3] Digital ou bus</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>8-7* Protocol SW Version</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-79</td><td>Protocol Firmware version</td><td>ExpressionLimit</td><td>1 set-up</td><td>FALSE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>8-8* Diagnostics port FC</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-80</td><td>Compt.message bus</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>8-81</td><td>Compt.erreur bus</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>8-82</td><td>Compt.message esclave</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>8-83</td><td>Compt.erreur esclave</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>8-84</td><td>Mess. esclaves envoyés</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>8-85</td><td>Erreurs tempo esclave</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>8-88</td><td>Reset diagnostics port FC</td><td>[0] Pas de reset</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>8-9* Retour bus</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8-90</td><td>Vitesse Bus Jog 1</td><td>100 RPM</td><td>All set-ups</td><td>TRUE</td><td>67</td><td>Uint16</td></tr>
+<tr><td>8-91</td><td>Vitesse Bus Jog 2</td><td>200 RPM</td><td>All set-ups</td><td>TRUE</td><td>67</td><td>Uint16</td></tr>
+</table>
+</div>
 
 ### 5.2.10 9- PROFIdrive
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|9-00|Pt de cons.|0 N/A|All set-ups|TRUE|0|Uint16|
-|9-07|Valeur réelle|0 N/A|All set-ups|FALSE|0|Uint16|
-|9-15|Config. écriture PCD|ExpressionLimit|1 set-up|TRUE|-|Uint16|
-|9-16|Config. lecture PCD|ExpressionLimit|1 set-up|TRUE|-|Uint16|
-|9-18|Adresse station|126 N/A|1 set-up|TRUE|0|Uint8|
-|9-19|Drive Unit System Number|1037 N/A|All set-ups|TRUE|0|Uint16|
-|9-22|Sélection Télégramme|[100] Aucun|1 set-up|TRUE|-|Uint8|
-|9-23|Signaux pour PAR|0|All set-ups|TRUE|-|Uint16|
-|9-27|Edition param.|[1] Activé|1 set-up|FALSE|-|Uint16|
-|9-28|CTRL process|[1] Maître cycl.activé|1 set-up|FALSE|-|Uint8|
-|9-44|Compt. message déf.|0 N/A|All set-ups|TRUE|0|Uint16|
-|9-45|Code déf.|0 N/A|All set-ups|TRUE|0|Uint16|
-|9-47|N° déf.|0 N/A|All set-ups|TRUE|0|Uint16|
-|9-52|Compt. situation déf.|0 N/A|All set-ups|TRUE|0|Uint16|
-|9-53|Mot d'avertissement profibus.|0 N/A|All set-ups|TRUE|0|V2|
-|||[255] Pas vit. trans.|||||
-|9-63|Vit. Trans. réelle|trouv.|All set-ups|TRUE|-|Uint8|
-|9-64|Identific. dispositif|0 N/A|All set-ups|TRUE|0|Uint16|
-|9-65|N° profil|0 N/A|All set-ups|TRUE|0|OctStr[2]|
-|9-67|Mot de contrôle 1|0 N/A|All set-ups|TRUE|0|V2|
-|9-68|Mot d'Etat 1|0 N/A|All set-ups|TRUE|0|V2|
-|9-70|Edit Set-up|[9] Process actuel|1 set-up|TRUE|-|Uint8|
-|9-71|Sauv.Données Profibus|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|9-72|Reset Var.Profibus|[0] Aucune action|1 set-up|FALSE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>9-00</td><td>Pt de cons.</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-07</td><td>Valeur réelle</td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-15</td><td>Conﬁg. écriture PCD</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint16</td></tr>
+<tr><td>9-16</td><td>Conﬁg. lecture PCD</td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint16</td></tr>
+<tr><td>9-18</td><td>Adresse station</td><td>126 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>9-19</td><td>Drive Unit System Number</td><td>1037 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-22</td><td>Sélection Télégramme</td><td>[100] Aucun</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>9-23</td><td>Signaux pour PAR</td><td>0</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint16</td></tr>
+<tr><td>9-27</td><td>Edition param.</td><td>[1] Activé</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint16</td></tr>
+<tr><td>9-28</td><td>CTRL process</td><td>[1] Maître cycl.activé</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>9-44</td><td>Compt. message déf.</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-45</td><td>Code déf.</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-47</td><td>N° déf.</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-52</td><td>Compt. situation déf.</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-53</td><td>Mot d'avertissement proﬁbus.</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>V2</td></tr>
+<tr><td>9-63</td><td>Vit. Trans. réelle</td><td>[255] Pas vit. trans. trouv.</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>9-64</td><td>Identiﬁc. dispositif</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>9-65</td><td>N° proﬁl</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>OctStr[2]</td></tr>
+<tr><td>9-67</td><td>Mot de contrôle 1</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>V2</td></tr>
+<tr><td>9-68</td><td>Mot d'Etat 1</td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>V2</td></tr>
+<tr><td>9-70</td><td>Edit Set-up</td><td>[9] Process actuel</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>9-71</td><td>Sauv.Données Proﬁbus</td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>9-72</td><td>Reset Var.Proﬁbus</td><td>[0] Aucune action</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 <span id="page-124"></span>
 
@@ -650,440 +702,496 @@ Exemples :
 
 ### 5.2.11 10- Bus réseau CAN
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**10-0* Common Settings**|||||||
-|10-01|Sélection de la vitesse de transmission|[20] 125 Kbps|1 set-up|TRUE|-|Uint8|
-|10-02|Node ID|127 N/A|1 set-up|TRUE|0|Uint8|
-|10-05|Cptr lecture erreurs transmis.|0 N/A|All set-ups|TRUE|0|Uint8|
-|10-06|Cptr lecture erreurs reçues|0 N/A|All set-ups|TRUE|0|Uint8|
-|**10-3* Parameter Access**|||||||
-|10-31|Store Data Values|[0] Off|All set-ups|TRUE|-|uint8|
-|10-33|Toujours stocker|[0] Inactif|1 set-up|TRUE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>10-0* Common Settings</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10-01</td><td>Sélection de la vitesse de transmission</td><td></td><td>[20] 125 Kbps</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>10-02</td><td>Node ID</td><td></td><td>127 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>10-05</td><td>Cptr lecture erreurs transmis.</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>10-06</td><td>Cptr lecture erreurs reçues</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>10-3* Parameter Access</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10-31</td><td>Store Data Values</td><td></td><td>[0] Oﬀ</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>uint8</td></tr>
+<tr><td>10-33</td><td>Toujours stocker</td><td></td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 ### 5.2.12 12- Ethernet
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**12-0* Réglages IP**|||||||
-|12-00|Attribution adresse IP|[10] DCP|1 set-up|TRUE|-|Uint8|
-|12-01|Adresse IP|0 N/A|1 set-up|TRUE|0|OctStr[4]|
-|12-02|Masque sous-réseau|0 N/A|1 set-up|TRUE|0|OctStr[4]|
-|12-03|Passerelle par défaut|0 N/A|1 set-up|TRUE|0|OctStr[4]|
-|12-04|Serveur DHCP|0 N/A|1 set-up|TRUE|0|OctStr[4]|
-|12-05|Bail expire|0 N/A|All set-ups|TRUE|0|TimD|
-|12-06|Serveurs nom|0 N/A|1 set-up|TRUE|0|OctStr[4]|
-|12-07|Nom de domaine|0 N/A|1 set-up|TRUE|0|VisStr[48]|
-|12-08|Nom d'hôte|0 N/A|1 set-up|TRUE|0|VisStr[48]|
-|12-09|Adresse physique|0 N/A|1 set-up|TRUE|0|VisStr[17]|
-|**12-1* Paramètres lien Ethernet**|||||||
-|12-10|État lien|[0] Pas de lien|All set-ups|TRUE|-|Uint8|
-|12-11|Durée lien|ExpressionLimit|All set-ups|TRUE|0|TimD|
-|12-12|Négociation auto|[1] Actif|1 set-up|TRUE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>12-0* Réglages IP</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-00</td><td>Attribution adresse IP</td><td></td><td>[10] DCP</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-01</td><td>Adresse IP</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>OctStr[4]</td></tr>
+<tr><td>12-02</td><td>Masque sous-réseau</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>OctStr[4]</td></tr>
+<tr><td>12-03</td><td>Passerelle par défaut</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>OctStr[4]</td></tr>
+<tr><td>12-04</td><td>Serveur DHCP</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>OctStr[4]</td></tr>
+<tr><td>12-05</td><td>Bail expire</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>TimD</td></tr>
+<tr><td>12-06</td><td>Serveurs nom</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>OctStr[4]</td></tr>
+<tr><td>12-07</td><td>Nom de domaine</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>VisStr[48]</td></tr>
+<tr><td>12-08</td><td>Nom d'hôte</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>VisStr[48]</td></tr>
+<tr><td>12-09</td><td>Adresse physique</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>VisStr[17]</td></tr>
+<tr><td colspan="2"><strong>12-1* Paramètres lien Ethernet</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-10</td><td>État lien</td><td></td><td>[0] Pas de lien</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-11</td><td>Durée lien</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>TimD</td></tr>
+<tr><td>12-12</td><td>Négociation auto</td><td></td><td>[1] Actif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 <span id="page-125"></span>
 
-|**Numé**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**|**Indice de**|**Type**|
-|---|---|---|---|---|---|---|
-|**ro de**<br>**para**<br>**mètre**||||**en cours de**<br>**fonction-**<br>**nement**|**conversion**||
-|12-13|Vitesse lien|[0] Aucun|1 set-up|TRUE|-|Uint8|
-|12-14|Lien duplex|[1] Duplex intégral|1 set-up|TRUE|-|Uint8|
-|12-18|Supervisor MAC|0 N/A|2 set-ups|TRUE|0|OctStr[6]|
-|12-19|Supervisor IP Addr.|0 N/A|2 set-ups|TRUE|0|OctStr[4]|
-|**12-2* Process Data**|||||||
-|12-20|Instance de ctrl|ExpressionLimit|1 set-up|TRUE|0|Uint8|
-|12-21|Proc./Ecrit.config.données|ExpressionLimit|All set-ups|TRUE|-|Uint16|
-|12-22|Proc./Lect.config.données|ExpressionLimit|All set-ups|TRUE|-|Uint16|
-|12-28|Stock.val.données|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|12-29|Toujours stocker|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|**12-3* EtherNet/IP**|||||||
-|12-30|Avertis.par.|0 N/A|All set-ups|TRUE|0|Uint16|
-|12-31|Réf.NET|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|12-32|Ctrl.NET|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|12-33|Révision CIP|ExpressionLimit|All set-ups|TRUE|0|Uint16|
-|12-34|Code produit CIP|ExpressionLimit|1 set-up|TRUE|0|Uint16|
-|12-35|Paramètre EDS|0 N/A|All set-ups|TRUE|0|Uint32|
-|12-37|Retard inhibition COS|0 N/A|All set-ups|TRUE|0|Uint16|
-|12-38|Filtre COS|0 N/A|All set-ups|TRUE|0|Uint16|
-|**12-8* +**|**services Ethernet**||||||
-|12-80|Serveur FTP|[0] Désactivé|1 set-up|TRUE|-|Uint8|
-|12-81|Serveur HTTP|[0] Désactivé|1 set-up|TRUE|-|Uint8|
-|12-82|Service SMTP|[0] Désactivé|1 set-up|TRUE|-|Uint8|
-|12-83|SNMP Agent|[1] Activé|2 set-ups|TRUE|-|Uint8|
-|12-84|Address Conflict Detection|[1] Activé|2 set-ups|TRUE|-|Uint8|
-|12-89|Port canal fiche transparente|4000 N/A|1 set-up|TRUE|0|Uint16|
-|**12-9* Ethernet avancé**|||||||
-|12-90|Diagnostic câble|[0] Désactivé|1 set-up|TRUE|-|Uint8|
-|12-91|Croisement auto|[1] Activé|1 set-up|TRUE|-|Uint8|
-|12-92|Surveillance IGMP|[1] Activé|1 set-up|TRUE|-|Uint8|
-|12-93|Longueur erreur câble|0 N/A|1 set-up|TRUE|0|Uint16|
-|12-94|Protection tempête de diffusion|-1 %|1 set-up|TRUE|0|Int8|
-|12-95|Filtre tempête de diffusion|[0] Diffusion uniqut|1 set-up|TRUE|-|Uint8|
-|12-96|Config. port|ExpressionLimit|1 set-up|TRUE|-|Uint8|
-|12-98|Compteurs interface|4000 N/A|All set-ups|TRUE|0|Uint32|
-|12-99|Compteurs médias|0 N/A|All set-ups|TRUE|0|Uint32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>12-13</td><td>Vitesse lien</td><td></td><td>[0] Aucun</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-14</td><td>Lien duplex</td><td></td><td>[1] Duplex intégral</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-18</td><td>Supervisor MAC</td><td></td><td>0 N/A</td><td>2 set-ups</td><td>TRUE</td><td>0</td><td>OctStr[6]</td></tr>
+<tr><td>12-19</td><td>Supervisor IP Addr.</td><td></td><td>0 N/A</td><td>2 set-ups</td><td>TRUE</td><td>0</td><td>OctStr[4]</td></tr>
+<tr><td colspan="2"><strong>12-2* Process Data</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-20</td><td>Instance de ctrl</td><td></td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>12-21</td><td>Proc./Ecrit.conﬁg.données</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint16</td></tr>
+<tr><td>12-22</td><td>Proc./Lect.conﬁg.données</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint16</td></tr>
+<tr><td>12-28</td><td>Stock.val.données</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-29</td><td>Toujours stocker</td><td></td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>12-3* EtherNet/IP</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-30</td><td>Avertis.par.</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>12-31</td><td>Réf.NET</td><td></td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-32</td><td>Ctrl.NET</td><td></td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-33</td><td>Révision CIP</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>12-34</td><td>Code produit CIP</td><td></td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>12-35</td><td>Paramètre EDS</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>12-37</td><td>Retard inhibition COS</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>12-38</td><td>Filtre COS</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>12-8* +services Ethernet</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-80</td><td>Serveur FTP</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-81</td><td>Serveur HTTP</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-82</td><td>Service SMTP</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-83</td><td>SNMP Agent</td><td></td><td>[1] Activé</td><td>2 set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-84</td><td>Address Conﬂict Detection</td><td></td><td>[1] Activé</td><td>2 set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-89</td><td>Port canal ﬁche transparente</td><td></td><td>4000 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>12-9* Ethernet avancé</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12-90</td><td>Diagnostic câble</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-91</td><td>Croisement auto</td><td></td><td>[1] Activé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-92</td><td>Surveillance IGMP</td><td></td><td>[1] Activé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-93</td><td>Longueur erreur câble</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>12-94</td><td>Protection tempête de diﬀusion</td><td></td><td>-1 %</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int8</td></tr>
+<tr><td>12-95</td><td>Filtre tempête de diﬀusion</td><td></td><td>[0] Diﬀusion uniqut</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-96</td><td>Conﬁg. port</td><td></td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>12-98</td><td>Compteurs interface</td><td></td><td>4000 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>12-99</td><td>Compteurs médias</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+</table>
+</div>
 
 ### 5.2.13 13- Logique avancée
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**13-0* Réglages SLC**|||||||
-|13-00|Mode contr. log avancé|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|13-01|Événement de démarrage|[39] Ordre de<br>démarrage|1 set-up|TRUE|-|Uint8|
-|13-02|Événement d'arrêt|[40] Variateur arrêté|1 set-up|TRUE|-|Uint8|
-|13-03|Reset SLC|[0] Pas de reset SLC|1 set-up|TRUE|-|Uint8|
-|**13-1* Comparateurs**|||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>13-0* Réglages SLC</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13-00</td><td>Mode contr. log avancé</td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-01</td><td>Événement de démarrage</td><td>[39] Ordre de démarrage</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-02</td><td>Événement d'arrêt</td><td>[40] Variateur arrêté</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-03</td><td>Reset SLC</td><td>[0] Pas de reset SLC</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>13-1* Comparateurs</strong></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-126"></span>
 
 #### Listes des paramètres
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|13-10|Opérande comparateur|[0] Désactivé|1 set-up|TRUE|-|Uint8|
-|13-11|Opérateur comparateur|[1] ≈ (égal)|1 set-up|TRUE|-|Uint8|
-|13-12|Valeur comparateur|0 N/A|1 set-up|TRUE|-3|Int32|
-|**13-2* Temporisations**|||||||
-|13-20|Tempo.contrôleur de logique avancé|0 s|1 set-up|TRUE|-2|Uint32|
-|**13-4* Règles de Logique**|||||||
-|13-40|Règle de Logique Booléenne 1|[0] Faux|1 set-up|TRUE|-|Uint8|
-|13-41|Opérateur de Règle Logique 1|[0] Désactivé|1 set-up|TRUE|-|Uint8|
-|13-42|Règle de Logique Booléenne 2|[0] Faux|1 set-up|TRUE|-|Uint8|
-|13-43|Opérateur de Règle Logique 2|[0] Désactivé|1 set-up|TRUE|-|Uint8|
-|13-44|Règle de Logique Booléenne 3|[0] Faux|1 set-up|TRUE|-|Uint8|
-|**13-5* États**|||||||
-|13-51|Événement contr. log avancé|[0] Faux|1 set-up|TRUE|-|Uint8|
-|13-52|Action contr. logique avancé|[0] Désactivé|1 set-up|TRUE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>13-10</td><td>Opérande comparateur</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-11</td><td>Opérateur comparateur</td><td></td><td>[1] ≈ (égal)</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-12</td><td>Valeur comparateur</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td colspan="2"><strong>13-2* Temporisations</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13-20</td><td>Tempo.contrôleur de logique avancé</td><td></td><td>0 s</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td colspan="2"><strong>13-4* Règles de Logique</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13-40</td><td>Règle de Logique Booléenne 1</td><td></td><td>[0] Faux</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-41</td><td>Opérateur de Règle Logique 1</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-42</td><td>Règle de Logique Booléenne 2</td><td></td><td>[0] Faux</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-43</td><td>Opérateur de Règle Logique 2</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-44</td><td>Règle de Logique Booléenne 3</td><td></td><td>[0] Faux</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>13-5* États</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13-51</td><td>Événement contr. log avancé</td><td></td><td>[0] Faux</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>13-52</td><td>Action contr. logique avancé</td><td></td><td>[0] Désactivé</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 ### 5.2.14 14- Fonct.particulières
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modifi-**<br>**cation en**<br>**cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**14-0* Commut.onduleur**|||||||
-|14-01|Fréq. commut.|ExpressionLimit|All set-ups|TRUE|-|Uint8|
-|14-03|Surmodulation|[1] Actif|All set-ups|FALSE|-|Uint8|
-|14-07|Dead Time Compensation Level|ExpressionLimit|All set-ups|FALSE|0|Uint8|
-|14-08|Amort. facteur gain|ExpressionLimit|All set-ups|TRUE|0|Uint8|
-|14-09|Dead Time Bias Current Level|ExpressionLimit|All set-ups|FALSE|0|Uint8|
-|**14-1* S f**|**ecteur On/off**||||||
-|14-10|Panne secteur|[0] Pas de fonction|All set-ups|FALSE|-|Uint8|
-|14-11|Tension secteur si panne secteur|ExpressionLimit|All set-ups|TRUE|0|Uint16|
-|14-12|Fonct.sur désiqui.réseau|[0] Alarme|1 set-up|TRUE|-|Uint8|
-|14-15|Kin. Back-up Trip Recovery Level|ExpressionLimit|All set-ups|TRUE|-3|Uint32|
-|**14-2* Reset Functions**|||||||
-|14-20|Mode reset|[0] Reset manuel|All set-ups|TRUE|-|Uint8|
-|14-21|Temps reset auto.|10 s|All set-ups|TRUE|0|Uint16|
-|14-22|Mod. exploitation|[0] Fonction. normal|1 set-up|TRUE|-|Uint8|
-|14-24|Délais Al./Limit.C|60 s|All set-ups|TRUE|0|Uint8|
-|14-25|Délais Al./C.limit ?|60 s|All set-ups|TRUE|0|Uint8|
-|14-27|Action en U limit.|[1] Avertissement|All set-ups|TRUE|-|Uint8|
-|14-28|Réglages production|[0] Aucune action|1 set-up|FALSE|-|Uint8|
-|14-29|Code service|0 N/A|1 set-up|TRUE|0|Uint32|
-|**14-3* Ctrl I lim. courant**|||||||
-|14-30|Ctrl.I limite, Gain P|100 %|All set-ups|TRUE|0|Uint16|
-|14-31|Ctrl.I limite, tps Intég.|0.020 s|All set-ups|TRUE|-3|Uint16|
-|14-32|Ctrl.I limite, tps filtre|5 ms|All set-ups|TRUE|-4|Uint16|
-|**14-4* Energy Optimising**|||||||
-|14-40|Niveau VT|66 %|All set-ups|FALSE|0|Uint8|
-|14-41|Magnétisation AEO minimale|66 %|All set-ups|FALSE|0|Uint8|
-|14-44|d-axis current optimization for IPM|100 %|All set-ups|TRUE|0|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁ-cation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>14-0* Commut.onduleur</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-01</td><td>Fréq. commut.</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-03</td><td>Surmodulation</td><td>[1] Actif</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-07</td><td>Dead Time Compensation Level</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>14-08</td><td>Amort. facteur gain</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>14-09</td><td>Dead Time Bias Current Level</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>14-1* Secteur On/oﬀ</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-10</td><td>Panne secteur</td><td>[0] Pas de fonction</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-11</td><td>Tension secteur si panne secteur</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>14-12</td><td>Fonct.sur désiqui.réseau</td><td>[0] Alarme</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-15</td><td>Kin. Back-up Trip Recovery Level</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>14-2* Reset Functions</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-20</td><td>Mode reset</td><td>[0] Reset manuel</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-21</td><td>Temps reset auto.</td><td>10 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>14-22</td><td>Mod. exploitation</td><td>[0] Fonction. normal</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-24</td><td>Délais Al./Limit.C</td><td>60 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>14-25</td><td>Délais Al./C.limit ?</td><td>60 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>14-27</td><td>Action en U limit.</td><td>[1] Avertissement</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-28</td><td>Réglages production</td><td>[0] Aucune action</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-29</td><td>Code service</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td colspan="3"><strong>14-3* Ctrl I lim. courant</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-30</td><td>Ctrl.I limite, Gain P</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>14-31</td><td>Ctrl.I limite, tps Intég.</td><td>0.020 s</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td>14-32</td><td>Ctrl.I limite, tps ﬁltre</td><td>5 ms</td><td>All set-ups</td><td>TRUE</td><td>-4</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>14-4* Energy Optimising</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-40</td><td>Niveau VT</td><td>66 %</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>14-41</td><td>Magnétisation AEO minimale</td><td>66 %</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>14-44</td><td>d-axis current optimization for IPM</td><td>100 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+</table>
+</div>
 
 <span id="page-127"></span>
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modifi-**<br>**cation en**<br>**cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**14-5* Environnement**|||||||
-|14-50|Filtre RFI|[2] Grid Type|1 set-up|FALSE|-|Uint8|
-|14-51|Compensation bus CC|[1] Actif|All set-ups|FALSE|-|Uint8|
-|14-52|Contrôle ventil|[8] Variable-speed<br>mode|1 set-up|TRUE|-|Uint8|
-|14-55|Filtre de sortie|[0] Pas de filtre|1 set-up|FALSE|-|Uint8|
-|**14-6* Déclasst auto**|||||||
-|14-61|Fonct. en surcharge onduleur|[0] Arrêt|All set-ups|TRUE|-|Uint8|
-|14-63|Fréq. commutat° min.|[2] 2,0 kHz|1 set-up|FALSE|-|Uint8|
-|14-64|Dead Time Compensation Zero Current Level|[0] Désactivé|All set-ups|FALSE|-|Uint8|
-|14-65|Speed Derate Dead Time Compensation|ExpressionLimit|All set-ups|FALSE|0|Uint16|
-|**14-8* Options**|||||||
-|14-89|Option Detection|[0] Protect Option<br>Config.|1 set-up|TRUE|-|Uint8|
-|**14-9* Fault Settings**|||||||
-|14-90|Niveau panne|[3] Alarme verr.|All set-ups|TRUE|-|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁ-cation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>14-5* Environnement</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-50</td><td>Filtre RFI</td><td>[2] Grid Type</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-51</td><td>Compensation bus CC</td><td>[1] Actif</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-52</td><td>Contrôle ventil</td><td>[8] Variable-speed mode</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-55</td><td>Filtre de sortie</td><td>[0] Pas de ﬁltre</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>14-6* Déclasst auto</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-61</td><td>Fonct. en surcharge onduleur</td><td>[0] Arrêt</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-63</td><td>Fréq. commutat° min.</td><td>[2] 2,0 kHz</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-64</td><td>Dead Time Compensation Zero Current Level</td><td>[0] Désactivé</td><td>All set-ups</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>14-65</td><td>Speed Derate Dead Time Compensation</td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="3"><strong>14-8* Options</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-89</td><td>Option Detection</td><td>[0] Protect Option Conﬁg.</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>14-9* Fault Settings</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14-90</td><td>Niveau panne</td><td>[3] Alarme verr.</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+</table>
+</div>
 
 ### 5.2.15 15- Info.variateur
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**15-0* Données exploit.**|||||||
-|15-00|Heures mises ss tension|0 h|1 set-up|TRUE|74|Uint32|
-|15-01|Heures fonction.|0 h|1 set-up|TRUE|74|Uint32|
-|15-02|Compteur kWh|0 kWh|1 set-up|TRUE|75|Uint32|
-|15-03|Mise sous tension|0 N/A|1 set-up|TRUE|0|Uint32|
-|15-04|Surtemp.|0 N/A|1 set-up|TRUE|0|Uint16|
-|15-05|Surtension|0 N/A|1 set-up|TRUE|0|Uint16|
-|15-06|Reset comp. kWh|[0] Pas de reset|1 set-up|TRUE|-|Uint8|
-|15-07|Reset compt. heures de fonction.|[0] Pas de reset|1 set-up|TRUE|-|Uint8|
-|**15-3* Journal alarme**|||||||
-|15-30|Journal alarme : code|0 N/A|1 set-up|TRUE|0|Uint8|
-|15-31|Journal alarme : valeur|0 N/A|1 set-up|TRUE|0|Int16|
-|**15-4* D i**|**rive Identification**||||||
-|15-40|Type. FC|0 N/A|1 set-up|FALSE|0|VisStr[7]|
-|15-41|Partie puiss.|0 N/A|1 set-up|FALSE|0|VisStr[20]|
-|15-42|Tension|0 N/A|1 set-up|FALSE|0|VisStr[20]|
-|15-43|Version logiciel|0 N/A|1 set-up|FALSE|0|VisStr[20]|
-|15-44|Compo.code cde|0 N/A|1 set-up|FALSE|0|VisStr[41]|
-|15-45|Code composé var|0 N/A|All set-ups|FALSE|0|VisStr[40]|
-|15-46|Code variateur|0 N/A|1 set-up|FALSE|0|VisStr[9]|
-|15-48|Version LCP|0 N/A|1 set-up|FALSE|0|VisStr[21]|
-|15-49|N°logic.carte ctrl.|0 N/A|1 set-up|FALSE|0|VisStr[21]|
-|15-50|N°logic.carte puis|0 N/A|1 set-up|FALSE|0|VisStr[21]|
-|15-51|N° série variateur|0 N/A|1 set-up|FALSE|0|VisStr[13]|
-|15-52|Informations OEM|0 N/A|1 set-up|FALSE|0|VisStr[40]|
-|15-53|N° série carte puissance|0 N/A|1 set-up|FALSE|0|VisStr[21]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>15-0* Données exploit.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15-00</td><td>Heures mises ss tension</td><td></td><td>0 h</td><td>1 set-up</td><td>TRUE</td><td>74</td><td>Uint32</td></tr>
+<tr><td>15-01</td><td>Heures fonction.</td><td></td><td>0 h</td><td>1 set-up</td><td>TRUE</td><td>74</td><td>Uint32</td></tr>
+<tr><td>15-02</td><td>Compteur kWh</td><td></td><td>0 kWh</td><td>1 set-up</td><td>TRUE</td><td>75</td><td>Uint32</td></tr>
+<tr><td>15-03</td><td>Mise sous tension</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>15-04</td><td>Surtemp.</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>15-05</td><td>Surtension</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>15-06</td><td>Reset comp. kWh</td><td></td><td>[0] Pas de reset</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>15-07</td><td>Reset compt. heures de fonction.</td><td></td><td>[0] Pas de reset</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>15-3* Journal alarme</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15-30</td><td>Journal alarme : code</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>15-31</td><td>Journal alarme : valeur</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td colspan="2"><strong>15-4* Drive Identiﬁcation</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15-40</td><td>Type. FC</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[7]</td></tr>
+<tr><td>15-41</td><td>Partie puiss.</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[20]</td></tr>
+<tr><td>15-42</td><td>Tension</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[20]</td></tr>
+<tr><td>15-43</td><td>Version logiciel</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[20]</td></tr>
+<tr><td>15-44</td><td>Compo.code cde</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[41]</td></tr>
+<tr><td>15-45</td><td>Code composé var</td><td></td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>VisStr[40]</td></tr>
+<tr><td>15-46</td><td>Code variateur</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[9]</td></tr>
+<tr><td>15-48</td><td>Version LCP</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[21]</td></tr>
+<tr><td>15-49</td><td>N°logic.carte ctrl.</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[21]</td></tr>
+<tr><td>15-50</td><td>N°logic.carte puis</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[21]</td></tr>
+<tr><td>15-51</td><td>N° série variateur</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[13]</td></tr>
+<tr><td>15-52</td><td>Informations OEM</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[40]</td></tr>
+<tr><td>15-53</td><td>N° série carte puissance</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[21]</td></tr>
+</table>
+</div>
 
 <span id="page-128"></span>
 
 #### Listes des paramètres
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|15-57|Version fichier|0 N/A|1 set-up|FALSE|0|Uint8|
-|15-59|Nom du fichier|0 N/A|1 set-up|FALSE|0|VisStr[16]|
-|**15-6* I**|**dentif.Option**||||||
-|15-60|Option montée|ExpressionLimit|All set-ups|FALSE|0|VisStr[30]|
-|15-61|Version logicielle option|ExpressionLimit|All set-ups|FALSE|0|VisStr[20]|
-|15-70|Option A|0 N/A|All set-ups|FALSE|0|VisStr[30]|
-|15-71|Vers.logic.option A|0 N/A|All set-ups|FALSE|0|VisStr[20]|
-|**15-9* Parameter Info**|||||||
-|15-92|Paramètres définis|0 N/A|1 set-up|TRUE|0|Uint16|
-|15-97|Type application|0 N/A|1 set-up|TRUE|0|Uint32|
-|15-98|Type.VAR.|0 N/A|1 set-up|FALSE|0|VisStr[56]|
-|15-99|Métadonnées param.?|0 N/A|1 set-up|FALSE|0|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>15-57</td><td>Version ﬁchier</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>15-59</td><td>Nom du ﬁchier</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[16]</td></tr>
+<tr><td colspan="2"><strong>15-6* Identif.Option</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15-60</td><td>Option montée</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>VisStr[30]</td></tr>
+<tr><td>15-61</td><td>Version logicielle option</td><td></td><td>ExpressionLimit</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>VisStr[20]</td></tr>
+<tr><td>15-70</td><td>Option A</td><td></td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>VisStr[30]</td></tr>
+<tr><td>15-71</td><td>Vers.logic.option A</td><td></td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>VisStr[20]</td></tr>
+<tr><td colspan="2"><strong>15-9* Parameter Info</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15-92</td><td>Paramètres déﬁnis</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>15-97</td><td>Type application</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>15-98</td><td>Type.VAR.</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>VisStr[56]</td></tr>
+<tr><td>15-99</td><td>Métadonnées param.?</td><td></td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>Uint16</td></tr>
+</table>
+</div>
 
 ### 5.2.16 16- Lecture données
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**16-0* État général**|||||||
-|16-00|Mot contrôle|0 N/A|1 set-up|TRUE|0|Uint16|
-|16-01|Réf. [unité]|0 ReferenceFeedbackUnit|1 set-up|TRUE|-3|Int32|
-|16-02|Réf. %|0 %|1 set-up|TRUE|-1|Int16|
-|16-03|Mot état [binaire]|0 N/A|1 set-up|TRUE|0|Uint16|
-|16-05|Valeur réelle princ. [%]|0 %|1 set-up|TRUE|-2|Int16|
-|16-09|Lect.paramétr.|0 CustomReadoutUnit|1 set-up|TRUE|-2|Int32|
-|**16-1***|**Motor Status**||||||
-|16-10|Puissance moteur [kW]|0 kW|1 set-up|TRUE|-3|Uint32|
-|16-11|Puissance moteur[CV]|0 hp|1 set-up|TRUE|-3|Uint32|
-|16-12|Tension moteur|0 V|1 set-up|TRUE|-1|Uint32|
-|16-13|Fréquence moteur|0 Hz|1 set-up|TRUE|-1|Uint32|
-|16-14|Courant moteur|0 A|1 set-up|TRUE|-2|Uint16|
-|16-15|Fréquence [%]|0 %|1 set-up|TRUE|-1|Uint16|
-|16-16|Couple [Nm]|0 Nm|All set-ups|FALSE|-1|Int32|
-|16-17|Vitesse moteur [tr/min]|0 RPM|All set-ups|FALSE|67|Int32|
-|16-18|Thermique moteur|0 %|1 set-up|TRUE|0|Uint8|
-|16-20|Angle moteur|0 N/A|All set-ups|TRUE|0|Uint16|
-|16-22|Couple [%]|0 %|All set-ups|FALSE|0|Int16|
-|**16-3* Drive Status**|||||||
-|16-30|Tension DC Bus|0 V|1 set-up|TRUE|0|Uint32|
-|16-33|Puis.Frein. /2 min|0 kW|All set-ups|FALSE|0|Uint32|
-|16-34|Temp. radiateur|0 °C|1 set-up|TRUE|100|Int8|
-|16-35|Thermique onduleur|0 %|1 set-up|TRUE|0|Uint8|
-|16-36|InomVLT|0 A|1 set-up|TRUE|-2|Uint16|
-|16-37|ImaxVLT|0 A|1 set-up|TRUE|-2|Uint16|
-|16-38|Etat ctrl log avancé|0 N/A|1 set-up|TRUE|0|Uint8|
-|16-39|Temp. carte ctrl.|0 °C|All set-ups|FALSE|100|Uint16|
-|**16-5* Ref. & Feedb.**|||||||
-|16-50|Réf.externe|0 %|1 set-up|TRUE|-1|Int16|
-|16-52|Signal de retour [Unité]|0 ProcessCtrlUnit|1 set-up|TRUE|-3|Int32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>16-0* État général</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16-00</td><td>Mot contrôle</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>16-01</td><td>Réf. [unité]</td><td></td><td>0 ReferenceFeedbackUnit</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>16-02</td><td>Réf. %</td><td></td><td>0 %</td><td>1 set-up</td><td>TRUE</td><td>-1</td><td>Int16</td></tr>
+<tr><td>16-03</td><td>Mot état [binaire]</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>16-05</td><td>Valeur réelle princ. [%]</td><td></td><td>0 %</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Int16</td></tr>
+<tr><td>16-09</td><td>Lect.paramétr.</td><td></td><td>0 CustomReadoutUnit</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Int32</td></tr>
+<tr><td colspan="2"><strong>16-1* Motor Status</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16-10</td><td>Puissance moteur [kW]</td><td></td><td>0 kW</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Uint32</td></tr>
+<tr><td>16-11</td><td>Puissance moteur[CV]</td><td></td><td>0 hp</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Uint32</td></tr>
+<tr><td>16-12</td><td>Tension moteur</td><td></td><td>0 V</td><td>1 set-up</td><td>TRUE</td><td>-1</td><td>Uint32</td></tr>
+<tr><td>16-13</td><td>Fréquence moteur</td><td></td><td>0 Hz</td><td>1 set-up</td><td>TRUE</td><td>-1</td><td>Uint32</td></tr>
+<tr><td>16-14</td><td>Courant moteur</td><td></td><td>0 A</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>16-15</td><td>Fréquence [%]</td><td></td><td>0 %</td><td>1 set-up</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>16-16</td><td>Couple [Nm]</td><td></td><td>0 Nm</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Int32</td></tr>
+<tr><td>16-17</td><td>Vitesse moteur [tr/min]</td><td></td><td>0 RPM</td><td>All set-ups</td><td>FALSE</td><td>67</td><td>Int32</td></tr>
+<tr><td>16-18</td><td>Thermique moteur</td><td></td><td>0 %</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>16-20</td><td>Angle moteur</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>16-22</td><td>Couple [%]</td><td></td><td>0 %</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Int16</td></tr>
+<tr><td colspan="2"><strong>16-3* Drive Status</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16-30</td><td>Tension DC Bus</td><td></td><td>0 V</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-33</td><td>Puis.Frein. /2 min</td><td></td><td>0 kW</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-34</td><td>Temp. radiateur</td><td></td><td>0 °C</td><td>1 set-up</td><td>TRUE</td><td>100</td><td>Int8</td></tr>
+<tr><td>16-35</td><td>Thermique onduleur</td><td></td><td>0 %</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>16-36</td><td>InomVLT</td><td></td><td>0 A</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>16-37</td><td>ImaxVLT</td><td></td><td>0 A</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>16-38</td><td>Etat ctrl log avancé</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>16-39</td><td>Temp. carte ctrl.</td><td></td><td>0 °C</td><td>All set-ups</td><td>FALSE</td><td>100</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>16-5* Ref. &amp; Feedb.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16-50</td><td>Réf.externe</td><td></td><td>0 %</td><td>1 set-up</td><td>TRUE</td><td>-1</td><td>Int16</td></tr>
+<tr><td>16-52</td><td>Signal de retour [Unité]</td><td></td><td>0 ProcessCtrlUnit</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+</table>
+</div>
 
 <span id="page-129"></span>
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|16-53|Référence pot. dig.|0 N/A|All set-ups|FALSE|-2|Int16|
-|16-57|Feedback [RPM]|0 RPM|All set-ups|FALSE|67|Int32|
-|**16-6* Inputs & Outputs**|||||||
-|16-60|Entrée dig.|0 N/A|1 set-up|TRUE|0|Uint16|
-|16-61|Régl.commut.born.53|ExpressionLimit|1 set-up|TRUE|-|Uint8|
-|16-62|Entrée ANA 53|1 N/A|1 set-up|TRUE|-2|Uint16|
-|16-63|Régl.commut.born.54|ExpressionLimit|1 set-up|TRUE|-|Uint8|
-|16-64|Entrée ANA 54|1 N/A|1 set-up|TRUE|-2|Uint16|
-|16-65|Sortie ANA 42 [ma]|0 mA|1 set-up|TRUE|-2|Uint16|
-|16-66|Sortie digitale [bin]|0 N/A|1 set-up|TRUE|0|VisStr[5]|
-|16-67|Fréqu. entrée #29 [Hz]|0 N/A|All set-ups|FALSE|0|Int32|
-|16-68|Fréqu. entrée #33 [Hz]|0 N/A|All set-ups|FALSE|0|Int32|
-|16-69|Sortie impulsions 27 [Hz]|0 N/A|All set-ups|FALSE|0|Int32|
-|16-71|Sortie relais [bin]|0 N/A|1 set-up|TRUE|0|Uint16|
-|16-72|Compteur A|0 N/A|1 set-up|TRUE|0|Int16|
-|16-73|Compteur B|0 N/A|1 set-up|TRUE|0|Int16|
-|16-74|Compteur stop précis|0 N/A|All set-ups|TRUE|0|Uint32|
-|**16-8* Fieldbus & FC Port**|||||||
-|16-80|Mot ctrl.1 bus|0 N/A|1 set-up|TRUE|0|Uint16|
-|16-82|Réf.1 port bus|0 N/A|1 set-up|TRUE|0|Int16|
-|16-84|Impulsion démarrage|0 N/A|1 set-up|TRUE|0|Uint16|
-|16-85|Mot ctrl.1 port FC|1084 N/A|1 set-up|FALSE|0|uint16|
-|16-86|Réf.1 port FC|0 N/A|1 set-up|TRUE|0|Int16|
-|**16-9* fi**|**Affich. diagnostics**||||||
-|16-90|Mot d'alarme|0 N/A|1 set-up|TRUE|0|Uint32|
-|16-91|Mot d'alarme 2|0 N/A|1 set-up|TRUE|0|Uint32|
-|16-92|Mot avertis.|0 N/A|1 set-up|TRUE|0|Uint32|
-|16-93|Mot d'avertissement 2|0 N/A|1 set-up|TRUE|0|Uint32|
-|16-94|Mot état élargi|0 N/A|1 set-up|TRUE|0|Uint32|
-|16-95|Mot état élargi 2|0 N/A|1 set-up|TRUE|0|Uint32|
-|16-97|Alarm Word 3|0 N/A|1 set-up|TRUE|0|Uint32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>16-53</td><td>Référence pot. dig.</td><td></td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>-2</td><td>Int16</td></tr>
+<tr><td>16-57</td><td>Feedback [RPM]</td><td></td><td>0 RPM</td><td>All set-ups</td><td>FALSE</td><td>67</td><td>Int32</td></tr>
+<tr><td colspan="2"><strong>16-6* Inputs &amp; Outputs</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16-60</td><td>Entrée dig.</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>16-61</td><td>Régl.commut.born.53</td><td></td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>16-62</td><td>Entrée ANA 53</td><td></td><td>1 N/A</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>16-63</td><td>Régl.commut.born.54</td><td></td><td>ExpressionLimit</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>16-64</td><td>Entrée ANA 54</td><td></td><td>1 N/A</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>16-65</td><td>Sortie ANA 42 [ma]</td><td></td><td>0 mA</td><td>1 set-up</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>16-66</td><td>Sortie digitale [bin]</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>VisStr[5]</td></tr>
+<tr><td>16-67</td><td>Fréqu. entrée #29 [Hz]</td><td></td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Int32</td></tr>
+<tr><td>16-68</td><td>Fréqu. entrée #33 [Hz]</td><td></td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Int32</td></tr>
+<tr><td>16-69</td><td>Sortie impulsions 27 [Hz]</td><td></td><td>0 N/A</td><td>All set-ups</td><td>FALSE</td><td>0</td><td>Int32</td></tr>
+<tr><td>16-71</td><td>Sortie relais [bin]</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>16-72</td><td>Compteur A</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>16-73</td><td>Compteur B</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>16-74</td><td>Compteur stop précis</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td colspan="2"><strong>16-8* Fieldbus &amp; FC Port</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16-80</td><td>Mot ctrl.1 bus</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>16-82</td><td>Réf.1 port bus</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td>16-84</td><td>Impulsion démarrage</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>16-85</td><td>Mot ctrl.1 port FC</td><td></td><td>1084 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>uint16</td></tr>
+<tr><td>16-86</td><td>Réf.1 port FC</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int16</td></tr>
+<tr><td colspan="2"><strong>16-9* Aﬃch. diagnostics</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16-90</td><td>Mot d'alarme</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-91</td><td>Mot d'alarme 2</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-92</td><td>Mot avertis.</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-93</td><td>Mot d'avertissement 2</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-94</td><td>Mot état élargi</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-95</td><td>Mot état élargi 2</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>16-97</td><td>Alarm Word 3</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+</table>
+</div>
 
 ### 5.2.17 18- Lecture données 2
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**18-9* PID Readouts**|||||||
-|18-90|PID proc./Erreur|0 %|All set-ups|FALSE|-1|Int16|
-|18-91|PID proc./Sortie|0 %|All set-ups|FALSE|-1|Int16|
-|18-92|PID proc./Sortie lim. verr.|0 %|All set-ups|FALSE|-1|Int16|
-|18-93|PID proc./Sortie à l'éch. gain|0 %|All set-ups|FALSE|-1|Int16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>18-9* PID Readouts</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>18-90</td><td>PID proc./Erreur</td><td></td><td>0 %</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Int16</td></tr>
+<tr><td>18-91</td><td>PID proc./Sortie</td><td></td><td>0 %</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Int16</td></tr>
+<tr><td>18-92</td><td>PID proc./Sortie lim. verr.</td><td></td><td>0 %</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Int16</td></tr>
+<tr><td>18-93</td><td>PID proc./Sortie à l'éch. gain</td><td></td><td>0 %</td><td>All set-ups</td><td>FALSE</td><td>-1</td><td>Int16</td></tr>
+</table>
+</div>
 
 <span id="page-130"></span>
 
 ### 5.2.18 21- Boucl.fermée ét.
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**21-0* Ext. CL Autotuning**|||||||
-|21-09|Régl. auto PID|[0] Désactivé|All set-ups|TRUE|-|Uint8|
-|**21-1* Ext. CL 1 Ref./Fb.**|||||||
-|21-11|Référence min. ext. 1|0 ExtPID1Unit|All set-ups|TRUE|-3|Int32|
-|21-12|Référence max. ext. 1|100 ExtPID1Unit|All set-ups|TRUE|-3|Int32|
-|21-13|Source référence ext. 1|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|21-14|Source retour ext. 1|[0] Pas de fonction|All set-ups|TRUE|-|Uint8|
-|21-15|Consigne ext. 1|0 ExtPID1Unit|All set-ups|TRUE|-3|Int32|
-|21-17|Réf. ext. 1 [unité]|0 ExtPID1Unit|All set-ups|TRUE|-3|Int32|
-|21-18|Retour ext. 1 [unité]|0 ExtPID1Unit|All set-ups|TRUE|-3|Int32|
-|21-19|Sortie ext. 1 [%]|0 %|All set-ups|TRUE|0|Int32|
-|**21-2* Ext. CL 1 PID**|||||||
-|21-20|Contrôle normal/inverse ext 1|[0] Normal|All set-ups|TRUE|-|Uint8|
-|21-21|Gain proportionnel ext 1|0.01 N/A|All set-ups|TRUE|-2|Uint16|
-|21-22|Tps intégral ext. 1|10000 s|All set-ups|TRUE|-2|Uint32|
-|21-23|Temps de dérivée ext. 1|0 s|All set-ups|TRUE|-2|Uint16|
-|21-24|Limit.gain.D ext. 1|5 N/A|All set-ups|TRUE|-1|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>21-0* Ext. CL Autotuning</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>21-09</td><td>Régl. auto PID</td><td></td><td>[0] Désactivé</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>21-1* Ext. CL 1 Ref./Fb.</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>21-11</td><td>Référence min. ext. 1</td><td></td><td>0 ExtPID1Unit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>21-12</td><td>Référence max. ext. 1</td><td></td><td>100 ExtPID1Unit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>21-13</td><td>Source référence ext. 1</td><td></td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>21-14</td><td>Source retour ext. 1</td><td></td><td>[0] Pas de fonction</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>21-15</td><td>Consigne ext. 1</td><td></td><td>0 ExtPID1Unit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>21-17</td><td>Réf. ext. 1 [unité]</td><td></td><td>0 ExtPID1Unit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>21-18</td><td>Retour ext. 1 [unité]</td><td></td><td>0 ExtPID1Unit</td><td>All set-ups</td><td>TRUE</td><td>-3</td><td>Int32</td></tr>
+<tr><td>21-19</td><td>Sortie ext. 1 [%]</td><td></td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int32</td></tr>
+<tr><td colspan="2"><strong>21-2* Ext. CL 1 PID</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>21-20</td><td>Contrôle normal/inverse ext 1</td><td></td><td>[0] Normal</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>21-21</td><td>Gain proportionnel ext 1</td><td></td><td>0.01 N/A</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>21-22</td><td>Tps intégral ext. 1</td><td></td><td>10000 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint32</td></tr>
+<tr><td>21-23</td><td>Temps de dérivée ext. 1</td><td></td><td>0 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>21-24</td><td>Limit.gain.D ext. 1</td><td></td><td>5 N/A</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+</table>
+</div>
 
 ### 5.2.19 22- Fonctions application
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**22-0* Divers**|||||||
-|22-02|Sleepmode CL Control Mode|[0] Normal|All set-ups|TRUE|-|Uint8|
-|**22-4***|**Mode veille**||||||
-|22-40|Tps de fct min.|10 s|All set-ups|TRUE|0|Uint16|
-|22-41|Tps de veille min.|10 s|All set-ups|TRUE|0|Uint16|
-|22-43|Vit. réveil [Hz]|10 N/A|All set-ups|TRUE|-1|Uint16|
-|22-44|Différence réf/ret. réveil|10 %|All set-ups|TRUE|0|Uint8|
-|22-45|Consign.surpres.|0 %|All set-ups|TRUE|0|Int8|
-|22-46|Tps surpression max.|60 s|All set-ups|TRUE|0|Uint16|
-|22-47|Vitesse veille [Hz]|0 N/A|All set-ups|TRUE|-1|Uint16|
-|22-48|Sleep Delay Time|0 s|All set-ups|TRUE|0|Uint16|
-|22-49|Wake-Up Delay Time|0 s|All set-ups|TRUE|0|Uint16|
-|**22-6* D**|**étect.courroi.cassée**||||||
-|22-60|Fonct.courroi.cassée|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|22-61|Coupl.courroi.cassée|10 %|All set-ups|TRUE|0|Uint8|
-|22-62|Retar.courroi.cassée|10 s|All set-ups|TRUE|0|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>22-0* Divers</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>22-02</td><td>Sleepmode CL Control Mode</td><td></td><td>[0] Normal</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>22-4* Mode veille</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>22-40</td><td>Tps de fct min.</td><td></td><td>10 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>22-41</td><td>Tps de veille min.</td><td></td><td>10 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>22-43</td><td>Vit. réveil [Hz]</td><td></td><td>10 N/A</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>22-44</td><td>Diﬀérence réf/ret. réveil</td><td></td><td>10 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>22-45</td><td>Consign.surpres.</td><td></td><td>0 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int8</td></tr>
+<tr><td>22-46</td><td>Tps surpression max.</td><td></td><td>60 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>22-47</td><td>Vitesse veille [Hz]</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint16</td></tr>
+<tr><td>22-48</td><td>Sleep Delay Time</td><td></td><td>0 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>22-49</td><td>Wake-Up Delay Time</td><td></td><td>0 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>22-6* Détect.courroi.cassée</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>22-60</td><td>Fonct.courroi.cassée</td><td></td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>22-61</td><td>Coupl.courroi.cassée</td><td></td><td>10 %</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint8</td></tr>
+<tr><td>22-62</td><td>Retar.courroi.cassée</td><td></td><td>10 s</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+</table>
+</div>
 
 <span id="page-131"></span>
 
 ### 5.2.20 30- Caract.particulières
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**30-2* Adv. Start Adjust**|||||||
-|30-20|High Starting Torque Time [s]|ExpressionLimit|All set-ups|TRUE|-2|Uint16|
-|30-21|High Starting Torque Current [%]|ExpressionLimit|All set-ups|TRUE|-1|Uint32|
-|30-22|Protec. rotor verr.|[0] Inactif|All set-ups|TRUE|-|Uint8|
-|30-23|Tps détect° rotor bloqué [s]|0.10 s|All set-ups|TRUE|-2|Uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>30-2* Adv. Start Adjust</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>30-20</td><td>High Starting Torque Time [s]</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint16</td></tr>
+<tr><td>30-21</td><td>High Starting Torque Current [%]</td><td>ExpressionLimit</td><td>All set-ups</td><td>TRUE</td><td>-1</td><td>Uint32</td></tr>
+<tr><td>30-22</td><td>Protec. rotor verr.</td><td>[0] Inactif</td><td>All set-ups</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>30-23</td><td>Tps détect° rotor bloqué [s]</td><td>0.10 s</td><td>All set-ups</td><td>TRUE</td><td>-2</td><td>Uint8</td></tr>
+</table>
+</div>
 
 ### 5.2.21 32- Réglages base MCO
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**32-1* User Unit**|||||||
-|32-11|Dénominateur unité utilisateur|1 N/A|1 set-up|FALSE|0|Uint32|
-|32-12|Numérateur unité utilisateur|1 N/A|1 set-up|FALSE|0|Uint32|
-|**32-6* PID**|||||||
-|32-67|Erreur de position maximale tolérée|2000000 N/A|1 set-up|TRUE|0|Uint32|
-|**32-8* V**|**elocity&Acceleration**||||||
-|32-80|Vitesse maximum (codeur)|1500 RPM|1 set-up|FALSE|67|Uint16|
-|32-81|Rampe la + courte|1000 ms|1 set-up|TRUE|-3|Uint32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>32-1* User Unit</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>32-11</td><td>Dénominateur unité utilisateur</td><td></td><td>1 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>Uint32</td></tr>
+<tr><td>32-12</td><td>Numérateur unité utilisateur</td><td></td><td>1 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>Uint32</td></tr>
+<tr><td colspan="2"><strong>32-6* PID</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>32-67</td><td>Erreur de position maximale tolérée</td><td></td><td>2000000 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint32</td></tr>
+<tr><td colspan="2"><strong>32-8* Velocity&amp;Acceleration</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>32-80</td><td>Vitesse maximum (codeur)</td><td></td><td>1500 RPM</td><td>1 set-up</td><td>FALSE</td><td>67</td><td>Uint16</td></tr>
+<tr><td>32-81</td><td>Rampe la + courte</td><td></td><td>1000 ms</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Uint32</td></tr>
+</table>
+</div>
 
 ### 5.2.22 33- Régl. MCO avancés
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**33-0* Home Motion**|||||||
-|33-00|Origine forcée|[0] Not forced|1 set-up|TRUE|-|Uint8|
-|33-01|Décalage point zéro depuis pos. origine|0 N/A|1 set-up|TRUE|0|Int32|
-|33-02|Rampe pour mvt origine|10 ms|1 set-up|TRUE|-3|Uint16|
-|33-03|Vitesse pour mvt origine|100 RPM|1 set-up|TRUE|67|Int16|
-|33-04|Comportement pendant mvt origine|[1] Arrière sans index|1 set-up|TRUE|-|Uint8|
-|**33-4* Limit Handling**|||||||
-|33-41|Lim. fin course logic. positive active|-500000 N/A|1 set-up|TRUE|0|Int32|
-|33-42|Limite fin de course logicielle positive|500000 N/A|1 set-up|TRUE|0|Int32|
-|33-43|Lim. fin course logic. négative active|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|33-44|Lim. fin course logic. positive active|[0] Inactif|1 set-up|TRUE|-|Uint8|
-|33-47|Taille fenêtre cible|0 N/A|1 set-up|TRUE|0|Uint16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>33-0* Home Motion</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>33-00</td><td>Origine forcée</td><td></td><td>[0] Not forced</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>33-01</td><td>Décalage point zéro depuis pos. origine</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int32</td></tr>
+<tr><td>33-02</td><td>Rampe pour mvt origine</td><td></td><td>10 ms</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>Uint16</td></tr>
+<tr><td>33-03</td><td>Vitesse pour mvt origine</td><td></td><td>100 RPM</td><td>1 set-up</td><td>TRUE</td><td>67</td><td>Int16</td></tr>
+<tr><td>33-04</td><td>Comportement pendant mvt origine</td><td></td><td>[1] Arrière sans index</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="2"><strong>33-4* Limit Handling</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>33-41</td><td>Lim. ﬁn course logic. positive active</td><td></td><td>-500000 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int32</td></tr>
+<tr><td>33-42</td><td>Limite ﬁn de course logicielle positive</td><td></td><td>500000 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Int32</td></tr>
+<tr><td>33-43</td><td>Lim. ﬁn course logic. négative active</td><td></td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>33-44</td><td>Lim. ﬁn course logic. positive active</td><td></td><td>[0] Inactif</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>Uint8</td></tr>
+<tr><td>33-47</td><td>Taille fenêtre cible</td><td></td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+</table>
+</div>
 
 <span id="page-132"></span>
 
 ### 5.2.23 34- Lect. données MCO
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**34-0* Par. écriture PCD**|||||||
-|34-01|Ecriture PCD 1 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-02|Ecriture PCD 2 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-03|Ecriture PCD 3 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-04|Ecriture PCD 4 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-05|Ecriture PCD 5 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-06|Ecriture PCD 6 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-07|Ecriture PCD 7 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-08|Ecriture PCD 8 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-09|Ecriture PCD 9 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-10|Ecriture PCD 10 sur MCO|0 N/A|All set-ups|TRUE|0|Uint16|
-|**34-2* Par. lecture PCD**|||||||
-|34-21|Lecture MCO par PCD 1|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-22|Lecture MCO par PCD 2|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-23|Lecture MCO par PCD 3|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-24|Lecture MCO par PCD 4|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-25|Lecture MCO par PCD 5|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-26|Lecture MCO par PCD 6|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-27|Lecture MCO par PCD 7|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-28|Lecture MCO par PCD 8|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-29|Lecture MCO par PCD 9|0 N/A|All set-ups|TRUE|0|Uint16|
-|34-30|Lecture MCO par PCD 10|0 N/A|All set-ups|TRUE|0|Uint16|
-|**34-5***|**Données de process**||||||
-|34-50|Position effective|0 N/A|All set-ups|TRUE|0|Int32|
-|34-56|Erreur de traînée|0 N/A|All set-ups|TRUE|0|Int32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="2"><strong>34-0* Par. écriture PCD</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>34-01</td><td>Ecriture PCD 1 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-02</td><td>Ecriture PCD 2 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-03</td><td>Ecriture PCD 3 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-04</td><td>Ecriture PCD 4 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-05</td><td>Ecriture PCD 5 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-06</td><td>Ecriture PCD 6 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-07</td><td>Ecriture PCD 7 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-08</td><td>Ecriture PCD 8 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-09</td><td>Ecriture PCD 9 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-10</td><td>Ecriture PCD 10 sur MCO</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>34-2* Par. lecture PCD</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>34-21</td><td>Lecture MCO par PCD 1</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-22</td><td>Lecture MCO par PCD 2</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-23</td><td>Lecture MCO par PCD 3</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-24</td><td>Lecture MCO par PCD 4</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-25</td><td>Lecture MCO par PCD 5</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-26</td><td>Lecture MCO par PCD 6</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-27</td><td>Lecture MCO par PCD 7</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-28</td><td>Lecture MCO par PCD 8</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-29</td><td>Lecture MCO par PCD 9</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td>34-30</td><td>Lecture MCO par PCD 10</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Uint16</td></tr>
+<tr><td colspan="2"><strong>34-5* Données de process</strong></td><td colspan="2"></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>34-50</td><td>Position eﬀective</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int32</td></tr>
+<tr><td>34-56</td><td>Erreur de traînée</td><td></td><td>0 N/A</td><td>All set-ups</td><td>TRUE</td><td>0</td><td>Int32</td></tr>
+</table>
+</div>
 
 <span id="page-133"></span>
 
 ### 5.2.24 37- Application Settings
 
-|**Numé**<br>**ro de**<br>**para**<br>**mètre**|**Description du paramètre**|**Valeur par défaut**|**4-setup**|**Modification**<br>**en cours de**<br>**fonction-**<br>**nement**|**Indice de**<br>**conversion**|**Type**|
-|---|---|---|---|---|---|---|
-|**37-0* ApplicationMode**|||||||
-|37-00|Application Mode|[0] Drive mode|1 set-up|FALSE|-|Uint8|
-|**37-1* Position Control**|||||||
-|37-01|Pos. Feedback Source|[0] 24V Encoder|1 set-up|FALSE|-|uint8|
-|37-02|Pos. Target|0 N/A|1 set-up|FALSE|0|Int32|
-|37-03|Pos. Type|[0] Absolute|1 set-up|FALSE|-|uint8|
-|37-04|Pos. Velocity|100 RPM|1 set-up|FALSE|67|uint16|
-|37-05|Pos. Ramp Up Time|5000 ms|1 set-up|FALSE|-3|uint32|
-|37-06|Pos. Ramp Down Time|5000 ms|1 set-up|FALSE|-3|uint32|
-|37-07|Pos. Auto Brake Ctrl|[1] Enable|1 set-up|TRUE|-|uint8|
-|37-08|Pos. Hold Delay|0 ms|1 set-up|TRUE|-3|uint32|
-|37-09|Pos. Coast Delay|200 ms|1 set-up|TRUE|-3|uint16|
-|37-10|Pos. Brake Delay|200 ms|1 set-up|TRUE|-3|uint16|
-|37-11|Pos. Brake Wear Limit|0 N/A|1 set-up|TRUE|0|uint32|
-|37-12|Pos. PID Anti Windup|[1] Enable|1 set-up|TRUE|-|uint8|
-|37-13|Pos. PID Output Clamp|1000 N/A|1 set-up|TRUE|0|uint16|
-|37-14|Pos. Ctrl. Source|[0] DI|1 set-up|TRUE|-|uint8|
-|37-15|Pos. Direction Block|[0] No Blocking|1 set-up|TRUE|-|uint8|
-|37-17|Pos. Ctrl Fault Behaviour|[0] Ramp Down&Brake|1 set-up|FALSE|-|uint8|
-|37-18|Pos. Ctrl Fault Reason|[0] No Fault|1 set-up|TRUE|-|uint8|
-|37-19|Pos. New Index|0 N/A|1 set-up|TRUE|0|uint8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numé ro de para mètre</strong></th><th><strong>Description du paramètre</strong></th><th><strong>Valeur par défaut</strong></th><th><strong>4-setup</strong></th><th><strong>Modiﬁcation en cours de fonction-nement</strong></th><th><strong>Indice de conversion</strong></th><th><strong>Type</strong></th></tr>
+<tr><td colspan="3"><strong>37-0* ApplicationMode</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>37-00</td><td>Application Mode</td><td>[0] Drive mode</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>Uint8</td></tr>
+<tr><td colspan="3"><strong>37-1* Position Control</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>37-01</td><td>Pos. Feedback Source</td><td>[0] 24V Encoder</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-02</td><td>Pos. Target</td><td>0 N/A</td><td>1 set-up</td><td>FALSE</td><td>0</td><td>Int32</td></tr>
+<tr><td>37-03</td><td>Pos. Type</td><td>[0] Absolute</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-04</td><td>Pos. Velocity</td><td>100 RPM</td><td>1 set-up</td><td>FALSE</td><td>67</td><td>uint16</td></tr>
+<tr><td>37-05</td><td>Pos. Ramp Up Time</td><td>5000 ms</td><td>1 set-up</td><td>FALSE</td><td>-3</td><td>uint32</td></tr>
+<tr><td>37-06</td><td>Pos. Ramp Down Time</td><td>5000 ms</td><td>1 set-up</td><td>FALSE</td><td>-3</td><td>uint32</td></tr>
+<tr><td>37-07</td><td>Pos. Auto Brake Ctrl</td><td>[1] Enable</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-08</td><td>Pos. Hold Delay</td><td>0 ms</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>uint32</td></tr>
+<tr><td>37-09</td><td>Pos. Coast Delay</td><td>200 ms</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>uint16</td></tr>
+<tr><td>37-10</td><td>Pos. Brake Delay</td><td>200 ms</td><td>1 set-up</td><td>TRUE</td><td>-3</td><td>uint16</td></tr>
+<tr><td>37-11</td><td>Pos. Brake Wear Limit</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>uint32</td></tr>
+<tr><td>37-12</td><td>Pos. PID Anti Windup</td><td>[1] Enable</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-13</td><td>Pos. PID Output Clamp</td><td>1000 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>uint16</td></tr>
+<tr><td>37-14</td><td>Pos. Ctrl. Source</td><td>[0] DI</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-15</td><td>Pos. Direction Block</td><td>[0] No Blocking</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-17</td><td>Pos. Ctrl Fault Behaviour</td><td>[0] Ramp Down&amp;Brake</td><td>1 set-up</td><td>FALSE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-18</td><td>Pos. Ctrl Fault Reason</td><td>[0] No Fault</td><td>1 set-up</td><td>TRUE</td><td>-</td><td>uint8</td></tr>
+<tr><td>37-19</td><td>Pos. New Index</td><td>0 N/A</td><td>1 set-up</td><td>TRUE</td><td>0</td><td>uint8</td></tr>
+</table>
+</div>
 
 <span id="page-134"></span>

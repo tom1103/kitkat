@@ -14,11 +14,13 @@ Le potentiomètre digital permet d’augmenter ou de diminuer la référence ré
 
 Ce paramètre affiche la contribution du potentiomètre digital à la référence réelle.
 
-|**Valeur par défaut :**|0,00|**Type de paramètre :**|Plage (-200,00-200,00)|
-|---|---|---|---|
-|**Numéro de**|1653|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|int16|**Type d’accès :**|Lecture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,00</td><td><strong>Type de paramètre :</strong></td><td>Plage (-200,00-200,00)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1653</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int16</td><td><strong>Type d’accès :</strong></td><td>Lecture</td></tr>
+</table>
+</div>
 
 ## 7.6.12.2 Commande du potentiomètre digital (indice de menu 5.13.2)
 
@@ -26,11 +28,13 @@ Ce paramètre affiche la contribution du potentiomètre digital à la référenc
 
 Saisir la taille d’incrément nécessaire pour augmenter/diminuer, sous forme de % de la vitesse de moteur synchrone ns. Si la fonction augmenter/diminuer est activée, la référence résultante augmente/diminue selon la quantité définie dans ce paramètre.
 
-|**Valeur par défaut :**|0,10|**Type de paramètre :**|Plage (0,01–200,00)|
-|---|---|---|---|
-|**Numéro de**|390|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|uint16|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,10</td><td><strong>Type de paramètre :</strong></td><td>Plage (0,01–200,00)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>390</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>uint16</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0184-14.png){width=701px}
 
@@ -40,50 +44,58 @@ Saisir la taille d’incrément nécessaire pour augmenter/diminuer, sous forme 
 
 Réinitialiser ou restaurer la référence du potentiomètre digital.
 
-|**Valeur par défaut :**|0 [Inactif]|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|392|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 [Inactif]</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>392</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre :
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Off|Réinitialise la référence du potentiomètre à 0 % après la mise sous|
-|||tension.|
-|1|On|Restaure la référence du potentiomètre la plus récente lors de la|
-|||mise sous tension.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Off</td><td>Réinitialise la référence du potentiomètre à 0 % après la mise sous tension.</td></tr>
+<tr><td>1</td><td>On</td><td>Restaure la référence du potentiomètre la plus récente lors de la mise sous tension.</td></tr>
+</table>
+</div>
 
 ### P 5.13.2.3 Limite maximale
 
 Définir la valeur maximale autorisée pour la référence résultante. Cela est recommandé si le potentiomètre digital est destiné à ajuster précisément la référence résultante.
 
-|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (-200-200)|
-|---|---|---|---|
-|**Numéro de**|393|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|int16|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100</td><td><strong>Type de paramètre :</strong></td><td>Plage (-200-200)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>393</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int16</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.13.2.4 limite minimale
 
 Définir la valeur minimale autorisée pour la référence résultante. Cela est recommandé si le potentiomètre digital est destiné à ajuster précisément la référence résultante.
 
-|**Valeur par défaut :**|-100|**Type de paramètre :**|Plage (-200-200)|
-|---|---|---|---|
-|**Numéro de**|394|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|int16|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>-100</td><td><strong>Type de paramètre :</strong></td><td>Plage (-200-200)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>394</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int16</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.13.2.5 Retard de rampe
 
 Saisir le retard requis à partir de l’activation de la fonction du potentiomètre digital jusqu’à ce que le variateur commence à accélérer jusqu’à la référence. Avec un retard de 0 ms, la réf. commence à monter dès que Augmenter/Diminuer est activé.
 
-|**Valeur par défaut :**|1000|**Type de paramètre :**|Plage (0–3600000)|
-|---|---|---|---|
-|**Numéro de**|395|**Unité :**|ms|
-|**paramètre :**||||
-|**Type de données :**|uint32|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1000</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–3600000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>395</td><td><strong>Unité :</strong></td><td>ms</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>uint32</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 <span id="page-186"></span>

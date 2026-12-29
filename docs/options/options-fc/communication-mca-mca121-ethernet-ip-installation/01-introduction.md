@@ -46,9 +46,12 @@ The original language of this guide is English.
 
 **Table 1: Document and Software Versions**
 
-|**Edition**|**Remarks**|**Software version**|
-|---|---|---|
-|AN304840617560, version 0701|New section on grounding Ethernet shield to<br>chassis added|7.00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th><th><strong>Software version</strong></th></tr>
+<tr><td>AN304840617560, version 0701</td><td>New section on grounding Ethernet shield to chassis added</td><td>7.00</td></tr>
+</table>
+</div>
 
 ## 1.5 Product Overview
 
@@ -102,10 +105,13 @@ To allow more space for Ethernet connectors, Danfoss provides several fixtures. 
 
 **Table 2: Code Numbers for Ethernet Fixtures**
 
-|**Enclosure sizes**|**Code numbers**|
-|---|---|
-|A5, B1, B2, C1, and C2|130B5436|
-|A4|130B5612|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Enclosure sizes</strong></th><th><strong>Code numbers</strong></th></tr>
+<tr><td>A5, B1, B2, C1, and C2</td><td>130B5436</td></tr>
+<tr><td>A4</td><td>130B5612</td></tr>
+</table>
+</div>
 
 ## 1.6 Approvals and Certifications
 

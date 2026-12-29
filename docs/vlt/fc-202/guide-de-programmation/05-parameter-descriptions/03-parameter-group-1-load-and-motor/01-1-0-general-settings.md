@@ -4,10 +4,13 @@ Define whether the drive operates in open or closed loop.
 
 ## 1-00 Configuration Mode
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be changed while the motor is running.
 
@@ -64,38 +67,53 @@ Use this parameter to configure the drive for either high or normal overload. Wh
 
 <span id="page-78"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|High torque|Allows up to 160% overtorque.||
-|[1]*|Normal torque|For oversized motor. Allows up to 110% overtorque.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>High torque</td><td>Allows up to 160% overtorque.</td></tr>
+<tr><td>[1]*</td><td>Normal torque</td><td>For oversized motor. Allows up to 110% overtorque.</td></tr>
+</table>
+</div>
 
 ## 1-05 Local Mode Configuration
 
-|**Default value:**|[0] Open loop|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Open loop</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select which application configuration mode (parameter 1-00 Configuration Mode), that is application control principle, to use when a local (LCP) reference is active. A local reference can be active only when parameter 3-13 Reference Site is set to [0] Linked to Hand/Auto or [2] Local. By default the local reference is active in hand-on mode only.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Open loop|This selection controls motor speed from 0 to maximum speed.|
-|[2]|As mode par. 1-00|This selection controls motor speed from minimum to maximum<br>reference.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Open loop</td><td>This selection controls motor speed from 0 to maximum speed.</td></tr>
+<tr><td>[2]</td><td>As mode par. 1-00</td><td>This selection controls motor speed from minimum to maximum reference.</td></tr>
+</table>
+</div>
 
 ## 1-06 Clockwise Direction
 
-|**Default value:**|[0] Normal|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Normal</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
 This parameter defines the term clockwise corresponding to the LCP direction arrow. Used for easy change of direction of shaft rotation without swapping motor wires.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Normal|The motor shaft turns in clockwise direction when the drive is<br>connected U⇨U, V⇨V, and W⇨W to the motor.|
-|[1]|Inverse|The motor shaft turns in counterclockwise direction when the<br>drive is connected U⇨U, V⇨V, and W⇨W to the motor.|
-|[2]|Inverse all|Inverts motor direction, feedback direction, and angle offset on<br>PM motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Normal</td><td>The motor shaft turns in clockwise direction when the drive is connected U⇨U, V⇨V, and W⇨W to the motor.</td></tr>
+<tr><td>[1]</td><td>Inverse</td><td>The motor shaft turns in counterclockwise direction when the drive is connected U⇨U, V⇨V, and W⇨W to the motor.</td></tr>
+<tr><td>[2]</td><td>Inverse all</td><td>Inverts motor direction, feedback direction, and angle offset on PM motor.</td></tr>
+</table>
+</div>

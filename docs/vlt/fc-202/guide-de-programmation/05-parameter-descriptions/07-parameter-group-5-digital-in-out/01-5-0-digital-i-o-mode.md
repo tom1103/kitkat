@@ -4,37 +4,59 @@ Parameters for configuring the input and output using NPN and PNP.
 
 ## 5-00 Digital I/O Mode
 
-|**Default value:**|[0] PNP - Active at 24V|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] PNP - Active at 24V</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** Perform a power cycle to activate the parameter once it has been changed.
 
 Digital inputs and programmed digital outputs are preprogrammable for operation either in PNP or NPN systems.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|PNP - Active at 24V|Action on positive directional pulses (0). PNP systems are pulled<br>down to GND.|
-|[1]|NPN - Active at 0V|Action on negative directional pulses (1). NPN systems are pulled<br>up to +24 V, internally in the drive.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>PNP - Active at 24V</td><td>Action on positive directional pulses (0). PNP systems are pulled down to GND.</td></tr>
+<tr><td>[1]</td><td>NPN - Active at 0V</td><td>Action on negative directional pulses (1). NPN systems are pulled up to +24 V, internally in the drive.</td></tr>
+</table>
+</div>
 
 ## 5-01 Terminal 27 Mode
 
-|**Default value:**<br>[0] Input|**Parameter type:**|Option|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Input</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-142"></span>
 
-|**Setup:**|All setups|**Converison index:**|–|
-|---|---|---|---|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Input|Defines terminal 27 as a digital|input.|
-|[1]|Output|Defines terminal 27 as a digital|output.|
-|**5-02 Terminal 29**|**Mode**|||
-|**Default value:**|[0] Input|**Parameter type:**|Option|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Input|Defines terminal 29 as a digital|input.|
-|[1]|Output|Defines terminal 29 as a digital|output.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Converison index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]* Input</td><td>Defines terminal 27 as a digital input.</td></tr>
+<tr><td>[1] Output</td><td>Defines terminal 27 as a digital output.</td></tr>
+<tr><td><strong>5-02 Terminal 29 Mode</strong></td><td></td></tr>
+<tr><td><strong>Default value:</strong> [0] Input</td><td><strong>Parameter type:</strong> Option</td></tr>
+<tr><td><strong>Setup:</strong> All setups</td><td><strong>Conversion index:</strong> –</td></tr>
+<tr><td><strong>Data type:</strong> Uint8</td><td><strong>Change during operation:</strong> True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Input</td><td>Defines terminal 29 as a digital input.</td></tr>
+<tr><td>[1]</td><td>Output</td><td>Defines terminal 29 as a digital output.</td></tr>
+</table>
+</div>

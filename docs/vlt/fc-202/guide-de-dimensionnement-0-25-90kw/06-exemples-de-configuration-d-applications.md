@@ -44,17 +44,16 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Tableau 6.7 Ordre de marche/arrêt avec verrouillage externe**
 
-||||**Paramètres<br>**||
-|---|---|---|---|---|
-|FC||.10|**Fonction**|**Réglage**|
-|+24 V<br>+24 V<br>D IN|12<br>13<br>18|130BB681|Paramétre 5-10<br>Terminal 18<br>Digital Input|[8]<br>Démarrage*|
-|D IN|19||Paramétre 5-12|[7] Verrouillage|
-|COM|20||Terminal 27|ext.|
-|D IN|27||Digital Input||
-|D IN<br>|29<br>||* = valeur par défaut||
-|D IN<br>D IN<br>D IN<br>+10 V<br>A IN<br>A IN|32<br>33<br>37<br>50<br>53<br>54||**Remarques/com**<br>Si leparamétre 5<br>Digital Inputest<br>Inactif, aucun ca<br>requis sur la bor<br>D IN 37 est une|**mentaires :**<br>-12 Terminal 27<br>réglé sur[0]<br>valier n'est<br>ne 27.<br>option.|
-|COM<br>A OUT|55<br>42||||
-|COM<br>R1<br>R2|39<br>01<br>02<br>03<br>04<br>05<br>06||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="5">FC 130BB681.10 +24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>A IN 53<br>A IN 54<br>COM 55<br>A OUT 42<br>COM 39<br>01<br>R1 02<br>03<br>04<br>R2 05<br>06</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramétre 5-10 Terminal 18 Digital Input</td><td>[8] Démarrage*</td></tr>
+<tr><td>Paramétre 5-12 Terminal 27 Digital Input</td><td>[7] Verrouillage ext.</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>Si le paramétre 5-12 Terminal 27 Digital Input est réglé sur [0] Inactif, aucun cavalier n'est requis sur la borne 27.<br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 **Tableau 6.8 Ordre de marche/arrêt sans verrouillage externe**
 
@@ -102,21 +101,16 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 - **Utiliser uniquement des thermistances comportant une isolation renforcée ou double pour satisfaire aux exigences d'isolation PELV.**
 
-|||**Param**<br>|**ètres**<br>|
-|---|---|---|---|
-|||**Fonction**|**Réglage**|
-|VLT<br>+24 V<br>+24 V<br>D IN|12<br>13<br>18|Paramétre 1-90<br>Motor Thermal<br>Protection|[2] Arrêt<br>thermistance|
-|D IN|19|Paramétre 1-93 T|[1] Entrée|
-|COM|20|hermistor Source|ANA 53|
-|D IN|27|* = valeur par défaut||
-|D IN|29|||
-|D IN|32|**Remarques/com**|**mentaires :**|
-|D IN|33|Si seul un avertissement est||
-|+10 V<br>A IN<br>D IN|50<br>53<br>37|souhaité, le<br>paramétre 1-90 M<br>Protectiondoit êt<br>Ati Thit|otor Thermal<br>re réglé sur[1]|
-|A IN<br>COM|54<br>55|vers. erms.<br>D IN 37 est une option.||
-|A OUT|42|||
-|COM|39|||
-|A53<br>U - I|130BB686.12|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="5">VLT<br>+24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>A IN 53<br>A IN 54<br>COM 55<br>A OUT 42<br>COM 39<br>AU5 3- I 130BB686.12</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramétre 1-90 Motor Thermal Protection</td><td>[2] Arrêt thermistance</td></tr>
+<tr><td>Paramétre 1-93 T hermistor Source</td><td>[1] Entrée ANA 53</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>Si seul un avertissement est souhaité, le<br>paramétre 1-90 Motor Thermal Protection doit être réglé sur [1] Avertis. Thermist.<br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 **Tableau 6.12 Thermistance moteur**
 

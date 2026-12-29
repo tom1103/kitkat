@@ -14,34 +14,36 @@ Les bornes peuvent accepter des conducteurs en aluminium mais la surface de ceux
 
 En outre, la vis du bornier doit être resserrée deux jours après en raison de la souplesse de l'aluminium. Il est essentiel de maintenir la connexion étanche aux gaz sous peine de nouvelle oxydation de la surface en aluminium.
 
-|**Type de**|**200-240 V**|**380-480 V**|**525-690 V**|**Câble pour**|**Couple de serrage [Nm]**|
-|---|---|---|---|---|---|
-|**protection**|**[kW]**|**[kW]**|**[kW]**|||
-|A2|1.1-2.2|1,1-4|-|||
-|A3|3-3,7|5.5-7.5|-|||
-|A4|1.1-2.2|1,1-4||||
-|A5|1.1-3.7|1.1-7.5|-|||
-|B1|5,5-11|11-18|-|Secteur, résistance de freinage, répartition de la charge,<br>câbles du moteur|1,8|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
-|B2|15|22-30|11-30|Secteur, résistance de freinage, câbles de répartition de la<br>charge|4,5|
-|||||Câbles moteur|4,5|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
-|B3|5,5-11|11-18|-|Secteur, résistance de freinage, répartition de la charge,<br>câbles du moteur|1,8|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
-|B4|15-18|22-37|-|Secteur, résistance de freinage, répartition de la charge,<br>câbles du moteur|4,5|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
-|C1|18-30|37-55|-|Secteur, résistance de freinage, câbles de répartition de la<br>charge|10|
-|||||Câbles moteur|10|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
-|C2|37-45|75-90|37-90|Secteur, câbles du moteur|14 (jusqu'à 95 mm<sup>2</sup>)<br>24 (plus de 95 mm<sup>2</sup>)|
-|||||Répartition de la charge, câbles de la résistance de<br>freinage|14|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de protection</strong></th><th><strong>200-240 V [kW]</strong></th><th><strong>380-480 V [kW]</strong></th><th><strong>525-690 V [kW]</strong></th><th><strong>Câble pour</strong></th><th><strong>Couple de serrage [Nm]</strong></th></tr>
+<tr><td>A2</td><td>1.1-2.2</td><td>1,1-4</td><td>-</td><td rowspan="4"></td><td rowspan="4"></td></tr>
+<tr><td>A3</td><td>3-3,7</td><td>5.5-7.5</td><td>-</td></tr>
+<tr><td>A4</td><td>1.1-2.2</td><td>1,1-4</td><td></td></tr>
+<tr><td>A5</td><td>1.1-3.7</td><td>1.1-7.5</td><td>-</td></tr>
+<tr><td rowspan="3">B1</td><td rowspan="3">5,5-11</td><td rowspan="3">11-18</td><td rowspan="3">-</td><td>Secteur, résistance de freinage, répartition de la charge, câbles du moteur</td><td>1,8</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+<tr><td rowspan="4">B2</td><td rowspan="4">15</td><td rowspan="4">22-30</td><td rowspan="4">11-30</td><td>Secteur, résistance de freinage, câbles de répartition de la charge</td><td>4,5</td></tr>
+<tr><td>Câbles moteur</td><td>4,5</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+<tr><td rowspan="3">B3</td><td rowspan="3">5,5-11</td><td rowspan="3">11-18</td><td rowspan="3">-</td><td>Secteur, résistance de freinage, répartition de la charge, câbles du moteur</td><td>1,8</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+<tr><td rowspan="3">B4</td><td rowspan="3">15-18</td><td rowspan="3">22-37</td><td rowspan="3">-</td><td>Secteur, résistance de freinage, répartition de la charge, câbles du moteur</td><td>4,5</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+<tr><td rowspan="4">C1</td><td rowspan="4">18-30</td><td rowspan="4">37-55</td><td rowspan="4">-</td><td>Secteur, résistance de freinage, câbles de répartition de la charge</td><td>10</td></tr>
+<tr><td>Câbles moteur</td><td>10</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+<tr><td rowspan="4">C2</td><td rowspan="4">37-45</td><td rowspan="4">75-90</td><td rowspan="4">37-90</td><td>Secteur, câbles du moteur</td><td>14 (jusqu'à 95 mm<sup>2</sup>)<br>24 (plus de 95 mm<sup>2</sup>)</td></tr>
+<tr><td>Répartition de la charge, câbles de la résistance de freinage</td><td>14</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+</table>
+</div>
 
 <span id="page-96"></span>
 
@@ -49,15 +51,18 @@ En outre, la vis du bornier doit être resserrée deux jours après en raison de
 
 ## Manuel de configuration
 
-|**Type de**<br>**protection**|**200-240 V**<br>**[kW]**|**380-480 V**<br>**[kW]**|**525-690 V**<br>**[kW]**|**Câble pour**|**Couple de serrage [Nm]**|
-|---|---|---|---|---|---|
-|C3|22-30|45-55|-|Secteur, résistance de freinage, répartition de la charge,<br>câbles du moteur|10|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
-|C4|37-45|75-90|-|Secteur, câbles du moteur|14 (jusqu'à 95 mm<sup>2</sup>)<br>24 (plus de 95 mm<sup>2</sup>)|
-|||||Répartition de la charge, câbles de la résistance de<br>freinage|14|
-|||||Relais|0.5-0.6|
-|||||Terre|2-3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de protection</strong></th><th><strong>200-240 V [kW]</strong></th><th><strong>380-480 V [kW]</strong></th><th><strong>525-690 V [kW]</strong></th><th><strong>Câble pour</strong></th><th><strong>Couple de serrage [Nm]</strong></th></tr>
+<tr><td rowspan="3">C3</td><td rowspan="3">22-30</td><td rowspan="3">45-55</td><td rowspan="3">-</td><td>Secteur, résistance de freinage, répartition de la charge, câbles du moteur</td><td>10</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+<tr><td rowspan="4">C4</td><td rowspan="4">37-45</td><td rowspan="4">75-90</td><td rowspan="4">-</td><td>Secteur, câbles du moteur</td><td>14 (jusqu'à 95 mm<sup>2</sup>)<br>24 (plus de 95 mm<sup>2</sup>)</td></tr>
+<tr><td>Répartition de la charge, câbles de la résistance de freinage</td><td>14</td></tr>
+<tr><td>Relais</td><td>0.5-0.6</td></tr>
+<tr><td>Terre</td><td>2-3</td></tr>
+</table>
+</div>
 
 **Tableau 6.1 Couple de serrage**
 
@@ -269,15 +274,17 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 **Illustration 6.20 Connexions en étoile et en triangle**
 
-|**Nb d'ifi t**|**Dimensi**|**ons**<sup>**1)**</sup>|**Mesure**|
-|---|---|---|---|
-|**omre orces e**<br>**tiliti dé**|**UL**|**[mm]**|**métrique la**|
-|**usaon recommane**|**[pouce]**||**plus proche**|
-|1) Secteur|3/4|28,4|M25|
-|2) Moteur|3/4|28,4|M25|
-|3) Frein/répart. charge|3/4|28,4|M25|
-|4) Câble de commande|1/2|22,5|M20|
-|5) Câble de commande|1/2|22,5|M20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Nombre d'orifices et utilisation recommandée</strong></th><th colspan="2"><strong>Dimensions<sup>1)</sup></strong></th><th rowspan="2"><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td><strong>UL [pouce]</strong></td><td><strong>[mm]</strong></td></tr>
+<tr><td>1) Secteur</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>2) Moteur</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>3) Frein/répart. charge</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>4) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+<tr><td>5) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+</table>
+</div>
 
 **AVIS!**
 
@@ -295,13 +302,16 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 **Illustration 6.24 Orifices de presse-étoupe fileté A4 - IP55**
 
-|**Nombre d'orifices et utilisation**<br>**recommandée**|**Mesure métrique**<br>**laplusproche**|
-|---|---|
-|1) Secteur|M25|
-|2) Moteur|M25|
-|3) Frein/répartition de la charge|M25|
-|4) Câble de commande|M16|
-|5) Câble de commande|M20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nombre d'orifices et utilisation recommandée</strong></th><th><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td>1) Secteur</td><td>M25</td></tr>
+<tr><td>2) Moteur</td><td>M25</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>M25</td></tr>
+<tr><td>4) Câble de commande</td><td>M16</td></tr>
+<tr><td>5) Câble de commande</td><td>M20</td></tr>
+</table>
+</div>
 
 |**Nombre d'orifices et**<br>**utilisation recommandée**|**Dimensi**<br>**UL**<br>**[pouce]**|**ons**<sup>**1)**</sup><br>**[mm]**|**Mesure**<br>**métrique la**<br>**plus proche**|**Tableau 6.6 Légende de l'Illustration 6.24**<br>[3]<br>10|
 |---|---|---|---|---|
@@ -321,25 +331,30 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 **Illustration 6.23 A4 - IP55**
 
-|**Nombre**|**Dimensi**|**ons**<sup>**1)**</sup>|**Mesre**|
-|---|---|---|---|
-|**d'orifices et**<br>**utilisation**<br>**recommandée**|**UL [pouce]**|**[mm]**|**u**<br>**métrique la**<br>**plus proche**|
-|1) Secteur|3/4|28,4|M25|
-|2) Moteur|3/4|28,4|M25|
-|3) Frein/<br>répartition de<br>la charge|3/4|28,4|M25|
-|4) Câble de<br>commande|1/2|22,5|M20|
-|5) Supprimé|-|-|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Nombre d'orifices et utilisation recommandée</strong></th><th colspan="2"><strong>Dimensions<sup>1)</sup></strong></th><th rowspan="2"><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td><strong>UL [pouce]</strong></td><td><strong>[mm]</strong></td></tr>
+<tr><td>1) Secteur</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>2) Moteur</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>4) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+<tr><td>5) Supprimé</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
+</div>
 
-|**Nombre**|**Dimensi**|**ons**<sup>**1)**</sup>|**M**|
-|---|---|---|---|
-||||**esure**|
-|**d'orifices et**<br>**utilisation**<br>**recommandée**|**UL [pouce]**|**[mm]**|**métrique la**<br>**plus proche**|
-|1) Secteur|3/4|28,4|M25|
-|2) Moteur|3/4|28,4|M25|
-|3) Frein/<br>répartition de<br>la charge|3/4|28,4|M25|
-|4) Câble de<br>commande|3/4|28,4|M25|
-|5) Câble de<br>commande<sup>2)</sup>|3/4|28,4|M25|
-|6) Câble de<br>commande<sup>2)</sup>|3/4|28,4|M25|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Nombre d'orifices et utilisation recommandée</strong></th><th colspan="2"><strong>Dimensions<sup>1)</sup></strong></th><th rowspan="2"><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td><strong>UL [pouce]</strong></td><td><strong>[mm]</strong></td></tr>
+<tr><td>1) Secteur</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>2) Moteur</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>4) Câble de commande</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>5) Câble de commande<sup>2)</sup></td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>6) Câble de commande<sup>2)</sup></td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+</table>
+</div>
 
 **Tableau 6.7 Légende de l'Illustration 6.25**
 
@@ -383,14 +398,17 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 *Illustration 6.29 Orifices de presse-étoupe B1 - IP55*
 
-|**Nombre d'orifices et utilisation**<br>**recommandée**|**Mesure métrique la**<br>**plusproche**|
-|---|---|
-|1) Secteur|M32|
-|2) Moteur|M32|
-|3) Frein/répartition de la charge|M32|
-|4) Câble de commande|M25|
-|5) Câble de commande|M25|
-|6) Câble de commande|22,5 mm<sup>1)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nombre d'orifices et utilisation recommandée</strong></th><th><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td>1) Secteur</td><td>M32</td></tr>
+<tr><td>2) Moteur</td><td>M32</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>M32</td></tr>
+<tr><td>4) Câble de commande</td><td>M25</td></tr>
+<tr><td>5) Câble de commande</td><td>M25</td></tr>
+<tr><td>6) Câble de commande</td><td>22,5 mm <sup>1)</sup></td></tr>
+</table>
+</div>
 
 1) Tolérance ± 0,2 mm
 
@@ -428,26 +446,32 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 **Illustration 6.31 B2 - IP55**
 
-|**Nombre**|**Dimensi**|**ons**<sup>**1)**</sup>|**M**|
-|---|---|---|---|
-|**d'orifices et**<br>**utilisation**<br>**recommandée**|**UL [pouce]**|**[mm]**|**esure**<br>**métrique la**<br>**plus proche**|
-|1) Secteur|1 1/4|44,2|M40|
-|2) Moteur|1 1/4|44,2|M40|
-|3) Frein/<br>répartition de<br>la charge|1|34,7|M32|
-|4) Câble de<br>commande|3/4|28,4|M25|
-|5) Câble de<br>commande<sup>2)</sup>|1/2|22,5|M20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Nombre d'orifices et utilisation recommandée</strong></th><th colspan="2"><strong>Dimensions<sup>1)</sup></strong></th><th rowspan="2"><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td><strong>UL [pouce]</strong></td><td><strong>[mm]</strong></td></tr>
+<tr><td>1) Secteur</td><td>1 1/4</td><td>44,2</td><td>M40</td></tr>
+<tr><td>2) Moteur</td><td>1 1/4</td><td>44,2</td><td>M40</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>1</td><td>34,7</td><td>M32</td></tr>
+<tr><td>4) Câble de commande</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>5) Câble de commande<sup>2)</sup></td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+</table>
+</div>
 
 **Illustration 6.33 B3 - IP21**
 
-|**Nombre**|**Dimensi**|**ons**<sup>**1)**</sup>|**M**|
-|---|---|---|---|
-|**d'orifices et**<br>**utilisation**<br>**recommandée**|**UL [pouce]**|**[mm]**|**esure**<br>**métrique la**<br>**plus proche**|
-|1) Secteur|1|34,7|M32|
-|2) Moteur|1|34,7|M32|
-|3) Frein/<br>répartition de<br>la charge|1|34,7|M32|
-|4) Câble de<br>commande|1/2|22,5|M20|
-|5) Câble de<br>commande|1/2|22,5|M20|
-|6) Câble de<br>commande|1/2|22,5|M20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Nombre d'orifices et utilisation recommandée</strong></th><th colspan="2"><strong>Dimensions<sup>1)</sup></strong></th><th rowspan="2"><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td><strong>UL [pouce]</strong></td><td><strong>[mm]</strong></td></tr>
+<tr><td>1) Secteur</td><td>1</td><td>34,7</td><td>M32</td></tr>
+<tr><td>2) Moteur</td><td>1</td><td>34,7</td><td>M32</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>1</td><td>34,7</td><td>M32</td></tr>
+<tr><td>4) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+<tr><td>5) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+<tr><td>6) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+</table>
+</div>
 
 **Tableau 6.15 Légende de l'Illustration 6.33**
 
@@ -463,14 +487,17 @@ Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchron
 
 **Illustration 6.34 C1 - IP21**
 
-|**Nombre**|**Dimensi**|**ons**<sup>**1)**</sup>|**M**|
-|---|---|---|---|
-|**d'orifices et**<br>**utilisation**<br>**recommandée**|**UL [pouce]**|**[mm]**|**esure**<br>**métrique la**<br>**plus proche**|
-|1) Secteur|2|63,3|M63|
-|2) Moteur|2|63,3|M63|
-|3) Frein/<br>répartition de<br>la charge|1 1/2|50,2|M50|
-|4) Câble de<br>commande|3/4|28,4|M25|
-|5) Câble de<br>commande|1/2|22,5|M20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Nombre d'orifices et utilisation recommandée</strong></th><th colspan="2"><strong>Dimensions<sup>1)</sup></strong></th><th rowspan="2"><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td><strong>UL [pouce]</strong></td><td><strong>[mm]</strong></td></tr>
+<tr><td>1) Secteur</td><td>2</td><td>63,3</td><td>M63</td></tr>
+<tr><td>2) Moteur</td><td>2</td><td>63,3</td><td>M63</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>1 1/2</td><td>50,2</td><td>M50</td></tr>
+<tr><td>4) Câble de commande</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>5) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+</table>
+</div>
 
 **Tableau 6.16 Légende de l'Illustration 6.34**
 
@@ -492,16 +519,18 @@ Pour définir le relais de sortie, voir le groupe de paramètre 5-4* Relais.
 
 **Illustration 6.35 C2 - IP21**
 
-|**Nombre**|**Dimensi**|**ons**<sup>**1)**</sup>||
-|---|---|---|---|
-||||**Mesure**|
-|**d'orifices et**<br>**utilisation**<br>**recommandée**|**UL [pouce]**|**[mm]**|**métrique la**<br>**plus proche**|
-|1) Secteur|2|63,3|M63|
-|2) Moteur|2|63,3|M63|
-|3) Frein/<br>répartition de<br>la charge|1 1/2|50,2|M50|
-|4) Câble de<br>commande|3/4|28,4|M25|
-|5) Câble de<br>commande|1/2|22,5|M20|
-|6) Câble de<br>commande|1/2|22,5|M20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Nombre d'orifices et utilisation recommandée</strong></th><th colspan="2"><strong>Dimensions<sup>1)</sup></strong></th><th rowspan="2"><strong>Mesure métrique la plus proche</strong></th></tr>
+<tr><td><strong>UL [pouce]</strong></td><td><strong>[mm]</strong></td></tr>
+<tr><td>1) Secteur</td><td>2</td><td>63,3</td><td>M63</td></tr>
+<tr><td>2) Moteur</td><td>2</td><td>63,3</td><td>M63</td></tr>
+<tr><td>3) Frein/répartition de la charge</td><td>1 1/2</td><td>50,2</td><td>M50</td></tr>
+<tr><td>4) Câble de commande</td><td>3/4</td><td>28,4</td><td>M25</td></tr>
+<tr><td>5) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+<tr><td>6) Câble de commande</td><td>1/2</td><td>22,5</td><td>M20</td></tr>
+</table>
+</div>
 
 <span id="page-107"></span>
 

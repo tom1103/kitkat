@@ -6,15 +6,18 @@ This guide is regularly reviewed and updated. All suggestions for improvement ar
 
 The original language of this guide is in English.
 
-|**Version**|**Remarks**|**Software Version**|
-|---|---|---|
-|M00106, document version 08|Release 26A|5.0.x|
-|M00106, document version 07|General Release 6|4.0.x|
-|M00106, document version 06|General Release 5|3.3.x|
-|M00106, document version 05|General Release 4|3.2.x|
-|M00106, document version 04|General Release 3|3.1.x|
-|M00106, document version 03|General Release 2|3.0.x|
-|M00106, document version 02|General Release 1|2.2.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th><th><strong>Software Version</strong></th></tr>
+<tr><td>M00106, document version 08</td><td>Release 26A</td><td>5.0.x</td></tr>
+<tr><td>M00106, document version 07</td><td>General Release 6</td><td>4.0.x</td></tr>
+<tr><td>M00106, document version 06</td><td>General Release 5</td><td>3.3.x</td></tr>
+<tr><td>M00106, document version 05</td><td>General Release 4</td><td>3.2.x</td></tr>
+<tr><td>M00106, document version 04</td><td>General Release 3</td><td>3.1.x</td></tr>
+<tr><td>M00106, document version 03</td><td>General Release 2</td><td>3.0.x</td></tr>
+<tr><td>M00106, document version 02</td><td>General Release 1</td><td>2.2.5</td></tr>
+</table>
+</div>
 
 ## 1.2 Purpose of this Application Guide
 

@@ -22,10 +22,13 @@ L’étiquette de produit sur le variateur contient des informations permettant 
 
 **Tableau 43: Emplacement de l’étiquette**
 
-|**Taille du boîtier de protection**|**Emplacement de l’étiquette**|
-|---|---|
-|MA01c-MA02c|Sur le côté du variateur.|
-|MA01a-MA05a|Sur le dessus du variateur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille du boîtier de protection</strong></th><th><strong>Emplacement de l’étiquette</strong></th></tr>
+<tr><td>MA01c-MA02c</td><td>Sur le côté du variateur.</td></tr>
+<tr><td>MA01a-MA05a</td><td>Sur le dessus du variateur.</td></tr>
+</table>
+</div>
 
 ![](_img/p0060-15.png){width=684px}
 
@@ -145,11 +148,14 @@ Lorsque le variateur fonctionne, les condensateurs du bus CC qui n’ont pas ét
 
 **Tableau 44: Durée de stockage du variateur et recommandations de régénération**
 
-|**Durée de stockage**|**Directive de régénération**|
-|---|---|
-|Moins de 2 ans|Aucune régénération nécessaire. Raccorder à la tension réseau.|
-|2-3 ans|Raccorder à la tension réseau et attendre au moins 30 minutes avant de charger le variateur.|
-|Plus de 3 ans|À l’aide d’une alimentation CC raccordée directement aux bornes du bus CC du variateur, augmen-<br>ter la tension de 0 à 100 % de la tension du bus CC par incréments de 25 %, 50 %, 75 % et 100 % de la<br>tension nominale sans charge pendant 30 minutes à chaque incrément. Voir .|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Durée de stockage</strong></th><th><strong>Directive de régénération</strong></th></tr>
+<tr><td>Moins de 2 ans</td><td>Aucune régénération nécessaire. Raccorder à la tension réseau.</td></tr>
+<tr><td>2-3 ans</td><td>Raccorder à la tension réseau et attendre au moins 30 minutes avant de charger le variateur.</td></tr>
+<tr><td>Plus de 3 ans</td><td>À l’aide d’une alimentation CC raccordée directement aux bornes du bus CC du variateur, augmen-ter la tension de 0 à 100 % de la tension du bus CC par incréments de 25 %, 50 %, 75 % et 100 % de la tension nominale sans charge pendant 30 minutes à chaque incrément. Voir .</td></tr>
+</table>
+</div>
 
 ![](_img/p0063-04.png){width=684px}
 
@@ -159,12 +165,15 @@ Lorsque le variateur fonctionne, les condensateurs du bus CC qui n’ont pas ét
 
 **Tableau 45: Valeur d’accélération de la tension du bus CC**
 
-|**Tension d’entrée CA**|**Tension sur le bus CC**|
-|---|---|
-|1x100-120 V CA|320 V CC|
-|1x200-240 V CA|320 V CC|
-|3x200-240 V CA|320 V CC|
-|3x380-480 V CA|650 V CC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension d’entrée CA</strong></th><th><strong>Tension sur le bus CC</strong></th></tr>
+<tr><td>1x100-120 V CA</td><td>320 V CC</td></tr>
+<tr><td>1x200-240 V CA</td><td>320 V CC</td></tr>
+<tr><td>3x200-240 V CA</td><td>320 V CC</td></tr>
+<tr><td>3x380-480 V CA</td><td>650 V CC</td></tr>
+</table>
+</div>
 
 ### 6.4.2 Transport et stockage sécurisés
 
@@ -202,24 +211,27 @@ S’assurer que le variateur est installé dans les conditions d’installation 
 
 **Tableau 46: Spécifications relatives à l’environnement d’exploitation**
 
-|**Environnement**|**Spécifications**|
-|---|---|
-|Température|Le variateur doit être installé à un endroit où la plage de température de fonctionnement est conforme aux spé-<br>cifications du variateur. Tenir compte à la fois de la température de fonctionnement et de la température de sto-<br>ckage (variateur non motorisé). En cas de dépassement de la température nominale, un déclassement doit être<br>appliqué.<br>Pour plus d’informations sur le déclassement, voir 4.2.7.1<br>Vue d’ensemble des conditions ambiantes<br> et4.9.1<br>Vue<br>d’ensemble du déclassement<br>.|
-|AltitudeS’assurer que le variateur est installé à l’altitude autorisée pour un refroidissement correct et le respect de<br>l’espacement d’isolation. À des altitudes supérieures à 1 000 m (3 300 pi), un déclassement des performances du<br>variateur s’applique. Le déclassement doit être appliqué au courant de sortie maximal ou à la température de<br>fonctionnement maximale. S’assurer que le variateur est adapté à l’application en cours.<br>Les limites sont indiquées au_chapitre Données techniques générales_. Pour plus d’informations, voir4.2.7.1<br>Vue<br>d’ensemble des conditions ambiantes<br> et4.9.1<br>Vue d’ensemble du déclassement<br>.||
-|Vibrations et chocs|S’assurer que le variateur est installé dans un endroit où il n’est pas exposé à des niveaux de vibrations et de<br>chocs dépassant ses spécifications. En cas d’exposition à des niveaux plus élevés de vibrations et de chocs, il est<br>recommandé d’utiliser des amortisseurs pour l’installation. Des exigences spéciales sont remplies lorsque le va-<br>riateur est commandé avec une homologation maritime.<br>Pour plus d’informations, voir 4.2.7.1<br>Vue d’ensemble des conditions ambiantes<br>.|
-|Humidité|Le variateur doit être installé dans un endroit où le niveau d’humidité est conforme aux spécifications du varia-<br>teur. Si la zone d’installation ne remplit pas les conditions requises, d’autres mesures peuvent être prises en sé-<br>lectionnant d’autres armoires de protection pour l’installation, des éléments de chauffage intégrés ou un déshu-<br>midificateur.<br>Pour plus d’informations, voir 4.2.7.1<br>Vue d’ensemble des conditions ambiantes<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environnement</strong></th><th><strong>Spécifications</strong></th></tr>
+<tr><td>Température</td><td>Le variateur doit être installé à un endroit où la plage de température de fonctionnement est conforme aux spé-cifications du variateur. Tenir compte à la fois de la température de fonctionnement et de la température de sto-ckage (variateur non motorisé). En cas de dépassement de la température nominale, un déclassement doit être appliqué.<br>Pour plus d’informations sur le déclassement, voir 4.2.7.1 Vue d’ensemble des conditions ambiantes et 4.9.1 Vue d’ensemble du déclassement.</td></tr>
+<tr><td>Altitude</td><td>S’assurer que le variateur est installé à l’altitude autorisée pour un refroidissement correct et le respect de l’espacement d’isolation. À des altitudes supérieures à 1 000 m (3 300 pi), un déclassement des performances du variateur s’applique. Le déclassement doit être appliqué au courant de sortie maximal ou à la température de fonctionnement maximale. S’assurer que le variateur est adapté à l’application en cours.<br>Les limites sont indiquées au chapitre Données techniques générales. Pour plus d’informations, voir 4.2.7.1 Vue d’ensemble des conditions ambiantes et 4.9.1 Vue d’ensemble du déclassement.</td></tr>
+<tr><td>Vibrations et chocs</td><td>S’assurer que le variateur est installé dans un endroit où il n’est pas exposé à des niveaux de vibrations et de chocs dépassant ses spécifications. En cas d’exposition à des niveaux plus élevés de vibrations et de chocs, il est recommandé d’utiliser des amortisseurs pour l’installation. Des exigences spéciales sont remplies lorsque le va-riateur est commandé avec une homologation maritime.<br>Pour plus d’informations, voir 4.2.7.1 Vue d’ensemble des conditions ambiantes.</td></tr>
+<tr><td>Humidité</td><td>Le variateur doit être installé dans un endroit où le niveau d’humidité est conforme aux spécifications du varia-teur. Si la zone d’installation ne remplit pas les conditions requises, d’autres mesures peuvent être prises en sé-lectionnant d’autres armoires de protection pour l’installation, des éléments de chauffage intégrés ou un déshu-midificateur.<br>Pour plus d’informations, voir 4.2.7.1 Vue d’ensemble des conditions ambiantes.</td></tr>
+</table>
+</div>
 
 <span id="page-65"></span>
 
 **Tableau 46: Spécifications relatives à l’environnement d’exploitation** (suite)
 
-|**Environnement**|**Spécifications**|
-|---|---|
-|Poussières, fibres et|Les protections IP20/type ouvert et IP21/UL Type 1 (kit de conversion IP21/type 1 en option) ne sont pas pro-|
-|particules en sus-<br>pension dans l’air|tégées contre la poussière, les fibres et autres particules en suspension dans l’air et doivent être installées dans<br>des endroits où elles ne sont pas présentes ou dans une protection dédiée.<br>S’assurer que les particules en suspension dans l’air n’obstruent pas le radiateur et le ventilateur, car l’obstruction<br>limite le refroidissement du variateur. Le variateur détecte un colmatage et réduit les performances ou arrête le<br>fonctionnement. Ne pas installer le variateur dans un endroit où il est exposé à des particules conductrices.<br>Pour plus d’informations, voir 4.2.7.1<br>Vue d’ensemble des conditions ambiantes<br>.|
-||Pour plus d’informations sur la maintenance des radiateurs et des ventilateurs, voir6.6.4<br>Maintenance et entre-<br>tien du radiateur et du ventilateur<br>.|
-|Gaz|Lors de l’installation du variateur, l’exposition aux gaz doit être respectée. Le variateur n’est pas conçu pour être<br>installé dans un endroit où il est exposé à des gaz explosifs. En cas d’exposition à des gaz corrosifs, des pré-<br>cautions appropriées doivent être prises. Ces précautions incluent le choix d’un variateur avec un degré de<br>protection supérieur, l’ajout d’un revêtement de protection en tant que sélection optionnelle du variateur ou<br>l’installation du variateur dans une armoire de protection.|
-||Pour plus d’informations, voir 4.2.7.1<br>Vue d’ensemble des conditions ambiantes<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environnement</strong></th><th><strong>Spécifications</strong></th></tr>
+<tr><td>Poussières, fibres et particules en sus-pension dans l’air</td><td>Les protections IP20/type ouvert et IP21/UL Type 1 (kit de conversion IP21/type 1 en option) ne sont pas pro-tégées contre la poussière, les fibres et autres particules en suspension dans l’air et doivent être installées dans des endroits où elles ne sont pas présentes ou dans une protection dédiée.<br>S’assurer que les particules en suspension dans l’air n’obstruent pas le radiateur et le ventilateur, car l’obstruction limite le refroidissement du variateur. Le variateur détecte un colmatage et réduit les performances ou arrête le fonctionnement. Ne pas installer le variateur dans un endroit où il est exposé à des particules conductrices. Pour plus d’informations, voir 4.2.7.1 Vue d’ensemble des conditions ambiantes.<br>Pour plus d’informations sur la maintenance des radiateurs et des ventilateurs, voir 6.6.4 Maintenance et entre-tien du radiateur et du ventilateur.</td></tr>
+<tr><td>Gaz</td><td>Lors de l’installation du variateur, l’exposition aux gaz doit être respectée. Le variateur n’est pas conçu pour être installé dans un endroit où il est exposé à des gaz explosifs. En cas d’exposition à des gaz corrosifs, des pré-cautions appropriées doivent être prises. Ces précautions incluent le choix d’un variateur avec un degré de protection supérieur, l’ajout d’un revêtement de protection en tant que sélection optionnelle du variateur ou l’installation du variateur dans une armoire de protection.<br>Pour plus d’informations, voir 4.2.7.1 Vue d’ensemble des conditions ambiantes.</td></tr>
+</table>
+</div>
 
 ## 6.6 Considérations de maintenance
 
@@ -263,36 +275,42 @@ Pour un fonctionnement dans des conditions stressantes, Danfoss propose le servi
 
 **Tableau 47: Programme de maintenance pour les variateurs refroidis par air**
 
-|**Composant**|**Intervalle**<br>**d’inspectio**<br>**n**<sup>(1)</sup>|**Programme**<br>**d’entretien**<sup>(</sup><br>2)|**Actions de maintenance préventive**|
-|---|---|---|---|
-|**Installation**||||
-|Inspection visuelle|1 an|–|Vérifier l’absence de signes inhabituels, par exemple de surchauffe, de vieillissement,<br>de corrosion et de composants poussiéreux et endommagés.|
-|Équipement auxi-<br>liaire|1 an|Selon les re-<br>commanda-<br>tions du fa-<br>bricant|Inspecter l’équipement, l’appareillage de commutation, les relais, les sectionneurs<br>ou les fusibles/disjoncteurs. Examiner le fonctionnement et l’état pour détecter de<br>possibles causes de défauts ou de dysfonctionnements. Le contrôle de continuité<br>des fusibles doit être effectué par du personnel d’entretien formé.|
-|Considérations<br>CEM|1 an|–|Inspecter le câblage en ce qui concerne la compatibilité électromagnétique et la dis-<br>tance de séparation entre le câblage de commande et les câbles de puissance.|
-|Passage des câbles|1 an|–|Vérifier l’acheminement parallèle des câbles moteur, du câblage réseau et du câ-<br>blage des signaux. Éviter l’acheminement parallèle. Éviter d’acheminer les câbles à<br>l’air libre sans support. Vérifier le vieillissement et l’usure de l’isolation de câble.|
-|Câblage de com-<br>mande|1 an|–|Vérifier que les fils ou les câbles plats ne sont pas serrés, endommagés ou sertis. Ter-<br>miner correctement les connexions avec des extrémités serties pleines. Il est recom-<br>mandé d’utiliser des câbles blindés et une plaque CEM mise à la terre ou une paire<br>torsadée.|
-|Dégagements|1 an|–|Vérifier que les dégagements externes pour un débit d’air de refroidissement adé-<br>quat sont conformes aux exigences du châssis et du type de produit. Pour connaître<br>les dégagements, se reporter aux réglementations locales en matière de conception.|
-|Étanchéité|1 an|–|Vérifier la bonne étanchéité de la protection, des capots et des portes d’armoire.|
-|Environnements<br>corrosifs|1 an|–|La poussière conductrice et les gaz agressifs, tels que le sulfure, le chlorure et le<br>brouillard salin, peuvent endommager les composants électriques et mécaniques.<br>Les filtres à air n’éliminent pas les produits chimiques corrosifs en suspension dans<br>l’air. Agir en fonction des résultats.|
-|**Variateur**||||
-|Programmation|1 an|–|Vérifier que les réglages des paramètres du variateur de fréquence sont corrects en<br>fonction du moteur, de l’application de variateur et de la configuration des E/S. Seul<br>le personnel d’entretien formé est autorisé à effectuer cette action.|
-|Panneau de com-<br>mande|1 an|–|Vérifier que les pixels d’affichage sont intacts. Vérifier le journal des événements<br>pour connaître les avertissements et les pannes. Les événements répétitifs sont un<br>signe de problèmes potentiels. Si nécessaire, contacter un centre de service local.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Composant</strong></th><th><strong>Intervalle d’inspectio n</strong><sup>(1)</sup></th><th><strong>Programme d’entretien</strong><sup>(</sup> 2)</th><th><strong>Actions de maintenance préventive</strong></th></tr>
+<tr><td colspan="4"><strong>Installation</strong></td></tr>
+<tr><td>Inspection visuelle</td><td>1 an</td><td>–</td><td>Vérifier l’absence de signes inhabituels, par exemple de surchauffe, de vieillissement, de corrosion et de composants poussiéreux et endommagés.</td></tr>
+<tr><td>Équipement auxi-liaire</td><td>1 an</td><td>Selon les re-commanda-tions du fa-bricant</td><td>Inspecter l’équipement, l’appareillage de commutation, les relais, les sectionneurs ou les fusibles/disjoncteurs. Examiner le fonctionnement et l’état pour détecter de possibles causes de défauts ou de dysfonctionnements. Le contrôle de continuité des fusibles doit être effectué par du personnel d’entretien formé.</td></tr>
+<tr><td>Considérations CEM</td><td>1 an</td><td>–</td><td>Inspecter le câblage en ce qui concerne la compatibilité électromagnétique et la dis-tance de séparation entre le câblage de commande et les câbles de puissance.</td></tr>
+<tr><td>Passage des câbles</td><td>1 an</td><td>–</td><td>Vérifier l’acheminement parallèle des câbles moteur, du câblage réseau et du câ-blage des signaux. Éviter l’acheminement parallèle. Éviter d’acheminer les câbles à l’air libre sans support. Vérifier le vieillissement et l’usure de l’isolation de câble.</td></tr>
+<tr><td>Câblage de com-mande</td><td>1 an</td><td>–</td><td>Vérifier que les fils ou les câbles plats ne sont pas serrés, endommagés ou sertis. Ter-miner correctement les connexions avec des extrémités serties pleines. Il est recom-mandé d’utiliser des câbles blindés et une plaque CEM mise à la terre ou une paire torsadée.</td></tr>
+<tr><td>Dégagements</td><td>1 an</td><td>–</td><td>Vérifier que les dégagements externes pour un débit d’air de refroidissement adé-quat sont conformes aux exigences du châssis et du type de produit. Pour connaître les dégagements, se reporter aux réglementations locales en matière de conception.</td></tr>
+<tr><td>Étanchéité</td><td>1 an</td><td>–</td><td>Vérifier la bonne étanchéité de la protection, des capots et des portes d’armoire.</td></tr>
+<tr><td>Environnements corrosifs</td><td>1 an</td><td>–</td><td>La poussière conductrice et les gaz agressifs, tels que le sulfure, le chlorure et le brouillard salin, peuvent endommager les composants électriques et mécaniques. Les filtres à air n’éliminent pas les produits chimiques corrosifs en suspension dans l’air. Agir en fonction des résultats.</td></tr>
+<tr><td colspan="4"><strong>Variateur</strong></td></tr>
+<tr><td>Programmation</td><td>1 an</td><td>–</td><td>Vérifier que les réglages des paramètres du variateur de fréquence sont corrects en fonction du moteur, de l’application de variateur et de la configuration des E/S. Seul le personnel d’entretien formé est autorisé à effectuer cette action.</td></tr>
+<tr><td>Panneau de com-mande</td><td>1 an</td><td>–</td><td>Vérifier que les pixels d’affichage sont intacts. Vérifier le journal des événements pour connaître les avertissements et les pannes. Les événements répétitifs sont un signe de problèmes potentiels. Si nécessaire, contacter un centre de service local.</td></tr>
+</table>
+</div>
 
 <span id="page-67"></span>
 
 **Tableau 47: Programme de maintenance pour les variateurs refroidis par air** (suite)
 
-|**Composant**|**Intervalle**<br>**d’inspectio**<br>**n**<sup>(1)</sup>|**Programme**<br>**d’entretien**<sup>(</sup><br>2)|**Actions de maintenance préventive**|
-|---|---|---|---|
-|Puissance de refroi-<br>dissement du varia-<br>teur|1 an|–|Vérifier l’absence d’obstructions ou de restrictions dans les passages d’air du canal<br>de refroidissement. Les radiateurs doivent être exempts de poussière et de conden-<br>sation.|
-|Nettoyage et filtres|1 an|–|Nettoyer l’intérieur de la protection une fois par an et plus fréquemment si néces-<br>saire. La quantité de poussière dans le filtre ou à l’intérieur de la protection indique<br>quand il est nécessaire de procéder au prochain nettoyage ou remplacement du<br>filtre.|
-|Ventilateurs|1 an|3-10 ans|Contrôler l’état opérationnel de tous les ventilateurs de refroidissement. Lorsque<br>l’alimentation est coupée, l’axe du ventilateur doit être tendu et, en tournant le ven-<br>tilateur avec un doigt, la rotation doit être presque silencieuse et ne pas présenter<br>de résistance de rotation anormale. En mode RUN, des vibrations du ventilateur ou<br>un bruit excessif ou étrange sont un signe d’usure des roulements, et le ventilateur<br>doit être remplacé.|
-|Mise à la terre|1 an|–|Le système de variateur nécessite un fil de terre dédié reliant le variateur, le filtre de<br>sortie et le moteur à la terre du bâtiment. Vérifier que les mises à la terre sont serrées<br>et exemptes de peinture ou d’oxydation. Les connexions en guirlande ne sont pas<br>autorisées. Le cas échéant, il est recommandé d’utiliser des sangles tressées.|
-|Câbles de puis-<br>sance et câblage|1 an|–|Vérifier l’absence de connexions desserrées, le vieillissement, l’état de l’isolation et<br>le couple correct des connexions du variateur. Vérifier que le calibre des fusibles est<br>correct et vérifier la continuité. Observer s’il y a des signes de fonctionnement dans<br>un environnement difficile. Par exemple, une décoloration du boîtier de fusible peut<br>être un signe de condensation ou de températures élevées.|
-|Vibration|1 an|–|Vérifier l’absence de vibrations ou de bruits anormaux provenant du variateur pour<br>s’assurer que l’environnement est stable pour les composants électroniques.|
-|**Pièces de rechange**||||
-|Pièces de rechange|1 an|2 ans|Stocker les pièces de rechange dans leurs boîtes d’origine dans un environnement<br>sec et propre. Éviter les zones de stockage chaudes. Les condensateurs électroly-<br>tiques doivent être régénérés conformément au programme d’entretien. La régéné-<br>ration doit être effectuée par du personnel d’entretien formé.|
-|Unités de rechange<br>et unités sto-<br>ckées pendant de<br>longues périodes<br>avant la mise en<br>service|1 an|2 ans|Inspecter visuellement le champ de vision sans démontage à la recherche de signes<br>de dommages, d’eau, d’humidité élevée, de corrosion et de poussière. Les unités de<br>rechange avec condensateurs électrolytiques montés nécessitent une régénération<br>conformément au programme d’entretien. La régénération doit être effectuée par<br>du personnel d’entretien formé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Composant</strong></th><th><strong>Intervalle d’inspectio n</strong><sup>(1)</sup></th><th><strong>Programme d’entretien</strong><sup>(</sup> 2)</th><th><strong>Actions de maintenance préventive</strong></th></tr>
+<tr><td>Puissance de refroi-dissement du varia-teur</td><td>1 an</td><td>–</td><td>Vérifier l’absence d’obstructions ou de restrictions dans les passages d’air du canal de refroidissement. Les radiateurs doivent être exempts de poussière et de conden-sation.</td></tr>
+<tr><td>Nettoyage et filtres</td><td>1 an</td><td>–</td><td>Nettoyer l’intérieur de la protection une fois par an et plus fréquemment si néces-saire. La quantité de poussière dans le filtre ou à l’intérieur de la protection indique quand il est nécessaire de procéder au prochain nettoyage ou remplacement du filtre.</td></tr>
+<tr><td>Ventilateurs</td><td>1 an</td><td>3-10 ans</td><td>Contrôler l’état opérationnel de tous les ventilateurs de refroidissement. Lorsque l’alimentation est coupée, l’axe du ventilateur doit être tendu et, en tournant le ven-tilateur avec un doigt, la rotation doit être presque silencieuse et ne pas présenter de résistance de rotation anormale. En mode RUN, des vibrations du ventilateur ou un bruit excessif ou étrange sont un signe d’usure des roulements, et le ventilateur doit être remplacé.</td></tr>
+<tr><td>Mise à la terre</td><td>1 an</td><td>–</td><td>Le système de variateur nécessite un fil de terre dédié reliant le variateur, le filtre de sortie et le moteur à la terre du bâtiment. Vérifier que les mises à la terre sont serrées et exemptes de peinture ou d’oxydation. Les connexions en guirlande ne sont pas autorisées. Le cas échéant, il est recommandé d’utiliser des sangles tressées.</td></tr>
+<tr><td>Câbles de puis-sance et câblage</td><td>1 an</td><td>–</td><td>Vérifier l’absence de connexions desserrées, le vieillissement, l’état de l’isolation et le couple correct des connexions du variateur. Vérifier que le calibre des fusibles est correct et vérifier la continuité. Observer s’il y a des signes de fonctionnement dans un environnement difficile. Par exemple, une décoloration du boîtier de fusible peut être un signe de condensation ou de températures élevées.</td></tr>
+<tr><td>Vibration</td><td>1 an</td><td>–</td><td>Vérifier l’absence de vibrations ou de bruits anormaux provenant du variateur pour s’assurer que l’environnement est stable pour les composants électroniques.</td></tr>
+<tr><td colspan="4"><strong>Pièces de rechange</strong></td></tr>
+<tr><td>Pièces de rechange</td><td>1 an</td><td>2 ans</td><td>Stocker les pièces de rechange dans leurs boîtes d’origine dans un environnement sec et propre. Éviter les zones de stockage chaudes. Les condensateurs électroly-tiques doivent être régénérés conformément au programme d’entretien. La régéné-ration doit être effectuée par du personnel d’entretien formé.</td></tr>
+<tr><td>Unités de rechange et unités sto-ckées pendant de longues périodes avant la mise en service</td><td>1 an</td><td>2 ans</td><td>Inspecter visuellement le champ de vision sans démontage à la recherche de signes de dommages, d’eau, d’humidité élevée, de corrosion et de poussière. Les unités de rechange avec condensateurs électrolytiques montés nécessitent une régénération conformément au programme d’entretien. La régénération doit être effectuée par du personnel d’entretien formé.</td></tr>
+</table>
+</div>
 
 _1) Défini comme le temps après la mise en service/le démarrage ou le temps écoulé depuis l’inspection précédente._
 
@@ -380,11 +398,14 @@ Le variateur peut être monté verticalement ou horizontalement, en fonction de 
 
 **Tableau 48: Instructions de montage autorisées pour les variateurs IP20/type ouvert à puissance nominale et effets du sens de montage sur les performances**
 
-|**Sens d’installation**|**Taille de boîtier**<br>**autorisée**|**Effets sur les performances**|
-|---|---|---|
-|A : Installation verticale|Toutes les tailles de boî-<br>tier|Aucun|
-|B : Installation horizontale (côté gauche vers le bas)|MA02c, MA01a-MA05a|• Robustesse limitée aux vibrations et aux chocs.<br>• Montage côte à côte impossible.|
-|C : Installation horizontale (côté droit vers le bas)|–|Non autorisée pour toutes les tailles de boîtier.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Sens d’installation</strong></th><th><strong>Taille de boîtier autorisée</strong></th><th><strong>Effets sur les performances</strong></th></tr>
+<tr><td>A : Installation verticale</td><td>Toutes les tailles de boî-tier</td><td>Aucun</td></tr>
+<tr><td>B : Installation horizontale (côté gauche vers le bas)</td><td>MA02c, MA01a-MA05a</td><td>• Robustesse limitée aux vibrations et aux chocs.<br>• Montage côte à côte impossible.</td></tr>
+<tr><td>C : Installation horizontale (côté droit vers le bas)</td><td>–</td><td>Non autorisée pour toutes les tailles de boîtier.</td></tr>
+</table>
+</div>
 
 <span id="page-70"></span>
 
@@ -398,15 +419,18 @@ Vérifier les tailles recommandées de vis et de boulons pour le montage du vari
 
 **Tableau 49: Vis et boulons recommandés**
 
-|**Classe de**<br>**protection**<br>**Taille du boîtier de**<br>**protection**|**Vis/boulon recommandé(e)**|**Couple [Nm (po-lb)]**|
-|---|---|---|
-|MA01c<br>IP20/type ouvert|M4|1,5 (13,3)|
-|MA02c|M4|1,5 (13,3)|
-|MA01a|M4|1,5 (13,3)|
-|MA02a|M4|1,5 (13,3)|
-|MA03a|M5|1,5 (13,3)|
-|MA04a|M6|1,5 (13,3)|
-|MA05a|M6|1,5 (13,3)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Classe de protection</strong></th><th><strong>Taille du boîtier de protection</strong></th><th><strong>Vis/boulon recommandé(e)</strong></th><th><strong>Couple [Nm (po-lb)]</strong></th></tr>
+<tr><td rowspan="7">IP20/type ouvert</td><td>MA01c</td><td>M4</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA02c</td><td>M4</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA01a</td><td>M4</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA02a</td><td>M4</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA03a</td><td>M5</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA04a</td><td>M6</td><td>1,5 (13,3)</td></tr>
+<tr><td>MA05a</td><td>M6</td><td>1,5 (13,3)</td></tr>
+</table>
+</div>
 
 ### 6.7.5 Schémas de perçage
 
@@ -426,15 +450,18 @@ Pour connaître l’espace total nécessaire, se reporter aux schémas du _chapi
 
 **Tableau 50: Dimensions du schéma de perçage pour variateurs à montage mural**
 
-|**Taille du**<br>**boîtier de**<br>**protection**|**Schéma**<br>**de**<br>**perçage**|**A1 [mm**<br>**(po)]**|**A2 [mm**<br>**(po)]**|**A3 [mm**<br>**(po)]**|**B1 [mm**<br>**(po)]**|**B2 [mm**<br>**(po)]**|**B3 [mm**<br>**(po)]**|**B4 [mm**<br>**(po)]**|**B5 [mm**<br>**(po)]**|**B6 [mm**<br>**(po)]**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|MA01c|1|5,5 (0,22)|140,4<br>(5,53)|4,1 (0,16)|7,5 (0,30)|55 (2,17)|7,5 (0,30)|7,5 (0,30)|–|–|
-|MA02c|1|5,5 (0,22)|150,5<br>(5,93)|4,0 (0,16)|6,75 (0,27)|59 (2,32)|9,25 (0,36)|6,75 (0,27)|–|–|
-|MA01a|1|4,8 (0,19)|140,4<br>(5,53)|4,8 (0,19)|7,5 (0,30)|55 (2,17)|7,5 (0,30)|7,5 (0,30)|–|–|
-|MA02a|1|4,8 (0,19)|176,4<br>(6,94)|4,8 (0,19)|8,0 (0,31)|59 (2,32)|8,0 (0,31)|8,0 (0,31)|–|–|
-|MA03a|1|7,6 (0,30)|226,1<br>(8,90)|4,8 (0,19)|10,5 (0,41)|69 (2,72)|10,5 (0,41)|8,1 (0,32)|–|–|
-|MA04a|2|11,1 (0,44)|272,4<br>(10,72)|8,5 (0,33)|14 (0,55)|97 (3,82)|–|–|99 (3,90)|13 (0,51)|
-|MA05a|2|10 (0,39)|315 (12,4)|10 (0,39)|12,5 (0,49)|140 (5,5)|–|–|140 (5,5)|12,5 (0,49)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille du boîtier de protection</strong></th><th><strong>Schéma de perçage</strong></th><th><strong>A1 [mm (po)]</strong></th><th><strong>A2 [mm (po)]</strong></th><th><strong>A3 [mm (po)]</strong></th><th><strong>B1 [mm (po)]</strong></th><th><strong>B2 [mm (po)]</strong></th><th><strong>B3 [mm (po)]</strong></th><th><strong>B4 [mm (po)]</strong></th><th><strong>B5 [mm (po)]</strong></th><th><strong>B6 [mm (po)]</strong></th></tr>
+<tr><td>MA01c</td><td>1</td><td>5,5 (0,22)</td><td>140,4 (5,53)</td><td>4,1 (0,16)</td><td>7,5 (0,30)</td><td>55 (2,17)</td><td>7,5 (0,30)</td><td>7,5 (0,30)</td><td>–</td><td>–</td></tr>
+<tr><td>MA02c</td><td>1</td><td>5,5 (0,22)</td><td>150,5 (5,93)</td><td>4,0 (0,16)</td><td>6,75 (0,27)</td><td>59 (2,32)</td><td>9,25 (0,36)</td><td>6,75 (0,27)</td><td>–</td><td>–</td></tr>
+<tr><td>MA01a</td><td>1</td><td>4,8 (0,19)</td><td>140,4 (5,53)</td><td>4,8 (0,19)</td><td>7,5 (0,30)</td><td>55 (2,17)</td><td>7,5 (0,30)</td><td>7,5 (0,30)</td><td>–</td><td>–</td></tr>
+<tr><td>MA02a</td><td>1</td><td>4,8 (0,19)</td><td>176,4 (6,94)</td><td>4,8 (0,19)</td><td>8,0 (0,31)</td><td>59 (2,32)</td><td>8,0 (0,31)</td><td>8,0 (0,31)</td><td>–</td><td>–</td></tr>
+<tr><td>MA03a</td><td>1</td><td>7,6 (0,30)</td><td>226,1 (8,90)</td><td>4,8 (0,19)</td><td>10,5 (0,41)</td><td>69 (2,72)</td><td>10,5 (0,41)</td><td>8,1 (0,32)</td><td>–</td><td>–</td></tr>
+<tr><td>MA04a</td><td>2</td><td>11,1 (0,44)</td><td>272,4 (10,72)</td><td>8,5 (0,33)</td><td>14 (0,55)</td><td>97 (3,82)</td><td>–</td><td>–</td><td>99 (3,90)</td><td>13 (0,51)</td></tr>
+<tr><td>MA05a</td><td>2</td><td>10 (0,39)</td><td>315 (12,4)</td><td>10 (0,39)</td><td>12,5 (0,49)</td><td>140 (5,5)</td><td>–</td><td>–</td><td>140 (5,5)</td><td>12,5 (0,49)</td></tr>
+</table>
+</div>
 
 ### 6.7.6 Positionnement du variateur dans l’installation
 
@@ -458,11 +485,13 @@ Pour toutes les installations, la température du site d’installation doit êt
 
 **Tableau 51: Dégagements minimum pour le refroidissement pour les variateurs IP20/type ouvert**
 
-|**Taille du boîtier de protection**|**A [mm (po)]**|**B [mm (po)]**|**Type de**<br>**refroidissement**|
-|---|---|---|---|
-|MA01c|100 (3,9)|• 0 (0) à 40 °C (104 °F).|Refroidissement à l’air|
-|||• 10 (0,39) et plus à 50 °C (122 °F).|naturel|
-|MA02c, MA01a-MA05a|100 (3,9)|0 (0)|Refroidissement par<br>air pulsé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille du boîtier de protection</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>B [mm (po)]</strong></th><th><strong>Type de refroidissement</strong></th></tr>
+<tr><td>MA01c</td><td>100 (3,9)</td><td>• 0 (0) à 40 °C (104 °F).<br>• 10 (0,39) et plus à 50 °C (122 °F).</td><td>Refroidissement à l’air naturel</td></tr>
+<tr><td>MA02c, MA01a-MA05a</td><td>100 (3,9)</td><td>0 (0)</td><td>Refroidissement par air pulsé</td></tr>
+</table>
+</div>
 
 ### 6.7.8 Espace recommandé pour l’accès pour entretien
 
@@ -484,10 +513,13 @@ Les recommandations générales comprennent :
 
 **Tableau 52: Dégagements recommandés pour l’accès pour entretien**
 
-|**Taille du boîtier de protection**|**Espace recommandé pour l’a**|**ccès**||
-|---|---|---|---|
-||**Au-dessus (A) [mm (po)]**|**En dessous (B) [mm (po)]**|**Devant (C) [mm (po)]**|
-|Toutes les tailles de boîtier|100 (3,9)<br>**(**1)1)|200 (7,9)<sup>(1)</sup>|100 (3,9)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Taille du boîtier de protection</strong></th><th colspan="3"><strong>Espace recommandé pour l’accès</strong></th></tr>
+<tr><td><strong>Au-dessus (A) [mm (po)]</strong></td><td><strong>En dessous (B) [mm (po)]</strong></td><td><strong>Devant (C) [mm (po)]</strong></td></tr>
+<tr><td>Toutes les tailles de boîtier</td><td>100 (3,9)((1)1)</td><td>200 (7,9)<sup>(1)</sup></td><td>100 (3,9)</td></tr>
+</table>
+</div>
 
 _1) Espace suffisant dans la conduite de refroidissement, dépassant le besoin en refroidissement. Il est également possible de débrancher le variateur et de le retirer de l’installation à des fins d’entretien._
 

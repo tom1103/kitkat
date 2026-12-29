@@ -160,8 +160,10 @@ Enable pre-charging and set it to MANUAL mode. To start pre-charging, activate D
 
 **Figure 145: Wiring Diagram of a Daisy-chained +24 V Supply for the Control Units**
 
-|A|Normal external supply|B<br>Reference design, daisy-chained +24 V power|
-|---|---|---|
-|C|Fuse (Fuse rating depends on the complete daisy-chained|D<br>Control board|
-||system configuration. Maximum 10 A.)||
-|E|Power daisy-chaining||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Normal external supply</td><td>B</td><td>Reference design, daisy-chained +24 V power</td></tr>
+<tr><td>C</td><td>Fuse (Fuse rating depends on the complete daisy-chained system configuration. Maximum 10 A.)</td><td>D</td><td>Control board</td></tr>
+<tr><td>E</td><td>Power daisy-chaining</td><td></td><td></td></tr>
+</table>
+</div>

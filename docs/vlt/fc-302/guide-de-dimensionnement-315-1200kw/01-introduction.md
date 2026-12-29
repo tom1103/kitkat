@@ -32,11 +32,12 @@ D’autres ressources sont disponibles pour bien comprendre les fonctions avanc�
 
 Ce manuel est régulièrement révisé et mis à jour. Toutes les suggestions d'amélioration sont les bienvenues. Le Tableau 1.1 indique la version du document et la version logicielle correspondante.
 
-|**Édition**|**Remarques**|**Version**|
-|---|---|---|
-|||**logicielle**|
-|MG34S3xx|Retrait du contenu D1h-D8h et mise|8.03|
-||en place de la nouvelle structure.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Édition</strong></th><th><strong>Remarques</strong></th><th><strong>Version logicielle</strong></th></tr>
+<tr><td>MG34S3xx</td><td>Retrait du contenu D1h-D8h et mise en place de la nouvelle structure.</td><td>8.03</td></tr>
+</table>
+</div>
 
 **Tableau 1.1 Version de document et de logiciel**
 

@@ -42,21 +42,24 @@ Utiliser des câbles de moteur et de la résistance de freinage aussi courts que
 
 Les résultats des essais donnés dans le Tableau 2.13 ont été obtenus sur un système regroupant un variateur de fréquence (avec plaque de montage), un moteur et des câbles de moteur blindés.
 
-|**Type de**<br>**filtre**<br>**(interne)**|**Tension d'ali**<br>|**mentation/puis**<br>|**sance nominale**|**Classe A2/E**<br>|**N 55011**<br>|**Classe A1**<br>|**/EN 55011**|**Classe B/**<br>|**EN 55011**|
-|---|---|---|---|---|---|---|---|---|---|
-||**3 x**<br>**380-480 V**|**3 x**<br>**200-240 V**|**1 x 200-240 V**|**Par**<br>**conduction**|**Rayonnée**<br>**s**|**Par**<br>**conduction **|<sup>**Rayonnées**</sup>|**Par**<br>**conduction **|<sup>**Rayonnées**</sup>|
-||0,37-22 kW<br>(0,5-30 HP)|–|–|25 m (82 pi)|Oui<sup>1)</sup>|–|–|–|–|
-|Filtre A2|–|0,37-4 kW<br>(0,5-5,4 HP)|–|25 m (82 pi)|Oui<sup>1)</sup>|–|–|–|–|
-||–|–|0,37-2,2 kW<br>(0,5-3 HP)|–|–|–|–|–|–|
-||0,37-7,5 kW<br>(0,5-10 HP)|–|–|25 m (82 pi)|Oui<sup>1)</sup>|25 m<br>(82 pi)|Oui|–|–|
-|Filtre A1|11-22 kW<br>(15-30 HP)|–|–|50 m (164 pi)|Oui<sup>1)</sup>|50 m<br>(164 pi)|Oui|–|–|
-||–|–|0,37-2,2 kW<br>(0,5-3 HP)|40 m (131 pi)|Oui<sup>1)</sup>|40 m<br>(131 pi)|Oui|15 m<br>(49,2 pi)|–|
-|Vis CEM|0,37-22 kW<br>(0,5-30 HP)|–|–|–|–|–|–|–|–|
-|du<br>filtre A2|–|0,37-4 kW<br>(0,5-5,4 HP)|–|–|–|–|–|–|–|
-|retirée<sup>2)</sup>|–|–|0,37-2,2 kW<br>(0,5-3 HP)|–|–|–|–|–|–|
-|Vis CEM|0,37-7,5 kW<br>(0,5-10 HP)|–|–|5 m (16,4 pi)|Oui<sup>1)</sup>|–|–|–|–|
-|du<br>filtre A1|11-22 kW<br>(15-30 HP)|–|–|5 m (16,4 pi)|Oui<sup>1)</sup>|–|–|–|–|
-|retirée<sup>2)</sup>|–|–|0,37-2,2 kW<br>(0,5-3 HP)|5 m (16,4 pi)|Oui<sup>1)</sup>|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de ﬁltre (interne)</strong></th><th colspan="3"><strong>Tension d'alimentation/puissance nominale</strong></th><th colspan="2"><strong>Classe A2/EN 55011</strong></th><th colspan="2"><strong>Classe A1/EN 55011</strong></th><th colspan="2"><strong>Classe B/EN 55011</strong></th></tr>
+<tr><td></td><td><strong>3 x 380-480 V</strong></td><td><strong>3 x 200-240 V</strong></td><td><strong>1 x 200-240 V</strong></td><td><strong>Par conduction</strong></td><td><strong>Rayonnée s</strong></td><td><strong>Par conduction</strong></td><td><strong><sup>Rayonnées</sup></strong></td><td><strong>Par conduction</strong></td><td><strong><sup>Rayonnées</sup></strong></td></tr>
+<tr><td rowspan="3">Filtre A2</td><td>0,37-22 kW (0,5-30 HP)</td><td>–</td><td>–</td><td>25 m (82 pi)</td><td>Oui<sup>1)</sup></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>0,37-4 kW (0,5-5,4 HP)</td><td>–</td><td>25 m (82 pi)</td><td>Oui<sup>1)</sup></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="3">Filtre A1</td><td>0,37-7,5 kW (0,5-10 HP)</td><td>–</td><td>–</td><td>25 m (82 pi)</td><td>Oui<sup>1)</sup></td><td>25 m (82 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td>11-22 kW (15-30 HP)</td><td>–</td><td>–</td><td>50 m (164 pi)</td><td>Oui<sup>1)</sup></td><td>50 m (164 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>40 m (131 pi)</td><td>Oui<sup>1)</sup></td><td>40 m (131 pi)</td><td>Oui</td><td>15 m (49,2 pi)</td><td>–</td></tr>
+<tr><td rowspan="3">Vis CEM du ﬁltre A2 retirée<sup>2)</sup></td><td>0,37-22 kW (0,5-30 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>0,37-4 kW (0,5-5,4 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="3">Vis CEM du ﬁltre A1 retirée<sup>2)</sup></td><td>0,37-7,5 kW (0,5-10 HP)</td><td>–</td><td>–</td><td>5 m (16,4 pi)</td><td>Oui<sup>1)</sup></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>11-22 kW (15-30 HP)</td><td>–</td><td>–</td><td>5 m (16,4 pi)</td><td>Oui<sup>1)</sup></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>5 m (16,4 pi)</td><td>Oui<sup>1)</sup></td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 2.13  Émission CEM (type de filtre : interne)**
 
@@ -68,25 +71,28 @@ Les résultats des essais donnés dans le Tableau 2.14 ont été obtenus sur un 
 
 <span id="page-42"></span>
 
-|**Type de**<br>**filtre**<br>**(externe)**|**Tension d'alim**|**entation/puis**|**sance nominale**|**Classe A2/EN 55011<br>**||**Classe A1**|**/EN 55011**|**Classe B/**|**EN 55011**|
-|---|---|---|---|---|---|---|---|---|---|
-||**3 x**<br>**380-480 V**|**3 x**<br>**200-240 V**|**1 x 200-240 V**|**Par**<br>**conduction**|**Rayonnée**<br>**s**|**Par**<br>**conduction **|<sup>**Rayonnées**</sup>|**Par**<br>**conduction **|<sup>**Rayonnées**</sup>|
-||0,37-22 kW<br>(0,5-30 HP)|–|–|100 m (328 pi)|Oui<sup>1)</sup>|100 m<br>(328 pi)|Oui|25 m<br>(82 pi)|–|
-|Filtre CEM|–|0,37-4 kW<br>(0,5-5,4 HP)|–|–|–|–|–|–|–|
-||–|–|0,37-2,2 kW<br>(0,5-3 HP)|100 m (328 pi)|Oui<sup>1)</sup>|100 m<br>(328 pi)|Oui|40 m<br>(131 pi)|–|
-||0,37-7,5 kW<br>(0,5-10 HP)|–|–|–|–|–|–|–|–|
-|Filtre|11-22 kW<br>(15-30 HP)|–|–|150 m (492 pi)|Oui<sup>1)</sup>|40 m<br>(131 pi)|Oui|–|–|
-|dU/dt|–|0,37-4 kW<br>(0,5-5,4 HP)|–|–|–|–|–|–|–|
-||–|–|0,37-2,2 kW<br>(0,5-3 HP)|–|–|–|–|–|–|
-||0,37-7,5 kW<br>(0,5-10 HP)|–|–|50 m (164 pi)|Oui<sup>1)</sup>|50 m<br>(164 pi)|Oui|–|–|
-||11-15 kW<br>(15-20 HP)|–|–|150 m (492 pi)|Oui<sup>1)</sup>|50 m<br>(164 pi)|Oui|–|–|
-|Filtre<br>sinus|18,5-22 kW<br>(25-30 HP)|–|–|150 m (492 pi)|Oui<sup>1)</sup>|100 m<br>(328 pi)|Oui|–|–|
-||–|0,37-4 kW<br>(0,5-5,4 HP)|–|–|–|–|–|–|–|
-||–|–|0,37-2,2 kW<br>(0,5-3 HP)|50 m (164 pi)|Oui<sup>1)</sup>|50 m<br>(164 pi)|Oui|–|–|
-||0,37-15 kW<br>(0,5-20 HP)|–|–|150 m (492 pi)|Oui<sup>1)</sup>|100 m<br>(328 pi)|Oui|–|–|
-|Filtre CEM<br>|18,5-22 kW<br>(25-30 HP)|–|–|–|–|–|–|–|–|
-|+<br>filtre sinus|–|0,37-4 kW<br>(0,5-5,4 HP)|–|–|–|–|–|–|–|
-||–|–|0,37-2,2 kW<br>(0,5-3 HP)|150 m (492 pi)|Oui<sup>1)</sup>|100 m<br>(328 pi)|Oui|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de ﬁltre (externe)</strong></th><th colspan="3"><strong>Tension d'alimentation/puissance nominale</strong></th><th colspan="2"><strong>Classe A2/EN 55011</strong></th><th colspan="2"><strong>Classe A1/EN 55011</strong></th><th colspan="2"><strong>Classe B/EN 55011</strong></th></tr>
+<tr><td></td><td><strong>3 x 380-480 V</strong></td><td><strong>3 x 200-240 V</strong></td><td><strong>1 x 200-240 V</strong></td><td><strong>Par conduction</strong></td><td><strong>Rayonnée s</strong></td><td><strong>Par conduction</strong></td><td><strong><sup>Rayonnées</sup></strong></td><td><strong>Par conduction</strong></td><td><strong><sup>Rayonnées</sup></strong></td></tr>
+<tr><td rowspan="3">Filtre CEM</td><td>0,37-22 kW (0,5-30 HP)</td><td>–</td><td>–</td><td>100 m (328 pi)</td><td>Oui<sup>1)</sup></td><td>100 m (328 pi)</td><td>Oui</td><td>25 m (82 pi)</td><td>–</td></tr>
+<tr><td>–</td><td>0,37-4 kW (0,5-5,4 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>100 m (328 pi)</td><td>Oui<sup>1)</sup></td><td>100 m (328 pi)</td><td>Oui</td><td>40 m (131 pi)</td><td>–</td></tr>
+<tr><td rowspan="4">Filtre dU/dt</td><td>0,37-7,5 kW (0,5-10 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>11-22 kW (15-30 HP)</td><td>–</td><td>–</td><td>150 m (492 pi)</td><td>Oui<sup>1)</sup></td><td>40 m (131 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>0,37-4 kW (0,5-5,4 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="5">Filtre sinus</td><td>0,37-7,5 kW (0,5-10 HP)</td><td>–</td><td>–</td><td>50 m (164 pi)</td><td>Oui<sup>1)</sup></td><td>50 m (164 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td>11-15 kW (15-20 HP)</td><td>–</td><td>–</td><td>150 m (492 pi)</td><td>Oui<sup>1)</sup></td><td>50 m (164 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td>18,5-22 kW (25-30 HP)</td><td>–</td><td>–</td><td>150 m (492 pi)</td><td>Oui<sup>1)</sup></td><td>100 m (328 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>0,37-4 kW (0,5-5,4 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>50 m (164 pi)</td><td>Oui<sup>1)</sup></td><td>50 m (164 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="4">Filtre CEM + ﬁltre sinus</td><td>0,37-15 kW (0,5-20 HP)</td><td>–</td><td>–</td><td>150 m (492 pi)</td><td>Oui<sup>1)</sup></td><td>100 m (328 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+<tr><td>18,5-22 kW (25-30 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>0,37-4 kW (0,5-5,4 HP)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>–</td><td>–</td><td>0,37-2,2 kW (0,5-3 HP)</td><td>150 m (492 pi)</td><td>Oui<sup>1)</sup></td><td>100 m (328 pi)</td><td>Oui</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 2.14  Émission CEM (type de filtre : externe)**
 
@@ -120,23 +126,25 @@ Les essais ont été effectués selon les normes de base suivantes :
 
 Le FC 280 est conforme à la norme CEI 61800-3. Voir le Tableau 2.15 pour des précisions.
 
-|**Plage de tension : 380-480**|**V**|||||
-|---|---|---|---|---|---|
-|**Norme produit**|||**61800-**|**3**||
-|**Test**|**Décharge**<br>**électrostatique**|**Immunité**<br>**aux champs**<br>**rayonnés**|**Salves**|**Surtension**|**Immunité**<br>**aux champs**<br>**conduits**|
-|**Critère d'acceptation**|**B**|**B**|**B**|**A**|**A**|
-|Câble secteur|–|–|2 kV CN|2 kV/2ΩDM<br>2 kV/12ΩCM|10 VRMS|
-|Câble du moteur|–|–|4 kV CCC|–|10 VRMS|
-|Câble de la résistance de<br>freinage|–|–|4 kV CCC|–|10 VRMS|
-|Câble de répartition de la<br>charge|–|–|4 kV CCC|–|10 VRMS|
-|Câble de relais|–|–|4 kV CCC|–|10 VRMS|
-|Câble de commande|–|–|Longueur > 2 m<br>(6,6 pi)<br>1 kV CCC|Non blindé :<br>1 kV/42ΩCM|10 VRMS|
-|Câble de bus de terrain/<br>standard|–|–|Longueur > 2 m<br>(6,6 pi)<br>1 kV CCC|Non blindé :<br>1 kV/42ΩCM|10 VRMS|
-|Câble LCP|–|–|Longueur > 2 m<br>(6,6 pi)<br>1 kV CCC|–|10 VRMS|
-|Boîtier|4 kV CD<br>|10 V/m|–|–|–|
-||8 kV AD|||||
-|**Définitions**||||||
-|CD : décharge de contact<br>AD : Rejet d'air||DM : Mode différ<br>CM : Mode comm|fentiel<br>un|CN : injection directe par co<br>CCC : injection par pince de|uplage réseau<br>couplage capacitif|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="6"><strong>Plage de tension : 380-480 V</strong></th></tr>
+<tr><td><strong>Norme produit</strong></td><td colspan="5"><strong>61800-3</strong></td></tr>
+<tr><td><strong>Test</strong></td><td><strong>Décharge électrostatique</strong></td><td><strong>Immunité aux champs rayonnés</strong></td><td><strong>Salves</strong></td><td><strong>Surtension</strong></td><td><strong>Immunité aux champs conduits</strong></td></tr>
+<tr><td><strong>Critère d'acceptation</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>A</strong></td><td><strong>A</strong></td></tr>
+<tr><td>Câble secteur</td><td>–</td><td>–</td><td>2 kV CN</td><td>2 kV/2 Ω DM<br>2 kV/12 Ω CM</td><td>10 VRMS</td></tr>
+<tr><td>Câble du moteur</td><td>–</td><td>–</td><td>4 kV CCC</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Câble de la résistance de freinage</td><td>–</td><td>–</td><td>4 kV CCC</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Câble de répartition de la charge</td><td>–</td><td>–</td><td>4 kV CCC</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Câble de relais</td><td>–</td><td>–</td><td>4 kV CCC</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Câble de commande</td><td>–</td><td>–</td><td>Longueur &gt; 2 m (6,6 pi)<br>1 kV CCC</td><td>Non blindé :<br>1 kV/42 Ω CM</td><td>10 VRMS</td></tr>
+<tr><td>Câble de bus de terrain/standard</td><td>–</td><td>–</td><td>Longueur &gt; 2 m (6,6 pi)<br>1 kV CCC</td><td>Non blindé :<br>1 kV/42 Ω CM</td><td>10 VRMS</td></tr>
+<tr><td>Câble LCP</td><td>–</td><td>–</td><td>Longueur &gt; 2 m (6,6 pi)<br>1 kV CCC</td><td>–</td><td>10 VRMS</td></tr>
+<tr><td>Boîtier</td><td>4 kV CD<br>8 kV AD</td><td>10 V/m</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td colspan="6"><strong>Déﬁnitions</strong></td></tr>
+<tr><td colspan="2">CD : décharge de contact<br>AD : Rejet d'air</td><td colspan="2">DM : Mode diﬀérentiel<br>CM : Mode commun</td><td colspan="2">CN : injection directe par couplage réseau<br>CCC : injection par pince de couplage capacitif</td></tr>
+</table>
+</div>
 
 **Tableau 2.15 Immunité CEM**
 

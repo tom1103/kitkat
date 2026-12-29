@@ -8,74 +8,124 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 <span id="page-84"></span>
 
-|2||||||bo483.10|
-|---|---|---|---|---|---|---|
-||IEC|UL|Type 1/12||IEC|e30<br>UL|
-|||Bussmann<br>P/N|L (cu. ft)|||Bussmann<br>P/N|
-|FA09–FA12||||FB09–FB12<br>FK09–FK12|||
-|05-206A|315 A, aR|170M2619|127 (4.5)|05-206A|315 A, aR|170M2619|
-|05-245A|350 A, aR|170M2620|127 (4.5)|05-245A|350 A, aR|170M2620|
-|05-302A|400 A, aR|170M2621|127 (4.5)|05-302A|400 A, aR|170M2621|
-|05-385A|475 A, aR|170M9007|127 (4.5)|05-385A|475 A, aR|170M9007|
-|05-395A|630 A, aR|170M4016|218 (7.7)|05-395A|630 A, aR|170M4016|
-|05-480A|630 A, aR|170M4016|218 (7.7)|05-480A|630 A, aR|170M4016|
-|05-588A|800 A, aR|170M4018|218 (7.7)|05-588A|800 A, aR|170M4018|
-|05-658A|1000 A,aR|170M6014|665(23.5)|05-658A|1000 A,aR|170M6014|
-|05-736A|1000 A, aR|170M6014|665 (23.5)|05-736A|1000 A, aR|170M6014|
-|05-799A|1250 A, aR|170M7309|665 (23.5)|05-799A|1250 A, aR|170M7309|
-|05-893A|1250 A, aR|170M7309|790 (27.9)|05-893A|1250 A, aR|170M7309|
-|05-1000|1250 A, aR|170M7309|790 (27.9)|05-1000|1250 A, aR|170M7309|
-|05-1120|1800 A, aR|170M7340|790 (27.9)|05-1120|1800 A, aR|170M7340|
-|05-1260|1800 A, aR|170M7340|790 (27.9)|05-1260|1800 A, aR|170M7340|
-|07-125A|315 A, aR|170M2619|127 (4.5)|07-125A|315 A, aR|170M2619|
-|07-144A|315 A, aR|170M2619|127 (4.5)|07-144A|315 A, aR|170M2619|
-|07-186A|315 A, aR|170M2619|127 (4.5)|07-186A|315 A, aR|170M2619|
-|07-235A|550 A, aR|170M4015|218 (7.7)|07-235A|550 A, aR|170M4015|
-|07-282A|550 A, aR|170M4015|218 (7.7)|07-282A|550 A, aR|170M4015|
-|07-336A|550 A, aR|170M4015|218 (7.7)|07-336A|550 A, aR|170M4015|
-|07-385A|550 A, aR|170M4015|218 (7.7)|07-385A|550 A, aR|170M4015|
-|07-416A|630 A,aR|170M4016|218(7.7)|07-416A|630 A,aR|170M4016|
-|07-450A|1250 A, aR|170M7342|665 (23.5)|07-450A|1250 A, aR|170M7342|
-|07-500A|1250 A, aR|170M7342|665 (23.5)|07-500A|1250 A, aR|170M7342|
-|07-570A|1250 A, aR|170M7342|665 (23.5)|07-570A|1250 A, aR|170M7342|
-|07-630A|1250 A, aR|170M7342|665 (23.5)|07-630A|1250 A, aR|170M7342|
-|07-730A|1250 A, aR|170M7342|790 (27.9)|07-730A|1250 A, aR|170M7342|
-|07-850A|1250 A, aR|170M7342|790 (27.9)|07-850A|1250 A, aR|170M7342|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>FA09–FA12</td><td>IEC</td><td colspan="2">UL<br>Type 1/12 Bussmann<br>P/N<br>L (cu. ft)</td></tr>
+<tr><td>05-206A</td><td>315 A, aR</td><td>170M2619</td><td>127 (4.5)</td></tr>
+<tr><td>05-245A</td><td>350 A, aR</td><td>170M2620</td><td>127 (4.5)</td></tr>
+<tr><td>05-302A</td><td>400 A, aR</td><td>170M2621</td><td>127 (4.5)</td></tr>
+<tr><td>05-385A</td><td>475 A, aR</td><td>170M9007</td><td>127 (4.5)</td></tr>
+<tr><td>05-395A</td><td>630 A, aR</td><td>170M4016</td><td>218 (7.7)</td></tr>
+<tr><td>05-480A</td><td>630 A, aR</td><td>170M4016</td><td>218 (7.7)</td></tr>
+<tr><td>05-588A</td><td>800 A, aR</td><td>170M4018</td><td>218 (7.7)</td></tr>
+<tr><td>05-658A</td><td>1000 A, aR</td><td>170M6014</td><td>665 (23.5)</td></tr>
+<tr><td>05-736A</td><td>1000 A, aR</td><td>170M6014</td><td>665 (23.5)</td></tr>
+<tr><td>05-799A</td><td>1250 A, aR</td><td>170M7309</td><td>665 (23.5)</td></tr>
+<tr><td>05-893A</td><td>1250 A, aR</td><td>170M7309</td><td>790 (27.9)</td></tr>
+<tr><td>05-1000</td><td>1250 A, aR</td><td>170M7309</td><td>790 (27.9)</td></tr>
+<tr><td>05-1120</td><td>1800 A, aR</td><td>170M7340</td><td>790 (27.9)</td></tr>
+<tr><td>05-1260</td><td>1800 A, aR</td><td>170M7340</td><td>790 (27.9)</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>FB09–FB12 FK09–FK12</td><td>IEC</td><td>UL Bussmann P/N</td></tr>
+<tr><td>05-206A</td><td>315 A, aR</td><td>170M2619</td></tr>
+<tr><td>05-245A</td><td>350 A, aR</td><td>170M2620</td></tr>
+<tr><td>05-302A</td><td>400 A, aR</td><td>170M2621</td></tr>
+<tr><td>05-385A</td><td>475 A, aR</td><td>170M9007</td></tr>
+<tr><td>05-395A</td><td>630 A, aR</td><td>170M4016</td></tr>
+<tr><td>05-480A</td><td>630 A, aR</td><td>170M4016</td></tr>
+<tr><td>05-588A</td><td>800 A, aR</td><td>170M4018</td></tr>
+<tr><td>05-658A</td><td>1000 A, aR</td><td>170M6014</td></tr>
+<tr><td>05-736A</td><td>1000 A, aR</td><td>170M6014</td></tr>
+<tr><td>05-799A</td><td>1250 A, aR</td><td>170M7309</td></tr>
+<tr><td>05-893A</td><td>1250 A, aR</td><td>170M7309</td></tr>
+<tr><td>05-1000</td><td>1250 A, aR</td><td>170M7309</td></tr>
+<tr><td>05-1120</td><td>1800 A, aR</td><td>170M7340</td></tr>
+<tr><td>05-1260</td><td>1800 A, aR</td><td>170M7340</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>07-125A</td><td>315 A, aR</td><td>170M2619</td><td>127 (4.5)</td></tr>
+<tr><td>07-144A</td><td>315 A, aR</td><td>170M2619</td><td>127 (4.5)</td></tr>
+<tr><td>07-186A</td><td>315 A, aR</td><td>170M2619</td><td>127 (4.5)</td></tr>
+<tr><td>07-235A</td><td>550 A, aR</td><td>170M4015</td><td>218 (7.7)</td></tr>
+<tr><td>07-282A</td><td>550 A, aR</td><td>170M4015</td><td>218 (7.7)</td></tr>
+<tr><td>07-336A</td><td>550 A, aR</td><td>170M4015</td><td>218 (7.7)</td></tr>
+<tr><td>07-385A</td><td>550 A, aR</td><td>170M4015</td><td>218 (7.7)</td></tr>
+<tr><td>07-416A</td><td>630 A, aR</td><td>170M4016</td><td>218 (7.7)</td></tr>
+<tr><td>07-450A</td><td>1250 A, aR</td><td>170M7342</td><td>665 (23.5)</td></tr>
+<tr><td>07-500A</td><td>1250 A, aR</td><td>170M7342</td><td>665 (23.5)</td></tr>
+<tr><td>07-570A</td><td>1250 A, aR</td><td>170M7342</td><td>665 (23.5)</td></tr>
+<tr><td>07-630A</td><td>1250 A, aR</td><td>170M7342</td><td>665 (23.5)</td></tr>
+<tr><td>07-730A</td><td>1250 A, aR</td><td>170M7342</td><td>790 (27.9)</td></tr>
+<tr><td>07-850A</td><td>1250 A, aR</td><td>170M7342</td><td>790 (27.9)</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>07-125A</td><td>315 A, aR</td><td>170M2619</td></tr>
+<tr><td>07-144A</td><td>315 A, aR</td><td>170M2619</td></tr>
+<tr><td>07-186A</td><td>315 A, aR</td><td>170M2619</td></tr>
+<tr><td>07-235A</td><td>550 A, aR</td><td>170M4015</td></tr>
+<tr><td>07-282A</td><td>550 A, aR</td><td>170M4015</td></tr>
+<tr><td>07-336A</td><td>550 A, aR</td><td>170M4015</td></tr>
+<tr><td>07-385A</td><td>550 A, aR</td><td>170M4015</td></tr>
+<tr><td>07-416A</td><td>630 A, aR</td><td>170M4016</td></tr>
+<tr><td>07-450A</td><td>1250 A, aR</td><td>170M7342</td></tr>
+<tr><td>07-500A</td><td>1250 A, aR</td><td>170M7342</td></tr>
+<tr><td>07-570A</td><td>1250 A, aR</td><td>170M7342</td></tr>
+<tr><td>07-630A</td><td>1250 A, aR</td><td>170M7342</td></tr>
+<tr><td>07-730A</td><td>1250 A, aR</td><td>170M7342</td></tr>
+<tr><td>07-850A</td><td>1250 A, aR</td><td>170M7342</td></tr>
+</table>
+</div>
 
 <span id="page-85"></span>
 
-|3||
-|---|---|
-||L1/L2/L3<br>U/V/W|
-||[mm<sup>2</sup>(AWG)]|
-|05-206A|2x50 (2x1/0)|
-|05-245A|2x70 (2x2/0)|
-|05-302A|2x95 (2x3/0)|
-|05-385A|2x120 (2x250 mcm)|
-|05-395A<br>|2x120 (2x250 mcm)<br>|
-|05-480A|2x185 (2x350 mcm)|
-|05-588A|2x240 (2x500 mcm)|
-|05-658A|3x150 (3x350 mcm), 4x95 (4x4/0 mcm)|
-|05-736A|3x185 (3x350 mcm), 4x120 (4x250 mcm)|
-|05-799A|3x240 (3x400 mcm), 4x150 (4x300 mcm)|
-|05-893A|3x240 (3x500 mcm), 4x185 (4x350 mcm)|
-|05-1000|4x185 (4x400 mcm), 5x150 (5x300 mcm)|
-|05-1120|4x240 (4x500 mcm), 5x185 (5x350 mcm)|
-|05-1260|4x300 (4x600 mcm), 5x185 (5x400 mcm)|
-|07-125A|1x70 (1x2/0)|
-|07-144A|1x95 (1x4/0)|
-|07-186A|2x50 (2x1 AWG)|
-|07-235A|2x70 (2x2/0)|
-|07-282A|2x95(2x3/0)|
-|07-336A|2x120 (2x4/0)|
-|07-385A|2x120 (2x250mcm)|
-|07-416A|2x150(2x300 mcm)|
-|07-450A|3x95(3x4/0),4x70(4x2/0)|
-|07-500A|3x120 (3x4/0),4x70 (4x2/0)|
-|07-570A|3x120(3x250 mcm),4x95(4x3/0)|
-|07-630A|3x150(3x300 mcm),4x95(4x4/0)|
-|07-730A|3x185(3x350 mcm),4x120(4x250 mcm)|
-|07-850A|3x240 (3x500 mcm), 4x150 (4x300 mcm)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>L1/L2/L3<br>U/V/W<br>[mm<sup>2</sup> (AWG)]</td></tr>
+<tr><td>05-206A</td><td>2x50 (2x1/0)</td></tr>
+<tr><td>05-245A</td><td>2x70 (2x2/0)</td></tr>
+<tr><td>05-302A</td><td>2x95 (2x3/0)</td></tr>
+<tr><td>05-385A</td><td>2x120 (2x250 mcm)</td></tr>
+<tr><td>05-395A</td><td>2x120 (2x250 mcm)</td></tr>
+<tr><td>05-480A</td><td>2x185 (2x350 mcm)</td></tr>
+<tr><td>05-588A</td><td>2x240 (2x500 mcm)</td></tr>
+<tr><td>05-658A</td><td>3x150 (3x350 mcm), 4x95 (4x4/0 mcm)</td></tr>
+<tr><td>05-736A</td><td>3x185 (3x350 mcm), 4x120 (4x250 mcm)</td></tr>
+<tr><td>05-799A</td><td>3x240 (3x400 mcm), 4x150 (4x300 mcm)</td></tr>
+<tr><td>05-893A</td><td>3x240 (3x500 mcm), 4x185 (4x350 mcm)</td></tr>
+<tr><td>05-1000</td><td>4x185 (4x400 mcm), 5x150 (5x300 mcm)</td></tr>
+<tr><td>05-1120</td><td>4x240 (4x500 mcm), 5x185 (5x350 mcm)</td></tr>
+<tr><td>05-1260</td><td>4x300 (4x600 mcm), 5x185 (5x400 mcm)</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>07-125A</td><td>1x70 (1x2/0)</td></tr>
+<tr><td>07-144A</td><td>1x95 (1x4/0)</td></tr>
+<tr><td>07-186A</td><td>2x50 (2x1 AWG)</td></tr>
+<tr><td>07-235A</td><td>2x70 (2x2/0)</td></tr>
+<tr><td>07-282A</td><td>2x95 (2x3/0)</td></tr>
+<tr><td>07-336A</td><td>2x120 (2x4/0)</td></tr>
+<tr><td>07-385A</td><td>2x120 (2x250 mcm)</td></tr>
+<tr><td>07-416A</td><td>2x150 (2x300 mcm)</td></tr>
+<tr><td>07-450A</td><td>3x95 (3x4/0), 4x70 (4x2/0)</td></tr>
+<tr><td>07-500A</td><td>3x120 (3x4/0), 4x70 (4x2/0)</td></tr>
+<tr><td>07-570A</td><td>3x120 (3x250 mcm), 4x95 (4x3/0)</td></tr>
+<tr><td>07-630A</td><td>3x150 (3x300 mcm), 4x95 (4x4/0)</td></tr>
+<tr><td>07-730A</td><td>3x185 (3x350 mcm), 4x120 (4x250 mcm)</td></tr>
+<tr><td>07-850A</td><td>3x240 (3x500 mcm), 4x150 (4x300 mcm)</td></tr>
+</table>
+</div>
 
 <span id="page-86"></span>
 
@@ -115,15 +165,18 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 
 ![](_img/p0092-01.png){width=388px}
 
-|[mm (in)]|A|A1|A2|B|B1|C|C1|D||
-|---|---|---|---|---|---|---|---|---|---|
-|FA09|844 (33.2)|25 (1.0)|20 (0.8)|180 (7.1)|33.1 (1.3)|200 (7.9)|25 (1.0)|225 (8.9)|4 x M10|
-|FA10|1051 (41.4)|25 (1.0)|20 (0.8)|280 (11.0)|33.1 (1.3)|271 (10.7)|39.5 (1.6)|225 (8.9)|4 x M10|
-|FA11|1545 (60.8)|17.6 (0.7)|15 (0.6)|412 (16.2)|45.6 (1.8)|430 (16.9)|38.5 (1.5)|225 (8.9)|6 x M10|
-|FA12|1545 (60.8)|17.6 (0.7)|15 (0.6)|508 (20.0)|45.6 (1.8)|526 (20.7)|38.5 (1.5)|225 (8.9)|6 x M10|
-|FK09a/FB09a|944 (37.2)|25 (1.0)|24.2 (1.0)|180 (7.1)|33.1 (1.3)|200 (7.9)|63.5 (2.5)|225 (8.9)|4 x M10|
-|FK09c/FB09c|1380 (54.3)|25 (1.0)|18.7 (0.7)|180 (7.1)|33.1 (1.3)|200 (7.9)|63.5 (2.5)|225 (8.9)|4 x M10|
-|FK10a/FB10a|1176 (46.3)|25 (1.0)|24.5 (1.0)|280 (11.0)|33.1 (1.3)|271 (10.7)|74.5 (2.9)|225 (8.9)|4 x M10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[mm (in)]</td><td>A</td><td>A1</td><td>A2</td><td>B</td><td>B1</td><td>C</td><td>C1</td><td>D</td><td></td></tr>
+<tr><td>FA09</td><td>844 (33.2)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>25 (1.0)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>FA10</td><td>1051 (41.4)</td><td>25 (1.0)</td><td>20 (0.8)</td><td>280 (11.0)</td><td>33.1 (1.3)</td><td>271 (10.7)</td><td>39.5 (1.6)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>FA11</td><td>1545 (60.8)</td><td>17.6 (0.7)</td><td>15 (0.6)</td><td>412 (16.2)</td><td>45.6 (1.8)</td><td>430 (16.9)</td><td>38.5 (1.5)</td><td>225 (8.9)</td><td>6 x M10</td></tr>
+<tr><td>FA12</td><td>1545 (60.8)</td><td>17.6 (0.7)</td><td>15 (0.6)</td><td>508 (20.0)</td><td>45.6 (1.8)</td><td>526 (20.7)</td><td>38.5 (1.5)</td><td>225 (8.9)</td><td>6 x M10</td></tr>
+<tr><td>FK09a/FB09a</td><td>944 (37.2)</td><td>25 (1.0)</td><td>24.2 (1.0)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>63.5 (2.5)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>FK09c/FB09c</td><td>1380 (54.3)</td><td>25 (1.0)</td><td>18.7 (0.7)</td><td>180 (7.1)</td><td>33.1 (1.3)</td><td>200 (7.9)</td><td>63.5 (2.5)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+<tr><td>FK10a/FB10a</td><td>1176 (46.3)</td><td>25 (1.0)</td><td>24.5 (1.0)</td><td>280 (11.0)</td><td>33.1 (1.3)</td><td>271 (10.7)</td><td>74.5 (2.9)</td><td>225 (8.9)</td><td>4 x M10</td></tr>
+</table>
+</div>
 
 ![](_img/p0092-04.png){width=609px}
 
@@ -206,3 +259,13 @@ Illustrations **/** Abbildungen **/** Illustrations **/** Illustrazioni **/** Il
 <span id="page-109"></span>
 
 <span id="page-110"></span>
+
+<span id="page-111"></span>
+
+<span id="page-112"></span>
+
+![](_img/p0112-00.png){width=681px}
+
+**Danfoss A/S** Ulsnaes 1 DK-6300 Graasten
+
+Any information, including, but not limited to information on selection of product, its application or use, product design, weight, dimensions, capacity or any other technical data in product manuals, catalog descriptions, advertisements, etc. and whether made available in writing, orally, electronically, online or via download, shall be considered informative, and is only binding if and to the extent, explicit reference is made in a quotation or order confirmation. Danfoss cannot accept any responsibility for possible errors in catalogs, brochures, videos and other material. Danfoss reserves the right to alter its products without notice. This also applies to products ordered but not delivered provided that such alterations can be made without changes to form, fit or function of the product. All trademarks in this material are property of Danfoss A/S or Danfoss group companies. Danfoss and the Danfoss logo are trademarks of Danfoss A/S. All rights reserved.

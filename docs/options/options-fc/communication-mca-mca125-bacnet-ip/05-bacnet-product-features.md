@@ -28,15 +28,18 @@ The BACnet Custom Object Function enables the configuration of dynamic parameter
 
 **Table 21: Example of Mapping of Drive Parameter via BACnet/IP**
 
-|**Parameter group - MCT 10**|**BACnet object instance**|**Value (MCT 10 Setup 1)**|
-|---|---|---|
-|877.0|AV102|1900|
-|877.1|AV103|1908|
-|877.2|AV104|1945|
-|877.3|AV105|1946|
-|877.4|AV106|341|
-|...|...|...|
-|877.29|AV131|1634|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter group - MCT 10</strong></th><th><strong>BACnet object instance</strong></th><th><strong>Value (MCT 10 Setup 1)</strong></th></tr>
+<tr><td>877.0</td><td>AV102</td><td>1900</td></tr>
+<tr><td>877.1</td><td>AV103</td><td>1908</td></tr>
+<tr><td>877.2</td><td>AV104</td><td>1945</td></tr>
+<tr><td>877.3</td><td>AV105</td><td>1946</td></tr>
+<tr><td>877.4</td><td>AV106</td><td>341</td></tr>
+<tr><td>...</td><td>...</td><td>...</td></tr>
+<tr><td>877.29</td><td>AV131</td><td>1634</td></tr>
+</table>
+</div>
 
 ### 5.1.4 Access from Other Fieldbus Networks
 
@@ -66,18 +69,24 @@ Example:
 
 **Table 22: Configuring Array Type Parameter in Parameter 877.0 Custom Object List**
 
-|**Parameter number**|**Array index**|
-|---|---|
-|1310|0008|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Array index</strong></th></tr>
+<tr><td>1310</td><td>0008</td></tr>
+</table>
+</div>
 
 If there is no need for specifying an array index, enter parameter numbers into the 4 rightmost digits as well. <u>Table 23 shows an example</u> where parameter 877.0 Custom Object List has a value of 1310 or 13100000.
 
 **Table 23: Configuring Non-array Type Parameter in Parameter 877.0 Custom Object List**
 
-|**Parameter number**|**Array index**|
-|---|---|
-|1310|0000|
-|1310|{Empty}|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number</strong></th><th><strong>Array index</strong></th></tr>
+<tr><td>1310</td><td>0000</td></tr>
+<tr><td>1310</td><td>{Empty}</td></tr>
+</table>
+</div>
 
 NOTE:
 
@@ -139,28 +148,31 @@ Parameters for PTU 025 are available without PTU 025 options as well. It is poss
 
 **Table 24: Filter Monitoring Objects**
 
-|**S. No**|**ID**|**Object name**|**Parameter number**|**Unit**|**R/W**|
-|---|---|---|---|---|---|
-|1|AI:14|Pressure Sensor 1|3126|Pascal|R|
-|2|AI:15|Pressure Sensor 2|3127|Pascal|R|
-|3|AI:16|Pressure Sensor 3|3128|Pascal|R|
-|4|AI:17|Pressure Sensor 4|3129|Pascal|R|
-|5|AV:80|Below level thresh-<br>old [0]|3121[0]|Pascal|R/W|
-|6|AV:81|Below level thresh-<br>old [1]|3121[1]|Pascal|R/W|
-|7|AV:82|Below level thresh-<br>old [2]|3121[2]|Pascal|R/W|
-|8|AV:83|Below level thresh-<br>old [3]|3121[3]|Pascal|R/W|
-|9|AV:84|Above level thresh-<br>old [0]|3122[0]|Pascal|R/W|
-|10|AV:85|Above level thresh-<br>old [1]|3122[1]|Pascal|R/W|
-|11|AV:86|Above level thresh-<br>old [2]|3122[2]|Pascal|R/W|
-|12|AV:87|Above level thresh-<br>old [3]|3122[3]|Pascal|R/W|
-|13|AV:88|On Delay Time [0]|P3123[0]|S|R/W|
-|14|AV:89|On Delay Time [1]|P3123[1]|S|R/W|
-|15|AV:90|On Delay Time [2]|P3123[2]|S|R/W|
-|16|AV:91|On Delay Time [3]|P3123[3]|S|R/W|
-|17|AV:92|Reset Delay Time [0]|P3124[0]|S|R/W|
-|18|AV:93|Reset Delay Time [1]|P3124[1]|S|R/W|
-|19|AV:94|Reset Delay Time [2]|P3124[2]|S|R/W|
-|20|AV:95|Reset Delay Time [3]|P3124[3]|S|R/W|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>S. No</strong></th><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Parameter number</strong></th><th><strong>Unit</strong></th><th><strong>R/W</strong></th></tr>
+<tr><td>1</td><td>AI:14</td><td>Pressure Sensor 1</td><td>3126</td><td>Pascal</td><td>R</td></tr>
+<tr><td>2</td><td>AI:15</td><td>Pressure Sensor 2</td><td>3127</td><td>Pascal</td><td>R</td></tr>
+<tr><td>3</td><td>AI:16</td><td>Pressure Sensor 3</td><td>3128</td><td>Pascal</td><td>R</td></tr>
+<tr><td>4</td><td>AI:17</td><td>Pressure Sensor 4</td><td>3129</td><td>Pascal</td><td>R</td></tr>
+<tr><td>5</td><td>AV:80</td><td>Below level thresh-old [0]</td><td>3121[0]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>6</td><td>AV:81</td><td>Below level thresh-old [1]</td><td>3121[1]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>7</td><td>AV:82</td><td>Below level thresh-old [2]</td><td>3121[2]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>8</td><td>AV:83</td><td>Below level thresh-old [3]</td><td>3121[3]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>9</td><td>AV:84</td><td>Above level thresh-old [0]</td><td>3122[0]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>10</td><td>AV:85</td><td>Above level thresh-old [1]</td><td>3122[1]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>11</td><td>AV:86</td><td>Above level thresh-old [2]</td><td>3122[2]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>12</td><td>AV:87</td><td>Above level thresh-old [3]</td><td>3122[3]</td><td>Pascal</td><td>R/W</td></tr>
+<tr><td>13</td><td>AV:88</td><td>On Delay Time [0]</td><td>P3123[0]</td><td>S</td><td>R/W</td></tr>
+<tr><td>14</td><td>AV:89</td><td>On Delay Time [1]</td><td>P3123[1]</td><td>S</td><td>R/W</td></tr>
+<tr><td>15</td><td>AV:90</td><td>On Delay Time [2]</td><td>P3123[2]</td><td>S</td><td>R/W</td></tr>
+<tr><td>16</td><td>AV:91</td><td>On Delay Time [3]</td><td>P3123[3]</td><td>S</td><td>R/W</td></tr>
+<tr><td>17</td><td>AV:92</td><td>Reset Delay Time [0]</td><td>P3124[0]</td><td>S</td><td>R/W</td></tr>
+<tr><td>18</td><td>AV:93</td><td>Reset Delay Time [1]</td><td>P3124[1]</td><td>S</td><td>R/W</td></tr>
+<tr><td>19</td><td>AV:94</td><td>Reset Delay Time [2]</td><td>P3124[2]</td><td>S</td><td>R/W</td></tr>
+<tr><td>20</td><td>AV:95</td><td>Reset Delay Time [3]</td><td>P3124[3]</td><td>S</td><td>R/W</td></tr>
+</table>
+</div>
 
 ![](_img/p0039-09.png){width=720px}
 
@@ -168,12 +180,15 @@ Parameters for PTU 025 are available without PTU 025 options as well. It is poss
 
 **Table 24: Filter Monitoring Objects -** (continued)
 
-|**S. No**|**ID**|**Object name**|**Parameter number**|**Unit**|**R/W**|
-|---|---|---|---|---|---|
-|21|MSV:4|Pressure Sensor 1<br>Cmp States|3130|No Unit|R|
-|22|MSV:5|Pressure Sensor 2<br>Cmp States|3130|No Unit|R|
-|23|MSV:6|Pressure Sensor 3<br>Cmp States|3130|No Unit|R|
-|24|MSV:7|Pressure Sensor 4<br>Cmp States|3130|No Unit|R|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>S. No</strong></th><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Parameter number</strong></th><th><strong>Unit</strong></th><th><strong>R/W</strong></th></tr>
+<tr><td>21</td><td>MSV:4</td><td>Pressure Sensor 1 Cmp States</td><td>3130</td><td>No Unit</td><td>R</td></tr>
+<tr><td>22</td><td>MSV:5</td><td>Pressure Sensor 2 Cmp States</td><td>3130</td><td>No Unit</td><td>R</td></tr>
+<tr><td>23</td><td>MSV:6</td><td>Pressure Sensor 3 Cmp States</td><td>3130</td><td>No Unit</td><td>R</td></tr>
+<tr><td>24</td><td>MSV:7</td><td>Pressure Sensor 4 Cmp States</td><td>3130</td><td>No Unit</td><td>R</td></tr>
+</table>
+</div>
 
 ### 5.2.2 Overview of Filter Monitoring
 
@@ -247,12 +262,13 @@ Digital readouts of the bits are available in parameter 31-30 Press Sense Cmp. S
 
 **Table 25: Overview of Bits Assigned to the Pressure Sensors**
 
-|**Bit**<br>**7**|**6**|**5**|**4**|**3**|**2**|**1**<br>**0**|
-|---|---|---|---|---|---|---|
-|Pressure sen-<br>4|3|2|1|4|3|2<br>1|
-|sor number|||||||
-|Pressure<br>H|H|H|H|L|L|L<br>L|
-|(high/low)|||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>7</strong></th><th><strong>6</strong></th><th><strong>5</strong></th><th><strong>4</strong></th><th><strong>3</strong></th><th><strong>2</strong></th><th><strong>1</strong></th><th><strong>0</strong></th></tr>
+<tr><td>Pressure sen-sor number</td><td>4</td><td>3</td><td>2</td><td>1</td><td>4</td><td>3</td><td>2</td><td>1</td></tr>
+<tr><td>Pressure (high/low)</td><td>H</td><td>H</td><td>H</td><td>H</td><td>L</td><td>L</td><td>L</td><td>L</td></tr>
+</table>
+</div>
 
 #### 5.2.2.5 How to Read/Write Filter Monitoring via BACnet/IP
 
@@ -386,21 +402,24 @@ The following list shows the parameters which contain warning log data:
 
 **Table 26: BACnet Objects that are Mapped with the Alarm and Warning Logs**
 
-|**AV object number**|**Register name**|**Comments**||
-|---|---|---|---|
-|||**Alarm log**|**Warning log**|
-|AV132|Freeze fault log for download|Changing the object will start or|stop log download.|
-|AV133|Amount of faults|The object shows the number of|warnings/alarms in log.|
-|AV133|Amount of faults|Number of alarms in the log.|Number of warnings in the log.|
-|AV134|Fault index pointer|Indices 100-109 select alarm log<br>entries.<br>Corresponding parameter15-30<br>Alarm Log: Error Code, [0]–[9].|Indices 0-29 select warning log<br>entries.<br>Corresponding parameter43-30<br>Warning Log: Warning Number,<br>[0]–[29]|
-|AV135|Fault number|Alarm code<br>Corresponds to parameter<br>15-30 Alarm Log: Error Code,<br>[0]–[9].|Warning code<br>Corresponds to parameter<br>43-30 Warning Log: Warning<br>Number, [0]–[29].|
-|AV136|Fault subcode|Alarm subcode<br>Corresponds to parameter<br>15-31 Alarm Log: Value, [0]–[9]|Warning subcode<br>Corresponds to parameter<br>43-31 Warning Log: Value, [0]–<br>[29].|
-|AV137|Fault time|Alarm duration<br>Corresponds to parameter<br>15-32 Alarrm Log: Time, [0]–[9].|Warning duration<br>Corresponds to parameter<br>43-32 Warning Log: Time, [0]–<br>[29].|
-|AV138|Fault date|Alarm days<br>Corresponds to parameter<br>15-33 Alarm Log: Date and<br>Time, [0]–[9]|Warning days<br>Corresponds to parameter<br>43-33 Warning Log: Date and<br>Time, [0]–[29].|
-|AV139|Fault setpoint (Only FC 202)|Setpoint if an alarm occurs.<br>Corresponds to parameter<br>15-34 Alarm Log: Setpoint, [0]–<br>[9].|Setpoint if a warning occurs.<br>Corresponds to parameter<br>43-34 Warning Log: Setpoint,<br>[0]–[29].|
-|AV140|Fault feedback (Only FC 202)|Feedback if an alarm occurs.<br>Corresponds to parameter<br>15-35 Alarm Log: Feedback, [0]–<br>[9].|Feedback if a warning occurs.<br>Corresponds to parameter<br>43-35 Warning Log: Feedback,<br>[0]–[29].|
-|AV141|Fault current demand (Only FC<br>202)|Current demand if an alarm oc-<br>curs.<br>Corresponds to parameter<br>15-36 Alarm Log: Current<br>Demand, [0]–[9].|Current demand if a warning<br>occurs.<br>Corresponds to parameter<br>43-36 Warning Log: Current<br>Demand, [0]–[29].|
-|AV142|Fault speed|Speed if an alarm occurs.<br>Corresponds to parameter<br>15-38 Alarm Log: Speed, [0]–[9].|Speed if a warning occurs.<br>Corresponds to parameter<br>43-38 Warning Log: Speed, [0]–<br>[29].|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>AV object number</strong></th><th rowspan="2"><strong>Register name</strong></th><th colspan="2"><strong>Comments</strong></th></tr>
+<tr><td><strong>Alarm log</strong></td><td><strong>Warning log</strong></td></tr>
+<tr><td>AV132</td><td>Freeze fault log for download</td><td colspan="2">Changing the object will start or stop log download.</td></tr>
+<tr><td>AV133</td><td>Amount of faults</td><td colspan="2">The object shows the number of warnings/alarms in log.</td></tr>
+<tr><td>AV133</td><td>Amount of faults</td><td>Number of alarms in the log.</td><td>Number of warnings in the log.</td></tr>
+<tr><td>AV134</td><td>Fault index pointer</td><td>Indices 100-109 select alarm log entries.<br>Corresponding parameter 15-30 Alarm Log: Error Code, [0]–[9].</td><td>Indices 0-29 select warning log entries.<br>Corresponding parameter 43-30 Warning Log: Warning Number, [0]–[29]</td></tr>
+<tr><td>AV135</td><td>Fault number</td><td>Alarm code<br>Corresponds to parameter 15-30 Alarm Log: Error Code, [0]–[9].</td><td>Warning code<br>Corresponds to parameter 43-30 Warning Log: Warning Number, [0]–[29].</td></tr>
+<tr><td>AV136</td><td>Fault subcode</td><td>Alarm subcode<br>Corresponds to parameter 15-31 Alarm Log: Value, [0]–[9]</td><td>Warning subcode<br>Corresponds to parameter 43-31 Warning Log: Value, [0]– [29].</td></tr>
+<tr><td>AV137</td><td>Fault time</td><td>Alarm duration<br>Corresponds to parameter 15-32 Alarrm Log: Time, [0]–[9].</td><td>Warning duration<br>Corresponds to parameter 43-32 Warning Log: Time, [0]– [29].</td></tr>
+<tr><td>AV138</td><td>Fault date</td><td>Alarm days<br>Corresponds to parameter 15-33 Alarm Log: Date and Time, [0]–[9]</td><td>Warning days<br>Corresponds to parameter 43-33 Warning Log: Date and Time, [0]–[29].</td></tr>
+<tr><td>AV139</td><td>Fault setpoint (Only FC 202)</td><td>Setpoint if an alarm occurs. Corresponds to parameter 15-34 Alarm Log: Setpoint, [0]– [9].</td><td>Setpoint if a warning occurs. Corresponds to parameter 43-34 Warning Log: Setpoint, [0]–[29].</td></tr>
+<tr><td>AV140</td><td>Fault feedback (Only FC 202)</td><td>Feedback if an alarm occurs. Corresponds to parameter 15-35 Alarm Log: Feedback, [0]– [9].</td><td>Feedback if a warning occurs. Corresponds to parameter 43-35 Warning Log: Feedback, [0]–[29].</td></tr>
+<tr><td>AV141</td><td>Fault current demand (Only FC 202)</td><td>Current demand if an alarm oc-curs.<br>Corresponds to parameter 15-36 Alarm Log: Current Demand, [0]–[9].</td><td>Current demand if a warning occurs.<br>Corresponds to parameter 43-36 Warning Log: Current Demand, [0]–[29].</td></tr>
+<tr><td>AV142</td><td>Fault speed</td><td>Speed if an alarm occurs. Corresponds to parameter 15-38 Alarm Log: Speed, [0]–[9].</td><td>Speed if a warning occurs. Corresponds to parameter 43-38 Warning Log: Speed, [0]– [29].</td></tr>
+</table>
+</div>
 
 ![](_img/p0044-04.png){width=701px}
 
@@ -408,34 +427,34 @@ The following list shows the parameters which contain warning log data:
 
 **Table 26: BACnet Objects that are Mapped with the Alarm and Warning Logs -** (continued)
 
-|**AV object number**|**Register name**|**Comments**<br>**Alarm log**|**Warning log**|
-|---|---|---|---|
-|AV143|Fault duration|Corresponds to parameter43-32|Warning Log: Time.|
-|||NOTE:This is not used in the alarm log.||
-|AV144|Fault ext. ref|EXT. reference if an alarm oc-<br>curs.<br>Corresponds to parameter<br>40-40 Alarm Log: Ext. Reference,<br>[0]–[9].|EXT. reference if a warning oc-<br>curs.<br>Corresponds to parame-<br>ter43-40 Warning Log: Ext.<br>Reference, [0]–[29].|
-|AV145|Fault frequency|Frequency if an alarm occurs.<br>Corresponds to parameter<br>40-41 Alarm Log: Frequency,<br>[0]–[9].|Frequency if a warning occurs.<br>Corresponds to parameter<br>43-41 Warning Log: Frequency,<br>[0]–[29].|
-|AV146|Fault current|Current if an alarm occurs.<br>Corresponds to parameter<br>40-42: Alarm Log: Current, [0]–<br>[9].|Current if a warning occurs.<br>Corresponds to parameter<br>43-42 Warning Log: Current,<br>[0]–[29].|
-|AV147|Fault voltage|Motor voltage if an alarm oc-<br>curs.<br>Corresponds to parameter<br>40-43 Alarm Log: Voltage, [0]–<br>[9].|Motor voltage if a warning oc-<br>curs.<br>Corresponds to parameter<br>43-43 Warning Log: Voltage,<br>[0]–[29].|
-|AV148|Fault DC-link voltage|DC-link voltage if an alarm oc-<br>curs.<br>Corresponds to parameter<br>40-44 Alarm Log: DC Link<br>Voltage, [0]–[9].|DC-link voltage if a warning oc-<br>curs.<br>Corresponds to parameter<br>43-44 Warning Log: DC Link<br>Voltage, [0]–[29].|
-|AV149|Fault control word|Control word if an alarm occurs.<br>Corresponds to parameter<br>40-45 Alarm Log: Control Word,<br>[0]–[9].|Control word if a warning oc-<br>curs.<br>Corresponds to parameter<br>43-45 Warning Log: Control<br>Word, [0]–[29].|
-|AV150|Fault status word|Status word if an alarm occurs.<br>Corresponds to parameter<br>40-46 Alarm Log: Status Word,<br>[0]–[9].|Status word if a warning occurs.<br>Corresponds to parameter<br>43-46 Warning Log: Status<br>Word, [0]–[29].|
-|AV151|Fault torque|Torque if an alarm occurs.<br>Corresponds to parameter<br>40-47 Torque, [0]–[9].|Torque if a warning occurs.<br>Corresponds to parameter<br>43-47 Warning Log: Torque, [0]–<br>[29].|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>AV object number</strong></th><th rowspan="2"><strong>Register name</strong></th><th colspan="2"><strong>Comments</strong></th></tr>
+<tr><td><strong>Alarm log</strong></td><td><strong>Warning log</strong></td></tr>
+<tr><td>AV143</td><td>Fault duration</td><td colspan="2">Corresponds to parameter 43-32 Warning Log: Time.<br>NOTE: This is not used in the alarm log.</td></tr>
+<tr><td>AV144</td><td>Fault ext. ref</td><td>EXT. reference if an alarm oc-curs.<br>Corresponds to parameter 40-40 Alarm Log: Ext. Reference, [0]–[9].</td><td>EXT. reference if a warning oc-curs.<br>Corresponds to parame-<br>ter 43-40 Warning Log: Ext. Reference, [0]–[29].</td></tr>
+<tr><td>AV145</td><td>Fault frequency</td><td>Frequency if an alarm occurs. Corresponds to parameter 40-41 Alarm Log: Frequency, [0]–[9].</td><td>Frequency if a warning occurs. Corresponds to parameter 43-41 Warning Log: Frequency, [0]–[29].</td></tr>
+<tr><td>AV146</td><td>Fault current</td><td>Current if an alarm occurs. Corresponds to parameter 40-42: Alarm Log: Current, [0]– [9].</td><td>Current if a warning occurs. Corresponds to parameter 43-42 Warning Log: Current, [0]–[29].</td></tr>
+<tr><td>AV147</td><td>Fault voltage</td><td>Motor voltage if an alarm oc-curs.<br>Corresponds to parameter 40-43 Alarm Log: Voltage, [0]– [9].</td><td>Motor voltage if a warning oc-curs.<br>Corresponds to parameter 43-43 Warning Log: Voltage, [0]–[29].</td></tr>
+<tr><td>AV148</td><td>Fault DC-link voltage</td><td>DC-link voltage if an alarm oc-curs.<br>Corresponds to parameter 40-44 Alarm Log: DC Link Voltage, [0]–[9].</td><td>DC-link voltage if a warning oc-curs.<br>Corresponds to parameter 43-44 Warning Log: DC Link Voltage, [0]–[29].</td></tr>
+<tr><td>AV149</td><td>Fault control word</td><td>Control word if an alarm occurs. Corresponds to parameter 40-45 Alarm Log: Control Word, [0]–[9].</td><td>Control word if a warning oc-curs.<br>Corresponds to parameter 43-45 Warning Log: Control Word, [0]–[29].</td></tr>
+<tr><td>AV150</td><td>Fault status word</td><td>Status word if an alarm occurs. Corresponds to parameter 40-46 Alarm Log: Status Word, [0]–[9].</td><td>Status word if a warning occurs. Corresponds to parameter 43-46 Warning Log: Status Word, [0]–[29].</td></tr>
+<tr><td>AV151</td><td>Fault torque</td><td>Torque if an alarm occurs. Corresponds to parameter 40-47 Torque, [0]–[9].</td><td>Torque if a warning occurs. Corresponds to parameter 43-47 Warning Log: Torque, [0]– [29].</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
 **Table 26: BACnet Objects that are Mapped with the Alarm and Warning Logs -** (continued)
 
-|**AV object number**|**Register name**|**Comments**||
-|---|---|---|---|
-|||**Alarm log**|**Warning log**|
-|AV152|Fault CBM value|CBM actual value if an alarm oc-|CBM actual value if a warning|
-|||curs.|occurs.|
-|||Corresponds to parameter<br>40-48 Alarm Log: CBM Value,<br>[0]–[9].|Corresponds to parameter<br>43-48: Warning Log: CBM Value,<br>[0]–[29].|
-|AV153|Fault CBM threshold|CBM threshold if an alarm oc-|CBM Threshold if a warning oc-|
-|||curs.|curs.|
-|||Corresponds to parame-|Corresponds to parameter|
-|||ter40-49 Alarm Log: CBM|43-49 Warning Log: CBM|
-|||Threshold.|Threshold, [0–29].|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>AV object number</strong></th><th rowspan="2"><strong>Register name</strong></th><th colspan="2"><strong>Comments</strong></th></tr>
+<tr><td><strong>Alarm log</strong></td><td><strong>Warning log</strong></td></tr>
+<tr><td>AV152</td><td>Fault CBM value</td><td>CBM actual value if an alarm oc-curs.<br>Corresponds to parameter 40-48 Alarm Log: CBM Value, [0]–[9].</td><td>CBM actual value if a warning occurs.<br>Corresponds to parameter 43-48: Warning Log: CBM Value, [0]–[29].</td></tr>
+<tr><td>AV153</td><td>Fault CBM threshold</td><td>CBM threshold if an alarm oc-curs.<br>Corresponds to parame-<br>ter 40-49 Alarm Log: CBM Threshold.</td><td>CBM Threshold if a warning oc-curs.<br>Corresponds to parameter 43-49 Warning Log: CBM Threshold, [0–29].</td></tr>
+</table>
+</div>
 
 ### 5.3.4 How to Read/Write Alarm/Warning Log via BACnet
 
@@ -579,20 +598,23 @@ Monitoring is performed with continuous comparison to the thresholds. During nor
 
 **Table 27: CBM Objects**
 
-|**S. No**|**ID**|**Object name**|**Parameter number**|**Unit**|**R/W**|
-|---|---|---|---|---|---|
-|1|AV:96|CBM Stator [%]|4590|%|R|
-|2|AV:97|CBM Load [%]|4591|%|R|
-|3|AV:98|CBM Sensor 1 [%]|4592|%|R|
-|4|AV:99|CBM Sensor 2 [%]|4594|%|R|
-|5|AV:100|CBM Sensor 3 [%]|4596|%|R|
-|6|AV:101|CBM Sensor 4 [%]|4598|%|R|
-|7|MSV:8|CBM Stator winding|45-01 [0]|NA|R|
-|8|MSV:9|CBM Load envelope|45-01 [1]|NA|R|
-|9|MSV:10|CBM Sensor 1|45-01 [2]|NA|R|
-|10|MSV:11|CBM Sensor 2|45-01 [3]|NA|R|
-|11|MSV:12|CBM Sensor 3|45-01 [4]|NA|R|
-|12|MSV:13|CBM Sensor 4|45-01 [5]|NA|R|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>S. No</strong></th><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Parameter number</strong></th><th><strong>Unit</strong></th><th><strong>R/W</strong></th></tr>
+<tr><td>1</td><td>AV:96</td><td>CBM Stator [%]</td><td>4590</td><td>%</td><td>R</td></tr>
+<tr><td>2</td><td>AV:97</td><td>CBM Load [%]</td><td>4591</td><td>%</td><td>R</td></tr>
+<tr><td>3</td><td>AV:98</td><td>CBM Sensor 1 [%]</td><td>4592</td><td>%</td><td>R</td></tr>
+<tr><td>4</td><td>AV:99</td><td>CBM Sensor 2 [%]</td><td>4594</td><td>%</td><td>R</td></tr>
+<tr><td>5</td><td>AV:100</td><td>CBM Sensor 3 [%]</td><td>4596</td><td>%</td><td>R</td></tr>
+<tr><td>6</td><td>AV:101</td><td>CBM Sensor 4 [%]</td><td>4598</td><td>%</td><td>R</td></tr>
+<tr><td>7</td><td>MSV:8</td><td>CBM Stator winding</td><td>45-01 [0]</td><td>NA</td><td>R</td></tr>
+<tr><td>8</td><td>MSV:9</td><td>CBM Load envelope</td><td>45-01 [1]</td><td>NA</td><td>R</td></tr>
+<tr><td>9</td><td>MSV:10</td><td>CBM Sensor 1</td><td>45-01 [2]</td><td>NA</td><td>R</td></tr>
+<tr><td>10</td><td>MSV:11</td><td>CBM Sensor 2</td><td>45-01 [3]</td><td>NA</td><td>R</td></tr>
+<tr><td>11</td><td>MSV:12</td><td>CBM Sensor 3</td><td>45-01 [4]</td><td>NA</td><td>R</td></tr>
+<tr><td>12</td><td>MSV:13</td><td>CBM Sensor 4</td><td>45-01 [5]</td><td>NA</td><td>R</td></tr>
+</table>
+</div>
 
 ### 5.4.3 How to Read CBM Objects via BACnet
 

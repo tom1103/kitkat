@@ -14,13 +14,16 @@ Des filtres sinus peuvent être utilisés à des fréquences de commutation plus
 
 ### 6.1.1 Réglage des paramètres pour l'exploitation avec un filtre sinus
 
-|N° deparamètre|Nom|Réglage conseillé|
-|---|---|---|
-|14-00|Type modulation|Pour les filtres sinus, choisir SFAVM|
-|14-01|Fréquence de commutation|Sélectionner la valeur du filtre concerné|
-|14-55|Filtre de sortie|Sélectionner Filtre de sortie sinus fixe|
-|14-56|Capacité filtre de sortie|Définir la capacitance<sup>1</sup>|
-|14-57|Inductance filtre de sortie|Définir l'inductance<sup>1</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>N° de paramètre</td><td>Nom</td><td>Réglage conseillé</td></tr>
+<tr><td>14-00</td><td>Type modulation</td><td>Pour les filtres sinus, choisir SFAVM</td></tr>
+<tr><td>14-01</td><td>Fréquence de commutation</td><td>Sélectionner la valeur du filtre concerné</td></tr>
+<tr><td>14-55</td><td>Filtre de sortie</td><td>Sélectionner Filtre de sortie sinus fixe</td></tr>
+<tr><td>14-56</td><td>Capacité filtre de sortie</td><td>Définir la capacitance<sup>1</sup></td></tr>
+<tr><td>14-57</td><td>Inductance filtre de sortie</td><td>Définir l'inductance<sup>1</sup></td></tr>
+</table>
+</div>
 
 1) Pour principe de fonctionnement FLUX uniquement. Ces valeurs sont disponibles dans les sections 4.2 Données électriques – Filtres dU/dt et
 

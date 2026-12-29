@@ -24,11 +24,14 @@ Configure the status line with parameter group 8.3.2 Status Line.
 
 **Table 15: Example configuration**
 
-|**Index**|**Name**|**Value/Setting**|
-|---|---|---|
-|8.3.2.1|Status Line Left|Actual Output Value|
-|8.3.2.2|Status Line Right|Actual Reference Value|
-|8.3.2.3|Status Line Center|Motor Shaft Power|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Value/Setting</strong></th></tr>
+<tr><td>8.3.2.1</td><td>Status Line Left</td><td>Actual Output Value</td></tr>
+<tr><td>8.3.2.2</td><td>Status Line Right</td><td>Actual Reference Value</td></tr>
+<tr><td>8.3.2.3</td><td>Status Line Center</td><td>Motor Shaft Power</td></tr>
+</table>
+</div>
 
 The control panel supports 2 status screens. Each of them can display up to 5 status values. The layout of the status screens depends on the number of status values. If only the 1st status value is configured, it is shown as a donut. Otherwise, the values are shown as a list.
 
@@ -38,13 +41,16 @@ The control panel supports 2 status screens. Each of them can display up to 5 st
 
 **Table 16: Donut View Example Settings**
 
-|**Index**|**Name**|**Value/Setting**|
-|---|---|---|
-|8.3.3.1|Status Value 1.1|Actual Output Value|
-|8.3.3.2|Status Value 1.2|None|
-|8.3.3.3|Status Value 1.3|None|
-|8.3.3.4|Status Value 1.4|None|
-|8.3.3.5|Status Value 1.5|None|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Value/Setting</strong></th></tr>
+<tr><td>8.3.3.1</td><td>Status Value 1.1</td><td>Actual Output Value</td></tr>
+<tr><td>8.3.3.2</td><td>Status Value 1.2</td><td>None</td></tr>
+<tr><td>8.3.3.3</td><td>Status Value 1.3</td><td>None</td></tr>
+<tr><td>8.3.3.4</td><td>Status Value 1.4</td><td>None</td></tr>
+<tr><td>8.3.3.5</td><td>Status Value 1.5</td><td>None</td></tr>
+</table>
+</div>
 
 |iC7_Application<br>Running at Reference|REM<br>14.3 Hz|bm508.10|
 |---|---|---|
@@ -57,13 +63,16 @@ The control panel supports 2 status screens. Each of them can display up to 5 st
 
 **Table 17: List View Example Settings**
 
-|**Index**|**Name**|**Value/Setting**|
-|---|---|---|
-|8.3.4.1|Status Value 2.1|Motor Shaft Speed|
-|8.3.4.2|Status Value 2.2|Motor Torque|
-|8.3.4.3|Status Value 2.3|Motor Shaft Power|
-|8.3.4.4|Status Value 2.4|None|
-|8.3.4.5|Status Value 2.5|None|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Value/Setting</strong></th></tr>
+<tr><td>8.3.4.1</td><td>Status Value 2.1</td><td>Motor Shaft Speed</td></tr>
+<tr><td>8.3.4.2</td><td>Status Value 2.2</td><td>Motor Torque</td></tr>
+<tr><td>8.3.4.3</td><td>Status Value 2.3</td><td>Motor Shaft Power</td></tr>
+<tr><td>8.3.4.4</td><td>Status Value 2.4</td><td>None</td></tr>
+<tr><td>8.3.4.5</td><td>Status Value 2.5</td><td>None</td></tr>
+</table>
+</div>
 
 <span id="page-80"></span>
 

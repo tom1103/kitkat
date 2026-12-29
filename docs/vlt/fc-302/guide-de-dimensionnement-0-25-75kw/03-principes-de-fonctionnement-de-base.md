@@ -218,18 +218,21 @@ Sélectionner [3] Process au par. 1-00 Mode Config. afin d'utiliser le régulate
 
 Le régulateur PID maintient une vitesse de moteur constante indépendamment des variations de charge sur le moteur.
 
-||**1-01 Principe Contrôle Moteur**||||
-|---|---|---|---|---|
-|**1-00 Mode Config.**|**U/f**|**Contrôle vectoriel**<br>**avancéVVC**<sup>**plus**</sup>|**Flux ss capteur**|**Flux retour moteur**|
-|[0] Boucle ouverte vit.|ACTIF|ACTIF|ACTIF|N.A.|
-|[1] Boucle fermée vit.|N.A.|Inactif|N.A.|ACTIF|
-|[2] Couple|N.A.|N.A.|N.A.|Inactif|
-|[3] Process|Inactif|Inactif|Inactif|N.A.|
-|[4] Boucl.ouverte couple|N.A.|Inactif|N.A.|N.A.|
-|[5] Modulation (Wobble)|Inactif|Inactif|Inactif|Inactif|
-|[6] Bobin. enroul. surface|Inactif|Inactif|Inactif|N.A.|
-|[7] Boucl.ouv. vit. PID ét.|Inactif|Inactif|Inactif|N.A.|
-|[8] Boucl.ferm.vit.PID ét.|N.A.|Inactif|N.A.|Inactif|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>1-00 Mode Config.</strong></th><th colspan="4"><strong>1-01 Principe Contrôle Moteur</strong></th></tr>
+<tr><td><strong>U/f</strong></td><td><strong>Contrôle vectoriel avancéVVC<sup>plus</sup></strong></td><td><strong>Flux ss capteur</strong></td><td><strong>Flux retour moteur</strong></td></tr>
+<tr><td>[0] Boucle ouverte vit.</td><td>ACTIF</td><td>ACTIF</td><td>ACTIF</td><td>N.A.</td></tr>
+<tr><td>[1] Boucle fermée vit.</td><td>N.A.</td><td>Inactif</td><td>N.A.</td><td>ACTIF</td></tr>
+<tr><td>[2] Couple</td><td>N.A.</td><td>N.A.</td><td>N.A.</td><td>Inactif</td></tr>
+<tr><td>[3] Process</td><td>Inactif</td><td>Inactif</td><td>Inactif</td><td>N.A.</td></tr>
+<tr><td>[4] Boucl.ouverte couple</td><td>N.A.</td><td>Inactif</td><td>N.A.</td><td>N.A.</td></tr>
+<tr><td>[5] Modulation (Wobble)</td><td>Inactif</td><td>Inactif</td><td>Inactif</td><td>Inactif</td></tr>
+<tr><td>[6] Bobin. enroul. surface</td><td>Inactif</td><td>Inactif</td><td>Inactif</td><td>N.A.</td></tr>
+<tr><td>[7] Boucl.ouv. vit. PID ét.</td><td>Inactif</td><td>Inactif</td><td>Inactif</td><td>N.A.</td></tr>
+<tr><td>[8] Boucl.ferm.vit.PID ét.</td><td>N.A.</td><td>Inactif</td><td>N.A.</td><td>Inactif</td></tr>
+</table>
+</div>
 
 **Tableau 3.1 Configurations de contrôle avec commande de vitesse active**
 
@@ -241,64 +244,76 @@ Le régulateur PID maintient une vitesse de moteur constante indépendamment des
 
 Tableau 3.2 résume les caractéristiques éventuellement configurables pour le contrôle de la vitesse. Voir le Guide de programmation du VLT<sup>®</sup> AutomationDrive FC 301/FC 302 pour plus de précisions sur la programmation.
 
-|**Paramètre**|**Description de la fonction**|
-|---|---|
-|7-00 PID vit.source ret.|Sélectionner l'entréequi fournit le signal de retour au régulateur PID de vitesse.|
-|7-02 PID vit.gain P|Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop élevée peut entraîner<br>des oscillations.|
-|7-03 PID vit.tps intég.|Élimine l'erreur de vitesse en état stable. Une valeur faible entraîne une réaction rapide. Cependant,<br>une valeur tropfaiblepeut entraîner des oscillations.|
-|7-04 PID vit.tps diff.|Fournit un gain proportionnel à la vitesse de modification du signal de retour. Le réglage de ce<br>paramètre sur 0 désactive le différenciateur.|
-|7-05 PID vit.limit gain D|Dans le cas d'une application, pour laquelle la référence ou le retour change très vite, d'où un<br>changement rapide de l'erreur, le différenciateur peut rapidement devenir trop dominant. Cela<br>provient du fait qu'il réagit aux changements au niveau de l'écart. Plus l'écart change rapidement, plus<br>le gain différentiel est important. Il est donc possible de limiter le gain différentiel de manière à<br>pouvoir régler un temps de dérivée raisonnable en cas de modifications lentes et un gain raisonna-<br>blement rapide en cas de modifications rapides.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Description de la fonction</strong></th></tr>
+<tr><td>7-00 PID vit.source ret.</td><td>Sélectionner l'entrée qui fournit le signal de retour au régulateur PID de vitesse.</td></tr>
+<tr><td>7-02 PID vit.gain P</td><td>Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop élevée peut entraîner des oscillations.</td></tr>
+<tr><td>7-03 PID vit.tps intég.</td><td>Élimine l'erreur de vitesse en état stable. Une valeur faible entraîne une réaction rapide. Cependant, une valeur trop faible peut entraîner des oscillations.</td></tr>
+<tr><td>7-04 PID vit.tps diff.</td><td>Fournit un gain proportionnel à la vitesse de modification du signal de retour. Le réglage de ce paramètre sur 0 désactive le différenciateur.</td></tr>
+<tr><td>7-05 PID vit.limit gain D</td><td>Dans le cas d'une application, pour laquelle la référence ou le retour change très vite, d'où un changement rapide de l'erreur, le différenciateur peut rapidement devenir trop dominant. Cela provient du fait qu'il réagit aux changements au niveau de l'écart. Plus l'écart change rapidement, plus le gain différentiel est important. Il est donc possible de limiter le gain différentiel de manière à pouvoir régler un temps de dérivée raisonnable en cas de modifications lentes et un gain raisonna-blement rapide en cas de modifications rapides.</td></tr>
+</table>
+</div>
 
 <span id="page-27"></span>
 
-|**Paramètre**|**Description de la fonction**||
-|---|---|---|
-||Un filtre passe-bas<br>temps de filtre tro<br>régulateur PID de<br>Réglages pratiques<br>(PPR) :|atténue les oscillations du signal de retour et améliore la stabilité de l'état. Un<br>p important risque cependant de détériorer la performance dynamique du<br>vitesse.<br>du paramètre 7-06 pris selon le nombre d'impulsions par tour depuis le codeur|
-|7-06 PID vit.tps filtre|**Codeur PPR**|**7-06 PID vit.tps filtre**|
-||512|10 ms|
-||1024|5 ms|
-||2048|2 ms|
-||4096|1 ms|
-|7-07 Rapport démultiplic. ret.PID<br>vit.|Le variateur de fréquence multiplie le retour vitesse par ce rapport.||
-|7-08 Facteur d'anticipation PID<br>vitesse|Le signal de référe<br>augmente laperfo|nce contourne le contrôleur de vitesse de la valeur spécifiée. Cette fonction<br>rmance dynamique de la boucle de contrôle de la vitesse.|
-|7-09 Speed PID Error Correction<br>w/ Ramp|L'erreur de vitesse<br>dépasse la valeur d|entre la rampe et la vitesse réelle est comparée au réglage de ce paramètre. Si elle<br>e ceparamètre, elle est corrigée via la rampe de manière contrôlée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th colspan="3"><strong>Description de la fonction</strong></th></tr>
+<tr><td rowspan="6">7-06 PID vit.tps filtre</td><td colspan="3">Un filtre passe-bas atténue les oscillations du signal de retour et améliore la stabilité de l'état. Un temps de filtre trop important risque cependant de détériorer la performance dynamique du régulateur PID de vitesse.<br>Réglages pratiques du paramètre 7-06 pris selon le nombre d'impulsions par tour depuis le codeur (PPR) :</td></tr>
+<tr><td><strong>Codeur PPR</strong></td><td><strong>7-06 PID vit.tps filtre</strong></td><td rowspan="5"></td></tr>
+<tr><td>512</td><td>10 ms</td></tr>
+<tr><td>1024</td><td>5 ms</td></tr>
+<tr><td>2048</td><td>2 ms</td></tr>
+<tr><td>4096</td><td>1 ms</td></tr>
+<tr><td>7-07 Rapport démultiplic. ret.PID vit.</td><td colspan="3">Le variateur de fréquence multiplie le retour vitesse par ce rapport.</td></tr>
+<tr><td>7-08 Facteur d'anticipation PID vitesse</td><td colspan="3">Le signal de référence contourne le contrôleur de vitesse de la valeur spécifiée. Cette fonction augmente la performance dynamique de la boucle de contrôle de la vitesse.</td></tr>
+<tr><td>7-09 Speed PID Error Correction w/ Ramp</td><td colspan="3">L'erreur de vitesse entre la rampe et la vitesse réelle est comparée au réglage de ce paramètre. Si elle dépasse la valeur de ce paramètre, elle est corrigée via la rampe de manière contrôlée.</td></tr>
+</table>
+</div>
 
 **Tableau 3.2 Paramètres pertinents en matière de contrôle de vitesse**
 
 **Programmer dans l'ordre indiqué (voir le détail des réglages dans le Guide de programmation).** Le Tableau 3.3 suppose que tous les autres paramètres et commutateurs conservent leur réglage par défaut.
 
-|**Fonction**|**Paramètre**|**Réglage**|
-|---|---|---|
-|1) Veiller à ceque le moteur fonctionne correctement. Procéder comme suit :|||
-|Régler les paramètres du moteur conformément aux<br>données de laplaque signalétique|1-2*|Tel que spécifié par la plaque signalétique du moteur|
-|Exécuter une adaptation automatique du moteur|1-29 Adaptation<br>auto. au moteur<br>(AMA)|[1] Exécuter un AMA complet|
-|2) Vérifierque le moteur fonctionne etque le codeur est|correctement raccordé. Procéder comme suit :||
-|Appuyer sur la touche [Hand On] du LCP. Vérifier que le<br>moteur fonctionne et noter son sens de rotation (qui<br>sera donc le « senspositif »).||Définir une référence positive.|
-|Aller au par.16-20 Angle moteur. Faire doucement<br>tourner le moteur dans le sens positif. La rotation doit<br>être aussi lente que possible (seulement quelques tours<br>par minute) de manière à pouvoir déterminer si la valeur<br>aupar.16-20 Angle moteuraugmente ou diminue.|16-20 Angle<br>moteur|N.A. (paramètre en lecture seule) Remarque : une valeur<br>croissante repart à 0 lorsqu'elle atteint 65535.|
-|Si le par.16-20 Angle moteurdécroît, modifier le sens de<br>rotation du codeur aupar.5-71 Sens cod.born.32 33.|5-71 Sens<br>cod.born.32 33|[1] Sens antihoraire (si le par.16-20 Angle moteurdécroît)|
-|3) Veiller à ceque les limites du variateur soient réglées sur des valeurs sûres.|||
-|Définir des limites acceptables pour les références.|3-02 Référence<br>minimale<br>3-03 Réf. max.|0 tr/min (par défaut)<br>1 500 tr/min (défaut)|
-|Vérifier que les réglages des rampes correspondent aux<br>capacités du variateur et aux spécifications de fonction-<br>nement autorisées de l’application.|3-41 Temps<br>d'accél. rampe 1<br>3-42 Temps décél.<br>rampe 1|réglage par défaut<br>réglage par défaut|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td colspan="3">1) Veiller à ce que le moteur fonctionne correctement. Procéder comme suit :</td></tr>
+<tr><td>Régler les paramètres du moteur conformément aux données de la plaque signalétique</td><td>1-2*</td><td>Tel que spécifié par la plaque signalétique du moteur</td></tr>
+<tr><td>Exécuter une adaptation automatique du moteur</td><td>1-29 Adaptation auto. au moteur (AMA)</td><td>[1] Exécuter un AMA complet</td></tr>
+<tr><td colspan="3">2) Vérifier que le moteur fonctionne et que le codeur est correctement raccordé. Procéder comme suit :</td></tr>
+<tr><td>Appuyer sur la touche [Hand On] du LCP. Vérifier que le moteur fonctionne et noter son sens de rotation (qui sera donc le « sens positif »).</td><td></td><td>Définir une référence positive.</td></tr>
+<tr><td>Aller au par. 16-20 Angle moteur. Faire doucement tourner le moteur dans le sens positif. La rotation doit être aussi lente que possible (seulement quelques tours par minute) de manière à pouvoir déterminer si la valeur au par. 16-20 Angle moteur augmente ou diminue.</td><td>16-20 Angle moteur</td><td>N.A. (paramètre en lecture seule) Remarque : une valeur croissante repart à 0 lorsqu'elle atteint 65535.</td></tr>
+<tr><td>Si le par. 16-20 Angle moteur décroît, modifier le sens de rotation du codeur au par. 5-71 Sens cod.born.32 33.</td><td>5-71 Sens cod.born.32 33</td><td>[1] Sens antihoraire (si le par. 16-20 Angle moteur décroît)</td></tr>
+<tr><td colspan="3">3) Veiller à ce que les limites du variateur soient réglées sur des valeurs sûres.</td></tr>
+<tr><td>Définir des limites acceptables pour les références.</td><td>3-02 Référence minimale<br>3-03 Réf. max.</td><td>0 tr/min (par défaut)<br>1 500 tr/min (défaut)</td></tr>
+<tr><td>Vérifier que les réglages des rampes correspondent aux capacités du variateur et aux spécifications de fonction-nement autorisées de l’application.</td><td>3-41 Temps d'accél. rampe 1 3-42 Temps décél. rampe 1</td><td>réglage par défaut<br>réglage par défaut</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
-|**Fonction**|**Paramètre**|**Réglage**|
-|---|---|---|
-|Définir des limites acceptables pour la vitesse et la<br>fréquence du moteur.<br>4) Configurer la commande de vitesse et sélectionner lep|4-11 Vit. mot.,<br>limite infér. [tr/<br>min]<br>4-13 Vit.mot.,<br>limite supér. [tr/<br>min]<br>4-19 Frq.sort.lim.ht<br>e<br>rincipe de contrôle d|0 tr/min (par défaut)<br>1 500 tr/min (par défaut)<br>60 Hz (valeur par défaut 132 Hz)<br>u moteur|
-|Activation de la commande de vitesse|1-00 Mode Config.|[1] Boucle fermée vit.|
-|Sélection du principe de contrôle du moteur|1-01 Principe<br>Contrôle Moteur|[3] Flux retour moteur|
-|5) Configurer la référence et la mettre à l’échellepar rapport à la commande de vitesse|||
-|Définir l'entrée ANA 53 comme source de référence|3-15 Ress.? Réf. 1|Inutile (par défaut)|
-|Régler l'entrée ANA 53 0 tr/min (0 V) sur 1 500 tr/min<br>(10 V)|6-1*|Inutile (par défaut)|
-|6) Configurer le signal du codeur 24 V HTL comme signal|de retourpour le contrôle du moteur et de la vitesse||
-|Définir les entrées digitales 32 et 33 comme entrées du<br>codeur HTL|5-14 E.digit.born.32<br>5-15 E.digit.born.33|[0] Inactif (par défaut)|
-|Choisir la borne 32/33 comme signal de retour du<br>moteur|1-02 Source<br>codeur arbre<br>moteur|Inutile (par défaut)|
-|Choisir la borne 32/33 comme signal de retour du PID<br>de vitesse|7-00 PID vit.source<br>ret.|Inutile (par défaut)|
-|7) Régler lesparamètres du régulateur PID de vitesse|||
-|Consulter si nécessaire les consignes de réglage ou|7-0*|Voir les consignes|
-|procéder au réglage manuel|||
-|8) Enregistrerpour terminer|||
-|Enregistrer le réglage des paramètres sur le LCP afin de<br>les conserver|0-50 Copie LCP|[1] Lect.par.LCP|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Définir des limites acceptables pour la vitesse et la fréquence du moteur.</td><td>4-11 Vit. mot., limite infér. [tr/min]<br>4-13 Vit.mot., limite supér. [tr/min]<br>4-19 Frq.sort.lim.ht e</td><td>0 tr/min (par défaut)<br>1 500 tr/min (par défaut)<br>60 Hz (valeur par défaut 132 Hz)</td></tr>
+<tr><td colspan="3">4) Configurer la commande de vitesse et sélectionner le principe de contrôle du moteur</td></tr>
+<tr><td>Activation de la commande de vitesse</td><td>1-00 Mode Config.</td><td>[1] Boucle fermée vit.</td></tr>
+<tr><td>Sélection du principe de contrôle du moteur</td><td>1-01 Principe Contrôle Moteur</td><td>[3] Flux retour moteur</td></tr>
+<tr><td colspan="3">5) Configurer la référence et la mettre à l’échelle par rapport à la commande de vitesse</td></tr>
+<tr><td>Définir l'entrée ANA 53 comme source de référence</td><td>3-15 Ress.? Réf. 1</td><td>Inutile (par défaut)</td></tr>
+<tr><td>Régler l'entrée ANA 53 0 tr/min (0 V) sur 1 500 tr/min (10 V)</td><td>6-1*</td><td>Inutile (par défaut)</td></tr>
+<tr><td colspan="3">6) Configurer le signal du codeur 24 V HTL comme signal de retour pour le contrôle du moteur et de la vitesse</td></tr>
+<tr><td>Définir les entrées digitales 32 et 33 comme entrées du codeur HTL</td><td>5-14 E.digit.born.32 5-15 E.digit.born.33</td><td>[0] Inactif (par défaut)</td></tr>
+<tr><td>Choisir la borne 32/33 comme signal de retour du moteur</td><td>1-02 Source codeur arbre moteur</td><td>Inutile (par défaut)</td></tr>
+<tr><td>Choisir la borne 32/33 comme signal de retour du PID de vitesse</td><td>7-00 PID vit.source ret.</td><td>Inutile (par défaut)</td></tr>
+<tr><td colspan="3">7) Régler les paramètres du régulateur PID de vitesse</td></tr>
+<tr><td>Consulter si nécessaire les consignes de réglage ou procéder au réglage manuel</td><td>7-0*</td><td>Voir les consignes</td></tr>
+<tr><td colspan="3">8) Enregistrer pour terminer</td></tr>
+<tr><td>Enregistrer le réglage des paramètres sur le LCP afin de les conserver</td><td>0-50 Copie LCP</td><td>[1] Lect.par.LCP</td></tr>
+</table>
+</div>
 
 **Tableau 3.3 Ordre de programmation**
 
@@ -336,11 +351,13 @@ Utiliser le régulateur PID de process pour contrôler les paramètres de l'appl
 
 Le Tableau 3.4 répertorie les configurations où le contrôle de process est possible. Lorsqu'un principe de contrôle du moteur à vecteur de flux est utilisé, veiller également à régler les paramètres du régulateur PID de vitesse. Se reporter au chapitre 3.6 Contrôles pour l'activation de la commande de vitesse.
 
-|**1-00 Mode Config.**|**1-01 Principe**|**Contrôle Moteur**|||
-|---|---|---|---|---|
-||**U/f**|**Contrôle vectoriel**|**Flux ss capteur**|**Flux retour moteur**|
-|||**avancéVVC**<sup>**plus**</sup>|||
-|[3] Process|Inactif|Process|Process & vitesse|Process & vitesse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>1-00 Mode Config.</strong></th><th colspan="4"><strong>1-01 Principe Contrôle Moteur</strong></th></tr>
+<tr><td><strong>U/f</strong></td><td><strong>Contrôle vectoriel avancéVVC<sup>plus</sup></strong></td><td><strong>Flux ss capteur</strong></td><td><strong>Flux retour moteur</strong></td></tr>
+<tr><td>[3] Process</td><td>Inactif</td><td>Process</td><td>Process &amp; vitesse</td><td>Process &amp; vitesse</td></tr>
+</table>
+</div>
 
 **Tableau 3.4 Configurations de contrôle avec contrôle de process**
 
@@ -356,19 +373,22 @@ Le Tableau 3.4 répertorie les configurations où le contrôle de process est po
 
 Le Tableau 3.5 résume les caractéristiques qui peuvent être configurées pour le contrôle de process.
 
-|**Paramètre**|**Description de la fonction**|
-|---|---|
-|7-20 PID proc./1 retour|Sélectionner la source (c.-à-d. entrée analogique ou impulsions) qui fournit le signal<br>de retour au régulateur PID deprocess.|
-|7-22 PID proc./2 retours|En option : déterminer si le régulateur PID de process doit obtenir un signal de<br>retour supplémentaire (et en spécifier la source). Si une source de retour supplé-<br>mentaire est sélectionnée, les deux signaux de retour sont ajoutés avant d'être<br>utilisés dans le régulateur PID deprocess.|
-|7-30 PID proc./Norm.Inv.|Sous[0] Normal, le contrôle de process répond par une augmentation de la vitesse<br>du moteur si le signal de retour passe en dessous de la référence. Dans la même<br>situation, mais sous[1] Inverse, le contrôle de process répond par une vitesse<br>décroissante.|
-|7-31 PID proc./Anti satur.|La fonction anti-saturation implique l'initialisation de l'intégrateur à une fréquence<br>correspondant à la fréquence de sortie actuelle lorsqu'une limite de fréquence ou<br>de couple est atteinte. Cela empêche l'intégration d'un écart qui ne peut, en aucun<br>cas, être compensé par un changement de vitesse. Pour désactiver cette fonction,<br>sélectionner[0] Inactif.|
-|7-32 PID proc./Fréq.dém.|Dans certaines applications, un temps très long s'écoule avant d'atteindre la vitesse/<br>point de consigne requis. Dans ces applications, régler la vitesse fixe du moteur sur<br>le variateur de fréquence avant d'activer le régulateur de process peut présenter un<br>avantage. Pour cela, régler une valeur de démarrage du process PID (vitesse) au par.<br>7-32 PIDproc./Fréq.dém.|
-|7-33 PID proc./Gain P|Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop<br>élevéepeut entraîner des oscillations.|
-|7-34 PID proc./Tps intégral.|Élimine l'erreur de vitesse en état stable. Une valeur faible entraîne une réaction<br>rapide. Cependant, une valeur tropfaiblepeut entraîner des oscillations.|
-|7-35 PID proc./Tps diff.|Fournit un gain proportionnel à la vitesse de modification du signal de retour. Le<br>réglage de ceparamètre sur 0 désactive le différenciateur.|
-|7-36 PID proc./ Limit.gain D.|Dans le cas d'une application, pour laquelle la référence ou le retour change très<br>vite, d'où un changement rapide de l'erreur, le différenciateur peut rapidement<br>devenir trop dominant. Cela provient du fait qu'il réagit aux changements au niveau<br>de l'écart. Plus l'écart change rapidement, plus le gain différentiel est important. Il<br>est donc possible de limiter le gain différentiel de manière à pouvoir régler un<br>temps de dérivée raisonnable en cas de modifications lentes.|
-|7-38 Facteur d'anticipation PID process|Pour les applications dans lesquelles il existe une corrélation acceptable (et<br>quasiment linéaire) entre la référence de process et la vitesse du moteur nécessaire<br>à l'obtention de cette référence, le facteur d'anticipation peut servir à obtenir une<br>meilleureperformance dynamique du régulateur PID deprocess.|
-|5-54 Tps filtre pulses/29 (borne impulsions 29),<br>5-59 Tps filtre pulses/33 (borne impulsions 33),<br>6-16 Const.tps.fil.born.53 (borne analogique 53),<br>6-26 Const.tps.fil.born.54 (borne analogique 54)<br>6-36 Constante tps filtre borne X30/11<br>6-46 Constante tps filtre borne X30/12<br>35-46 Term. X48/2 Filter Time Constant|En cas d'oscillation du signal de retour de courant/tension, il est possible d'amortir<br>ces oscillations au moyen d'un filtre de retour. Cette constante de temps est<br>l'expression de la limite de vitesse des ondulations présentes sur le signal de retour.<br>Exemple : si le filtre passe-bas a été réglé sur 0,1 s, la limite de vitesse est de 10<br>rad/s (réciproque de 0,1 s), ce qui correspond à (10/(2 x π)) = 1,6 Hz. Cela signifie<br>que tous les courants/tensions déviant de plus de 1,6 oscillations par seconde sont<br>atténués par le filtre. La commande ne porte que sur un signal de retour dont la<br>fréquence (vitesse) varie de moins de 1,6 Hz.<br>Le filtre passe-bas améliore la stabilité de l'état mais la sélection d'un temps de filtre<br>tropimportant détériore laperformance dynamique du régulateur PID deprocess.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Description de la fonction</strong></th></tr>
+<tr><td>7-20 PID proc./1 retour</td><td>Sélectionner la source (c.-à-d. entrée analogique ou impulsions) qui fournit le signal de retour au régulateur PID de process.</td></tr>
+<tr><td>7-22 PID proc./2 retours</td><td>En option : déterminer si le régulateur PID de process doit obtenir un signal de retour supplémentaire (et en spécifier la source). Si une source de retour supplé-mentaire est sélectionnée, les deux signaux de retour sont ajoutés avant d'être utilisés dans le régulateur PID de process.</td></tr>
+<tr><td>7-30 PID proc./Norm.Inv.</td><td>Sous [0] Normal, le contrôle de process répond par une augmentation de la vitesse du moteur si le signal de retour passe en dessous de la référence. Dans la même situation, mais sous [1] Inverse, le contrôle de process répond par une vitesse décroissante.</td></tr>
+<tr><td>7-31 PID proc./Anti satur.</td><td>La fonction anti-saturation implique l'initialisation de l'intégrateur à une fréquence correspondant à la fréquence de sortie actuelle lorsqu'une limite de fréquence ou de couple est atteinte. Cela empêche l'intégration d'un écart qui ne peut, en aucun cas, être compensé par un changement de vitesse. Pour désactiver cette fonction, sélectionner [0] Inactif.</td></tr>
+<tr><td>7-32 PID proc./Fréq.dém.</td><td>Dans certaines applications, un temps très long s'écoule avant d'atteindre la vitesse/point de consigne requis. Dans ces applications, régler la vitesse fixe du moteur sur le variateur de fréquence avant d'activer le régulateur de process peut présenter un avantage. Pour cela, régler une valeur de démarrage du process PID (vitesse) au par. 7-32 PID proc./Fréq.dém.</td></tr>
+<tr><td>7-33 PID proc./Gain P</td><td>Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop élevée peut entraîner des oscillations.</td></tr>
+<tr><td>7-34 PID proc./Tps intégral.</td><td>Élimine l'erreur de vitesse en état stable. Une valeur faible entraîne une réaction rapide. Cependant, une valeur trop faible peut entraîner des oscillations.</td></tr>
+<tr><td>7-35 PID proc./Tps diff.</td><td>Fournit un gain proportionnel à la vitesse de modification du signal de retour. Le réglage de ce paramètre sur 0 désactive le différenciateur.</td></tr>
+<tr><td>7-36 PID proc./ Limit.gain D.</td><td>Dans le cas d'une application, pour laquelle la référence ou le retour change très vite, d'où un changement rapide de l'erreur, le différenciateur peut rapidement devenir trop dominant. Cela provient du fait qu'il réagit aux changements au niveau de l'écart. Plus l'écart change rapidement, plus le gain différentiel est important. Il est donc possible de limiter le gain différentiel de manière à pouvoir régler un temps de dérivée raisonnable en cas de modifications lentes.</td></tr>
+<tr><td>7-38 Facteur d'anticipation PID process</td><td>Pour les applications dans lesquelles il existe une corrélation acceptable (et quasiment linéaire) entre la référence de process et la vitesse du moteur nécessaire à l'obtention de cette référence, le facteur d'anticipation peut servir à obtenir une meilleure performance dynamique du régulateur PID de process.</td></tr>
+<tr><td>5-54 Tps filtre pulses/29 (borne impulsions 29), 5-59 Tps filtre pulses/33 (borne impulsions 33), 6-16 Const.tps.fil.born.53 (borne analogique 53), 6-26 Const.tps.fil.born.54 (borne analogique 54) 6-36 Constante tps filtre borne X30/11<br>6-46 Constante tps filtre borne X30/12<br>35-46 Term. X48/2 Filter Time Constant</td><td>En cas d'oscillation du signal de retour de courant/tension, il est possible d'amortir ces oscillations au moyen d'un filtre de retour. Cette constante de temps est l'expression de la limite de vitesse des ondulations présentes sur le signal de retour. Exemple : si le filtre passe-bas a été réglé sur 0,1 s, la limite de vitesse est de 10 rad/s (réciproque de 0,1 s), ce qui correspond à (10/(2 x π)) = 1,6 Hz. Cela signifie que tous les courants/tensions déviant de plus de 1,6 oscillations par seconde sont atténués par le filtre. La commande ne porte que sur un signal de retour dont la fréquence (vitesse) varie de moins de 1,6 Hz.<br>Le filtre passe-bas améliore la stabilité de l'état mais la sélection d'un temps de filtre trop important détériore la performance dynamique du régulateur PID de process.</td></tr>
+</table>
+</div>
 
 **Tableau 3.5 Paramètres pertinents du contrôle de process**
 
@@ -406,15 +426,17 @@ Après avoir appuyé sur la touche [Auto On], le variateur de fréquence passe e
 
 **Illustration 3.12 Mode Config.**
 
-|**Touches [Hand On]**|**3-13 Type**|**Référence active**|
-|---|---|---|
-|**[Auto on]**|**référence**||
-|Hand|Mode hand/auto|Local|
-|Hand⇒Off|Mode hand/auto|Local|
-|Auto|Mode hand/auto|A distance|
-|Auto⇒Off|Mode hand/auto|A distance|
-|Toutes les touches|Local|Local|
-|Toutes les touches|A distance|A distance|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Touches [Hand On] [Auto on]</strong></th><th><strong>3-13 Type référence</strong></th><th><strong>Référence active</strong></th></tr>
+<tr><td>Hand</td><td>Mode hand/auto</td><td>Local</td></tr>
+<tr><td>Hand ⇒ Off</td><td>Mode hand/auto</td><td>Local</td></tr>
+<tr><td>Auto</td><td>Mode hand/auto</td><td>A distance</td></tr>
+<tr><td>Auto ⇒ Off</td><td>Mode hand/auto</td><td>A distance</td></tr>
+<tr><td>Toutes les touches</td><td>Local</td><td>Local</td></tr>
+<tr><td>Toutes les touches</td><td>A distance</td><td>A distance</td></tr>
+</table>
+</div>
 
 **Tableau 3.6 Conditions d'activation des références locales/distantes**
 

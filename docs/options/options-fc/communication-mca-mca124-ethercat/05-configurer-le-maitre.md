@@ -6,9 +6,12 @@
 
 Pour configurer un maître EtherCAT, l'outil de configuration demande un fichier XML pour chaque type d'esclave sur le réseau. Le fichier XML est un fichier texte contenant les données de process de communication nécessaires pour un esclave. Télécharger le fichier XML pour le FC 300 à l'adresse http://www.danfoss.com/drives.
 
-|Version de l'option|Fichier|
-|---|---|
-|1.x et 2.x|Danfoss_FC_series_ECAT_013.XML|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Version de l'option</td><td>Fichier</td></tr>
+<tr><td>1.x et 2.x</td><td>Danfoss_FC_series_ECAT_013.XML</td></tr>
+</table>
+</div>
 
 Illustration 5.1
 

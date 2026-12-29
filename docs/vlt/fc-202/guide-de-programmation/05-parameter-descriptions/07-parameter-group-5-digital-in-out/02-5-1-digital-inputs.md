@@ -6,109 +6,120 @@ Functions in function group 1 have higher priority than functions in function gr
 
 **Table 21: Function Groups**
 
-|**Group**|**Functions**|
-|---|---|
-|1|Reset, coast stop, reset and coast stop, quick stop, DC brake, stop,<br>and the [Off] key.|
-|2|Start, latched start, reversing, start reversing, jog, and freeze out-|
-||put.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Group</strong></th><th><strong>Functions</strong></th></tr>
+<tr><td>1</td><td>Reset, coast stop, reset and coast stop, quick stop, DC brake, stop, and the [Off] key.</td></tr>
+<tr><td>2</td><td>Start, latched start, reversing, start reversing, jog, and freeze out-put.</td></tr>
+</table>
+</div>
 
 **Table 22: Digital Input Functions and Terminals**
 
-|**Digital input function**|**Select**|**Terminal**|
-|---|---|---|
-|No operation|[0]|All, terminal 32, 33|
-|Reset|[1]|All|
-|Coast inverse|[2]|All, terminal 27|
-|Coast and reset inv|[3]|All|
-|DC-brake inverse|[5]|All|
-|Stop inverse|[6]|All|
-|External interlock|[7]|All|
-|Start|[8]|All, terminal 18|
-|Latched start|[9]|All|
-|Reversing|[10]|All|
-|Start reversing|[11]|All|
-|Jog|[14]|All, terminal 29|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Digital input function</strong></th><th><strong>Select</strong></th><th><strong>Terminal</strong></th></tr>
+<tr><td>No operation</td><td>[0]</td><td>All, terminal 32, 33</td></tr>
+<tr><td>Reset</td><td>[1]</td><td>All</td></tr>
+<tr><td>Coast inverse</td><td>[2]</td><td>All, terminal 27</td></tr>
+<tr><td>Coast and reset inv</td><td>[3]</td><td>All</td></tr>
+<tr><td>DC-brake inverse</td><td>[5]</td><td>All</td></tr>
+<tr><td>Stop inverse</td><td>[6]</td><td>All</td></tr>
+<tr><td>External interlock</td><td>[7]</td><td>All</td></tr>
+<tr><td>Start</td><td>[8]</td><td>All, terminal 18</td></tr>
+<tr><td>Latched start</td><td>[9]</td><td>All</td></tr>
+<tr><td>Reversing</td><td>[10]</td><td>All</td></tr>
+<tr><td>Start reversing</td><td>[11]</td><td>All</td></tr>
+<tr><td>Jog</td><td>[14]</td><td>All, terminal 29</td></tr>
+</table>
+</div>
 
 <span id="page-143"></span>
 
 **Table 22: Digital Input Functions and Terminals - (continued)**
 
-|**Digital input function**|**Select**|**Terminal**|
-|---|---|---|
-|Preset reference on|[15]|All|
-|Preset ref bit 0|[16]|All|
-|Preset ref bit 1|[17]|All|
-|Preset ref bit 2|[18]|All|
-|Freeze reference|[19]|All|
-|Freeze output|[20]|All|
-|Speed up|[21]|All|
-|Speed down|[22]|All|
-|Set-up select bit 0|[23]|All|
-|Set-up select bit 1|[24]|All|
-|Pulse input|[32]|All|
-|Ramp bit 0|[34]|All|
-|Mains failure inverse|[36]|All|
-|Emergency mode|[37]|All|
-|Ref source bit 0|[42]|All|
-|Hand/auto start|[51]|All|
-|Run permissive|[52]|All|
-|Hand start|[53]|All|
-|Auto Start|[54]|All|
-|DigiPot increase|[55]|All|
-|DigiPot decrease|[56]|All|
-|DigiPot clear|[57]|All|
-|Counter A (up)|[60]|Terminal 29, 33|
-|Counter A (down)|[61]|Terminal 29, 33|
-|Reset counter A|[62]|All|
-|Counter B (up)|[63]|Terminal 29, 33|
-|Counter B (down)|[64]|Terminal 29, 33|
-|Reset counter B|[65]|All|
-|Sleep mode|[66]|All|
-|Timed actions disabled|[68]|All|
-|Constant OFF actions|[69]|All|
-|Constant ON actions|[70]|All|
-|MCO specific|[75]|All|
-|Reset preventive maintenance. word|[78]|All|
-|PTC card 1|[80]||
-|Latched pump derag|[85]|All|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Digital input function</strong></th><th><strong>Select</strong></th><th><strong>Terminal</strong></th></tr>
+<tr><td>Preset reference on</td><td>[15]</td><td>All</td></tr>
+<tr><td>Preset ref bit 0</td><td>[16]</td><td>All</td></tr>
+<tr><td>Preset ref bit 1</td><td>[17]</td><td>All</td></tr>
+<tr><td>Preset ref bit 2</td><td>[18]</td><td>All</td></tr>
+<tr><td>Freeze reference</td><td>[19]</td><td>All</td></tr>
+<tr><td>Freeze output</td><td>[20]</td><td>All</td></tr>
+<tr><td>Speed up</td><td>[21]</td><td>All</td></tr>
+<tr><td>Speed down</td><td>[22]</td><td>All</td></tr>
+<tr><td>Set-up select bit 0</td><td>[23]</td><td>All</td></tr>
+<tr><td>Set-up select bit 1</td><td>[24]</td><td>All</td></tr>
+<tr><td>Pulse input</td><td>[32]</td><td>All</td></tr>
+<tr><td>Ramp bit 0</td><td>[34]</td><td>All</td></tr>
+<tr><td>Mains failure inverse</td><td>[36]</td><td>All</td></tr>
+<tr><td>Emergency mode</td><td>[37]</td><td>All</td></tr>
+<tr><td>Ref source bit 0</td><td>[42]</td><td>All</td></tr>
+<tr><td>Hand/auto start</td><td>[51]</td><td>All</td></tr>
+<tr><td>Run permissive</td><td>[52]</td><td>All</td></tr>
+<tr><td>Hand start</td><td>[53]</td><td>All</td></tr>
+<tr><td>Auto Start</td><td>[54]</td><td>All</td></tr>
+<tr><td>DigiPot increase</td><td>[55]</td><td>All</td></tr>
+<tr><td>DigiPot decrease</td><td>[56]</td><td>All</td></tr>
+<tr><td>DigiPot clear</td><td>[57]</td><td>All</td></tr>
+<tr><td>Counter A (up)</td><td>[60]</td><td>Terminal 29, 33</td></tr>
+<tr><td>Counter A (down)</td><td>[61]</td><td>Terminal 29, 33</td></tr>
+<tr><td>Reset counter A</td><td>[62]</td><td>All</td></tr>
+<tr><td>Counter B (up)</td><td>[63]</td><td>Terminal 29, 33</td></tr>
+<tr><td>Counter B (down)</td><td>[64]</td><td>Terminal 29, 33</td></tr>
+<tr><td>Reset counter B</td><td>[65]</td><td>All</td></tr>
+<tr><td>Sleep mode</td><td>[66]</td><td>All</td></tr>
+<tr><td>Timed actions disabled</td><td>[68]</td><td>All</td></tr>
+<tr><td>Constant OFF actions</td><td>[69]</td><td>All</td></tr>
+<tr><td>Constant ON actions</td><td>[70]</td><td>All</td></tr>
+<tr><td>MCO specific</td><td>[75]</td><td>All</td></tr>
+<tr><td>Reset preventive maintenance. word</td><td>[78]</td><td>All</td></tr>
+<tr><td>PTC card 1</td><td>[80]</td><td></td></tr>
+<tr><td>Latched pump derag</td><td>[85]</td><td>All</td></tr>
+</table>
+</div>
 
 <span id="page-144"></span>
 
 **Table 22: Digital Input Functions and Terminals - (continued)**
 
-|**Digital input function**|**Select**|**Terminal**|
-|---|---|---|
-|Flow confirmation|[86]|All|
-|Reset flow totalized volume counter|[87]|All|
-|Reset flow actual volume counter|[88]|All|
-|Reset derag counter|[89]|All|
-|Lead pump start|[120]|All|
-|Lead pump alternation|[121]|All|
-|Pump 1 interlock|[130]|All|
-|Pump 2 interlock|[131]|All|
-|Pump 3 interlock|[132]|All|
-|Pump 4 interlock|[133]|All|
-|Pump 5 interlock|[134]|All|
-|Pump 6 interlock|[135]|All|
-|Pump 7 interlock|[136]|All|
-|Pump 8 interlock|[137]|All|
-|Pump 9 interlock|[138]|All|
-|Pump 1 inverse interlock|[139]|All|
-|Pump 2 inverse interlock|[140]|All|
-|Pump 3 inverse interlock|[141]|All|
-|Pump 4 inverse interlock|[142]|All|
-|Pump 5 inverse interlock|[143]|All|
-|Pump 6 inverse interlock|[144]|All|
-|Pump 7 inverse interlock|[145]|All|
-|Pump 8 inverse interlock|[146]|All|
-|Pump 9 inverse interlock|[147]|All|
-|Emcy mode ref bit 0|[190]|All|
-|Emcy mode ref bit 1|[191]|All|
-|Emcy mode ref bit 2|[192]|All|
-|Emergency setup bit 0|[193]|All|
-|Emergency setup bit 1|[194]|All|
-|Test emcy mode|[195]|All|
-|Reset emcy mode|[196]|All|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Digital input function</strong></th><th><strong>Select</strong></th><th><strong>Terminal</strong></th></tr>
+<tr><td>Flow confirmation</td><td>[86]</td><td>All</td></tr>
+<tr><td>Reset flow totalized volume counter</td><td>[87]</td><td>All</td></tr>
+<tr><td>Reset flow actual volume counter</td><td>[88]</td><td>All</td></tr>
+<tr><td>Reset derag counter</td><td>[89]</td><td>All</td></tr>
+<tr><td>Lead pump start</td><td>[120]</td><td>All</td></tr>
+<tr><td>Lead pump alternation</td><td>[121]</td><td>All</td></tr>
+<tr><td>Pump 1 interlock</td><td>[130]</td><td>All</td></tr>
+<tr><td>Pump 2 interlock</td><td>[131]</td><td>All</td></tr>
+<tr><td>Pump 3 interlock</td><td>[132]</td><td>All</td></tr>
+<tr><td>Pump 4 interlock</td><td>[133]</td><td>All</td></tr>
+<tr><td>Pump 5 interlock</td><td>[134]</td><td>All</td></tr>
+<tr><td>Pump 6 interlock</td><td>[135]</td><td>All</td></tr>
+<tr><td>Pump 7 interlock</td><td>[136]</td><td>All</td></tr>
+<tr><td>Pump 8 interlock</td><td>[137]</td><td>All</td></tr>
+<tr><td>Pump 9 interlock</td><td>[138]</td><td>All</td></tr>
+<tr><td>Pump 1 inverse interlock</td><td>[139]</td><td>All</td></tr>
+<tr><td>Pump 2 inverse interlock</td><td>[140]</td><td>All</td></tr>
+<tr><td>Pump 3 inverse interlock</td><td>[141]</td><td>All</td></tr>
+<tr><td>Pump 4 inverse interlock</td><td>[142]</td><td>All</td></tr>
+<tr><td>Pump 5 inverse interlock</td><td>[143]</td><td>All</td></tr>
+<tr><td>Pump 6 inverse interlock</td><td>[144]</td><td>All</td></tr>
+<tr><td>Pump 7 inverse interlock</td><td>[145]</td><td>All</td></tr>
+<tr><td>Pump 8 inverse interlock</td><td>[146]</td><td>All</td></tr>
+<tr><td>Pump 9 inverse interlock</td><td>[147]</td><td>All</td></tr>
+<tr><td>Emcy mode ref bit 0</td><td>[190]</td><td>All</td></tr>
+<tr><td>Emcy mode ref bit 1</td><td>[191]</td><td>All</td></tr>
+<tr><td>Emcy mode ref bit 2</td><td>[192]</td><td>All</td></tr>
+<tr><td>Emergency setup bit 0</td><td>[193]</td><td>All</td></tr>
+<tr><td>Emergency setup bit 1</td><td>[194]</td><td>All</td></tr>
+<tr><td>Test emcy mode</td><td>[195]</td><td>All</td></tr>
+<tr><td>Reset emcy mode</td><td>[196]</td><td>All</td></tr>
+</table>
+</div>
 
 All = Terminals 18, 19, 27, 29, 32, 33, X30/2, X30/3, X30/4. X30/ are the terminals on VLT® General Purpose I/O MCB 101.
 
@@ -120,415 +131,477 @@ All digital inputs can be programmed to these functions:
 
 **Table 23: Digital Inputs, Function Descriptions - 1**
 
-|**Option**||**Function**|
-|---|---|---|
-|[0]|No operation|No reaction to signals transmitted to the terminal.|
-|[1]|Reset|Resets the drive after a trip/alarm. Not all alarms can be reset.|
-|[2]|Coast inverse|(Default digital input 27): Coast stop, inverted input (NC). The<br>drive leaves the motor in free mode. Logic 0 = coast stop.|
-|[3]|Coast and reset inverse|Reset and coast stop inverted input (NC). Leaves the motor in free<br>mode and resets the drive. Logic 0 = coast stop and reset.|
-|[5]|DC-brake inverse|Inverted input for DC brake (NC). Stops motor by energizing it<br>with a DC current for a certain time period. See parameter2-01<br>DC Brake Currentto parameter2-03 DC Brake Cut In Speed [RPM].<br>The function is only active when the value in parameter2-02 DC<br>Braking Timeis different from 0. Logic 0 = DC brake.|
-|[6]|Stop inverse|Stop inverted function. Generates a stop function when the se-<br>lected terminal goes from logical level 1 to logical level 0.<br>The stop is performed according to the selected ramp time:<br>l<br>Parameter3-42 Ramp 1 Ramp Down Time.<br>l<br>Parameter3-52 Ramp 2 Ramp Down Time.|
-|||**NOTE:**When the drive is at the torque limit and has received a<br>stop command, it may not stop by itself. To ensure that the drive stops,<br>configure a digital output to[27] Torque limit and stop. Connect this<br>digital output to a digital input that is configured as coast.|
-|[7]|External interlock|Same function as coasting inverse and stop inverse, but this op-<br>tion generates the alarm message_External fault_on the display<br>when the terminal programmed for coast inverse has signal 0. The<br>alarm message is also active via digital outputs and relay outputs<br>if programmed for external interlock. When the external interlock<br>is removed, the alarm can be reset using a digital input or the [Re-<br>set] key. A delay can be programmed in parameter22-00 External<br>Interlock Delay. After applying a signal to the input, the reaction<br>described above is delayed with the time set in parameter22-00<br>External Interlock Delay.|
-|[8]|Start|(Default digital input 18): Select start for a start/stop command.<br>Logic 1 = start, logic 0 = stop.|
-|[9]|Latched start|If a pulse is applied for minimum 2 ms, the motor starts. The motor<br>stops when stop inverse is activated, or a reset command (via DI,<br>bus, or LCP) is given.|
-|[10]|Reversing|(Default digital input 19): Change the direction of motor shaft ro-<br>tation. Select logic 1 to reverse. The reversing signal only changes<br>the direction of rotation. It does not activate the start function.<br>Select both directions in parameter4-10 Motor Speed Direction.|
-|[11]|Start reversing|Used for start/stop and for reversing on the same wire. Signals on<br>start are not allowed at the same time.|
-|[14]|Jog|(Default digital input 29): Activate jog speed. See parameter3-11<br>Jog Speed [Hz].|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[0]</td><td>No operation</td><td>No reaction to signals transmitted to the terminal.</td></tr>
+<tr><td>[1]</td><td>Reset</td><td>Resets the drive after a trip/alarm. Not all alarms can be reset.</td></tr>
+<tr><td>[2]</td><td>Coast inverse</td><td>(Default digital input 27): Coast stop, inverted input (NC). The drive leaves the motor in free mode. Logic 0 = coast stop.</td></tr>
+<tr><td>[3]</td><td>Coast and reset inverse</td><td>Reset and coast stop inverted input (NC). Leaves the motor in free mode and resets the drive. Logic 0 = coast stop and reset.</td></tr>
+<tr><td>[5]</td><td>DC-brake inverse</td><td>Inverted input for DC brake (NC). Stops motor by energizing it with a DC current for a certain time period. See parameter 2-01 DC Brake Current to parameter 2-03 DC Brake Cut In Speed [RPM]. The function is only active when the value in parameter 2-02 DC Braking Time is different from 0. Logic 0 = DC brake.</td></tr>
+<tr><td>[6]</td><td>Stop inverse</td><td>Stop inverted function. Generates a stop function when the se-lected terminal goes from logical level 1 to logical level 0.<br>The stop is performed according to the selected ramp time:<br>• Parameter 3-42 Ramp 1 Ramp Down Time.<br>• Parameter 3-52 Ramp 2 Ramp Down Time.<br><strong>NOTE:</strong> When the drive is at the torque limit and has received a<br>stop command, it may not stop by itself. To ensure that the drive stops, configure a digital output to [27] Torque limit and stop. Connect this digital output to a digital input that is configured as coast.</td></tr>
+<tr><td>[7]</td><td>External interlock</td><td>Same function as coasting inverse and stop inverse, but this op-tion generates the alarm message External fault on the display when the terminal programmed for coast inverse has signal 0. The alarm message is also active via digital outputs and relay outputs if programmed for external interlock. When the external interlock is removed, the alarm can be reset using a digital input or the [Re-set] key. A delay can be programmed in parameter 22-00 External Interlock Delay. After applying a signal to the input, the reaction described above is delayed with the time set in parameter 22-00 External Interlock Delay.</td></tr>
+<tr><td>[8]</td><td>Start</td><td>(Default digital input 18): Select start for a start/stop command. Logic 1 = start, logic 0 = stop.</td></tr>
+<tr><td>[9]</td><td>Latched start</td><td>If a pulse is applied for minimum 2 ms, the motor starts. The motor stops when stop inverse is activated, or a reset command (via DI, bus, or LCP) is given.</td></tr>
+<tr><td>[10]</td><td>Reversing</td><td>(Default digital input 19): Change the direction of motor shaft ro-tation. Select logic 1 to reverse. The reversing signal only changes the direction of rotation. It does not activate the start function. Select both directions in parameter 4-10 Motor Speed Direction.</td></tr>
+<tr><td>[11]</td><td>Start reversing</td><td>Used for start/stop and for reversing on the same wire. Signals on start are not allowed at the same time.</td></tr>
+<tr><td>[14]</td><td>Jog</td><td>(Default digital input 29): Activate jog speed. See parameter 3-11 Jog Speed [Hz].</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0145-03.png){width=702px}
 
 <span id="page-146"></span>
 
-|**Option**|||**Function**||
-|---|---|---|---|---|
-|[15]|Preset reference on||Shifts between external reference and preset reference. It is as-<br>sumed that [1] External/preset has been selected in parameter<br>3-04 Reference Function . Logic 0 = external reference active; logic<br>1 = 1 of the 8 preset references is active.||
-|[16]|Preset ref bit 0||Preset reference bit 0, 1, and 2 enable a choice between 1 of the 8<br>preset references according to Table 24 .||
-|[17]|Preset ref bit 1||Same as [16] Preset ref bit 0 .||
-|[18]|Preset ref bit 2||Same as [16] Preset ref bit 0 .||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[15]</td><td>Preset reference on</td><td>Shifts between external reference and preset reference. It is as-sumed that [1] External/preset has been selected in parameter 3-04 Reference Function. Logic 0 = external reference active; logic 1 = 1 of the 8 preset references is active.</td></tr>
+<tr><td>[16]</td><td>Preset ref bit 0</td><td>Preset reference bit 0, 1, and 2 enable a choice between 1 of the 8 preset references according to Table 24.</td></tr>
+<tr><td>[17]</td><td>Preset ref bit 1</td><td>Same as [16] Preset ref bit 0.</td></tr>
+<tr><td>[18]</td><td>Preset ref bit 2</td><td>Same as [16] Preset ref bit 0.</td></tr>
+</table>
+</div>
 
 **Table 24: Preset Reference Bit**
 
-|**Preset ref. bit**||**2**|**1**|**0**|
-|---|---|---|---|---|
-|Preset ref. 0||0|0|0|
-|Preset ref. 1||0|0|1|
-|Preset ref. 2||0|1|0|
-|Preset ref. 3||0|1|1|
-|Preset ref. 4||1|0|0|
-|Preset ref. 5||1|0|1|
-|Preset ref. 6||1|1|0|
-|Preset ref. 7||1|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Preset ref. bit</strong></th><th><strong>2</strong></th><th><strong>1</strong></th><th><strong>0</strong></th></tr>
+<tr><td>Preset ref. 0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Preset ref. 1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>Preset ref. 2</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>Preset ref. 3</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>Preset ref. 4</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Preset ref. 5</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>Preset ref. 6</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>Preset ref. 7</td><td>1</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 <span id="page-147"></span>
 
 **Table 25: Digital Inputs, Function Descriptions - 2**
 
-|**Option**||**Function**|
-|---|---|---|
-|[19]|Freeze ref|Freezes the actual reference, which is now the point of en-<br>able/condition to be used for[21] Speed upand[22] Speed down.<br>If speed up/speed down is used, the speed change always follows<br>ramp 2 (parameter3-51 Ramp 2 Ramp Up Timeand parameter<br>3-52 Ramp 2 Ramp Down Time) in the range 0–parameter3-03<br>Maximum Reference.|
-|[20]|Freeze output|Freezes the actual motor frequency (Hz), which is now the point<br>of enable/condition to be used for[21] Speed upand[22] Speed<br>down. If speed up/speed down is used, the speed change always<br>follows ramp 2 (parameter3-51 Ramp 2 Ramp Up Timeand para-<br>meter3-52 Ramp 2 Ramp Down Time) in the range 0–parameter<br>1-23 Motor Frequency.|
-|||**NOTE:**When freeze output is active, the drive cannot be stopped<br>via a low[8] Start signal. Stop the drive via a terminal programmed for<br>[2] Coasting inverseor[3] Coast and reset inverse.|
-|[21]|Speed up|Select[21] Speedup and[22] Speed downfor digital control of the<br>up/down speed (motor potentiometer). Activate this function by<br>selecting either[19] Freeze refor[20] Freeze output. When speed<br>up/speed down is activated for less than 400 ms, the resulting ref-<br>erence is increased/decreased by 0.1%. If speed up/speed down<br>is activated for more than 400 ms, the resulting reference follows<br>the setting in ramping up/down parameters 3- x1/3-x2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[19]</td><td>Freeze ref</td><td>Freezes the actual reference, which is now the point of en-able/condition to be used for [21] Speed up and [22] Speed down. If speed up/speed down is used, the speed change always follows ramp 2 (parameter 3-51 Ramp 2 Ramp Up Time and parameter 3-52 Ramp 2 Ramp Down Time) in the range 0–parameter 3-03 Maximum Reference.</td></tr>
+<tr><td>[20]</td><td>Freeze output</td><td>Freezes the actual motor frequency (Hz), which is now the point of enable/condition to be used for [21] Speed up and [22] Speed down. If speed up/speed down is used, the speed change always follows ramp 2 (parameter 3-51 Ramp 2 Ramp Up Time and para-meter 3-52 Ramp 2 Ramp Down Time) in the range 0–parameter 1-23 Motor Frequency.<br><strong>NOTE:</strong> When freeze output is active, the drive cannot be stopped via a low [8] Start signal. Stop the drive via a terminal programmed for [2] Coasting inverse or [3] Coast and reset inverse.</td></tr>
+<tr><td>[21]</td><td>Speed up</td><td>Select [21] Speed up and [22] Speed down for digital control of the up/down speed (motor potentiometer). Activate this function by selecting either [19] Freeze ref or [20] Freeze output. When speed up/speed down is activated for less than 400 ms, the resulting ref-erence is increased/decreased by 0.1%. If speed up/speed down is activated for more than 400 ms, the resulting reference follows the setting in ramping up/down parameters 3- x1/3-x2.</td></tr>
+</table>
+</div>
 
 **Table 26: Shut Down/Catch Up**
 
-|**Speed**|**Shut down**|**Catch up**|
-|---|---|---|
-|Unchanged speed|0|0|
-|Reduced by %-value|1|0|
-|Increased by %-value|0|1|
-|Reduced by %-value|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Speed</strong></th><th><strong>Shut down</strong></th><th><strong>Catch up</strong></th></tr>
+<tr><td>Unchanged speed</td><td>0</td><td>0</td></tr>
+<tr><td>Reduced by %-value</td><td>1</td><td>0</td></tr>
+<tr><td>Increased by %-value</td><td>0</td><td>1</td></tr>
+<tr><td>Reduced by %-value</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Table 27: Digital Inputs, Function Descriptions - 3**
 
-|**Option**||**Function**|
-|---|---|---|
-|[22]|Speed down|Same as[21] Speed up.|
-|[23]|Set-up select bit 0|Select[23] Set-up select bit 0or select[24] Set-up select bit 1to<br>select 1 of the 4 set-ups. Set parameter0-10 Active Set-upto[9]<br>Multi Set-up.|
-|[24]|Set-up select bit 1|(Default digital input 32): Same as[23] Set-up select bit 0.|
-|[30]|Counter input|Precise stop function in parameter1-83 Precise Stop Functionacts<br>as counter stop or speed-compensated counter stop with or with-<br>out reset. Set the counter value in parameter1-84 Precise Stop<br>Counter Value.|
-|[32]|Pulse input|Select this option when using a pulse sequence as either reference<br>or feedback. Scaling is done in parameter group5-5* Pulse Input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[22]</td><td>Speed down</td><td>Same as [21] Speed up.</td></tr>
+<tr><td>[23]</td><td>Set-up select bit 0</td><td>Select [23] Set-up select bit 0 or select [24] Set-up select bit 1 to select 1 of the 4 set-ups. Set parameter 0-10 Active Set-up to [9] Multi Set-up.</td></tr>
+<tr><td>[24]</td><td>Set-up select bit 1</td><td>(Default digital input 32): Same as [23] Set-up select bit 0.</td></tr>
+<tr><td>[30]</td><td>Counter input</td><td>Precise stop function in parameter 1-83 Precise Stop Function acts as counter stop or speed-compensated counter stop with or with-out reset. Set the counter value in parameter 1-84 Precise Stop Counter Value.</td></tr>
+<tr><td>[32]</td><td>Pulse input</td><td>Select this option when using a pulse sequence as either reference or feedback. Scaling is done in parameter group 5-5* Pulse Input.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0147-07.png){width=702px}
 
 <span id="page-148"></span>
 
-|**Option**||**Function**|
-|---|---|---|
-|[34]|Ramp bit 0|Select which ramp to use. Logic 0 selects ramp 1, while logic 1 se-|
-|||lects ramp 2.|
-|[36]|Mains failure inverse|Activates the function selected in parameter14-10 Mains Failure.|
-|||Mains failure is active in the logic 0 situation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[34]</td><td>Ramp bit 0</td><td>Select which ramp to use. Logic 0 selects ramp 1, while logic 1 se-lects ramp 2.</td></tr>
+<tr><td>[36]</td><td>Mains failure inverse</td><td>Activates the function selected in parameter 14-10 Mains Failure. Mains failure is active in the logic 0 situation.</td></tr>
+</table>
+</div>
 
 **Table 28: Preset Ramp Bit**
 
-|**Preset ramp bit**|**1**|**0**|
-|---|---|---|
-|Ramp 1|0|0|
-|Ramp 2|0|1|
-|Ramp 3|1|0|
-|Ramp 4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Preset ramp bit</strong></th><th><strong>1</strong></th><th><strong>0</strong></th></tr>
+<tr><td>Ramp 1</td><td>0</td><td>0</td></tr>
+<tr><td>Ramp 2</td><td>0</td><td>1</td></tr>
+<tr><td>Ramp 3</td><td>1</td><td>0</td></tr>
+<tr><td>Ramp 4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Table 29: Digital Inputs, Function Descriptions - 4**
 
-|**Option**||**Function**|
-|---|---|---|
-|[37]|Emergency mode|A signal applied puts the drive into emergency mode and the pre-<br>set ref bits 0–2 define the operation mode of emergency mode<br>where all other commands are disregarded. See parameter group<br>24-0* Emergency Modeand parameter group24-2* Emergency<br>Mode 2.|
-|[42]|Ref source bit 1|An active input in bit 0 selects AI54 as the reference source (see<br>parameter group3-1* References, option[35] Digital input select).<br>An inactive iput selects AI53.|
-|[51]|Hand/auto start|Selects hand or auto start. High signal selects auto on only, low<br>signal selects hand on only.|
-|[52]|Run permissive|The input terminal, for which the run permissive has been pro-<br>grammed, must be logic 1 before a start command can be ac-<br>cepted. Run permissive has a logic AND function related to the ter-<br>minal, which is programmed for[8] Start,[14] Jog, or[20] Freeze<br>Output. To start running the motor, both conditions must be ful-<br>filled. If run permissive is programmed on multiple terminals,[52]<br>Run permissiveneeds only be logic 1 on 1 of the terminals to carry<br>out the function. The digital output signal for run request ([8]<br>Start,[14] Jog, or[20] Freeze output) programmed in parameter<br>group5-3* Digital Outputsor parameter group5-4* Relaysis not<br>affected by run permissive.|
-|||**NOTE:**If no run permissive signal is applied, but either run, jog,<br>or freeze commands are activated, the status line in the display shows<br>either_Run Requested_,_Jog Requested_, or_Freeze Requested_.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[37]</td><td>Emergency mode</td><td>A signal applied puts the drive into emergency mode and the pre-set ref bits 0–2 define the operation mode of emergency mode where all other commands are disregarded. See parameter group 24-0* Emergency Mode and parameter group 24-2* Emergency Mode 2.</td></tr>
+<tr><td>[42]</td><td>Ref source bit 1</td><td>An active input in bit 0 selects AI54 as the reference source (see parameter group 3-1* References, option [35] Digital input select). An inactive iput selects AI53.</td></tr>
+<tr><td>[51]</td><td>Hand/auto start</td><td>Selects hand or auto start. High signal selects auto on only, low signal selects hand on only.</td></tr>
+<tr><td>[52]</td><td>Run permissive</td><td>The input terminal, for which the run permissive has been pro-grammed, must be logic 1 before a start command can be ac-cepted. Run permissive has a logic AND function related to the ter-minal, which is programmed for [8] Start, [14] Jog, or [20] Freeze Output. To start running the motor, both conditions must be ful-filled. If run permissive is programmed on multiple terminals, [52] Run permissive needs only be logic 1 on 1 of the terminals to carry out the function. The digital output signal for run request ([8] Start, [14] Jog, or [20] Freeze output) programmed in parameter group 5-3* Digital Outputs or parameter group 5-4* Relays is not affected by run permissive.<br><strong>NOTE:</strong> If no run permissive signal is applied, but either run, jog,<br>or freeze commands are activated, the status line in the display shows either Run Requested, Jog Requested, or Freeze Requested.</td></tr>
+</table>
+</div>
 
 <span id="page-149"></span>
 
-|**Option**||**Function**|
-|---|---|---|
-|[53]|Hand start|A signal applied puts the drive into hand-on mode as if [Hand On]<br>was pressed on the LCP and a normal stop command is overrid-<br>den. If disconnecting the signal, the motor stops. To make any<br>other start commands valid, another digital input must be as-<br>signed to[54] Auto Start, and a signal applied to this. The [Hand<br>On] and [Auto On] keys on the LCP have no impact. The [Off] key<br>on the LCP overrides[53] Hand startand[54] Auto start. Press ei-<br>ther [Hand On] or [Auto On] to make[53] Hand startand[54] Auto<br>startactive again. If there is no signal on neither[53] Hand start<br>nor[54] Auto start, the motor stops regardless of any normal start<br>command applied. If signals are applied to both[53] Hand start<br>and[54] Auto start, the function is auto start. If pressing [Off] on<br>the LCP, the motor stops regardless of the signal on[53] Hand<br>startand[54] Auto start.|
-|[54]|Auto start|This selection puts the drive into auto mode as if [Auto On] has<br>been pressed. The function is similar to[53] Hand start.|
-|[55]|DigiPot increase|Increase signal to the digital potentiometer function described in<br>parameter group3-9* Digital Pot. Meter.|
-|[56]|DigiPot Decrease|Decrease signal to the digital potentiometer function described in<br>parameter group3-9* Digital Pot. Meter.|
-|[57]|DigiPot Clear|Clears the digital potentiometer reference described in parameter<br>group3-9* Digital Pot. Meter.|
-|[60]|Counter A (up)|(Terminal 29 or 33 only). Input for increment counting in the SLC<br>counter.|
-|[61]|Counter A (down)|(Terminal 29 or 33 only). Input for decrement counting in the SLC<br>counter.|
-|[62]|Reset Counter A|Input for reset of counter A.|
-|[63]|Counter B (up)|(Terminal 29 or 33 only). Input for increment counting in the SLC<br>counter.|
-|[64]|Counter B (down)|(Terminal 29 or 33 only). Input for decrement counting in the SLC<br>counter.|
-|[65]|Reset Counter B|Input for reset of counter B.|
-|[66]|Sleep mode|Forces the drive into sleep mode (see parameter group22-4*<br>Sleep Mode.|
-|[68]|Timed actions disabled|Timed actions are disabled (see parameter group23-0* Timed<br>Actions).|
-|[69]|Constant OFF actions|Timed actions are set for constant OFF (see parameter group23-0*<br>Timed Actions).|
-|[70]|Constant ON actions|Timed actions are set for constant ON (see parameter group23-0*<br>Timed Actions).|
-|[75]|MCO specific||
-|[78]|Reset main. word|Resets all data in parameter16-96 Maintenance Wordto 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[53]</td><td>Hand start</td><td>A signal applied puts the drive into hand-on mode as if [Hand On] was pressed on the LCP and a normal stop command is overrid-den. If disconnecting the signal, the motor stops. To make any other start commands valid, another digital input must be as-signed to [54] Auto Start, and a signal applied to this. The [Hand On] and [Auto On] keys on the LCP have no impact. The [Off] key on the LCP overrides [53] Hand start and [54] Auto start. Press ei-ther [Hand On] or [Auto On] to make [53] Hand start and [54] Auto start active again. If there is no signal on neither [53] Hand start nor [54] Auto start, the motor stops regardless of any normal start command applied. If signals are applied to both [53] Hand start and [54] Auto start, the function is auto start. If pressing [Off] on the LCP, the motor stops regardless of the signal on [53] Hand start and [54] Auto start.</td></tr>
+<tr><td>[54]</td><td>Auto start</td><td>This selection puts the drive into auto mode as if [Auto On] has been pressed. The function is similar to [53] Hand start.</td></tr>
+<tr><td>[55]</td><td>DigiPot increase</td><td>Increase signal to the digital potentiometer function described in parameter group 3-9* Digital Pot. Meter.</td></tr>
+<tr><td>[56]</td><td>DigiPot Decrease</td><td>Decrease signal to the digital potentiometer function described in parameter group 3-9* Digital Pot. Meter.</td></tr>
+<tr><td>[57]</td><td>DigiPot Clear</td><td>Clears the digital potentiometer reference described in parameter group 3-9* Digital Pot. Meter.</td></tr>
+<tr><td>[60]</td><td>Counter A (up)</td><td>(Terminal 29 or 33 only). Input for increment counting in the SLC counter.</td></tr>
+<tr><td>[61]</td><td>Counter A (down)</td><td>(Terminal 29 or 33 only). Input for decrement counting in the SLC counter.</td></tr>
+<tr><td>[62]</td><td>Reset Counter A</td><td>Input for reset of counter A.</td></tr>
+<tr><td>[63]</td><td>Counter B (up)</td><td>(Terminal 29 or 33 only). Input for increment counting in the SLC counter.</td></tr>
+<tr><td>[64]</td><td>Counter B (down)</td><td>(Terminal 29 or 33 only). Input for decrement counting in the SLC counter.</td></tr>
+<tr><td>[65]</td><td>Reset Counter B</td><td>Input for reset of counter B.</td></tr>
+<tr><td>[66]</td><td>Sleep mode</td><td>Forces the drive into sleep mode (see parameter group 22-4* Sleep Mode.</td></tr>
+<tr><td>[68]</td><td>Timed actions disabled</td><td>Timed actions are disabled (see parameter group 23-0* Timed Actions).</td></tr>
+<tr><td>[69]</td><td>Constant OFF actions</td><td>Timed actions are set for constant OFF (see parameter group 23-0* Timed Actions).</td></tr>
+<tr><td>[70]</td><td>Constant ON actions</td><td>Timed actions are set for constant ON (see parameter group 23-0* Timed Actions).</td></tr>
+<tr><td>[75]</td><td>MCO specific</td><td></td></tr>
+<tr><td>[78]</td><td>Reset main. word</td><td>Resets all data in parameter 16-96 Maintenance Word to 0.</td></tr>
+</table>
+</div>
 
 <span id="page-150"></span>
 
-|**Option**||**Function**|
-|---|---|---|
-|[80]|PTC card 1|All digital inputs can be set to[80] PTC Card 1. However, only 1<br>digital input must be set to this option.|
-|[85]|Latched pump derag|Start deragging.|
-|[86]|Flow confirmation||
-|[87]|Reset flow totalized volume counter||
-|[88]|Reset flow actual volume counter||
-|[89]|Reset derag counter||
-|[96]|Mains loss|Select to improve kinetic backup. When the mains voltage goes<br>back to a level that is close to (but still lower than) the detection<br>level, the output speed increases and kinetic backup remains ac-<br>tive. To avoid this situation, send a status signal to the drive. When<br>the signal on the digital input is low (0), the drive forcibly turns off<br>the kinetic backup.|
-|||**NOTE:**Only available for pulse inputs at terminals 32/33.|
-|[97]|Mains loss inverse|When the signal on the digital input is high (1), the drive forcibly<br>turns off the kinetic backup. For more details, see the description<br>of[96] Mains Loss.|
-|||**NOTE:**Only available for pulse inputs at terminals 32/33.|
-|[120]|Lead pump start|Starts/stops the lead pump (controlled by the drive). A start also<br>requires applying a system start signal, for example, to 1 of the<br>digital inputs set for[8] Start.|
-|[121]|Lead pump alternation|Forces alternation of the lead pump in a cascade controller. Set pa-<br>rameter25-50 Lead Pump Alternationto either[2] At commandor<br>[3] At staging or at command. Parameter25-51 Alternation Event<br>can be set to any of the 4 options.|
-|[130]|Pump 1 interlock|The function depends on the setting in parameter25-06 Number<br>of Pumps. If set to[0] No, Pump1 refers to the pump controlled<br>by relay1, and so on. If set to[1] Yes, Pump1 refers to the pump<br>controlled by the drive only (without any of the built-in relays in-<br>volved) and Pump2 to the pump controlled by relay1. Variable<br>speed pump (lead) cannot be interlocked in the basic cascade<br>controller.|
-|[131]|Pump 2 interlock|See explanation in[130] Pump1 interlock.|
-|[132]|Pump 3 interlock|See explanation in[130] Pump1 interlock.|
-|[133]|Pump 4 interlock|See explanation in[130] Pump1 interlock.|
-|[134]|Pump 5 interlock|See explanation in[130] Pump1 interlock.|
-|[135]|Pump 6 interlock|See explanation in[130] Pump1 interlock.|
-|[136]|Pump 7 interlock|See explanation in[130] Pump1 interlock.|
-|[137]|Pump 8 interlock|See explanation in[130] Pump1 interlock.|
-|[138]|Pump 9 interlock|See explanation in[130] Pump1 interlock.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[80]</td><td>PTC card 1</td><td>All digital inputs can be set to [80] PTC Card 1. However, only 1 digital input must be set to this option.</td></tr>
+<tr><td>[85]</td><td>Latched pump derag</td><td>Start deragging.</td></tr>
+<tr><td>[86]</td><td>Flow confirmation</td><td></td></tr>
+<tr><td>[87]</td><td>Reset flow totalized volume counter</td><td></td></tr>
+<tr><td>[88]</td><td>Reset flow actual volume counter</td><td></td></tr>
+<tr><td>[89]</td><td>Reset derag counter</td><td></td></tr>
+<tr><td>[96]</td><td>Mains loss</td><td>Select to improve kinetic backup. When the mains voltage goes back to a level that is close to (but still lower than) the detection level, the output speed increases and kinetic backup remains ac-tive. To avoid this situation, send a status signal to the drive. When the signal on the digital input is low (0), the drive forcibly turns off the kinetic backup.<br><strong>NOTE:</strong> Only available for pulse inputs at terminals 32/33.</td></tr>
+<tr><td>[97]</td><td>Mains loss inverse</td><td>When the signal on the digital input is high (1), the drive forcibly turns off the kinetic backup. For more details, see the description of [96] Mains Loss.<br><strong>NOTE:</strong> Only available for pulse inputs at terminals 32/33.</td></tr>
+<tr><td>[120]</td><td>Lead pump start</td><td>Starts/stops the lead pump (controlled by the drive). A start also requires applying a system start signal, for example, to 1 of the digital inputs set for [8] Start.</td></tr>
+<tr><td>[121]</td><td>Lead pump alternation</td><td>Forces alternation of the lead pump in a cascade controller. Set pa-rameter 25-50 Lead Pump Alternation to either [2] At command or [3] At staging or at command. Parameter 25-51 Alternation Event can be set to any of the 4 options.</td></tr>
+<tr><td>[130]</td><td>Pump 1 interlock</td><td>The function depends on the setting in parameter 25-06 Number of Pumps. If set to [0] No, Pump1 refers to the pump controlled<br>by relay1, and so on. If set to [1] Yes, Pump1 refers to the pump controlled by the drive only (without any of the built-in relays in-volved) and Pump2 to the pump controlled by relay1. Variable speed pump (lead) cannot be interlocked in the basic cascade controller.</td></tr>
+<tr><td>[131]</td><td>Pump 2 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+<tr><td>[132]</td><td>Pump 3 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+<tr><td>[133]</td><td>Pump 4 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+<tr><td>[134]</td><td>Pump 5 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+<tr><td>[135]</td><td>Pump 6 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+<tr><td>[136]</td><td>Pump 7 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+<tr><td>[137]</td><td>Pump 8 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+<tr><td>[138]</td><td>Pump 9 interlock</td><td>See explanation in [130] Pump1 interlock.</td></tr>
+</table>
+</div>
 
 <span id="page-151"></span>
 
-|**Option**||**Function**|
-|---|---|---|
-|[139]|Pump 1 inverse interlock||
-|[140]|Pump 2 inverse interlock||
-|[141]|Pump 3 inverse interlock||
-|[142]|Pump 4 inverse interlock||
-|[143]|Pump 5 inverse interlock||
-|[144]|Pump 6 inverse interlock||
-|[145]|Pump 7 inverse interlock||
-|[146]|Pump 8 inverse interlock||
-|[147]|Pump 9 inverse interlock||
-|[190]|Emcy mode ref bit 0|Enables a choice between 1 of the 8 preset references according<br>toTable<br>24<br>.|
-|[191]|Emcy mode ref bit 1|Enables a choice between 1 of the 8 preset references according<br>toTable<br>24<br>.|
-|[192]|Emcy mode ref bit 2|Enables a choice between 1 of the 8 preset references according<br>toTable<br>24<br>.|
-|[193]|Emergency mode setup bit 0|Switch between emergency mode setup 1 to 4 in parame-<br>ter group24-0* Emergency Modeand parameter group24-4*<br>Emergency Mode 2without changing starting setup mode for the<br>rest of the parameters.|
-|[194]|Emergency mode setup bit 1|Switch between emergency mode setup 1 to 4 in parame-<br>ter group24-0* Emergency Modeand parameter group24-4*<br>Emergency Mode 2without changing starting setup mode for the<br>rest of the parameters.|
-|[195]|Test emcy mode|Activation of emergency mode via parameter24-09 Emergency<br>Mode Alarm Handling, option[2] Trip all alarms/testwith stop<br>on all alarms and in normal operation mode. The test timer is<br>set in parameter24-42 Timeout for Emergency Mode Test, and<br>countdown starts when the test signal is active.|
-|[196]|Reset emcy mode|When operating in emergency mode with impulse signals (pa-<br>rameter24-43 Emergency Mode Signal Operation, option[2] Im-<br>pulse, set-reset), the reset signal stops the emergency mode oper-<br>ation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Option</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>[139]</td><td>Pump 1 inverse interlock</td><td></td></tr>
+<tr><td>[140]</td><td>Pump 2 inverse interlock</td><td></td></tr>
+<tr><td>[141]</td><td>Pump 3 inverse interlock</td><td></td></tr>
+<tr><td>[142]</td><td>Pump 4 inverse interlock</td><td></td></tr>
+<tr><td>[143]</td><td>Pump 5 inverse interlock</td><td></td></tr>
+<tr><td>[144]</td><td>Pump 6 inverse interlock</td><td></td></tr>
+<tr><td>[145]</td><td>Pump 7 inverse interlock</td><td></td></tr>
+<tr><td>[146]</td><td>Pump 8 inverse interlock</td><td></td></tr>
+<tr><td>[147]</td><td>Pump 9 inverse interlock</td><td></td></tr>
+<tr><td>[190]</td><td>Emcy mode ref bit 0</td><td>Enables a choice between 1 of the 8 preset references according to Table 24.</td></tr>
+<tr><td>[191]</td><td>Emcy mode ref bit 1</td><td>Enables a choice between 1 of the 8 preset references according to Table 24.</td></tr>
+<tr><td>[192]</td><td>Emcy mode ref bit 2</td><td>Enables a choice between 1 of the 8 preset references according to Table 24.</td></tr>
+<tr><td>[193]</td><td>Emergency mode setup bit 0</td><td>Switch between emergency mode setup 1 to 4 in parame-<br>ter group 24-0* Emergency Mode and parameter group 24-4* Emergency Mode 2 without changing starting setup mode for the rest of the parameters.</td></tr>
+<tr><td>[194]</td><td>Emergency mode setup bit 1</td><td>Switch between emergency mode setup 1 to 4 in parame-<br>ter group 24-0* Emergency Mode and parameter group 24-4* Emergency Mode 2 without changing starting setup mode for the rest of the parameters.</td></tr>
+<tr><td>[195]</td><td>Test emcy mode</td><td>Activation of emergency mode via parameter 24-09 Emergency Mode Alarm Handling, option [2] Trip all alarms/test with stop<br>on all alarms and in normal operation mode. The test timer is<br>set in parameter 24-42 Timeout for Emergency Mode Test, and countdown starts when the test signal is active.</td></tr>
+<tr><td>[196]</td><td>Reset emcy mode</td><td>When operating in emergency mode with impulse signals (pa-rameter 24-43 Emergency Mode Signal Operation, option [2] Im-pulse, set-reset), the reset signal stops the emergency mode oper-ation.</td></tr>
+</table>
+</div>
 
 ## 5-10 Terminal 18 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the function from the available digital input range. All functions are described in <u>Table 23, Table 25, Table 27, and Table 29.</u>
 
 <span id="page-152"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No operation||
-|[1]|Reset||
-|[2]|Coast inverse||
-|[3]|Coast and reset inv||
-|[5]|DC-brake inverse||
-|[6]|Stop inverse||
-|[7]|External interlock||
-|[8]|Start||
-|[9]|Latched start||
-|[10]|Reversing||
-|[11]|Start reversing||
-|[14]|Jog||
-|[15]|Preset reference on||
-|[16]|Preset ref bit 0||
-|[17]|Preset ref bit 1||
-|[18]|Preset ref bit 2||
-|[19]|Freeze reference||
-|[20]|Freeze output||
-|[21]|Speed up||
-|[22]|Speed down||
-|[23]|Set-up select bit 0||
-|[24]|Set-up select bit 1||
-|[34]|Ramp bit 0||
-|[36]|Mains failure inverse||
-|[37]|Emergency mode||
-|[42]|Ref source bit 0||
-|[51]|Hand/auto on||
-|[52]|Run permissive||
-|[53]|Hand start||
-|[54]|Auto start||
-|[55]|DigiPot increase||
-|[56]|DigiPot decrease||
-|[57]|DigiPot clear||
-|[62]|Reset counter A||
-|[65]|Reset counter B||
-|[66]|Sleep mode||
-|[68]|Timed actions disabled||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No operation</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+<tr><td>[2]</td><td>Coast inverse</td><td></td></tr>
+<tr><td>[3]</td><td>Coast and reset inv</td><td></td></tr>
+<tr><td>[5]</td><td>DC-brake inverse</td><td></td></tr>
+<tr><td>[6]</td><td>Stop inverse</td><td></td></tr>
+<tr><td>[7]</td><td>External interlock</td><td></td></tr>
+<tr><td>[8]</td><td>Start</td><td></td></tr>
+<tr><td>[9]</td><td>Latched start</td><td></td></tr>
+<tr><td>[10]</td><td>Reversing</td><td></td></tr>
+<tr><td>[11]</td><td>Start reversing</td><td></td></tr>
+<tr><td>[14]</td><td>Jog</td><td></td></tr>
+<tr><td>[15]</td><td>Preset reference on</td><td></td></tr>
+<tr><td>[16]</td><td>Preset ref bit 0</td><td></td></tr>
+<tr><td>[17]</td><td>Preset ref bit 1</td><td></td></tr>
+<tr><td>[18]</td><td>Preset ref bit 2</td><td></td></tr>
+<tr><td>[19]</td><td>Freeze reference</td><td></td></tr>
+<tr><td>[20]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[21]</td><td>Speed up</td><td></td></tr>
+<tr><td>[22]</td><td>Speed down</td><td></td></tr>
+<tr><td>[23]</td><td>Set-up select bit 0</td><td></td></tr>
+<tr><td>[24]</td><td>Set-up select bit 1</td><td></td></tr>
+<tr><td>[34]</td><td>Ramp bit 0</td><td></td></tr>
+<tr><td>[36]</td><td>Mains failure inverse</td><td></td></tr>
+<tr><td>[37]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[42]</td><td>Ref source bit 0</td><td></td></tr>
+<tr><td>[51]</td><td>Hand/auto on</td><td></td></tr>
+<tr><td>[52]</td><td>Run permissive</td><td></td></tr>
+<tr><td>[53]</td><td>Hand start</td><td></td></tr>
+<tr><td>[54]</td><td>Auto start</td><td></td></tr>
+<tr><td>[55]</td><td>DigiPot increase</td><td></td></tr>
+<tr><td>[56]</td><td>DigiPot decrease</td><td></td></tr>
+<tr><td>[57]</td><td>DigiPot clear</td><td></td></tr>
+<tr><td>[62]</td><td>Reset counter A</td><td></td></tr>
+<tr><td>[65]</td><td>Reset counter B</td><td></td></tr>
+<tr><td>[66]</td><td>Sleep mode</td><td></td></tr>
+<tr><td>[68]</td><td>Timed actions disabled</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0152-02.png){width=702px}
 
 <span id="page-153"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[69]|Constant OFF actions||
-|[70]|Constant ON actions||
-|[75]|MCO specific||
-|[78]|Reset maint. word||
-|[80]|PTC card 1||
-|[85]|Latched pump derag||
-|[86]|Flow confirmation||
-|[87]|Reset flow totalized volume counter||
-|[88]|Reset flow actual volume counter||
-|[89]|Reset derag counter||
-|[96]|Mains loss||
-|[97]|Mains loss inverse||
-|[120]|Lead pump start||
-|[121]|Lead pump alternation||
-|[130]|Pump 1 interlock||
-|[131]|Pump 2 interlock||
-|[132]|Pump 3 interlock||
-|[133]|Pump 4 interlock||
-|[134]|Pump 5 interlock||
-|[135]|Pump 6 interlock||
-|[136]|Pump 7 interlock||
-|[137]|Pump 8 interlock||
-|[138]|Pump 9 interlock||
-|[139]|Pump 1 inverse interlock||
-|[140]|Pump 2 inverse interlock||
-|[141]|Pump 3 inverse interlock||
-|[142]|Pump 4 inverse interlock||
-|[143]|Pump 5 inverse interlock||
-|[144]|Pump 6 inverse interlock||
-|[145]|Pump 7 inverse interlock||
-|[146]|Pump 8 inverse interlock||
-|[147]|Pump 9 inverse interlock||
-|[190]|Emcy mode ref bit 0||
-|[191]|Emcy mode ref bit 1||
-|[192]|Emcy mode ref bit 2||
-|[193]|Emergency mode setup bit 0||
-|[194]|Emergency mode setup bit 1||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[69]</td><td>Constant OFF actions</td><td></td></tr>
+<tr><td>[70]</td><td>Constant ON actions</td><td></td></tr>
+<tr><td>[75]</td><td>MCO specific</td><td></td></tr>
+<tr><td>[78]</td><td>Reset maint. word</td><td></td></tr>
+<tr><td>[80]</td><td>PTC card 1</td><td></td></tr>
+<tr><td>[85]</td><td>Latched pump derag</td><td></td></tr>
+<tr><td>[86]</td><td>Flow confirmation</td><td></td></tr>
+<tr><td>[87]</td><td>Reset flow totalized volume counter</td><td></td></tr>
+<tr><td>[88]</td><td>Reset flow actual volume counter</td><td></td></tr>
+<tr><td>[89]</td><td>Reset derag counter</td><td></td></tr>
+<tr><td>[96]</td><td>Mains loss</td><td></td></tr>
+<tr><td>[97]</td><td>Mains loss inverse</td><td></td></tr>
+<tr><td>[120]</td><td>Lead pump start</td><td></td></tr>
+<tr><td>[121]</td><td>Lead pump alternation</td><td></td></tr>
+<tr><td>[130]</td><td>Pump 1 interlock</td><td></td></tr>
+<tr><td>[131]</td><td>Pump 2 interlock</td><td></td></tr>
+<tr><td>[132]</td><td>Pump 3 interlock</td><td></td></tr>
+<tr><td>[133]</td><td>Pump 4 interlock</td><td></td></tr>
+<tr><td>[134]</td><td>Pump 5 interlock</td><td></td></tr>
+<tr><td>[135]</td><td>Pump 6 interlock</td><td></td></tr>
+<tr><td>[136]</td><td>Pump 7 interlock</td><td></td></tr>
+<tr><td>[137]</td><td>Pump 8 interlock</td><td></td></tr>
+<tr><td>[138]</td><td>Pump 9 interlock</td><td></td></tr>
+<tr><td>[139]</td><td>Pump 1 inverse interlock</td><td></td></tr>
+<tr><td>[140]</td><td>Pump 2 inverse interlock</td><td></td></tr>
+<tr><td>[141]</td><td>Pump 3 inverse interlock</td><td></td></tr>
+<tr><td>[142]</td><td>Pump 4 inverse interlock</td><td></td></tr>
+<tr><td>[143]</td><td>Pump 5 inverse interlock</td><td></td></tr>
+<tr><td>[144]</td><td>Pump 6 inverse interlock</td><td></td></tr>
+<tr><td>[145]</td><td>Pump 7 inverse interlock</td><td></td></tr>
+<tr><td>[146]</td><td>Pump 8 inverse interlock</td><td></td></tr>
+<tr><td>[147]</td><td>Pump 9 inverse interlock</td><td></td></tr>
+<tr><td>[190]</td><td>Emcy mode ref bit 0</td><td></td></tr>
+<tr><td>[191]</td><td>Emcy mode ref bit 1</td><td></td></tr>
+<tr><td>[192]</td><td>Emcy mode ref bit 2</td><td></td></tr>
+<tr><td>[193]</td><td>Emergency mode setup bit 0</td><td></td></tr>
+<tr><td>[194]</td><td>Emergency mode setup bit 1</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0153-02.png){width=701px}
 
 <span id="page-154"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[195]|Test emcy mode||
-|[196]|Reset emcy mode||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[195]</td><td>Test emcy mode</td><td></td></tr>
+<tr><td>[196]</td><td>Reset emcy mode</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0154-02.png){width=362px}
 
 ## 5-11 Terminal 19 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-10 Terminal 18 Digital Input.
 
 ## 5-12 Terminal 27 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-10 Terminal 18 Digital Input.
 
 ## 5-13 Terminal 29 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the function from the available digital input range. All functions are described in <u>Table 23, Table 25, Table 27, and Table 29.</u>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No operation||
-|[1]|Reset||
-|[2]|Coast inverse||
-|[3]|Coast and reset inv||
-|[5]|DC-brake inverse||
-|[6]|Stop inverse||
-|[7]|External interlock||
-|[8]|Start||
-|[9]|Latched start||
-|[10]|Reversing||
-|[11]|Start reversing||
-|[14]|Jog||
-|[15]|Preset reference on||
-|[16]|Preset ref bit 0||
-|[17]|Preset ref bit 1||
-|[18]|Preset ref bit 2||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No operation</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+<tr><td>[2]</td><td>Coast inverse</td><td></td></tr>
+<tr><td>[3]</td><td>Coast and reset inv</td><td></td></tr>
+<tr><td>[5]</td><td>DC-brake inverse</td><td></td></tr>
+<tr><td>[6]</td><td>Stop inverse</td><td></td></tr>
+<tr><td>[7]</td><td>External interlock</td><td></td></tr>
+<tr><td>[8]</td><td>Start</td><td></td></tr>
+<tr><td>[9]</td><td>Latched start</td><td></td></tr>
+<tr><td>[10]</td><td>Reversing</td><td></td></tr>
+<tr><td>[11]</td><td>Start reversing</td><td></td></tr>
+<tr><td>[14]</td><td>Jog</td><td></td></tr>
+<tr><td>[15]</td><td>Preset reference on</td><td></td></tr>
+<tr><td>[16]</td><td>Preset ref bit 0</td><td></td></tr>
+<tr><td>[17]</td><td>Preset ref bit 1</td><td></td></tr>
+<tr><td>[18]</td><td>Preset ref bit 2</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0154-13.png){width=702px}
 
 <span id="page-155"></span>
 
-|**Option**|**Name**<br>**Description**|
-|---|---|
-|[19]|Freeze reference|
-|[20]|Freeze output|
-|[21]|Speed up|
-|[22]|Speed down|
-|[23]|Set-up select bit 0|
-|[24]|Set-up select bit 1|
-|[30]|Counter input|
-|[32]|Pulse input|
-|[34]|Ramp bit 0|
-|[36]|Mains failure inverse|
-|[37]|Emergency mode|
-|[42]|Ref source bit 0|
-|[51]|Hand/auto on|
-|[52]|Run permissive|
-|[53]|Hand start|
-|[54]|Auto start|
-|[55]|DigiPot increase|
-|[56]|DigiPot decrease|
-|[57]|DigiPot clear|
-|[60]|Counter A (up)|
-|[61]|Counter A (down)|
-|[62]|Reset counter A|
-|[63]|Counter B (up)|
-|[64]|Counter B (down)|
-|[65]|Reset counter B|
-|[66]|Sleep mode|
-|[68]|Timed actions disabled|
-|[69]|Constant OFF actions|
-|[70]|Constant ON actions|
-|[75]|MCO specific|
-|[78]|Reset maint. word|
-|[80]|PTC card 1|
-|[85]|Latched pump derag|
-|[86]|Flow confirmation|
-|[87]|Reset flow totalized volume counter|
-|[88]|Reset flow actual volume counter|
-|[89]|Reset derag counter|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[19]</td><td>Freeze reference</td><td></td></tr>
+<tr><td>[20]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[21]</td><td>Speed up</td><td></td></tr>
+<tr><td>[22]</td><td>Speed down</td><td></td></tr>
+<tr><td>[23]</td><td>Set-up select bit 0</td><td></td></tr>
+<tr><td>[24]</td><td>Set-up select bit 1</td><td></td></tr>
+<tr><td>[30]</td><td>Counter input</td><td></td></tr>
+<tr><td>[32]</td><td>Pulse input</td><td></td></tr>
+<tr><td>[34]</td><td>Ramp bit 0</td><td></td></tr>
+<tr><td>[36]</td><td>Mains failure inverse</td><td></td></tr>
+<tr><td>[37]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[42]</td><td>Ref source bit 0</td><td></td></tr>
+<tr><td>[51]</td><td>Hand/auto on</td><td></td></tr>
+<tr><td>[52]</td><td>Run permissive</td><td></td></tr>
+<tr><td>[53]</td><td>Hand start</td><td></td></tr>
+<tr><td>[54]</td><td>Auto start</td><td></td></tr>
+<tr><td>[55]</td><td>DigiPot increase</td><td></td></tr>
+<tr><td>[56]</td><td>DigiPot decrease</td><td></td></tr>
+<tr><td>[57]</td><td>DigiPot clear</td><td></td></tr>
+<tr><td>[60]</td><td>Counter A (up)</td><td></td></tr>
+<tr><td>[61]</td><td>Counter A (down)</td><td></td></tr>
+<tr><td>[62]</td><td>Reset counter A</td><td></td></tr>
+<tr><td>[63]</td><td>Counter B (up)</td><td></td></tr>
+<tr><td>[64]</td><td>Counter B (down)</td><td></td></tr>
+<tr><td>[65]</td><td>Reset counter B</td><td></td></tr>
+<tr><td>[66]</td><td>Sleep mode</td><td></td></tr>
+<tr><td>[68]</td><td>Timed actions disabled</td><td></td></tr>
+<tr><td>[69]</td><td>Constant OFF actions</td><td></td></tr>
+<tr><td>[70]</td><td>Constant ON actions</td><td></td></tr>
+<tr><td>[75]</td><td>MCO specific</td><td></td></tr>
+<tr><td>[78]</td><td>Reset maint. word</td><td></td></tr>
+<tr><td>[80]</td><td>PTC card 1</td><td></td></tr>
+<tr><td>[85]</td><td>Latched pump derag</td><td></td></tr>
+<tr><td>[86]</td><td>Flow confirmation</td><td></td></tr>
+<tr><td>[87]</td><td>Reset flow totalized volume counter</td><td></td></tr>
+<tr><td>[88]</td><td>Reset flow actual volume counter</td><td></td></tr>
+<tr><td>[89]</td><td>Reset derag counter</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0155-02.png){width=701px}
 
 <span id="page-156"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[96]|Mains loss||
-|[97]|Mains loss inverse||
-|[120]|Lead pump start||
-|[121]|Lead pump alternation||
-|[130]|Pump 1 interlock||
-|[131]|Pump 2 interlock||
-|[132]|Pump 3 interlock||
-|[133]|Pump 4 interlock||
-|[134]|Pump 5 interlock||
-|[135]|Pump 6 interlock||
-|[136]|Pump 7 interlock||
-|[137]|Pump 8 interlock||
-|[138]|Pump 9 interlock||
-|[139]|Pump 1 inverse interlock||
-|[140]|Pump 2 inverse interlock||
-|[141]|Pump 3 inverse interlock||
-|[142]|Pump 4 inverse interlock||
-|[143]|Pump 5 inverse interlock||
-|[144]|Pump 6 inverse interlock||
-|[145]|Pump 7 inverse interlock||
-|[146]|Pump 8 inverse interlock||
-|[147]|Pump 9 inverse interlock||
-|[190]|Emcy mode ref bit 0||
-|[191]|Emcy mode ref bit 1||
-|[192]|Emcy mode ref bit 2||
-|[193]|Emergency mode setup bit 0||
-|[194]|Emergency mode setup bit 1||
-|[195]|Test emcy mode||
-|[196]|Reset emcy mode||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[96]</td><td>Mains loss</td><td></td></tr>
+<tr><td>[97]</td><td>Mains loss inverse</td><td></td></tr>
+<tr><td>[120]</td><td>Lead pump start</td><td></td></tr>
+<tr><td>[121]</td><td>Lead pump alternation</td><td></td></tr>
+<tr><td>[130]</td><td>Pump 1 interlock</td><td></td></tr>
+<tr><td>[131]</td><td>Pump 2 interlock</td><td></td></tr>
+<tr><td>[132]</td><td>Pump 3 interlock</td><td></td></tr>
+<tr><td>[133]</td><td>Pump 4 interlock</td><td></td></tr>
+<tr><td>[134]</td><td>Pump 5 interlock</td><td></td></tr>
+<tr><td>[135]</td><td>Pump 6 interlock</td><td></td></tr>
+<tr><td>[136]</td><td>Pump 7 interlock</td><td></td></tr>
+<tr><td>[137]</td><td>Pump 8 interlock</td><td></td></tr>
+<tr><td>[138]</td><td>Pump 9 interlock</td><td></td></tr>
+<tr><td>[139]</td><td>Pump 1 inverse interlock</td><td></td></tr>
+<tr><td>[140]</td><td>Pump 2 inverse interlock</td><td></td></tr>
+<tr><td>[141]</td><td>Pump 3 inverse interlock</td><td></td></tr>
+<tr><td>[142]</td><td>Pump 4 inverse interlock</td><td></td></tr>
+<tr><td>[143]</td><td>Pump 5 inverse interlock</td><td></td></tr>
+<tr><td>[144]</td><td>Pump 6 inverse interlock</td><td></td></tr>
+<tr><td>[145]</td><td>Pump 7 inverse interlock</td><td></td></tr>
+<tr><td>[146]</td><td>Pump 8 inverse interlock</td><td></td></tr>
+<tr><td>[147]</td><td>Pump 9 inverse interlock</td><td></td></tr>
+<tr><td>[190]</td><td>Emcy mode ref bit 0</td><td></td></tr>
+<tr><td>[191]</td><td>Emcy mode ref bit 1</td><td></td></tr>
+<tr><td>[192]</td><td>Emcy mode ref bit 2</td><td></td></tr>
+<tr><td>[193]</td><td>Emergency mode setup bit 0</td><td></td></tr>
+<tr><td>[194]</td><td>Emergency mode setup bit 1</td><td></td></tr>
+<tr><td>[195]</td><td>Test emcy mode</td><td></td></tr>
+<tr><td>[196]</td><td>Reset emcy mode</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0156-02.png){width=362px}
 
 ## 5-14 Terminal 32 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-10 Terminal 18 Digital Input.
 
@@ -536,46 +609,61 @@ The options for this parameter are the same as those listed for parameter 5-10 T
 
 ## 5-15 Terminal 33 Digital Inputs
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-13 Terminal 29 Digital Input.
 
 ## 5-16 Terminal X30/2
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-10 Terminal 18 Digital Input.
 
 ## 5-17 Terminal X30/3 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-10 Terminal 18 Digital Input.
 
 ## 5-18 Terminal X30/4 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-10 Terminal 18 Digital Input.
 
 ## Parameter 5-19 Terminal 37 Safe Stop
 
-|**Default value:**|[1] Safe stop alarm|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Safe stop alarm</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Options [4] PTC 1 Alarm to [9] PTC 1 & Relay W/A are only available when the VLT® PTC Thermistor Card MCB 112 is connected.
 
@@ -585,30 +673,36 @@ Use this parameter to configure the Safe Torque Off functionality. A warning mes
 
 <span id="page-158"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]*|Safe stop alarm|Coasts the drive when Safe Torque Off is activated. Manual reset<br>from LCP, digital input, or fieldbus.|
-|[3]|Safe stop warning|Coasts the drive when Safe Torque Off is activated (terminal 37<br>off). When the Safe Torque Off circuit is re-established, the drive<br>continues without manual reset.|
-|[4]|PTC 1 alarm|Coasts the drive when Safe Torque Off is activated. Manual reset<br>from LCP, digital input, or fieldbus.|
-|[5]|PTC 1 warning|Coasts the drive when Safe Torque Off is activated (terminal 37<br>off). When the Safe Torque Off circuit is re-established, the drive<br>continues without manual reset, unless a digital input set to[80]<br>PTC Card 1is still enabled.|
-|[6]|PTC 1 & Relay A|This option is used when the VLT® PTC Thermistor Card MCB 112<br>gates with a stop key through a safety relay to terminal 37. Coasts<br>the drive when Safe Torque Off is activated. Manual reset from LCP,<br>digital input, or fieldbus.|
-|[7]|PTC 1 & Relay W|This option is used when the VLT® PTC Thermistor Card MCB 112<br>gates with a stop key through a safety relay to terminal 37. Coasts<br>the drive when Safe Torque Off is activated (terminal 37 off). When<br>the Safe Torque Off circuit is re-established, the drive continues<br>without manual reset, unless a digital input set to[80] PTC Card 1<br>is still enabled.|
-|[8]|PTC 1 & Relay A/W|This option enables using a combination of alarm and warning.|
-|[9]|PTC 1 & Relay W/A|This option enables using a combination of warning and alarm.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Safe stop alarm</td><td>Coasts the drive when Safe Torque Off is activated. Manual reset from LCP, digital input, or fieldbus.</td></tr>
+<tr><td>[3]</td><td>Safe stop warning</td><td>Coasts the drive when Safe Torque Off is activated (terminal 37 off). When the Safe Torque Off circuit is re-established, the drive continues without manual reset.</td></tr>
+<tr><td>[4]</td><td>PTC 1 alarm</td><td>Coasts the drive when Safe Torque Off is activated. Manual reset from LCP, digital input, or fieldbus.</td></tr>
+<tr><td>[5]</td><td>PTC 1 warning</td><td>Coasts the drive when Safe Torque Off is activated (terminal 37 off). When the Safe Torque Off circuit is re-established, the drive continues without manual reset, unless a digital input set to [80] PTC Card 1 is still enabled.</td></tr>
+<tr><td>[6]</td><td>PTC 1 &amp; Relay A</td><td>This option is used when the VLT® PTC Thermistor Card MCB 112 gates with a stop key through a safety relay to terminal 37. Coasts the drive when Safe Torque Off is activated. Manual reset from LCP, digital input, or fieldbus.</td></tr>
+<tr><td>[7]</td><td>PTC 1 &amp; Relay W</td><td>This option is used when the VLT® PTC Thermistor Card MCB 112 gates with a stop key through a safety relay to terminal 37. Coasts the drive when Safe Torque Off is activated (terminal 37 off). When the Safe Torque Off circuit is re-established, the drive continues without manual reset, unless a digital input set to [80] PTC Card 1 is still enabled.</td></tr>
+<tr><td>[8]</td><td>PTC 1 &amp; Relay A/W</td><td>This option enables using a combination of alarm and warning.</td></tr>
+<tr><td>[9]</td><td>PTC 1 &amp; Relay W/A</td><td>This option enables using a combination of warning and alarm.</td></tr>
+</table>
+</div>
 
 **Table 30: Overview of Functions, Alarms, and Warnings**
 
-|**Function**|**Number**|**PTC**|**Relay**|
-|---|---|---|---|
-|No function|[0]|–|–|
-|Safe Torque Off alarm|[1]*|–|Safe Torque Off [A68<sup>(1)(1)</sup>]|
-|Safe Torque Off warning|[3]|–|Safe Torque Off [W68<sup>(1)</sup>]|
-|PTC 1 alarm|[4]|PTC 1 Safe Torque Off [A71]|–|
-|PTC 1 warning|[5]|PTC 1 Safe Torque Off [W71]|–|
-|PTC 1 and relay A|[6]|PTC 1 Safe Torque off [A71]|Safe Torque Off [A68]|
-|PTC 1 and relay W|[7]|PTC 1 Safe Torque Off [W71]|Safe Torque Off [W68]|
-|PTC 1 and relay A/W|[8]|PTC 1 Safe Torque Off [A71]|Safe Torque Off [W68]|
-|PTC 1 and relay W/A|[9]|PTC 1 Safe Torque Off [W71]|Safe Torque Off [A68]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Number</strong></th><th><strong>PTC</strong></th><th><strong>Relay</strong></th></tr>
+<tr><td>No function</td><td>[0]</td><td>–</td><td>–</td></tr>
+<tr><td>Safe Torque Off alarm</td><td>[1]*</td><td>–</td><td>Safe Torque Off [A68 <sup>(1)(1)</sup> ]</td></tr>
+<tr><td>Safe Torque Off warning</td><td>[3]</td><td>–</td><td>Safe Torque Off [W68<sup>(1)</sup> ]</td></tr>
+<tr><td>PTC 1 alarm</td><td>[4]</td><td>PTC 1 Safe Torque Off [A71]</td><td>–</td></tr>
+<tr><td>PTC 1 warning</td><td>[5]</td><td>PTC 1 Safe Torque Off [W71]</td><td>–</td></tr>
+<tr><td>PTC 1 and relay A</td><td>[6]</td><td>PTC 1 Safe Torque off [A71]</td><td>Safe Torque Off [A68]</td></tr>
+<tr><td>PTC 1 and relay W</td><td>[7]</td><td>PTC 1 Safe Torque Off [W71]</td><td>Safe Torque Off [W68]</td></tr>
+<tr><td>PTC 1 and relay A/W</td><td>[8]</td><td>PTC 1 Safe Torque Off [A71]</td><td>Safe Torque Off [W68]</td></tr>
+<tr><td>PTC 1 and relay W/A</td><td>[9]</td><td>PTC 1 Safe Torque Off [W71]</td><td>Safe Torque Off [A68]</td></tr>
+</table>
+</div>
 
 _1) W means warning and A means alarm._
 
@@ -616,10 +710,13 @@ A dangerous failure related to STO issues _alarm 72, Dangerous Failure_ .
 
 ## Parameter 5-20 Terminal X46/1 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0158-08.png){width=701px}
 
@@ -627,150 +724,177 @@ A dangerous failure related to STO issues _alarm 72, Dangerous Failure_ .
 
 Select the function from the available digital input range. All functions are described in <u>Table 23, Table 25, Table 27, and Table 29.</u>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No operation||
-|[1]|Reset||
-|[2]|Coast inverse||
-|[3]|Coast and reset inv||
-|[5]|DC-brake inverse||
-|[6]|Stop inverse||
-|[7]|External interlock||
-|[8]|Start||
-|[9]|Latched||
-|[10]|Reversing||
-|[11]|Start reversing||
-|[14]|Jog||
-|[15]|Preset reference on||
-|[16]|Preset ref bit 0||
-|[17]|Preset ref bit 1||
-|[18]|Preset ref bit 2||
-|[19]|Freeze reference||
-|[20]|Freeze output||
-|[21]|Speed up||
-|[22]|Speed down||
-|[23]|Set-up select bit 0||
-|[24]|Set-up select bit 1||
-|[34]|Ramp bit 0||
-|[36]|Mains failure inverse||
-|[37]|Emergency mode||
-|[42]|Ref source bit 0||
-|[51]|External interlock||
-|[52]|Run permissive||
-|[53]|Hand start||
-|[54]|Auto start||
-|[55]|DigiPot increase||
-|[56]|DigiPot decrease||
-|[57]|DigiPot clear||
-|[62]|Reset counter A||
-|[65]|Reset counter B||
-|[66]|Sleep mode||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No operation</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+<tr><td>[2]</td><td>Coast inverse</td><td></td></tr>
+<tr><td>[3]</td><td>Coast and reset inv</td><td></td></tr>
+<tr><td>[5]</td><td>DC-brake inverse</td><td></td></tr>
+<tr><td>[6]</td><td>Stop inverse</td><td></td></tr>
+<tr><td>[7]</td><td>External interlock</td><td></td></tr>
+<tr><td>[8]</td><td>Start</td><td></td></tr>
+<tr><td>[9]</td><td>Latched</td><td></td></tr>
+<tr><td>[10]</td><td>Reversing</td><td></td></tr>
+<tr><td>[11]</td><td>Start reversing</td><td></td></tr>
+<tr><td>[14]</td><td>Jog</td><td></td></tr>
+<tr><td>[15]</td><td>Preset reference on</td><td></td></tr>
+<tr><td>[16]</td><td>Preset ref bit 0</td><td></td></tr>
+<tr><td>[17]</td><td>Preset ref bit 1</td><td></td></tr>
+<tr><td>[18]</td><td>Preset ref bit 2</td><td></td></tr>
+<tr><td>[19]</td><td>Freeze reference</td><td></td></tr>
+<tr><td>[20]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[21]</td><td>Speed up</td><td></td></tr>
+<tr><td>[22]</td><td>Speed down</td><td></td></tr>
+<tr><td>[23]</td><td>Set-up select bit 0</td><td></td></tr>
+<tr><td>[24]</td><td>Set-up select bit 1</td><td></td></tr>
+<tr><td>[34]</td><td>Ramp bit 0</td><td></td></tr>
+<tr><td>[36]</td><td>Mains failure inverse</td><td></td></tr>
+<tr><td>[37]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[42]</td><td>Ref source bit 0</td><td></td></tr>
+<tr><td>[51]</td><td>External interlock</td><td></td></tr>
+<tr><td>[52]</td><td>Run permissive</td><td></td></tr>
+<tr><td>[53]</td><td>Hand start</td><td></td></tr>
+<tr><td>[54]</td><td>Auto start</td><td></td></tr>
+<tr><td>[55]</td><td>DigiPot increase</td><td></td></tr>
+<tr><td>[56]</td><td>DigiPot decrease</td><td></td></tr>
+<tr><td>[57]</td><td>DigiPot clear</td><td></td></tr>
+<tr><td>[62]</td><td>Reset counter A</td><td></td></tr>
+<tr><td>[65]</td><td>Reset counter B</td><td></td></tr>
+<tr><td>[66]</td><td>Sleep mode</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0159-03.png){width=701px}
 
 <span id="page-160"></span>
 
-|**Option**|**Name**<br>**Description**|
-|---|---|
-|[68]|Timed actions disabled|
-|[69]|Constant OFF actions|
-|[70]|Constant ON actions|
-|[75]|MCO specific|
-|[78]|Reset maint. word|
-|[80]|PTC card 1|
-|[85]|Latched pump derag|
-|[86]|Flow confirmation|
-|[87]|Reset flow totalized volume counter|
-|[88]|Reset flow actual volume counter|
-|[89]|Reset derag counter|
-|[96]|Mains loss|
-|[97]|Mains loss inverse|
-|[120]|Lead pump start|
-|[121]|Lead pump alternation|
-|[130]|Pump 1 interlock|
-|[131]|Pump 2 interlock|
-|[132]|Pump 3 interlock|
-|[133]|Pump 4 interlock|
-|[134]|Pump 5 interlock|
-|[135]|Pump 6 interlock|
-|[136]|Pump 7 interlock|
-|[137]|Pump 8 interlock|
-|[138]|Pump 9 interlock|
-|[139]|Pump 1 inverse interlock|
-|[140]|Pump 2 inverse interlock|
-|[141]|Pump 3 inverse interlock|
-|[142]|Pump 4 inverse interlock|
-|[143]|Pump 5 inverse interlock|
-|[144]|Pump 6 inverse interlock|
-|[145]|Pump 7 inverse interlock|
-|[146]|Pump 8 inverse interlock|
-|[147]|Pump 9 inverse interlock|
-|[190]|Emcy mode ref bit 0|
-|[191]|Emcy mode ref bit 1|
-|[192]|Emcy mode ref bit 2|
-|[193]|Emergency setup bit 0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[68]</td><td>Timed actions disabled</td><td></td></tr>
+<tr><td>[69]</td><td>Constant OFF actions</td><td></td></tr>
+<tr><td>[70]</td><td>Constant ON actions</td><td></td></tr>
+<tr><td>[75]</td><td>MCO specific</td><td></td></tr>
+<tr><td>[78]</td><td>Reset maint. word</td><td></td></tr>
+<tr><td>[80]</td><td>PTC card 1</td><td></td></tr>
+<tr><td>[85]</td><td>Latched pump derag</td><td></td></tr>
+<tr><td>[86]</td><td>Flow confirmation</td><td></td></tr>
+<tr><td>[87]</td><td>Reset flow totalized volume counter</td><td></td></tr>
+<tr><td>[88]</td><td>Reset flow actual volume counter</td><td></td></tr>
+<tr><td>[89]</td><td>Reset derag counter</td><td></td></tr>
+<tr><td>[96]</td><td>Mains loss</td><td></td></tr>
+<tr><td>[97]</td><td>Mains loss inverse</td><td></td></tr>
+<tr><td>[120]</td><td>Lead pump start</td><td></td></tr>
+<tr><td>[121]</td><td>Lead pump alternation</td><td></td></tr>
+<tr><td>[130]</td><td>Pump 1 interlock</td><td></td></tr>
+<tr><td>[131]</td><td>Pump 2 interlock</td><td></td></tr>
+<tr><td>[132]</td><td>Pump 3 interlock</td><td></td></tr>
+<tr><td>[133]</td><td>Pump 4 interlock</td><td></td></tr>
+<tr><td>[134]</td><td>Pump 5 interlock</td><td></td></tr>
+<tr><td>[135]</td><td>Pump 6 interlock</td><td></td></tr>
+<tr><td>[136]</td><td>Pump 7 interlock</td><td></td></tr>
+<tr><td>[137]</td><td>Pump 8 interlock</td><td></td></tr>
+<tr><td>[138]</td><td>Pump 9 interlock</td><td></td></tr>
+<tr><td>[139]</td><td>Pump 1 inverse interlock</td><td></td></tr>
+<tr><td>[140]</td><td>Pump 2 inverse interlock</td><td></td></tr>
+<tr><td>[141]</td><td>Pump 3 inverse interlock</td><td></td></tr>
+<tr><td>[142]</td><td>Pump 4 inverse interlock</td><td></td></tr>
+<tr><td>[143]</td><td>Pump 5 inverse interlock</td><td></td></tr>
+<tr><td>[144]</td><td>Pump 6 inverse interlock</td><td></td></tr>
+<tr><td>[145]</td><td>Pump 7 inverse interlock</td><td></td></tr>
+<tr><td>[146]</td><td>Pump 8 inverse interlock</td><td></td></tr>
+<tr><td>[147]</td><td>Pump 9 inverse interlock</td><td></td></tr>
+<tr><td>[190]</td><td>Emcy mode ref bit 0</td><td></td></tr>
+<tr><td>[191]</td><td>Emcy mode ref bit 1</td><td></td></tr>
+<tr><td>[192]</td><td>Emcy mode ref bit 2</td><td></td></tr>
+<tr><td>[193]</td><td>Emergency setup bit 0</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0160-02.png){width=701px}
 
 <span id="page-161"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[194]|Emergency setup bit 1|||
-|[195]|Test emcy mode|||
-|[196]|Reset emcy mode|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[194]</td><td>Emergency setup bit 1</td><td></td></tr>
+<tr><td>[195]</td><td>Test emcy mode</td><td></td></tr>
+<tr><td>[196]</td><td>Reset emcy mode</td><td></td></tr>
+</table>
+</div>
 
 ## 5-21 Terminal X46/3 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-20 Terminal X46/1 Digital Input.
 
 ## 5-22 Terminal X46/5 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-20 Terminal X46/1 Digital Input.
 
 ## 5-23 Terminal X46/7 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-20 Terminal X46/1 Digital Input.
 
 ## 5-24 Terminal X46/9
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-20 Terminal X46/1 Digital Input.
 
 ## 5-25 Terminal X46/11 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 5-20 Terminal X46/1 Digital Input.
 
 ## 5-26 Terminal X46/13 Digital Input
 
-|**Default value:**|Size related|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0161-18.png){width=701px}
 

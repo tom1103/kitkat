@@ -30,10 +30,13 @@ Les LED à l’avant du variateur et un code sur l’affichage signalent un aver
 
 **Tableau 69: Indication LED**
 
-|WARN|Allumé en permanence en cas d’avertissement.|
-|---|---|
-|READY|Allumé en permanence lorsque le variateur est prêt.|
-|FAULT|Clignote en cas d’erreur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>WARN</td><td>Allumé en permanence en cas d’avertissement.</td></tr>
+<tr><td>READY</td><td>Allumé en permanence lorsque le variateur est prêt.</td></tr>
+<tr><td>FAULT</td><td>Clignote en cas d’erreur.</td></tr>
+</table>
+</div>
 
 Un avertissement indique une condition qui demande une attention particulière ou une tendance qui peut éventuellement exiger une intervention. Un avertissement reste actif jusqu’à ce que la cause en soit éliminée. Dans certaines circonstances, le fonctionnement du moteur peut continuer.
 
@@ -63,52 +66,58 @@ Les mots de défaut, d’avertissement et d’état élargi peuvent être lus à
 
 **Tableau 70: Résumé des événements d’avertissement et de défaut**
 
-|**Numéro**|**Description**|**Avertisse-**<br>**ment**|**Défaut**|**Alarme**<br>**verrou**<br>**illée**|**Cause**|
-|---|---|---|---|---|---|
-|2|Déf.zéro signal|X|X|–|Le signal sur la borne 33 ou 34 équivaut à moins de 50 % de<br>la valeur définie aux paramètresP 9.5.2.3 Ech.min.U/born.33,<br>P 9.5.2.5 Ech.min.I/born.33,P 9.5.3.3 Ech.min.U/born.34, etP<br>9.5.3.5 Ech.min.I/born.34.|
-|3|Pas de moteur|X|X|–|Aucun moteur n’a été connecté à la sortie du variateur.|
-|4|Perte de phase réseau<sup>(1)(1)</sup>|X|X|X|Absence de l’une des phases côté alimentation ou déséquilibre<br>trop important de la tension. Vérifier la tension d’alimentation.|
-|7|Surtension CC<sup>(1)</sup>|X|X|–|La tension du bus CC dépasse la limite.|
-|8|Soustension CC<sup>(1)</sup>|X|X|–|La tension du bus CC est inférieure à la limite d’avertissement<br>tension basse.|
-|9|Surcharge onduleur|X|X|–|Durée trop longue de charge supérieure à 100 %.|
-|10|Surtempérature moteur<br>ETR|X|X|–|Le moteur est trop chaud en raison d’une charge de plus de<br>100 % trop longue.|
-|11|Surtempérature ther-<br>mistance moteur|X|X|–|La thermistance ou la liaison de la thermistance est interrom-<br>pue, ou le moteur est trop chaud.|
-|12|Limite de couple|X|X|–|Le couple dépasse la valeur définie auP 5.10.1 Limite couple<br>moteurou auP 5.10.2 Limite couple régénérateur.|
-|13|Surcourant|X|X|X|La limite de courant de pointe de l’onduleur est dépassée. Si ce<br>défaut survient lors de la mise sous tension, vérifier si les câbles<br>de puissance ne sont pas connectés par erreur aux bornes du<br>moteur.|
-|14|Défaut terre|X|X|X|Présence de fuite à la terre d’une phase de sortie.|
-|16|Court-circuit|–|X|X|Court-circuit dans le moteur ou aux bornes du moteur.|
-|17|Tempo. mot ctrl|X|X|–|Pas de communication avec le variateur.|
-|18|Échec au démar.|–|X|–|Peut être provoqué par un moteur bloqué.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Description</strong></th><th><strong>Avertisse-ment</strong></th><th><strong>Défaut</strong></th><th><strong>Alarme verrou illée</strong></th><th><strong>Cause</strong></th></tr>
+<tr><td>2</td><td>Déf.zéro signal</td><td>X</td><td>X</td><td>–</td><td>Le signal sur la borne 33 ou 34 équivaut à moins de 50 % de<br>la valeur définie aux paramètres P 9.5.2.3 Ech.min.U/born.33,<br>P 9.5.2.5 Ech.min.I/born.33, P 9.5.3.3 Ech.min.U/born.34, et P 9.5.3.5 Ech.min.I/born.34.</td></tr>
+<tr><td>3</td><td>Pas de moteur</td><td>X</td><td>X</td><td>–</td><td>Aucun moteur n’a été connecté à la sortie du variateur.</td></tr>
+<tr><td>4</td><td>Perte de phase réseau<sup>(1)(1)</sup></td><td>X</td><td>X</td><td>X</td><td>Absence de l’une des phases côté alimentation ou déséquilibre trop important de la tension. Vérifier la tension d’alimentation.</td></tr>
+<tr><td>7</td><td>Surtension CC<sup>(1)</sup></td><td>X</td><td>X</td><td>–</td><td>La tension du bus CC dépasse la limite.</td></tr>
+<tr><td>8</td><td>Soustension CC<sup>(1)</sup></td><td>X</td><td>X</td><td>–</td><td>La tension du bus CC est inférieure à la limite d’avertissement tension basse.</td></tr>
+<tr><td>9</td><td>Surcharge onduleur</td><td>X</td><td>X</td><td>–</td><td>Durée trop longue de charge supérieure à 100 %.</td></tr>
+<tr><td>10</td><td>Surtempérature moteur ETR</td><td>X</td><td>X</td><td>–</td><td>Le moteur est trop chaud en raison d’une charge de plus de 100 % trop longue.</td></tr>
+<tr><td>11</td><td>Surtempérature ther-mistance moteur</td><td>X</td><td>X</td><td>–</td><td>La thermistance ou la liaison de la thermistance est interrom-pue, ou le moteur est trop chaud.</td></tr>
+<tr><td>12</td><td>Limite de couple</td><td>X</td><td>X</td><td>–</td><td>Le couple dépasse la valeur définie au P 5.10.1 Limite couple moteur ou au P 5.10.2 Limite couple régénérateur.</td></tr>
+<tr><td>13</td><td>Surcourant</td><td>X</td><td>X</td><td>X</td><td>La limite de courant de pointe de l’onduleur est dépassée. Si ce défaut survient lors de la mise sous tension, vérifier si les câbles de puissance ne sont pas connectés par erreur aux bornes du moteur.</td></tr>
+<tr><td>14</td><td>Défaut terre</td><td>X</td><td>X</td><td>X</td><td>Présence de fuite à la terre d’une phase de sortie.</td></tr>
+<tr><td>16</td><td>Court-circuit</td><td>–</td><td>X</td><td>X</td><td>Court-circuit dans le moteur ou aux bornes du moteur.</td></tr>
+<tr><td>17</td><td>Tempo. mot ctrl</td><td>X</td><td>X</td><td>–</td><td>Pas de communication avec le variateur.</td></tr>
+<tr><td>18</td><td>Échec au démar.</td><td>–</td><td>X</td><td>–</td><td>Peut être provoqué par un moteur bloqué.</td></tr>
+</table>
+</div>
 
 <span id="page-262"></span>
 
 **Tableau 70: Résumé des événements d’avertissement et de défaut -** (suite)
 
-|**Numéro**|**Description**|**Avertisse-**<br>**ment**|**Défaut**|**Alarme**<br>**verrou**<br>**illée**|**Cause**|
-|---|---|---|---|---|---|
-|25|Court-circuit rés. frein.|–|X|X|Court-circuit résistance de freinage et fonction de freinage dé-<br>connectée.|
-|26|Frein surcharge|X|X|–|La puissance transmise à la résistance de freinage lors des 120<br>dernières s dépasse la limite. Corrections possibles : Réduire<br>l’énergie de freinage en diminuant la vitesse ou en allongeant<br>le temps de rampe.|
-|27|Court-circuit IGBT frein/<br>hacheur de freinage|–|X|X|Transistor de freinage court-circuité et fonction de freinage dé-<br>connectée.|
-|28|Contrôle freinage|–|X|X|La résistance de freinage n’est pas connectée/ne marche pas.|
-|30|Perte de phase U|–|X|X|Phase moteur U absente. Vérifier la phase.|
-|31|Perte de phase V|–|X|X|Phase moteur V absente. Vérifier la phase.|
-|32|Perte de phase W|–|X|X|Phase moteur W absente. Vérifier la phase.|
-|36|Défaut réseau|X|X|–|Cet avertissement/ce défaut n’est actif que si la tension<br>d’alimentation du variateur est inférieure à la valeur définie au<br>P 2.3.7 Limite perte de puissance du contrôleur, et si leP 2.3.6<br>Action perte de puissancen’est PAS réglé sur[0] Pas de fonc-<br>tion.|
-|38|Défaut interne|–|X|X|Contacter le fournisseur local.|
-|40|Surcharge T15|X|–|–|Vérifier la charge connectée à la borne 15 ou supprimer le<br>court-circuit.|
-|46|Défaut de tension de<br>commande de gâchette|–|X|X|–|
-|47|Alim. 24 V bas.|X|X|X|L’alimentation 24 V CC peut être surchargée.|
-|50|L’étalonnage AMA a<br>échoué|–|X|–|Une erreur d’étalonnage s’est produite.|
-|51|AMA, vérifier Unomet<br>Inom|–|X|–|Configuration erronée pour la tension et/ou le courant du mo-<br>teur.|
-|52|AMA Inombas|–|X|–|Le courant du moteur est trop bas. Vérifier les réglages.|
-|53|AMA gros moteur|–|X|–|La puissance du moteur est trop importante pour que l’AMA<br>puisse fonctionner.|
-|54|AMA petit moteur|–|X|–|La puissance du moteur est trop faible pour que l’AMA puisse<br>fonctionner.|
-|55|Plage de paramètres<br>AMA|–|X|–|Les valeurs des paramètres du moteur sont hors de la plage ad-<br>missible. L’AMA ne fonctionne pas.|
-|56|AMA interrompue|–|X|–|L’AMA est interrompue.|
-|57|Dépas. tps AMA|–|X|–|–|
-|58|AMA interne|–|X|–|Contacter le fournisseur local.|
-|59|Limite de courant|X|X|–|Le variateur est en surcharge.|
-|60|Verrouillage externe|–|X|–|Fonction de verrouillage externe activée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Description</strong></th><th><strong>Avertisse-ment</strong></th><th><strong>Défaut</strong></th><th><strong>Alarme verrou illée</strong></th><th><strong>Cause</strong></th></tr>
+<tr><td>25</td><td>Court-circuit rés. frein.</td><td>–</td><td>X</td><td>X</td><td>Court-circuit résistance de freinage et fonction de freinage dé-connectée.</td></tr>
+<tr><td>26</td><td>Frein surcharge</td><td>X</td><td>X</td><td>–</td><td>La puissance transmise à la résistance de freinage lors des 120 dernières s dépasse la limite. Corrections possibles : Réduire l’énergie de freinage en diminuant la vitesse ou en allongeant le temps de rampe.</td></tr>
+<tr><td>27</td><td>Court-circuit IGBT frein/hacheur de freinage</td><td>–</td><td>X</td><td>X</td><td>Transistor de freinage court-circuité et fonction de freinage dé-connectée.</td></tr>
+<tr><td>28</td><td>Contrôle freinage</td><td>–</td><td>X</td><td>X</td><td>La résistance de freinage n’est pas connectée/ne marche pas.</td></tr>
+<tr><td>30</td><td>Perte de phase U</td><td>–</td><td>X</td><td>X</td><td>Phase moteur U absente. Vérifier la phase.</td></tr>
+<tr><td>31</td><td>Perte de phase V</td><td>–</td><td>X</td><td>X</td><td>Phase moteur V absente. Vérifier la phase.</td></tr>
+<tr><td>32</td><td>Perte de phase W</td><td>–</td><td>X</td><td>X</td><td>Phase moteur W absente. Vérifier la phase.</td></tr>
+<tr><td>36</td><td>Défaut réseau</td><td>X</td><td>X</td><td>–</td><td>Cet avertissement/ce défaut n’est actif que si la tension d’alimentation du variateur est inférieure à la valeur définie au P 2.3.7 Limite perte de puissance du contrôleur, et si le P 2.3.6 Action perte de puissance n’est PAS réglé sur [0] Pas de fonc-tion.</td></tr>
+<tr><td>38</td><td>Défaut interne</td><td>–</td><td>X</td><td>X</td><td>Contacter le fournisseur local.</td></tr>
+<tr><td>40</td><td>Surcharge T15</td><td>X</td><td>–</td><td>–</td><td>Vérifier la charge connectée à la borne 15 ou supprimer le court-circuit.</td></tr>
+<tr><td>46</td><td>Défaut de tension de commande de gâchette</td><td>–</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>47</td><td>Alim. 24 V bas.</td><td>X</td><td>X</td><td>X</td><td>L’alimentation 24 V CC peut être surchargée.</td></tr>
+<tr><td>50</td><td>L’étalonnage AMA a échoué</td><td>–</td><td>X</td><td>–</td><td>Une erreur d’étalonnage s’est produite.</td></tr>
+<tr><td>51</td><td>AMA, vérifier Unom et Inom</td><td>–</td><td>X</td><td>–</td><td>Configuration erronée pour la tension et/ou le courant du mo-teur.</td></tr>
+<tr><td>52</td><td>AMA Inom bas</td><td>–</td><td>X</td><td>–</td><td>Le courant du moteur est trop bas. Vérifier les réglages.</td></tr>
+<tr><td>53</td><td>AMA gros moteur</td><td>–</td><td>X</td><td>–</td><td>La puissance du moteur est trop importante pour que l’AMA puisse fonctionner.</td></tr>
+<tr><td>54</td><td>AMA petit moteur</td><td>–</td><td>X</td><td>–</td><td>La puissance du moteur est trop faible pour que l’AMA puisse fonctionner.</td></tr>
+<tr><td>55</td><td>Plage de paramètres AMA</td><td>–</td><td>X</td><td>–</td><td>Les valeurs des paramètres du moteur sont hors de la plage ad-missible. L’AMA ne fonctionne pas.</td></tr>
+<tr><td>56</td><td>AMA interrompue</td><td>–</td><td>X</td><td>–</td><td>L’AMA est interrompue.</td></tr>
+<tr><td>57</td><td>Dépas. tps AMA</td><td>–</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>58</td><td>AMA interne</td><td>–</td><td>X</td><td>–</td><td>Contacter le fournisseur local.</td></tr>
+<tr><td>59</td><td>Limite de courant</td><td>X</td><td>X</td><td>–</td><td>Le variateur est en surcharge.</td></tr>
+<tr><td>60</td><td>Verrouillage externe</td><td>–</td><td>X</td><td>–</td><td>Fonction de verrouillage externe activée.</td></tr>
+</table>
+</div>
 
 ![](_img/p0262-03.png){width=701px}
 
@@ -116,20 +125,23 @@ Les mots de défaut, d’avertissement et d’état élargi peuvent être lus à
 
 **Tableau 70: Résumé des événements d’avertissement et de défaut -** (suite)
 
-|**Numéro**|**Description**|**Avertisse-**<br>**ment**|**Défaut**|**Alarme**<br>**verrou**<br>**illée**|**Cause**|
-|---|---|---|---|---|---|
-|61|Erreur retour|X|X|–|–|
-|63|Frein mécanique bas|–|X|–|Le courant du moteur réel n’a pas dépassé le courant<br>d’activation du frein au cours de l’intervalle « Temporisation du<br>démarrage ».|
-|69|T carte puis.|X|X|X|La température de déclenchement de la carte de puissance a<br>dépassé la limite supérieure.|
-|80|Init. variateur|–|X|–|Tous les réglages des paramètres sont initialisés aux réglages<br>par défaut.|
-|87|Freinage CC auto|X|–|–|Se produit sur un réseau IT lorsque le variateur lâche le mo-<br>teur et que la tension CC est supérieure à 830 V sur les unités<br>400 V ou à 425 V sur les unités 200 V. Le moteur consomme de<br>l’énergie sur le bus CC. Cette fonction peut être activée/désacti-<br>vée auP 2.3.13 Freinage CC auto.|
-|95|Détection perte de<br>charge|X|X|–|–|
-|99|Rotor bloqué|–|X|–|Le rotor est bloqué.|
-|126|Moteur en rotation|–|X|–|Le moteur PM tourne lors de l’AMA.|
-|127|FCEM trop élevée|X|–|–|La FCEM du moteur PM est trop élevée avant le démarrage.|
-|Err. 89|Paramètre en lecture<br>seule|–|–|–|Impossible de modifier les paramètres.|
-|Err. 95|Pas en fonction.|–|–|–|Les paramètres ne peuvent être modifiés qu’avec le moteur à<br>l’arrêt.|
-|Err. 96|Saisie d’un mot de<br>passe erroné|–|–|–|Se produit lors de l’utilisation d’un mot de passe erroné pour<br>modifier un paramètre protégé par mot de passe.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Description</strong></th><th><strong>Avertisse-ment</strong></th><th><strong>Défaut</strong></th><th><strong>Alarme verrou illée</strong></th><th><strong>Cause</strong></th></tr>
+<tr><td>61</td><td>Erreur retour</td><td>X</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>63</td><td>Frein mécanique bas</td><td>–</td><td>X</td><td>–</td><td>Le courant du moteur réel n’a pas dépassé le courant d’activation du frein au cours de l’intervalle « Temporisation du démarrage ».</td></tr>
+<tr><td>69</td><td>T carte puis.</td><td>X</td><td>X</td><td>X</td><td>La température de déclenchement de la carte de puissance a dépassé la limite supérieure.</td></tr>
+<tr><td>80</td><td>Init. variateur</td><td>–</td><td>X</td><td>–</td><td>Tous les réglages des paramètres sont initialisés aux réglages par défaut.</td></tr>
+<tr><td>87</td><td>Freinage CC auto</td><td>X</td><td>–</td><td>–</td><td>Se produit sur un réseau IT lorsque le variateur lâche le mo-teur et que la tension CC est supérieure à 830 V sur les unités 400 V ou à 425 V sur les unités 200 V. Le moteur consomme de l’énergie sur le bus CC. Cette fonction peut être activée/désacti-vée au P 2.3.13 Freinage CC auto.</td></tr>
+<tr><td>95</td><td>Détection perte de charge</td><td>X</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>99</td><td>Rotor bloqué</td><td>–</td><td>X</td><td>–</td><td>Le rotor est bloqué.</td></tr>
+<tr><td>126</td><td>Moteur en rotation</td><td>–</td><td>X</td><td>–</td><td>Le moteur PM tourne lors de l’AMA.</td></tr>
+<tr><td>127</td><td>FCEM trop élevée</td><td>X</td><td>–</td><td>–</td><td>La FCEM du moteur PM est trop élevée avant le démarrage.</td></tr>
+<tr><td>Err. 89</td><td>Paramètre en lecture seule</td><td>–</td><td>–</td><td>–</td><td>Impossible de modifier les paramètres.</td></tr>
+<tr><td>Err. 95</td><td>Pas en fonction.</td><td>–</td><td>–</td><td>–</td><td>Les paramètres ne peuvent être modifiés qu’avec le moteur à l’arrêt.</td></tr>
+<tr><td>Err. 96</td><td>Saisie d’un mot de passe erroné</td><td>–</td><td>–</td><td>–</td><td>Se produit lors de l’utilisation d’un mot de passe erroné pour modifier un paramètre protégé par mot de passe.</td></tr>
+</table>
+</div>
 
 _1) Ces défauts peuvent provenir de perturbations du réseau. L’installation d’un filtre de ligne peut rectifier ce problème._
 
@@ -139,11 +151,14 @@ Pour le diagnostic, afficher les mots de défaut, les mots d’avertissement et 
 
 **Tableau 71: Description du mot de défaut, du mot d’avertissement et du mot d’état élargi**
 
-|**Bit**|**Hex**|**Déc**|**Mot de**<br>**défaut**|**Mot de**<br>**défaut 2**|**Mot de**<br>**défaut 3**|**Mot**<br>**d’avertisse**<br>**ment**|**Mot**<br>**d’avertisse**<br>**ment 2**|**Mot d’état**<br>**élargi**|**Mot d’état**<br>**élargi 2**|
-|---|---|---|---|---|---|---|---|---|---|
-|0|00000001|1|Test frei-<br>nage|Réservé|Réservé|Réservé|Réservé|Marche<br>rampe|Inactif|
-|1|00000002|2|T carte puis.|Défaut de<br>tension de<br>commande<br>de gâchette|Réservé|T carte puis.|Réservé|Adaptation<br>AMA|Local/dis-<br>tant|
-|2|00000004|4|Défaut terre|Réservé|Réservé|Défaut terre|Réservé|Démarrage<br>CW/CCW|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hex</strong></th><th><strong>Déc</strong></th><th><strong>Mot de défaut</strong></th><th><strong>Mot de défaut 2</strong></th><th><strong>Mot de défaut 3</strong></th><th><strong>Mot d’avertisse ment</strong></th><th><strong>Mot d’avertisse ment 2</strong></th><th><strong>Mot d’état élargi</strong></th><th><strong>Mot d’état élargi 2</strong></th></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Test frei-nage</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Marche rampe</td><td>Inactif</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>T carte puis.</td><td>Défaut de tension de commande de gâchette</td><td>Réservé</td><td>T carte puis.</td><td>Réservé</td><td>Adaptation AMA</td><td>Local/dis-tant</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Défaut terre</td><td>Réservé</td><td>Réservé</td><td>Défaut terre</td><td>Réservé</td><td>Démarrage CW/CCW</td><td>Réservé</td></tr>
+</table>
+</div>
 
 ![](_img/p0263-08.png){width=720px}
 
@@ -151,44 +166,50 @@ Pour le diagnostic, afficher les mots de défaut, les mots d’avertissement et 
 
 **Tableau 71: Description du mot de défaut, du mot d’avertissement et du mot d’état élargi -** (suite)
 
-|**Bit**|**Hex**|**Déc**|**Mot de**<br>**défaut**|**Mot de**<br>**défaut 2**|**Mot de**<br>**défaut 3**|**Mot**<br>**d’avertisse**<br>**ment**|**Mot**<br>**d’avertisse**<br>**ment 2**|**Mot d’état**<br>**élargi**|**Mot d’état**<br>**élargi 2**|
-|---|---|---|---|---|---|---|---|---|---|
-|3|00000008|8|Réservé|Réservé|Réservé|Réservé|Réservé|Ralentisse-<br>ment|Réservé|
-|4|00000010|16|Dép.tps.mot<br>ctrl|Réservé|Réservé|Dép.tps.mot<br>ctrl|Réservé|Rattrapage|Réservé|
-|5|00000020|32|Surcourant|Réservé|Réservé|Surcourant|Réservé|Sign.retour<br>ht|Réservé|
-|6|00000040|64|Limite de<br>couple|Réservé|Réservé|Limite de<br>couple|Réservé|Sign.retour<br>bs|Réservé|
-|7|00000080|128|Surt.therm.<br>mot.|Réservé|Réservé|Surt.therm.<br>mot.|Réservé|Courant de<br>sortie haut|Comm.pret<br>e|
-|8|00000100|256|Surch. ETR<br>mot.|Charge per-<br>due|Pas de mo-<br>teur|Surch. ETR<br>mot.|Charge per-<br>due|Courant de<br>sortie bas|Variateur<br>prêt|
-|9|00000200|512|Surcharge<br>onduleur|Réservé|Réservé|Surcharge<br>onduleur|Réservé|Fréq. sortie<br>haute|Arrêt rapide|
-|10|00000400|1024|Sous-ten-<br>sion CC|Échec au<br>démar.|Réservé|Sous-ten-<br>sion CC|Réservé|Fréq. sortie<br>basse|Freinage CC|
-|11|00000800|2048|Surtension<br>CC|Réservé|Réservé|Surtension<br>CC|Réservé|Contrôle<br>freinage OK|Arrêt|
-|12|00001000|4096|Court-cir-<br>cuit|Verrouillage<br>externe|Réservé|Réservé|Réservé|Freinage<br>max.|Réservé|
-|13|00002000|8192|Réservé|Réservé|Réservé|Réservé|Réservé|Freinage|Réservé|
-|14|00004000|16384|Perte phase<br>s.|Réservé|Réservé|Perte phase<br>s.|Réservé|Réservé|Sortie gelée|
-|15|00008000|32768|AMA pas OK|Réservé|Réservé|Pas de mo-<br>teur|Freinage CC<br>auto|OVC active|Réservé|
-|16|00010000|65536|Défaut zéro<br>signal|Défaut terre<br>DESAT|Réservé|Défaut zéro<br>signal|Réservé|Frein CA|Jogging|
-|17|00020000|131072|Défaut in-<br>terne|Réservé|Réservé|Réservé|Réservé|Réservé|Réservé|
-|18|00040000|262144|Surcharge<br>résistance<br>de freinage|Réservé|Réservé|Limite puis-<br>sance résis-<br>tance frei-<br>nage|Réservé|Réservé|Démarrage|
-|19|00080000|524288|Perte de<br>phase U|Réservé|Réservé|Réservé|Réservé|Référence<br>haute|Réservé|
-|20|00100000|1048576|Perte de<br>phase V|Réservé|Réservé|Réservé|Surcharge<br>T27|Référence<br>basse|Retard dé-<br>mar.|
-|21|00200000|2097152|Perte de<br>phase W|Réservé|Réservé|Réservé|Réservé|Réservé|Réservé|
-|22|00400000|4194304|Réservé|Rotor blo-<br>qué|Réservé|Réservé|Réservé|Réservé|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hex</strong></th><th><strong>Déc</strong></th><th><strong>Mot de défaut</strong></th><th><strong>Mot de défaut 2</strong></th><th><strong>Mot de défaut 3</strong></th><th><strong>Mot d’avertisse ment</strong></th><th><strong>Mot d’avertisse ment 2</strong></th><th><strong>Mot d’état élargi</strong></th><th><strong>Mot d’état élargi 2</strong></th></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Ralentisse-ment</td><td>Réservé</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Dép.tps.mot ctrl</td><td>Réservé</td><td>Réservé</td><td>Dép.tps.mot ctrl</td><td>Réservé</td><td>Rattrapage</td><td>Réservé</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Surcourant</td><td>Réservé</td><td>Réservé</td><td>Surcourant</td><td>Réservé</td><td>Sign.retour ht</td><td>Réservé</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Limite de couple</td><td>Réservé</td><td>Réservé</td><td>Limite de couple</td><td>Réservé</td><td>Sign.retour bs</td><td>Réservé</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Surt.therm. mot.</td><td>Réservé</td><td>Réservé</td><td>Surt.therm. mot.</td><td>Réservé</td><td>Courant de sortie haut</td><td>Comm.pret e</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Surch. ETR mot.</td><td>Charge per-due</td><td>Pas de mo-teur</td><td>Surch. ETR mot.</td><td>Charge per-due</td><td>Courant de sortie bas</td><td>Variateur prêt</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Surcharge onduleur</td><td>Réservé</td><td>Réservé</td><td>Surcharge onduleur</td><td>Réservé</td><td>Fréq. sortie haute</td><td>Arrêt rapide</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>Sous-ten-sion CC</td><td>Échec au démar.</td><td>Réservé</td><td>Sous-ten-sion CC</td><td>Réservé</td><td>Fréq. sortie basse</td><td>Freinage CC</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>Surtension CC</td><td>Réservé</td><td>Réservé</td><td>Surtension CC</td><td>Réservé</td><td>Contrôle freinage OK</td><td>Arrêt</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Court-cir-cuit</td><td>Verrouillage externe</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Freinage max.</td><td>Réservé</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Freinage</td><td>Réservé</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Perte phase s.</td><td>Réservé</td><td>Réservé</td><td>Perte phase s.</td><td>Réservé</td><td>Réservé</td><td>Sortie gelée</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>AMA pas OK</td><td>Réservé</td><td>Réservé</td><td>Pas de mo-teur</td><td>Freinage CC auto</td><td>OVC active</td><td>Réservé</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>Défaut zéro signal</td><td>Défaut terre DESAT</td><td>Réservé</td><td>Défaut zéro signal</td><td>Réservé</td><td>Frein CA</td><td>Jogging</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>Défaut in-terne</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>Surcharge résistance de freinage</td><td>Réservé</td><td>Réservé</td><td>Limite puis-sance résis-tance frei-nage</td><td>Réservé</td><td>Réservé</td><td>Démarrage</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>Perte de phase U</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Référence haute</td><td>Réservé</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>Perte de phase V</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Surcharge T27</td><td>Référence basse</td><td>Retard dé-mar.</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>Perte de phase W</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>Réservé</td><td>Rotor blo-qué</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+</table>
+</div>
 
 <span id="page-265"></span>
 
 **Tableau 71: Description du mot de défaut, du mot d’avertissement et du mot d’état élargi -** (suite)
 
-|**Bit**|**Hex**|**Déc**|**Mot de**<br>**défaut**|**Mot de**<br>**défaut 2**|**Mot de**<br>**défaut 3**|**Mot**<br>**d’avertisse**<br>**ment**|**Mot**<br>**d’avertisse**<br>**ment 2**|**Mot d’état**<br>**élargi**|**Mot d’état**<br>**élargi 2**|
-|---|---|---|---|---|---|---|---|---|---|
-|23|00800000|8388608|Alim. 24 V<br>basse|Réservé|Réservé|Alim. 24 V<br>basse|Réservé|Réservé|Fonctionne-<br>ment|
-|24|01000000|16777216|Défaut ré-<br>seau|Réservé|Réservé|Défaut ré-<br>seau|Réservé|Réservé|Réservé|
-|25|02000000|33554432|Réservé|Limite de<br>courant|Réservé|Limite de<br>courant|Réservé|Réservé|Réservé|
-|26|04000000|67108864|Résistance<br>de freinage|Réservé|Réservé|Réservé|Réservé|Réservé|Réservé|
-|27|08000000|134217728|Démar.<br>IGBT frein/<br>hach.frein.|Réservé|Réservé|Réservé|Réservé|Réservé|Réservé|
-|28|10000000|268435456|Réservé|Erreur re-<br>tour|Réservé|Erreur re-<br>tour|Réservé|Réservé|Démarr. vo-<br>lée actif|
-|29|20000000|536870912|Init. varia-<br>teur|Réservé|Réservé|Réservé|FCEM trop<br>élevée|Réservé|Avertisse-<br>ment net-<br>toyage ra-<br>diateur|
-|30|40000000|1073741824|Réservé|Réservé|Réservé|Réservé|Réservé|Réservé|Réservé|
-|31|80000000|2147483648|Frein méca.<br>bas|Réservé|Réservé|Réservé|Réservé|Base don-<br>nées occu-<br>pée|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hex</strong></th><th><strong>Déc</strong></th><th><strong>Mot de défaut</strong></th><th><strong>Mot de défaut 2</strong></th><th><strong>Mot de défaut 3</strong></th><th><strong>Mot d’avertisse ment</strong></th><th><strong>Mot d’avertisse ment 2</strong></th><th><strong>Mot d’état élargi</strong></th><th><strong>Mot d’état élargi 2</strong></th></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>Alim. 24 V basse</td><td>Réservé</td><td>Réservé</td><td>Alim. 24 V basse</td><td>Réservé</td><td>Réservé</td><td>Fonctionne-ment</td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Défaut ré-seau</td><td>Réservé</td><td>Réservé</td><td>Défaut ré-seau</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>Réservé</td><td>Limite de courant</td><td>Réservé</td><td>Limite de courant</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>Résistance de freinage</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>Démar. IGBT frein/hach.frein.</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>Réservé</td><td>Erreur re-tour</td><td>Réservé</td><td>Erreur re-tour</td><td>Réservé</td><td>Réservé</td><td>Démarr. vo-lée actif</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Init. varia-teur</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>FCEM trop élevée</td><td>Réservé</td><td>Avertisse-ment net-toyage ra-diateur</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>Frein méca. bas</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Base don-nées occu-pée</td><td>Réservé</td></tr>
+</table>
+</div>
 
 ## 8.7 Liste des défauts et avertissements
 
@@ -488,23 +509,29 @@ Lorsqu’une erreur interne se produit, un numéro de code s’affiche.
 
 **Tableau 72: Liste des erreurs internes**
 
-|**Nº défaut**|**Cause**|**Solution**|
-|---|---|---|
-|140-142|Erreur des données EEPROM de la carte<br>de puissance.|Mettre à jour le logiciel du variateur en passant à la toute<br>dernière version.|
-|176|Le micrologiciel du variateur ne corres-<br>pond pas au variateur.|Mettre à jour le logiciel du variateur en passant à la toute<br>dernière version.|
-|256|Erreur de somme de contrôle mémoire<br>Flash ROM.|Mettre à jour le logiciel du variateur en passant à la toute<br>dernière version.|
-|2304|Incompatibilité du micrologiciel entre la<br>carte de commande et la carte de puis-<br>sance.|Mettre à jour le logiciel du variateur en passant à la toute<br>dernière version.|
-|2560|Erreur de communication entre la carte<br>de commande et la carte de puissance.|Mettre à jour le logiciel du variateur en passant à la toute<br>dernière version. Si le défaut apparaît à nouveau, vérifier<br>la connexion entre la carte de commande et la carte de<br>puissance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nº défaut</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>140-142</td><td>Erreur des données EEPROM de la carte de puissance.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>176</td><td>Le micrologiciel du variateur ne corres-pond pas au variateur.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>256</td><td>Erreur de somme de contrôle mémoire Flash ROM.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>2304</td><td>Incompatibilité du micrologiciel entre la carte de commande et la carte de puis-sance.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>2560</td><td>Erreur de communication entre la carte de commande et la carte de puissance.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version. Si le défaut apparaît à nouveau, vérifier la connexion entre la carte de commande et la carte de puissance.</td></tr>
+</table>
+</div>
 
 <span id="page-271"></span>
 
 **Tableau 72: Liste des erreurs internes -** (suite)
 
-|**Nº défaut**|**Cause**|**Solution**|
-|---|---|---|
-|3840|Erreur de la version flash série.|Mettre à jour le logiciel du variateur en passant à la toute<br>dernière version.|
-|4608|Erreur de puissance du variateur.|Mettre à jour le logiciel du variateur en passant à la toute<br>dernière version. Si le défaut apparaît à nouveau, contac-<br>ter un fournisseur Danfoss.|
-|Autres|Autres défauts internes.|Mettre le variateur hors/sous tension. Si le défaut appa-<br>raît à nouveau, contacter un fournisseur Danfoss.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nº défaut</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>3840</td><td>Erreur de la version flash série.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>4608</td><td>Erreur de puissance du variateur.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version. Si le défaut apparaît à nouveau, contac-ter un fournisseur Danfoss.</td></tr>
+<tr><td>Autres</td><td>Autres défauts internes.</td><td>Mettre le variateur hors/sous tension. Si le défaut appa-raît à nouveau, contacter un fournisseur Danfoss.</td></tr>
+</table>
+</div>
 
 ### AVERTISSEMENT 40, Surcharge borne sortie digitale 15
 

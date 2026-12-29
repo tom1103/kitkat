@@ -134,22 +134,28 @@ l Le signal de retour n’est pas conçu pour faire partie de la fonction de sé
 
 **Tableau 17: Instances de retour STO**
 
-|**État**|**État de retour**<sup>(1)</sup>|**Informations complémentaires**|
-|---|---|---|
-|Fonction standard|Hors tension|Le moteur fonctionne et aucune fonction de sécurité n’est active.<br>Le retour STO est hors tension.|
-|L’état STO est atteint|Sous tension|La fonction STO est demandée et l’état de sécurité est atteint.<br>L’état STO est atteint et la connexion à tous les modules de puis-<br>sance est établie. La sortie STO est hors tension.|
-|Configuration nécessaire|Hors tension|La configuration des entrées de sécurité doit être validée pour<br>s’assurer que tous les modules de puissance ont atteint l’état<br>d’entrée de sécurité. Les modules de puissance connectés font<br>partie de la configuration, et sans configuration validée, l’entrée<br>de sécurité ne peut pas supposer qu’une connexion est établie<br>avec tous les modules de puissance.|
-|Mise à jour du logiciel|Hors tension|Pendant la mise à jour du logiciel, l’état de la sortie de sécurité<br>n’est pas fiable. La sortie STO est hors tension.|
-|Programme d’amorçage et dé-<br>marrage|Hors tension|Le programme d’amorçage ne communique pas et ne connaît pas<br>l’état de la sortie STO des modules de puissance.<br>Au démarrage, la communication n’est pas encore établie et la<br>carte d’entrée de sécurité ne connaît pas l’état de la sortie de sécu-<br>rité des modules de puissance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État</strong></th><th><strong>État de retour</strong><sup>(1)</sup></th><th><strong>Informations complémentaires</strong></th></tr>
+<tr><td>Fonction standard</td><td>Hors tension</td><td>Le moteur fonctionne et aucune fonction de sécurité n’est active. Le retour STO est hors tension.</td></tr>
+<tr><td>L’état STO est atteint</td><td>Sous tension</td><td>La fonction STO est demandée et l’état de sécurité est atteint. L’état STO est atteint et la connexion à tous les modules de puis-sance est établie. La sortie STO est hors tension.</td></tr>
+<tr><td>Configuration nécessaire</td><td>Hors tension</td><td>La configuration des entrées de sécurité doit être validée pour s’assurer que tous les modules de puissance ont atteint l’état d’entrée de sécurité. Les modules de puissance connectés font partie de la configuration, et sans configuration validée, l’entrée de sécurité ne peut pas supposer qu’une connexion est établie avec tous les modules de puissance.</td></tr>
+<tr><td>Mise à jour du logiciel</td><td>Hors tension</td><td>Pendant la mise à jour du logiciel, l’état de la sortie de sécurité n’est pas fiable. La sortie STO est hors tension.</td></tr>
+<tr><td>Programme d’amorçage et dé-marrage</td><td>Hors tension</td><td>Le programme d’amorçage ne communique pas et ne connaît pas l’état de la sortie STO des modules de puissance.<br>Au démarrage, la communication n’est pas encore établie et la carte d’entrée de sécurité ne connaît pas l’état de la sortie de sécu-rité des modules de puissance.</td></tr>
+</table>
+</div>
 
 <span id="page-29"></span>
 
 **Tableau 17: Instances de retour STO -** (suite)
 
-|**État**|**État de retour**<sup>(1)</sup>|**Informations complémentaires**|
-|---|---|---|
-|Panne interne|Hors tension|Indique un problème grave, par exemple dans le circuit STO. On<br>ne peut pas supposer que l’E/S de sécurité sait que toutes les sor-<br>ties STO sont hors tension.|
-|Panne fatale interne|Hors tension|Se déclenche lorsqu’un problème interne fatal s’est produit, par<br>exemple un défaut de CPU ou de RAM. Le fonctionnement ne<br>peut pas être garanti et on ne peut pas supposer que les sorties de<br>sécurité peuvent être mises hors tension.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État</strong></th><th><strong>État de retour</strong><sup>(1)</sup></th><th><strong>Informations complémentaires</strong></th></tr>
+<tr><td>Panne interne</td><td>Hors tension</td><td>Indique un problème grave, par exemple dans le circuit STO. On ne peut pas supposer que l’E/S de sécurité sait que toutes les sor-ties STO sont hors tension.</td></tr>
+<tr><td>Panne fatale interne</td><td>Hors tension</td><td>Se déclenche lorsqu’un problème interne fatal s’est produit, par exemple un défaut de CPU ou de RAM. Le fonctionnement ne peut pas être garanti et on ne peut pas supposer que les sorties de sécurité peuvent être mises hors tension.</td></tr>
+</table>
+</div>
 
 _1)_ Sous tension _: STO_FB+_ ⇨ _STO_FB- circuit fermé = flux de courant = logique « 0 » avec configuration de commande côté bas._ Hors tension _: STO_FB+_ ⇨ _STO_FB- circuit ouvert = pas de flux de courant = logique « 1 » avec configuration de commande côté bas._
 

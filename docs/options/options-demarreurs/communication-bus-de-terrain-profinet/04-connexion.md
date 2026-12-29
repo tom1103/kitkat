@@ -56,13 +56,16 @@ Le contrôleur doit établir la communication directement avec chaque dispositif
 
 ## 4.3 Protocoles de communication
 
-|LC-RPC|Protocole d'appel de procédure à distance|
-|---|---|
-|DCP|Protocole de découverte et de configuration|
-|LLDP|Protocole standardisé de découverte de réseau|
-|MRP|Norme pour topologie en anneau|
-|RTC|Protocole cyclique en temps réel ; Classe 1 et 2 (sans<br>synchronisation), Classe 3 (avec synchronisation)|
-|SNMP|Protocole simple de gestion de réseau|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>LC-RPC</td><td>Protocole d'appel de procédure à distance</td></tr>
+<tr><td>DCP</td><td>Protocole de découverte et de conﬁguration</td></tr>
+<tr><td>LLDP</td><td>Protocole standardisé de découverte de réseau</td></tr>
+<tr><td>MRP</td><td>Norme pour topologie en anneau</td></tr>
+<tr><td>RTC</td><td>Protocole cyclique en temps réel ; Classe 1 et 2 (sans synchronisation), Classe 3 (avec synchronisation)</td></tr>
+<tr><td>SNMP</td><td>Protocole simple de gestion de réseau</td></tr>
+</table>
+</div>
 
 **Tableau 4.2 Protocoles pris en charge par PROFINET**
 

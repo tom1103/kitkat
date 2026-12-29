@@ -54,10 +54,13 @@ Ce manuel est régulièrement révisé et mis à jour. Toutes les suggestions d�
 
 **Tableau 1: Version de manuel et de logiciel**
 
-|**Version de manuel**|**Remarques**|**Version log-**<br>**icielle**|
-|---|---|---|
-|AQ275652274277xx-xx01-01|Mise à jour des pertes de puissance dans le tableau Données électriques. Création<br>du chapitreDémarrage du variateuren combinant les chapitresMise en serviceet<br>Liste de vérification avant le démarrage.|3.40|
-|MG22A2xx|Version antérieure.|2.70|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version de manuel</strong></th><th><strong>Remarques</strong></th><th><strong>Version log-icielle</strong></th></tr>
+<tr><td>AQ275652274277xx-xx01-01</td><td>Mise à jour des pertes de puissance dans le tableau Données électriques. Création du chapitre Démarrage du variateur en combinant les chapitres Mise en service et Liste de vériﬁcation avant le démarrage.</td><td>3.40</td></tr>
+<tr><td>MG22A2xx</td><td>Version antérieure.</td><td>2.70</td></tr>
+</table>
+</div>
 
 ## 1.4 Marques
 
@@ -260,21 +263,24 @@ Le variateur est destiné à une utilisation dans des environnements industriels
 
 **Tableau 2: Dimensionnements puissance, poids et dimensions des coffrets E1h–E4h (configurations standard)**
 
-|**Taille de coffret**|**E1h**|**E2h**|**E3h**|**E4h**|
-|---|---|---|---|---|
-|**Puissance nominale à 380-480 V**<br>**[kW (HP)]**|355–450 (500–600)|500–560 (650–750)|355–450 (500–600)|500–560 (650–750)|
-|**Puissance nominale à 525-690 V**<br>**[kW (HP)]**|450–6 300 (450–650)|710–800 (750–950)|450–630 (450–650)|710–800 (750–950)|
-|**Protection nominale**<sup>**(1)**</sup>|IP21/Type 1 IP54/<br>Type 12|IP21/Type 1 IP54/<br>Type 12|IP20/Châssis|IP20/Châssis|
-|**Dimensions de l’unité**|||||
-|Hauteur [mm (po)]|2 043 (80,4)|2 043 (80,4)|1 578 (62,1)|1 578 (62,1)|
-|Largeur [mm (po)]|602 (23,7)|698 (27,5)|506 (19,9)|604 (23,89)|
-|Profondeur [mm (po)]|513 (20,2)|513 (20,2)|482 (19,0)|482 (19,0)|
-|Poids [kg (lb)]|295 (650)|318 (700)|272 (600)|295 (650)|
-|**Dimensions lors de l’expédition**|||||
-|Hauteur [mm (po)]|2 191 (86,3)|2 191 (86,3)|1 759 (69,3)|1 759 (69,3)|
-|Largeur [mm (po)]|768 (30,2)|768 (30,2)|746 (29,4)|746 (29,4)|
-|Profondeur [mm (po)]|870 (34,3)|870 (34,3)|794 (31,3)|794 (31,3)|
-|Poids [kg (lb)]|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de coﬀret</strong></th><th><strong>E1h</strong></th><th><strong>E2h</strong></th><th><strong>E3h</strong></th><th><strong>E4h</strong></th></tr>
+<tr><td><strong>Puissance nominale à 380-480 V [kW (HP)]</strong></td><td>355–450 (500–600)</td><td>500–560 (650–750)</td><td>355–450 (500–600)</td><td>500–560 (650–750)</td></tr>
+<tr><td><strong>Puissance nominale à 525-690 V [kW (HP)]</strong></td><td>450–6 300 (450–650)</td><td>710–800 (750–950)</td><td>450–630 (450–650)</td><td>710–800 (750–950)</td></tr>
+<tr><td><strong>Protection nominale<sup>(1)</sup></strong></td><td>IP21/Type 1 IP54/Type 12</td><td>IP21/Type 1 IP54/Type 12</td><td>IP20/Châssis</td><td>IP20/Châssis</td></tr>
+<tr><td colspan="5"><strong>Dimensions de l’unité</strong></td></tr>
+<tr><td>Hauteur [mm (po)]</td><td>2 043 (80,4)</td><td>2 043 (80,4)</td><td>1 578 (62,1)</td><td>1 578 (62,1)</td></tr>
+<tr><td>Largeur [mm (po)]</td><td>602 (23,7)</td><td>698 (27,5)</td><td>506 (19,9)</td><td>604 (23,89)</td></tr>
+<tr><td>Profondeur [mm (po)]</td><td>513 (20,2)</td><td>513 (20,2)</td><td>482 (19,0)</td><td>482 (19,0)</td></tr>
+<tr><td>Poids [kg (lb)]</td><td>295 (650)</td><td>318 (700)</td><td>272 (600)</td><td>295 (650)</td></tr>
+<tr><td colspan="5"><strong>Dimensions lors de l’expédition</strong></td></tr>
+<tr><td>Hauteur [mm (po)]</td><td>2 191 (86,3)</td><td>2 191 (86,3)</td><td>1 759 (69,3)</td><td>1 759 (69,3)</td></tr>
+<tr><td>Largeur [mm (po)]</td><td>768 (30,2)</td><td>768 (30,2)</td><td>746 (29,4)</td><td>746 (29,4)</td></tr>
+<tr><td>Profondeur [mm (po)]</td><td>870 (34,3)</td><td>870 (34,3)</td><td>794 (31,3)</td><td>794 (31,3)</td></tr>
+<tr><td>Poids [kg (lb)]</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 > **1** Type 1 et Type 12 sont des désignations UL.
 
@@ -294,13 +300,14 @@ Le variateur est destiné à une utilisation dans des environnements industriels
 
 ### Vue d’ensemble des produits
 
-|1|Platine de contrôle (voirl’<br>Illustration 4)|7|Carte de puissance du ventilateur|
-|---|---|---|---|
-|2|Support du panneau de commande local (LCP)|8|Appareil de chauffage (en option)|
-|3|Filtre RFI (en option)|9|Sectionneur réseau (en option)|
-|4|Fusibles réseau (recommandés pour la conformité<br>UL, sinon en option)|10<br>11|Bornes de freinage/régénération (en option)<br>Bornes du moteur|
-|5|Bornes réseau|12|Bornes de mise à la terre|
-|6|Terminaison du blindage RFI|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Platine de contrôle (voir l’Illustration 4)</td><td>7</td><td>Carte de puissance du ventilateur</td></tr>
+<tr><td>2</td><td>Support du panneau de commande local (LCP)</td><td>8</td><td>Appareil de chauﬀage (en option)</td></tr>
+<tr><td>3</td><td>Filtre RFI (en option)</td><td>9</td><td>Sectionneur réseau (en option)</td></tr>
+<tr><td>4<br>5<br>6</td><td>Fusibles réseau (recommandés pour la conformité<br>UL, sinon en option)<br>Bornes réseau<br>Terminaison du blindage RFI</td><td>10<br>11<br>12</td><td>Bornes de freinage/régénération (en option)<br>Bornes du moteur<br>Bornes de mise à la terre</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>
 
@@ -390,12 +397,15 @@ Les touches de menu servent à l’accès aux menus, à la configuration des par
 
 **Tableau 4: Touches de menu du LCP**
 
-|**Numéro**|**Touche**|**Fonction**|
-|---|---|---|
-|B1|Status (État)|Indique les informations d’exploitation.|
-|B2|Quick Menu (Menu<br>rapide)|Permet d’accéder aux paramètres pour des réglages de base. Fournit également les étapes<br>d’application détaillées. Se reporter àMode menu rapidedans la sectionMenu du LCP.|
-|B3|Menu principal|Permet d’accéder à tous les paramètres. Se reporter àMode menu principaldans la section<br>Menu du LCP.|
-|B4|Journal d'Alarme|Affiche une liste des avertissements actuels et les 10 dernières alarmes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>B1</td><td>Status (État)</td><td>Indique les informations d’exploitation.</td></tr>
+<tr><td>B2</td><td>Quick Menu (Menu rapide)</td><td>Permet d’accéder aux paramètres pour des réglages de base. Fournit également les étapes d’application détaillées. Se reporter à Mode menu rapide dans la section Menu du LCP.</td></tr>
+<tr><td>B3</td><td>Menu principal</td><td>Permet d’accéder à tous les paramètres. Se reporter à Mode menu principal dans la section Menu du LCP.</td></tr>
+<tr><td>B4</td><td>Journal d'Alarme</td><td>Aﬃche une liste des avertissements actuels et les 10 dernières alarmes.</td></tr>
+</table>
+</div>
 
 #### C. Touches de navigation
 
@@ -433,12 +443,15 @@ Les touches d’exploitation se trouvent en bas du panneau de commande local.
 
 **Tableau 7: Touches d’exploitation du LCP et Reset**
 
-|**Numéro**|**Touche**|**Fonction**|
-|---|---|---|
-|E1|[Hand On]|Démarre le variateur en commande locale. Un signal d’arrêt externe via une entrée de commande<br>ou la communication série annule la commande locale [Hand On].|
-|E2|Off|Arrête le moteur, mais ne coupe pas la tension appliquée au variateur.|
-|E3|Réinitialisation<br>alarme|Réinitialise le variateur manuellement après qu’une panne a été corrigée.|
-|E4|Auto On|Met le système en mode d’exploitation à distance afin qu’il puisse répondre à un ordre de démar-<br>rage externe par les bornes de commande ou par communication série.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>E1</td><td>[Hand On]</td><td>Démarre le variateur en commande locale. Un signal d’arrêt externe via une entrée de commande ou la communication série annule la commande locale [Hand On].</td></tr>
+<tr><td>E2</td><td>Oﬀ</td><td>Arrête le moteur, mais ne coupe pas la tension appliquée au variateur.</td></tr>
+<tr><td>E3</td><td>Réinitialisation alarme</td><td>Réinitialise le variateur manuellement après qu’une panne a été corrigée.</td></tr>
+<tr><td>E4</td><td>Auto On</td><td>Met le système en mode d’exploitation à distance aﬁn qu’il puisse répondre à un ordre de démar-rage externe par les bornes de commande ou par communication série.</td></tr>
+</table>
+</div>
 
 ## 3.7 Menu du LCP
 
@@ -760,12 +773,15 @@ Pour les boîtiers E3h et E4h (IP20/châssis), il faut au moins un ventilateur d
 
 **Tableau 9: Débits d’air nominaux**
 
-|**Variateur**|**Ventilateur de porte/ventilateur supérieur [m³/h (cfm)]**|**Ventilateur de radiateur [m³/h (cfm)]**|
-|---|---|---|
-|E1h|510 (300)|994 (585)|
-|E2h|552 (325)|1 053–1 206 (620–710)|
-|E3h|595 (350)|994 (585)|
-|E4h|629 (370)|1 053–1 206 (620–710)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variateur</strong></th><th><strong>Ventilateur de porte/ventilateur supérieur [m³/h (cfm)]</strong></th><th><strong>Ventilateur de radiateur [m³/h (cfm)]</strong></th></tr>
+<tr><td>E1h</td><td>510 (300)</td><td>994 (585)</td></tr>
+<tr><td>E2h</td><td>552 (325)</td><td>1 053–1 206 (620–710)</td></tr>
+<tr><td>E3h</td><td>595 (350)</td><td>994 (585)</td></tr>
+<tr><td>E4h</td><td>629 (370)</td><td>1 053–1 206 (620–710)</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
@@ -1019,9 +1035,11 @@ Les bornes de répartition de la charge/régén., situées en haut du variateur,
 
 **Illustration 16: Bornes de répartition de la charge/régén.**
 
-|1<br>Fixation d’étiquette, M4|4<br>Fixation de borne, M10|
-|---|---|
-|2<br>Étiquette<br>3<br>Borne de répartition de la charge/régén.|5<br>Plaque de montage des bornes munie de 2 ouver-<br>tures|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1 Fixation d’étiquette, M4<br>2 Étiquette<br>3 Borne de répartition de la charge/régén.</td><td>4 Fixation de borne, M10<br>5 Plaque de montage des bornes munie de 2 ouver-tures</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
@@ -1165,14 +1183,14 @@ Il existe un risque de surtension. L’isolation entre les composants et les pi�
 
 ### Installation électrique
 
-|1|PLC|10|Câble réseau (non blindé)|
-|---|---|---|---|
-|2|Câble d’égalisation de 16 mm² (6 AWG) minimum|11|Contacteur de sortie, etc.|
-|3|Câbles de commande|12|Isolation de câble dénudée|
-|4<br>5<br>6|Au moins 200 mm (7,9 po) entre les câbles de com-<br>mande, moteur et réseau.<br>Alimentation réseau<br>Surface nue (non peinte)|13<br>14<br>15|Barre bus de mise à la terre commune. Respecter les<br>réglementations nationales et locales relatives à la<br>mise à la terre d’armoire.<br>Résistance de freinage<br>Boîtier métallique|
-|7|Rondelles éventail|||
-|8|Câble du frein (blindé)|16|Raccordement au moteur|
-|9|Câble moteur (blindé)|17<br>18|Moteur<br>Presse-étoupe CEM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>PLC</td><td>10</td><td>Câble réseau (non blindé)</td></tr>
+<tr><td>2</td><td>Câble d’égalisation de 16 mm² (6 AWG) minimum</td><td>11</td><td>Contacteur de sortie, etc.</td></tr>
+<tr><td>3</td><td>Câbles de commande</td><td>12</td><td>Isolation de câble dénudée</td></tr>
+<tr><td>4<br>5<br>6<br>7<br>8<br>9</td><td>Au moins 200 mm (7,9 po) entre les câbles de com-mande, moteur et réseau.<br>Alimentation réseau<br>Surface nue (non peinte)<br>Rondelles éventail<br>Câble du frein (blindé)<br>Câble moteur (blindé)</td><td>13<br>14<br>15<br>16<br>17<br>18</td><td>Barre bus de mise à la terre commune. Respecter les réglementations nationales et locales relatives à la mise à la terre d’armoire.<br>Résistance de freinage<br>Boîtier métallique<br>Raccordement au moteur<br>Moteur<br>Presse-étoupe CEM</td></tr>
+</table>
+</div>
 
 <span id="page-39"></span>
 
@@ -1495,25 +1513,31 @@ Toutes les bornes vers les câbles de commande sont à l’intérieur du variate
 
 **Tableau 10: Bornes de communication série**
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par dé-**<br>**faut**|**Description**|
-|---|---|---|---|
-|61|–|–|Filtre RC intégré pour le blindage de câble. UNIQUEMENT pour la connexion du<br>blindage en cas de problèmes de CEM.|
-|68|Groupe de paramètres<br>8-3* Réglage Port FC|–|Interface RS485. Un commutateur (BUS TER.) est prévu sur la carte de commande<br>pour la résistance de terminaison du bus. Voirl’<br>Illustration 39.|
-|69|Groupe de paramètres<br>8-3* Réglage Port FC|–||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par dé-faut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>61</td><td>–</td><td>–</td><td>Filtre RC intégré pour le blindage de câble. UNIQUEMENT pour la connexion du blindage en cas de problèmes de CEM.</td></tr>
+<tr><td>68</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td><td rowspan="2">Interface RS485. Un commutateur (BUS TER.) est prévu sur la carte de commande pour la résistance de terminaison du bus. Voir l’Illustration 39.</td></tr>
+<tr><td>69</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 11: Descriptions des bornes d’entrée/sortie digitale**
 
-|**Borne**|**Paramètre**|**Réglage par dé-**<br>**faut**|**Description**|
-|---|---|---|---|
-|12, 13|–|+24 V CC|Tension d’alimentation 24 V CC des entrées digitales et des transforma-<br>teurs externes. Le courant de sortie maximal est de 200 mA pour toutes<br>les charges de 24 V.|
-|18|Paramètre 5-10 E.dig-<br>it.born.18|[8] Démarrage|Entrées digitales.|
-|19|Paramètre 5-11 E.dig-<br>it.born.19|[10] Inversion||
-|32|Paramètre 5-14 E.dig-<br>it.born.32|[0] Inactif||
-|33|Paramètre 5-15 E.dig-<br>it.born.33|[0] Inactif||
-|27|Paramètre 5-12 E.dig-<br>it.born.27|[2] Lâchage|Pour entrée ou sortie digitale. Le réglage par défaut est Entrée.|
-|29|Paramètre 5-13 E.dig-<br>it.born.29|[14] Jogging||
-|20|–|–|Borne commune pour les entrées digitales et potentiel de 0 V pour l’ali-<br>mentation 24 V.|
-|37|–|STO|Lorsque la fonctionnalité STO en option n’est pas utilisée, un cavalier<br>est nécessaire entre la borne 12 (ou 13) et la borne 37. Cela permet au|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par dé-faut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>12, 13</td><td>–</td><td>+24 V CC</td><td>Tension d’alimentation 24 V CC des entrées digitales et des transforma-teurs externes. Le courant de sortie maximal est de 200 mA pour toutes les charges de 24 V.</td></tr>
+<tr><td>18</td><td>Paramètre 5-10 E.dig-it.born.18</td><td>[8] Démarrage</td><td rowspan="4">Entrées digitales.</td></tr>
+<tr><td>19</td><td>Paramètre 5-11 E.dig-it.born.19</td><td>[10] Inversion</td></tr>
+<tr><td>32</td><td>Paramètre 5-14 E.dig-it.born.32</td><td>[0] Inactif</td></tr>
+<tr><td>33</td><td>Paramètre 5-15 E.dig-it.born.33</td><td>[0] Inactif</td></tr>
+<tr><td>27</td><td>Paramètre 5-12 E.dig-it.born.27</td><td>[2] Lâchage</td><td rowspan="2">Pour entrée ou sortie digitale. Le réglage par défaut est Entrée.</td></tr>
+<tr><td>29</td><td>Paramètre 5-13 E.dig-it.born.29</td><td>[14] Jogging</td></tr>
+<tr><td>20</td><td>–</td><td>–</td><td>Borne commune pour les entrées digitales et potentiel de 0 V pour l’ali-mentation 24 V.</td></tr>
+<tr><td>37</td><td>–</td><td>STO</td><td>Lorsque la fonctionnalité STO en option n’est pas utilisée, un cavalier est nécessaire entre la borne 12 (ou 13) et la borne 37. Cela permet au</td></tr>
+</table>
+</div>
 
 <span id="page-57"></span>
 
@@ -1523,20 +1547,26 @@ Toutes les bornes vers les câbles de commande sont à l’intérieur du variate
 
 ### Installation électrique
 
-|**Borne**|**Paramètre**|**Réglage par dé-**<br>**faut**|**Description**|
-|---|---|---|---|
-||||variateur de fonctionner avec les valeurs de programmation de prérég-<br>lage usine.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par dé-faut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td></td><td></td><td></td><td>variateur de fonctionner avec les valeurs de programmation de prérég-lage usine.</td></tr>
+</table>
+</div>
 
 **Tableau 12: Descriptions des bornes d’entrée/sortie analogique**
 
-|**Borne**|**Paramètre**|**Réglage par dé-**<br>**faut**|**Description**|
-|---|---|---|---|
-|39|–|–|Commun pour la sortie analogique.|
-|42|Paramètre 6-50 S.born.42|[0] Inactif|Sortie analogique programmable. 0-20 mA ou 4-20 mA à un maxi-<br>mum de 500 Ω.|
-|50|–|+10 V CC|Tension d’alimentation analogique de 10 V CC pour un potentio-<br>mètre ou une thermistance. 15 mA maximum.|
-|53|Groupe de paramètres 6-1*<br>Entrée ANA 1|Référence|Entrée analogique. Pour tension (V) ou courant (mA).|
-|54|Groupe de paramètres 6-2*<br>Entrée ANA 2|Signal de retour||
-|55|–|–|Commun pour l’entrée analogique.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par dé-faut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>39</td><td>–</td><td>–</td><td>Commun pour la sortie analogique.</td></tr>
+<tr><td>42</td><td>Paramètre 6-50 S.born.42</td><td>[0] Inactif</td><td>Sortie analogique programmable. 0-20 mA ou 4-20 mA à un maxi-mum de 500 Ω.</td></tr>
+<tr><td>50</td><td>–</td><td>+10 V CC</td><td>Tension d’alimentation analogique de 10 V CC pour un potentio-mètre ou une thermistance. 15 mA maximum.</td></tr>
+<tr><td>53</td><td>Groupe de paramètres 6-1* Entrée ANA 1</td><td>Référence</td><td rowspan="2">Entrée analogique. Pour tension (V) ou courant (mA).</td></tr>
+<tr><td>54</td><td>Groupe de paramètres 6-2* Entrée ANA 2</td><td>Signal de retour</td></tr>
+<tr><td>55</td><td>–</td><td>–</td><td>Commun pour l’entrée analogique.</td></tr>
+</table>
+</div>
 
 ## 5.11.4 Bornes de relais
 
@@ -1550,10 +1580,13 @@ Toutes les bornes vers les câbles de commande sont à l’intérieur du variate
 
 **Tableau 13: Descriptions des bornes de relais**
 
-|**Borne**|**Paramètre**|**Réglage par dé-**<br>**faut**|**Description**|
-|---|---|---|---|
-|01, 02, 03|Paramètre 5-40 Fonction re-<br>lais [0]|[0] Inactif|Sortie relais en forme de C. Pour tension CA ou CC et des charg-<br>es résistives ou inductives.|
-|04, 05, 06|Paramètre 5-40 Fonction re-<br>lais [1]|[0] Inactif||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par dé-faut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>01, 02, 03</td><td>Paramètre 5-40 Fonction re-lais [0]</td><td>[0] Inactif</td><td rowspan="2">Sortie relais en forme de C. Pour tension CA ou CC et des charg-es résistives ou inductives.</td></tr>
+<tr><td>04, 05, 06</td><td>Paramètre 5-40 Fonction re-lais [1]</td><td>[0] Inactif</td></tr>
+</table>
+</div>
 
 ## 5.11.5 Raccordement du câble de commande aux bornes de commande
 
@@ -1753,31 +1786,34 @@ Les bornes d’entrées analogiques 53 et 54 permettent de régler le signal d�
 
 **Tableau 14: Liste de vérification avant le démarrage**
 
-|**Inspecter**|✓<br>**Vérifier**|
-|---|---|
-|Moteur|Contrôler la continuité du moteur en mesurant les valeurs en ohms aux bornes U-V (96-97), V-W<br>(97-98) et W-U (98-96).|
-||Contrôler que la tension d’alimentation correspond bien à la tension du variateur et du moteur.|
-|Commutateurs|Vérifier que les paramètres du commutateur et du sectionneur sont réglés correctement.|
-|Équipement auxiliaire|Rechercher les équipements auxiliaires, commutateurs, sectionneurs ou fusibles d’entrée/disjonc-<br>teurs qui se trouvent du côté de la puissance d’entrée du variateur ou du côté sortie du moteur.<br>S’assurer qu’ils sont prêts pour une exploitation à plein régime.|
-||Vérifier la fonction et l’installation des capteurs utilisés pour transmettre un signal de retour au<br>variateur.|
-||Retirer les condensateurs de correction du facteur de puissance du moteur.|
-||Ajuster les bouchons de correction du facteur de puissance du côté réseau et s’assurer qu’ils sont<br>protégés par une self.|
-|Passage des câbles|Vérifier que tous les presse-étoupes sont bien serrés.|
-||Vérifier que les câbles moteur, les câbles de freinage (le cas échéant) et les câbles de commande<br>sont séparés, blindés ou placés dans 3 conduits métalliques distincts pour obtenir une isolation<br>des interférences haute fréquence.|
-|Câbles de commande|Rechercher d’éventuels fils cassés ou endommagés et des branchements desserrés.|
-||Vérifier que le câblage de commande est isolé du câblage forte puissance pour l’immunité au<br>bruit.|
-||Vérifier la source de tension des signaux si nécessaire.|
-||Utiliser un câble blindé ou une paire torsadée et vérifier que le blindage est correctement terminé.|
-|Câbles d’entrée/sortie|Rechercher d’éventuelles connexions desserrées.|
-||Vérifier que les câbles moteur et réseau passent par des conduits ou des câbles blindés séparés.|
-|Mise à la terre|Vérifier que les mises à la terre sont correctes, étanches et exemptes d’oxydation.|
-||La mise à la terre vers un conduit ou le montage du panneau arrière sur une surface métallique<br>n’est pas adaptée.|
-|Fusibles et disjoncteurs|Vérifier que les fusibles et les disjoncteurs sont adaptés.|
-||Vérifier que tous les fusibles sont correctement insérés et en bon état et que tous les disjoncteurs<br>(le cas échéant) sont en position ouverte.|
-|Refroidissement|Rechercher d’éventuels obstacles dans le circuit de débit d’air.|
-||Veiller à ce que le dégagement en haut et en bas du variateur soit adéquat pour assurer le débit<br>d’air à des fins de refroidissement. Voir la sectionCritères de refroidissement.|
-|Conditions ambiantes|Vérifier que les critères des conditions ambiantes sont respectés. Voir la sectionConditions am-<br>biantes.|
-|Intérieur du variateur|Vérifier que l’intérieur de l’unité est exempt de saletés, de particules métalliques, d’humidité et de<br>corrosion.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Inspecter</strong></td><td>✓</td><td><strong>Vériﬁer</strong></td></tr>
+<tr><td rowspan="2">Moteur</td><td></td><td>Contrôler la continuité du moteur en mesurant les valeurs en ohms aux bornes U-V (96-97), V-W (97-98) et W-U (98-96).</td></tr>
+<tr><td></td><td>Contrôler que la tension d’alimentation correspond bien à la tension du variateur et du moteur.</td></tr>
+<tr><td>Commutateurs</td><td></td><td>Vériﬁer que les paramètres du commutateur et du sectionneur sont réglés correctement.</td></tr>
+<tr><td rowspan="4">Équipement auxiliaire</td><td></td><td>Rechercher les équipements auxiliaires, commutateurs, sectionneurs ou fusibles d’entrée/disjonc-teurs qui se trouvent du côté de la puissance d’entrée du variateur ou du côté sortie du moteur. S’assurer qu’ils sont prêts pour une exploitation à plein régime.</td></tr>
+<tr><td></td><td>Vériﬁer la fonction et l’installation des capteurs utilisés pour transmettre un signal de retour au variateur.</td></tr>
+<tr><td></td><td>Retirer les condensateurs de correction du facteur de puissance du moteur.</td></tr>
+<tr><td></td><td>Ajuster les bouchons de correction du facteur de puissance du côté réseau et s’assurer qu’ils sont protégés par une self.</td></tr>
+<tr><td rowspan="2">Passage des câbles</td><td></td><td>Vériﬁer que tous les presse-étoupes sont bien serrés.</td></tr>
+<tr><td></td><td>Vériﬁer que les câbles moteur, les câbles de freinage (le cas échéant) et les câbles de commande sont séparés, blindés ou placés dans 3 conduits métalliques distincts pour obtenir une isolation des interférences haute fréquence.</td></tr>
+<tr><td rowspan="4">Câbles de commande</td><td></td><td>Rechercher d’éventuels ﬁls cassés ou endommagés et des branchements desserrés.</td></tr>
+<tr><td></td><td>Vériﬁer que le câblage de commande est isolé du câblage forte puissance pour l’immunité au bruit.</td></tr>
+<tr><td></td><td>Vériﬁer la source de tension des signaux si nécessaire.</td></tr>
+<tr><td></td><td>Utiliser un câble blindé ou une paire torsadée et vériﬁer que le blindage est correctement terminé.</td></tr>
+<tr><td rowspan="2">Câbles d’entrée/sortie</td><td></td><td>Rechercher d’éventuelles connexions desserrées.</td></tr>
+<tr><td></td><td>Vériﬁer que les câbles moteur et réseau passent par des conduits ou des câbles blindés séparés.</td></tr>
+<tr><td rowspan="2">Mise à la terre</td><td></td><td>Vériﬁer que les mises à la terre sont correctes, étanches et exemptes d’oxydation.</td></tr>
+<tr><td></td><td>La mise à la terre vers un conduit ou le montage du panneau arrière sur une surface métallique n’est pas adaptée.</td></tr>
+<tr><td rowspan="2">Fusibles et disjoncteurs</td><td></td><td>Vériﬁer que les fusibles et les disjoncteurs sont adaptés.</td></tr>
+<tr><td></td><td>Vériﬁer que tous les fusibles sont correctement insérés et en bon état et que tous les disjoncteurs (le cas échéant) sont en position ouverte.</td></tr>
+<tr><td rowspan="2">Refroidissement</td><td></td><td>Rechercher d’éventuels obstacles dans le circuit de débit d’air.</td></tr>
+<tr><td></td><td>Veiller à ce que le dégagement en haut et en bas du variateur soit adéquat pour assurer le débit d’air à des ﬁns de refroidissement. Voir la section Critères de refroidissement.</td></tr>
+<tr><td>Conditions ambiantes</td><td></td><td>Vériﬁer que les critères des conditions ambiantes sont respectés. Voir la section Conditions am-biantes.</td></tr>
+<tr><td>Intérieur du variateur</td><td></td><td>Vériﬁer que l’intérieur de l’unité est exempt de saletés, de particules métalliques, d’humidité et de corrosion.</td></tr>
+</table>
+</div>
 
 <span id="page-63"></span>
 
@@ -2212,27 +2248,33 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Tableau 19: Référence de vitesse analogique (courant)**
 
-||||||**Paramètres**<br>**Fonction**||**Réglage**|
-|---|---|---|---|---|---|---|---|
-|Drive|||e30bb927.11||Paramètre 6-12 Ech.min.I/born.53<br>Paramètre 6-13 Ech.max.I/born.53||4 mA*<br>20 mA*|
-|+10 V<br>A IN|53<br>50|+|||Paramètre 6-14 Val.ret./Réf.bas.born.53||0 Hz|
-|A IN|54||||Paramètre 6-15 Val.ret./Réf.haut.born. 53||50 Hz|
-|COM<br>A OUT|55<br>42|-<br>4-20mA|||* = valeur par défaut|||
-|COM|39||||**Remarques/commentaires :**|||
-|U - I|||||D IN 37 est une option.|||
-|A53||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="7">Drive e30bb927.11<br>+10 V 50<br>+<br>A IN 53<br>A IN 54<br>COM 55<br>-<br>A OUT 42 4-20mA<br>COM 39<br>U - I<br>A53</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 6-12 Ech.min.I/born.53</td><td>4 mA*</td></tr>
+<tr><td>Paramètre 6-13 Ech.max.I/born.53</td><td>20 mA*</td></tr>
+<tr><td>Paramètre 6-14 Val.ret./Réf.bas.born.53</td><td>0 Hz</td></tr>
+<tr><td>Paramètre 6-15 Val.ret./Réf.haut.born. 53</td><td>50 Hz</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 **Tableau 20: Référence de vitesse (à l’aide d’un potentiomètre manuel)**
 
-|||||**Paramètres**<br>**Fonction**||**Réglage**||
-|---|---|---|---|---|---|---|---|
-|Drive|||e30bb683.11|Paramètre 6-10 Ech.min.U/born.53<br>Paramètre 6-11 Ech.max.U/born.53||0.07 V* (0,07 V)<br>10 V*||
-|+10 V<br>A IN|50<br>53||≈ 5k Ω|Paramètre 6-14 Val.ret./Réf.bas.born.53||0 Hz||
-|A IN<br>COM|54<br>55|||Paramètre 6-15 Val.ret./Réf.haut.born. 53||50 Hz||
-|A OUT|42|||* = valeur par défaut||||
-|COM|39|||**Remarques/commentaires :**||||
-|U - I||||D IN 37 est une option.||||
-|A53||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="7">Drive e30bb683.11<br>+10 V 50<br>A IN 53 ≈ 5kΩ<br>A IN 54<br>COM 55<br>A OUT 42<br>COM 39<br>U - I<br>A53</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 6-10 Ech.min.U/born.53</td><td>0.07 V* (0,07 V)</td></tr>
+<tr><td>Paramètre 6-11 Ech.max.U/born.53</td><td>10 V*</td></tr>
+<tr><td>Paramètre 6-14 Val.ret./Réf.bas.born.53</td><td>0 Hz</td></tr>
+<tr><td>Paramètre 6-15 Val.ret./Réf.haut.born. 53</td><td>50 Hz</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 **Tableau 21: Accélération/décélération**
 
@@ -2273,42 +2315,33 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Tableau 23: Transducteur de retour de tension analogique (3 fils)**
 
-||Drive||||e30bb676.11|**Paramètres**<br>**Fonction**<br>Paramètre 6-20 Ech.min.U/born.54<br>Paramètre 6-21 Ech.max.U/born.54|**Réglage**<br>0.07 V* (0,07 V*)<br>10 V*|
-|---|---|---|---|---|---|---|---|
-|+24 V||12||||||
-|+24 V||13||||Paramètre 6-24 Val.ret./Réf.bas.born.54|0*|
-|D IN||18||||||
-|D IN||19||||Paramètre 6-25 Val.ret./Réf.haut.born. 54|50*|
-|COM||20||||||
-|D IN||27||||* = valeur par défaut||
-|D IN||29||||||
-|D IN||32||||**Remarques/commentaires :**||
-|D IN||33||||D IN 37 est une option.||
-|D IN||37||||||
-|+10 V<br>A IN||50<br>53|+|||||
-|A IN||54||||||
-|COM<br>A OUT||55<br>42|-|0-10 V||||
-|COM|U - I<br>A54|39||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="7">Drive e30bb676.11<br>+24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>+<br>A IN 53<br>A IN 54<br>COM 55<br>-<br>A OUT 42 0-10 V<br>COM 39<br>U - I<br>A54</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 6-20 Ech.min.U/born.54</td><td>0.07 V* (0,07 V*)</td></tr>
+<tr><td>Paramètre 6-21 Ech.max.U/born.54</td><td>10 V*</td></tr>
+<tr><td>Paramètre 6-24 Val.ret./Réf.bas.born.54</td><td>0*</td></tr>
+<tr><td>Paramètre 6-25 Val.ret./Réf.haut.born. 54</td><td>50*</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 **Tableau 24: Transducteur de retour de tension analogique (4 fils)**
 
-||Drive||||e30bb677.11|**Paramètres**<br>**Fonction**<br>Paramètre 6-20 Ech.min.U/born.54<br>Paramètre 6-21 Ech.max.U/born.54|**Réglage**<br>0.07 V* (0,07 V*)<br>10 V*|
-|---|---|---|---|---|---|---|---|
-|+24 V||12||||||
-|+24 V||13||||Paramètre 6-24 Val.ret./Réf.bas.born.54|0*|
-|D IN||18||||||
-|D IN||19||||Paramètre 6-25 Val.ret./Réf.haut.born. 54|50*|
-|COM||20||||||
-|D IN||27||||* = valeur par défaut||
-|D IN||29||||||
-|D IN||32||||**Remarques/commentaires :**||
-|D IN||33||||D IN 37 est une option.||
-|D IN||37||||||
-|+10 V<br>A IN||50<br>53|+|||||
-|A IN||54||||||
-|COM||55||||||
-|A OUT||42|-|||||
-|COM|U - I<br>A54|39||0-10 V||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="7">Drive e30bb677.11<br>+24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>+<br>A IN 53<br>A IN 54<br>COM 55<br>A OUT 42 -<br>COM 39 0-10 V<br>U - I<br>A54</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 6-20 Ech.min.U/born.54</td><td>0.07 V* (0,07 V*)</td></tr>
+<tr><td>Paramètre 6-21 Ech.max.U/born.54</td><td>10 V*</td></tr>
+<tr><td>Paramètre 6-24 Val.ret./Réf.bas.born.54</td><td>0*</td></tr>
+<tr><td>Paramètre 6-25 Val.ret./Réf.haut.born. 54</td><td>50*</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 <span id="page-74"></span>
 
@@ -2370,36 +2403,34 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Tableau 27: Autorisation de marche**
 
-||||**Paramètre**||
-|---|---|---|---|---|
-|||1|**Fonction**|**Réglage**|
-|Drive||bb684.1|Paramètre 5-10 E.digit.born.18|[8] Démarrage*|
-|24 V|12|e30|Paramètre 5-11 E.digit.born.19|[52] Run permissive (Autorisation de marche)|
-|+<br>+24 V<br>|13<br>||Paramètre 5-12 E.digit.born.27|[7] Verrouillage sécu.|
-|D IN<br>D IN|18<br>19||Paramètre 5-40 Fonction relais|[167] Start command act. (Ordre dém. actif)|
-|D IN<br>COM|20<br>27||* = valeur par défaut||
-|D IN<br>D IN<br>D IN|29<br>32<br>33||**Remarques/commentaires :**<br>D IN 37 est une option.||
-|D IN|37||||
-|+10 V|50||||
-|A IN|53||||
-|A IN|54||||
-|COM|55||||
-|A OUT<br>COM|42<br>39||||
-|R1|01<br>02<br>03||||
-|R2|04<br>05<br>06||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètre</strong></th></tr>
+<tr><td rowspan="7">Drive e30bb684.11<br>+24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>A IN 53<br>A IN 54<br>COM 55<br>A OUT 42<br>COM 39<br>01<br>R1 02<br>03<br>04<br>R2 05<br>06</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 5-10 E.digit.born.18</td><td>[8] Démarrage*</td></tr>
+<tr><td>Paramètre 5-11 E.digit.born.19</td><td>[52] Run permissive (Autorisation de marche)</td></tr>
+<tr><td>Paramètre 5-12 E.digit.born.27</td><td>[7] Verrouillage sécu.</td></tr>
+<tr><td>Paramètre 5-40 Fonction relais</td><td>[167] Start command act. (Ordre dém. actif)</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 ## 7.1.6 Configuration de câblage : Marche/arrêt
 
 **Tableau 28: Ordre de démarrage/arrêt avec option Safe Torque Off**
 
-||||**Paramètre**||
-|---|---|---|---|---|
-|||2|**Fonction**|**Réglage**|
-|Drive||bb802.1|Paramètre 5-10 E.digit.born.18|[Démarrage]*|
-|+24 V|12|e30|Paramètre 5-12 E.digit.born.27|[0] Inactif|
-|+24 V<br>|13<br>||Paramètre 5-19 Arrêt de sécurité borne 37|[1] Arrêt sécurité alarme|
-|D IN<br>D IN|18<br>19||* = valeur par défaut||
-|D IN<br>COM<br>D IN<br>D IN<br>D IN<br>D IN|20<br>27<br>29<br>32<br>33<br>37||**Remarques/commentaires :**<br>Si leparamètre 5-12 E.digit.born.27est réglé sur[<br>borne 27.<br>D IN 37 est une option.|0] Inactif, aucun cavalier n’est requis sur la|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètre</strong></th></tr>
+<tr><td rowspan="6">Drive e30bb802.12 +24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 5-10 E.digit.born.18</td><td>[Démarrage]*</td></tr>
+<tr><td>Paramètre 5-12 E.digit.born.27</td><td>[0] Inactif</td></tr>
+<tr><td>Paramètre 5-19 Arrêt de sécurité borne 37</td><td>[1] Arrêt sécurité alarme</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>Si le paramètre 5-12 E.digit.born.27 est réglé sur [0] Inactif, aucun cavalier n’est requis sur la borne 27.<br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 <span id="page-77"></span>
 
@@ -2445,46 +2476,43 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Tableau 30: Démarrage/arrêt avec inversion et 4 vitesses prédéfinies**
 
-|||||**Paramètres**<br>**Fonction**||**Réglage**|
-|---|---|---|---|---|---|---|
-|+24 V|Drive|12|e30bb934.11|Paramètre 5-10 E.digit.born.18<br>Paramètre 5-11 E.digit.born.19||[8] Démarrage<br>[10] Inversion*|
-|+24 V||13||Paramètre 5-12 E.digit.born.27||[0] Inactif|
-|D IN||18|||||
-|D IN||19||Paramètre 5-14 E.digit.born.32||[16] Réf prédéﬁnie bit 0|
-|COM||20|||||
-|D IN||27||Paramètre 5-15 E.digit.born.33||[17] Réf prédéﬁnie bit 1|
-|D IN||29|||||
-|D IN||32||Paramètre 3-10 Réf.prédéﬁnie||25% (25 %)|
-|D IN||33||Réf.prédéﬁnie 0<br>Réf.prédéﬁnie 1<br>Réf.prédéﬁnie 2||50% (50 %)<br>75% (75 %)<br>100% (100 %)|
-|+10 V||50||Réf.prédéﬁnie 3|||
-|A IN||53|||||
-|A IN||54||* = valeur par défaut|||
-|COM||55|||||
-|A OUT||42||**Remarques/commentaires :**|||
-|COM||39||D IN 37 est une option.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="9">Drive +24 V +24 V<br>D IN<br>D IN COM<br>D IN<br>D IN<br>D IN<br>D IN<br>+10 V<br>A IN<br>A IN COM<br>A OUT COM</td><td rowspan="9">e30bb934.11<br>12<br>13<br>18<br>19<br>20<br>27<br>29<br>32<br>33<br>50<br>53<br>54<br>55<br>42<br>39</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 5-10 E.digit.born.18</td><td>[8] Démarrage</td></tr>
+<tr><td>Paramètre 5-11 E.digit.born.19</td><td>[10] Inversion*</td></tr>
+<tr><td>Paramètre 5-12 E.digit.born.27</td><td>[0] Inactif</td></tr>
+<tr><td>Paramètre 5-14 E.digit.born.32</td><td>[16] Réf prédéﬁnie bit 0</td></tr>
+<tr><td>Paramètre 5-15 E.digit.born.33</td><td>[17] Réf prédéﬁnie bit 1</td></tr>
+<tr><td>Paramètre 3-10 Réf.prédéﬁnie<br>Réf.prédéﬁnie 0<br>Réf.prédéﬁnie 1<br>Réf.prédéﬁnie 2<br>Réf.prédéﬁnie 3</td><td>25% (25 %)<br>50% (50 %)<br>75% (75 %)<br>100% (100 %)</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>D IN 37 est une option.</td></tr>
+</table>
+</div>
 
 ## 7.1.7 Configuration de câblage : Réinitialisation d’alarme externe
 
 **Tableau 31: Réinitialisation d’alarme externe**
 
-||Drive||e30bb928.12|**Paramètre**<br>**Fonction**<br>Paramètre 5-11 E.digit.born.19<br>* = valeur par défaut|**Réglage**<br>[1] Réinitialisation alarme||
-|---|---|---|---|---|---|---|
-|+24 V||12|||||
-|+24 V||13||**Remarques/commentaires :**|||
-|D IN||18||D IN 37 est une option.|||
-|D IN||19|||||
-|COM||20|||||
-|D IN||27|||||
-|D IN||29|||||
-|D IN||32|||||
-|D IN||33|||||
-|D IN||37|||||
-|+10 V||50|||||
-|A IN||53|||||
-|A IN||54|||||
-|COM||55|||||
-|A OUT||42|||||
-|COM||39|||||
+||Drive||e30bb928.12|**Paramètre**<br>**Fonction**<br>Paramètre 5-11 E.digit.born.19<br>* = valeur par défaut|**Réglage**<br>[1] Réinitialisation alarme|
+|---|---|---|---|---|---|
+|+24 V||12||||
+|+24 V||13||**Remarques/commentaires :**||
+|D IN||18||D IN 37 est une option.||
+|D IN||19||||
+|COM||20||||
+|D IN||27||||
+|D IN||29||||
+|D IN||32||||
+|D IN||33||||
+|D IN||37||||
+|+10 V||50||||
+|A IN||53||||
+|A IN||54||||
+|COM||55||||
+|A OUT||42||||
+|COM||39||||
 
 <span id="page-79"></span>
 
@@ -2591,25 +2619,28 @@ Risque de blessures ou de dommages à l’équipement.
 
 **Tableau 35: Configuration de câblage pour une configuration de relais avec contrôle logique avancé**
 
-||||**Paramètres**||
-|---|---|---|---|---|
-||||**Fonction**|**Réglage**|
-|Drive||839.10|Paramètre 4-30 Fonction perte signal de retour moteur|[1] Avertissement|
-|||130BB|Paramètre 4-31 Erreur vitesse signal de retour moteur|100 RPM (100 tr/min)|
-|+24 V<br>+24 V|12<br>13||Paramètre 4-32 Fonction tempo. signal de retour moteur|5 s|
-|D IN<br>D IN|18<br>19||Paramètre 7-00 PID vit.source ret.|[2] MCB 102|
-|D IN<br>COM|20<br>27||Paramètre 17-11 Résolution (PPR)|1024*|
-|<br>D IN<br>|29<br>||Paramètre 13-00 Mode contr. log avancé|[1] Actif|
-|D IN<br>D IN|32<br>33||Paramètre 13-01 Événement de démarrage|[19] Avertissement|
-|D IN|37||Paramètre 13-02 Événement d’arrêt|[44] Touche Reset|
-|+10  V<br>A IN|50<br>53||Paramètre 13-10 Opérande comparateur|[21] N° avertiss.|
-|A IN<br>COM|54<br>55||Paramètre 13-11 Opérateur comparateur|[1] ≈ (égal)*|
-|A OUT<br>COM|42<br>39||Paramètre 13-12 Valeur comparateur|90|
-||||Paramètre 13-51 Événement contr. log avancé|[22] Comparateur 0|
-|R 1|01<br>02||Paramètre 13-52 Action contr. logique avancé|[32] Déf. sort. dig. A bas|
-||03||Paramètre 5-40 Fonction relais|[80] Sortie digitale A|
-|R 2|04<br>05||* = valeur par défaut||
-||06||**Remarques/commentaires :**<br>Si la limite dans le dispositif de surveillance de signal de<br>Surv. codeurapparaît. Le SLC surveille l’avertissement 90,<br>1 est déclenché. L’équipement externe peut nécessiter u<br>tour redescend sous la limite en moins de 5 s, le variate<br>ment disparaît. Réinitialiser le relais 1 en appuyant sur [|retour est dépassée, l’avertissement 90,<br>Surv. codeuret, s’il devient VRAI, le relais<br>n entretien. Si l’erreur de signal de re-<br>ur continue à fonctionner et l’avertisse-<br>Reset] sur le LCP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="17">Drive 130BB839.10 +24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>A IN 53<br>A IN 54<br>COM 55<br>A OUT 42<br>COM 39<br>01<br>R 1 02<br>03<br>04<br>R 2 05<br>06</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramètre 4-30 Fonction perte signal de retour moteur</td><td>[1] Avertissement</td></tr>
+<tr><td>Paramètre 4-31 Erreur vitesse signal de retour moteur</td><td>100 RPM (100 tr/min)</td></tr>
+<tr><td>Paramètre 4-32 Fonction tempo. signal de retour moteur</td><td>5 s</td></tr>
+<tr><td>Paramètre 7-00 PID vit.source ret.</td><td>[2] MCB 102</td></tr>
+<tr><td>Paramètre 17-11 Résolution (PPR)</td><td>1024*</td></tr>
+<tr><td>Paramètre 13-00 Mode contr. log avancé</td><td>[1] Actif</td></tr>
+<tr><td>Paramètre 13-01 Événement de démarrage</td><td>[19] Avertissement</td></tr>
+<tr><td>Paramètre 13-02 Événement d’arrêt</td><td>[44] Touche Reset</td></tr>
+<tr><td>Paramètre 13-10 Opérande comparateur</td><td>[21] N° avertiss.</td></tr>
+<tr><td>Paramètre 13-11 Opérateur comparateur</td><td>[1] ≈ (égal)*</td></tr>
+<tr><td>Paramètre 13-12 Valeur comparateur</td><td>90</td></tr>
+<tr><td>Paramètre 13-51 Événement contr. log avancé</td><td>[22] Comparateur 0</td></tr>
+<tr><td>Paramètre 13-52 Action contr. logique avancé</td><td>[32] Déf. sort. dig. A bas</td></tr>
+<tr><td>Paramètre 5-40 Fonction relais</td><td>[80] Sortie digitale A</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>Si la limite dans le dispositif de surveillance de signal de retour est dépassée, l’avertissement 90, Surv. codeur apparaît. Le SLC surveille l’avertissement 90, Surv. codeur et, s’il devient VRAI, le relais 1 est déclenché. L’équipement externe peut nécessiter un entretien. Si l’erreur de signal de re-tour redescend sous la limite en moins de 5 s, le variateur continue à fonctionner et l’avertisse-ment disparaît. Réinitialiser le relais 1 en appuyant sur [Reset] sur le LCP.</td></tr>
+</table>
+</div>
 
 ## 7.1.12 Configuration de câblage pour une pompe submersible
 
@@ -2670,26 +2701,32 @@ Paramètre 1-29 Adaptation auto. au moteur (AMA) = [2] AMA activée réduite
 
 **Tableau 37: Exemple de réglages de la pompe submersible**
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|Paramètre 3-02 Référence minimale|L’unité de référence minimale correspond à l’unité auparamètre 20-12 Unité réf-<br>érence/retour|
-|Paramètre 3-03 Réf. max.|L’unité de référence maximale correspond à l’unité auparamètre 20-12 Unité<br>référence/retour|
-|Paramètre 3-84 Tps rampe initial|(2 s)|
-|Paramètre 3-88 Tps de rampe final|(2 s)|
-|Paramètre 3-41 Temps d’accél. rampe 1|(8 s selon la taille)|
-|Paramètre 3-42 Temps décél. rampe 1|(8 s selon la taille)|
-|Paramètre 4-11 Vit. mot., limite infér. [tr/min]|(30 Hz)|
-|Paramètre 4-13 Vit. mot., limite supér. [tr/min]|(50/60 Hz)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramètre 3-02 Référence minimale</td><td>L’unité de référence minimale correspond à l’unité au paramètre 20-12 Unité réf-érence/retour</td></tr>
+<tr><td>Paramètre 3-03 Réf. max.</td><td>L’unité de référence maximale correspond à l’unité au paramètre 20-12 Unité référence/retour</td></tr>
+<tr><td>Paramètre 3-84 Tps rampe initial</td><td>(2 s)</td></tr>
+<tr><td>Paramètre 3-88 Tps de rampe ﬁnal</td><td>(2 s)</td></tr>
+<tr><td>Paramètre 3-41 Temps d’accél. rampe 1</td><td>(8 s selon la taille)</td></tr>
+<tr><td>Paramètre 3-42 Temps décél. rampe 1</td><td>(8 s selon la taille)</td></tr>
+<tr><td>Paramètre 4-11 Vit. mot., limite infér. [tr/min]</td><td>(30 Hz)</td></tr>
+<tr><td>Paramètre 4-13 Vit. mot., limite supér. [tr/min]</td><td>(50/60 Hz)</td></tr>
+</table>
+</div>
 
 Pour définir les réglages du signal de retour du contrôleur du PID, utiliser l’assistant Boucle fermée dans Quick Menu (Menu rapide), Régl. fonction.
 
 **Tableau 38: Exemple de réglages du mode de remplissage des tuyaux**
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|Paramètre 29-00 Pipe Fill Enable (Activer rempliss. tuyau)|Désactivé|
-|Paramètre 29-04 Pipe Fill Rate (Taux remplissage tuyau)|(unités de retour)|
-|Paramètre 29-05 Filled Setpoint (Consigne de remplissage)|(unités de retour)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramètre 29-00 Pipe Fill Enable (Activer rempliss. tuyau)</td><td>Désactivé</td></tr>
+<tr><td>Paramètre 29-04 Pipe Fill Rate (Taux remplissage tuyau)</td><td>(unités de retour)</td></tr>
+<tr><td>Paramètre 29-05 Filled Setpoint (Consigne de remplissage)</td><td>(unités de retour)</td></tr>
+</table>
+</div>
 
 Performance
 
@@ -2821,45 +2858,53 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 
 ### Manuel d’utilisation
 
-|1<br>Mode d’exploitation. Se reporter au<br>8.3.2 Messages<br>d’état–Mode d’exploitation.|3<br>État d’exploitation. Se reporter au<br>8.3.4 Messages<br>d’état–État d’exploitation.|
-|---|---|
-|2<br>Emplacement de la référence. Se reporter au<br>8.3.3<br>Messages d’état–Emplacement de la référence.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1 Mode d’exploitation. Se reporter au 8.3.2 Messages d’état – Mode d’exploitation.<br>2 Emplacement de la référence. Se reporter au 8.3.3 Messages d’état – Emplacement de la référence.</td><td>3 État d’exploitation. Se reporter au 8.3.4 Messages d’état – État d’exploitation.</td></tr>
+</table>
+</div>
 
 ## 8.3.2 Messages d’état – Mode d’exploitation
 
 **Tableau 39: Mode d’exploitation**
 
-|**Mode d’ex-**<br>**ploitation**|**Description**|
-|---|---|
-|Off|Le variateur ne réagit à aucun signal de commande jusqu’à ce que l’on appuie sur [Auto On] ou [Hand On].|
-|Auto|Le variateur nécessite des ordres externes pour réaliser les fonctions. Les ordres de démarrage/arrêt sont envoyés<br>via les bornes de commande et/ou la communication série.|
-|Hand|Les touches de navigation sur le LCP peuvent servir à commander le variateur. Les ordres d’arrêt, les réinitialisa-<br>tions, l’inversion, le freinage CC et d’autres signaux appliqués aux bornes de commande peuvent annuler la com-<br>mande locale.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Mode d’ex-ploitation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Oﬀ</td><td>Le variateur ne réagit à aucun signal de commande jusqu’à ce que l’on appuie sur [Auto On] ou [Hand On].</td></tr>
+<tr><td>Auto</td><td>Le variateur nécessite des ordres externes pour réaliser les fonctions. Les ordres de démarrage/arrêt sont envoyés via les bornes de commande et/ou la communication série.</td></tr>
+<tr><td>Hand</td><td>Les touches de navigation sur le LCP peuvent servir à commander le variateur. Les ordres d’arrêt, les réinitialisa-tions, l’inversion, le freinage CC et d’autres signaux appliqués aux bornes de commande peuvent annuler la com-mande locale.</td></tr>
+</table>
+</div>
 
 ## 8.3.3 Messages d’état – Emplacement de la référence
 
 **Tableau 40: Emplacement de la référence**
 
-|**Emplacement de la référence**|**Description**|
-|---|---|
-|À distance|La référence de vitesse est fournie par :|
-||•<br>des signaux externes ;|
-||•<br>la communication série ;|
-||•<br>des références prédéfinies internes.|
-|Local|Le variateur utilise les valeurs de référence du LCP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Emplacement de la référence</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>À distance</td><td>La référence de vitesse est fournie par :<br>• des signaux externes ;<br>• la communication série ;<br>• des références prédéﬁnies internes.</td></tr>
+<tr><td>Local</td><td>Le variateur utilise les valeurs de référence du LCP.</td></tr>
+</table>
+</div>
 
 ## 8.3.4 Messages d’état – État d’exploitation
 
 **Tableau 41: État d’exploitation**
 
-|**État d’exploi-**<br>**tation**|**Description**|
-|---|---|
-|Freinage CA|Le freinage CA a été sélectionné auparamètre 2-10 Fonction Frein et Surtension. Le freinage CA surmagnétise le<br>moteur pour obtenir un ralentissement contrôlé.|
-|Fin AMA OK|L’adaptation automatique au moteur (AMA) a été menée avec succès.|
-|AMA prêt|L’AMA est prête à commencer. Pour commencer, appuyer sur [Hand On].|
-|AMA active|Le processus d’AMA est en cours.|
-|Freinage|Le hacheur de freinage est en fonctionnement. La résistance de freinage absorbe l’énergie génératrice.|
-|Freinage<br>max.|Le hacheur de freinage est en fonctionnement. La limite de puissance pour la résistance de freinage définie au<br>paramètre 2-12 P. kW Frein Res.est atteinte.|
-|Roue libre|•<br>•<br>[2] Lâchagea été sélectionné comme fonction d’une entrée digitale (groupe de paramètres 5-1* Entrées digi-<br>tales). La borne correspondante n’est pas raccordée.<br>Roue libre activée via la communication série.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État d’exploi-tation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Freinage CA</td><td>Le freinage CA a été sélectionné au paramètre 2-10 Fonction Frein et Surtension. Le freinage CA surmagnétise le moteur pour obtenir un ralentissement contrôlé.</td></tr>
+<tr><td>Fin AMA OK</td><td>L’adaptation automatique au moteur (AMA) a été menée avec succès.</td></tr>
+<tr><td>AMA prêt</td><td>L’AMA est prête à commencer. Pour commencer, appuyer sur [Hand On].</td></tr>
+<tr><td>AMA active</td><td>Le processus d’AMA est en cours.</td></tr>
+<tr><td>Freinage</td><td>Le hacheur de freinage est en fonctionnement. La résistance de freinage absorbe l’énergie génératrice.</td></tr>
+<tr><td>Freinage max.</td><td>Le hacheur de freinage est en fonctionnement. La limite de puissance pour la résistance de freinage déﬁnie au paramètre 2-12 P. kW Frein Res. est atteinte.</td></tr>
+<tr><td>Roue libre</td><td>• [2] Lâchage a été sélectionné comme fonction d’une entrée digitale (groupe de paramètres 5-1* Entrées digi-tales). La borne correspondante n’est pas raccordée.<br>• Roue libre activée via la communication série.</td></tr>
+</table>
+</div>
 
 <span id="page-90"></span>
 
@@ -2867,22 +2912,25 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 
 ### Manuel d’utilisation
 
-|**État d’exploi-**<br>**tation**|**Description**|
-|---|---|
-|Décélération<br>ctrlée|•<br>•<br>[1] Décélération ctrléea été sélectionné auparamètre 14-10 Panne secteur.<br>La tension réseau est inférieure à la valeur réglée auparamètre 14-11 Tension secteur si panne secteur.<br>Le variateur fait décélérer le moteur de manière contrôlée.|
-|Courant haut|Le courant de sortie du variateur est au-dessus de la limite définie auparamètre 4-51 Avertis. courant haut.|
-|Courant bas|Le courant de sortie du variateur est en dessous de la limite définie auparamètre 4-52 Avertis. vitesse basse.|
-|Maintien CC|Maintien-CC est sélectionné auparamètre 1-80 Fonction à l'arrêtet un ordre d’arrêt est actif. Le moteur est main-<br>tenu par un courant CC réglé auparamètre 2-00 I maintien CC.|
-|Arrêt inj.CC|•<br>•<br>•<br>Le moteur est maintenu par un courant CC (paramètre 2-01 Courant frein CCpendant un temps spécifié (paramè-<br>tre 2-02 Temps frein CC).<br>Le freinage CC est activé auparamètre 2-03 Vitesse frein CC [tr/min]et un ordre d’arrêt est actif.<br>DC brake (inverse) (Frein CC (NF)) est sélectionné comme fonction pour une entrée digitale (groupe de para-<br>mètres 5-1* Entrées digitales). La borne correspondante n’est pas active.<br>Le freinage CC est activé via la communication série.|
-|Signal de re-<br>tour haut|La somme de tous les signaux de retour actifs est supérieure à la limite de signal de retour définie auparamètre<br>4-57 Avertis.retour haut.|
-|Signal de re-<br>tour bas|La somme de tous les signaux de retour actifs est inférieure à la limite de signal de retour définie auparamètre<br>4-56 Avertis.retour bas.|
-|Gel sortie|•<br>•<br>La référence distante est active et maintient la vitesse actuelle.<br>[20] Gel sortiea été sélectionné comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées<br>digitales). La borne correspondante est active. La commande de vitesse n’est possible que via les fonctions<br>de borne Accélération et Décélération.<br>La rampe de maintien est activée via la communication série.|
-|Demande gel<br>sortie|Un ordre de gel sortie a été donné, mais le moteur reste arrêté jusqu’à la réception d’un signal d’autorisation de<br>marche.|
-|Gel référence|[19] Gel référencea été sélectionné comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées<br>digitales). La borne correspondante est active. Le variateur enregistre la référence effective. Le changement de<br>référence n’est possible que via les fonctions de borne Accélération et Décélération.|
-|Demande de<br>jogging|Un ordre de jogging a été donné, mais le moteur reste arrêté jusqu’à la réception d’un signal d’autorisation de<br>marche via une entrée digitale.|
-|Jogging|•<br>•<br>•<br>Le moteur fonctionne selon la programmation duparamètre 3-19 Fréq.Jog. [tr/min].<br>[14] Jogginga été sélectionné comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées<br>digitales). La borne correspondante (p. ex. borne 29) est active.<br>La fonction Jogging est activée via la communication série.<br>La fonction Jogging a été sélectionnée en tant que réaction pour une fonction de surveillance (p. ex. Pas de<br>signal). La fonction de surveillance est active.|
-|Test moteur|Auparamètre 1-80 Fonction à l’arrêt, [2] Test moteura été sélectionné. Un ordre d’arrêt est actif. Pour s’assurer<br>qu’un moteur est connecté au variateur, un courant de test permanent est appliqué au moteur.|
-|Contrôle de<br>surtension<br>OVC|Le contrôle de surtension est activé par[2] Activéauparamètre 2-17 Contrôle Surtension. Le moteur raccordé four-<br>nit une énergie génératrice au variateur. Le contrôle de surtension ajuste le rapport V/Hz pour faire tourner le<br>moteur en mode contrôlé et pour empêcher le variateur de s’arrêter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État d’exploi-tation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Décélération ctrlée</td><td>[1] Décélération ctrlée a été sélectionné au paramètre 14-10 Panne secteur.<br>• La tension réseau est inférieure à la valeur réglée au paramètre 14-11 Tension secteur si panne secteur.<br>• Le variateur fait décélérer le moteur de manière contrôlée.</td></tr>
+<tr><td>Courant haut</td><td>Le courant de sortie du variateur est au-dessus de la limite déﬁnie au paramètre 4-51 Avertis. courant haut.</td></tr>
+<tr><td>Courant bas</td><td>Le courant de sortie du variateur est en dessous de la limite déﬁnie au paramètre 4-52 Avertis. vitesse basse.</td></tr>
+<tr><td>Maintien CC</td><td>Maintien-CC est sélectionné au paramètre 1-80 Fonction à l'arrêt et un ordre d’arrêt est actif. Le moteur est main-tenu par un courant CC réglé au paramètre 2-00 I maintien CC.</td></tr>
+<tr><td>Arrêt inj.CC</td><td>Le moteur est maintenu par un courant CC (paramètre 2-01 Courant frein CC pendant un temps spéciﬁé (paramè-tre 2-02 Temps frein CC).<br>• Le freinage CC est activé au paramètre 2-03 Vitesse frein CC [tr/min] et un ordre d’arrêt est actif.<br>• DC brake (inverse) (Frein CC (NF)) est sélectionné comme fonction pour une entrée digitale (groupe de para-mètres 5-1* Entrées digitales). La borne correspondante n’est pas active.<br>• Le freinage CC est activé via la communication série.</td></tr>
+<tr><td>Signal de re-tour haut</td><td>La somme de tous les signaux de retour actifs est supérieure à la limite de signal de retour déﬁnie au paramètre 4-57 Avertis.retour haut.</td></tr>
+<tr><td>Signal de re-tour bas</td><td>La somme de tous les signaux de retour actifs est inférieure à la limite de signal de retour déﬁnie au paramètre 4-56 Avertis.retour bas.</td></tr>
+<tr><td>Gel sortie</td><td>La référence distante est active et maintient la vitesse actuelle.<br>• [20] Gel sortie a été sélectionné comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante est active. La commande de vitesse n’est possible que via les fonctions de borne Accélération et Décélération.<br>• La rampe de maintien est activée via la communication série.</td></tr>
+<tr><td>Demande gel sortie</td><td>Un ordre de gel sortie a été donné, mais le moteur reste arrêté jusqu’à la réception d’un signal d’autorisation de marche.</td></tr>
+<tr><td>Gel référence</td><td>[19] Gel référence a été sélectionné comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante est active. Le variateur enregistre la référence eﬀective. Le changement de référence n’est possible que via les fonctions de borne Accélération et Décélération.</td></tr>
+<tr><td>Demande de jogging</td><td>Un ordre de jogging a été donné, mais le moteur reste arrêté jusqu’à la réception d’un signal d’autorisation de marche via une entrée digitale.</td></tr>
+<tr><td>Jogging</td><td>Le moteur fonctionne selon la programmation du paramètre 3-19 Fréq.Jog. [tr/min].<br>• [14] Jogging a été sélectionné comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrées digitales). La borne correspondante (p. ex. borne 29) est active.<br>• La fonction Jogging est activée via la communication série.<br>• La fonction Jogging a été sélectionnée en tant que réaction pour une fonction de surveillance (p. ex. Pas de signal). La fonction de surveillance est active.</td></tr>
+<tr><td>Test moteur</td><td>Au paramètre 1-80 Fonction à l’arrêt, [2] Test moteur a été sélectionné. Un ordre d’arrêt est actif. Pour s’assurer qu’un moteur est connecté au variateur, un courant de test permanent est appliqué au moteur.</td></tr>
+<tr><td>Contrôle de surtension OVC</td><td>Le contrôle de surtension est activé par [2] Activé au paramètre 2-17 Contrôle Surtension. Le moteur raccordé four-nit une énergie génératrice au variateur. Le contrôle de surtension ajuste le rapport V/Hz pour faire tourner le moteur en mode contrôlé et pour empêcher le variateur de s’arrêter.</td></tr>
+</table>
+</div>
 
 <span id="page-91"></span>
 
@@ -2890,25 +2938,28 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 
 ### Manuel d’utilisation
 
-|**État d’exploi-**<br>**tation**|**Description**|
-|---|---|
-|Module de<br>puissance<br>hors tension|(Uniquement pour les variateurs avec alimentation externe 24 V installée). L’alimentation réseau du variateur est<br>coupée, mais la carte de commande est alimentée par l’alimentation 24 V externe.|
-|Mode pro-<br>tect.|•<br>•<br>•<br>Le mode de protection est actif. L’unité a détecté un état critique (surcourant ou surtension).<br>Pour éviter un arrêt, la fréquence de commutation est réduite à 1,5 kHz si leparamètre 14-55 Filtre de sortie<br>est réglé sur[2] Filtre sinus fixe. Sinon, la fréquence de commutation est réduite à 1,0 kHz.<br>Si cela est possible, le mode de protection se termine après environ 10 s.<br>Le mode de protection peut être restreint auparamètre 14-26 Temps en U limit..|
-|Arrêt rapide|•<br>•<br>Le moteur décélère en utilisant leparamètre 3-81 Temps rampe arrêt rapide.<br>[4] Quick stop inverse(Arrêt rapide NF) a été sélectionné comme fonction pour une entrée digitale (groupe de<br>paramètres 5-1* Entrée digitales). La borne correspondante n’est pas active.<br>La fonction d’arrêt rapide a été activée via la communication série.|
-|Marche<br>rampe|Le moteur accélère/décélère à l’aide de la rampe d’accélération/décélération active. La référence, une valeur lim-<br>ite ou un arrêt n’a pas encore été atteint.|
-|Réf. haute|La somme de toutes les références actives est supérieure à la limite de référence définie auparamètre 4-55 Aver-<br>tis. référence haute.|
-|Réf. basse|La somme de toutes les références actives est inférieure à la limite de référence définie auparamètre 4-54 Avertis.<br>référence basse.|
-|F.sur réf|Le variateur fonctionne dans la plage de référence. La valeur du signal de retour correspond à la valeur de con-<br>signe.|
-|Demande de<br>fct|Un ordre de démarrage a été donné, mais le moteur est arrêté jusqu’à la réception d’un signal d’autorisation de<br>marche via une entrée digitale.|
-|Fonctionne-<br>ment|Le variateur entraîne le moteur.|
-|Mode veille|La fonction d’économie d’énergie est activée. Cela signifie que le moteur est actuellement arrêté, mais qu’il redé-<br>marrera automatiquement lorsque nécessaire.|
-|Vit. haute|La vitesse du moteur est supérieure à la valeur définie auparamètre 4-53 Avertis. vitesse haute.|
-|Vit. basse|La vitesse du moteur est inférieure à la valeur définie auparamètre 4-52 Avertis. vitesse basse.|
-|En attente|En mode Auto On, le variateur démarre le moteur avec un signal de démarrage via une entrée digitale ou la com-<br>munication série.|
-|Retard dé-<br>mar.|Auparamètre 1-71 Retard démar., une temporisation pour le démarrage est définie. Un ordre de démarrage est<br>activé et le moteur démarre une fois que la temporisation du démarrage expire.|
-|Démar. av./ar.|[12] Marche sens hor.et[13] Marche sens antihor.ont été sélectionnés comme fonctions pour 2 entrées digitales<br>différentes (groupe de paramètres 5-1* Entrées digitales). Le moteur démarre en avant ou en arrière selon la borne<br>correspondante qui est activée.|
-|Arrêt|•<br>•<br>•<br>Le variateur a reçu un ordre d’arrêt de l’un des éléments suivants :<br>LCP ;<br>entrée digitale ;<br>la communication série ;|
-|Alarme|Une alarme s’est produite et le moteur est arrêté. Une fois que la cause de l’alarme est éliminée, réinitialiser le<br>variateur de l’une des manières suivantes :|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État d’exploi-tation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Module de puissance hors tension</td><td>(Uniquement pour les variateurs avec alimentation externe 24 V installée). L’alimentation réseau du variateur est coupée, mais la carte de commande est alimentée par l’alimentation 24 V externe.</td></tr>
+<tr><td>Mode pro-tect.</td><td>Le mode de protection est actif. L’unité a détecté un état critique (surcourant ou surtension).<br>• Pour éviter un arrêt, la fréquence de commutation est réduite à 1,5 kHz si le paramètre 14-55 Filtre de sortie est réglé sur [2] Filtre sinus ﬁxe. Sinon, la fréquence de commutation est réduite à 1,0 kHz.<br>• Si cela est possible, le mode de protection se termine après environ 10 s.<br>• Le mode de protection peut être restreint au paramètre 14-26 Temps en U limit..</td></tr>
+<tr><td>Arrêt rapide</td><td>Le moteur décélère en utilisant le paramètre 3-81 Temps rampe arrêt rapide.<br>• [4] Quick stop inverse (Arrêt rapide NF) a été sélectionné comme fonction pour une entrée digitale (groupe de paramètres 5-1* Entrée digitales). La borne correspondante n’est pas active.<br>• La fonction d’arrêt rapide a été activée via la communication série.</td></tr>
+<tr><td>Marche rampe</td><td>Le moteur accélère/décélère à l’aide de la rampe d’accélération/décélération active. La référence, une valeur lim-ite ou un arrêt n’a pas encore été atteint.</td></tr>
+<tr><td>Réf. haute</td><td>La somme de toutes les références actives est supérieure à la limite de référence déﬁnie au paramètre 4-55 Aver-tis. référence haute.</td></tr>
+<tr><td>Réf. basse</td><td>La somme de toutes les références actives est inférieure à la limite de référence déﬁnie au paramètre 4-54 Avertis. référence basse.</td></tr>
+<tr><td>F.sur réf</td><td>Le variateur fonctionne dans la plage de référence. La valeur du signal de retour correspond à la valeur de con-signe.</td></tr>
+<tr><td>Demande de fct</td><td>Un ordre de démarrage a été donné, mais le moteur est arrêté jusqu’à la réception d’un signal d’autorisation de marche via une entrée digitale.</td></tr>
+<tr><td>Fonctionne-ment</td><td>Le variateur entraîne le moteur.</td></tr>
+<tr><td>Mode veille</td><td>La fonction d’économie d’énergie est activée. Cela signiﬁe que le moteur est actuellement arrêté, mais qu’il redé-marrera automatiquement lorsque nécessaire.</td></tr>
+<tr><td>Vit. haute</td><td>La vitesse du moteur est supérieure à la valeur déﬁnie au paramètre 4-53 Avertis. vitesse haute.</td></tr>
+<tr><td>Vit. basse</td><td>La vitesse du moteur est inférieure à la valeur déﬁnie au paramètre 4-52 Avertis. vitesse basse.</td></tr>
+<tr><td>En attente</td><td>En mode Auto On, le variateur démarre le moteur avec un signal de démarrage via une entrée digitale ou la com-munication série.</td></tr>
+<tr><td>Retard dé-mar.</td><td>Au paramètre 1-71 Retard démar., une temporisation pour le démarrage est déﬁnie. Un ordre de démarrage est activé et le moteur démarre une fois que la temporisation du démarrage expire.</td></tr>
+<tr><td>Démar. av./ar.</td><td>[12] Marche sens hor. et [13] Marche sens antihor. ont été sélectionnés comme fonctions pour 2 entrées digitales diﬀérentes (groupe de paramètres 5-1* Entrées digitales). Le moteur démarre en avant ou en arrière selon la borne correspondante qui est activée.</td></tr>
+<tr><td>Arrêt</td><td>Le variateur a reçu un ordre d’arrêt de l’un des éléments suivants :<br>• LCP ;<br>• entrée digitale ;<br>• la communication série ;</td></tr>
+<tr><td>Alarme</td><td>Une alarme s’est produite et le moteur est arrêté. Une fois que la cause de l’alarme est éliminée, réinitialiser le variateur de l’une des manières suivantes :</td></tr>
+</table>
+</div>
 
 <span id="page-92"></span>
 
@@ -2916,15 +2967,13 @@ Lorsque le variateur est en mode d’état, les messages d’état apparaissent 
 
 ### Manuel d’utilisation
 
-|**État d’exploi-**<br>**tation**|**Description**|
-|---|---|
-||•<br>en appuyant sur [Reset] ;|
-||•<br>à distance par les bornes de commande ;|
-||•<br>via la communication série.|
-|Alarme verr.|Une alarme s’est produite et le moteur est arrêté. Une fois que la cause de l’alarme est éliminée, le variateur de<br>fréquence doit être éteint puis rallumé. Réinitialiser le variateur manuellement de l’une des manières suivantes :|
-||•<br>en appuyant sur [Reset] ;|
-||•<br>à distance par les bornes de commande ;|
-||•<br>via la communication série.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État d’exploi-tation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td></td><td>• en appuyant sur [Reset] ;<br>• à distance par les bornes de commande ;<br>• via la communication série.</td></tr>
+<tr><td>Alarme verr.</td><td>Une alarme s’est produite et le moteur est arrêté. Une fois que la cause de l’alarme est éliminée, le variateur de fréquence doit être éteint puis rallumé. Réinitialiser le variateur manuellement de l’une des manières suivantes :<br>• en appuyant sur [Reset] ;<br>• à distance par les bornes de commande ;<br>• via la communication série.</td></tr>
+</table>
+</div>
 
 ## 8.4 Avertissements et alarmes
 
@@ -2970,11 +3019,14 @@ Lorsqu’un défaut se déclenche, le LCP indique le type de défaut (alarme, av
 
 **Tableau 42: Types de défaut**
 
-|**Type de défaut**|**Voyant d’avertissement**|**Voyant d’alarme**|
-|---|---|---|
-|Avertissement|Allumé|Éteint|
-|Alarme|Éteint|Allumé (clignotant)|
-|Alarme verr.|Allumé|Allumé (clignotant)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de défaut</strong></th><th><strong>Voyant d’avertissement</strong></th><th><strong>Voyant d’alarme</strong></th></tr>
+<tr><td>Avertissement</td><td>Allumé</td><td>Éteint</td></tr>
+<tr><td>Alarme</td><td>Éteint</td><td>Allumé (clignotant)</td></tr>
+<tr><td>Alarme verr.</td><td>Allumé</td><td>Allumé (clignotant)</td></tr>
+</table>
+</div>
 
 **Illustration 51: Exemple d’alarme**
 
@@ -3458,16 +3510,19 @@ Il peut être nécessaire de contacter le fournisseur Danfoss ou le service tech
 
 **Tableau 43: Codes d’erreur interne**
 
-|**Numéro**|**Texte**|
-|---|---|
-|0|Impossible d’initialiser le port série. Contacter le fournisseur Danfoss ou le service technique Danfoss .|
-|256-258|Les données EEPROM de puissance sont incorrectes ou obsolètes. Remplacer la carte de puissance.|
-|512-519|Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .|
-|783|Valeur du paramètre hors limites min./max.|
-|1024-1284|Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .|
-|1299|Logiciel option A trop ancien.|
-|1300|Logiciel option B trop ancien.|
-|1302|Logiciel option C1 trop ancien.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Texte</strong></th></tr>
+<tr><td>0</td><td>Impossible d’initialiser le port série. Contacter le fournisseur Danfoss ou le service technique Danfoss .</td></tr>
+<tr><td>256-258</td><td>Les données EEPROM de puissance sont incorrectes ou obsolètes. Remplacer la carte de puissance.</td></tr>
+<tr><td>512-519</td><td>Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .</td></tr>
+<tr><td>783</td><td>Valeur du paramètre hors limites min./max.</td></tr>
+<tr><td>1024-1284</td><td>Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .</td></tr>
+<tr><td>1299</td><td>Logiciel option A trop ancien.</td></tr>
+<tr><td>1300</td><td>Logiciel option B trop ancien.</td></tr>
+<tr><td>1302</td><td>Logiciel option C1 trop ancien.</td></tr>
+</table>
+</div>
 
 <span id="page-100"></span>
 
@@ -3475,27 +3530,30 @@ Il peut être nécessaire de contacter le fournisseur Danfoss ou le service tech
 
 ### Manuel d’utilisation
 
-|**Numéro**|**Texte**|
-|---|---|
-|1315|Logiciel option A non pris en charge/non autorisé.|
-|1316|Logiciel option B non pris en charge/non autorisé.|
-|1318|Logiciel option C1 non pris en charge/non autorisé.|
-|1379-2819|Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .|
-|1792|Réinitialisation matérielle du processeur de signal numérique.|
-|1793|Paramètres dérivés du moteur non transférés correctement au processeur de signal numérique.|
-|1794|Données de puissance non transférées correctement au processeur de signal numérique lors de la mise sous ten-<br>sion.|
-|1795|Le processeur de signal numérique a reçu trop de télégrammes SPI inconnus. Le variateur de fréquence utilise aussi<br>ce code de défaut si le MCO ne s’allume pas correctement. Cette situation peut survenir en raison d’une mauvaise<br>protection CEM ou d’une mise à la terre inadéquate.|
-|1796|Erreur copie RAM.|
-|2561|Remplacer la carte de commande.|
-|2820|Dépassement de pile LCP.|
-|2821|Dépassement port série.|
-|2822|Dépassement port USB.|
-|3072-5122|Valeur de paramètre hors limites.|
-|5123|Option A : matériel incompatible avec celui de la carte de commande.|
-|5124|Option B : matériel incompatible avec celui de la carte de commande.|
-|5125|Option C0 : matériel incompatible avec celui de la carte de commande.|
-|5126|Option C1 : matériel incompatible avec celui de la carte de commande.|
-|5376-6231|Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Texte</strong></th></tr>
+<tr><td>1315</td><td>Logiciel option A non pris en charge/non autorisé.</td></tr>
+<tr><td>1316</td><td>Logiciel option B non pris en charge/non autorisé.</td></tr>
+<tr><td>1318</td><td>Logiciel option C1 non pris en charge/non autorisé.</td></tr>
+<tr><td>1379-2819</td><td>Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .</td></tr>
+<tr><td>1792</td><td>Réinitialisation matérielle du processeur de signal numérique.</td></tr>
+<tr><td>1793</td><td>Paramètres dérivés du moteur non transférés correctement au processeur de signal numérique.</td></tr>
+<tr><td>1794</td><td>Données de puissance non transférées correctement au processeur de signal numérique lors de la mise sous ten-sion.</td></tr>
+<tr><td>1795</td><td>Le processeur de signal numérique a reçu trop de télégrammes SPI inconnus. Le variateur de fréquence utilise aussi ce code de défaut si le MCO ne s’allume pas correctement. Cette situation peut survenir en raison d’une mauvaise protection CEM ou d’une mise à la terre inadéquate.</td></tr>
+<tr><td>1796</td><td>Erreur copie RAM.</td></tr>
+<tr><td>2561</td><td>Remplacer la carte de commande.</td></tr>
+<tr><td>2820</td><td>Dépassement de pile LCP.</td></tr>
+<tr><td>2821</td><td>Dépassement port série.</td></tr>
+<tr><td>2822</td><td>Dépassement port USB.</td></tr>
+<tr><td>3072-5122</td><td>Valeur de paramètre hors limites.</td></tr>
+<tr><td>5123</td><td>Option A : matériel incompatible avec celui de la carte de commande.</td></tr>
+<tr><td>5124</td><td>Option B : matériel incompatible avec celui de la carte de commande.</td></tr>
+<tr><td>5125</td><td>Option C0 : matériel incompatible avec celui de la carte de commande.</td></tr>
+<tr><td>5126</td><td>Option C1 : matériel incompatible avec celui de la carte de commande.</td></tr>
+<tr><td>5376-6231</td><td>Erreur interne. Contacter le fournisseur Danfoss ou le service technique Danfoss .</td></tr>
+</table>
+</div>
 
 ## 8.4.36 ALARME 39, Capteur radiat
 
@@ -4193,19 +4251,22 @@ Dépannage
 
 ### Manuel d’utilisation
 
-|**Symptôme**|**Cause possible**|**Test**|**Solution**|
-|---|---|---|---|
-|||•<br>•<br>Mise à l’échelle des bornes cor-<br>recte ?<br>Signal de référence disponible ?||
-|Moteur tournant<br>dans le mauvais<br>sens|Limite de rotation du moteur|Vérifier que leparamètre 4-10 Direc-<br>tion vit. moteurest programmé cor-<br>rectement.|Programmer les réglages corrects.|
-||Signal d’inversion actif|Vérifier si un ordre d’inversion est<br>programmé pour la borne augroupe<br>de paramètres 5-1* Entrées digitales.|Désactiver le signal d’inversion.|
-||Connexion des phases mo-<br>teur incorrecte|–|Connexion des phases moteur cor-<br>recte ou régler leparamètre 1-06 Sens<br>horairesur[1] Inverse(Inversé).|
-|Moteur n’atteig-<br>nant pas la vi-<br>tesse maximum|Limites de fréquence mal ré-<br>glées|Vérifier les limites de sortie dans le<br>paramètre 4-13 Vit.mot., limite supér.<br>[tr/min], leparamètre 4-14 Vitesse<br>moteur limite haute [Hz]et lepara-<br>mètre 4-19 Frq.sort.lim.hte.|Programmer des limites correctes.|
-||Signal d’entrée de référence<br>incorrectement mis à l’échelle|Vérifier la mise à l’échelle du signal<br>d’entrée de référence dans legroupe<br>de paramètres 6-0* Mode E/S ana.et<br>legroupe de paramètres 3-1* Con-<br>signes.|Programmer les réglages corrects.|
-|Vitesse du mo-<br>teur instable|Réglages des paramètres<br>éventuellement incorrects|Vérifier les réglages de tous les para-<br>mètres du moteur, y compris tous<br>les réglages de compensation du<br>moteur. Pour le fonctionnement en<br>boucle fermée, contrôler les réglag-<br>es du PID.|Vérifier les réglages dugroupe de par-<br>amètres 1-6* Proc.dépend. charge.<br>Pour le fonctionnement en boucle<br>fermée, contrôler les réglages du<br>groupe de paramètres 20-0* Feedback<br>(Retour).|
-|Le moteur<br>tourne de façon<br>irrégulière|Surmagnétisation possible|Rechercher les réglages incorrects<br>du moteur dans tous les paramètres<br>du moteur.|Vérifier les réglages du moteur dans<br>lesgroupes de paramètres 1-2* Don-<br>nées moteur,1-3* Données av. moteur<br>et1-5* Proc.indép.charge.|
-|Le moteur ne<br>freine pas|Éventuels réglages incorrects<br>au niveau des paramètres de<br>freinage. Il est possible que<br>les rampes de décélération<br>soient trop courtes.|Vérifier les paramètres de freinage.<br>Vérifier les réglages du temps de<br>rampe.|Vérifier lesgroupes de paramètres<br>2-0* Frein-CCet3-0* Limites de réf..|
-|Fusibles de puis-<br>sance ouverts|Court-circuit entre phases|Court-circuit entre phases du mo-<br>teur ou du panneau. Rechercher de<br>possibles courts-circuits sur les pha-<br>ses du moteur et du panneau.|Éliminer les courts-circuits détectés.|
-||Surcharge moteur|Le moteur est en surcharge pour<br>l’application.|Effectuer un test de démarrage et<br>vérifier que le courant du moteur fig-<br>ure dans les spécifications. Si le cou-<br>rant du moteur dépasse le courant<br>de pleine charge de la plaque sig-<br>nalétique, le moteur ne peut fonc-<br>tionner qu’avec une charge réduite.<br>Examiner les spécifications pour l’ap-<br>plication.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Symptôme</strong></th><th><strong>Cause possible</strong></th><th><strong>Test</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td></td><td></td><td>• Mise à l’échelle des bornes cor-recte ?<br>• Signal de référence disponible ?</td><td></td></tr>
+<tr><td rowspan="3">Moteur tournant dans le mauvais sens</td><td>Limite de rotation du moteur</td><td>Vériﬁer que le paramètre 4-10 Direc-tion vit. moteur est programmé cor-rectement.</td><td>Programmer les réglages corrects.</td></tr>
+<tr><td>Signal d’inversion actif</td><td>Vériﬁer si un ordre d’inversion est programmé pour la borne au groupe de paramètres 5-1* Entrées digitales.</td><td>Désactiver le signal d’inversion.</td></tr>
+<tr><td>Connexion des phases mo-teur incorrecte</td><td>–</td><td>Connexion des phases moteur cor-recte ou régler le paramètre 1-06 Sens horaire sur [1] Inverse (Inversé).</td></tr>
+<tr><td rowspan="2">Moteur n’atteig-nant pas la vi-tesse maximum</td><td>Limites de fréquence mal ré-glées</td><td>Vériﬁer les limites de sortie dans le paramètre 4-13 Vit.mot., limite supér. [tr/min], le paramètre 4-14 Vitesse moteur limite haute [Hz] et le para-mètre 4-19 Frq.sort.lim.hte.</td><td>Programmer des limites correctes.</td></tr>
+<tr><td>Signal d’entrée de référence incorrectement mis à l’échelle</td><td>Vériﬁer la mise à l’échelle du signal d’entrée de référence dans le groupe de paramètres 6-0* Mode E/S ana. et le groupe de paramètres 3-1* Con-signes.</td><td>Programmer les réglages corrects.</td></tr>
+<tr><td>Vitesse du mo-teur instable</td><td>Réglages des paramètres éventuellement incorrects</td><td>Vériﬁer les réglages de tous les para-mètres du moteur, y compris tous les réglages de compensation du moteur. Pour le fonctionnement en boucle fermée, contrôler les réglag-es du PID.</td><td>Vériﬁer les réglages du groupe de par-amètres 1-6* Proc.dépend. charge. Pour le fonctionnement en boucle fermée, contrôler les réglages du groupe de paramètres 20-0* Feedback (Retour).</td></tr>
+<tr><td>Le moteur tourne de façon irrégulière</td><td>Surmagnétisation possible</td><td>Rechercher les réglages incorrects du moteur dans tous les paramètres du moteur.</td><td>Vériﬁer les réglages du moteur dans les groupes de paramètres 1-2* Don-nées moteur, 1-3* Données av. moteur et 1-5* Proc.indép.charge.</td></tr>
+<tr><td>Le moteur ne freine pas</td><td>Éventuels réglages incorrects au niveau des paramètres de freinage. Il est possible que les rampes de décélération soient trop courtes.</td><td>Vériﬁer les paramètres de freinage. Vériﬁer les réglages du temps de rampe.</td><td>Vériﬁer les groupes de paramètres 2-0* Frein-CC et 3-0* Limites de réf..</td></tr>
+<tr><td rowspan="2">Fusibles de puis-sance ouverts</td><td>Court-circuit entre phases</td><td>Court-circuit entre phases du mo-teur ou du panneau. Rechercher de possibles courts-circuits sur les pha-ses du moteur et du panneau.</td><td>Éliminer les courts-circuits détectés.</td></tr>
+<tr><td>Surcharge moteur</td><td>Le moteur est en surcharge pour l’application.</td><td>Eﬀectuer un test de démarrage et vériﬁer que le courant du moteur ﬁg-ure dans les spéciﬁcations. Si le cou-rant du moteur dépasse le courant de pleine charge de la plaque sig-nalétique, le moteur ne peut fonc-tionner qu’avec une charge réduite. Examiner les spéciﬁcations pour l’ap-plication.</td></tr>
+</table>
+</div>
 
 <span id="page-111"></span>
 
@@ -4213,15 +4274,18 @@ Dépannage
 
 ### Manuel d’utilisation
 
-|**Symptôme**|**Cause possible**|**Test**|**Solution**|
-|---|---|---|---|
-||Connexions desserrées|Procéder à une vérification avant le<br>démarrage pour rechercher les<br>éventuelles connexions desserrées.|Serrer les connexions desserrées.|
-|Déséquilibre du<br>courant réseau<br>supérieur à 3 %|Problème lié à la puissance<br>réseau (voir la description de<br>l’alarme 4, Perte phase s.).|Décaler les fils d’alimentation d’en-<br>trée d’une position : A vers B, B vers<br>C, C vers A.|Si le déséquilibre de la colonne suit<br>le fil, il s’agit d’un problème de puis-<br>sance. Contrôler l’alimentation ré-<br>seau.|
-||Problème lié au variateur de<br>fréquence|Décaler les fils d’alimentation d’en-<br>trée d’une position sur le variateur<br>de fréquence : A vers B, B vers C, C<br>vers A.|Si le déséquilibre de colonne reste<br>sur la même borne d’entrée, il s’agit<br>d’un problème dans le variateur de<br>fréquence. Contacter le fournisseur.|
-|Déséquilibre du<br>courant du mo-<br>teur supérieur à<br>3 %|Problème avec le moteur ou<br>le câblage du moteur|Décaler les câbles du moteur de sor-<br>tie d’une position : U vers V, V vers<br>W, W vers U.|Si le déséquilibre de la colonne suit<br>le fil, le problème se trouve dans le<br>moteur ou le câblage du moteur.<br>Vérifier le moteur et le câblage du<br>moteur.|
-||Problème lié au variateur de<br>fréquence|Décaler les câbles du moteur de sor-<br>tie d’une position : U vers V, V vers<br>W, W vers U.|Si le déséquilibre de la colonne reste<br>sur la même borne de sortie, il existe<br>un problème dans l’unité. Contacter<br>le fournisseur.|
-|Le variateur de<br>fréquence pré-<br>sente des prob-<br>lèmes d’accéléra-<br>tion|Les données du moteur n’ont<br>pas été correctement saisies|Si des avertissements ou des<br>alarmes se produisent, se reporter à<br>la sectionAvertissements et alarmes.<br>Vérifier que les données du moteur<br>ont été correctement saisies.|Augmenter la rampe d’accélération<br>auparamètre 3-41 Temps d'accél.<br>rampe 1. Augmenter la limite de cou-<br>rant au paramètre4-18 Limite cou-<br>rant. Augmenter la limite de couple<br>auparamètre 4-16 Mode moteur limite<br>couple.|
-|Le variateur de<br>fréquence pré-<br>sente des prob-<br>lèmes de décél-<br>ération|Les données du moteur n’ont<br>pas été correctement saisies|Si des avertissements ou des<br>alarmes se produisent, se reporter à<br>la sectionAvertissements et alarmes.<br>Vérifier que les données du moteur<br>ont été correctement saisies.|Augmenter la rampe de décélération<br>auparamètre 3-42 Temps décél. rampe<br>1. Activer le contrôle de surtension<br>auparamètre 2-17 Contrôle Surten-<br>sion.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Symptôme</strong></th><th><strong>Cause possible</strong></th><th><strong>Test</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td></td><td>Connexions desserrées</td><td>Procéder à une vériﬁcation avant le démarrage pour rechercher les éventuelles connexions desserrées.</td><td>Serrer les connexions desserrées.</td></tr>
+<tr><td rowspan="2">Déséquilibre du courant réseau supérieur à 3 %</td><td>Problème lié à la puissance réseau (voir la description de l’alarme 4, Perte phase s.).</td><td>Décaler les ﬁls d’alimentation d’en-trée d’une position : A vers B, B vers C, C vers A.</td><td>Si le déséquilibre de la colonne suit le ﬁl, il s’agit d’un problème de puis-sance. Contrôler l’alimentation ré-seau.</td></tr>
+<tr><td>Problème lié au variateur de fréquence</td><td>Décaler les ﬁls d’alimentation d’en-trée d’une position sur le variateur de fréquence : A vers B, B vers C, C vers A.</td><td>Si le déséquilibre de colonne reste sur la même borne d’entrée, il s’agit d’un problème dans le variateur de fréquence. Contacter le fournisseur.</td></tr>
+<tr><td rowspan="2">Déséquilibre du courant du mo-teur supérieur à 3 %</td><td>Problème avec le moteur ou le câblage du moteur</td><td>Décaler les câbles du moteur de sor-tie d’une position : U vers V, V vers W, W vers U.</td><td>Si le déséquilibre de la colonne suit le ﬁl, le problème se trouve dans le moteur ou le câblage du moteur. Vériﬁer le moteur et le câblage du moteur.</td></tr>
+<tr><td>Problème lié au variateur de fréquence</td><td>Décaler les câbles du moteur de sor-tie d’une position : U vers V, V vers W, W vers U.</td><td>Si le déséquilibre de la colonne reste sur la même borne de sortie, il existe un problème dans l’unité. Contacter le fournisseur.</td></tr>
+<tr><td>Le variateur de fréquence pré-sente des prob-lèmes d’accéléra-tion</td><td>Les données du moteur n’ont pas été correctement saisies</td><td>Si des avertissements ou des alarmes se produisent, se reporter à la section Avertissements et alarmes. Vériﬁer que les données du moteur ont été correctement saisies.</td><td>Augmenter la rampe d’accélération au paramètre 3-41 Temps d'accél. rampe 1. Augmenter la limite de cou-rant au paramètre 4-18 Limite cou-rant. Augmenter la limite de couple au paramètre 4-16 Mode moteur limite couple.</td></tr>
+<tr><td>Le variateur de fréquence pré-sente des prob-lèmes de décél-ération</td><td>Les données du moteur n’ont pas été correctement saisies</td><td>Si des avertissements ou des alarmes se produisent, se reporter à la section Avertissements et alarmes. Vériﬁer que les données du moteur ont été correctement saisies.</td><td>Augmenter la rampe de décélération au paramètre 3-42 Temps décél. rampe 1. Activer le contrôle de surtension au paramètre 2-17 Contrôle Surten-sion.</td></tr>
+</table>
+</div>
 
 <span id="page-112"></span>
 
@@ -4235,35 +4299,38 @@ Dépannage
 
 **Tableau 45: Données électriques, alimentation réseau 3 x 380-480 V CA**
 
-|**FC 202**|**N3**|**55**|**N4**|**00**|**N4**|**50**|
-|---|---|---|---|---|---|---|
-|**Surcharge élevée/normale**<br>Surcharge élevée (HO) = couple de 150 ou de 160 %<br>pendant 60 s. Surcharge normale (NO) = couple de<br>110 % pendant 60 s.|**HO**|**NO**|**HO**|**NO**|**HO**|**NO**|
-|Sortie d’arbre typique à 400 V [kW]|315|355|355|400|400|450|
-|Sortie d’arbre typique à 460 V [HP]|450|500|500|550|550|600|
-|Sortie d’arbre typique à 500 V [kW]|355|400|400|500|500|530|
-|**Taille de coffret**|E1h|/E3h|E1h/|E3h|E1h|/E3h|
-|**Courant de sortie (triphasé)**|||||||
-|Continu (à 400 V) [A]|600|658|658|745|695|800|
-|Intermittent (surcharge 60 s) (à 400 V) [A]|900|724|987|820|1 043|880|
-|Continu (à 460/480 V) [A]|540|590|590|678|678|730|
-|Intermittent (surcharge 60 s) (à 460/480 V) [A]|810|649|885|746|1 017|803|
-|kVA continu (à 400 V) [kVA]|416|456|456|516|482|554|
-|kVA continu (à 460 V) [kVA]|430|470|470|540|540|582|
-|kVA continu (à 480 V) [kVA]|449|491|491|564|564|607|
-|**Courant d’entrée maximal**|||||||
-|Continu (à 400 V) [A]|578|634|634|718|670|771|
-|Continu (à 460/480 V) [A]|520|569|569|653|653|704|
-|**Nombre et taille de câbles maximum par phase (E1h)**|||||||
-|- Réseau et moteur sans frein [mm<sup>2</sup>(AWG)]|5 x 240 (5 x|500 mcm)|5 x 240 (5 x|500 mcm)|5 x 240 (5|x 500 mcm)|
-|- Réseau et moteur avec frein [mm<sup>2</sup>(AWG)]|4 x 240 (4 x|500 mcm)|4 x 240 (4 x|500 mcm)|4 x 240 (4|x 500 mcm)|
-|- Freinage ou régén. [mm<sup>2</sup>(AWG)]|2 x 185 (2 x|350 mcm)|2 x 185 (2 x|350 mcm)|2 x 185 (2|x 350 mcm)|
-|**Nombre et taille de câbles maximum par phase (E3h)**|||||||
-|- Réseau et moteur [mm<sup>2</sup>(AWG)]|6 x 240 (6 x|500 mcm)|6 x 240 (6 x|500 mcm)|6 x 240 (6|x 500 mcm)|
-|- Frein [mm<sup>2</sup>(AWG)]|2 x 185 (2 x|350 mcm)|2 x 185 (2 x|350 mcm)|2 x 185 (2|x 350 mcm)|
-|- Répartition de la charge ou régén. [mm<sup>2</sup>(AWG)]|4 x 185 (4 x|350 mcm)|4 x 185 (4 x|350 mcm)|4 x 185 (4|x 350 mcm)|
-|Fusibles réseau externes max. [A]<sup>**(1)**</sup>|8|00|80|0|8|00|
-|Perte de puissance estimée à 400 V [W]<sup>**(2)(3)**</sup>|6 178|6 928|6 851|8 036|7 297|8 783|
-|Perte de puissance estimée à 460 V [W]<sup>**(2)(3)**</sup>|5 322|5 910|5 846|6 933|7 240|7 969|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th colspan="2"><strong>N355</strong></th><th colspan="2"><strong>N400</strong></th><th colspan="2"><strong>N450</strong></th></tr>
+<tr><td><strong>Surcharge élevée/normale</strong><br>Surcharge élevée (HO) = couple de 150 ou de 160 % pendant 60 s. Surcharge normale (NO) = couple de<br>110 % pendant 60 s.</td><td><strong>HO</strong></td><td><strong>NO</strong></td><td><strong>HO</strong></td><td><strong>NO</strong></td><td><strong>HO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>Sortie d’arbre typique à 400 V [kW]</td><td>315</td><td>355</td><td>355</td><td>400</td><td>400</td><td>450</td></tr>
+<tr><td>Sortie d’arbre typique à 460 V [HP]</td><td>450</td><td>500</td><td>500</td><td>550</td><td>550</td><td>600</td></tr>
+<tr><td>Sortie d’arbre typique à 500 V [kW]</td><td>355</td><td>400</td><td>400</td><td>500</td><td>500</td><td>530</td></tr>
+<tr><td><strong>Taille de coﬀret</strong></td><td colspan="2">E1h/E3h</td><td colspan="2">E1h/E3h</td><td colspan="2">E1h/E3h</td></tr>
+<tr><td colspan="7"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>600</td><td>658</td><td>658</td><td>745</td><td>695</td><td>800</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 400 V) [A]</td><td>900</td><td>724</td><td>987</td><td>820</td><td>1 043</td><td>880</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>540</td><td>590</td><td>590</td><td>678</td><td>678</td><td>730</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 460/480 V) [A]</td><td>810</td><td>649</td><td>885</td><td>746</td><td>1 017</td><td>803</td></tr>
+<tr><td>kVA continu (à 400 V) [kVA]</td><td>416</td><td>456</td><td>456</td><td>516</td><td>482</td><td>554</td></tr>
+<tr><td>kVA continu (à 460 V) [kVA]</td><td>430</td><td>470</td><td>470</td><td>540</td><td>540</td><td>582</td></tr>
+<tr><td>kVA continu (à 480 V) [kVA]</td><td>449</td><td>491</td><td>491</td><td>564</td><td>564</td><td>607</td></tr>
+<tr><td colspan="7"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>578</td><td>634</td><td>634</td><td>718</td><td>670</td><td>771</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>520</td><td>569</td><td>569</td><td>653</td><td>653</td><td>704</td></tr>
+<tr><td colspan="7"><strong>Nombre et taille de câbles maximum par phase (E1h)</strong></td></tr>
+<tr><td>- Réseau et moteur sans frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">5 x 240 (5 x 500 mcm)</td><td colspan="2">5 x 240 (5 x 500 mcm)</td><td colspan="2">5 x 240 (5 x 500 mcm)</td></tr>
+<tr><td>- Réseau et moteur avec frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">4 x 240 (4 x 500 mcm)</td><td colspan="2">4 x 240 (4 x 500 mcm)</td><td colspan="2">4 x 240 (4 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td colspan="7"><strong>Nombre et taille de câbles maximum par phase (E3h)</strong></td></tr>
+<tr><td>- Réseau et moteur [mm<sup>2</sup> (AWG)]</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">4 x 185 (4 x 350 mcm)</td><td colspan="2">4 x 185 (4 x 350 mcm)</td><td colspan="2">4 x 185 (4 x 350 mcm)</td></tr>
+<tr><td>Fusibles réseau externes max. [A]<strong><sup>(1)</sup></strong></td><td colspan="2">800</td><td colspan="2">800</td><td colspan="2">800</td></tr>
+<tr><td>Perte de puissance estimée à 400 V [W]<strong><sup>(2)(3)</sup></strong></td><td>6 178</td><td>6 928</td><td>6 851</td><td>8 036</td><td>7 297</td><td>8 783</td></tr>
+<tr><td>Perte de puissance estimée à 460 V [W]<strong><sup>(2)(3)</sup></strong></td><td>5 322</td><td>5 910</td><td>5 846</td><td>6 933</td><td>7 240</td><td>7 969</td></tr>
+</table>
+</div>
 
 <span id="page-113"></span>
 
@@ -4273,15 +4340,18 @@ Dépannage
 
 ### Spécifications
 
-|**FC 202**|**N355**|**N400**|**N450**|
-|---|---|---|---|
-|Rendement<sup>**(3)**</sup>|0,98|0,98|0,98|
-|Fréquence de sortie [Hz]|0-590|0-590|0-590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|80 (176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte de puissance du ventilateur<br>[°C (°F)]|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th><strong>N355</strong></th><th><strong>N400</strong></th><th><strong>N450</strong></th></tr>
+<tr><td>Rendement<strong><sup>(3)</sup></strong></td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td>0-590</td><td>0-590</td><td>0-590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>80 (176)</td><td>80 (176)</td><td>80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+</table>
+</div>
 
 > **1** Pour les calibres des fusibles, voir 9.7 Fusibles.
 
@@ -4291,24 +4361,27 @@ Dépannage
 
 **Tableau 46: Données électriques, alimentation réseau 3 x 380-480 V CA**
 
-|**FC 202**|**N5**|**00**|**N5**|**60**|
-|---|---|---|---|---|
-|**Surcharge élevée/normale**Surcharge élevée (HO) = couple de 150 ou de 160 %<br>pendant 60 s. Surcharge normale (NO) = couple de 110 % pendant 60 s.|**HO**|**NO**|**HO**|**NO**|
-|Sortie d’arbre typique à 400 V [kW]|450|500|500|560|
-|Sortie d’arbre typique à 460 V [HP]|600|650|650|750|
-|Sortie d’arbre typique à 480 V [kW]|530|560|560|630|
-|**Taille de coffret**|E2h/|E4h|E2h/|E4h|
-|**Courant de sortie (triphasé)**|||||
-|Continu (à 400 V) [A]|800|880|880|990|
-|Intermittent (surcharge 60 s) (à 400 V) [A]|1 200|968|1 320|1 089|
-|Continu (à 460/480 V) [A]|730|780|780|890|
-|Intermittent (surcharge 60 s) (à 460/480 V) [A]|1 095|858|1 170|979|
-|kVA continu (à 400 V) [kVA]|554|610|610|686|
-|kVA continu (à 460 V) [kVA]|582|621|621|709|
-|kVA continu (à 480 V) [kVA]|607|648|648|740|
-|**Courant d’entrée maximal**|||||
-|Continu (à 400 V) [A]|771|848|848|954|
-|Continu (à 460/480 V) [A]|704|752|752|858|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th colspan="2"><strong>N500</strong></th><th colspan="2"><strong>N560</strong></th></tr>
+<tr><td><strong>Surcharge élevée/normale</strong>Surcharge élevée (HO) = couple de 150 ou de 160 % pendant 60 s. Surcharge normale (NO) = couple de 110 % pendant 60 s.</td><td><strong>HO</strong></td><td><strong>NO</strong></td><td><strong>HO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>Sortie d’arbre typique à 400 V [kW]</td><td>450</td><td>500</td><td>500</td><td>560</td></tr>
+<tr><td>Sortie d’arbre typique à 460 V [HP]</td><td>600</td><td>650</td><td>650</td><td>750</td></tr>
+<tr><td>Sortie d’arbre typique à 480 V [kW]</td><td>530</td><td>560</td><td>560</td><td>630</td></tr>
+<tr><td><strong>Taille de coﬀret</strong></td><td colspan="2">E2h/E4h</td><td colspan="2">E2h/E4h</td></tr>
+<tr><td colspan="5"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>800</td><td>880</td><td>880</td><td>990</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 400 V) [A]</td><td>1 200</td><td>968</td><td>1 320</td><td>1 089</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>730</td><td>780</td><td>780</td><td>890</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 460/480 V) [A]</td><td>1 095</td><td>858</td><td>1 170</td><td>979</td></tr>
+<tr><td>kVA continu (à 400 V) [kVA]</td><td>554</td><td>610</td><td>610</td><td>686</td></tr>
+<tr><td>kVA continu (à 460 V) [kVA]</td><td>582</td><td>621</td><td>621</td><td>709</td></tr>
+<tr><td>kVA continu (à 480 V) [kVA]</td><td>607</td><td>648</td><td>648</td><td>740</td></tr>
+<tr><td colspan="5"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>771</td><td>848</td><td>848</td><td>954</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>704</td><td>752</td><td>752</td><td>858</td></tr>
+</table>
+</div>
 
 <span id="page-114"></span>
 
@@ -4318,26 +4391,29 @@ Dépannage
 
 ### Spécifications
 
-|**FC 202**|**N500**|**N560**|
-|---|---|---|
-|**Nombre et taille de câbles maximum par phase (E2h)**<br> <sup>2</sup>|||
-|- Réseau et moteur sans frein [mm(AWG)]|6 x 240 (6 x 500 mcm)|6 x 240 (6 x 500 mcm)|
-|- Réseau et moteur avec frein [mm<sup>2</sup>(AWG)]|5 x 240 (4 x 500 mcm)|5 x 240 (4 x 500 mcm)|
-|- Freinage ou régén. [mm<sup>2</sup>(AWG)]|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|**Nombre et taille de câbles maximum par phase (E4h)**|||
-|- Réseau et moteur [mm<sup>2</sup>(AWG)]|6 x 240 (6 x 500 mcm)|6 x 240 (6 x 500 mcm)|
-|- Frein [mm<sup>2</sup>(AWG)]|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|- Répartition de la charge ou régén. [mm<sup>2</sup>(AWG)]|4 x 185 (4 x 350 mcm)|4 x 185 (4 x 350 mcm)|
-|Fusibles réseau externes max. [A]<sup>**(1)**</sup>|1 200|1 200|
-|Perte de puissance estimée à 400 V [W]<sup>**(2)(3)**</sup>|8 352<br>9 473|9 449<br>11 102|
-|Perte de puissance estimée à 460 V [W]<sup>**(2)(3)**</sup>|7 182<br>7 809|7 771<br>9 236|
-|Rendement<sup>**(3)**</sup>|0,98|0,98|
-|Fréquence de sortie [Hz]|0-590|0-590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|100 (212)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (185)|85 (185)|
-|Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]|85 (185)|85 (185)|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th colspan="2"><strong>N500</strong></th><th colspan="2"><strong>N560</strong></th></tr>
+<tr><td colspan="5"><strong>Nombre et taille de câbles maximum par phase (E2h)</strong></td></tr>
+<tr><td>- Réseau et moteur sans frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Réseau et moteur avec frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">5 x 240 (4 x 500 mcm)</td><td colspan="2">5 x 240 (4 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td colspan="5"><strong>Nombre et taille de câbles maximum par phase (E4h)</strong></td></tr>
+<tr><td>- Réseau et moteur [mm<sup>2</sup> (AWG)]</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">4 x 185 (4 x 350 mcm)</td><td colspan="2">4 x 185 (4 x 350 mcm)</td></tr>
+<tr><td>Fusibles réseau externes max. [A]<strong><sup>(1)</sup></strong></td><td colspan="2">1 200</td><td colspan="2">1 200</td></tr>
+<tr><td>Perte de puissance estimée à 400 V [W]<strong><sup>(2)(3)</sup></strong></td><td>8 352</td><td>9 473</td><td>9 449</td><td>11 102</td></tr>
+<tr><td>Perte de puissance estimée à 460 V [W]<strong><sup>(2)(3)</sup></strong></td><td>7 182</td><td>7 809</td><td>7 771</td><td>9 236</td></tr>
+<tr><td>Rendement<strong><sup>(3)</sup></strong></td><td colspan="2">0,98</td><td colspan="2">0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td colspan="2">0-590</td><td colspan="2">0-590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td colspan="2">110 (230)</td><td colspan="2">100 (212)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td colspan="2">80 (176)</td><td colspan="2">80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+</table>
+</div>
 
 > **1** Pour les calibres des fusibles, voir 9.7 Fusibles.
 
@@ -4349,11 +4425,14 @@ Dépannage
 
 **Tableau 47: Données électriques, alimentation réseau 3 x 525-690 V CA**
 
-|**FC 202**|**N4**|**50**|**N5**|**00**|**N5**|**60**|
-|---|---|---|---|---|---|---|
-|**Surcharge élevée/normale**<br>Surcharge élevée (HO) = couple de 150 ou de 160 %<br>pendant 60 s. Surcharge normale (NO) = couple de<br>110 % pendant 60 s.|**HO**|**NO**|**HO**|**NO**|**HO**|**NO**|
-|Sortie d’arbre typique à 525 V [kW]|315|355|355|400|400|450|
-|Sortie d’arbre typique à 575 V [HP]|400|450|400|500|500|600|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th colspan="2"><strong>N450</strong></th><th colspan="2"><strong>N500</strong></th><th colspan="2"><strong>N560</strong></th></tr>
+<tr><td><strong>Surcharge élevée/normale</strong><br>Surcharge élevée (HO) = couple de 150 ou de 160 % pendant 60 s. Surcharge normale (NO) = couple de<br>110 % pendant 60 s.</td><td><strong>HO</strong></td><td><strong>NO</strong></td><td><strong>HO</strong></td><td><strong>NO</strong></td><td><strong>HO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>Sortie d’arbre typique à 525 V [kW]</td><td>315</td><td>355</td><td>355</td><td>400</td><td>400</td><td>450</td></tr>
+<tr><td>Sortie d’arbre typique à 575 V [HP]</td><td>400</td><td>450</td><td>400</td><td>500</td><td>500</td><td>600</td></tr>
+</table>
+</div>
 
 <span id="page-115"></span>
 
@@ -4363,38 +4442,41 @@ Dépannage
 
 ### Spécifications
 
-|**FC 202**|**N4**|**50**|**N5**|**00**|**N5**|**60**|
-|---|---|---|---|---|---|---|
-|Sortie d’arbre typique à 690 V [kW]|355|450|400|500|500|560|
-|**Taille de coffret**|E1h/|E3h|E1h/|E3h|E1h|/E3h|
-|**Courant de sortie (triphasé)**|||||||
-|Continu (à 525 V) [A]|395|470|429|523|523|596|
-|Intermittent (surcharge 60 s) (à 525 V) [A]|593|517|644|575|785|656|
-|Continu (à 575/690 V) [A]|380|450|410|500|500|570|
-|Intermittent (surcharge 60 s) (à 575/690 V) [A]|570|495|615|550|750|627|
-|kVA continu à 525 V [kVA]|359|427|390|476|476|542|
-|kVA continu (à 575 V) [kVA]|378|448|408|498|498|568|
-|kVA continu (à 690 V) [kVA]|454|538|490|598|598|681|
-|**Courant d’entrée maximal**|||||||
-|Continu (à 525 V) [A]|381|453|413|504|504|574|
-|Continu (à 575/690 V) [A]|366|434|395|482|482|549|
-|**Nombre et taille de câbles maximum par phase (E1h)**<br>|||||||
-|- Réseau et moteur sans frein [mm<sup>2</sup>(AWG)]|5 x 240 (5 x|500 mcm)|5 x 240 (5 x|500 mcm)|5 x 240 (5|x 500 mcm)|
-|- Réseau et moteur avec frein [mm<sup>2</sup>(AWG)]|4 x 240 (4 x|500 mcm)|4 x 240 (4 x|500 mcm)|4 x 240 (4|x 500 mcm)|
-|- Freinage ou régén. [mm<sup>2</sup>(AWG)]|2 x 185 (2 x|350 mcm)|2 x 185 (2 x|350 mcm)|2 x 185 (2|x 350 mcm)|
-|**Nombre et taille de câbles maximum par phase (E3h)**<br>|||||||
-|- Réseau et moteur [mm<sup>2</sup>(AWG)]|6 x 240 (6 x|500 mcm)|6 x 240 (6 x|500 mcm)|6 x 240 (6|x 500 mcm)|
-|- Frein [mm<sup>2</sup>(AWG)]|2 x 185 (2 x|350 mcm)|2 x 185 (2 x|350 mcm)|2 x 185 (2|x 350 mcm)|
-|- Répartition de la charge ou régén. [mm<sup>2</sup>(AWG)]|4 x 185 (4 x|350 mcm)|4 x 185 (4 x|350 mcm)|4 x 185 (4|x 350 mcm)|
-|Fusibles réseau externes max. [A]<sup>**(1)**</sup>|80|0|80|0|8|00|
-|Perte de puissance estimée à 600 V [W]<sup>**(2)(3)**</sup>|4 763|5 758|5 164|6 516|6 480|7 629|
-|Perte de puissance estimée à 690 V [W]<sup>**(2)(3)**</sup>|4 917|5 935|5 329|6 711|6 673|7 846|
-|Rendement<sup>**(3)**</sup>|0,|98|0,|98|0,|98|
-|Fréquence de sortie [Hz]|0-5|90|0-5|90|0-|590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (|230)|110 (|230)|110|(230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (|176)|80 (|176)|80 (|176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (|185)|85 (|185)|85 (|185)|
-|Arrêt surtempérature carte de puissance du ventilateur<br>[°C (°F)]|85 (|185)|85 (|185)|85 (|185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th colspan="2"><strong>N450</strong></th><th colspan="2"><strong>N500</strong></th><th colspan="2"><strong>N560</strong></th></tr>
+<tr><td>Sortie d’arbre typique à 690 V [kW]</td><td>355</td><td>450</td><td>400</td><td>500</td><td>500</td><td>560</td></tr>
+<tr><td><strong>Taille de coﬀret</strong></td><td colspan="2">E1h/E3h</td><td colspan="2">E1h/E3h</td><td colspan="2">E1h/E3h</td></tr>
+<tr><td colspan="7"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>395</td><td>470</td><td>429</td><td>523</td><td>523</td><td>596</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 525 V) [A]</td><td>593</td><td>517</td><td>644</td><td>575</td><td>785</td><td>656</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>380</td><td>450</td><td>410</td><td>500</td><td>500</td><td>570</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 575/690 V) [A]</td><td>570</td><td>495</td><td>615</td><td>550</td><td>750</td><td>627</td></tr>
+<tr><td>kVA continu à 525 V [kVA]</td><td>359</td><td>427</td><td>390</td><td>476</td><td>476</td><td>542</td></tr>
+<tr><td>kVA continu (à 575 V) [kVA]</td><td>378</td><td>448</td><td>408</td><td>498</td><td>498</td><td>568</td></tr>
+<tr><td>kVA continu (à 690 V) [kVA]</td><td>454</td><td>538</td><td>490</td><td>598</td><td>598</td><td>681</td></tr>
+<tr><td colspan="7"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>381</td><td>453</td><td>413</td><td>504</td><td>504</td><td>574</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>366</td><td>434</td><td>395</td><td>482</td><td>482</td><td>549</td></tr>
+<tr><td colspan="7"><strong>Nombre et taille de câbles maximum par phase (E1h)</strong></td></tr>
+<tr><td>- Réseau et moteur sans frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">5 x 240 (5 x 500 mcm)</td><td colspan="2">5 x 240 (5 x 500 mcm)</td><td colspan="2">5 x 240 (5 x 500 mcm)</td></tr>
+<tr><td>- Réseau et moteur avec frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">4 x 240 (4 x 500 mcm)</td><td colspan="2">4 x 240 (4 x 500 mcm)</td><td colspan="2">4 x 240 (4 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td colspan="7"><strong>Nombre et taille de câbles maximum par phase (E3h)</strong></td></tr>
+<tr><td>- Réseau et moteur [mm<sup>2</sup> (AWG)]</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">4 x 185 (4 x 350 mcm)</td><td colspan="2">4 x 185 (4 x 350 mcm)</td><td colspan="2">4 x 185 (4 x 350 mcm)</td></tr>
+<tr><td>Fusibles réseau externes max. [A]<strong><sup>(1)</sup></strong></td><td colspan="2">800</td><td colspan="2">800</td><td colspan="2">800</td></tr>
+<tr><td>Perte de puissance estimée à 600 V [W]<strong><sup>(2)(3)</sup></strong></td><td>4 763</td><td>5 758</td><td>5 164</td><td>6 516</td><td>6 480</td><td>7 629</td></tr>
+<tr><td>Perte de puissance estimée à 690 V [W]<strong><sup>(2)(3)</sup></strong></td><td>4 917</td><td>5 935</td><td>5 329</td><td>6 711</td><td>6 673</td><td>7 846</td></tr>
+<tr><td>Rendement<strong><sup>(3)</sup></strong></td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td colspan="2">0-590</td><td colspan="2">0-590</td><td colspan="2">0-590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td colspan="2">110 (230)</td><td colspan="2">110 (230)</td><td colspan="2">110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td colspan="2">80 (176)</td><td colspan="2">80 (176)</td><td colspan="2">80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+</table>
+</div>
 
 <span id="page-116"></span>
 
@@ -4404,9 +4486,12 @@ Dépannage
 
 ### Spécifications
 
-|**FC 202**|**N450**|**N500**|**N560**|
-|---|---|---|---|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th><strong>N450</strong></th><th><strong>N500</strong></th><th><strong>N560</strong></th></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+</table>
+</div>
 
 > **1** Pour les calibres des fusibles, voir 9.7 Fusibles.
 
@@ -4416,30 +4501,33 @@ Dépannage
 
 **Tableau 48: Données électriques, alimentation réseau 3 x 525-690 V CA**
 
-|**FC 202**|**N6**|**30**|**N7**|**10**|**N8**|**00**|
-|---|---|---|---|---|---|---|
-|**Surcharge élevée/normale**Surcharge élevée (HO) =<br>couple de 150 ou de 160 % pendant 60 s. Surcharge nor-<br>male (NO) = couple de 110 % pendant 60 s.|**HO**|**NO**|**HO**|**NO**|**HO**|**NO**|
-|Sortie d’arbre typique à 525 V [kW]|450|500|500|560|560|670|
-|Sortie d’arbre typique à 575 V [HP]|600|650|650|750|750|950|
-|Sortie d’arbre typique à 690 V [kW]|560|630|630|710|710|800|
-|**Taille de coffret**|E1h/|E3h|E2h|/E4h|E2h|/E4h|
-|**Courant de sortie (triphasé)**|||||||
-|Continu (à 525 V) [A]|596|630|659|763|763|889|
-|Intermittent (surcharge 60 s) (à 525 V) [A]|894|693|989|839|1 145|978|
-|Continu (à 575/690 V) [A]|570|630|630|730|730|850|
-|Intermittent (surcharge 60 s) (à 575/690 V) [A]|855|693|945|803|1 095|935|
-|kVA continu à 525 V [kVA]|542|573|599|694|694|808|
-|kVA continu (à 575 V) [kVA]|568|627|627|727|727|847|
-|kVA continu (à 690 V) [kVA]|681|753|753|872|872|1 016|
-|**Courant d’entrée maximal**|||||||
-|Continu (à 525 V) [A]|574|607|635|735|735|857|
-|Continu (à 575/690 V) [A]|549|607|607|704|704|819|
-|<br>**Nombre et taille de câbles maximum par phase (E1h/E2**<br>|**h)**||||||
-|- Réseau et moteur sans frein [mm<sup>2</sup>(AWG)]|5 x 240 (5 x|500 mcm)|6 x 240 (5|x 500 mcm)|6 x 240 (5 x|500 mcm)|
-|- Réseau et moteur avec frein [mm<sup>2</sup>(AWG)]|4 x 240 (4 x|500 mcm)|5 x 240 (4|x 500 mcm)|5 x 240 (4 x|500 mcm)|
-|- Freinage ou régén. [mm<sup>2</sup>(AWG)]|2 x 185 (2 x|350 mcm)|2 x 185 (2|350 mcm)|2 x 185 (2 x|350 mcm)|
-|<br>**Nombre et taille de câbles maximum par phase (E3h/E4**|<br>**h)**||||||
-|- Réseau et moteur [mm<sup>2</sup>(AWG)]|6 x 240 (6 x|500 mcm)|6 x 240 (6|x 500 mcm)|6 x 240 (6 x|500 mcm)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th colspan="2"><strong>N630</strong></th><th colspan="2"><strong>N710</strong></th><th colspan="2"><strong>N800</strong></th></tr>
+<tr><td><strong>Surcharge élevée/normale</strong>Surcharge élevée (HO) = couple de 150 ou de 160 % pendant 60 s. Surcharge nor-male (NO) = couple de 110 % pendant 60 s.</td><td><strong>HO</strong></td><td><strong>NO</strong></td><td><strong>HO</strong></td><td><strong>NO</strong></td><td><strong>HO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>Sortie d’arbre typique à 525 V [kW]</td><td>450</td><td>500</td><td>500</td><td>560</td><td>560</td><td>670</td></tr>
+<tr><td>Sortie d’arbre typique à 575 V [HP]</td><td>600</td><td>650</td><td>650</td><td>750</td><td>750</td><td>950</td></tr>
+<tr><td>Sortie d’arbre typique à 690 V [kW]</td><td>560</td><td>630</td><td>630</td><td>710</td><td>710</td><td>800</td></tr>
+<tr><td><strong>Taille de coﬀret</strong></td><td colspan="2">E1h/E3h</td><td colspan="2">E2h/E4h</td><td colspan="2">E2h/E4h</td></tr>
+<tr><td colspan="7"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>596</td><td>630</td><td>659</td><td>763</td><td>763</td><td>889</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 525 V) [A]</td><td>894</td><td>693</td><td>989</td><td>839</td><td>1 145</td><td>978</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>570</td><td>630</td><td>630</td><td>730</td><td>730</td><td>850</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 575/690 V) [A]</td><td>855</td><td>693</td><td>945</td><td>803</td><td>1 095</td><td>935</td></tr>
+<tr><td>kVA continu à 525 V [kVA]</td><td>542</td><td>573</td><td>599</td><td>694</td><td>694</td><td>808</td></tr>
+<tr><td>kVA continu (à 575 V) [kVA]</td><td>568</td><td>627</td><td>627</td><td>727</td><td>727</td><td>847</td></tr>
+<tr><td>kVA continu (à 690 V) [kVA]</td><td>681</td><td>753</td><td>753</td><td>872</td><td>872</td><td>1 016</td></tr>
+<tr><td colspan="7"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>574</td><td>607</td><td>635</td><td>735</td><td>735</td><td>857</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>549</td><td>607</td><td>607</td><td>704</td><td>704</td><td>819</td></tr>
+<tr><td colspan="7"><strong>Nombre et taille de câbles maximum par phase (E1h/E2h)</strong></td></tr>
+<tr><td>- Réseau et moteur sans frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">5 x 240 (5 x 500 mcm)</td><td colspan="2">6 x 240 (5 x 500 mcm)</td><td colspan="2">6 x 240 (5 x 500 mcm)</td></tr>
+<tr><td>- Réseau et moteur avec frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">4 x 240 (4 x 500 mcm)</td><td colspan="2">5 x 240 (4 x 500 mcm)</td><td colspan="2">5 x 240 (4 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td colspan="7"><strong>Nombre et taille de câbles maximum par phase (E3h/E4h)</strong></td></tr>
+<tr><td>- Réseau et moteur [mm<sup>2</sup> (AWG)]</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td><td colspan="2">6 x 240 (6 x 500 mcm)</td></tr>
+</table>
+</div>
 
 <span id="page-117"></span>
 
@@ -4449,20 +4537,23 @@ Dépannage
 
 ### Spécifications
 
-|**FC 202**|**N630**|**N710**|**N800**|
-|---|---|---|---|
-|- Frein [mm<sup>2</sup>(AWG)]|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|- Répartition de la charge ou régén. [mm<sup>2</sup>(AWG)]|4 x 185 (4 x 350 mcm)|4 x 185 (4 x 350 mcm)|4 x 185 (4 x 350 mcm)|
-|Fusibles réseau externes max. [A]<sup>**(1)**</sup>|800|1 200|1 200|
-|Perte de puissance estimée à 600 V [W]<sup>**(2)(3)**</sup>|7 624<br>8 676|8 054<br>9 709|9 661<br>11 848|
-|Perte de puissance estimée à 690 V [W]<sup>**(2)(3)**</sup>|7 842<br>8 915|8 357<br>10 059|10 010<br>12 253|
-|Rendement<sup>**(3)**</sup>|0,98|0,98|0,98|
-|Fréquence de sortie [Hz]|0-590|0-590|0-590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|80 (176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte de puissance du ventilateur<br>[°C (°F)]|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>FC 202</strong></th><th colspan="2"><strong>N630</strong></th><th colspan="2"><strong>N710</strong></th><th colspan="2"><strong>N800</strong></th></tr>
+<tr><td>- Frein [mm<sup>2</sup> (AWG)]</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td><td colspan="2">2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régén. [mm<sup>2</sup> (AWG)]</td><td colspan="2">4 x 185 (4 x 350 mcm)</td><td colspan="2">4 x 185 (4 x 350 mcm)</td><td colspan="2">4 x 185 (4 x 350 mcm)</td></tr>
+<tr><td>Fusibles réseau externes max. [A]<strong><sup>(1)</sup></strong></td><td colspan="2">800</td><td colspan="2">1 200</td><td colspan="2">1 200</td></tr>
+<tr><td>Perte de puissance estimée à 600 V [W]<strong><sup>(2)(3)</sup></strong></td><td>7 624</td><td>8 676</td><td>8 054</td><td>9 709</td><td>9 661</td><td>11 848</td></tr>
+<tr><td>Perte de puissance estimée à 690 V [W]<strong><sup>(2)(3)</sup></strong></td><td>7 842</td><td>8 915</td><td>8 357</td><td>10 059</td><td>10 010</td><td>12 253</td></tr>
+<tr><td>Rendement<strong><sup>(3)</sup></strong></td><td colspan="2">0,98</td><td colspan="2">0,98</td><td colspan="2">0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td colspan="2">0-590</td><td colspan="2">0-590</td><td colspan="2">0-590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td colspan="2">110 (230)</td><td colspan="2">110 (230)</td><td colspan="2">110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td colspan="2">80 (176)</td><td colspan="2">80 (176)</td><td colspan="2">80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td><td colspan="2">85 (185)</td></tr>
+</table>
+</div>
 
 > **1** Pour les calibres des fusibles, voir 9.7 Fusibles.
 
@@ -4512,25 +4603,29 @@ Temps de montée du couple en mode FLUX (pour fsw égale à 5 1 ms kHz) Temps de
 
 ## 9.4 Conditions ambiantes
 
-|Coffret|IP20/Châssis, IP21/Type 1, IP54/Type 12|
-|---|---|
-|Essai de vibration (standard/renforcé)|0,7 g/1,0 g|
-|Humidité relative|5 %-95 % (CEI 721-3-3 ; Classe 3K3 (non condensante) pendant le<br>fonctionnement)|
-|Environnement agressif (CEI 60068-2-43) test H2S|Classe Kd|
-|Gaz agressifs (CEI 60721-3-3)|Classe 3C3|
-|Méthode d’essai conforme à CEI 60068-2-43|H2S (10 jours)|
-|Température ambiante (en mode de commutation 60 AVM)||
-|- avec déclassement|Maximum 55 °C (131 °F)<sup>**(1)**</sup>|
-|- avec courant de sortie FC continu max. (HO)|Maximum 50 °C (122 °F)<sup>**(1)**</sup>|
-|- avec courant de sortie FC continu max. (NO)|Maximum 45 °C (113 °F)<sup>**(1)**</sup>|
-|Température ambiante min. en pleine exploitation|0 °C (32 °F)|
-|Température ambiante min. en exploitation à vitesse réduite|-10 °C (14 °F)|
-|Température durant le stockage/transport|-25 à +65/70 °C (-13 à +149/158 °F)|
-|Altitude max. au-dessus du niveau de la mer sans déclassement|1 000 m (3 280 pi)|
-|Altitude max. au-dessus du niveau de la mer avec déclassement|3 000 m (9 842 pi)|
-|Normes CEM, Émission|CEI/EN 61800-3|
-|Normes CEM, Immunité|CEI/EN 61800-3|
-|Classe d’efficacité énergétique|IE2<sup>**(2)**</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>9.4 Conditions ambiantes</td><td></td></tr>
+<tr><td>Coﬀret</td><td>IP20/Châssis, IP21/Type 1, IP54/Type 12</td></tr>
+<tr><td>Essai de vibration (standard/renforcé)</td><td>0,7 g/1,0 g</td></tr>
+<tr><td>Humidité relative</td><td>5 %-95 % (CEI 721-3-3 ; Classe 3K3 (non condensante) pendant le fonctionnement)</td></tr>
+<tr><td>Environnement agressif (CEI 60068-2-43) test H2S</td><td>Classe Kd</td></tr>
+<tr><td>Gaz agressifs (CEI 60721-3-3)</td><td>Classe 3C3</td></tr>
+<tr><td>Méthode d’essai conforme à CEI 60068-2-43</td><td>H2S (10 jours)</td></tr>
+<tr><td>Température ambiante (en mode de commutation 60 AVM)</td><td></td></tr>
+<tr><td>- avec déclassement</td><td>Maximum 55 °C (131 °F)<strong><sup>(1)</sup></strong></td></tr>
+<tr><td>- avec courant de sortie FC continu max. (HO)</td><td>Maximum 50 °C (122 °F)<strong><sup>(1)</sup></strong></td></tr>
+<tr><td>- avec courant de sortie FC continu max. (NO)</td><td>Maximum 45 °C (113 °F)<strong><sup>(1)</sup></strong></td></tr>
+<tr><td>Température ambiante min. en pleine exploitation</td><td>0 °C (32 °F)</td></tr>
+<tr><td>Température ambiante min. en exploitation à vitesse réduite</td><td>-10 °C (14 °F)</td></tr>
+<tr><td>Température durant le stockage/transport</td><td>-25 à +65/70 °C (-13 à +149/158 °F)</td></tr>
+<tr><td>Altitude max. au-dessus du niveau de la mer sans déclassement</td><td>1 000 m (3 280 pi)</td></tr>
+<tr><td>Altitude max. au-dessus du niveau de la mer avec déclassement</td><td>3 000 m (9 842 pi)</td></tr>
+<tr><td>Normes CEM, Émission</td><td>CEI/EN 61800-3</td></tr>
+<tr><td>Normes CEM, Immunité</td><td>CEI/EN 61800-3</td></tr>
+<tr><td>Classe d’eﬃcacité énergétique</td><td>IE2<strong><sup>(2)</sup></strong></td></tr>
+</table>
+</div>
 
 > **1** Pour plus d’informations, consulter la section Déclassement dans le manuel de configuration.
 
@@ -4610,17 +4705,20 @@ Nombre d’entrées analogiques 2 Numéro de borne 53 (201), 54 (202) Modes Tens
 
 ### Spécifications
 
-|Niveau de tension|-10 à +10 V (échelonnable)|
-|---|---|
-|Résistance d’entrée, Ri|Environ 10 kΩ|
-|Tension maximale|± 20 V|
-|Courant|Commutateur A53 (S201)/A54 (S202) = ON (I)|
-|Niveau de courant|0/4 à 20 mA (échelonnable)|
-|Résistance d’entrée, Ri|Environ 200 Ω|
-|Courant maximal|30 mA|
-|Résolution des entrées analogiques|10 bits (signe +)|
-|Précision des entrées analogiques|Erreur max. 0,5 % de l’échelle totale|
-|Largeur de bande|100 Hz|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Niveau de tension</td><td>-10 à +10 V (échelonnable)</td></tr>
+<tr><td>Résistance d’entrée, Ri</td><td>Environ 10 kΩ</td></tr>
+<tr><td>Tension maximale</td><td>± 20 V</td></tr>
+<tr><td>Courant</td><td>Commutateur A53 (S201)/A54 (S202) = ON (I)</td></tr>
+<tr><td>Niveau de courant</td><td>0/4 à 20 mA (échelonnable)</td></tr>
+<tr><td>Résistance d’entrée, Ri</td><td>Environ 200 Ω</td></tr>
+<tr><td>Courant maximal</td><td>30 mA</td></tr>
+<tr><td>Résolution des entrées analogiques</td><td>10 bits (signe +)</td></tr>
+<tr><td>Précision des entrées analogiques</td><td>Erreur max. 0,5 % de l’échelle totale</td></tr>
+<tr><td>Largeur de bande</td><td>100 Hz</td></tr>
+</table>
+</div>
 
 Les entrées analogiques sont isolées galvaniquement de la tension d’alimentation (PELV) et d’autres bornes haute tension.
 
@@ -4720,19 +4818,22 @@ L’alimentation 24 V CC est isolée galvaniquement de la tension d’alimentati
 
 ### Spécifications
 
-|Environnement conforme à la norme EN 60664-1|Catégorie de surtension III/degré de pollution 2|
-|---|---|
-|**N° de borne relais 02**|4-6 (interruption), 4-5 (établissement)|
-|Charge maximale sur les bornes (CA-1)<sup>**(1)**</sup>sur 4–5 (NO) (charge ré-<br>sistive)<sup>**(2)(3)**</sup>|400 V CA, 2 A|
-|Charge maximale sur les bornes (CA-15)<sup>**(1)**</sup>4–5 (NO) (charge induc-<br>tive à cosφ 0,4)|240 V CA, 0,2 A|
-|Charge maximale sur les bornes (CC-1)<sup>**(1)**</sup>sur 4–5 (NO) (charge ré-<br>sistive)|80 V CC, 2 A|
-|Charge maximale sur les bornes (CC-13)<sup>**(1)**</sup>sur 4–5 (NO) (charge in-<br>ductive)|24 V CC, 0,1 A|
-|Charge maximale sur les bornes (CA-1)<sup>**(1)**</sup>sur 4–6 (NF) (charge résis-<br>tive)|240 V CA, 2 A|
-|Charge maximale sur les bornes (CA-15)<sup>**(1)**</sup>4–6 (NO) (charge induc-<br>tive à cosφ 0,4)|240 V CA, 0,2 A|
-|Charge maximale sur les bornes (CC-1)<sup>**(1)**</sup>sur 4–6 (NF) (charge résis-<br>tive)|50 V CC, 2 A|
-|Charge maximale sur les bornes (CC-13)<sup>**(1)**</sup>sur 4–6 (NF) (charge in-<br>ductive)|24 V CC, 0,1 A|
-|Charge minimale sur les bornes sur 4-6 (NF), 4-5 (NO)|24 V CC 10 mA, 24 V CA 2 mA|
-|Environnement conforme à la norme EN 60664-1|Catégorie de surtension III/degré de pollution 2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Environnement conforme à la norme EN 60664-1</td><td>Catégorie de surtension III/degré de pollution 2</td></tr>
+<tr><td><strong>N° de borne relais 02</strong></td><td>4-6 (interruption), 4-5 (établissement)</td></tr>
+<tr><td>Charge maximale sur les bornes (CA-1)<strong><sup>(1)</sup></strong> sur 4–5 (NO) (charge ré-<br>sistive)<strong><sup>(2)(3)</sup></strong></td><td>400 V CA, 2 A</td></tr>
+<tr><td>Charge maximale sur les bornes (CA-15)<strong><sup>(1)</sup></strong> 4–5 (NO) (charge induc-<br>tive à cosφ 0,4)</td><td>240 V CA, 0,2 A</td></tr>
+<tr><td>Charge maximale sur les bornes (CC-1)<strong><sup>(1)</sup></strong> sur 4–5 (NO) (charge ré-<br>sistive)</td><td>80 V CC, 2 A</td></tr>
+<tr><td>Charge maximale sur les bornes (CC-13)<strong><sup>(1)</sup></strong>sur 4–5 (NO) (charge in-<br>ductive)</td><td>24 V CC, 0,1 A</td></tr>
+<tr><td>Charge maximale sur les bornes (CA-1)<strong><sup>(1)</sup></strong>sur 4–6 (NF) (charge résis-<br>tive)</td><td>240 V CA, 2 A</td></tr>
+<tr><td>Charge maximale sur les bornes (CA-15)<strong><sup>(1)</sup></strong>4–6 (NO) (charge induc-<br>tive à cosφ 0,4)</td><td>240 V CA, 0,2 A</td></tr>
+<tr><td>Charge maximale sur les bornes (CC-1)<strong><sup>(1)</sup></strong>sur 4–6 (NF) (charge résis-<br>tive)</td><td>50 V CC, 2 A</td></tr>
+<tr><td>Charge maximale sur les bornes (CC-13)<strong><sup>(1)</sup></strong>sur 4–6 (NF) (charge in-<br>ductive)</td><td>24 V CC, 0,1 A</td></tr>
+<tr><td>Charge minimale sur les bornes sur 4-6 (NF), 4-5 (NO)</td><td>24 V CC 10 mA, 24 V CA 2 mA</td></tr>
+<tr><td>Environnement conforme à la norme EN 60664-1</td><td>Catégorie de surtension III/degré de pollution 2</td></tr>
+</table>
+</div>
 
 > **1** CEI 60947 parties 4 et 5.
 
@@ -4788,11 +4889,14 @@ Les variateurs sans fusibles côté alimentation ne satisfont pas aux normes d�
 
 **Tableau 49: Options de fusible**
 
-|**Tension d’alimentation (V)**|**Modèle**|**Référence Bussmann**|
-|---|---|---|
-|380–480|N355–N400|170M6014|
-|380–480|N450–N560|170M7309|
-|525–690|Tous|170M7342|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension d’alimentation (V)</strong></th><th><strong>Modèle</strong></th><th><strong>Référence Bussmann</strong></th></tr>
+<tr><td>380–480</td><td>N355–N400</td><td>170M6014</td></tr>
+<tr><td>380–480</td><td>N450–N560</td><td>170M7309</td></tr>
+<tr><td>525–690</td><td>Tous</td><td>170M7342</td></tr>
+</table>
+</div>
 
 Les fusibles répertoriés au Tableau 49 peuvent être utilisés sur un circuit capable de fournir 100 000 Arms (symétriques), en fonction de la tension nominale du variateur. Avec des fusibles adaptés, le courant nominal de court-circuit (SCCR) du variateur s’élève à 100 000 Arms. Les variateurs E1h et E2h sont fournis avec des fusibles internes afin de se conformer au SCCR de 100 kA. Les variateurs E3h et E4h doivent être munis de fusibles de type aR afin de se conformer au SCCR de 100 kA.
 
@@ -4806,15 +4910,18 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 **Tableau 50: Exigences de SCCR pour interrupteur-sectionneur**
 
-|**Tension d’alimentation (V)**|**Modèle**|**Courant nominal de court-circuit (A)**|**Protection requise**|
-|---|---|---|---|
-|380–480|N355–N450|42 000|Disjoncteur|
-|||100 000|Fusible de classe L, 800 A|
-|380–480|N500–N560|42 000|Disjoncteur|
-|||100 000|Fusible de classe L, 1 200 A|
-|525–690|N450–N630|42 000|Disjoncteur|
-|||100 000|Fusible de classe L, 800 A|
-|525–690|N710–N800|42 000|Disjoncteur|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension d’alimentation (V)</strong></th><th><strong>Modèle</strong></th><th><strong>Courant nominal de court-circuit (A)</strong></th><th><strong>Protection requise</strong></th></tr>
+<tr><td rowspan="2">380–480</td><td rowspan="2">N355–N450</td><td>42 000</td><td>Disjoncteur</td></tr>
+<tr><td>100 000</td><td>Fusible de classe L, 800 A</td></tr>
+<tr><td rowspan="2">380–480</td><td rowspan="2">N500–N560</td><td>42 000</td><td>Disjoncteur</td></tr>
+<tr><td>100 000</td><td>Fusible de classe L, 1 200 A</td></tr>
+<tr><td rowspan="2">525–690</td><td rowspan="2">N450–N630</td><td>42 000</td><td>Disjoncteur</td></tr>
+<tr><td>100 000</td><td>Fusible de classe L, 800 A</td></tr>
+<tr><td>525–690</td><td>N710–N800</td><td>42 000</td><td>Disjoncteur</td></tr>
+</table>
+</div>
 
 <span id="page-124"></span>
 
@@ -4824,9 +4931,12 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 ### Spécifications
 
-|**Tension d’alimentation (V)**|**Modèle**|**Courant nominal de court-circuit (A)**|**Protection requise**|
-|---|---|---|---|
-|||100 000|Fusible de classe L, 1 200 A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension d’alimentation (V)</strong></th><th><strong>Modèle</strong></th><th><strong>Courant nominal de court-circuit (A)</strong></th><th><strong>Protection requise</strong></th></tr>
+<tr><td></td><td></td><td>100 000</td><td>Fusible de classe L, 1 200 A</td></tr>
+</table>
+</div>
 
 ## 9.8 Dimensions du boîtier
 
@@ -5006,9 +5116,11 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 **Illustration 68: Terminaison du blindage RFI et dimensions de la plaque d’entrée des câbles pour E4h**
 
-|1<br>Terminaison du blindage RFI (de série avec l’option|3<br>Plaque d’entrée des câbles|
-|---|---|
-|RFI)<br>2<br>Câble/bride CEM||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1 Terminaison du blindage RFI (de série avec l’option RFI)<br>2 Câble/bride CEM</td><td>3 Plaque d’entrée des câbles</td></tr>
+</table>
+</div>
 
 <span id="page-140"></span>
 
@@ -5018,13 +5130,13 @@ Toutes les unités commandées et fournies avec un interrupteur-sectionneur inst
 
 ## 9.9 Débit d’air dans le boîtier
 
-||225 mm (8.9 in)|||225 mm (8.9 in)|225 mm (8.9 in)|e30bf699.10|
-|---|---|---|---|---|---|---|
+|225 mm (8.9 in)|225 mm (8.9 in)|225 mm (8.9 in)|e30bf699.10|
+|---|---|---|---|
 
 **Illustration 69: Débit d’air dans les boîtiers E1h/E2h (gauche) et E3h/E4h (droite)**
 
-|||||225 mm (8.9 in)||e30bf700.10|
-|---|---|---|---|---|---|---|
+|225 mm (8.9 in)|e30bf700.10|
+|---|---|
 
 **Illustration 70: Débit d’air à l’aide de kits de refroidissement par l’arrière sur les boîtiers E1h/E2h (gauche) et E3h/E4h (droite)**
 
@@ -5034,10 +5146,13 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 
 **Tableau 51: Couples de serrage nominaux**
 
-|**Emplacement**||**Taille de boulon**|**Couple [Nm (po-lb)]**||||
-|---|---|---|---|---|---|---|
-|Bornes réseau||M10/M12|19 (168)/37 (335)||||
-|Bornes du moteur||M10/M12|19 (168)/37 (335)||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Emplacement</strong></th><th><strong>Taille de boulon</strong></th><th><strong>Couple [Nm (po-lb)]</strong></th></tr>
+<tr><td>Bornes réseau</td><td>M10/M12</td><td>19 (168)/37 (335)</td></tr>
+<tr><td>Bornes du moteur</td><td>M10/M12</td><td>19 (168)/37 (335)</td></tr>
+</table>
+</div>
 
 <span id="page-141"></span>
 
@@ -5047,18 +5162,21 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 
 ### Spécifications
 
-|**Emplacement**|**Taille de boulon**|**Couple [Nm (po-lb)]**|
-|---|---|---|
-|Bornes de mise à la terre|M8/M10|9,6 (84)/19,1 (169)|
-|Bornes de freinage|M8|9,6 (84)|
-|Bornes de répartition de la charge|M10/M12|19 (168)/37 (335)|
-|Bornes régén. (boîtiers E1h/E2h)|M8|9,6 (84)|
-|Bornes régén. (boîtiers E3h/E4h)|M10/M12|19 (168)/37 (335)|
-|Bornes de relais|–|0,5 (4)|
-|Protection de porte/panneau|M5|2,3 (20)|
-|Plaque d’entrée des câbles|M5|2,3 (20)|
-|Panneau d’accès au radiateur|M5|2,3 (20)|
-|Cache de communication série|M5|2,3 (20)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Emplacement</strong></th><th><strong>Taille de boulon</strong></th><th><strong>Couple [Nm (po-lb)]</strong></th></tr>
+<tr><td>Bornes de mise à la terre</td><td>M8/M10</td><td>9,6 (84)/19,1 (169)</td></tr>
+<tr><td>Bornes de freinage</td><td>M8</td><td>9,6 (84)</td></tr>
+<tr><td>Bornes de répartition de la charge</td><td>M10/M12</td><td>19 (168)/37 (335)</td></tr>
+<tr><td>Bornes régén. (boîtiers E1h/E2h)</td><td>M8</td><td>9,6 (84)</td></tr>
+<tr><td>Bornes régén. (boîtiers E3h/E4h)</td><td>M10/M12</td><td>19 (168)/37 (335)</td></tr>
+<tr><td>Bornes de relais</td><td>–</td><td>0,5 (4)</td></tr>
+<tr><td>Protection de porte/panneau</td><td>M5</td><td>2,3 (20)</td></tr>
+<tr><td>Plaque d’entrée des câbles</td><td>M5</td><td>2,3 (20)</td></tr>
+<tr><td>Panneau d’accès au radiateur</td><td>M5</td><td>2,3 (20)</td></tr>
+<tr><td>Cache de communication série</td><td>M5</td><td>2,3 (20)</td></tr>
+</table>
+</div>
 
 <span id="page-142"></span>
 
@@ -5092,29 +5210,32 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 
 **Tableau 52: Abréviations, acronymes et symboles**
 
-|**Terme**|**Définition**|
-|---|---|
-|°C|Degrés Celsius|
-|°F|Degrés Fahrenheit|
-|Ω|Ohm|
-|CA|Courant alternatif|
-|AEO|Optimisation automatique de l’énergie|
-|ACP|Processeur de contrôle de l’application|
-|AMA|Adaptation automatique au moteur|
-|AWG|American Wire Gauge (calibre américain des fils)|
-|CPU|Unité centrale|
-|CSIV|Valeurs d’initialisation spécifiques au client|
-|TC|Transformateur de courant|
-|CC|Courant continu|
-|DVM|Voltmètre numérique|
-|EEPROM|Mémoire morte programmable effaçable électriquement|
-|CEM|Compatibilité électromagnétique|
-|EMI|Interférences électromagnétiques|
-|ESD|Décharge électrostatique|
-|ETR|Relais thermique électronique|
-|fM,N|Fréquence nominale du moteur|
-|FPC|Carte de puissance du ventilateur|
-|HF|Haute fréquence|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Déﬁnition</strong></th></tr>
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>°F</td><td>Degrés Fahrenheit</td></tr>
+<tr><td>Ω</td><td>Ohm</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AEO</td><td>Optimisation automatique de l’énergie</td></tr>
+<tr><td>ACP</td><td>Processeur de contrôle de l’application</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>AWG</td><td>American Wire Gauge (calibre américain des ﬁls)</td></tr>
+<tr><td>CPU</td><td>Unité centrale</td></tr>
+<tr><td>CSIV</td><td>Valeurs d’initialisation spéciﬁques au client</td></tr>
+<tr><td>TC</td><td>Transformateur de courant</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>DVM</td><td>Voltmètre numérique</td></tr>
+<tr><td>EEPROM</td><td>Mémoire morte programmable eﬀaçable électriquement</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>EMI</td><td>Interférences électromagnétiques</td></tr>
+<tr><td>ESD</td><td>Décharge électrostatique</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>FPC</td><td>Carte de puissance du ventilateur</td></tr>
+<tr><td>HF</td><td>Haute fréquence</td></tr>
+</table>
+</div>
 
 <span id="page-143"></span>
 
@@ -5122,40 +5243,43 @@ Appliquer le couple adéquat pour serrer les fixations aux endroits répertorié
 
 ### Manuel d’utilisation
 
-|**Terme**|**Définition**|
-|---|---|
-|HVAC|Chauffage, ventilation et climatisation|
-|Hz|Hertz|
-|ILIM|Limite de courant|
-|IINV|Courant de sortie nominal onduleur|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
-|IVLT,N|Courant nominal de sortie fourni par le variateur|
-|CEI|Commission électrotechnique internationale|
-|IGBT|Transistor bipolaire à grille isolée|
-|E/S|Entrées/sorties|
-|IP|Protection contre les infiltrations|
-|kHz|Kilohertz|
-|kW|Kilowatt|
-|Ld|Inductance moteur axe d|
-|Lq|Inductance moteur axe q|
-|LC|Inductance-condensateur|
-|LCP|Panneau de commande local|
-|LED|Diode électroluminescente|
-|LOP|Boîtier de commande locale|
-|mA|Milliampère|
-|MCB|Disjoncteurs miniatures|
-|Disjoncteur|Disjoncteur à boîtier moulé|
-|MCO|Option de contrôle du mouvement|
-|MCP|Processeur de contrôle du moteur|
-|MCT|Outil de contrôle du mouvement|
-|MDCIC|Carte d’interface de commande multi-variateurs|
-|mV|Millivolts|
-|NEMA|National Electrical Manufacturers Association|
-|NTC|Coefficient de température négative|
-|PM,N|Puissance nominale du moteur|
-|PCB|Carte électronique|
-|PE|Protection par mise à la terre|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Déﬁnition</strong></th></tr>
+<tr><td>HVAC</td><td>Chauﬀage, ventilation et climatisation</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>ILIM</td><td>Limite de courant</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur</td></tr>
+<tr><td>CEI</td><td>Commission électrotechnique internationale</td></tr>
+<tr><td>IGBT</td><td>Transistor bipolaire à grille isolée</td></tr>
+<tr><td>E/S</td><td>Entrées/sorties</td></tr>
+<tr><td>IP</td><td>Protection contre les inﬁltrations</td></tr>
+<tr><td>kHz</td><td>Kilohertz</td></tr>
+<tr><td>kW</td><td>Kilowatt</td></tr>
+<tr><td>Ld</td><td>Inductance moteur axe d</td></tr>
+<tr><td>Lq</td><td>Inductance moteur axe q</td></tr>
+<tr><td>LC</td><td>Inductance-condensateur</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>LED</td><td>Diode électroluminescente</td></tr>
+<tr><td>LOP</td><td>Boîtier de commande locale</td></tr>
+<tr><td>mA</td><td>Milliampère</td></tr>
+<tr><td>MCB</td><td>Disjoncteurs miniatures</td></tr>
+<tr><td>Disjoncteur</td><td>Disjoncteur à boîtier moulé</td></tr>
+<tr><td>MCO</td><td>Option de contrôle du mouvement</td></tr>
+<tr><td>MCP</td><td>Processeur de contrôle du moteur</td></tr>
+<tr><td>MCT</td><td>Outil de contrôle du mouvement</td></tr>
+<tr><td>MDCIC</td><td>Carte d’interface de commande multi-variateurs</td></tr>
+<tr><td>mV</td><td>Millivolts</td></tr>
+<tr><td>NEMA</td><td>National Electrical Manufacturers Association</td></tr>
+<tr><td>NTC</td><td>Coeﬃcient de température négative</td></tr>
+<tr><td>PM,N</td><td>Puissance nominale du moteur</td></tr>
+<tr><td>PCB</td><td>Carte électronique</td></tr>
+<tr><td>PE</td><td>Protection par mise à la terre</td></tr>
+</table>
+</div>
 
 <span id="page-144"></span>
 
@@ -5197,11 +5321,13 @@ Le réglage du paramètre 0-03 Réglages régionaux sur [0] International ou [1]
 
 **Tableau 53: Réglages des paramètres par défaut selon International/Amérique Nord**
 
-|**Paramètre**|**Valeur du paramètre par**|**Valeur du paramètre par**|
-|---|---|---|
-||**défaut : International**|**défaut : Amérique Nord**|
-|Paramètre 0-03 Réglages régionaux|International|Amérique Nord|
-|Paramètre 0-71 Format date|JJ-MM-AAAA|MM/JJ/AAAA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Valeur du paramètre par défaut : International</strong></th><th><strong>Valeur du paramètre par défaut : Amérique Nord</strong></th></tr>
+<tr><td>Paramètre 0-03 Réglages régionaux</td><td>International</td><td>Amérique Nord</td></tr>
+<tr><td>Paramètre 0-71 Format date</td><td>JJ-MM-AAAA</td><td>MM/JJ/AAAA</td></tr>
+</table>
+</div>
 
 <span id="page-145"></span>
 
@@ -5209,27 +5335,30 @@ Le réglage du paramètre 0-03 Réglages régionaux sur [0] International ou [1]
 
 ### Manuel d’utilisation
 
-|**Paramètre**|**Valeur du paramètre par**<br>**défaut : International**|**Valeur du paramètre par**<br>**défaut : Amérique Nord**|
-|---|---|---|
-|Paramètre 0-72 Format heure|24 h|12 h|
-|Paramètre 1-20 Puissance moteur [kW]<sup>**(1)**</sup>|–|–|
-|Paramètre 1-21 Puissance moteur [CV]<sup>**(2)**</sup>|–|–|
-|Paramètre 1-22 Tension moteur [V]|230/400/575|208/460/575|
-|Paramètre 1-23 Fréq. moteur|50 Hz|60 Hz|
-|Paramètre 3-03 Réf. max.|50 Hz|60 Hz|
-|Paramètre 3-04 Fonction référence|Somme|Externe/prédéfinie|
-|Paramètre 4-13 Vit.mot., limite supér.<sup>**(3)**</sup>|1 500 tr/min|1 800 tr/min|
-|Paramètre 4-14 Vitesse moteur limite haute [Hz]<sup>**(4)**</sup>|50 Hz|60 Hz|
-|Paramètre 4-19 Frq.sort.lim.hte|100 Hz|120 Hz|
-|Paramètre 4-53 Avertis. vitesse haute|1 500 tr/min|1 800 tr/min|
-|Paramètre 5-12 E.digit.born.27|Lâchage|Verrouillage sécu.|
-|Paramètre 5-40 Fonction relais|Alarme|Pas d’alarme|
-|Paramètre 6-15 Val.ret./Réf.haut.born. 53|50 Hz|60 Hz|
-|Paramètre 6-50 S.born.42|Speed 0-HighLim (Vit. 0-<br>lim. sup.)|Vit. 4-20 mA|
-|Paramètre 14-20 Mode reset|Reset manuel|Reset auto. infini|
-|Paramètre 22-85 Speed at Design Point (RPM) (Vit pt de fonctionne-<br>ment (tr/min))|1 500 tr/min|1 800 tr/min|
-|Paramètre 22-86 Speed at Design Point (Hz) (Vit pt de fonctionnement<br>(Hz))|50 Hz|60 Hz|
-|Paramètre 24-04 Fire Mode Max Reference (Réf. max. mode incendie)|50 Hz|60 Hz|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Valeur du paramètre par défaut : International</strong></th><th><strong>Valeur du paramètre par défaut : Amérique Nord</strong></th></tr>
+<tr><td>Paramètre 0-72 Format heure</td><td>24 h</td><td>12 h</td></tr>
+<tr><td>Paramètre 1-20 Puissance moteur [kW]<strong><sup>(1)</sup></strong></td><td>–</td><td>–</td></tr>
+<tr><td>Paramètre 1-21 Puissance moteur [CV]<strong><sup>(2)</sup></strong></td><td>–</td><td>–</td></tr>
+<tr><td>Paramètre 1-22 Tension moteur [V]</td><td>230/400/575</td><td>208/460/575</td></tr>
+<tr><td>Paramètre 1-23 Fréq. moteur</td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramètre 3-03 Réf. max.</td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramètre 3-04 Fonction référence</td><td>Somme</td><td>Externe/prédéﬁnie</td></tr>
+<tr><td>Paramètre 4-13 Vit.mot., limite supér.<strong><sup>(3)</sup></strong></td><td>1 500 tr/min</td><td>1 800 tr/min</td></tr>
+<tr><td>Paramètre 4-14 Vitesse moteur limite haute [Hz]<strong><sup>(4)</sup></strong></td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramètre 4-19 Frq.sort.lim.hte</td><td>100 Hz</td><td>120 Hz</td></tr>
+<tr><td>Paramètre 4-53 Avertis. vitesse haute</td><td>1 500 tr/min</td><td>1 800 tr/min</td></tr>
+<tr><td>Paramètre 5-12 E.digit.born.27</td><td>Lâchage</td><td>Verrouillage sécu.</td></tr>
+<tr><td>Paramètre 5-40 Fonction relais</td><td>Alarme</td><td>Pas d’alarme</td></tr>
+<tr><td>Paramètre 6-15 Val.ret./Réf.haut.born. 53</td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramètre 6-50 S.born.42</td><td>Speed 0-HighLim (Vit. 0-lim. sup.)</td><td>Vit. 4-20 mA</td></tr>
+<tr><td>Paramètre 14-20 Mode reset</td><td>Reset manuel</td><td>Reset auto. inﬁni</td></tr>
+<tr><td>Paramètre 22-85 Speed at Design Point (RPM) (Vit pt de fonctionne-ment (tr/min))</td><td>1 500 tr/min</td><td>1 800 tr/min</td></tr>
+<tr><td>Paramètre 22-86 Speed at Design Point (Hz) (Vit pt de fonctionnement (Hz))</td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramètre 24-04 Fire Mode Max Reference (Réf. max. mode incendie)</td><td>50 Hz</td><td>60 Hz</td></tr>
+</table>
+</div>
 
 > **1** uniquement visible lorsque le paramètre 0-03 Réglages régionaux est réglé sur [0] International.
 

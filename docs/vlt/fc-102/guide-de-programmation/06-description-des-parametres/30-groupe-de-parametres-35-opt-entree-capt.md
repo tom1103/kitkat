@@ -4,169 +4,221 @@
 
 ### 35-00 Unité temp. born.X48/4
 
-|Valeur par défaut :|[60] °C|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[60] °C</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Choisir l’unité à utiliser pour les régl. et affich. à l’entrée de temp. X48/4.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[60]*|°C||
-|[160]|°F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[60]*</td><td>°C</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+</table>
+</div>
 
 ### 35-01 Type entrée born.X48/4
 
-|Valeur par défaut :|[0] Non connecté|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Non connecté</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher le type de capteur de température détecté à l’entrée X48/4.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Non connecté||
-|[1]|PT100 2-fils||
-|[3]|PT1000 2-fils||
-|[5]|PT100 3-fils||
-|[7]|PT1000 3-fils||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Non connecté</td><td></td></tr>
+<tr><td>[1]</td><td>PT100 2-fils</td><td></td></tr>
+<tr><td>[3]</td><td>PT1000 2-fils</td><td></td></tr>
+<tr><td>[5]</td><td>PT100 3-fils</td><td></td></tr>
+<tr><td>[7]</td><td>PT1000 3-fils</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-611"></span>
 
 ### 35-02 Unité temp. born.X48/7
 
-|Valeur par défaut :|[60] °C|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[60] °C</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Choisir l’unité à utiliser pour les régl. et affich. à l’entrée de temp. X48/7.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[60]*|°C||
-|[160]|°F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[60]*</td><td>°C</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+</table>
+</div>
 
 ### 35-03 Type entrée born.X48/7
 
-|Valeur par défaut :|[0] Non connecté|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Non connecté</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher le type de capteur de t° détecté à l’entrée X48/7.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Non connecté||
-|[1]|PT100 2-fils||
-|[3]|PT1000 2-fils||
-|[5]|PT100 3-fils||
-|[7]|PT1000 3-fils||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Non connecté</td><td></td></tr>
+<tr><td>[1]</td><td>PT100 2-fils</td><td></td></tr>
+<tr><td>[3]</td><td>PT1000 2-fils</td><td></td></tr>
+<tr><td>[5]</td><td>PT100 3-fils</td><td></td></tr>
+<tr><td>[7]</td><td>PT1000 3-fils</td><td></td></tr>
+</table>
+</div>
 
 ### 35-04 Unité temp. born.X48/10
 
-|Valeur par défaut :|[60] °C|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[60] °C</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Choisir l’unité à utiliser pour les régl. et affich. à l’entrée de temp. X48/10.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[60]*|°C||
-|[160]|°F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[60]*</td><td>°C</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+</table>
+</div>
 
 ### 35-05 Type entrée born.X48/10
 
-|Valeur par défaut :|[0] Non connecté|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Non connecté</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-612"></span>
 
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher le type de capteur de t° détecté à l’entrée X48/10.
 
-|**Option**|**Nom**|**Description**||
-|---|---|---|---|
-|[0]*|Non connecté|||
-|[1]|PT100 2-fils|||
-|[3]|PT1000 2-fils|||
-|[5]|PT100 3-fils|||
-|[7]|PT1000 3-fils|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Non connecté</td><td></td></tr>
+<tr><td>[1]</td><td>PT100 2-fils</td><td></td></tr>
+<tr><td>[3]</td><td>PT1000 2-fils</td><td></td></tr>
+<tr><td>[5]</td><td>PT100 3-fils</td><td></td></tr>
+<tr><td>[7]</td><td>PT1000 3-fils</td><td></td></tr>
+</table>
+</div>
 
 35-06 Fonct° alarme capteur de t°
 
-|Valeur par défaut :|[5] Arrêt et alarme|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[5] Arrêt et alarme</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la fonction d’alarme.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Inactif||
-|[2]|Arrêt||
-|[5]*|Arrêt et alarme||
-|[27]|Forced stop and trip||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Inactif</td><td></td></tr>
+<tr><td>[2]</td><td>Arrêt</td><td></td></tr>
+<tr><td>[5]*</td><td>Arrêt et alarme</td><td></td></tr>
+<tr><td>[27]</td><td>Forced stop and trip</td><td></td></tr>
+</table>
+</div>
 
 ## 6.30.2 35-1* Entrée temp.X48/4
 
 35-14 Constante tps filtre borne X48/4
 
-|Valeur par défaut :|0,005 s|Type de paramètre :|Plage, 0,005 à 10 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0,005 s</td><td>Type de paramètre :</td><td>Plage, 0,005 à 10 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la constante de temps de filtrage. Il s’agit de la constante de temps numérique du filtre passe-bas de 1<sup>er</sup> ordre pour la suppression du bruit électrique sur la borne X48/4. Une valeur élevée améliore l’atténuation mais accroît le retard via le filtre.
 
 ### 35-15 Surv. temp. borne X48/4
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-613"></span>
 
 Ce paramètre permet d’activer ou de désactiver la surveillance de température pour la borne X48/4. Régler les limites de température au paramètre 35-16 Limite temp. basse born.X48/4 et au paramètre 35-17 Limite temp. haute born.X48/4.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé||
-|[1]|Activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td></td></tr>
+</table>
+</div>
 
 35-16 Limite temp. basse born.X48/4
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, -50 à par. 35-17|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, -50 à par. 35-17</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’affichage de température minimum souhaité pour le fonctionnement normal du capteur de température à la borne X48/4.
 
 35-17 Limite temp. haute born.X48/4
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 35-16 à 204|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 35-16 à 204</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’affichage de température maximum souhaité pour le fonctionnement normal du capteur de température à la borne X48/4.
 
@@ -174,47 +226,59 @@ Saisir l’affichage de température maximum souhaité pour le fonctionnement no
 
 35-24 Constante tps filtre borne X48/7
 
-|Valeur par défaut :|0,005 s|Type de paramètre :|Plage, 0,005 à 10 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0,005 s</td><td>Type de paramètre :</td><td>Plage, 0,005 à 10 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la constante de temps de filtrage. Il s’agit de la constante de temps numérique du filtre passe-bas de 1<sup>er</sup> ordre pour la suppression du bruit électrique sur la borne X48/7. Une valeur élevée améliore l’atténuation mais accroît le retard via le filtre.
 
 35-25 Surv. temp. borne X48/7
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre permet d’activer ou de désactiver la surveillance de température pour la borne X48/4. Régler les limites de température au paramètre 35-26 Limite temp. basse born.X48/7 et au paramètre 35-27 Limite temp. haute born.X48/7.
 
 <span id="page-614"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé||
-|[1]|Activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td></td></tr>
+</table>
+</div>
 
 35-26 Limite temp. basse born.X48/7
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, -50 à par. 35-27|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, -50 à par. 35-27</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’affichage de température minimum souhaité pour le fonctionnement normal du capteur de température à la borne X48/7.
 
 35-27 Limite temp. haute born.X48/7
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 35-26 à 204|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 35-26 à 204</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’affichage de température maximum souhaité pour le fonctionnement normal du capteur de température à la borne X48/7.
 
@@ -222,48 +286,59 @@ Saisir l’affichage de température maximum souhaité pour le fonctionnement no
 
 35-34 Constante tps filtre borne X48/10
 
-|Valeur par défaut :|0,005 s|Type de paramètre :|Plage, 0,005 à 10 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0,005 s</td><td>Type de paramètre :</td><td>Plage, 0,005 à 10 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la constante de temps de filtrage. Il s’agit de la constante de temps numérique du filtre passe-bas de 1<sup>er</sup> ordre pour la suppression du bruit électrique sur la borne X48/10. Une valeur élevée améliore l’atténuation mais accroît le retard via le filtre.
 
 35-35 Surv. temp. borne X48/10
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre permet d’activer ou de désactiver la surveillance de température pour la borne X48/4. Régler les limites de température dans le paramètre 35-36 Limite temp. basse born.X48/10 et dans le paramètre 35-37 Limite temp. haute born.X48/10.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé||
-|[1]|Activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-615"></span>
 
 35-36 Limite temp. basse born.X48/10
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, -50 à par. 35-37|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, -50 à par. 35-37</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’affichage de température minimum souhaité pour le fonctionnement normal du capteur de température à la borne X48/10.
 
 35-37 Limite temp. haute born.X48/10
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 35-36 à 204|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 35-36 à 204</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’affichage de température maximum souhaité pour le fonctionnement normal du capteur de température à la borne X48/10.
 
@@ -271,30 +346,37 @@ Saisir l’affichage de température maximum souhaité pour le fonctionnement no
 
 35-42 Ech.min.I/ born X48/2
 
-|Valeur par défaut :|4 mA|Type de paramètre :|Plage, 0 à 20 mA|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>4 mA</td><td>Type de paramètre :</td><td>Plage, 0 à 20 mA</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le courant (mA) correspondant à la valeur de réf. basse définie au paramètre 35-44 Val. ret./Réf.bas.born.X48/2. La valeur doit être supérieure à 2 mA pour activer la fonction de temporisation zéro signal dans le paramètre 6-01 Fonction/tempo60.
 
 35-43 Ech.max.I/ born X48/2
 
-|Valeur par défaut :|20 mA|Type de paramètre :|Plage, 0 à 20 mA|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>20 mA</td><td>Type de paramètre :</td><td>Plage, 0 à 20 mA</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le courant (mA) correspondant à la valeur de réf. haute définie au paramètre 35-45 Val. ret./Réf.haut.born.X48/2.
 
 35-44 Val.ret./Réf.bas.born.X48/2
 
-|Valeur par défaut :|0 ReferenceFeedbackUnit|Type de paramètre :|Plage, -999999,999<br>à 999999,999<br>ReferenceFeedbackUnit|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 ReferenceFeedbackUnit</td><td>Type de paramètre :</td><td>Plage, -999999,999<br>à 999999,999 ReferenceFeedbackUnit</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur de référence ou de signal de retour (en tr/min, Hz, bar, etc.) correspondant à la tension ou au courant défini au paramètre 35-42 Ech.min.I/ born X48/2.
 
@@ -302,34 +384,44 @@ Saisir la valeur de référence ou de signal de retour (en tr/min, Hz, bar, etc.
 
 ### 35-45 Val.ret./Réf.haut.born.X48/2
 
-|Valeur par défaut :|100 ReferenceFeedbackUnit|Type de paramètre :|Plage, -999999,999<br>à 999999,999<br>ReferenceFeedbackUnit|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 ReferenceFeedbackUnit</td><td>Type de paramètre :</td><td>Plage, -999999,999<br>à 999999,999 ReferenceFeedbackUnit</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur de référence ou de signal de retour (en tr/min, Hz, bar, etc.) correspondant à la tension ou au courant défini au paramètre 35-43 Ech.max.I/ born. X48/2.
 
 35-46 Constante tps filtre borne X48/2
 
-|Valeur par défaut :|0,005 s|Type de paramètre :|Plage, 0,005 à 10 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0,005 s</td><td>Type de paramètre :</td><td>Plage, 0,005 à 10 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la constante de temps de filtrage. Il s’agit de la constante de temps numérique du filtre passe-bas de 1<sup>er</sup> ordre pour la suppression du bruit électrique sur la borne X48/2. Une valeur élevée améliore l’atténuation mais accroît le retard via le filtre.
 
 35-48 Term. X48/10 Live Zero
 
-|Valeur par défaut :|[1] Activé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour désactiver ou activer la fonction de surveillance zéro signal.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactivé||
-|[1]*|Activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]*</td><td>Activé</td><td></td></tr>
+</table>
+</div>

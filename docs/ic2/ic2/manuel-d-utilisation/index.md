@@ -60,16 +60,19 @@ Les courants de fuite du variateur dépassent 3,5 mA. S’assurer que la taille 
 
 #### 3.1 Encombrement
 
-|Taille du<br>boîtier<br>de pro-|Hauteur<br>[mm (po)]|||Largeur<br>[mm (po)]||Profondeur<br>[mm (po)]<sup>(1)</sup>|Trous de<br>fixation<br>[mm (po)]|W<br>w<br>Ø A|
-|---|---|---|---|---|---|---|---|---|
-|tection|H|H1<sup>(2)</sup>|h|L|l|P|A|D|
-|MA01c|150 (5,9)|216 (8,5)|140,4 (5,5)|70 (2,8)|55 (2,2)|143 (5,6)|4,5 (0,18)||
-|MA02c|176 (6,9)|232,2 (9,1)|150,5 (5,9)|75 (3,0)|59 (2,3)|157 (6,2)|4,5 (0,18)|hH|
-|MA01a|150 (5,9)|202,5 (8,0)|140,4 (5,5)|70 (2,8)|55 (2,2)|158 (6,2)|4,5 (0,18)||
-|MA02a|186 (7,3)|240 (9,4)|176,4 (6,9)|75 (3,0)|59 (2,3)|175 (6,9)|4,5 (0,18)||
-|MA03a|238,5 (9,4)|291 (11,5)|226 (8,9)|90 (3,5)|69 (2,7)|200 (7,9)|5,5 (0,22)||
-|MA04a|292 (11,5)|365,5 (14,4)|272,4 (10,7)|125 (4,9)|97 (3,8)|244,5 (9,6)|7,0 (0,28)|e30bv012.10|
-|MA05a|335 (13,2)|396,5 (15,6)|315 (12,4)|165 (6,5)|140 (5,5)|248 (9,8)|7,0 (0,28)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="2">Taille du boîtier de pro-tection</td><td colspan="3">Hauteur<br>[mm (po)]</td><td colspan="2">Largeur<br>[mm (po)]</td><td>Profondeur [mm (po)]<sup>(1)</sup></td><td>Trous de fixation [mm (po)]</td><td rowspan="9">W Ø A w<br>D<br>hH e30bv012.10</td></tr>
+<tr><td>H</td><td>H1<sup>(2)</sup></td><td>h</td><td>L</td><td>l</td><td>P</td><td>A</td></tr>
+<tr><td>MA01c</td><td>150 (5,9)</td><td>216 (8,5)</td><td>140,4 (5,5)</td><td>70 (2,8)</td><td>55 (2,2)</td><td>143 (5,6)</td><td>4,5 (0,18)</td></tr>
+<tr><td>MA02c</td><td>176 (6,9)</td><td>232,2 (9,1)</td><td>150,5 (5,9)</td><td>75 (3,0)</td><td>59 (2,3)</td><td>157 (6,2)</td><td>4,5 (0,18)</td></tr>
+<tr><td>MA01a</td><td>150 (5,9)</td><td>202,5 (8,0)</td><td>140,4 (5,5)</td><td>70 (2,8)</td><td>55 (2,2)</td><td>158 (6,2)</td><td>4,5 (0,18)</td></tr>
+<tr><td>MA02a</td><td>186 (7,3)</td><td>240 (9,4)</td><td>176,4 (6,9)</td><td>75 (3,0)</td><td>59 (2,3)</td><td>175 (6,9)</td><td>4,5 (0,18)</td></tr>
+<tr><td>MA03a</td><td>238,5 (9,4)</td><td>291 (11,5)</td><td>226 (8,9)</td><td>90 (3,5)</td><td>69 (2,7)</td><td>200 (7,9)</td><td>5,5 (0,22)</td></tr>
+<tr><td>MA04a</td><td>292 (11,5)</td><td>365,5 (14,4)</td><td>272,4 (10,7)</td><td>125 (4,9)</td><td>97 (3,8)</td><td>244,5 (9,6)</td><td>7,0 (0,28)</td></tr>
+<tr><td>MA05a</td><td>335 (13,2)</td><td>396,5 (15,6)</td><td>315 (12,4)</td><td>165 (6,5)</td><td>140 (5,5)</td><td>248 (9,8)</td><td>7,0 (0,28)</td></tr>
+</table>
+</div>
 
 _1) Le potentiomètre sur le panneau de commande local dépasse de 6,5 mm (0,26 pouces) du variateur._
 
@@ -169,69 +172,90 @@ l L’AMA se termine en 5 minutes. Pour de meilleurs résultats, exécuter la pr
 
 <span id="page-2"></span>
 
-|**Tableau 4**<br>**Numéro**|**: Résumé des événemen**<br>**Description**|**ts d’avertiss**<br>**Avertisse**<br>**ment**|**ement et**<br>**Défaut**|**de défa**<br>**Alarme**<br>**verrouil**|**ut- (suite)**<br>**Cause**|
-|---|---|---|---|---|---|
-|8|Sous-tension CC<sup>(1)</sup>|X|X|**lée**<br>–|La tension du bus CC est inférieure à la limite<br>d’avertissement tension basse.|
-|9|Surcharge onduleur|X|X|–|<br>Durée trop longue de charge supérieure à 100 %.|
-|10|Surtempérature mo-<br>teur ETR|X|X|–|Le moteur est trop chaud en raison d’une charge de plus<br>de 100 % trop longue.|
-|11|Surtempérature ther-<br>mistance moteur|X|X|–|<br>La thermistance ou la liaison de la thermistance est inter-<br>rompue, ou le moteur est trop chaud.|
-|12|Limite de couple|X|X|–|<br>Le couple dépasse la valeur définie auP 5.10.1 Limite<br>couple moteurou auP 5.10.2 Limite couple régénérateur.|
-|13|Surcourant|X|X|X|La limite de courant de pointe de l’onduleur est dépassée.<br>Si ce défaut survient lors de la mise sous tension, vérifier si<br>les câbles de puissance ne sont pas connectés par erreur<br>aux bornes du moteur|
-|14|Défaut terre|X|X|X|.<br>Présence de fuite à la terre d’une phase de sortie.|
-|16|Court-circuit|–|X|X|Court-circuit dans le moteur ou aux bornes du moteur.|
-|17<br>18|Tempo. mot ctrl<br>Échec au démar.|X<br>–|X<br>X|–<br>–|Pas de communication avec le variateur.<br>Peut être provoqué par un moteur bloqué.|
-|25|Court-circuit rés. frein.|–|X|X|<br>Court-circuit résistance de freinage et fonction de freinage<br>déconnectée.|
-|26|Frein surcharge|X|X|–|La puissance transmise à la résistance de freinage lors des<br>120 dernières s dépasse la limite. Corrections possibles :<br>Réduire l’énergie de freinage en diminuant la vitesse ou<br>llt l t d|
-|27|Court-circuit IGBT<br>frein/hacheur de frei-<br>nage|–|X|X|en aongean e emps e rampe.<br>Transistor de freinage court-circuité et fonction de frei-<br>nage déconnectée.|
-|28|Contrôle freinage|–|X|X|La résistance de freinage n’est pas connectée/ne marche<br>as|
-|30<br>|Perte de phase U<br>|–|X<br>|X<br>|p.<br>Phase moteur U absente. Vérifier la phase.<br>|
-|31<br>32|Perte de phase V<br>Perte de phase W|–<br>–|X<br>X|X<br>X|Phase moteur V absente. Vérifier la phase.<br>Phase moteur W absente. Vérifier la phase.|
-|36|Panne secteur|X|X|–|Cet avertissement/ce défaut n’est actif que si la tension|
-||||||d’alimentation du variateur est inférieure à la valeur défi-<br>nie auP 2.3.7 Limite perte de puissance du contrôleur, et si<br>leP 2.3.6 Action perte de puissancen’est PAS réglé sur[0]<br>Pas de fonction.|
-|38|Défaut interne|–|X|X|Contacter le fournisseur local.|
-|40|Surcharge T15|X|–|–|Vérifier la charge connectée à la borne 15 ou supprimer le<br>court-circuit|
-|46|Défaut de tension de<br>|–|X|X|.<br>–|
-||commande de gâ-<br>h|||||
-|47|cette<br>Alim. 24 V bas.|X|X|X|L’alimentation 24 V CC peut être surchargée.|
-|50|L’étalonnage AMA a<br>échoué|–|X|–|Une erreur d’étalonnage s’est produite.|
-|51|AMA, vérifier Unomet<br>I|–|X|–|Configuration erronée pour la tension et/ou le courant du<br>moteur|
-|52|nom<br>AMA Inombas|–|X|–|.<br>Le courant du moteur est trop bas. Vérifier les réglages.<br>|
-|53|AMA gros moteur|–|X|–|La puissance du moteur est trop importante pour que<br>l’AMA puisse fonctionner.|
-|54|AMA petit moteur|–|X|–|La puissance du moteur est trop faible pour que l’AMA<br>puisse fonctionner.|
-|55|Plage de paramètres<br>AMA|–|X|–|<br>Les valeurs des paramètres du moteur sont hors de la<br>plage admissible. L’AMA ne fonctionne pas.|
-|56<br>|AMA interrompue<br>|–|X<br>|–|<br>L’AMA est interrompue.|
-|57<br>|Dépas. tps AMA<br>|–|X<br>|–|–<br>|
-|58|AMA interne|–|X|–|Contacter le fournisseur local.|
-|59<br>60<br>61|Limite de courant<br>Verrouillage externe<br>E t|X<br>–<br>X|X<br>X<br>X|–<br>–<br>|Le variateur est en surcharge.<br>Fonction de verrouillage externe activée.<br>|
-|63|rreur reour<br>Frein mécanique bas|–|X|–<br>–|–<br>Le courant du moteur réel n’a pas dépassé le courant<br>d’activation du frein au cours de l’intervalle « Temporisa-<br>ti d dé|
-|69|T carte puis.|X|X|X|on u marrage ».<br>La température de déclenchement de la carte de puis-<br>sance a dépassé la limite supérieure.|
-|80|Init. variateur|–|X|–|<br>Tous les réglages des paramètres sont initialisés aux ré-<br>glages par défaut|
-|87|Freinage CC auto|X|–|–|.<br>Se produit sur un réseau IT lorsque le variateur lâche le<br>moteur et que la tension CC est supérieure à 830 V sur<br>les unités 400 V ou à 425 V sur les unités 200 V. Le moteur<br>consomme de l’énergie sur le bus CC. Cette fonction peut<br>être activée/désactivée auP 2.3.13 Freinage CC auto|
-|95|Détection perte de<br>|X|X|–|.<br>–|
-|99|charge<br>Rotor bloqué|–|X|–|Le rotor est bloqué.|
-|126<br>127|Moteur en rotation<br>FCEM trop élevée|–<br>X|X<br>–|–<br>–|Le moteur PM tourne lors de l’AMA.<br>La FCEM du moteur PM est trop élevée avant le démar-<br>rae|
-|Err. 89|Paramètre en lecture<br>seule|–|–|–|g.<br>Impossible de modifier les paramètres.|
-|Err. 95|Pas en fonction.|–|–|–|Les paramètres ne peuvent être modifiés qu’avec le mo-<br>teur à l’arrêt|
-|Err. 96|Saisie d’un mot de<br>|–|–|–|.<br>Se produit lors de l’utilisation d’un mot de passe erroné<br>|
-|_1) Ces pann_|passe erroné<br>_es peuvent provenir de perturb_|_ations du secte_|_ur. L’install_|_ation d’un f_|pour modifier unparamètreprotégépar mot depasse.<br>_iltre de ligne peut rectifier ce problème._|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong></th><th><strong>Description</strong></th><th><strong>Avertisse ment</strong></th><th><strong>Défaut</strong></th><th><strong>Alarme verrouil lée</strong></th><th><strong>Cause</strong></th></tr>
+<tr><td>8</td><td>Sous-tension CC<sup>(1)</sup></td><td>X</td><td>X</td><td>–</td><td>La tension du bus CC est inférieure à la limite d’avertissement tension basse.</td></tr>
+<tr><td>9</td><td>Surcharge onduleur</td><td>X</td><td>X</td><td>–</td><td>Durée trop longue de charge supérieure à 100 %.</td></tr>
+<tr><td>10</td><td>Surtempérature mo-teur ETR</td><td>X</td><td>X</td><td>–</td><td>Le moteur est trop chaud en raison d’une charge de plus de 100 % trop longue.</td></tr>
+<tr><td>11</td><td>Surtempérature ther-mistance moteur</td><td>X</td><td>X</td><td>–</td><td>La thermistance ou la liaison de la thermistance est inter-rompue, ou le moteur est trop chaud.</td></tr>
+<tr><td>12</td><td>Limite de couple</td><td>X</td><td>X</td><td>–</td><td>Le couple dépasse la valeur définie au P 5.10.1 Limite couple moteur ou au P 5.10.2 Limite couple régénérateur.</td></tr>
+<tr><td>13</td><td>Surcourant</td><td>X</td><td>X</td><td>X</td><td>La limite de courant de pointe de l’onduleur est dépassée. Si ce défaut survient lors de la mise sous tension, vérifier si les câbles de puissance ne sont pas connectés par erreur aux bornes du moteur.</td></tr>
+<tr><td>14</td><td>Défaut terre</td><td>X</td><td>X</td><td>X</td><td>Présence de fuite à la terre d’une phase de sortie.</td></tr>
+<tr><td>16</td><td>Court-circuit</td><td>–</td><td>X</td><td>X</td><td>Court-circuit dans le moteur ou aux bornes du moteur.</td></tr>
+<tr><td>17</td><td>Tempo. mot ctrl</td><td>X</td><td>X</td><td>–</td><td>Pas de communication avec le variateur.</td></tr>
+<tr><td>18</td><td>Échec au démar.</td><td>–</td><td>X</td><td>–</td><td>Peut être provoqué par un moteur bloqué.</td></tr>
+<tr><td>25</td><td>Court-circuit rés. frein.</td><td>–</td><td>X</td><td>X</td><td>Court-circuit résistance de freinage et fonction de freinage déconnectée.</td></tr>
+<tr><td>26</td><td>Frein surcharge</td><td>X</td><td>X</td><td>–</td><td>La puissance transmise à la résistance de freinage lors des 120 dernières s dépasse la limite. Corrections possibles : Réduire l’énergie de freinage en diminuant la vitesse ou en allongeant le temps de rampe.</td></tr>
+<tr><td>27</td><td>Court-circuit IGBT frein/hacheur de frei-nage</td><td>–</td><td>X</td><td>X</td><td>Transistor de freinage court-circuité et fonction de frei-nage déconnectée.</td></tr>
+<tr><td>28</td><td>Contrôle freinage</td><td>–</td><td>X</td><td>X</td><td>La résistance de freinage n’est pas connectée/ne marche pas.</td></tr>
+<tr><td>30</td><td>Perte de phase U</td><td>–</td><td>X</td><td>X</td><td>Phase moteur U absente. Vérifier la phase.</td></tr>
+<tr><td>31</td><td>Perte de phase V</td><td>–</td><td>X</td><td>X</td><td>Phase moteur V absente. Vérifier la phase.</td></tr>
+<tr><td>32</td><td>Perte de phase W</td><td>–</td><td>X</td><td>X</td><td>Phase moteur W absente. Vérifier la phase.</td></tr>
+<tr><td>36</td><td>Panne secteur</td><td>X</td><td>X</td><td>–</td><td>Cet avertissement/ce défaut n’est actif que si la tension d’alimentation du variateur est inférieure à la valeur défi-nie au P 2.3.7 Limite perte de puissance du contrôleur, et si le P 2.3.6 Action perte de puissance n’est PAS réglé sur [0] Pas de fonction.</td></tr>
+<tr><td>38</td><td>Défaut interne</td><td>–</td><td>X</td><td>X</td><td>Contacter le fournisseur local.</td></tr>
+<tr><td>40</td><td>Surcharge T15</td><td>X</td><td>–</td><td>–</td><td>Vérifier la charge connectée à la borne 15 ou supprimer le court-circuit.</td></tr>
+<tr><td>46</td><td>Défaut de tension de commande de gâ-chette</td><td>–</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>47</td><td>Alim. 24 V bas.</td><td>X</td><td>X</td><td>X</td><td>L’alimentation 24 V CC peut être surchargée.</td></tr>
+<tr><td>50</td><td>L’étalonnage AMA a échoué</td><td>–</td><td>X</td><td>–</td><td>Une erreur d’étalonnage s’est produite.</td></tr>
+<tr><td>51</td><td>AMA, vérifier Unom et Inom</td><td>–</td><td>X</td><td>–</td><td>Configuration erronée pour la tension et/ou le courant du moteur.</td></tr>
+<tr><td>52</td><td>AMA Inom bas</td><td>–</td><td>X</td><td>–</td><td>Le courant du moteur est trop bas. Vérifier les réglages.</td></tr>
+<tr><td>53</td><td>AMA gros moteur</td><td>–</td><td>X</td><td>–</td><td>La puissance du moteur est trop importante pour que l’AMA puisse fonctionner.</td></tr>
+<tr><td>54</td><td>AMA petit moteur</td><td>–</td><td>X</td><td>–</td><td>La puissance du moteur est trop faible pour que l’AMA puisse fonctionner.</td></tr>
+<tr><td>55</td><td>Plage de paramètres AMA</td><td>–</td><td>X</td><td>–</td><td>Les valeurs des paramètres du moteur sont hors de la plage admissible. L’AMA ne fonctionne pas.</td></tr>
+<tr><td>56</td><td>AMA interrompue</td><td>–</td><td>X</td><td>–</td><td>L’AMA est interrompue.</td></tr>
+<tr><td>57</td><td>Dépas. tps AMA</td><td>–</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>58</td><td>AMA interne</td><td>–</td><td>X</td><td>–</td><td>Contacter le fournisseur local.</td></tr>
+<tr><td>59</td><td>Limite de courant</td><td>X</td><td>X</td><td>–</td><td>Le variateur est en surcharge.</td></tr>
+<tr><td>60</td><td>Verrouillage externe</td><td>–</td><td>X</td><td>–</td><td>Fonction de verrouillage externe activée.</td></tr>
+<tr><td>61</td><td>Erreur retour</td><td>X</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>63</td><td>Frein mécanique bas</td><td>–</td><td>X</td><td>–</td><td>Le courant du moteur réel n’a pas dépassé le courant d’activation du frein au cours de l’intervalle « Temporisa-tion du démarrage ».</td></tr>
+<tr><td>69</td><td>T carte puis.</td><td>X</td><td>X</td><td>X</td><td>La température de déclenchement de la carte de puis-sance a dépassé la limite supérieure.</td></tr>
+<tr><td>80</td><td>Init. variateur</td><td>–</td><td>X</td><td>–</td><td>Tous les réglages des paramètres sont initialisés aux ré-glages par défaut.</td></tr>
+<tr><td>87</td><td>Freinage CC auto</td><td>X</td><td>–</td><td>–</td><td>Se produit sur un réseau IT lorsque le variateur lâche le moteur et que la tension CC est supérieure à 830 V sur les unités 400 V ou à 425 V sur les unités 200 V. Le moteur consomme de l’énergie sur le bus CC. Cette fonction peut être activée/désactivée au P 2.3.13 Freinage CC auto.</td></tr>
+<tr><td>95</td><td>Détection perte de charge</td><td>X</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>99</td><td>Rotor bloqué</td><td>–</td><td>X</td><td>–</td><td>Le rotor est bloqué.</td></tr>
+<tr><td>126</td><td>Moteur en rotation</td><td>–</td><td>X</td><td>–</td><td>Le moteur PM tourne lors de l’AMA.</td></tr>
+<tr><td>127</td><td>FCEM trop élevée</td><td>X</td><td>–</td><td>–</td><td>La FCEM du moteur PM est trop élevée avant le démar-rage.</td></tr>
+<tr><td>Err. 89</td><td>Paramètre en lecture seule</td><td>–</td><td>–</td><td>–</td><td>Impossible de modifier les paramètres.</td></tr>
+<tr><td>Err. 95</td><td>Pas en fonction.</td><td>–</td><td>–</td><td>–</td><td>Les paramètres ne peuvent être modifiés qu’avec le mo-teur à l’arrêt.</td></tr>
+<tr><td>Err. 96</td><td>Saisie d’un mot de passe erroné</td><td>–</td><td>–</td><td>–</td><td>Se produit lors de l’utilisation d’un mot de passe erroné pour modifier un paramètre protégé par mot de passe.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Variateur de fréquence</td><td>02A4</td><td>04A8</td></tr>
+<tr><td>Sortie d’arbre typique [kW (HP)]</td><td>0,37 (0,5)</td><td>1,1 (1,5)</td></tr>
+<tr><td>Taille du boîtier de protection</td><td>MA01c</td><td>MA02c</td></tr>
+<tr><td colspan="3"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V CA) [A]</td><td>2,4</td><td>4,8</td></tr>
+<tr><td>Intermittent (3 x 200-240 V CA) [A]</td><td>3,6</td><td>7,2</td></tr>
+<tr><td><strong>Section maximum du câble</strong> (secteur, moteur) [mm<sup>2</sup>/AWG]</td><td colspan="2">4/10</td></tr>
+<tr><td colspan="3"><strong>Courant d’entrée maximum</strong></td></tr>
+<tr><td>Continu (1 x 100-120 V) [A]</td><td>11,6</td><td>25,6</td></tr>
+<tr><td>Intermittent (1 x 100-120 V) [A]</td><td>17,4</td><td>38,4</td></tr>
+<tr><td>Type de filtre CEM</td><td colspan="2">C4</td></tr>
+</table>
+</div>
 
 ### 6 Spécifications
 
-||||||||||||**Humidité relative**||||5 à 95 %, sans condensation pendant le fonctionnement.|||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Tableau 5: Alimentation réseau 1 x 100-120 V CA (surcharge normale de 150 % pendant 1 minute)**|||||||||||**Altitude** (1)||||Sans déclassement : 1 000 m (3 280 pi). Avec déclassement : 1 000 m (3 280 pi) à|||||||
-|Variateur de fréquence<br>Sortie d’arbre typique [kW (HP)]<br>Taille du boîtier de protection<br>**Courant de sortie**||02A4<br>0,37 (0,5)<br>MA01c||||04A8<br>1,1 (1,5)<br>MA02c|||||**Degré de contamina-**<br>**tion**|Stockage<br>Transport<br>Fonctionne-<br>ment|||4 000 m (13 123 pi), déclasser le courant de sortie de 1 % tous les 100 m (328 pi).<br>CEI 60721-3-1, Classe 1C2 (gaz agressifs), Classe 1S11 (poussière/sable).<br>CEI 60721-3-2, Classe 2C2 (gaz agressifs), Classe 2S5 (poussière/sable).<br>CEI 60721-3-3, Classe C4 (gaz agressifs), Classe 3S6 (poussière/sable).|||||||
-|Continu (3 x 200-240 V CA) [A]||2,4||||4,8|||||**Conditions méca-**|Stockage|||CEI 60721-3-1, Classe 1M11.|||||||
-|Intermittent (3 x 200-240 V CA) [A]||3,6||||7,2|||||**niques**|Transport|||CEI 60721-3-2, Classe 2M4.|||||||
-|**Section maximum du câble** (secteur,<br>moteur) [mm 2 /AWG]||||||4/10||||||Exploitation|||CEI 60721-3-3, Classe 3M11.|||||||
+||||**Humidité relative**||5 à 95 %, sans condensation pendant le fonctionnement.|
+|---|---|---|---|---|---|
+|**Tableau 5: Alimentation réseau 1 x 100-120 V CA (surcharge normale de 150 % pendant 1 minute)**|||**Altitude** (1)||Sans déclassement : 1 000 m (3 280 pi). Avec déclassement : 1 000 m (3 280 pi) à|
+|Variateur de fréquence<br>Sortie d’arbre typique [kW (HP)]<br>Taille du boîtier de protection<br>**Courant de sortie**|02A4<br>0,37 (0,5)<br>MA01c|04A8<br>1,1 (1,5)<br>MA02c|**Degré de contamina-**<br>**tion**|Stockage<br>Transport<br>Fonctionne-<br>ment|4 000 m (13 123 pi), déclasser le courant de sortie de 1 % tous les 100 m (328 pi).<br>CEI 60721-3-1, Classe 1C2 (gaz agressifs), Classe 1S11 (poussière/sable).<br>CEI 60721-3-2, Classe 2C2 (gaz agressifs), Classe 2S5 (poussière/sable).<br>CEI 60721-3-3, Classe C4 (gaz agressifs), Classe 3S6 (poussière/sable).|
+|Continu (3 x 200-240 V CA) [A]|2,4|4,8|**Conditions méca-**|Stockage|CEI 60721-3-1, Classe 1M11.|
+|Intermittent (3 x 200-240 V CA) [A]|3,6|7,2|**niques**|Transport|CEI 60721-3-2, Classe 2M4.|
+|**Section maximum du câble** (secteur,<br>moteur) [mm 2 /AWG]||4/10||Exploitation|CEI 60721-3-3, Classe 3M11.|
 
 _1) En ce qui concerne la conformité à la norme CEI 61800-5-1, l’altitude maximale par défaut est de 2 000 m (6 562 pi). Si le site d’installation se trouve à une altitude comprise entre 2 000 m (6 562 pi) et 4 000 m (13 123 pi), contacter Danfoss pour plus d’informations._
 
-|**Courant d’entrée maximum**||||||||||||||||||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|Continu (1 x 100-120 V) [A]<br>Intermittent (1 x 100-120 V) [A]||11,6<br>17,4||||25,6<br>38,4|||||8 Compatibilité CEM et longueur du câble moteur|||||||||||
-|Type de filtre CEM||||||C4|||||l Le variateur avec filtre CEM intégré respecte les limites d’émissions rayonnées C2.|||||||||||
-|**Tableau 6: Alimentation réseau 1 x 200-240 V CA (surcharge normale de 150 % pendant 1 minute)**|||||||||||l Le variateur équipé d’un filtre CEM non intégré répond aux exigences C4 d’émissions conduites/rayonnées.|||||||||||
+|**Courant d’entrée maximum**||||
+|---|---|---|---|
+|Continu (1 x 100-120 V) [A]<br>Intermittent (1 x 100-120 V) [A]|11,6<br>17,4|25,6<br>38,4|8 Compatibilité CEM et longueur du câble moteur|
+|Type de filtre CEM||C4|l Le variateur avec filtre CEM intégré respecte les limites d’émissions rayonnées C2.|
+|**Tableau 6: Alimentation réseau 1 x 200-240 V CA (surcharge normale de 150 % pendant 1 minute)**|||l Le variateur équipé d’un filtre CEM non intégré répond aux exigences C4 d’émissions conduites/rayonnées.|
 
 l Le variateur est conçu pour fonctionner avec des performances optimales dans les longueurs de câble moteur maximales définies dans Tableau 11.
 

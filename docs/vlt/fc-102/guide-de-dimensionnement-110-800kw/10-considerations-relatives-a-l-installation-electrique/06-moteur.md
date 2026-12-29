@@ -2,12 +2,15 @@
 
 Tous les moteurs asynchrones triphasés standard peuvent être utilisés avec un variateur.
 
-|**Borne**|**Fonction**|
-|---|---|
-|96|U/T1|
-|97|V/T2|
-|98|W/T3|
-|99|Terre|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>96</td><td>U/T1</td></tr>
+<tr><td>97</td><td>V/T2</td></tr>
+<tr><td>98</td><td>W/T3</td></tr>
+<tr><td>99</td><td>Terre</td></tr>
+</table>
+</div>
 
 **Tableau 10.17 Bornes du câble du moteur assurant une rotation dans le sens horaire (réglage d’usine par défaut)**
 
@@ -59,12 +62,15 @@ Il convient de noter les points suivants en cas d'utilisation d'un raccordement 
 
 Pour des longueurs de câble du moteur inférieures ou égales à la longueur de câble maximale répertoriée dans le chapitre 7.6 Spécifications du câble, utiliser l'isolation de moteur nominale indiquée dans le Tableau 10.18. Si un moteur présente une valeur d'isolation nominale inférieure, Danfoss recommande d'utiliser un filtre dU/dt ou sinus.
 
-|**Tension secteur nominale**|**Isolation du moteur**|
-|---|---|
-|UN≤420 V|ULLstandard = 1 300 V|
-|420 V < UN≤500 V|ULLrenforcée = 1 600 V|
-|500 V < UN≤600 V|ULLrenforcée = 1 800 V|
-|600 V < UN≤690 V|ULLrenforcée = 2 000 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension secteur nominale</strong></th><th><strong>Isolation du moteur</strong></th></tr>
+<tr><td>UN≤420 V</td><td>ULL standard = 1 300 V</td></tr>
+<tr><td>420 V &lt; UN ≤ 500 V</td><td>ULL renforcée = 1 600 V</td></tr>
+<tr><td>500 V &lt; UN ≤ 600 V</td><td>ULL renforcée = 1 800 V</td></tr>
+<tr><td>600 V &lt; UN ≤ 690 V</td><td>ULL renforcée = 2 000 V</td></tr>
+</table>
+</div>
 
 **Tableau 10.18 Caractéristiques de l'isolation du moteur**
 

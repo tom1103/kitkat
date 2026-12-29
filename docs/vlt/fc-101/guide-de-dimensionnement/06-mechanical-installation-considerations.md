@@ -28,22 +28,25 @@ The drive can be mounted side by side but requires the clearance above and below
 
 **Table 19: Clearance Required for Cooling**
 
-|**Enclosure size**|**Protection rating**|**Power [kW (hp)]**|||**Clearance above/below**|
-|---|---|---|---|---|---|
-|||**3x200–240 V**|**3x380–480 V**|**3x525–600 V**|**[mm (in)]**<sup>(1)</sup>|
-|H1|IP20/Open type|0.25–1.5 (0.33–2.0)|0.37–1.5 (0.5–2.0)|–|100 (4)|
-|H2|IP20/Open type|2.2 (3.0)|2.2–4.0 (3.0–5.0)|–|100 (4)|
-|H3|IP20/Open type|3.7 (5.0)|5.5–7.5 (7.5–10)|–|100 (4)|
-|H4|IP20/Open type|5.5–7.5 (7.5–10)|11–15 (15–20)|–|100 (4)|
-|H5|IP20/Open type|11 (15)|18.5–22 (25–30)|–|100 (4)|
-|H6|IP20/Open type|15–18.5 (20–25)|30–45 (40–60)|18.5–30 (25–40)|200 (7.9)|
-|H7|IP20/Open type|22–30 (30–40)|55–75 (70–100)|37–55 (50–70)|200 (7.9)|
-|H8|IP20/Open type|37–45 (50–60)|90 (125)|75–90 (100–125)|225 (8.9)|
-|H9|IP20/Open type|–|–|2.2–7.5 (3.0–10)|100 (4)|
-|H10|IP20/Open type|–|–|11–15 (15–20)|200 (7.9)|
-|I2|IP54|–|0.75–4.0 (1.0–5.0)|–|100 (4)|
-|I3|IP54|–|5.5–7.5 (7.5–10)|–|100 (4)|
-|I4|IP54|–|11–18.5 (15–25)|–|100 (4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Enclosure size</strong></th><th rowspan="2"><strong>Protection rating</strong></th><th colspan="3"><strong>Power [kW (hp)]</strong></th><th rowspan="2"><strong>Clearance above/below [mm (in)]</strong><sup>(1)</sup></th></tr>
+<tr><td><strong>3x200–240 V</strong></td><td><strong>3x380–480 V</strong></td><td><strong>3x525–600 V</strong></td></tr>
+<tr><td>H1</td><td>IP20/Open type</td><td>0.25–1.5 (0.33–2.0)</td><td>0.37–1.5 (0.5–2.0)</td><td>–</td><td>100 (4)</td></tr>
+<tr><td>H2</td><td>IP20/Open type</td><td>2.2 (3.0)</td><td>2.2–4.0 (3.0–5.0)</td><td>–</td><td>100 (4)</td></tr>
+<tr><td>H3</td><td>IP20/Open type</td><td>3.7 (5.0)</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>100 (4)</td></tr>
+<tr><td>H4</td><td>IP20/Open type</td><td>5.5–7.5 (7.5–10)</td><td>11–15 (15–20)</td><td>–</td><td>100 (4)</td></tr>
+<tr><td>H5</td><td>IP20/Open type</td><td>11 (15)</td><td>18.5–22 (25–30)</td><td>–</td><td>100 (4)</td></tr>
+<tr><td>H6</td><td>IP20/Open type</td><td>15–18.5 (20–25)</td><td>30–45 (40–60)</td><td>18.5–30 (25–40)</td><td>200 (7.9)</td></tr>
+<tr><td>H7</td><td>IP20/Open type</td><td>22–30 (30–40)</td><td>55–75 (70–100)</td><td>37–55 (50–70)</td><td>200 (7.9)</td></tr>
+<tr><td>H8</td><td>IP20/Open type</td><td>37–45 (50–60)</td><td>90 (125)</td><td>75–90 (100–125)</td><td>225 (8.9)</td></tr>
+<tr><td>H9</td><td>IP20/Open type</td><td>–</td><td>–</td><td>2.2–7.5 (3.0–10)</td><td>100 (4)</td></tr>
+<tr><td>H10</td><td>IP20/Open type</td><td>–</td><td>–</td><td>11–15 (15–20)</td><td>200 (7.9)</td></tr>
+<tr><td>I2</td><td>IP54</td><td>–</td><td>0.75–4.0 (1.0–5.0)</td><td>–</td><td>100 (4)</td></tr>
+<tr><td>I3</td><td>IP54</td><td>–</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>100 (4)</td></tr>
+<tr><td>I4</td><td>IP54</td><td>–</td><td>11–18.5 (15–25)</td><td>–</td><td>100 (4)</td></tr>
+</table>
+</div>
 
 ![](_img/p0040-17.png){width=705px}
 

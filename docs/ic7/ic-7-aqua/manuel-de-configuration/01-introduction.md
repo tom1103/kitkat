@@ -111,12 +111,15 @@ iC7-Aqua Frequency Converters > Design Guide > Introduction
 
 **Table 1: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AJ491231549263, version 0501|Added descriptions of the deragging, emergency mode, and valve fault detection fea-<br>tures. Updated current rating, fuse, and circuit breaker specifications. Updated the order-<br>ing information for filters, options and accessories, and self-service parts.|
-|AJ491231549263, version 0401|Updated fuse and circuit breaker information. Added information on frames FK03, FK05,<br>FB03, and FB05, and ordering details for harmonic filters and sine-wave filters. Other mi-<br>nor updates throughout the guide.|
-|AJ491231549263, version 0301|Updates throughout the guide.|
-|AJ491231549263, version 0201|Updates throughout the guide.|
-|AJ491231549263, version 0101|First release.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AJ491231549263, version 0501</td><td>Added descriptions of the deragging, emergency mode, and valve fault detection fea-tures. Updated current rating, fuse, and circuit breaker specifications. Updated the order-ing information for filters, options and accessories, and self-service parts.</td></tr>
+<tr><td>AJ491231549263, version 0401</td><td>Updated fuse and circuit breaker information. Added information on frames FK03, FK05, FB03, and FB05, and ordering details for harmonic filters and sine-wave filters. Other mi-nor updates throughout the guide.</td></tr>
+<tr><td>AJ491231549263, version 0301</td><td>Updates throughout the guide.</td></tr>
+<tr><td>AJ491231549263, version 0201</td><td>Updates throughout the guide.</td></tr>
+<tr><td>AJ491231549263, version 0101</td><td>First release.</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>

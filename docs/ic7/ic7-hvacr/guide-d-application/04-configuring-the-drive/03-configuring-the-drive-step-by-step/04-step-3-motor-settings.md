@@ -14,15 +14,17 @@ The parameters specified in the motor configuration cannot be adjusted when the 
 
 1. Configure basic motor data. Go to parameter group 4.2 Motor Data and specify the following:
 
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|4.2.1.1|Motor Type|Induction motor, permanent magnet<br>motor, or synchronous reluctance mo-<br>tor.|407|
-|4.2.2.1|Nominal Power|See motor nameplate.|405|
-|4.2.2.2|Nominal Current|See motor nameplate.|400|
-|4.2.2.3|Nominal Speed|See motor nameplate.|402|
-|4.2.2.4|Nominal Frequency|See motor nameplate.|403|
-|4.2.2.5|Nominal Voltage|See motor nameplate.|401|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>4.2.1.1</td><td>Motor Type</td><td>Induction motor, permanent magnet motor, or synchronous reluctance mo-tor.</td><td>407</td></tr>
+<tr><td>4.2.2.1</td><td>Nominal Power</td><td>See motor nameplate.</td><td>405</td></tr>
+<tr><td>4.2.2.2</td><td>Nominal Current</td><td>See motor nameplate.</td><td>400</td></tr>
+<tr><td>4.2.2.3</td><td>Nominal Speed</td><td>See motor nameplate.</td><td>402</td></tr>
+<tr><td>4.2.2.4</td><td>Nominal Frequency</td><td>See motor nameplate.</td><td>403</td></tr>
+<tr><td>4.2.2.5</td><td>Nominal Voltage</td><td>See motor nameplate.</td><td>401</td></tr>
+</table>
+</div>
 
 <span id="page-51"></span>
 
@@ -34,10 +36,12 @@ NOTE: Changing the product label data causes a reset of the advanced motor data 
 
 The advanced motor data, which are needed for optimal motor control performance and which are described in step 3, can be entered manually or measured and calculated based on AMA. The data measurement must be conducted in standstill with the following parameter:
 
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|4.2.1.3|AMA Mode|Motor data|420|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>4.2.1.3</td><td>AMA Mode</td><td>Motor data</td><td>420</td></tr>
+</table>
+</div>
 
 NOTE: AMA requires an active start signal for execution. After AMA is performed, the setting of AMA Mode automatically switches to Off, and a notification must be confirmed. A new start signal is required for starting the motor. This is to avoid an unintended start caused by the active start signal. Consult the _iC7 Series Frequency Converters Installation Safety Guide_ for safety information on unintended start.
 
@@ -49,43 +53,53 @@ NOTE: If a sine-wave filter is connected to the output of the drive, set paramet
 
 **Table 10: Asynchronous Induction Motors**
 
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**<br>**ber**|
-|---|---|---|---|
-|4.2.3.1|Stator Resistance Rs|AMA result or as on motor nameplate.|408|
-|4.2.3.2|Rotor Resistance Rr|AMA result or as on motor nameplate.|409|
-|4.2.3.3|Iron Loss Resistance Rfe|AMA result or as on motor nameplate.|413|
-|4.2.3.4|Stator Leakage Reactance Xls|AMA result or as on motor nameplate.|440|
-|4.2.3.5|Rotor Leakage Resistance Xlr|AMA result or as on motor nameplate.|441|
-|4.2.3.6|Magnetizing Reactance Xm|AMA result or as on motor nameplate.|442|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>4.2.3.1</td><td>Stator Resistance Rs</td><td>AMA result or as on motor nameplate.</td><td>408</td></tr>
+<tr><td>4.2.3.2</td><td>Rotor Resistance Rr</td><td>AMA result or as on motor nameplate.</td><td>409</td></tr>
+<tr><td>4.2.3.3</td><td>Iron Loss Resistance Rfe</td><td>AMA result or as on motor nameplate.</td><td>413</td></tr>
+<tr><td>4.2.3.4</td><td>Stator Leakage Reactance Xls</td><td>AMA result or as on motor nameplate.</td><td>440</td></tr>
+<tr><td>4.2.3.5</td><td>Rotor Leakage Resistance Xlr</td><td>AMA result or as on motor nameplate.</td><td>441</td></tr>
+<tr><td>4.2.3.6</td><td>Magnetizing Reactance Xm</td><td>AMA result or as on motor nameplate.</td><td>442</td></tr>
+</table>
+</div>
 
 **Table 11: Permanent Magnet Motors**
 
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|4.2.4.2|Stator Resistance Rs|AMA result or as on motor nameplate.|408|
-|4.2.4.3|d-axis Inductance Ld|AMA result or as on motor nameplate.|417|
-|4.2.4.4|d-axis Inductance LdSat|AMA result or as on motor nameplate.|418|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>4.2.4.2</td><td>Stator Resistance Rs</td><td>AMA result or as on motor nameplate.</td><td>408</td></tr>
+<tr><td>4.2.4.3</td><td>d-axis Inductance Ld</td><td>AMA result or as on motor nameplate.</td><td>417</td></tr>
+<tr><td>4.2.4.4</td><td>d-axis Inductance LdSat</td><td>AMA result or as on motor nameplate.</td><td>418</td></tr>
+</table>
+</div>
 
 <span id="page-52"></span>
 
 **Table 11: Permanent Magnet Motors -** (continued)
 
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**<br>**ber**|
-|---|---|---|---|
-|4.2.4.5|Ld Saturation Point|AMA result or as on motor nameplate.|426|
-|4.2.4.6|q-axis Inductance Lq|AMA result or as on motor nameplate.|427|
-|4.2.4.7|q-axis Inductance LqSat|AMA result or as on motor nameplate.|422|
-|4.2.4.8|Lq Saturation Point|AMA result or as on motor nameplate.|424|
-|4.2.4.1|Back EMF|Only for Permanent Magnet Motors.<br>As on motor data sheet, as specified at<br>1000 RPM.|415|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>4.2.4.5</td><td>Ld Saturation Point</td><td>AMA result or as on motor nameplate.</td><td>426</td></tr>
+<tr><td>4.2.4.6</td><td>q-axis Inductance Lq</td><td>AMA result or as on motor nameplate.</td><td>427</td></tr>
+<tr><td>4.2.4.7</td><td>q-axis Inductance LqSat</td><td>AMA result or as on motor nameplate.</td><td>422</td></tr>
+<tr><td>4.2.4.8</td><td>Lq Saturation Point</td><td>AMA result or as on motor nameplate.</td><td>424</td></tr>
+<tr><td>4.2.4.1</td><td>Back EMF</td><td>Only for Permanent Magnet Motors.<br>As on motor data sheet, as specified at 1000 RPM.</td><td>415</td></tr>
+</table>
+</div>
 
 4. Configure motor control.
 
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|4.3.1.1|Motor Control Principle|VVC+ Control|2503|
-|4.3.3.1|Continuous Rs Estimation|Enabled|428|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>4.3.1.1</td><td>Motor Control Principle</td><td>VVC+ Control</td><td>2503</td></tr>
+<tr><td>4.3.3.1</td><td>Continuous Rs Estimation</td><td>Enabled</td><td>428</td></tr>
+</table>
+</div>
 
 NOTE: For motor control principles VVC+ and U/f, the following applies:
 
@@ -105,11 +119,13 @@ NOTE: Synchronous Reluctance Motors can only operate in Flux Vector Control (FVC
 
 The Electronic Thermal Relay (ETR) function protects the motor from thermal overload without connecting an external device by estimating the motor temperature based on present load and time. The ETR function meets the relevant requirements of UL 61800-5-1, including the Thermal Memory Retention requirement, and ensures a class 20 protection level. ETR can be configured and the motor thermal load can be viewed using the following parameters:
 
-|**Index**|**Parameter name**|**Parameter setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|4.5.4|ETR Overtemperature Response|Fault, ramp to coast|2825|
-|4.1.16|Motor Thermal Load (ETR)|Varies (Readout)|2951|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>4.5.4</td><td>ETR Overtemperature Response</td><td>Fault, ramp to coast</td><td>2825</td></tr>
+<tr><td>4.1.16</td><td>Motor Thermal Load (ETR)</td><td>Varies (Readout)</td><td>2951</td></tr>
+</table>
+</div>
 
 The fault 0x7120-4177 Motor Thermal Overload is issued when the motor thermal load reaches 100%.
 

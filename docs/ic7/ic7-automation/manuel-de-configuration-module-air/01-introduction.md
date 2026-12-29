@@ -73,60 +73,68 @@ This guide is regularly reviewed and updated. All suggestions for improvement ar
 
 **Table 1: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|172F6361A|Design Guide created based on the previous Operating Guide 139Z6812C.|
-|172F6361B|Information on using 6 system modules in parallel.<br>Information on the new LCL filter variant LCL11W.<br>Other small changes throughout the guide.|
-|172F6361C|Information on a new voltage class 07.<br>Information on a new product variant non-regenerative NFE module.<br>Information on the new LC filter variant LC11W.|
-||Other small changes throughout the guide.|
-|172F6361D|Complete data on the non-regenerative NFE module.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>172F6361A</td><td>Design Guide created based on the previous Operating Guide 139Z6812C.</td></tr>
+<tr><td>172F6361B</td><td>Information on using 6 system modules in parallel.<br>Information on the new LCL filter variant LCL11W.<br>Other small changes throughout the guide.</td></tr>
+<tr><td>172F6361C</td><td>Information on a new voltage class 07.<br>Information on a new product variant non-regenerative NFE module.<br>Information on the new LC filter variant LC11W.<br>Other small changes throughout the guide.</td></tr>
+<tr><td>172F6361D</td><td>Complete data on the non-regenerative NFE module.</td></tr>
+</table>
+</div>
 
 ## 1.5 Abbreviations
 
 **Table 2: Abbreviations, Acronyms, and Symbols**
 
-|**Term**|**Definition**|
-|---|---|
-|AC|Alternating current|
-|AFE|Active front-end|
-|AI|Analog input|
-|AO|Analog output|
-|BCU|Brake chopper|
-|DC|Direct current|
-|DI|Digital input|
-|DO|Digital output|
-|EMC|Electromagnetic compatibility|
-|EN|European standards|
-|ESD|Electrostatic discharge|
-|GC|Grid converter|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Term</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>AC</td><td>Alternating current</td></tr>
+<tr><td>AFE</td><td>Active front-end</td></tr>
+<tr><td>AI</td><td>Analog input</td></tr>
+<tr><td>AO</td><td>Analog output</td></tr>
+<tr><td>BCU</td><td>Brake chopper</td></tr>
+<tr><td>DC</td><td>Direct current</td></tr>
+<tr><td>DI</td><td>Digital input</td></tr>
+<tr><td>DO</td><td>Digital output</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>EN</td><td>European standards</td></tr>
+<tr><td>ESD</td><td>Electrostatic discharge</td></tr>
+<tr><td>GC</td><td>Grid converter</td></tr>
+</table>
+</div>
 
 <span id="page-13"></span>
 
 **Table 2: Abbreviations, Acronyms, and Symbols -** (continued)
 
-|**Term**|**Definition**|
-|---|---|
-|GND|Ground|
-|I|Current|
-|IEC|International Electrotechnical Commission|
-|INU|Inverter|
-|I/O|Input/output|
-|IP|Ingress protection|
-|IT|Isolé terre|
-|LC|Inductor-capacitor|
-|LED|Light-emitting diode|
-|L/R|Time constant for a DC circuit|
-|NC|Normally closed|
-|NEMA|National Electrical Manufacturers Association|
-|NFE|Non-regenerative front-end|
-|NO|Normally open|
-|PCB|Printed circuit board|
-|PE|Protective earth|
-|RMS|Root mean square|
-|RTC|Real-time clock|
-|SPD|Surge-protection device|
-|STO|Safe torque off|
-|U|Voltage|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Term</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>GND</td><td>Ground</td></tr>
+<tr><td>I</td><td>Current</td></tr>
+<tr><td>IEC</td><td>International Electrotechnical Commission</td></tr>
+<tr><td>INU</td><td>Inverter</td></tr>
+<tr><td>I/O</td><td>Input/output</td></tr>
+<tr><td>IP</td><td>Ingress protection</td></tr>
+<tr><td>IT</td><td>Isolé terre</td></tr>
+<tr><td>LC</td><td>Inductor-capacitor</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>L/R</td><td>Time constant for a DC circuit</td></tr>
+<tr><td>NC</td><td>Normally closed</td></tr>
+<tr><td>NEMA</td><td>National Electrical Manufacturers Association</td></tr>
+<tr><td>NFE</td><td>Non-regenerative front-end</td></tr>
+<tr><td>NO</td><td>Normally open</td></tr>
+<tr><td>PCB</td><td>Printed circuit board</td></tr>
+<tr><td>PE</td><td>Protective earth</td></tr>
+<tr><td>RMS</td><td>Root mean square</td></tr>
+<tr><td>RTC</td><td>Real-time clock</td></tr>
+<tr><td>SPD</td><td>Surge-protection device</td></tr>
+<tr><td>STO</td><td>Safe torque off</td></tr>
+<tr><td>U</td><td>Voltage</td></tr>
+</table>
+</div>
 
 ## 1.6 Recommended Disposal
 

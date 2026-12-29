@@ -111,23 +111,26 @@ La borne 42 peut aussi être configurée comme sortie digitale.
 
 ## 5-30 Sorties digitales
 
-|[0]*|Inactif|Valeur par défaut de l'ensemble des<br>sorties digitales.|
-|---|---|---|
-|[1]|Commande<br>prête|La carte de commande est prête.|
-|[2]|Variateur prêt|Le variateur de fréquence est prêt à<br>fonctionner et applique un signal<br>d'alimentation sur la carte de<br>commande.|
-|[3]|Var.prêt en<br>ctrl.dist.|Le variateur de fréquence est prêt à<br>fonctionner et est en mode Auto On.|
-|[4]|Prêt, pas<br>d'avertis.|Appareil prêt à l'exploitation. Aucun<br>ordre de démarrage ou d'arrêt n'a été<br>donné (démarrage/désactivé). Aucun<br>avertissement n'est actif.|
-|[5]|Fonctionne|Le moteur fonctionne et le couple de<br>l'arbre est présent.|
-|[6]|Fonction./pas<br>d’avert.|La fréquence de sortie est supérieure à<br>la vitesse réglée auparamétre 1-81 Vit.<br>min. pour fonct. à l'arrêt [tr/min]. Le<br>moteur fonctionne et il n'y a pas d'aver-<br>tissements.|
-|[7]|F.dans gam/pas<br>avert|Le moteur fonctionne dans les plages<br>de courant et de vitesse programmées<br>auxparamétre 4-50 Avertis. courant basà<br>paramétre 4-51 Warning Current High. Il<br>n'y a pas d'avertissements.|
-|[8]|F.sur réf/pas<br>avert.|Le moteur fonctionne à la vitesse de<br>référence. Pas d'avertissement.|
-|[9]|Alarme|Une alarme active la sortie. Il n'y a pas<br>d'avertissements.|
-|[10]|Alarme ou<br>avertis.|La sortie est activée par une alarme ou<br>un avertissement.|
-|[11]|À la limite du<br>couple|La limite du couple définie au<br>paramétre 4-16 Mode moteur limite<br>coupleou auparamétre 4-17 Mode<br>générateur limite coupleest dépassée.|
-|[12]|Hors gamme<br>courant|Le courant du moteur est hors de la<br>plage définie auparamétre 4-18 Limite<br>courant.|
-|[13]|Courant inf. bas|Le courant du moteur est inférieur à la<br>valeur définie auparamétre 4-50 Avertis.<br>courant bas.|
-|[14]|Courant sup.<br>haut|Le courant du moteur est supérieur à la<br>valeur définie auparamétre 4-51 Avertis.<br>courant haut.|
-|[15]|Hors de la plage<br>de fréquence|La fréquence de sortie est en dehors de<br>la plage de fréquence.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[0] *</td><td>Inactif</td><td>Valeur par défaut de l'ensemble des sorties digitales.</td></tr>
+<tr><td>[1]</td><td>Commande prête</td><td>La carte de commande est prête.</td></tr>
+<tr><td>[2]</td><td>Variateur prêt</td><td>Le variateur de fréquence est prêt à fonctionner et applique un signal d'alimentation sur la carte de commande.</td></tr>
+<tr><td>[3]</td><td>Var.prêt en ctrl.dist.</td><td>Le variateur de fréquence est prêt à fonctionner et est en mode Auto On.</td></tr>
+<tr><td>[4]</td><td>Prêt, pas d'avertis.</td><td>Appareil prêt à l'exploitation. Aucun ordre de démarrage ou d'arrêt n'a été donné (démarrage/désactivé). Aucun avertissement n'est actif.</td></tr>
+<tr><td>[5]</td><td>Fonctionne</td><td>Le moteur fonctionne et le couple de l'arbre est présent.</td></tr>
+<tr><td>[6]</td><td>Fonction./pas d’avert.</td><td>La fréquence de sortie est supérieure à la vitesse réglée au paramétre 1-81 Vit. min. pour fonct. à l'arrêt [tr/min]. Le moteur fonctionne et il n'y a pas d'aver-tissements.</td></tr>
+<tr><td>[7]</td><td>F.dans gam/pas avert</td><td>Le moteur fonctionne dans les plages de courant et de vitesse programmées aux paramétre 4-50 Avertis. courant bas à paramétre 4-51 Warning Current High. Il n'y a pas d'avertissements.</td></tr>
+<tr><td>[8]</td><td>F.sur réf/pas avert.</td><td>Le moteur fonctionne à la vitesse de référence. Pas d'avertissement.</td></tr>
+<tr><td>[9]</td><td>Alarme</td><td>Une alarme active la sortie. Il n'y a pas d'avertissements.</td></tr>
+<tr><td>[10]</td><td>Alarme ou avertis.</td><td>La sortie est activée par une alarme ou un avertissement.</td></tr>
+<tr><td>[11]</td><td>À la limite du couple</td><td>La limite du couple déﬁnie au paramétre 4-16 Mode moteur limite couple ou au paramétre 4-17 Mode générateur limite couple est dépassée.</td></tr>
+<tr><td>[12]</td><td>Hors gamme courant</td><td>Le courant du moteur est hors de la plage déﬁnie au paramétre 4-18 Limite courant.</td></tr>
+<tr><td>[13]</td><td>Courant inf. bas</td><td>Le courant du moteur est inférieur à la valeur déﬁnie au paramétre 4-50 Avertis. courant bas.</td></tr>
+<tr><td>[14]</td><td>Courant sup. haut</td><td>Le courant du moteur est supérieur à la valeur déﬁnie au paramétre 4-51 Avertis. courant haut.</td></tr>
+<tr><td>[15]</td><td>Hors de la plage de fréquence</td><td>La fréquence de sortie est en dehors de la plage de fréquence.</td></tr>
+</table>
+</div>
 
 <span id="page-62"></span>
 
@@ -141,44 +144,44 @@ La borne 42 peut aussi être configurée comme sortie digitale.
 
 <span id="page-64"></span>
 
-|**5-34  On Delay, Digital Output**|||||**5-40  Fonction relais**|||
-|---|---|---|---|---|---|---|---|
-|**Range:**||||**Fonction:**|**Option:**||**Fonction:**|
-|0.01 s *||[0 - 600 s]|||[14]|Courant sup.<br>haut|Le courant du moteur est supérieur à la<br>valeur déﬁnie au paramétre 4-51 Warning|
-|**5-35  Oﬀ Delay, Digital Output**|||||||Current High .|
-|**Range:**||||**Fonction:**|[15]|Hors de la plage|La fréquence/vitesse de sortie dépasse la|
-|0.01 s *||[0 - 600 s]||||de fréquence|limite déﬁnie au paramétre 4-40 Warning<br>Freq. Low et au paramétre 4-41 Warning<br>Freq. High .|
+|**5-34  On Delay, Digital Output**|||**5-40  Fonction relais**|||
+|---|---|---|---|---|---|
+|**Range:**||**Fonction:**|**Option:**||**Fonction:**|
+|0.01 s *|[0 - 600 s]||[14]|Courant sup.<br>haut|Le courant du moteur est supérieur à la<br>valeur déﬁnie au paramétre 4-51 Warning|
+|**5-35  Oﬀ Delay, Digital Output**|||||Current High .|
+|**Range:**||**Fonction:**|[15]|Hors de la plage|La fréquence/vitesse de sortie dépasse la|
+|0.01 s *|[0 - 600 s]|||de fréquence|limite déﬁnie au paramétre 4-40 Warning<br>Freq. Low et au paramétre 4-41 Warning<br>Freq. High .|
 
 ## 4.6.3 5-4* Relais
 
-||||||[16]|Vitesse inf. basse|La fréquence de sortie est inférieure à la<br>valeur déﬁnie au paramétre 4-40 Warning|
-|---|---|---|---|---|---|---|---|
+|[16]|Vitesse inf. basse|La fréquence de sortie est inférieure à la<br>valeur déﬁnie au paramétre 4-40 Warning|
+|---|---|---|
 
 Paramètres de configuration des fonctions de temporisation et de sortie du relais.
 
-||||||[17]|Vitesse sup.<br>haute|Freq. Low .<br>La fréquence est supérieure à la valeur<br>déﬁnie au paramétre 4-41 Warning Freq.|
-|---|---|---|---|---|---|---|---|
+|[17]|Vitesse sup.<br>haute|Freq. Low .<br>La fréquence est supérieure à la valeur<br>déﬁnie au paramétre 4-41 Warning Freq.|
+|---|---|---|
 
 Le paramètre affiche 1 relais.
 
-||||||||High .|
-|---|---|---|---|---|---|---|---|
-|**5-40  Fonction relais**|||||[18]|Hors gamme|Le signal de retour est hors de la|
-|**Option:**|||**Fonction:**|||retour|gamme déﬁnie aux|
-|[0]|Inactif||Valeur par défaut de l'ensemble des<br>sorties digitales.||||paramétre 4-56 Warning Feedback Low et<br>paramétre 4-57 Warning Feedback High .|
-|[1] *|Comm. prête||La carte de commande est prête.||[19]|Retour inf. bas|Le retour est au-dessous de la limite|
-|[2]|Variateur prêt||Le variateur de fréquence est prêt à<br>fonctionner. Les alimentations secteur et<br>commande sont correctes.||[20]|Retour sup. haut|programmée au paramétre 4-56 Warning<br>Feedback Low .<br>Le signal de retour est au-dessus de la|
-|[3]|Var.prêt en<br>ctrl.dist.||Le variateur de fréquence est prêt à<br>fonctionner et est en mode Auto On.||||limite programmée au<br>paramétre 4-57 Warning Feedback High .|
-|[4]|Prêt, pas<br>d'avertis.||Appareil prêt à l'exploitation. Aucun<br>ordre de démarrage ou d'arrêt n'a été<br>appliqué. Aucun avertissement n'est<br>actif.||[21]|Avertis.thermiq.|L'avertissement thermique s'allume<br>lorsque la limite de température est<br>dépassée dans le moteur, le variateur de<br>fréquence, la résistance de freinage ou|
-|[5]|Fonctionne||Le moteur fonctionne et le couple de<br>l'arbre est présent.||[22]|Prêt,ss|la thermistance raccordée.<br>Le variateur de fréquence est prêt à|
-|[6]|Fonction./pas<br>d’avert.||La fréquence de sortie est supérieure à<br>la vitesse réglée au paramétre 1-82 Min<br>Speed for Function at Stop [Hz] . Le<br>moteur fonctionne et il n'y a pas d'aver-<br>tissement.||[23]|avert.therm<br>Dist.Prêt,Pas<br>Therm.|fonctionner et il n’y a pas d’avertis-<br>sement de surtempérature.<br>Le variateur de fréquence est prêt à<br>fonctionner et est en mode Auto On. Il<br>n'y a pas d'avertissement de surtempé-|
-|[7]|F.dans gam/pas<br>avert||Le moteur fonctionne dans les plages de<br>courant programmées au<br>paramétre 4-50 Warning Current Low .||[24]|Prt, tension OK|rature.<br>Le variateur de fréquence est prêt à<br>fonctionner et la tension secteur se situe|
-|[8]|F.sur réf/pas<br>avert.||Le moteur fonctionne à la vitesse de<br>référence. Pas d'avertissement.||[25]|Inverse|dans la plage spéciﬁée.<br>Le moteur fonctionne (ou est prêt à|
-|[9]|Alarme||Une alarme active la sortie. Pas d'avertis-<br>sement.||||fonctionner) dans le sens horaire lorsque<br>le niveau logique est 0 et dans le sens|
-|[10]|Alarme ou<br>avertis.||La sortie est activée par une alarme ou<br>un avertissement.||||antihoraire lorsque le niveau logique est<br>1. La sortie change lorsque le signal<br>d'inversion est appliqué.|
-|[11]|À la limite du<br>couple||La limite du couple déﬁnie au<br>paramétre 4-16 Torque Limit Motor Mode<br>ou au paramétre 4-17 Torque Limit<br>Generator Mode est dépassée.||[26]|Bus OK|Active un échange de données au<br>niveau du port de communication série<br>(absence de temporisation).|
-|[12]|Hors gamme<br>courant||Le courant du moteur est hors de la<br>plage déﬁnie au paramétre 4-18 Current<br>Limit .||[27]|Limite couple &<br>arrêt|Utiliser lors d'un arrêt en roue libre et<br>lorsque le variateur de fréquence est en<br>condition de limite de couple. Le signal<br>a le niveau logique 0 si le variateur de|
-|[13]|Courant inf. bas||Le courant du moteur est inférieur à la<br>valeur déﬁnie au paramétre 4-50 Warning<br>Current Low .||||fréquence, en limite de couple, a reçu<br>un signal d'arrêt.|
+||||||High .|
+|---|---|---|---|---|---|
+|**5-40  Fonction relais**|||[18]|Hors gamme|Le signal de retour est hors de la|
+|**Option:**||**Fonction:**||retour|gamme déﬁnie aux|
+|[0]|Inactif|Valeur par défaut de l'ensemble des<br>sorties digitales.|||paramétre 4-56 Warning Feedback Low et<br>paramétre 4-57 Warning Feedback High .|
+|[1] *|Comm. prête|La carte de commande est prête.|[19]|Retour inf. bas|Le retour est au-dessous de la limite|
+|[2]|Variateur prêt|Le variateur de fréquence est prêt à<br>fonctionner. Les alimentations secteur et<br>commande sont correctes.|[20]|Retour sup. haut|programmée au paramétre 4-56 Warning<br>Feedback Low .<br>Le signal de retour est au-dessus de la|
+|[3]|Var.prêt en<br>ctrl.dist.|Le variateur de fréquence est prêt à<br>fonctionner et est en mode Auto On.|||limite programmée au<br>paramétre 4-57 Warning Feedback High .|
+|[4]|Prêt, pas<br>d'avertis.|Appareil prêt à l'exploitation. Aucun<br>ordre de démarrage ou d'arrêt n'a été<br>appliqué. Aucun avertissement n'est<br>actif.|[21]|Avertis.thermiq.|L'avertissement thermique s'allume<br>lorsque la limite de température est<br>dépassée dans le moteur, le variateur de<br>fréquence, la résistance de freinage ou|
+|[5]|Fonctionne|Le moteur fonctionne et le couple de<br>l'arbre est présent.|[22]|Prêt,ss|la thermistance raccordée.<br>Le variateur de fréquence est prêt à|
+|[6]|Fonction./pas<br>d’avert.|La fréquence de sortie est supérieure à<br>la vitesse réglée au paramétre 1-82 Min<br>Speed for Function at Stop [Hz] . Le<br>moteur fonctionne et il n'y a pas d'aver-<br>tissement.|[23]|avert.therm<br>Dist.Prêt,Pas<br>Therm.|fonctionner et il n’y a pas d’avertis-<br>sement de surtempérature.<br>Le variateur de fréquence est prêt à<br>fonctionner et est en mode Auto On. Il<br>n'y a pas d'avertissement de surtempé-|
+|[7]|F.dans gam/pas<br>avert|Le moteur fonctionne dans les plages de<br>courant programmées au<br>paramétre 4-50 Warning Current Low .|[24]|Prt, tension OK|rature.<br>Le variateur de fréquence est prêt à<br>fonctionner et la tension secteur se situe|
+|[8]|F.sur réf/pas<br>avert.|Le moteur fonctionne à la vitesse de<br>référence. Pas d'avertissement.|[25]|Inverse|dans la plage spéciﬁée.<br>Le moteur fonctionne (ou est prêt à|
+|[9]|Alarme|Une alarme active la sortie. Pas d'avertis-<br>sement.|||fonctionner) dans le sens horaire lorsque<br>le niveau logique est 0 et dans le sens|
+|[10]|Alarme ou<br>avertis.|La sortie est activée par une alarme ou<br>un avertissement.|||antihoraire lorsque le niveau logique est<br>1. La sortie change lorsque le signal<br>d'inversion est appliqué.|
+|[11]|À la limite du<br>couple|La limite du couple déﬁnie au<br>paramétre 4-16 Torque Limit Motor Mode<br>ou au paramétre 4-17 Torque Limit<br>Generator Mode est dépassée.|[26]|Bus OK|Active un échange de données au<br>niveau du port de communication série<br>(absence de temporisation).|
+|[12]|Hors gamme<br>courant|Le courant du moteur est hors de la<br>plage déﬁnie au paramétre 4-18 Current<br>Limit .|[27]|Limite couple &<br>arrêt|Utiliser lors d'un arrêt en roue libre et<br>lorsque le variateur de fréquence est en<br>condition de limite de couple. Le signal<br>a le niveau logique 0 si le variateur de|
+|[13]|Courant inf. bas|Le courant du moteur est inférieur à la<br>valeur déﬁnie au paramétre 4-50 Warning<br>Current Low .|||fréquence, en limite de couple, a reçu<br>un signal d'arrêt.|
 
 <span id="page-65"></span>
 
@@ -248,10 +251,13 @@ Par. d'entrées d'impulsions servant à définir une fenêtre adaptée à la zon
 
 ![](../_img/p0067-12.png){width=321px}
 
-|**5-53  Term. 29 High Ref./Feedb. Value**|||
-|---|---|---|
-|**Range:**||**Fonction:**|
-|Size<br>related*|[-4999 -<br>4999 ]|Saisir la valeur de référence haute [Hz]<br>pour la vitesse de l'arbre moteur et la<br>valeur de signal de retour haute. Voir aussi<br>leparamétre 5-58 Term. 33 High Ref./Feedb.<br>Value. Sélectionner la borne 29 comme<br>entrée digitale (paramétre 5-02 Mode born.<br>29=[0] Entrée(valeur par défaut) et<br>paramétre 5-13 E.digit.born.29= valeur<br>applicable).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>5-53 Term. 29 High Ref./Feedb. Value</strong></th></tr>
+<tr><td><strong>Range:</strong></td><td></td><td><strong>Fonction:</strong></td></tr>
+<tr><td>Size related*</td><td>[-4999 -4999 ]</td><td>Saisir la valeur de référence haute [Hz] pour la vitesse de l'arbre moteur et la valeur de signal de retour haute. Voir aussi le paramétre 5-58 Term. 33 High Ref./Feedb. Value. Sélectionner la borne 29 comme entrée digitale (paramétre 5-02 Mode born. 29 = [0] Entrée (valeur par défaut) et paramétre 5-13 E.digit.born.29 = valeur applicable).</td></tr>
+</table>
+</div>
 
 <span id="page-68"></span>
 

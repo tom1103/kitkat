@@ -180,10 +180,13 @@ See <u>Figure 25 for an example of how to ensure a proper EMC-compliant installa
 
 <span id="page-65"></span>
 
-|13|Common ground busbar. Follow local and national<br>requirements for cabinet grounding.|14|Brake resistor|
-|---|---|---|---|
-|15|Terminal box|16|Connection to motor|
-|17|Motor|18|EMC cable gland|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>13</td><td>Common ground busbar. Follow local and national requirements for cabinet grounding.</td><td>14</td><td>Brake resistor</td></tr>
+<tr><td>15</td><td>Terminal box</td><td>16</td><td>Connection to motor</td></tr>
+<tr><td>17</td><td>Motor</td><td>18</td><td>EMC cable gland</td></tr>
+</table>
+</div>
 
 ### 11.3.2 Power Cables and Grounding
 
@@ -297,11 +300,14 @@ Depending on voltage and cable length, a filter or reinforced insulation of the 
 
 **Table 33: Recommended Motor Winding Protection**
 
-|**Voltage (V)**|**Cable length (m [ft])**|**Protection**|
-|---|---|---|
-|500–600|<150 (492)|Insulation and dU/dt filter|
-|>600|<150 (492)|Insulation and dU/dt filter|
-|>600|>150 (492)|Insulation|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Voltage (V)</strong></th><th><strong>Cable length (m [ft])</strong></th><th><strong>Protection</strong></th></tr>
+<tr><td>500–600</td><td>&lt;150 (492)</td><td>Insulation and dU/dt filter</td></tr>
+<tr><td>&gt;600</td><td>&lt;150 (492)</td><td>Insulation and dU/dt filter</td></tr>
+<tr><td>&gt;600</td><td>&gt;150 (492)</td><td>Insulation</td></tr>
+</table>
+</div>
 
 ### 11.4.4 Parallel Motors
 
@@ -401,10 +407,13 @@ Connections must be tightened with the correct torque.
 
 **Table 34: Torque Requirements**
 
-|**Frame**|**Mains/Motor [Nm (in-lb)]**|**PE/Ground connection [Nm (in-lb)]**|
-|---|---|---|
-|PK11|1.2 (11)|2–3 (17.7–26.5)|
-|PK12|1.2–1.5 (11-15)|2–3 (17.7–26.5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Mains/Motor [Nm (in-lb)]</strong></th><th><strong>PE/Ground connection [Nm (in-lb)]</strong></th></tr>
+<tr><td>PK11</td><td>1.2 (11)</td><td>2–3 (17.7–26.5)</td></tr>
+<tr><td>PK12</td><td>1.2–1.5 (11-15)</td><td>2–3 (17.7–26.5)</td></tr>
+</table>
+</div>
 
 ## 11.6 Control Connections
 
@@ -416,10 +425,13 @@ The control connections in the iC7-HVACR Bypass comes in 2 different colors, eac
 
 **Table 35: Control Connector Colors**
 
-|**Color**|**Functionality**|
-|---|---|
-|Gray|Low-voltage control (up to 24 V)|
-|Black|Isolated I/O control that can support up to 250 V AC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Color</strong></th><th><strong>Functionality</strong></th></tr>
+<tr><td>Gray</td><td>Low-voltage control (up to 24 V)</td></tr>
+<tr><td>Black</td><td>Isolated I/O control that can support up to 250 V AC</td></tr>
+</table>
+</div>
 
 <span id="page-70"></span>
 
@@ -431,13 +443,16 @@ The control connections in the iC7-HVACR Bypass comes in 2 different colors, eac
 
 **Table 36: I/O Connectors**
 
-|**Location**|**Connector name**|**Function**|**Color**|
-|---|---|---|---|
-|Control board|X61|24 V external supply|Gray|
-|Integrated or Basic I/O|X11|Digital I/O connector|Gray|
-|(+BDBA)|X12|Analog I/O connector|Gray|
-||X101|Relay 2|Black|
-||X102|Relay 5|Black|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Location</strong></th><th><strong>Connector name</strong></th><th><strong>Function</strong></th><th><strong>Color</strong></th></tr>
+<tr><td>Control board</td><td>X61</td><td>24 V external supply</td><td>Gray</td></tr>
+<tr><td rowspan="4">Integrated or Basic I/O (+BDBA)</td><td>X11</td><td>Digital I/O connector</td><td>Gray</td></tr>
+<tr><td>X12</td><td>Analog I/O connector</td><td>Gray</td></tr>
+<tr><td>X101</td><td>Relay 2</td><td>Black</td></tr>
+<tr><td>X102</td><td>Relay 5</td><td>Black</td></tr>
+</table>
+</div>
 
 ![](_img/p0070-07.png){width=701px}
 
@@ -451,10 +466,13 @@ An external 24 V DC supply can be connected to the control board in the standard
 
 **Table 37: External 24 V (X61)**
 
-|**Terminal**|**Function**|
-|---|---|
-|61|+24 V external supply|
-|62|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>61</td><td>+24 V external supply</td></tr>
+<tr><td>62</td><td>GND</td></tr>
+</table>
+</div>
 
 ### 11.6.3 Digital and Analog I/O (X11/X12)
 
@@ -464,30 +482,36 @@ The standard setting is NPN logic (24 V), but can be changed by a parameter to P
 
 **Table 38: I/O Connector X11: Digital and Pulse I/O**
 
-|**Terminal number**|**Terminal name**<sup>(1)</sup>|**Function**|
-|---|---|---|
-|11|–|+24 V|
-|12|–|+24 V|
-|13|T13|Digital input 1|
-|14|T14|Digital input 2|
-|15|T15|Digital input/Digital output 1|
-|16|T16|Digital input/Digital output 2|
-|17|T17|Digital input 3|
-|18|T18|Digital input 4|
-|19|–|GND|
-|20|–|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal number</strong></th><th><strong>Terminal name</strong><sup>(1)</sup></th><th><strong>Function</strong></th></tr>
+<tr><td>11</td><td>–</td><td>+24 V</td></tr>
+<tr><td>12</td><td>–</td><td>+24 V</td></tr>
+<tr><td>13</td><td>T13</td><td>Digital input 1</td></tr>
+<tr><td>14</td><td>T14</td><td>Digital input 2</td></tr>
+<tr><td>15</td><td>T15</td><td>Digital input/Digital output 1</td></tr>
+<tr><td>16</td><td>T16</td><td>Digital input/Digital output 2</td></tr>
+<tr><td>17</td><td>T17</td><td>Digital input 3</td></tr>
+<tr><td>18</td><td>T18</td><td>Digital input 4</td></tr>
+<tr><td>19</td><td>–</td><td>GND</td></tr>
+<tr><td>20</td><td>–</td><td>GND</td></tr>
+</table>
+</div>
 
 _1) The terminal name is used in application software to identify the terminal._
 
 **Table 39: I/O Connector X12: Analog I/O**
 
-|**Terminal number**|**Terminal name**<sup>(1)</sup>|**Function**|
-|---|---|---|
-|31|T31|Analog output (0–10 V, 0/4–20 mA)|
-|32|–|+10 V reference|
-|33|T33|Analog input 1 (±10 V, 0/4–20 mA)|
-|34|T34|Analog input 2 (±10 V, 0/4–20 mA)|
-|35|–|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal number</strong></th><th><strong>Terminal name</strong><sup>(1)</sup></th><th><strong>Function</strong></th></tr>
+<tr><td>31</td><td>T31</td><td>Analog output (0–10 V, 0/4–20 mA)</td></tr>
+<tr><td>32</td><td>–</td><td>+10 V reference</td></tr>
+<tr><td>33</td><td>T33</td><td>Analog input 1 (±10 V, 0/4–20 mA)</td></tr>
+<tr><td>34</td><td>T34</td><td>Analog input 2 (±10 V, 0/4–20 mA)</td></tr>
+<tr><td>35</td><td>–</td><td>GND</td></tr>
+</table>
+</div>
 
 _1) The terminal name is used in application software to identify the terminal._
 
@@ -513,12 +537,15 @@ Each relay is galvanically isolated from other controls, and can operate voltage
 
 **Table 40: Connector X101 and X102 Functions**
 
-|**Terminal X101**<br>**(Terminal name: T2)**<sup>(1)(1)</sup>||**Terminal X102**<br>**(Terminal name: T5)**<sup>(1)</sup>||
-|---|---|---|---|
-|**Number**|**Function**|**Number**|**Function**|
-|1|Common|4|Common|
-|2|Normally Open (NO)|5|Normally Open (NO)|
-|3|Normally Closed (NC)|6|Normally Closed (NC)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal X101</strong><br><strong>(Terminal name: T2)</strong><sup>(1)(1)</sup></th><th colspan="2"><strong>Terminal X102</strong><br><strong>(Terminal name: T5)</strong><sup>(1)</sup></th></tr>
+<tr><td><strong>Number</strong></td><td><strong>Function</strong></td><td><strong>Number</strong></td><td><strong>Function</strong></td></tr>
+<tr><td>1</td><td>Common</td><td>4</td><td>Common</td></tr>
+<tr><td>2</td><td>Normally Open (NO)</td><td>5</td><td>Normally Open (NO)</td></tr>
+<tr><td>3</td><td>Normally Closed (NC)</td><td>6</td><td>Normally Closed (NC)</td></tr>
+</table>
+</div>
 
 _1) The terminal name is used in application software to identify the terminal._
 
@@ -530,11 +557,14 @@ The control board has built-in communication ports. The configuration depends on
 
 **Table 41: Communication Ports on Control Boards**
 
-|**Control board**|**Ports**||||
-|---|---|---|---|---|
-||**X0 (Ethernet)**|**X1 (Ethernet)**|**X2 (Ethernet)**|**X4 (serial)**|
-|B5S|X|–|–|X|
-|B5E|X|X|X|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Control board</strong></th><th colspan="4"><strong>Ports</strong></th></tr>
+<tr><td><strong>X0 (Ethernet)</strong></td><td><strong>X1 (Ethernet)</strong></td><td><strong>X2 (Ethernet)</strong></td><td><strong>X4 (serial)</strong></td></tr>
+<tr><td>B5S</td><td>X</td><td>–</td><td>–</td><td>X</td></tr>
+<tr><td>B5E</td><td>X</td><td>X</td><td>X</td><td>–</td></tr>
+</table>
+</div>
 
 All connections are placed in the control board, but some connection points are extended to a more accessible location inside the drive. For details, see the product-specific installation guide.
 
@@ -576,11 +606,13 @@ Connections are made by pushing solid wire into the connector. If flexible (mult
 
 **Table 42: Cable Sizing for Connector X4**
 
-|**Function**|**Cross-section [mm**<sup>**2**</sup>**(AWG)]**|**Stripping length [mm (in)]**|
-|---|---|---|
-|Flexible/rigid wire without cable end|0.2–1.5 mm² (24–16 AWG)|10 (0.4)|
-|sleeves|||
-|Flexible wire without cable end sleeves|0.2–1.5 mm² (24–16 AWG)|10 (0.4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Cross-section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Stripping length [mm (in)]</strong></th></tr>
+<tr><td>Flexible/rigid wire without cable end sleeves</td><td>0.2–1.5 mm² (24–16 AWG)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible wire without cable end sleeves</td><td>0.2–1.5 mm² (24–16 AWG)</td><td>10 (0.4)</td></tr>
+</table>
+</div>
 
 <span id="page-75"></span>
 
@@ -588,30 +620,39 @@ iC7-HVACR Bypass > Design Guide > Electrical Installation Considerations
 
 **Table 43: Cable Sizing for Connectors X31, X32**
 
-|**Wire type**|**Cross-section [mm**<sup>**2**</sup>**(AWG)]**|**Stripping length [mm (in)]**|
-|---|---|---|
-|Solid|0.2–1.5 (24–16)|10 (0.4)|
-|Flexible|0.2–1.5 (24–16)|10 (0.4)|
-|Flexible with ferrule w/o plastic sleeve|0.5–1.5 (20–16)|10 (0.4)|
-|Flexible with ferrule w plastic sleeve|0.5 (24)|10 (0.4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Wire type</strong></th><th><strong>Cross-section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Stripping length [mm (in)]</strong></th></tr>
+<tr><td>Solid</td><td>0.2–1.5 (24–16)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible</td><td>0.2–1.5 (24–16)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible with ferrule w/o plastic sleeve</td><td>0.5–1.5 (20–16)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible with ferrule w plastic sleeve</td><td>0.5 (24)</td><td>10 (0.4)</td></tr>
+</table>
+</div>
 
 **Table 44: Cable Sizing for Connectors X11, X12, X61**
 
-|**Wire type**|**Cross-section [mm**<sup>**2**</sup>**(AWG)]**|**Stripping length [mm (in)]**|
-|---|---|---|
-|Solid|0.2–2.5 (24–14)|10 (0.4)|
-|Flexible|0.2–2.5 (24–14)|10 (0.4)|
-|Flexible with ferrule without plastic sleeve|0.5–2.5 (20–14)|10 (0.4)|
-|Flexible without ferrule with plastic sleeve|0.5–1 (20–17)|10 (0.4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Wire type</strong></th><th><strong>Cross-section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Stripping length [mm (in)]</strong></th></tr>
+<tr><td>Solid</td><td>0.2–2.5 (24–14)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible</td><td>0.2–2.5 (24–14)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible with ferrule without plastic sleeve</td><td>0.5–2.5 (20–14)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible without ferrule with plastic sleeve</td><td>0.5–1 (20–17)</td><td>10 (0.4)</td></tr>
+</table>
+</div>
 
 **Table 45: Cable Sizing for Connectors X101, X102**
 
-|**Wire type**|**Cross-section [mm**<sup>**2**</sup>**(AWG)]**|**Stripping length [mm (in)]**|
-|---|---|---|
-|Solid|0.2–2.5 (24–14)|10 (0.4)|
-|Flexible|0.2–2.5 (24–14)|10 (0.4)|
-|Flexible with ferrule without plastic sleeve|0.25–2.5 (24–14)|10 (0.4)|
-|Flexible without ferrule with plastic sleeve|0.25–2.5 (24–14)|10 (0.4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Wire type</strong></th><th><strong>Cross-section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Stripping length [mm (in)]</strong></th></tr>
+<tr><td>Solid</td><td>0.2–2.5 (24–14)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible</td><td>0.2–2.5 (24–14)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible with ferrule without plastic sleeve</td><td>0.25–2.5 (24–14)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible without ferrule with plastic sleeve</td><td>0.25–2.5 (24–14)</td><td>10 (0.4)</td></tr>
+</table>
+</div>
 
 ### 11.6.9 Cable Shield Connection
 

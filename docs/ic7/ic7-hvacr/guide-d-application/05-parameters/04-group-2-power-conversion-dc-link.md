@@ -10,93 +10,123 @@ This parameter group contains parameters for configuring, monitoring, and contro
 
 Shows the nominal voltage setting as a result of the setting of parameter "2.2.1.1 Unit Voltage Class".
 
-|**Default Value:**|400|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2830|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>400</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2830</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.2 Unit Nominal Current
 
 Shows the nominal current of the unit.
 
-|**Default Value:**|23|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2831|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>23</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2831</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.3 DC-link Voltage
 
 Shows the actual DC-link voltage.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9044|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
-|P 2.1.7 DC-link Power||||
-|Shows the actual DC-link power.||||
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|**Parameter Number:**|5117|**Unit:**|kW|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong> 9044</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong> REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+<tr><td>P 2.1.7 DC-link Power</td><td></td><td></td></tr>
+<tr><td>Shows the actual DC-link power.</td><td></td><td></td></tr>
+<tr><td><strong>Default Value:</strong> NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong> 5117</td><td><strong>Unit:</strong></td><td>kW</td></tr>
+</table>
+</div>
 
 ![](../_img/p0103-19.png){width=720px}
 
 <span id="page-104"></span>
 
-|**Data Type:**|REAL|**Access Type:**|Read Only|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.10 U-phase RMS Current
 
 Shows the U-phase RMS current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9020|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9020</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.11 V-phase RMS Current
 
 Shows the V-phase RMS current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9021|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9021</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.12 W-phase RMS Current
 
 Shows the W-phase RMS current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9022|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9022</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.14 Actual Relative Output Current Limit
 
 Shows the actual output current limit relative to the nominal motor current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|2700|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2700</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.15 Heat Sink Temperature
 
 Shows the temperature of the power unit heat sink.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-50 — 200)|
-|---|---|---|---|
-|**Parameter Number:**|2950|**Unit:**|°C|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-50 — 200)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2950</td><td><strong>Unit:</strong></td><td>°C</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.16 Main Fan Speed
 
 Shows the speed of the main cooling fan.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 32767)|
-|---|---|---|---|
-|**Parameter Number:**|2931|**Unit:**|rpm|
-|**Data Type:**|INT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 32767)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2931</td><td><strong>Unit:</strong></td><td>rpm</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>INT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 <span id="page-105"></span>
 
@@ -104,37 +134,49 @@ Shows the speed of the main cooling fan.
 
 Shows the speed of the internal cooling fan.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 32767)|
-|---|---|---|---|
-|**Parameter Number:**|2926|**Unit:**|rpm|
-|**Data Type:**|INT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 32767)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2926</td><td><strong>Unit:</strong></td><td>rpm</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>INT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 2.1.19 Heat Sink Temperature Output
 
 Select the output indicating if the heat sink temperature is within the specified range.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2312|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2312</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.1.20 Drive DC-link Voltage Output
 
 Select the output indicating if the DC-link voltage is within the specified range.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2311|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2311</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.1.21 Drive Thermal Load
 
 Shows the estimated thermal load of the inverter.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|6547|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6547</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## Group 2.2 Power Unit Settings
 
@@ -144,18 +186,24 @@ Shows the estimated thermal load of the inverter.
 
 Select the unit voltage class to optimize the performance of the drive.
 
-|**Default Value:**|\*|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2832|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>\*</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2832</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Low-voltage range|Class 1 - Low-voltage range.|
-|2|Mid-voltage range|Class 2 - Mid-voltage range.|
-|3|High-voltage range|Class 3 - High-voltage range.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Low-voltage range</td><td>Class 1 - Low-voltage range.</td></tr>
+<tr><td>2</td><td>Mid-voltage range</td><td>Class 2 - Mid-voltage range.</td></tr>
+<tr><td>3</td><td>High-voltage range</td><td>Class 3 - High-voltage range.</td></tr>
+</table>
+</div>
 
 <span id="page-106"></span>
 
@@ -163,175 +211,235 @@ This parameter specifies a focused voltage range within the input voltage rating
 
 **Table 26: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Low Voltage Range|Unit nominal voltage and current are configured according to the lowest voltage of the power unit's<br>voltage range. For example:<br>In 380–480 V (3N04) rated units, the range is 380–414 V AC.|
-|Medium Voltage Range|Unit nominal voltage and current are configured according to the medium voltage level of the<br>power unit's voltage range. For example:<br>In 380–480 V (3N04) rated units, the range is 415–440 V AC.|
-|High Voltage Range|Unit nominal voltage and current are configured according to the highest voltage level of the power<br>unit's voltage range. For example:<br>In 380–480 V (3N04) rated units, the range is 441–480 V AC.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Low Voltage Range</td><td>Unit nominal voltage and current are configured according to the lowest voltage of the power unit's voltage range. For example:<br>In 380–480 V (3N04) rated units, the range is 380–414 V AC.</td></tr>
+<tr><td>Medium Voltage Range</td><td>Unit nominal voltage and current are configured according to the medium voltage level of the power unit's voltage range. For example:<br>In 380–480 V (3N04) rated units, the range is 415–440 V AC.</td></tr>
+<tr><td>High Voltage Range</td><td>Unit nominal voltage and current are configured according to the highest voltage level of the power unit's voltage range. For example:<br>In 380–480 V (3N04) rated units, the range is 441–480 V AC.</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.2 Overload Mode
 
 Select the overload mode.
 
-|**Default Value:**|\*|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2833|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>\*</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2833</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Low overload (LO)|Low overload (LO) operation. Provides overload current up to<br>110%.|
-|2|High overload (HO1)|High overload (HO1) operation. Provides higher overload current<br>up to 160% for acceleration.|
-|3|High overload increased duty (HO2)|High overload with increaseed duty (HO2) operation. Provides<br>higher overload current with shorter cycle times.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Low overload (LO)</td><td>Low overload (LO) operation. Provides overload current up to 110%.</td></tr>
+<tr><td>2</td><td>High overload (HO1)</td><td>High overload (HO1) operation. Provides higher overload current up to 160% for acceleration.</td></tr>
+<tr><td>3</td><td>High overload increased duty (HO2)</td><td>High overload with increaseed duty (HO2) operation. Provides higher overload current with shorter cycle times.</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.3 Relative Output Current Limit
 
 Set the output current limit relative to the motor nominal current from the nameplate.
 
-|**Default Value:**|150|**Parameter Type:**|Range (0 — 999)|
-|---|---|---|---|
-|**Parameter Number:**|1325|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>150</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 999)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1325</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.5 Supply Mode
 
 Select the supply mode.
 
-|**Default Value:**<br>0 (AC)|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1328|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (AC)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1328</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0106-15.png){width=701px}
 
 <span id="page-107"></span>
 
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|AC|Drive is supplied from AC grid.||
-|1|DC|Drive is supplied from DC terminals.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>AC</td><td>Drive is supplied from AC grid.</td></tr>
+<tr><td>1</td><td>DC</td><td>Drive is supplied from DC terminals.</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.7 HF DC-link Filter Mode
 
 Select the mode of the high-frequency filter in the DC link.
 
-|**Default Value:**|\*|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2944|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>\*</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2944</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Filter inactive|The filter is inactive.|
-|1|Filter active|The filter is active.|
-|2|Filter matches grid type selection|The filter is set according to the selected grid type.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Filter inactive</td><td>The filter is inactive.</td></tr>
+<tr><td>1</td><td>Filter active</td><td>The filter is active.</td></tr>
+<tr><td>2</td><td>Filter matches grid type selection</td><td>The filter is set according to the selected grid type.</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.8 Relative Power Limit Motor
 
 Set the power limit in motor mode in % of nominal motor power.
 
-|**Default Value:**|300|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1814|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>300</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1814</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.9 Relative Power Limit Generator
 
 Set the power limit in generator mode in % of nominal motor power.
 
-|**Default Value:**|300|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1815|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>300</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1815</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.13 Output Current Limit Response
 
 Select the response for running at the current limit after the time delay set.
 
-|**Default Value:**|0 (No response)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2359|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No response)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2359</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-108"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The event is ignored.|
-|1|Info|The event is logged in the event log.|
-|3|Warning|Event will raise a warning and be added to event history log.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The event is ignored.</td></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>Event will raise a warning and be added to event history log.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.14 Output Current Limit Delay
 
 Set the delay before the selected response is triggered after the drive has reached the current limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 65000)|
-|---|---|---|---|
-|**Parameter Number:**|2360|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2360</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.15 Power Limit Motor Response
 
 Select the response for running at the power limit after the time delay set.
 
-|**Default Value:**|0 (No response)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2366|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No response)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2366</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The event is ignored.|
-|1|Info|The event is logged in the event log.|
-|3|Warning|Event will raise a warning and be added to event history log.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The event is ignored.</td></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>Event will raise a warning and be added to event history log.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.16 Power Limit Motor Delay
 
 Set the delay before the selected response is triggered after the drive has reached the power limit.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 65000)|
-|---|---|---|
-|**Parameter Number:**<br>2364|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2364</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.17 Power Limit Generator Response
 
 Select the response for running at the power limit after the time delay set.
 
-|**Default Value:**|0 (No response)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2367|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No response)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2367</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-109"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The event is ignored.|
-|1|Info|The event is logged in the event log.|
-|3|Warning|Event will raise a warning and be added to event history log.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The event is ignored.</td></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>Event will raise a warning and be added to event history log.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 2.2.1.18 Power Limit Generator Delay
 
 Set the delay before the selected response is triggered after the drive has reached the power limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 65000)|
-|---|---|---|---|
-|**Parameter Number:**|2365|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2365</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Group 2.2.2 Cooling Fan Control
 
@@ -339,55 +447,76 @@ Set the delay before the selected response is triggered after the drive has reac
 
 Set the minimum speed of the main cooling fan.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|2932|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2932</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.2.2.2 Internal Fan Minimum Speed
 
 Set the minimum speed of the internal cooling fan.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|2928|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2928</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.2.2.3 Main Fan Fail Response
 
 Select the drive response to a main fan fail.
 
-|**Default Value:**|3 (Warning)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2939|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3 (Warning)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2939</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|3|Warning|The drive issues a warning.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 2.2.2.4 Internal Fan Fail Response
 
 Select the drive response to an internal fan fail.
 
-|**Default Value:**<br>3 (Warning)|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3 (Warning)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-110"></span>
 
-|**Parameter Number:**|2940|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>2940</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|3|Warning|The drive issues a warning.||
-|10|Fault|The drive issues a fault and coasts the motor.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 ## Group 2.3 Protection
 
@@ -395,17 +524,23 @@ Group 2.3.1 Settings P 2.3.1.1 Retry after Fault
 
 Enables retry functionality (ride-through) after fault.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2927|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2927</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 This parameter enables the retry functionality (fault ride-through) after 1 of the common power conversion protections has activated. The number of retries or the retrying window depends on the power unit type and rating. The protections that can utilize retry are:
 
@@ -421,17 +556,23 @@ This parameter enables the retry functionality (fault ride-through) after 1 of t
 
 Select the level of derating if the nominal operational limits of the drive have been exceeded.
 
-|**Default Value:**|0 (Maximum derating)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2345|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Maximum derating)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2345</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Maximum derating|Drive derates as much as possible.|
-|1|Minimum derating|Drive derates as little as possible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Maximum derating</td><td>Drive derates as much as possible.</td></tr>
+<tr><td>1</td><td>Minimum derating</td><td>Drive derates as little as possible.</td></tr>
+</table>
+</div>
 
 <span id="page-111"></span>
 
@@ -439,52 +580,69 @@ This parameter selects a level for the derating of the switching frequency whene
 
 **Table 27: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Maximum Derating Mode|When switching frequency derating is applied, the drive reduces the switching frequency to the<br>maximum. This depends on the application scenario.|
-|Minimum Derating Mode|When switching frequency derating is applied, the drive reduces the switching frequency to the min-<br>imum. This depends on the application scenario.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Maximum Derating Mode</td><td>When switching frequency derating is applied, the drive reduces the switching frequency to the maximum. This depends on the application scenario.</td></tr>
+<tr><td>Minimum Derating Mode</td><td>When switching frequency derating is applied, the drive reduces the switching frequency to the min-imum. This depends on the application scenario.</td></tr>
+</table>
+</div>
 
 #### P 2.3.1.3 DC-link Voltage Ripple Response
 
 Select the mode of excessive DC-link voltage ripple protection.
 
-|**Default Value:**|1 (Fault)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2929|**Unit:**|–|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Fault)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2929</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the protection.|
-|1|Fault|The drive issues a fault if excessive DC-link voltage ripple is<br>detected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the protection.</td></tr>
+<tr><td>1</td><td>Fault</td><td>The drive issues a fault if excessive DC-link voltage ripple is detected.</td></tr>
+</table>
+</div>
 
 This parameter selects a response for excessive DC-link voltage ripple protection. Excessive voltage ripples are detected when the peakto-peak amplitude of the DC voltage exceeds the internal limit of the drive for a long period. Both the limit and time depend on the power unit type and rating. Following are the selection descriptions for the parameter:
 
 **Table 28: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Disabled|No action is undertaken when excessive rippling is detected.|
-|Trip|After detecting excessive ripples for a long period, the drive issues a fault and performs stop modula-|
-||tion.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Disabled</td><td>No action is undertaken when excessive rippling is detected.</td></tr>
+<tr><td>Trip</td><td>After detecting excessive ripples for a long period, the drive issues a fault and performs stop modula-tion.</td></tr>
+</table>
+</div>
 
 #### P 2.3.1.4 DC-link Imbalance Response
 
 Select a response to an imbalance across the DC-link capacitors' voltage.
 
-|**Default Value:**|10 (Fault)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2346|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10 (Fault)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2346</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|3|Warning|The drive issues a warning.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0111-17.png){width=720px}
 
@@ -494,53 +652,69 @@ The following are the selections for the parameter.
 
 Select the mode of rectifier thermal overload protection.
 
-|**Default Value:**|2 (Automatically derate)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2340|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2 (Automatically derate)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2340</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Fault|The drive issues a fault and stops.|
-|2|Automatically derate|The drive continues operation with derated performance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Fault</td><td>The drive issues a fault and stops.</td></tr>
+<tr><td>2</td><td>Automatically derate</td><td>The drive continues operation with derated performance.</td></tr>
+</table>
+</div>
 
 This parameter selects a response to the reaction of the drive for rectifier thermal overload protection. Rectifier thermal overload is detected when the drive operates for a long period at a specified rectifier current level. Specific current levels and trip times depend on the power unit type and rating. Following are the descriptions for the selections available for the parameter:
 
 **Table 29: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Trip|The drive issues a fault and stops modulation.|
-|Automatically derate|The drive derates the rectifier current (DC-link current) to mitigate the cause of rectifier thermal over-|
-||load. When the drive exits from the overload operation window, derating is stopped.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Trip</td><td>The drive issues a fault and stops modulation.</td></tr>
+<tr><td>Automatically derate</td><td>The drive derates the rectifier current (DC-link current) to mitigate the cause of rectifier thermal over-load. When the drive exits from the overload operation window, derating is stopped.</td></tr>
+</table>
+</div>
 
 #### P 2.3.1.6 Inverter Thermal Overload Response
 
 Select the mode of inverter thermal overload protection.
 
-|**Default Value:**|2 (Automatically derate)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2341|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2 (Automatically derate)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2341</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|1|Fault|The drive issues a fault and stops.|
-|2|Automatically derate|The drive continues operation with derated performance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>1</td><td>Fault</td><td>The drive issues a fault and stops.</td></tr>
+<tr><td>2</td><td>Automatically derate</td><td>The drive continues operation with derated performance.</td></tr>
+</table>
+</div>
 
 This parameter selects a response to the reaction of the drive for Inverter Thermal Overload protection. Inverter thermal overload is detected when the drive operates for a long period at a specified output current level. Specific current levels and trip times depend on the power unit type and rating. Following are the descriptions for the selections available for the parameter:
 
 **Table 30: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Trip|The drive issues a fault and stops modulation.|
-|Automatically derate|The drive derates the rectifier current (DC-link current) to mitigate the cause of rectifier thermal over-|
-||load. When the drive exits from the overload operation window, derating is stopped.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Trip</td><td>The drive issues a fault and stops modulation.</td></tr>
+<tr><td>Automatically derate</td><td>The drive derates the rectifier current (DC-link current) to mitigate the cause of rectifier thermal over-load. When the drive exits from the overload operation window, derating is stopped.</td></tr>
+</table>
+</div>
 
 #### P 2.3.1.7 Ground Fault 0 Response
 
@@ -548,17 +722,23 @@ This parameter selects a response to the reaction of the drive for Inverter Ther
 
 Select a response if a high-impedance ground fault occurs.
 
-|**Default Value:**|9 (Fault, ramp to coast)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2347|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>9 (Fault, ramp to coast)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2347</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The event is ignored.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The event is ignored.</td></tr>
+<tr><td>9</td><td>Fault, ramp to coast</td><td>Issues a fault, ramps down, and coast.</td></tr>
+</table>
+</div>
 
 ### Group 2.3.2 Overvoltage Protection
 
@@ -566,35 +746,47 @@ The following are the selections for the parameter.
 
 Enables the DC-link overvoltage controller. It is recommended to disable the overvoltage controller if brake is enabled, or the unit is supplied with a regulated DC.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1802|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1802</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 **Table 31: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Disable|l<br>The overvoltage controller does not affect motor speed in any manner.|
-||l<br>DC-link voltage is controlled with a brake chopper.|
-||NOTE: A DC-link overvoltage fault is usually triggered when the DC-link voltage exceeds acceptable levels.|
-|Enable|When the DC-link voltage level exceeds the overvoltage level, motor speed or deceleration is limited<br>by the controller.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td rowspan="3">Disable</td><td>• The overvoltage controller does not affect motor speed in any manner.<br>• DC-link voltage is controlled with a brake chopper.</td></tr>
+<tr><td>NOTE: A DC-link overvoltage fault is usually triggered when the DC-link voltage exceeds acceptable levels.</td></tr>
+<tr><td></td></tr>
+<tr><td>Enable</td><td>When the DC-link voltage level exceeds the overvoltage level, motor speed or deceleration is limited by the controller.</td></tr>
+</table>
+</div>
 
 #### P 2.3.2.2 Overvoltage Control Kp
 
 Set the scaling of the overvoltage control proportional gain.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1803|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1803</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.3.2.3 Overvoltage Control Ti
 
@@ -602,28 +794,37 @@ Set the scaling of the overvoltage control integral time.
 
 <span id="page-114"></span>
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1804|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1804</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.3.2.4 Overvoltage Control Td
 
 Set the scaling of the overvoltage control derivation time.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1805|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1805</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.3.2.5 Overvoltage Control Upper Limit
 
 Set the upper limit for the overvoltage control. However, the voltage can be limited further due to internal derating.
 
-|**Default Value:**|796.5|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1816|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>796.5</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1816</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Group 2.3.3 Power Loss
 
@@ -631,87 +832,111 @@ Set the upper limit for the overvoltage control. However, the voltage can be lim
 
 Select the response to an insufficient supply voltage.
 
-|**Default Value:**|1 (Undervoltage control)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1818|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Undervoltage control)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1818</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|None|The function is disabled.|
-|1|Undervoltage control|Drive utilizes the kinetic energy in the system to maintain|
-|||operation as long as possible.|
-|2|Controlled ramp down|Drive utilizes the kinetic energy in the system to perform a|
-|||controlled ramp down.|
-|3|Coast|Drive coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>None</td><td>The function is disabled.</td></tr>
+<tr><td>1</td><td>Undervoltage control</td><td>Drive utilizes the kinetic energy in the system to maintain operation as long as possible.</td></tr>
+<tr><td>2</td><td>Controlled ramp down</td><td>Drive utilizes the kinetic energy in the system to perform a controlled ramp down.</td></tr>
+<tr><td>3</td><td>Coast</td><td>Drive coasts the motor.</td></tr>
+</table>
+</div>
 
 This parameter sets the reaction of the drive when the drive has insufficient supply voltage (DC-link voltage). Insufficient voltage is detected when the actual voltage falls below the undervoltage limit.
 
 **Table 32: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|None|During a power loss scenario, the drive takes no action. The undervoltage controlled is disabled.|
-|Undervoltage control|l<br>When the voltage falls below the undervoltage level, the undervoltage controller is activated.<br>l<br>The controller decelerates the motor speed to regenerate energy to DC-link.|
-||l<br>Use this selection for system module drives.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>None</td><td>During a power loss scenario, the drive takes no action. The undervoltage controlled is disabled.</td></tr>
+<tr><td>Undervoltage control</td><td>• When the voltage falls below the undervoltage level, the undervoltage controller is activated.<br>• The controller decelerates the motor speed to regenerate energy to DC-link.<br>• Use this selection for system module drives.</td></tr>
+</table>
+</div>
 
 <span id="page-115"></span>
 
 **Table 32: Selection Descriptions -** (continued)
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Controlled Ramp Down|When the voltage falls below the undervoltage level, the drive stops by ramping the motor speed to|
-||zero before stopping modulation.|
-|Coast|When the voltage falls below the undervoltage level, the drive immediately stops modulating.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Controlled Ramp Down</td><td>When the voltage falls below the undervoltage level, the drive stops by ramping the motor speed to zero before stopping modulation.</td></tr>
+<tr><td>Coast</td><td>When the voltage falls below the undervoltage level, the drive immediately stops modulating.</td></tr>
+</table>
+</div>
 
 #### P 2.3.3.4 Power Recovery Response
 
 Select the action to take when supply voltage returns after a power loss.
 
-|**Default Value:**|0 (Ramp to reference)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1819|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ramp to reference)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1819</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Ramp to reference|Drive ramps to reference.|
-|1|Ramp fast to reference|Drive ramps as fast as possible to reference.|
-|2|Ramp to zero|Drive ramps down and coasts.|
-|3|Flystart and ramp to reference|Drive executes a flystart and ramps to reference. This setting is<br>only active if Power Loss Response is set to coast.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Ramp to reference</td><td>Drive ramps to reference.</td></tr>
+<tr><td>1</td><td>Ramp fast to reference</td><td>Drive ramps as fast as possible to reference.</td></tr>
+<tr><td>2</td><td>Ramp to zero</td><td>Drive ramps down and coasts.</td></tr>
+<tr><td>3</td><td>Flystart and ramp to reference</td><td>Drive executes a flystart and ramps to reference. This setting is only active if Power Loss Response is set to coast.</td></tr>
+</table>
+</div>
 
 Sets the reaction of the drive when the supply voltage (DC-link voltage) returns after a power loss event. The reaction occurs when the actual voltage returns and exceeds the undervoltage limit.
 
 **Table 33: Selection Descriptions**
 
-|**Selection name**|**Selection description**|
-|---|---|
-|Ramp to Reference|This is the recommended selection for a system drive. The drive ramps from the actual speed to the<br>reference.|
-|Ramp Fast to Reference|The drive bypasses ramping and operates directly with the reference.|
-||NOTE: This selection is only available with the flux motor control principle.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection name</strong></th><th><strong>Selection description</strong></th></tr>
+<tr><td>Ramp to Reference</td><td>This is the recommended selection for a system drive. The drive ramps from the actual speed to the reference.</td></tr>
+<tr><td rowspan="3">Ramp Fast to Reference</td><td>The drive bypasses ramping and operates directly with the reference.</td></tr>
+<tr><td>NOTE: This selection is only available with the flux motor control principle.</td></tr>
+<tr><td></td></tr>
+</table>
+</div>
 
 #### P 2.3.3.5 Undervoltage Control Kp
 
 Set the scaling of the undervoltage control proportional gain.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0.001 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1806|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0.001 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1806</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.3.3.6 Undervoltage Control Ti
 
 Set the scaling of the undervoltage control integral time.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1807|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1807</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-116"></span>
 
@@ -719,28 +944,37 @@ Set the scaling of the undervoltage control integral time.
 
 Set the scaling of the undervoltage control derivation time.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1808|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1808</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.3.3.8 Undervoltage Control Activation Level
 
 Set the level at which undervoltage control is activated.
 
-|**Default Value:**|100|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1817|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1817</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.3.3.12 Deceleration Time Power Loss
 
 Set the deceleration time from nominal speed to 0 when in power-loss mode.
 
-|**Default Value:**|0.5|**Parameter Type:**|Range (0.02 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1139|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.5</td><td><strong>Parameter Type:</strong></td><td>Range (0.02 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1139</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## Group 2.4 Modulation
 
@@ -748,28 +982,37 @@ Set the deceleration time from nominal speed to 0 when in power-loss mode.
 
 Set the maximum switching frequency.
 
-|**Default Value:**|16.00|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2924|**Unit:**|kHz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>16.00</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2924</td><td><strong>Unit:</strong></td><td>kHz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.4.2 Min. Switching Frequency
 
 Set the minimum switching frequency.
 
-|**Default Value:**|1.00|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2925|**Unit:**|kHz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1.00</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2925</td><td><strong>Unit:</strong></td><td>kHz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 2.4.3 Switching Frequency
 
 Set the switching frequency.
 
-|**Default Value:**|1.00|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2920|**Unit:**|kHz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1.00</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2920</td><td><strong>Unit:</strong></td><td>kHz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-117"></span>
 
@@ -777,48 +1020,66 @@ Set the switching frequency.
 
 Set the requested control frequency. A constant control frequency is enabled by setting this value. If set to 0.0, constant control frequency is disabled.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0.00 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2921|**Unit:**|kHz|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2921</td><td><strong>Unit:</strong></td><td>kHz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 2.4.6 Overmodulation
 
 Enables the modulation index to exceed 1.0.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5094|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5094</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 #### P 2.4.8 Minimum Pulse Number Mode
 
 Activate the minimum pulse number mode.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5122|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5122</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled||
-|2|User Selection|Use the Minimum Pulse Number set with parameter No. 5123.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td></td></tr>
+<tr><td>2</td><td>User Selection</td><td>Use the Minimum Pulse Number set with parameter No. 5123.</td></tr>
+</table>
+</div>
 
 #### P 2.4.9 Minimum Pulse Number
 
 Set the minimum number of switching cycles per motor electrical period. This setting is used when parameter No. 5122 Minimum Pulse Number Mode is set to User Selection.
 
-|**Default Value:**|15|**Parameter Type:**|Range (5 — 30)|
-|---|---|---|---|
-|**Parameter Number:**|5123|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>15</td><td><strong>Parameter Type:</strong></td><td>Range (5 — 30)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5123</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>

@@ -158,11 +158,14 @@ L’Illustration 5.7 montre un exemple d’application d’un arrêt d’urgence
 
 ![](_img/p0017-05.png){width=644px}
 
-|1|Relais de sécurité (catégorie 3, PL d ou SIL 2)|
-|---|---|
-|2|Bouton d’arrêt d’urgence|
-|3|Bouton Reset|
-|4|Câble protégé contre les courts-circuits (s’il n’est pas installé dans l’armoire IP54). Voir la norme ISO 13849-2 Tableau D.4 pour<br>plus d’informations.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Relais de sécurité (catégorie 3, PL d ou SIL 2)</td></tr>
+<tr><td>2</td><td>Bouton d’arrêt d’urgence</td></tr>
+<tr><td>3</td><td>Bouton Reset</td></tr>
+<tr><td>4</td><td>Câble protégé contre les courts-circuits (s’il n’est pas installé dans l’armoire IP54). Voir la norme ISO 13849-2 Tableau D.4 pour plus d’informations.</td></tr>
+</table>
+</div>
 
 **Illustration 5.7 Arrêt d’urgence de plusieurs variateurs de fréquence – Catégorie 3, PL d, SIL 2**
 

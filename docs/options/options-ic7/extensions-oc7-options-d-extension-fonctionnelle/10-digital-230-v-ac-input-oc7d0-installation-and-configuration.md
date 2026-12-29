@@ -12,14 +12,17 @@ The Digital 230 V AC Input OC7D0 option adds 5 galvanically isolated 42–240 V 
 
 **Table 68: Functions for Digital 230 V AC Input OC7D0 Terminal X20**
 
-|**Number**|**Function**|
-|---|---|
-|1|Digital input 1 (T1)|
-|2|Digital input 2 (T2)|
-|3|Digital input 3 (T3)|
-|4|Digital input 4 (T4)|
-|5|Digital input 5 (T5)|
-|6|Common|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>1</td><td>Digital input 1 (T1)</td></tr>
+<tr><td>2</td><td>Digital input 2 (T2)</td></tr>
+<tr><td>3</td><td>Digital input 3 (T3)</td></tr>
+<tr><td>4</td><td>Digital input 4 (T4)</td></tr>
+<tr><td>5</td><td>Digital input 5 (T5)</td></tr>
+<tr><td>6</td><td>Common</td></tr>
+</table>
+</div>
 
 For more information on wiring the option, see 10.4.1 <u>Wiring Configuration for Digital 230 V AC Input OC7D0.</u>
 
@@ -33,28 +36,31 @@ Digital inputs are galvanically isolated from supply voltage and other high-volt
 
 **Table 69: Technical Specifications for Digital 230 V AC Input OC7D0**
 
-|**Function**||**Data**|
-|---|---|---|
-|Number of digital inputs||5|
-|Digital input|Type|Single-ended/common ground|
-||Voltage level|42–240 V AC|
-||Voltage level, logic 0|<33 V AC|
-||Voltage level, logic 1|>35 V AC|
-||Maximum voltage on input|300 V AC|
-||Frequency range|50/60 Hz|
-||Reaction time|10/8.3 ms|
-||Input current|5 mA < Ic < 10 mA|
-||Isolation|Control to high-voltage digital input: Reinforced|
-|||Channel to channel: Functional|
-|Cable type||Cu, 75 °C (176 °F)|
-|Cable size|Solid|0.2–2.5 mm<sup>2</sup>(24–14 AWG)|
-||Flexible|0.2–2.5 mm<sup>2</sup>(24–14 AWG)|
-||Flexible with ferrule, without<br>plastic sleeve|0.25–2.5 mm<sup>2</sup>(24–14 AWG)|
-||Flexible without ferrule, with<br>plastic sleeve|0.25–2.5 mm<sup>2</sup>(24–14 AWG)|
-|Ambient temperature||-30...60 °C (-22...140 °F)|
-|Weight||0.12 kg (0.26 lb)|
-|Environment||Overvoltage category III/pollution degree 2|
-|Maximum altitude||4400 m (14400 ft)<br>The operating altitude sets requirements on the digital input con-<br>figuration. For the wiring diagrams for different operating alti-<br>tudes, see10.4.2<br>Wiring Diagrams for Different Operating Alti-<br>tudes<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td colspan="2">Number of digital inputs</td><td>5</td></tr>
+<tr><td rowspan="10">Digital input</td><td>Type</td><td>Single-ended/common ground</td></tr>
+<tr><td>Voltage level</td><td>42–240 V AC</td></tr>
+<tr><td>Voltage level, logic 0</td><td>&lt;33 V AC</td></tr>
+<tr><td>Voltage level, logic 1</td><td>&gt;35 V AC</td></tr>
+<tr><td>Maximum voltage on input</td><td>300 V AC</td></tr>
+<tr><td>Frequency range</td><td>50/60 Hz</td></tr>
+<tr><td>Reaction time</td><td>10/8.3 ms</td></tr>
+<tr><td>Input current</td><td>5 mA &lt; Ic &lt; 10 mA</td></tr>
+<tr><td rowspan="2">Isolation</td><td>Control to high-voltage digital input: Reinforced</td></tr>
+<tr><td>Channel to channel: Functional</td></tr>
+<tr><td colspan="2">Cable type</td><td>Cu, 75 °C (176 °F)</td></tr>
+<tr><td rowspan="4">Cable size</td><td>Solid</td><td>0.2–2.5 mm<sup>2</sup>(24–14 AWG)</td></tr>
+<tr><td>Flexible</td><td>0.2–2.5 mm<sup>2</sup>(24–14 AWG)</td></tr>
+<tr><td>Flexible with ferrule, without plastic sleeve</td><td>0.25–2.5 mm<sup>2</sup>(24–14 AWG)</td></tr>
+<tr><td>Flexible without ferrule, with plastic sleeve</td><td>0.25–2.5 mm<sup>2</sup>(24–14 AWG)</td></tr>
+<tr><td colspan="2">Ambient temperature</td><td>-30...60 °C (-22...140 °F)</td></tr>
+<tr><td colspan="2">Weight</td><td>0.12 kg (0.26 lb)</td></tr>
+<tr><td colspan="2">Environment</td><td>Overvoltage category III/pollution degree 2</td></tr>
+<tr><td colspan="2">Maximum altitude</td><td>4400 m (14400 ft)<br>The operating altitude sets requirements on the digital input con-figuration. For the wiring diagrams for different operating alti-tudes, see 10.4.2 Wiring Diagrams for Different Operating Alti-tudes.</td></tr>
+</table>
+</div>
 
 ### 10.3.2 Fuses
 
@@ -62,26 +68,32 @@ For proper protection of the installation cable and the option, fuses with appro
 
 **Table 70: Recommended IEC Fuse Ratings**
 
-|**Function**|**Data**|
-|---|---|
-|Fuse class|aR|
-|Minimum interrupting rating|100 KA|
-|Minimum AC voltage rating|250 V|
-|Ampere rating|1 A|
-|Recommended fuse P/N|FWX-1A-14F or equivalent|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Fuse class</td><td>aR</td></tr>
+<tr><td>Minimum interrupting rating</td><td>100 KA</td></tr>
+<tr><td>Minimum AC voltage rating</td><td>250 V</td></tr>
+<tr><td>Ampere rating</td><td>1 A</td></tr>
+<tr><td>Recommended fuse P/N</td><td>FWX-1A-14F or equivalent</td></tr>
+</table>
+</div>
 
 <span id="page-119"></span>
 
 **Table 71: Recommended UL Fuse Ratings**
 
-|**Function**|**Data**|
-|---|---|
-|UL class|RK1|
-|Fuse overload characteristic|Current limiting|
-|Minimum interrupting rating|100 KA|
-|Minimum AC voltage rating|250 V|
-|Ampere rating|1 A|
-|Recommended fuse P/N|KTN-R-1 or equivalent|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>UL class</td><td>RK1</td></tr>
+<tr><td>Fuse overload characteristic</td><td>Current limiting</td></tr>
+<tr><td>Minimum interrupting rating</td><td>100 KA</td></tr>
+<tr><td>Minimum AC voltage rating</td><td>250 V</td></tr>
+<tr><td>Ampere rating</td><td>1 A</td></tr>
+<tr><td>Recommended fuse P/N</td><td>KTN-R-1 or equivalent</td></tr>
+</table>
+</div>
 
 ## 10.4 Setup and Connection Examples for Digital 230 V AC Input OC7D0
 
@@ -101,13 +113,15 @@ Functionality at altitudes above 2000 m (6560 ft) sets certain requirements on t
 
 **Table 72: Digital Inputs at Different Operating Altitudes**
 
-|**Altitude**|**Number of allowed**|**Digital input designations**|**Wiring configuration**|
-|---|---|---|---|
-||**inputs**|||
-|2000 m (6560 ft)|5|DI1, DI2, DI3, DI4, DI5|SeeFigure<br>58<br>.|
-|4400 m (14400 ft)|3|DI1, DI3, DI5|SeeFigure<br>59<br>.|
-||5|DI1, DI2, DI3, DI4, DI5|SeeFigure<br>60<br>.|
-||5|DI1, DI2, DI3, DI4, DI5|SeeFigure<br>61<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Altitude</strong></th><th><strong>Number of allowed inputs</strong></th><th><strong>Digital input designations</strong></th><th><strong>Wiring configuration</strong></th></tr>
+<tr><td>2000 m (6560 ft)</td><td>5</td><td>DI1, DI2, DI3, DI4, DI5</td><td>See Figure 58.</td></tr>
+<tr><td rowspan="3">4400 m (14400 ft)</td><td>3</td><td>DI1, DI3, DI5</td><td>See Figure 59.</td></tr>
+<tr><td>5</td><td>DI1, DI2, DI3, DI4, DI5</td><td>See Figure 60.</td></tr>
+<tr><td>5</td><td>DI1, DI2, DI3, DI4, DI5</td><td>See Figure 61.</td></tr>
+</table>
+</div>
 
 l Operation up to 2000 m (6560 ft) altitude: All 5 digital inputs can be used, and the same phase must be used for all inputs. See <u>Figure 58.</u>
 
@@ -145,13 +159,16 @@ See <u>Table 73 for the control transformer specifications.</u>
 
 **Table 73: Isolation/Control Transformer Ratings**
 
-|**Functions**|**Data**|
-|---|---|
-|Rated primary voltage|48–690 V AC|
-|Rated secondary voltage|48–230 V AC|
-|Rated secondary current|100 mA|
-|Rated frequency|50/60 Hz|
-|Minimum VA rating|5–25 VA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Functions</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Rated primary voltage</td><td>48–690 V AC</td></tr>
+<tr><td>Rated secondary voltage</td><td>48–230 V AC</td></tr>
+<tr><td>Rated secondary current</td><td>100 mA</td></tr>
+<tr><td>Rated frequency</td><td>50/60 Hz</td></tr>
+<tr><td>Minimum VA rating</td><td>5–25 VA</td></tr>
+</table>
+</div>
 
 ## 10.5 Parameter Descriptions
 
@@ -161,29 +178,38 @@ See <u>Table 73 for the control transformer specifications.</u>
 
 Shows the bitwise status of each digital input of this card.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1614|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1614</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 **Table 74: Bit Descriptions for Digital Input**
 
-|**Bit number**|**Bit name**|**Description**|
-|---|---|---|
-|0|Not in use|–|
-|1|Dig in 1 (T1)|Digital Input T1|
-|2|Dig in 2 (T2)|Digital Input T2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Bit name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Not in use</td><td>–</td></tr>
+<tr><td>1</td><td>Dig in 1 (T1)</td><td>Digital Input T1</td></tr>
+<tr><td>2</td><td>Dig in 2 (T2)</td><td>Digital Input T2</td></tr>
+</table>
+</div>
 
 <span id="page-123"></span>
 
 **Table 74: Bit Descriptions for Digital Input -** (continued)
 
-|**Bit number**|**Bit name**|**Description**|
-|---|---|---|
-|3|Dig in 3 (T3)|Digital Input T3|
-|4|Dig in 4 (T4)|Digital Input T4|
-|5|Dig in 5 (T5)|Digital Input T5|
-|6–15|Not in use|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Bit name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Dig in 3 (T3)</td><td>Digital Input T3</td></tr>
+<tr><td>4</td><td>Dig in 4 (T4)</td><td>Digital Input T4</td></tr>
+<tr><td>5</td><td>Dig in 5 (T5)</td><td>Digital Input T5</td></tr>
+<tr><td>6–15</td><td>Not in use</td><td>–</td></tr>
+</table>
+</div>
 
 ### 10.5.2 Digital Inputs (Menu Index 9.4)
 
@@ -193,33 +219,45 @@ Shows the bitwise status of each digital input of this card.
 
 Select the mode for the terminal.
 
-|**Default Value:**|0 (Inactive)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3900|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Inactive)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3900</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive|The terminal is not used.|
-|3|Digital input|Read the state of a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td>The terminal is not used.</td></tr>
+<tr><td>3</td><td>Digital input</td><td>Read the state of a digital input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.1.2 T1 Signal Inversion
 
 Select whether the signal of the terminal is inverted.
 
-|**Default Value:**|0 (Non-Inverted)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3901|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Non-Inverted)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3901</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Non-Inverted|The signal is not inverted.|
-|1|Inverted|The signal is logically inverted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Non-Inverted</td><td>The signal is not inverted.</td></tr>
+<tr><td>1</td><td>Inverted</td><td>The signal is logically inverted.</td></tr>
+</table>
+</div>
 
 #### 10.5.2.2 Input T2 (Menu Index 9.4.2)
 
@@ -227,33 +265,45 @@ The following are the selections for the parameter.
 
 Select the mode for the terminal.
 
-|**Default Value:**|0 (Inactive)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4915|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Inactive)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4915</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-124"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive|The terminal is not used.|
-|3|Digital input|Read the state of a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td>The terminal is not used.</td></tr>
+<tr><td>3</td><td>Digital input</td><td>Read the state of a digital input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.2.2 T2 Signal Inversion
 
 Select whether the signal of the terminal is inverted.
 
-|**Default Value:**|0 (Non-Inverted)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3902|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Non-Inverted)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3902</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Non-Inverted|The signal is not inverted.|
-|1|Inverted|The signal is logically inverted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Non-Inverted</td><td>The signal is not inverted.</td></tr>
+<tr><td>1</td><td>Inverted</td><td>The signal is logically inverted.</td></tr>
+</table>
+</div>
 
 #### 10.5.2.3 Input T3 (Menu Index 9.4.3)
 
@@ -261,33 +311,45 @@ The following are the selections for the parameter.
 
 Select the mode for the terminal.
 
-|**Default Value:**|0 (Inactive)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4925|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Inactive)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4925</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive|The terminal is not used.|
-|3|Digital input|Read the state of a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td>The terminal is not used.</td></tr>
+<tr><td>3</td><td>Digital input</td><td>Read the state of a digital input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.3.2 T3 Signal Inversion
 
 Select whether the signal of the terminal is inverted.
 
-|**Default Value:**|0 (Non-Inverted)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3903|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Non-Inverted)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3903</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Non-Inverted|The signal is not inverted.|
-|1|Inverted|The signal is logically inverted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Non-Inverted</td><td>The signal is not inverted.</td></tr>
+<tr><td>1</td><td>Inverted</td><td>The signal is logically inverted.</td></tr>
+</table>
+</div>
 
 #### 10.5.2.4 Input T4 (Menu Index 9.4.4)
 
@@ -297,33 +359,45 @@ P 9.4.4.1 T4 Terminal Mode
 
 Select the mode for the terminal.
 
-|**Default Value:**|0 (Inactive)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4045|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Inactive)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4045</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive|The terminal is not used.|
-|3|Digital input|Read the state of a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td>The terminal is not used.</td></tr>
+<tr><td>3</td><td>Digital input</td><td>Read the state of a digital input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.4.2 T4 Signal Inversion
 
 Select whether the signal of the terminal is inverted.
 
-|**Default Value:**|0 (Non-Inverted)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3904|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Non-Inverted)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3904</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Non-Inverted|The signal is not inverted.|
-|1|Inverted|The signal is logically inverted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Non-Inverted</td><td>The signal is not inverted.</td></tr>
+<tr><td>1</td><td>Inverted</td><td>The signal is logically inverted.</td></tr>
+</table>
+</div>
 
 #### 10.5.2.5 Input T5 (Menu Index 9.4.5)
 
@@ -331,33 +405,45 @@ The following are the selections for the parameter.
 
 Select the mode for the terminal.
 
-|**Default Value:**|0 (Inactive)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3905|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Inactive)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3905</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inactive|The terminal is not used.|
-|3|Digital input|Read the state of a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inactive</td><td>The terminal is not used.</td></tr>
+<tr><td>3</td><td>Digital input</td><td>Read the state of a digital input.</td></tr>
+</table>
+</div>
 
 ##### P 9.4.5.2 T5 Signal Inversion
 
 Select whether the signal of the terminal is inverted.
 
-|**Default Value:**|0 (Non-Inverted)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3906|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Non-Inverted)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3906</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-126"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Non-Inverted|The signal is not inverted.|
-|1|Inverted|The signal is logically inverted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Non-Inverted</td><td>The signal is not inverted.</td></tr>
+<tr><td>1</td><td>Inverted</td><td>The signal is logically inverted.</td></tr>
+</table>
+</div>
 
 <span id="page-127"></span>
 

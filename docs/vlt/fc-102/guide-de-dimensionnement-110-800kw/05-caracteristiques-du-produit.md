@@ -428,13 +428,16 @@ Si le système en question ne fonctionne avec un débit à 100 % que pendant que
 
 ![](_img/p0027-08.png){width=124px}
 
-|Q|Débit|P|Puissance|
-|---|---|---|---|
-|Q1|Débit nominal|P1|Puissance nominale|
-|Q2|Débit réduit|P2|Puissance réduite|
-|H|Pression|n|Commande de vitesse|
-|H1|Pression nominale|n1|Vitesse nominale|
-|H2|Pression réduite|n2|Vitesse réduite|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Q</td><td>Débit</td><td>P</td><td>Puissance</td></tr>
+<tr><td>Q1</td><td>Débit nominal</td><td>P1</td><td>Puissance nominale</td></tr>
+<tr><td>Q2</td><td>Débit réduit</td><td>P2</td><td>Puissance réduite</td></tr>
+<tr><td>H</td><td>Pression</td><td>n</td><td>Commande de vitesse</td></tr>
+<tr><td>H1</td><td>Pression nominale</td><td>n1</td><td>Vitesse nominale</td></tr>
+<tr><td>H2</td><td>Pression réduite</td><td>n2</td><td>Vitesse réduite</td></tr>
+</table>
+</div>
 
 **Tableau 5.1 Définitions des lois de la proportionnalité**
 
@@ -470,17 +473,20 @@ L’Illustration 5.11 se base sur les caractéristiques d’une pompe fournies d
 
 **Illustration 5.10 Trois systèmes habituels d’économies d’énergie**
 
-|**m³/h**|**Répartition**||**Régulation par vanne**||**Contrôle d’entraînement**||
-|---|---|---|---|---|---|---|
-||**%**|**Heures**|**Puissance**|**Consommation**|**Puissance**|**Consommation**|
-||||**A1-B1**|**kWh**|**A1-C1**|**kWh**|
-|350|5|438|42,5|18615|42,5|18615|
-|300|15|1314|38,5|50589|29,0|38106|
-|250|20|1752|35,0|61320|18,5|32412|
-|200|20|1752|31,5|55188|11,5|20148|
-|150|20|1752|28,0|49056|6,5|11388|
-|100|20|1752|23,0|40296|3,5|6132|
-|**Σ**|100|8760|–|275064|–|26801|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="3"><strong>m³/h</strong></th><th colspan="2"><strong>Répartition</strong></th><th colspan="2"><strong>Régulation par vanne</strong></th><th colspan="2"><strong>Contrôle d’entraînement</strong></th></tr>
+<tr><td rowspan="2"><strong>%</strong></td><td rowspan="2"><strong>Heures</strong></td><td><strong>Puissance</strong></td><td><strong>Consommation</strong></td><td><strong>Puissance</strong></td><td><strong>Consommation</strong></td></tr>
+<tr><td><strong>A1-B1</strong></td><td><strong>kWh</strong></td><td><strong>A1-C1</strong></td><td><strong>kWh</strong></td></tr>
+<tr><td>350</td><td>5</td><td>438</td><td>42,5</td><td>18615</td><td>42,5</td><td>18615</td></tr>
+<tr><td>300</td><td>15</td><td>1314</td><td>38,5</td><td>50589</td><td>29,0</td><td>38106</td></tr>
+<tr><td>250</td><td>20</td><td>1752</td><td>35,0</td><td>61320</td><td>18,5</td><td>32412</td></tr>
+<tr><td>200</td><td>20</td><td>1752</td><td>31,5</td><td>55188</td><td>11,5</td><td>20148</td></tr>
+<tr><td>150</td><td>20</td><td>1752</td><td>28,0</td><td>49056</td><td>6,5</td><td>11388</td></tr>
+<tr><td>100</td><td>20</td><td>1752</td><td>23,0</td><td>40296</td><td>3,5</td><td>6132</td></tr>
+<tr><td><strong>Σ</strong></td><td>100</td><td>8760</td><td>–</td><td>275064</td><td>–</td><td>26801</td></tr>
+</table>
+</div>
 
 **Tableau 5.2 Calcul des économies d’énergie**
 

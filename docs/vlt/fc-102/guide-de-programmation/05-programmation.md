@@ -84,17 +84,20 @@ Les touches de commande sont réparties en fonctions. Les touches situées sous 
 
 **Tableau 2: Touches du LCP et descriptions**
 
-|**Touches du LCP**|**Description**|
-|---|---|
-|[Status]|Indique l’état du variateur et/ou du moteur.<br>Choix possible entre 3 affichages différents en appuyant sur [Status] : affichages 5 lignes, affi-<br>chages 4 lignes ou contrôleur logique avancé.<br>Appuyer sur [Status] pour sélectionner le mode d’affichage ou pour passer au mode<br>d’affichage à partir des modes Menu rapide, Menu principal et Alarme. Utiliser également<br>cette touche pour passer en mode affichage simple ou double.|
-|[Quick Menu]|Permet un accès rapide à différents menus rapides tels que :<br>l<br>Mon menu personnel<br>l<br>Configuration rapide<br>l<br>Modif. effectuées<br>l<br>Enregistrements<br>Appuyer sur [Quick Menu] pour programmer les paramètres appartenant au menu rapide. Il<br>est possible de basculer directement entre le mode Menu rapide et le mode Menu principal.|
-|[Main Menu]|Le menu principal est utilisé pour programmer tous les paramètres. Il est possible de basculer<br>directement entre le mode Menu principal et le mode Menu rapide. Pour établir un raccourci<br>de paramètre, appuyer sur [Main Menu] pendant 3 s. Ce raccourci permet d’accéder directe-<br>ment à n’importe quel paramètre.|
-|[Alarm Log]|Affiche une liste des cinq dernières alarmes (numérotées de A1 à A5). Pour obtenir des détails<br>supplémentaires au sujet d’une alarme, utiliser les touches de navigation pour trouver le nu-<br>méro de l’alarme, puis appuyer sur [OK]. Des informations concernant l’état du variateur, juste<br>avant qu’il ne passe en mode alarme, s’affichent.|
-|[Back]|Renvoie à l’étape ou au niveau précédent de la structure de navigation.|
-|[Cancel]|Annule la dernière modification ou le dernier ordre tant que l’affichage n’a pas été modifié.|
-|[Info]|Fournit des informations au sujet d’un ordre, d’un paramètre ou d’une fonction dans<br>n’importe quelle fenêtre de visualisation. [Info] fournit des informations détaillées en cas de<br>besoin. Pour quitter le mode Info, appuyer sur [Info], [Back] ou [Cancel].|
-|Touches de navigation|Ces quatre touches permettent de faire défiler les différentes options disponibles dans Menu<br>rapide, Menu principal et Journal alarme. Appuyer sur les touches pour déplacer le curseur.|
-|[OK]|Permet de sélectionner un paramètre indiqué par le curseur ou de valider la modification d’un<br>paramètre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Touches du LCP</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[Status]</td><td>Indique l’état du variateur et/ou du moteur.<br>Choix possible entre 3 affichages différents en appuyant sur [Status] : affichages 5 lignes, affi-chages 4 lignes ou contrôleur logique avancé.<br>Appuyer sur [Status] pour sélectionner le mode d’affichage ou pour passer au mode d’affichage à partir des modes Menu rapide, Menu principal et Alarme. Utiliser également cette touche pour passer en mode affichage simple ou double.</td></tr>
+<tr><td>[Quick Menu]</td><td>Permet un accès rapide à différents menus rapides tels que :<br>• Mon menu personnel<br>• Configuration rapide<br>• Modif. effectuées<br>• Enregistrements<br>Appuyer sur [Quick Menu] pour programmer les paramètres appartenant au menu rapide. Il est possible de basculer directement entre le mode Menu rapide et le mode Menu principal.</td></tr>
+<tr><td>[Main Menu]</td><td>Le menu principal est utilisé pour programmer tous les paramètres. Il est possible de basculer directement entre le mode Menu principal et le mode Menu rapide. Pour établir un raccourci de paramètre, appuyer sur [Main Menu] pendant 3 s. Ce raccourci permet d’accéder directe-ment à n’importe quel paramètre.</td></tr>
+<tr><td>[Alarm Log]</td><td>Affiche une liste des cinq dernières alarmes (numérotées de A1 à A5). Pour obtenir des détails supplémentaires au sujet d’une alarme, utiliser les touches de navigation pour trouver le nu-méro de l’alarme, puis appuyer sur [OK]. Des informations concernant l’état du variateur, juste avant qu’il ne passe en mode alarme, s’affichent.</td></tr>
+<tr><td>[Back]</td><td>Renvoie à l’étape ou au niveau précédent de la structure de navigation.</td></tr>
+<tr><td>[Cancel]</td><td>Annule la dernière modification ou le dernier ordre tant que l’affichage n’a pas été modifié.</td></tr>
+<tr><td>[Info]</td><td>Fournit des informations au sujet d’un ordre, d’un paramètre ou d’une fonction dans n’importe quelle fenêtre de visualisation. [Info] fournit des informations détaillées en cas de besoin. Pour quitter le mode Info, appuyer sur [Info], [Back] ou [Cancel].</td></tr>
+<tr><td>Touches de navigation</td><td>Ces quatre touches permettent de faire défiler les différentes options disponibles dans Menu rapide, Menu principal et Journal alarme. Appuyer sur les touches pour déplacer le curseur.</td></tr>
+<tr><td>[OK]</td><td>Permet de sélectionner un paramètre indiqué par le curseur ou de valider la modification d’un paramètre.</td></tr>
+</table>
+</div>
 
 <span id="page-29"></span>
 
@@ -104,14 +107,15 @@ Les touches de commande locales se trouvent en bas du panneau de commande.
 
 **Tableau 3: Touches de commande locales et descriptions**
 
-|**Touches du LCP**|**Description**|
-|---|---|
-|[Hand On]|Permet de commander le variateur via le LCP.<br>[Hand On] démarre aussi le moteur. Il est maintenant possible<br>d’introduire les données de vitesse du moteur à l’aide des touches<br>de navigation. La touche peut être sélectionnée en tant que[1]<br>Activéou[0] Désactivévia le paramètre 0-40 Touche [Hand on] sur<br>LCP.<br>Les signaux d’arrêt externes activés à l’aide de signaux de com-<br>mande ou d’un bus de terrain annulent une commande de démar-<br>rage donnée via le LCP.<br>Les signaux de commande suivants restent toujours actifs lorsque<br>[Hand On] est activé :<br>l<br>[Hand On]-[Off]-[Auto On]<br>l<br>Reset<br>l<br>Arrêt en roue libre, inverse<br>l<br>Inversion<br>l<br>Sélect.proc.bit 0-Sélect.proc.bit 1<br>l<br>Commande d’arrêt de la communication série<br>l<br>Arrêt rapide<br>l<br>Freinage CC|
-|[Off]|Arrête le moteur connecté. La touche peut être sélectionnée<br>comme[1] Activéou[0] Désactivévia le paramètre 0-41 Touche<br>[Off] sur LCP. Si la fonction d’arrêt externe n’est pas sélectionnée et<br>que la touche [Off] est inactive, le moteur peut être arrêté en cou-<br>pant l’alimentation.|
-|[Auto On]|Permet de commander le variateur à partir des bornes de com-<br>mande et/ou de la communication série.<br>Lorsqu’un signal de démarrage est appliqué aux bornes de com-<br>mande et/ou au bus, le variateur démarre. La touche peut être sé-<br>lectionnée en tant que[1] Activéou[0] Désactivévia le paramètre<br>0-42 Touche [Auto on] sur LCP.|
-||**REMARQUE**|
-||Un signal HAND-OFF-AUTO actif via les entrées digitales<br>présente une priorité supérieure aux touches de<br>commande [Hand On] – [Auto On].|
-|[Reset]|Utiliser la touche [Reset] pour réinitialiser le variateur après une<br>alarme (arrêt). Elle peut être sélectionnée comme[1] Activéou[0]<br>Désactivé via le paramètre 0-43 Touche [Reset] sur LCP.<br>Pour établir un raccourci de paramètre, appuyer sur [Main<br>Menu] pendant 3 s. Ce raccourci permet d’accéder directement à<br>n’importe quel paramètre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Touches du LCP</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[Hand On]</td><td>Permet de commander le variateur via le LCP.<br>[Hand On] démarre aussi le moteur. Il est maintenant possible d’introduire les données de vitesse du moteur à l’aide des touches de navigation. La touche peut être sélectionnée en tant que [1] Activé ou [0] Désactivé via le paramètre 0-40 Touche [Hand on] sur LCP.<br>Les signaux d’arrêt externes activés à l’aide de signaux de com-mande ou d’un bus de terrain annulent une commande de démar-rage donnée via le LCP.<br>Les signaux de commande suivants restent toujours actifs lorsque [Hand On] est activé :<br>• [Hand On]-[Off]-[Auto On]<br>• Reset<br>• Arrêt en roue libre, inverse<br>• Inversion<br>• Sélect.proc.bit 0-Sélect.proc.bit 1<br>• Commande d’arrêt de la communication série<br>• Arrêt rapide<br>• Freinage CC</td></tr>
+<tr><td>[Off]</td><td>Arrête le moteur connecté. La touche peut être sélectionnée comme [1] Activé ou [0] Désactivé via le paramètre 0-41 Touche [Off] sur LCP. Si la fonction d’arrêt externe n’est pas sélectionnée et que la touche [Off] est inactive, le moteur peut être arrêté en cou-pant l’alimentation.</td></tr>
+<tr><td>[Auto On]</td><td>Permet de commander le variateur à partir des bornes de com-mande et/ou de la communication série.<br>Lorsqu’un signal de démarrage est appliqué aux bornes de com-mande et/ou au bus, le variateur démarre. La touche peut être sé-lectionnée en tant que [1] Activé ou [0] Désactivé via le paramètre 0-42 Touche [Auto on] sur LCP.<br><strong>REMARQUE</strong><br>Un signal HAND-OFF-AUTO actif via les entrées digitales présente une priorité supérieure aux touches de<br>commande [Hand On] – [Auto On].</td></tr>
+<tr><td>[Reset]</td><td>Utiliser la touche [Reset] pour réinitialiser le variateur après une alarme (arrêt). Elle peut être sélectionnée comme [1] Activé ou [0] Désactivé via le paramètre 0-43 Touche [Reset] sur LCP.<br>Pour établir un raccourci de paramètre, appuyer sur [Main<br>Menu] pendant 3 s. Ce raccourci permet d’accéder directement à n’importe quel paramètre.</td></tr>
+</table>
+</div>
 
 <span id="page-30"></span>
 
@@ -171,98 +175,110 @@ Exemple : affichage du courant 5,25 A, 15,2 A, 105 A.
 
 **Tableau 4: Unités**
 
-|**Variable d’exploitation**|**Unité**|
-|---|---|
-|Paramètre 16-00 Mot contrôle|hex|
-|Paramètre 16-01 Réf. [unité]|[Unité]|
-|Paramètre 16-02 Réf. %|%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variable d’exploitation</strong></th><th><strong>Unité</strong></th></tr>
+<tr><td>Paramètre 16-00 Mot contrôle</td><td>hex</td></tr>
+<tr><td>Paramètre 16-01 Réf. [unité]</td><td>[Unité]</td></tr>
+<tr><td>Paramètre 16-02 Réf. %</td><td>%</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
-|**Variable d’exploitation**|**Unité**|
-|---|---|
-|Paramètre 16-03 Mot état|hex|
-|Paramètre 16-05 Valeur réelle princ. [%]|%|
-|Paramètre 16-06 Position réelle||
-|Paramètre 16-09 Lect.Paramétr||
-|Paramètre 16-10 Puissance moteur [kW]|[kW]|
-|Paramètre 16-11 Puissance moteur[CV]|[CV]|
-|Paramètre 16-12 Tension moteur|[V]|
-|Paramètre 16-13 Fréquence moteur|[Hz]|
-|Paramètre 16-14 Courant moteur|[A]|
-|Paramètre 16-15 Fréquence [%]|%|
-|Paramètre 16-16 Couple [Nm]|Nm|
-|Paramètre 16-17 Vitesse moteur [tr/min]|[tr/min]|
-|Paramètre 16-18 Thermique moteur|%|
-|Paramètre 16-20 Angle moteur||
-|Paramètre 16-21 Torque [%] High Res.|%|
-|Paramètre 16-22 Couple [%]|%|
-|Paramètre 16-23 Motor Shaft Power [kW]|kW|
-|Paramètre 16-24 Calibrated Stator Resistance|Ω|
-|Paramètre 16-25 Torque [Nm] High|Nm|
-|Paramètre 16-30 Tension DC Bus|V|
-|Paramètre 16-32 Puis.Frein. /s|kW|
-|Paramètre 16-33 Puis.Frein. /2 min|kW|
-|Paramètre 16-34 Temp. radiateur|°C|
-|Paramètre 16-35 Thermique onduleur|%|
-|Paramètre 16-36 Inom|A|
-|Paramètre 16-37 ImaxVLT|A|
-|Paramètre 16-38 Etat ctrl log avancé(il s’agit d’un paramètre de<br>tableau avec les sélections 16-38.0 à 16-38.3).||
-|Paramètre 16-39 Temp. carte ctrl.|°C|
-|Paramètre 16-40 Tampon enregistrement saturé||
-|Paramètre 16-42 Service Log Counter||
-|Paramètre 16-43 État actions tempo||
-|Paramètre 16-45 Motor Phase U Current|A|
-|Paramètre 16-46 Motor Phase V Current|A|
-|Paramètre 16-47 Motor Phase W Current|A|
-|Paramètre 16-48 Speed Ref. After Ramp [RPM]|tr/min|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variable d’exploitation</strong></th><th><strong>Unité</strong></th></tr>
+<tr><td>Paramètre 16-03 Mot état</td><td>hex</td></tr>
+<tr><td>Paramètre 16-05 Valeur réelle princ. [%]</td><td>%</td></tr>
+<tr><td>Paramètre 16-06 Position réelle</td><td></td></tr>
+<tr><td>Paramètre 16-09 Lect.Paramétr</td><td></td></tr>
+<tr><td>Paramètre 16-10 Puissance moteur [kW]</td><td>[kW]</td></tr>
+<tr><td>Paramètre 16-11 Puissance moteur[CV]</td><td>[CV]</td></tr>
+<tr><td>Paramètre 16-12 Tension moteur</td><td>[V]</td></tr>
+<tr><td>Paramètre 16-13 Fréquence moteur</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 16-14 Courant moteur</td><td>[A]</td></tr>
+<tr><td>Paramètre 16-15 Fréquence [%]</td><td>%</td></tr>
+<tr><td>Paramètre 16-16 Couple [Nm]</td><td>Nm</td></tr>
+<tr><td>Paramètre 16-17 Vitesse moteur [tr/min]</td><td>[tr/min]</td></tr>
+<tr><td>Paramètre 16-18 Thermique moteur</td><td>%</td></tr>
+<tr><td>Paramètre 16-20 Angle moteur</td><td></td></tr>
+<tr><td>Paramètre 16-21 Torque [%] High Res.</td><td>%</td></tr>
+<tr><td>Paramètre 16-22 Couple [%]</td><td>%</td></tr>
+<tr><td>Paramètre 16-23 Motor Shaft Power [kW]</td><td>kW</td></tr>
+<tr><td>Paramètre 16-24 Calibrated Stator Resistance</td><td>Ω</td></tr>
+<tr><td>Paramètre 16-25 Torque [Nm] High</td><td>Nm</td></tr>
+<tr><td>Paramètre 16-30 Tension DC Bus</td><td>V</td></tr>
+<tr><td>Paramètre 16-32 Puis.Frein. /s</td><td>kW</td></tr>
+<tr><td>Paramètre 16-33 Puis.Frein. /2 min</td><td>kW</td></tr>
+<tr><td>Paramètre 16-34 Temp. radiateur</td><td>°C</td></tr>
+<tr><td>Paramètre 16-35 Thermique onduleur</td><td>%</td></tr>
+<tr><td>Paramètre 16-36 Inom</td><td>A</td></tr>
+<tr><td>Paramètre 16-37 ImaxVLT</td><td>A</td></tr>
+<tr><td>Paramètre 16-38 Etat ctrl log avancé (il s’agit d’un paramètre de tableau avec les sélections 16-38.0 à 16-38.3).</td><td></td></tr>
+<tr><td>Paramètre 16-39 Temp. carte ctrl.</td><td>°C</td></tr>
+<tr><td>Paramètre 16-40 Tampon enregistrement saturé</td><td></td></tr>
+<tr><td>Paramètre 16-42 Service Log Counter</td><td></td></tr>
+<tr><td>Paramètre 16-43 État actions tempo</td><td></td></tr>
+<tr><td>Paramètre 16-45 Motor Phase U Current</td><td>A</td></tr>
+<tr><td>Paramètre 16-46 Motor Phase V Current</td><td>A</td></tr>
+<tr><td>Paramètre 16-47 Motor Phase W Current</td><td>A</td></tr>
+<tr><td>Paramètre 16-48 Speed Ref. After Ramp [RPM]</td><td>tr/min</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
-|**Variable d’exploitation**|**Unité**|
-|---|---|
-|Paramètre 16-49 Source défaut courant||
-|Paramètre 16-50 Réf.externe||
-|Paramètre 16-51 Pulse Reference||
-|Paramètre 16-52 Signal de retour [Unité]|[Unité]|
-|Paramètre 16-53 Référence pot. dig.||
-|Paramètre 16-57 Feedback [RPM]|tr/min|
-|Paramètre 16-60 Entrée dig.|binaire|
-|Paramètre 16-61 Régl.commut.born.53|V|
-|Paramètre 16-62 Entrée ANA 53||
-|Paramètre 16-63 Régl.commut.born.54|V|
-|Paramètre 16-64 Entrée ANA 54||
-|Paramètre 16-65 Sortie ANA 42 [ma]|[mA]|
-|Paramètre 16-66 Sortie digitale [bin]|[bin]|
-|Paramètre 16-67 Entrée impulsions 29 [Hz]|[Hz]|
-|Paramètre 16-68 Entrée impulsions 33 [Hz]|[Hz]|
-|Paramètre 16-69 Sortie impulsions 27 [Hz]|[Hz]|
-|Paramètre 16-70 Sortie impulsions 29 [Hz]|[Hz]|
-|Paramètre 16-71 Sortie relais [bin]||
-|Paramètre 16-72 Compteur A||
-|Paramètre 16-73 Compteur B||
-|Paramètre 16-74 Prec. Stop Counter||
-|Paramètre 16-80 Mot ctrl.1 bus|hex|
-|Paramètre 16-82 Réf.1 port bus|hex|
-|Paramètre 16-84 Impulsion démarrage|hex|
-|Paramètre 16-85 Mot ctrl.1 port FC|hex|
-|Paramètre 16-86 Réf.1 port FC|hex|
-|Paramètre 16-87 Bus Readout Alarm/Warning(il s’agit d’un para-<br>mètre de tableau avec les sélections 16-87.0 à 16-87.2).||
-|Paramètre 16-88 Fieldbus Torque FF.||
-|Paramètre 16-89 Configurable Alarm/Warning Word||
-|Paramètre 16-90 Mot d’alarme|hex|
-|Paramètre 16-92 Mot avertis.|hex|
-|Paramètre 16-93 Mot d’avertissement 2|hex|
-|Paramètre 16-94 Mot état élargi|hex|
-|Paramètre 16-95 Mot état élargi 2|hex|
-|Paramètre 16-96 Mot maintenance|hex|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variable d’exploitation</strong></th><th><strong>Unité</strong></th></tr>
+<tr><td>Paramètre 16-49 Source défaut courant</td><td></td></tr>
+<tr><td>Paramètre 16-50 Réf.externe</td><td></td></tr>
+<tr><td>Paramètre 16-51 Pulse Reference</td><td></td></tr>
+<tr><td>Paramètre 16-52 Signal de retour [Unité]</td><td>[Unité]</td></tr>
+<tr><td>Paramètre 16-53 Référence pot. dig.</td><td></td></tr>
+<tr><td>Paramètre 16-57 Feedback [RPM]</td><td>tr/min</td></tr>
+<tr><td>Paramètre 16-60 Entrée dig.</td><td>binaire</td></tr>
+<tr><td>Paramètre 16-61 Régl.commut.born.53</td><td>V</td></tr>
+<tr><td>Paramètre 16-62 Entrée ANA 53</td><td></td></tr>
+<tr><td>Paramètre 16-63 Régl.commut.born.54</td><td>V</td></tr>
+<tr><td>Paramètre 16-64 Entrée ANA 54</td><td></td></tr>
+<tr><td>Paramètre 16-65 Sortie ANA 42 [ma]</td><td>[mA]</td></tr>
+<tr><td>Paramètre 16-66 Sortie digitale [bin]</td><td>[bin]</td></tr>
+<tr><td>Paramètre 16-67 Entrée impulsions 29 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 16-68 Entrée impulsions 33 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 16-69 Sortie impulsions 27 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 16-70 Sortie impulsions 29 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 16-71 Sortie relais [bin]</td><td></td></tr>
+<tr><td>Paramètre 16-72 Compteur A</td><td></td></tr>
+<tr><td>Paramètre 16-73 Compteur B</td><td></td></tr>
+<tr><td>Paramètre 16-74 Prec. Stop Counter</td><td></td></tr>
+<tr><td>Paramètre 16-80 Mot ctrl.1 bus</td><td>hex</td></tr>
+<tr><td>Paramètre 16-82 Réf.1 port bus</td><td>hex</td></tr>
+<tr><td>Paramètre 16-84 Impulsion démarrage</td><td>hex</td></tr>
+<tr><td>Paramètre 16-85 Mot ctrl.1 port FC</td><td>hex</td></tr>
+<tr><td>Paramètre 16-86 Réf.1 port FC</td><td>hex</td></tr>
+<tr><td>Paramètre 16-87 Bus Readout Alarm/Warning (il s’agit d’un para-mètre de tableau avec les sélections 16-87.0 à 16-87.2).</td><td></td></tr>
+<tr><td>Paramètre 16-88 Fieldbus Torque FF.</td><td></td></tr>
+<tr><td>Paramètre 16-89 Configurable Alarm/Warning Word</td><td></td></tr>
+<tr><td>Paramètre 16-90 Mot d’alarme</td><td>hex</td></tr>
+<tr><td>Paramètre 16-92 Mot avertis.</td><td>hex</td></tr>
+<tr><td>Paramètre 16-93 Mot d’avertissement 2</td><td>hex</td></tr>
+<tr><td>Paramètre 16-94 Mot état élargi</td><td>hex</td></tr>
+<tr><td>Paramètre 16-95 Mot état élargi 2</td><td>hex</td></tr>
+<tr><td>Paramètre 16-96 Mot maintenance</td><td>hex</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
-|**Variable d’exploitation**|**Unité**|
-|---|---|
-|Paramètre 16-97 Mot d’alarme 3|hex|
-|Paramètre 16-98 Warning Word 3|hex|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variable d’exploitation</strong></th><th><strong>Unité</strong></th></tr>
+<tr><td>Paramètre 16-97 Mot d’alarme 3</td><td>hex</td></tr>
+<tr><td>Paramètre 16-98 Warning Word 3</td><td>hex</td></tr>
+</table>
+</div>
 
 ### 5.1.8 Écran d’état
 
@@ -322,32 +338,38 @@ Les paramètres sont sélectionnés à l’aide des touches de navigation. Les p
 
 **Tableau 5: Choix de paramètres**
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|Paramètre 0-01 Langue|Sélectionner la langue. Le réglage par défaut est[0] Anglais.|
-|Paramètre 1-20 Puissance moteur [kW]|[kW]|
-|Paramètre 1-22 Tension moteur|[V]|
-|Paramètre 1-23 Fréq. moteur|[Hz]|
-|Paramètre 1-24 Courant moteur|[A]|
-|Paramètre 1-25 Vit.nom.moteur|[tr/min]|
-|Paramètre 1-28 Ctrl rotation moteur|[Hz]|
-|Paramètre 3-41 Temps d’accél. rampe 1|[s]|
-|Paramètre 3-42 Temps décél. rampe 1|[s]|
-|Paramètre 4-11 Vit. mot., limite infér. [tr/min]|[tr/min]|
-|Paramètre 4-12 Vitesse moteur limite basse [Hz]|[Hz]|
-|Paramètre 4-13 Vit.mot., limite supér. [tr/min]|[tr/min]|
-|Paramètre 4-14 Vitesse moteur limite haute [Hz]|[Hz]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramètre 0-01 Langue</td><td>Sélectionner la langue. Le réglage par défaut est [0] Anglais.</td></tr>
+<tr><td>Paramètre 1-20 Puissance moteur [kW]</td><td>[kW]</td></tr>
+<tr><td>Paramètre 1-22 Tension moteur</td><td>[V]</td></tr>
+<tr><td>Paramètre 1-23 Fréq. moteur</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 1-24 Courant moteur</td><td>[A]</td></tr>
+<tr><td>Paramètre 1-25 Vit.nom.moteur</td><td>[tr/min]</td></tr>
+<tr><td>Paramètre 1-28 Ctrl rotation moteur</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 3-41 Temps d’accél. rampe 1</td><td>[s]</td></tr>
+<tr><td>Paramètre 3-42 Temps décél. rampe 1</td><td>[s]</td></tr>
+<tr><td>Paramètre 4-11 Vit. mot., limite infér. [tr/min]</td><td>[tr/min]</td></tr>
+<tr><td>Paramètre 4-12 Vitesse moteur limite basse [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Paramètre 4-13 Vit.mot., limite supér. [tr/min]</td><td>[tr/min]</td></tr>
+<tr><td>Paramètre 4-14 Vitesse moteur limite haute [Hz]</td><td>[Hz]</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
 **Tableau 5: Choix de paramètres -** (suite)
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|Paramètre 3-19 Fréq.Jog. [tr/min]|[tr/min]|
-|Paramètre 3-11 Fréq.Jog. [Hz]<sup>(1)</sup>|[Hz]|
-|Paramètre 5-12 E.digit.born.27|[0] Inactif<sup>(2)</sup>|
-|Paramètre 5-40 Fonction relais<sup>(3)</sup>||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramètre 3-19 Fréq.Jog. [tr/min]</td><td>[tr/min]</td></tr>
+<tr><td>Paramètre 3-11 Fréq.Jog. [Hz]<sup>(1)</sup></td><td>[Hz]</td></tr>
+<tr><td>Paramètre 5-12 E.digit.born.27</td><td>[0] Inactif<sup>(2)</sup></td></tr>
+<tr><td>Paramètre 5-40 Fonction relais<sup>(3)</sup></td><td></td></tr>
+</table>
+</div>
 
 _1) Les informations affichées dépendent des sélections effectuées au paramètre 0-02 Unité vit. mot. et au paramètre 0-03 Réglages régionaux. Les réglages par défaut du paramètre 0-02 Unité vit. mot. et du paramètre 0-03 Réglages régionaux dépendent de la région du monde où le variateur est livré, mais ils peuvent être reprogrammés si nécessaire._
 
@@ -453,142 +475,163 @@ Régl. fonction facilite l’accès à tous les paramètres requis pour la plupa
 
 **Tableau 6: Q3-1 Régl. généraux**
 
-|**Q3-10 Régl. mot. avancés**|**Q3-11 Sortie ana.**|**Q3-12 Régl. horloge**|**Q3-13 Régl. affichage**|
-|---|---|---|---|
-|Paramètre 1-90 Protect.<br>thermique mot.|Paramètre 6-50 S.born.42|Paramètre 0-70 Régler<br>date&heure|Paramètre 0-20 Affich. ligne 1.1<br>petit|
-|Paramètre 1-93 Source<br>Thermistance|Paramètre 6-51 Echelle min<br>s.born.42|Paramètre 0-71 Format date|Paramètre 0-21 Affich. ligne 1.2<br>petit|
-|Paramètre 1-29 Adaptation<br>auto. au moteur (AMA)|Paramètre 6-52 Echelle max<br>s.born.42|Paramètre 0-72 Format heure|Paramètre 0-22 Affich. ligne 1.3<br>petit|
-|Paramètre 14-01 Fréq. commut.|–|Paramètre 0-74 Heure d’été|Paramètre 0-23 Affich. ligne 2<br>grand|
-|Paramètre 4-53 Avertis. vitesse<br>haute|–|Paramètre 0-76 Début heure<br>d’été|Paramètre 0-24 Affich. ligne 3<br>grand|
-|–|–|Paramètre 0-77 Fin heure d’été|Paramètre 0-37 Affich. texte 1|
-|–|–|–|Paramètre 0-38 Affich. texte 2|
-|–|–|–|Paramètre 0-39 Affich. texte 3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Q3-10 Régl. mot. avancés</strong></th><th><strong>Q3-11 Sortie ana.</strong></th><th><strong>Q3-12 Régl. horloge</strong></th><th><strong>Q3-13 Régl. affichage</strong></th></tr>
+<tr><td>Paramètre 1-90 Protect. thermique mot.</td><td>Paramètre 6-50 S.born.42</td><td>Paramètre 0-70 Régler date&amp;heure</td><td>Paramètre 0-20 Affich. ligne 1.1 petit</td></tr>
+<tr><td>Paramètre 1-93 Source Thermistance</td><td>Paramètre 6-51 Echelle min s.born.42</td><td>Paramètre 0-71 Format date</td><td>Paramètre 0-21 Affich. ligne 1.2 petit</td></tr>
+<tr><td>Paramètre 1-29 Adaptation auto. au moteur (AMA)</td><td>Paramètre 6-52 Echelle max s.born.42</td><td>Paramètre 0-72 Format heure</td><td>Paramètre 0-22 Affich. ligne 1.3 petit</td></tr>
+<tr><td>Paramètre 14-01 Fréq. commut.</td><td>–</td><td>Paramètre 0-74 Heure d’été</td><td>Paramètre 0-23 Affich. ligne 2 grand</td></tr>
+<tr><td>Paramètre 4-53 Avertis. vitesse haute</td><td>–</td><td>Paramètre 0-76 Début heure d’été</td><td>Paramètre 0-24 Affich. ligne 3 grand</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 0-77 Fin heure d’été</td><td>Paramètre 0-37 Affich. texte 1</td></tr>
+<tr><td>–</td><td>–</td><td>–</td><td>Paramètre 0-38 Affich. texte 2</td></tr>
+<tr><td>–</td><td>–</td><td>–</td><td>Paramètre 0-39 Affich. texte 3</td></tr>
+</table>
+</div>
 
 #### 5.1.12.4 Régl. fonction Q3-2 Régl.boucl.ouverte
 
 **Tableau 7: Q3-2 Régl.boucl.ouverte**
 
-|**Q3-20 Référence digitale**|**Q3-21 Référence analogique**|
-|---|---|
-|Paramètre 3-02 Référence minimale|Paramètre 3-02 Référence minimale|
-|Paramètre 3-03 Réf. max.|Paramètre 3-03 Réf. max.|
-|Paramètre 3-10 Réf.prédéfinie|Paramètre 6-10 Ech.min.U/born.53|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Q3-20 Référence digitale</strong></th><th><strong>Q3-21 Référence analogique</strong></th></tr>
+<tr><td>Paramètre 3-02 Référence minimale</td><td>Paramètre 3-02 Référence minimale</td></tr>
+<tr><td>Paramètre 3-03 Réf. max.</td><td>Paramètre 3-03 Réf. max.</td></tr>
+<tr><td>Paramètre 3-10 Réf.prédéfinie</td><td>Paramètre 6-10 Ech.min.U/born.53</td></tr>
+</table>
+</div>
 
 <span id="page-39"></span>
 
 **Tableau 7: Q3-2 Régl.boucl.ouverte -** (suite)
 
-|**Q3-20 Référence digitale**|**Q3-21 Référence analogique**|
-|---|---|
-|Paramètre 5-13 E.digit.born.29|Paramètre 6-11 Ech.max.U/born.53|
-|Paramètre 5-14 E.digit.born.32|Paramètre 6-12 Ech.min.I/born.53|
-|Paramètre 5-15 E.digit.born.33|Paramètre 6-13 Ech.max.I/born.53|
-|–|Paramètre 6-14 Val.ret./Réf.bas.born.53|
-|–|Paramètre 6-15 Val.ret./Réf.haut.born.53|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Q3-20 Référence digitale</strong></th><th><strong>Q3-21 Référence analogique</strong></th></tr>
+<tr><td>Paramètre 5-13 E.digit.born.29</td><td>Paramètre 6-11 Ech.max.U/born.53</td></tr>
+<tr><td>Paramètre 5-14 E.digit.born.32</td><td>Paramètre 6-12 Ech.min.I/born.53</td></tr>
+<tr><td>Paramètre 5-15 E.digit.born.33</td><td>Paramètre 6-13 Ech.max.I/born.53</td></tr>
+<tr><td>–</td><td>Paramètre 6-14 Val.ret./Réf.bas.born.53</td></tr>
+<tr><td>–</td><td>Paramètre 6-15 Val.ret./Réf.haut.born.53</td></tr>
+</table>
+</div>
 
 #### 5.1.12.5 Régl. fonction Q3-3 Régl. boucle fermée
 
 **Tableau 8: Q3-3 Régl. boucle fermée**
 
-|**Q3-30 Consigne int. zone consigne**|**Q3-31 Consigne ext. zone consigne**|**Q3-32 Zone multiple/av.**|
-|---|---|---|
-|Paramètre 1-00 Mode Config.|Paramètre 1-00 Mode Config.|Paramètre 1-00 Mode Config.|
-|Paramètre 20-12 Unité référence/retour|Paramètre 20-12 Unité référence/retour|Paramètre 3-15 Source référence 1|
-|Paramètre 20-13 Réf./retour minimum|Paramètre 20-13 Réf./retour minimum|Paramètre 3-16 Source référence 2|
-|Paramètre 20-14 Réf./retour maximum|Paramètre 20-14 Réf./retour maximum|Paramètre 20-00 Source retour 1|
-|Paramètre 6-22 Ech.min.I/born.54|Paramètre 6-10 Ech.min.U/born.53|Paramètre 20-01 Conversion retour 1|
-|Paramètre 6-24 Val.ret./Réf.bas.born.54|Paramètre 6-11 Ech.max.U/born.53|Paramètre 20-02 Unité source retour 1|
-|Paramètre 6-25 Val.ret./Réf.haut.born.54|Paramètre 6-12 Ech.min.I/born.53|Paramètre 20-03 Source retour 2|
-|Paramètre 6-26 Const.tps.fil.born.54|Paramètre 6-13 Ech.max.I/born.53|Paramètre 20-04 Conversion retour 2|
-|Paramètre 6-27 Zéro signal borne 54|Paramètre 6-14 Val.ret./Réf.bas.born.53|Paramètre 20-05 Unité source retour 2|
-|Paramètre 6-00 Temporisation/60|Paramètre 6-15 Val.ret./Réf.haut.born.53|Paramètre 20-06 Source retour 3|
-|Paramètre 6-01 Fonction/Tempo60|Paramètre 6-22 Ech.min.I/born.54|Paramètre 20-07 Conversion retour 3|
-|Paramètre 20-21 Consigne 1|Paramètre 6-24 Val.ret./Réf.bas.born.54|Paramètre 20-08 Unité source retour 3|
-|Paramètre 20-81 Contrôle normal/inversé<br>PID|Paramètre 6-25 Val.ret./Réf.haut.born.54|Paramètre 20-12 Unité référence/retour|
-|Paramètre 20-82 Vit.dém. PID [tr/mn]|Paramètre 6-26 Const.tps.fil.born.54|Paramètre 20-13 Réf./retour minimum|
-|Paramètre 20-83 Vit.de dém. PID [Hz]|Paramètre 6-27 Zéro signal borne 54|Paramètre 20-14 Réf./retour maximum|
-|Paramètre 20-93 Gain proportionnel PID|Paramètre 6-00 Temporisation/60|Paramètre 6-10 Ech.min.U/born.53|
-|Paramètre 20-94 Tps intégral PID|Paramètre 6-01 Fonction/Tempo60|Paramètre 6-11 Ech.max.U/born.53|
-|Paramètre 20-70 Type boucle fermée|Paramètre 20-81 Contrôle normal/inversé<br>PID|Paramètre 6-12 Ech.min.I/born.53|
-|Paramètre 20-71 Mode réglage|Paramètre 20-82 Vit.dém. PID [tr/mn]|Paramètre 6-13 Ech.max.I/born.53|
-|Paramètre 20-72 Modif. sortie PID|Paramètre 20-83 Vit.de dém. PID [Hz]|Paramètre 6-14 Val.ret./Réf.bas.born.53|
-|Paramètre 20-73 Niveau de retour min.|Paramètre 20-93 Gain proportionnel PID|Paramètre 6-15 Val.ret./Réf.haut.born.53|
-|Paramètre 20-74 Niveau de retour max.|Paramètre 20-94 Tps intégral PID|Paramètre 6-16 Const.tps.fil.born.53|
-|Paramètre 20-79 Régl. auto PID|Paramètre 20-70 Type boucle fermée|Paramètre 6-17 Zéro signal borne 53|
-|–|Paramètre 20-71 Mode réglage|Paramètre 6-20 Ech.min.U/born.54|
-|–|Paramètre 20-72 Modif. sortie PID|Paramètre 6-21 Ech.max.U/born.54|
-|–|Paramètre 20-73 Niveau de retour min.|Paramètre 6-22 Ech.min.I/born.54|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Q3-30 Consigne int. zone consigne</strong></th><th><strong>Q3-31 Consigne ext. zone consigne</strong></th><th><strong>Q3-32 Zone multiple/av.</strong></th></tr>
+<tr><td>Paramètre 1-00 Mode Config.</td><td>Paramètre 1-00 Mode Config.</td><td>Paramètre 1-00 Mode Config.</td></tr>
+<tr><td>Paramètre 20-12 Unité référence/retour</td><td>Paramètre 20-12 Unité référence/retour</td><td>Paramètre 3-15 Source référence 1</td></tr>
+<tr><td>Paramètre 20-13 Réf./retour minimum</td><td>Paramètre 20-13 Réf./retour minimum</td><td>Paramètre 3-16 Source référence 2</td></tr>
+<tr><td>Paramètre 20-14 Réf./retour maximum</td><td>Paramètre 20-14 Réf./retour maximum</td><td>Paramètre 20-00 Source retour 1</td></tr>
+<tr><td>Paramètre 6-22 Ech.min.I/born.54</td><td>Paramètre 6-10 Ech.min.U/born.53</td><td>Paramètre 20-01 Conversion retour 1</td></tr>
+<tr><td>Paramètre 6-24 Val.ret./Réf.bas.born.54</td><td>Paramètre 6-11 Ech.max.U/born.53</td><td>Paramètre 20-02 Unité source retour 1</td></tr>
+<tr><td>Paramètre 6-25 Val.ret./Réf.haut.born.54</td><td>Paramètre 6-12 Ech.min.I/born.53</td><td>Paramètre 20-03 Source retour 2</td></tr>
+<tr><td>Paramètre 6-26 Const.tps.fil.born.54</td><td>Paramètre 6-13 Ech.max.I/born.53</td><td>Paramètre 20-04 Conversion retour 2</td></tr>
+<tr><td>Paramètre 6-27 Zéro signal borne 54</td><td>Paramètre 6-14 Val.ret./Réf.bas.born.53</td><td>Paramètre 20-05 Unité source retour 2</td></tr>
+<tr><td>Paramètre 6-00 Temporisation/60</td><td>Paramètre 6-15 Val.ret./Réf.haut.born.53</td><td>Paramètre 20-06 Source retour 3</td></tr>
+<tr><td>Paramètre 6-01 Fonction/Tempo60</td><td>Paramètre 6-22 Ech.min.I/born.54</td><td>Paramètre 20-07 Conversion retour 3</td></tr>
+<tr><td>Paramètre 20-21 Consigne 1</td><td>Paramètre 6-24 Val.ret./Réf.bas.born.54</td><td>Paramètre 20-08 Unité source retour 3</td></tr>
+<tr><td>Paramètre 20-81 Contrôle normal/inversé PID</td><td>Paramètre 6-25 Val.ret./Réf.haut.born.54</td><td>Paramètre 20-12 Unité référence/retour</td></tr>
+<tr><td>Paramètre 20-82 Vit.dém. PID [tr/mn]</td><td>Paramètre 6-26 Const.tps.fil.born.54</td><td>Paramètre 20-13 Réf./retour minimum</td></tr>
+<tr><td>Paramètre 20-83 Vit.de dém. PID [Hz]</td><td>Paramètre 6-27 Zéro signal borne 54</td><td>Paramètre 20-14 Réf./retour maximum</td></tr>
+<tr><td>Paramètre 20-93 Gain proportionnel PID</td><td>Paramètre 6-00 Temporisation/60</td><td>Paramètre 6-10 Ech.min.U/born.53</td></tr>
+<tr><td>Paramètre 20-94 Tps intégral PID</td><td>Paramètre 6-01 Fonction/Tempo60</td><td>Paramètre 6-11 Ech.max.U/born.53</td></tr>
+<tr><td>Paramètre 20-70 Type boucle fermée</td><td>Paramètre 20-81 Contrôle normal/inversé PID</td><td>Paramètre 6-12 Ech.min.I/born.53</td></tr>
+<tr><td>Paramètre 20-71 Mode réglage</td><td>Paramètre 20-82 Vit.dém. PID [tr/mn]</td><td>Paramètre 6-13 Ech.max.I/born.53</td></tr>
+<tr><td>Paramètre 20-72 Modif. sortie PID</td><td>Paramètre 20-83 Vit.de dém. PID [Hz]</td><td>Paramètre 6-14 Val.ret./Réf.bas.born.53</td></tr>
+<tr><td>Paramètre 20-73 Niveau de retour min.</td><td>Paramètre 20-93 Gain proportionnel PID</td><td>Paramètre 6-15 Val.ret./Réf.haut.born.53</td></tr>
+<tr><td>Paramètre 20-74 Niveau de retour max.</td><td>Paramètre 20-94 Tps intégral PID</td><td>Paramètre 6-16 Const.tps.fil.born.53</td></tr>
+<tr><td>Paramètre 20-79 Régl. auto PID</td><td>Paramètre 20-70 Type boucle fermée</td><td>Paramètre 6-17 Zéro signal borne 53</td></tr>
+<tr><td>–</td><td>Paramètre 20-71 Mode réglage</td><td>Paramètre 6-20 Ech.min.U/born.54</td></tr>
+<tr><td>–</td><td>Paramètre 20-72 Modif. sortie PID</td><td>Paramètre 6-21 Ech.max.U/born.54</td></tr>
+<tr><td>–</td><td>Paramètre 20-73 Niveau de retour min.</td><td>Paramètre 6-22 Ech.min.I/born.54</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
 **Tableau 8: Q3-3 Régl. boucle fermée -** (suite)
 
-|**Q3-30 Consigne int. zone consigne**|**Q3-31 Consigne ext. zone consigne**|**Q3-32 Zone multiple/av.**|
-|---|---|---|
-|–|Paramètre 20-74 Niveau de retour max.|Paramètre 6-23 Ech.max.I/born.54|
-|–|Paramètre 20-79 Régl. auto PID|Paramètre 6-24 Val.ret./Réf.bas.born.54|
-|–|–|Paramètre 6-25 Val.ret./Réf.haut.born.54|
-|–|–|Paramètre 6-26 Const.tps.fil.born.54|
-|–|–|Paramètre 6-27 Zéro signal borne 54|
-||–|Paramètre 6-00 Temporisation/60|
-|–|–|Paramètre 6-01 Fonction/Tempo60|
-|–|–|Paramètre 4-56 Avertis.retour bas|
-|–|–|Paramètre 4-57 Avertis.retour haut|
-|–|–|Paramètre 20-20 Fonction de retour|
-|–|–|Paramètre 20-21 Consigne 1|
-|–|–|Paramètre 20-22 Consigne 2|
-|–|–|Paramètre 20-81 Contrôle normal/inversé<br>PID|
-|–|–|Paramètre 20-82 Vit.dém. PID [tr/mn]|
-|–|–|Paramètre 20-83 Vit.de dém. PID [Hz]|
-|–|–|Paramètre 20-93 Gain proportionnel PID|
-|–|–|Paramètre 20-94 Tps intégral PID|
-|–|–|Paramètre 20-70 Type boucle fermée|
-|–|–|Paramètre 20-71 Mode réglage|
-|–|–|Paramètre 20-72 Modif. sortie PID|
-|–|–|Paramètre 20-73 Niveau de retour min.|
-|–|–|Paramètre 20-74 Niveau de retour max.|
-|–|–|Paramètre 20-79 Régl. auto PID|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Q3-30 Consigne int. zone consigne</strong></th><th><strong>Q3-31 Consigne ext. zone consigne</strong></th><th><strong>Q3-32 Zone multiple/av.</strong></th></tr>
+<tr><td>–</td><td>Paramètre 20-74 Niveau de retour max.</td><td>Paramètre 6-23 Ech.max.I/born.54</td></tr>
+<tr><td>–</td><td>Paramètre 20-79 Régl. auto PID</td><td>Paramètre 6-24 Val.ret./Réf.bas.born.54</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 6-25 Val.ret./Réf.haut.born.54</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 6-26 Const.tps.fil.born.54</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 6-27 Zéro signal borne 54</td></tr>
+<tr><td></td><td>–</td><td>Paramètre 6-00 Temporisation/60</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 6-01 Fonction/Tempo60</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 4-56 Avertis.retour bas</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 4-57 Avertis.retour haut</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-20 Fonction de retour</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-21 Consigne 1</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-22 Consigne 2</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-81 Contrôle normal/inversé PID</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-82 Vit.dém. PID [tr/mn]</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-83 Vit.de dém. PID [Hz]</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-93 Gain proportionnel PID</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-94 Tps intégral PID</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-70 Type boucle fermée</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-71 Mode réglage</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-72 Modif. sortie PID</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-73 Niveau de retour min.</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-74 Niveau de retour max.</td></tr>
+<tr><td>–</td><td>–</td><td>Paramètre 20-79 Régl. auto PID</td></tr>
+</table>
+</div>
 
 #### 5.1.12.6 Régl. fonction Q3-4 Réglages application
 
 **Tableau 9: Q3-4 Réglages application**
 
-|**Q3-40 Fonctions ventilateur**|**Q3-41 Fonctions pompe**|**Q3-42 Fonctions compresseur**|
-|---|---|---|
-|Paramètre 22-60 Fonct. courroi. cassée|Paramètre 22-20 Config. auto puiss.faible|Paramètre 1-03 Caract.couple|
-|Paramètre 22-61 Coupl.courroi.cassée|Paramètre 22-21 Détect.puiss.faible|Paramètre 1-71 Retard démar.|
-|Paramètre 22-62 Retar.courroi.cassée|Paramètre 22-22 Détect. fréq. basse|Paramètre 22-75 Protect. court-circuit|
-|Paramètre 4-64 Régl. bipasse semi-auto|Paramètre 22-23 Fonct. abs débit|Paramètre 22-76 Tps entre 2 démarrages|
-|Paramètre 1-03 Caract.couple|Paramètre 22-24 Retard abs. débit|Paramètre 22-77 Tps de fct min.|
-|Paramètre 22-22 Détect. fréq. basse|Paramètre 22-40 Retard abs. débit|Paramètre 5-01 Mode born.27|
-|Paramètre 22-23 Fonct. abs débit|Paramètre 22-41 Tps de veille min.|Paramètre 5-02 Mode born.29|
-|Paramètre 22-24 Retard abs. débit|Paramètre 22-42 Vit. réveil [tr/min]|Paramètre 5-12 E.digit.born.27|
-|Paramètre 22-40 Tps de fct min.|Paramètre 22-43 Vit. réveil [Hz]|Paramètre 5-13 E.digit.born.29|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Q3-40 Fonctions ventilateur</strong></th><th><strong>Q3-41 Fonctions pompe</strong></th><th><strong>Q3-42 Fonctions compresseur</strong></th></tr>
+<tr><td>Paramètre 22-60 Fonct. courroi. cassée</td><td>Paramètre 22-20 Config. auto puiss.faible</td><td>Paramètre 1-03 Caract.couple</td></tr>
+<tr><td>Paramètre 22-61 Coupl.courroi.cassée</td><td>Paramètre 22-21 Détect.puiss.faible</td><td>Paramètre 1-71 Retard démar.</td></tr>
+<tr><td>Paramètre 22-62 Retar.courroi.cassée</td><td>Paramètre 22-22 Détect. fréq. basse</td><td>Paramètre 22-75 Protect. court-circuit</td></tr>
+<tr><td>Paramètre 4-64 Régl. bipasse semi-auto</td><td>Paramètre 22-23 Fonct. abs débit</td><td>Paramètre 22-76 Tps entre 2 démarrages</td></tr>
+<tr><td>Paramètre 1-03 Caract.couple</td><td>Paramètre 22-24 Retard abs. débit</td><td>Paramètre 22-77 Tps de fct min.</td></tr>
+<tr><td>Paramètre 22-22 Détect. fréq. basse</td><td>Paramètre 22-40 Retard abs. débit</td><td>Paramètre 5-01 Mode born.27</td></tr>
+<tr><td>Paramètre 22-23 Fonct. abs débit</td><td>Paramètre 22-41 Tps de veille min.</td><td>Paramètre 5-02 Mode born.29</td></tr>
+<tr><td>Paramètre 22-24 Retard abs. débit</td><td>Paramètre 22-42 Vit. réveil [tr/min]</td><td>Paramètre 5-12 E.digit.born.27</td></tr>
+<tr><td>Paramètre 22-40 Tps de fct min.</td><td>Paramètre 22-43 Vit. réveil [Hz]</td><td>Paramètre 5-13 E.digit.born.29</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
 **Tableau 9: Q3-4 Réglages application -** (suite)
 
-|**Q3-40 Fonctions ventilateur**|**Q3-41 Fonctions pompe**|**Q3-42 Fonctions compresseur**|
-|---|---|---|
-|Paramètre 22-41 Tps de veille min.|Paramètre 22-44 Différence réf/ret. réveil|Paramètre 5-40 Fonction relais|
-|Paramètre 22-42 Vit. réveil [tr/min]|Paramètre 22-45 Consign.surpres.|Paramètre 1-73 Démarr. volée|
-|Paramètre 22-43 Vit. réveil [Hz]|Paramètre 22-46 Tps surpression max.|Paramètre 1-86 Arrêt vit. basse [tr/min]|
-|Paramètre 22-44 Différence réf/ret. réveil|Paramètre 22-26 Fonct. pompe à sec|Paramètre 1-87 Arrêt vit. basse [Hz]|
-|Paramètre 22-45 Consign.surpres.|Paramètre 22-27 Retar.pomp.à sec|–|
-|Paramètre 22-46 Tps surpression max.|Paramètre 22-80 Compensat. débit|–|
-|Paramètre 2-10 Fonction Frein et<br>Surtension|Paramètre 22-81 Approx. courbe linéaire-<br>quadratique|–|
-|Paramètre 2-16 Courant max. frein CA|Paramètre 22-82 Calcul pt de travail|–|
-|Paramètre 2-17 Contrôle Surtension|Paramètre 22-83 Vit abs débit [tr/min]|–|
-|Paramètre 1-73 Démarr. volée|Paramètre 22-84 Vit. abs. débit [Hz]|–|
-|Paramètre 1-71 Retard démar.|Paramètre 22-85 Vit pt de fonctionnement<br>[tr/min]|–|
-|Paramètre 1-80 Fonction à l’arrêt|Paramètre 22-86 Vit. à pt de<br>fonctionnement [Hz]|–|
-|Paramètre 2-00 I maintien/préchauff.CC|Paramètre 22-87 Pression à vit. ss débit|–|
-|Paramètre 4-10 Sens de rotation du moteur|Paramètre 22-88 Pression à vit. nominal|–|
-|–|Paramètre 22-89 Débit pt de<br>fonctionnement|–|
-|–|Paramètre 22-90 Débit à vit. nom.|–|
-|–|Paramètre 1-03 Caract.couple|–|
-|–|Paramètre 1-73 Démarr. volée|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Q3-40 Fonctions ventilateur</strong></th><th><strong>Q3-41 Fonctions pompe</strong></th><th><strong>Q3-42 Fonctions compresseur</strong></th></tr>
+<tr><td>Paramètre 22-41 Tps de veille min.</td><td>Paramètre 22-44 Différence réf/ret. réveil</td><td>Paramètre 5-40 Fonction relais</td></tr>
+<tr><td>Paramètre 22-42 Vit. réveil [tr/min]</td><td>Paramètre 22-45 Consign.surpres.</td><td>Paramètre 1-73 Démarr. volée</td></tr>
+<tr><td>Paramètre 22-43 Vit. réveil [Hz]</td><td>Paramètre 22-46 Tps surpression max.</td><td>Paramètre 1-86 Arrêt vit. basse [tr/min]</td></tr>
+<tr><td>Paramètre 22-44 Différence réf/ret. réveil</td><td>Paramètre 22-26 Fonct. pompe à sec</td><td>Paramètre 1-87 Arrêt vit. basse [Hz]</td></tr>
+<tr><td>Paramètre 22-45 Consign.surpres.</td><td>Paramètre 22-27 Retar.pomp.à sec</td><td>–</td></tr>
+<tr><td>Paramètre 22-46 Tps surpression max.</td><td>Paramètre 22-80 Compensat. débit</td><td>–</td></tr>
+<tr><td>Paramètre 2-10 Fonction Frein et Surtension</td><td>Paramètre 22-81 Approx. courbe linéaire-quadratique</td><td>–</td></tr>
+<tr><td>Paramètre 2-16 Courant max. frein CA</td><td>Paramètre 22-82 Calcul pt de travail</td><td>–</td></tr>
+<tr><td>Paramètre 2-17 Contrôle Surtension</td><td>Paramètre 22-83 Vit abs débit [tr/min]</td><td>–</td></tr>
+<tr><td>Paramètre 1-73 Démarr. volée</td><td>Paramètre 22-84 Vit. abs. débit [Hz]</td><td>–</td></tr>
+<tr><td>Paramètre 1-71 Retard démar.</td><td>Paramètre 22-85 Vit pt de fonctionnement [tr/min]</td><td>–</td></tr>
+<tr><td>Paramètre 1-80 Fonction à l’arrêt</td><td>Paramètre 22-86 Vit. à pt de fonctionnement [Hz]</td><td>–</td></tr>
+<tr><td>Paramètre 2-00 I maintien/préchauff.CC</td><td>Paramètre 22-87 Pression à vit. ss débit</td><td>–</td></tr>
+<tr><td>Paramètre 4-10 Sens de rotation du moteur</td><td>Paramètre 22-88 Pression à vit. nominal</td><td>–</td></tr>
+<tr><td>–</td><td>Paramètre 22-89 Débit pt de fonctionnement</td><td>–</td></tr>
+<tr><td>–</td><td>Paramètre 22-90 Débit à vit. nom.</td><td>–</td></tr>
+<tr><td>–</td><td>Paramètre 1-03 Caract.couple</td><td>–</td></tr>
+<tr><td>–</td><td>Paramètre 1-73 Démarr. volée</td><td>–</td></tr>
+</table>
+</div>
 
 ### 5.1.13 Mode Menu principal
 
@@ -666,11 +709,13 @@ Appuyer sur les touches [▲] [▼] pour modifier la valeur des données. [▲] 
 
 Si le paramètre sélectionné affiche une valeur de données numérique, sélectionner un chiffre à l’aide des touches [￿] [￿].
 
-|635 tr/min|0,44 A|1 (1)|
-|---|---|---|
-|Réglages dém.||1-7*|
-|1 - 71 Retard démar.|||
-|00.0s|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>635 tr/min</td><td>0,44 A 1 (1)</td></tr>
+<tr><td>Réglages dém.</td><td>1-7*</td></tr>
+<tr><td colspan="2">1 - 71 Retard démar.<br>00.0s</td></tr>
+</table>
+</div>
 
 |e30bp073.10|
 |---|
@@ -762,40 +807,37 @@ Les touches de commande sont réparties en fonctions. Les touches situées sous 
 
 **Tableau 10: Touches du LCP et descriptions -** (suite)
 
-|**Touches du LCP**|**Description**|
-|---|---|
-|Touches de navigation|Ces deux touches de navigation permettent de faire défiler les différentes options dispo-|
-||nibles dans Menu rapide et Menu principal. Appuyer sur les touches pour déplacer le cur-|
-||seur.|
-|[OK]|Permet de sélectionner un paramètre indiqué par le curseur ou de valider la modification<br>d’un paramètre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Touches du LCP</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Touches de navigation</td><td>Ces deux touches de navigation permettent de faire défiler les différentes options dispo-nibles dans Menu rapide et Menu principal. Appuyer sur les touches pour déplacer le cur-seur.</td></tr>
+<tr><td>[OK]</td><td>Permet de sélectionner un paramètre indiqué par le curseur ou de valider la modification d’un paramètre.</td></tr>
+</table>
+</div>
 
 **Touches de commande locales :** Les touches de commande locales se trouvent en bas du panneau de commande.
 
 **Tableau 11: Touches de commande locales et descriptions**
 
-|**Touches du LCP**|**Description**|
-|---|---|
-|[Hand On]|Permet de commander le variateur via le LCP.<br>[Hand On] démarre aussi le moteur. Il est maintenant possible<br>d’introduire les données de vitesse du moteur à l’aide des touches<br>de navigation. La touche peut être sélectionnée en tant que[1]<br>Activéou[0] Désactivévia le paramètre 0-40 Touche [Hand on] sur<br>LCP.<br>Les signaux d’arrêt externes activés à l’aide de signaux de com-<br>mande ou d’un bus de terrain annulent une commande de démar-<br>rage donnée via le LCP.<br>Les signaux de commande suivants restent toujours actifs lorsque<br>[Hand On] est activé :|
-||l<br>[Hand On]-[Off]-[Auto On]|
-||l<br>Reset|
-||l<br>Arrêt en roue libre, inverse|
-||l<br>Inversion|
-||l<br>Sélection process lsb – Sélection process msb|
-||l<br>Commande d’arrêt de la communication série<br>l<br>Arrêt rapide|
-||l<br>Freinage CC|
-|[Off]|Arrête le moteur connecté. La touche peut être sélectionnée<br>comme[1] Activéou[0] Désactivévia le paramètre 0-41 Touche<br>[Off] sur LCP.|
-||Si aucune fonction d’arrêt externe n’est sélectionnée et que la<br>touche_[Off]_est inactive, le moteur peut être arrêté en coupant<br>l’alimentation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Touches du LCP</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[Hand On]</td><td>Permet de commander le variateur via le LCP.<br>[Hand On] démarre aussi le moteur. Il est maintenant possible d’introduire les données de vitesse du moteur à l’aide des touches de navigation. La touche peut être sélectionnée en tant que [1] Activé ou [0] Désactivé via le paramètre 0-40 Touche [Hand on] sur LCP.<br>Les signaux d’arrêt externes activés à l’aide de signaux de com-mande ou d’un bus de terrain annulent une commande de démar-rage donnée via le LCP.<br>Les signaux de commande suivants restent toujours actifs lorsque [Hand On] est activé :<br>• [Hand On]-[Off]-[Auto On]<br>• Reset<br>• Arrêt en roue libre, inverse<br>• Inversion<br>• Sélection process lsb – Sélection process msb<br>• Commande d’arrêt de la communication série<br>• Arrêt rapide<br>• Freinage CC</td></tr>
+<tr><td>[Off]</td><td>Arrête le moteur connecté. La touche peut être sélectionnée comme [1] Activé ou [0] Désactivé via le paramètre 0-41 Touche [Off] sur LCP.<br>Si aucune fonction d’arrêt externe n’est sélectionnée et que la touche [Off] est inactive, le moteur peut être arrêté en coupant l’alimentation.</td></tr>
+</table>
+</div>
 
 <span id="page-47"></span>
 
 **Tableau 11: Touches de commande locales et descriptions -** (suite)
 
-|**Touches du LCP**|**Description**|
-|---|---|
-|[Auto On]|Permet de commander le variateur à partir des bornes de com-<br>mande et/ou de la communication série.<br>Lorsqu’un signal de démarrage est appliqué aux bornes de com-<br>mande et/ou au bus, le variateur démarre. La touche peut être sé-<br>lectionnée en tant que[1] Activéou[0] Désactivévia leparamètre<br>0-42 Touche [Auto on] sur LCP.|
-||**REMARQUE**|
-||Un signal HAND-OFF-AUTO actif via les entrées digitales<br>présente une priorité supérieure aux touches de<br>commande [Hand On] – [Auto On].|
-|[Reset]|Permet de réinitialiser le variateur après une alarme (arrêt). Elle<br>peut être sélectionnée comme[1] Activéou[0] Désactivévia le pa-<br>ramètre 0-43 Touche [Reset] sur LCP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Touches du LCP</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[Auto On]</td><td>Permet de commander le variateur à partir des bornes de com-mande et/ou de la communication série.<br>Lorsqu’un signal de démarrage est appliqué aux bornes de com-mande et/ou au bus, le variateur démarre. La touche peut être sé-lectionnée en tant que [1] Activé ou [0] Désactivé via le paramètre 0-42 Touche [Auto on] sur LCP.<br><strong>REMARQUE</strong><br>Un signal HAND-OFF-AUTO actif via les entrées digitales présente une priorité supérieure aux touches de<br>commande [Hand On] – [Auto On].</td></tr>
+<tr><td>[Reset]</td><td>Permet de réinitialiser le variateur après une alarme (arrêt). Elle peut être sélectionnée comme [1] Activé ou [0] Désactivé via le pa-ramètre 0-43 Touche [Reset] sur LCP.</td></tr>
+</table>
+</div>
 
 ## 5.3 Restauration des réglages par défaut d’usine
 

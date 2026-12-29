@@ -67,119 +67,222 @@ Not all product series support all parameters, just as the parameter settings ma
 
 <span id="page-43"></span>
 
-|**9-23**<br>**Param**|**Parameters for Signals**<br>**eters**|**Programming Gu**|**9-23**<br>**ide**|**Parameters for Signals**||
-|---|---|---|---|---|---|
-|Array|[1000]||Array|[1000]||
-|Read|only||Read|only||
-|**Option:**||**Function:**|**Option:**||**Function:**|
-|||parameter 9-16 PCD|[1613]|Frequency||
-|||Read Configuration.|[1614]|Motor current||
-|[0]*|None||[1615]|Frequency [%]||
-|[15]|Readout: actual setup||[1616] <br>|Torque [Nm]<br>||
-|[302]|Minimum Reference||[1617]|Speed [RPM]||
-|[303]|Maximum Reference||[1618]|Motor Thermal||
-|[312]|Catch up/slow Down Value||[1619] <br>|KTY sensor temperature<br>||
-|[341]|Ramp 1 Ramp Up Time||[1620]|Motor Angle||
-|[342]|Ramp 1 Ramp Down Time||[1621]|Torque [%] High Res.||
-|[351]|Ramp 2 Ramp Up Time||[1622]|Torque [%]||
-|[352]|Ramp 2 Ramp Down Time||[1623]|Motor Shaft Power [kW]||
-|[380]|Jog Ramp Time||[1624]|Calibrated Stator Resistance||
-|[381]|Quick Stop Ramp Time||[1625]|Torque [Nm] High||
-|[411]|Motor Speed Low Limit [RPM]||[1630] <br>|DC Link Voltage<br>||
-|[412]|Motor Speed Low Limit [Hz]||[1632]|Brake Energy /s||
-|[413]|Motor Speed High Limit [RPM]||[1633]|Brake Energy Average||
-|[414]|Motor Speed High Limit [Hz]||[1634]|Heatsink Temp.||
-|[416]|Torque Limit Motor Mode||[1635] <br>|Inverter Thermal<br>||
-|[417]|Torque Limit Generator Mode||[1638]|SL Controller State||
-|[553]|Term. 29 High Ref./Feedb. Value||[1639]|Control Card Temp.||
-|[558]|Term. 33 High Ref./Feedb. Value||[1645]|Motor Phase U Current||
-|[590]|Digital & Relay Bus Control||[1646]|Motor Phase V Current||
-|[593]|Pulse Out #27 Bus Control||[1647]|Motor Phase W Current||
-|[595]|Pulse Out #29 Bus Control||[1648]|Speed Ref. After Ramp [RPM]||
-|[597]|Pulse Out #X30/6 Bus Control||[1650]|External Reference||
-|[615]|Terminal 53 High Ref./Feedb. Value||[1651]|Pulse Reference||
-|[625]|Terminal 54 High Ref./Feedb. Value||[1652]|Feedback[Unit]||
-|[653]|Term 42 Output Bus Ctrl||[1653]|Digi Pot Reference||
-|[663]|Terminal X30/8 Bus Control||[1657]|Feedback [RPM]||
-|[673]|Terminal X45/1 Bus Control||[1660]|Digital Input||
-|[683]|Terminal X45/3 Bus Control||[1661]|Terminal 53 Switch Setting||
-|[748]|PCD Feed Forward||[1662]|Analog Input 53||
-|[890]|Bus Jog 1 Speed||[1663]|Terminal 54 Switch Setting||
-|[891]|Bus Jog 2 Speed||[1664]|Analog Input 54||
-|[1472]|Legacy Alarm Word||[1665]|Analog Output 42 [mA]||
-|[1473]|Legacy Warning Word||[1666]|Digital Output [bin]||
-|[1474]|Leg. Ext. Status Word||[1667]|Freq. Input #29 [Hz]||
-|[1500]|Operating hours||[1668]|Freq. Input #33 [Hz]||
-|[1501]|Running Hours||[1669]|Pulse Output #27 [Hz]||
-|[1502]|kWh Counter||[1670]|Pulse Output #29 [Hz]||
-|[1600]|Control Word||[1671]|Relay Output [bin]||
-|[1601]|Reference [Unit]||[1672]|Counter A||
-|[1602]|Reference %||[1673]|Counter B||
-|[1603]|Status Word||[1674]|Prec. Stop Counter||
-|[1605]|Main Actual Value [%]||[1675]|Analog In X30/11||
-|[1606]|Absolute Position||[1676]|Analog In X30/12||
-|[1609]|Custom Readout||[1677]|Analog Out X30/8 [mA]||
-|[1610]|Power [kW]||[1678]|Analog Out X45/1 [mA]||
-|[1611]|Power [hp]||[1679]|Analog Out X45/3 [mA]||
-|[1612]|<br> Motor Voltage||[1680]|Fieldbus CTW 1||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>9-23 Parameters for Signals</strong><br>Array [1000]<br>Read only<br><strong>Option:</strong></th><th><strong>Function:</strong></th></tr>
+<tr><td></td><td></td><td>parameter 9-16 PCD Read Conﬁguration.</td></tr>
+<tr><td>[0] *</td><td>None</td><td></td></tr>
+<tr><td>[15]</td><td>Readout: actual setup</td><td></td></tr>
+<tr><td>[302]</td><td>Minimum Reference</td><td></td></tr>
+<tr><td>[303]</td><td>Maximum Reference</td><td></td></tr>
+<tr><td>[312]</td><td>Catch up/slow Down Value</td><td></td></tr>
+<tr><td>[341]</td><td>Ramp 1 Ramp Up Time</td><td></td></tr>
+<tr><td>[342]</td><td>Ramp 1 Ramp Down Time</td><td></td></tr>
+<tr><td>[351]</td><td>Ramp 2 Ramp Up Time</td><td></td></tr>
+<tr><td>[352]</td><td>Ramp 2 Ramp Down Time</td><td></td></tr>
+<tr><td>[380]</td><td>Jog Ramp Time</td><td></td></tr>
+<tr><td>[381]</td><td>Quick Stop Ramp Time</td><td></td></tr>
+<tr><td>[411]</td><td>Motor Speed Low Limit [RPM]</td><td></td></tr>
+<tr><td>[412]</td><td>Motor Speed Low Limit [Hz]</td><td></td></tr>
+<tr><td>[413]</td><td>Motor Speed High Limit [RPM]</td><td></td></tr>
+<tr><td>[414]</td><td>Motor Speed High Limit [Hz]</td><td></td></tr>
+<tr><td>[416]</td><td>Torque Limit Motor Mode</td><td></td></tr>
+<tr><td>[417]</td><td>Torque Limit Generator Mode</td><td></td></tr>
+<tr><td>[553]</td><td>Term. 29 High Ref./Feedb. Value</td><td></td></tr>
+<tr><td>[558]</td><td>Term. 33 High Ref./Feedb. Value</td><td></td></tr>
+<tr><td>[590]</td><td>Digital &amp; Relay Bus Control</td><td></td></tr>
+<tr><td>[593]</td><td>Pulse Out #27 Bus Control</td><td></td></tr>
+<tr><td>[595]</td><td>Pulse Out #29 Bus Control</td><td></td></tr>
+<tr><td>[597]</td><td>Pulse Out #X30/6 Bus Control</td><td></td></tr>
+<tr><td>[615]</td><td>Terminal 53 High Ref./Feedb. Value</td><td></td></tr>
+<tr><td>[625]</td><td>Terminal 54 High Ref./Feedb. Value</td><td></td></tr>
+<tr><td>[653]</td><td>Term 42 Output Bus Ctrl</td><td></td></tr>
+<tr><td>[663]</td><td>Terminal X30/8 Bus Control</td><td></td></tr>
+<tr><td>[673]</td><td>Terminal X45/1 Bus Control</td><td></td></tr>
+<tr><td>[683]</td><td>Terminal X45/3 Bus Control</td><td></td></tr>
+<tr><td>[748]</td><td>PCD Feed Forward</td><td></td></tr>
+<tr><td>[890]</td><td>Bus Jog 1 Speed</td><td></td></tr>
+<tr><td>[891]</td><td>Bus Jog 2 Speed</td><td></td></tr>
+<tr><td>[1472]</td><td>Legacy Alarm Word</td><td></td></tr>
+<tr><td>[1473]</td><td>Legacy Warning Word</td><td></td></tr>
+<tr><td>[1474]</td><td>Leg. Ext. Status Word</td><td></td></tr>
+<tr><td>[1500]</td><td>Operating hours</td><td></td></tr>
+<tr><td>[1501]</td><td>Running Hours</td><td></td></tr>
+<tr><td>[1502]</td><td>kWh Counter</td><td></td></tr>
+<tr><td>[1600]</td><td>Control Word</td><td></td></tr>
+<tr><td>[1601]</td><td>Reference [Unit]</td><td></td></tr>
+<tr><td>[1602]</td><td>Reference %</td><td></td></tr>
+<tr><td>[1603]</td><td>Status Word</td><td></td></tr>
+<tr><td>[1605]</td><td>Main Actual Value [%]</td><td></td></tr>
+<tr><td>[1606]</td><td>Absolute Position</td><td></td></tr>
+<tr><td>[1609]</td><td>Custom Readout</td><td></td></tr>
+<tr><td>[1610]</td><td>Power [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Power [hp]</td><td></td></tr>
+<tr><td>[1612]</td><td>Motor Voltage</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>9-23 Parameters for Signals</strong></th></tr>
+<tr><td colspan="2">Array [1000]<br>Read only<br><strong>Option:</strong></td><td><strong>Function:</strong></td></tr>
+<tr><td>[1613]</td><td>Frequency</td><td></td></tr>
+<tr><td>[1614]</td><td>Motor current</td><td></td></tr>
+<tr><td>[1615]</td><td>Frequency [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Torque [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Speed [RPM]</td><td></td></tr>
+<tr><td>[1618]</td><td>Motor Thermal</td><td></td></tr>
+<tr><td>[1619]</td><td>KTY sensor temperature</td><td></td></tr>
+<tr><td>[1620]</td><td>Motor Angle</td><td></td></tr>
+<tr><td>[1621]</td><td>Torque [%] High Res.</td><td></td></tr>
+<tr><td>[1622]</td><td>Torque [%]</td><td></td></tr>
+<tr><td>[1623]</td><td>Motor Shaft Power [kW]</td><td></td></tr>
+<tr><td>[1624]</td><td>Calibrated Stator Resistance</td><td></td></tr>
+<tr><td>[1625]</td><td>Torque [Nm] High</td><td></td></tr>
+<tr><td>[1630]</td><td>DC Link Voltage</td><td></td></tr>
+<tr><td>[1632]</td><td>Brake Energy /s</td><td></td></tr>
+<tr><td>[1633]</td><td>Brake Energy Average</td><td></td></tr>
+<tr><td>[1634]</td><td>Heatsink Temp.</td><td></td></tr>
+<tr><td>[1635]</td><td>Inverter Thermal</td><td></td></tr>
+<tr><td>[1638]</td><td>SL Controller State</td><td></td></tr>
+<tr><td>[1639]</td><td>Control Card Temp.</td><td></td></tr>
+<tr><td>[1645]</td><td>Motor Phase U Current</td><td></td></tr>
+<tr><td>[1646]</td><td>Motor Phase V Current</td><td></td></tr>
+<tr><td>[1647]</td><td>Motor Phase W Current</td><td></td></tr>
+<tr><td>[1648]</td><td>Speed Ref. After Ramp [RPM]</td><td></td></tr>
+<tr><td>[1650]</td><td>External Reference</td><td></td></tr>
+<tr><td>[1651]</td><td>Pulse Reference</td><td></td></tr>
+<tr><td>[1652]</td><td>Feedback[Unit]</td><td></td></tr>
+<tr><td>[1653]</td><td>Digi Pot Reference</td><td></td></tr>
+<tr><td>[1657]</td><td>Feedback [RPM]</td><td></td></tr>
+<tr><td>[1660]</td><td>Digital Input</td><td></td></tr>
+<tr><td>[1661]</td><td>Terminal 53 Switch Setting</td><td></td></tr>
+<tr><td>[1662]</td><td>Analog Input 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Terminal 54 Switch Setting</td><td></td></tr>
+<tr><td>[1664]</td><td>Analog Input 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Analog Output 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Digital Output [bin]</td><td></td></tr>
+<tr><td>[1667]</td><td>Freq. Input #29 [Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Freq. Input #33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Pulse Output #27 [Hz]</td><td></td></tr>
+<tr><td>[1670]</td><td>Pulse Output #29 [Hz]</td><td></td></tr>
+<tr><td>[1671]</td><td>Relay Output [bin]</td><td></td></tr>
+<tr><td>[1672]</td><td>Counter A</td><td></td></tr>
+<tr><td>[1673]</td><td>Counter B</td><td></td></tr>
+<tr><td>[1674]</td><td>Prec. Stop Counter</td><td></td></tr>
+<tr><td>[1675]</td><td>Analog In X30/11</td><td></td></tr>
+<tr><td>[1676]</td><td>Analog In X30/12</td><td></td></tr>
+<tr><td>[1677]</td><td>Analog Out X30/8 [mA]</td><td></td></tr>
+<tr><td>[1678]</td><td>Analog Out X45/1 [mA]</td><td></td></tr>
+<tr><td>[1679]</td><td>Analog Out X45/3 [mA]</td><td></td></tr>
+<tr><td>[1680]</td><td>Fieldbus CTW 1</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-44"></span>
 
 #### VLT<sup>®</sup> PROFIBUS DP MCA 101
 
-|**9-23**|**Parameters for Signals**||**9-23**|**Parameters for Signals**|||
-|---|---|---|---|---|---|---|
-|Array<br>Read|[1000]<br>only||Array<br>Read|[1000]<br>only|||
-|**Option:**||**Function:**|**Option:**|||**Function:**|
-|[1682]|Fieldbus REF 1||[3457]|Synchronizing Error|||
-|[1684]|Comm. Option STW||[3458]|Actual|Velocity||
-|[1685]|FC Port CTW 1||[3459]|Actual|Master Velocity||
-|[1686]|FC Port REF 1||[3460]|Synchronizing Status|||
-|[1687]|Bus Readout Alarm/Warning||[3461]|Axis Status|||
-|[1689]|Configurable Alarm/Warning Wor|i  d|[3462]|Program|Status||
-|[1690]|Alarm Word||[3464]|MCO 30|2 Status||
-|[1691]|Alarm Word 2||[3465]|MCO 30|2 Control||
-|[1692]|Warning Word||[3470]|MCO Alarm Word 1|||
-|[1693]|Warning Word 2||[3471]|MCO Alarm Word 2|||
-|[1694]|Ext. Status Word||[3644]|Terminal X49/7 Bus Control|||
-|[1836]|Analog Input X48/2 [mA]||[3654]|Terminal X49/9 Bus Control|||
-|[1837]|Temp. Input X48/4||[3664]|Terminal X49/11 Bus Control|||
-|[1838]|Temp. Input X48/7||[4280]|Safe Option Status|||
-|[1839]|Temp. Input X48/10||[4282]|Safe Control Word|||
-|[1843]|Analog Out X49/7||[4283]|Safe Status Word|||
-|[1844]|Analog Out X49/9||[4285]|Active|Safe Func.||
-|[1845]|Analog Out X49/11||[4287]|Time Until Manual Test|||
-|[1860]|Digital Input 2||||||
-|[3310]|Sync Factor Master||**9-27**<br>|**Param**<br>|**ter Edit**<br>||
-|[3311]|Sync Factor Slave||**Option:**||**Function:**||
-|[3401]|PCD 1 Write to MCO||||Edit parameters via:||
-|[3402]|PCD 2 Write to MCO||||**•**<br>PROFIBUS.||
-|[3403]|PCD 3 Write to MCO||||**•**<br>The standard RS4|85 interface.|
-|[3404] <br>|PCD 4 Write to MCO<br>||||**•**<br>The LCP.||
-|[3405] <br>[3406]|PCD 5 Write to MCO<br> PCD 6 Write to MCO||[0]|Disabled|Disables editing via PROFIBUS.||
-|[3407]|PCD 7 Write to MCO||[1]*|Enabled|Enables editing via PROFIBUS.||
-|[3408]|PCD 8 Write to MCO||||||
-|[3409]|PCD 9 Write to MCO||**9-28**|**Process Control**|||
-|[3410]|PCD 10 Write to MCO||**Option:**||**Function:**||
-|[3421]|PCD 1 Read from MCO||||Process control (setting of|control word, speed|
-|[3422]|PCD 2 Read from MCO||||reference, and process data) is possible via either||
-|[3423]|PCD 3 Read from MCO||||PROFIBUS or standard field|ibus, but not both|
-|[3424]|PCD 4 Read from MCO||||simultaneously. Local control is always possible via||
-|[3425]|PCD 5 Read from MCO||||the LCP. Control via process control is possible via||
-|[3426]|PCD 6 Read from MCO||||either terminals or fieldbu|is depending on the|
-|[3427]|PCD 7 Read from MCO||||settings inparameter 8-50|Coasting Selectto|
-|[3428]|PCD 8 Read from MCO||||parameter 8-56 Preset Reference Select.||
-|[3429]|PCD 9 Read from MCO||[0]<br>|Disable|Disables process control via PROFIBUS master||
-|[3430]|PCD 10 Read from MCO||||class 1 and enables process control via standard||
-|<br>[3440]|<br> Digital Inputs||||<br>fieldbus or PROFIBUS mast|<br>i   er class 2.|
-|[3441]|Digital Outputs||[1]<br>|Enable|Enables process control via|PROFIBUS master class|
-|[3450]|Actual Position||*<br>|cyclic|<br>1 and disables process con|<br>trol via standard|
-|[3451]|Commanded Position|||master|fieldbus or PROFIBUS mast|i   er class 2.|
-|[3452]|Actual Master Position||||||
-|[3453]|Slave Index Position||||||
-|[3454]|Master Index Position||||||
-|[3455]|Curve Position||||||
-|[3456]|Track Error||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>9-23 Parameters for Signals</strong><br>Array [1000]<br>Read only<br><strong>Option:</strong></th><th><strong>Function:</strong></th></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+<tr><td>[1684]</td><td>Comm. Option STW</td><td></td></tr>
+<tr><td>[1685]</td><td>FC Port CTW 1</td><td></td></tr>
+<tr><td>[1686]</td><td>FC Port REF 1</td><td></td></tr>
+<tr><td>[1687]</td><td>Bus Readout Alarm/Warning</td><td></td></tr>
+<tr><td>[1689]</td><td>Conﬁgurable Alarm/Warning Word</td><td></td></tr>
+<tr><td>[1690]</td><td>Alarm Word</td><td></td></tr>
+<tr><td>[1691]</td><td>Alarm Word 2</td><td></td></tr>
+<tr><td>[1692]</td><td>Warning Word</td><td></td></tr>
+<tr><td>[1693]</td><td>Warning Word 2</td><td></td></tr>
+<tr><td>[1694]</td><td>Ext. Status Word</td><td></td></tr>
+<tr><td>[1836]</td><td>Analog Input X48/2 [mA]</td><td></td></tr>
+<tr><td>[1837]</td><td>Temp. Input X48/4</td><td></td></tr>
+<tr><td>[1838]</td><td>Temp. Input X48/7</td><td></td></tr>
+<tr><td>[1839]</td><td>Temp. Input X48/10</td><td></td></tr>
+<tr><td>[1843]</td><td>Analog Out X49/7</td><td></td></tr>
+<tr><td>[1844]</td><td>Analog Out X49/9</td><td></td></tr>
+<tr><td>[1845]</td><td>Analog Out X49/11</td><td></td></tr>
+<tr><td>[1860]</td><td>Digital Input 2</td><td></td></tr>
+<tr><td>[3310]</td><td>Sync Factor Master</td><td></td></tr>
+<tr><td>[3311]</td><td>Sync Factor Slave</td><td></td></tr>
+<tr><td>[3401]</td><td>PCD 1 Write to MCO</td><td></td></tr>
+<tr><td>[3402]</td><td>PCD 2 Write to MCO</td><td></td></tr>
+<tr><td>[3403]</td><td>PCD 3 Write to MCO</td><td></td></tr>
+<tr><td>[3404]</td><td>PCD 4 Write to MCO</td><td></td></tr>
+<tr><td>[3405]</td><td>PCD 5 Write to MCO</td><td></td></tr>
+<tr><td>[3406]</td><td>PCD 6 Write to MCO</td><td></td></tr>
+<tr><td>[3407]</td><td>PCD 7 Write to MCO</td><td></td></tr>
+<tr><td>[3408]</td><td>PCD 8 Write to MCO</td><td></td></tr>
+<tr><td>[3409]</td><td>PCD 9 Write to MCO</td><td></td></tr>
+<tr><td>[3410]</td><td>PCD 10 Write to MCO</td><td></td></tr>
+<tr><td>[3421]</td><td>PCD 1 Read from MCO</td><td></td></tr>
+<tr><td>[3422]</td><td>PCD 2 Read from MCO</td><td></td></tr>
+<tr><td>[3423]</td><td>PCD 3 Read from MCO</td><td></td></tr>
+<tr><td>[3424]</td><td>PCD 4 Read from MCO</td><td></td></tr>
+<tr><td>[3425]</td><td>PCD 5 Read from MCO</td><td></td></tr>
+<tr><td>[3426]</td><td>PCD 6 Read from MCO</td><td></td></tr>
+<tr><td>[3427]</td><td>PCD 7 Read from MCO</td><td></td></tr>
+<tr><td>[3428]</td><td>PCD 8 Read from MCO</td><td></td></tr>
+<tr><td>[3429]</td><td>PCD 9 Read from MCO</td><td></td></tr>
+<tr><td>[3430]</td><td>PCD 10 Read from MCO</td><td></td></tr>
+<tr><td>[3440]</td><td>Digital Inputs</td><td></td></tr>
+<tr><td>[3441]</td><td>Digital Outputs</td><td></td></tr>
+<tr><td>[3450]</td><td>Actual Position</td><td></td></tr>
+<tr><td>[3451]</td><td>Commanded Position</td><td></td></tr>
+<tr><td>[3452]</td><td>Actual Master Position</td><td></td></tr>
+<tr><td>[3453]</td><td>Slave Index Position</td><td></td></tr>
+<tr><td>[3454]</td><td>Master Index Position</td><td></td></tr>
+<tr><td>[3455]</td><td>Curve Position</td><td></td></tr>
+<tr><td>[3456]</td><td>Track Error</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>9-23 Parameters for Signals</strong></th></tr>
+<tr><td colspan="2">Array [1000]<br>Read only<br><strong>Option:</strong></td><td><strong>Function:</strong></td></tr>
+<tr><td>[3457]</td><td>Synchronizing Error</td><td></td></tr>
+<tr><td>[3458]</td><td>Actual Velocity</td><td></td></tr>
+<tr><td>[3459]</td><td>Actual Master Velocity</td><td></td></tr>
+<tr><td>[3460]</td><td>Synchronizing Status</td><td></td></tr>
+<tr><td>[3461]</td><td>Axis Status</td><td></td></tr>
+<tr><td>[3462]</td><td>Program Status</td><td></td></tr>
+<tr><td>[3464]</td><td>MCO 302 Status</td><td></td></tr>
+<tr><td>[3465]</td><td>MCO 302 Control</td><td></td></tr>
+<tr><td>[3470]</td><td>MCO Alarm Word 1</td><td></td></tr>
+<tr><td>[3471]</td><td>MCO Alarm Word 2</td><td></td></tr>
+<tr><td>[3644]</td><td>Terminal X49/7 Bus Control</td><td></td></tr>
+<tr><td>[3654]</td><td>Terminal X49/9 Bus Control</td><td></td></tr>
+<tr><td>[3664]</td><td>Terminal X49/11 Bus Control</td><td></td></tr>
+<tr><td>[4280]</td><td>Safe Option Status</td><td></td></tr>
+<tr><td>[4282]</td><td>Safe Control Word</td><td></td></tr>
+<tr><td>[4283]</td><td>Safe Status Word</td><td></td></tr>
+<tr><td>[4285]</td><td>Active Safe Func.</td><td></td></tr>
+<tr><td>[4287]</td><td>Time Until Manual Test</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>9-27 Parameter Edit</strong></th></tr>
+<tr><td colspan="2"><strong>Option:</strong></td><td><strong>Function:</strong></td></tr>
+<tr><td></td><td></td><td>Edit parameters via:<br><strong>•</strong> PROFIBUS.<br><strong>•</strong> The standard RS485 interface.<br><strong>•</strong> The LCP.</td></tr>
+<tr><td>[0]</td><td>Disabled</td><td>Disables editing via PROFIBUS.</td></tr>
+<tr><td>[1] *</td><td>Enabled</td><td>Enables editing via PROFIBUS.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>9-28 Process Control</strong></th></tr>
+<tr><td colspan="2"><strong>Option:</strong></td><td><strong>Function:</strong></td></tr>
+<tr><td></td><td></td><td>Process control (setting of control word, speed reference, and process data) is possible via either PROFIBUS or standard ﬁeldbus, but not both simultaneously. Local control is always possible via the LCP. Control via process control is possible via either terminals or ﬁeldbus depending on the settings in parameter 8-50 Coasting Select to parameter 8-56 Preset Reference Select.</td></tr>
+<tr><td>[0]</td><td>Disable</td><td>Disables process control via PROFIBUS master class 1 and enables process control via standard ﬁeldbus or PROFIBUS master class 2.</td></tr>
+<tr><td>[1] *</td><td>Enable cyclic master</td><td>Enables process control via PROFIBUS master class 1 and disables process control via standard ﬁeldbus or PROFIBUS master class 2.</td></tr>
+</table>
+</div>
 
 <span id="page-45"></span>
 
@@ -253,10 +356,13 @@ Not all product series support all parameters, just as the parameter settings ma
 
 <span id="page-49"></span>
 
-|**Parameter**|**Default value**|**Range**|**Conversion index**|**Data type**|
-|---|---|---|---|---|
-|Parameter 16-90 Alarm Word|0|0–FFFF|0|Uint32|
-|Parameter 16-92 Warning Word|0|0–FFFF|0|Uint32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Default value</strong></th><th><strong>Range</strong></th><th><strong>Conversion index</strong></th><th><strong>Data type</strong></th></tr>
+<tr><td>Parameter 16-90 Alarm Word</td><td>0</td><td>0–FFFF</td><td>0</td><td>Uint32</td></tr>
+<tr><td>Parameter 16-92 Warning Word</td><td>0</td><td>0–FFFF</td><td>0</td><td>Uint32</td></tr>
+</table>
+</div>
 
 **Table 6.2 PROFIBUS-specific Parameter List**
 

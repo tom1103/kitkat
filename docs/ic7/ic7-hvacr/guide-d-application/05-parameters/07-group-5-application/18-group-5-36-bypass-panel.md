@@ -6,71 +6,98 @@ Shows the current active unit of the bypass panel.
 
 <span id="page-259"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|6800|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6800</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|None||
-|1|Drive|Control the motor with the variable frequency converter.|
-|2|Bypass|Bypass drive control and connect the motor directly to the grid.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>None</td><td></td></tr>
+<tr><td>1</td><td>Drive</td><td>Control the motor with the variable frequency converter.</td></tr>
+<tr><td>2</td><td>Bypass</td><td>Bypass drive control and connect the motor directly to the grid.</td></tr>
+</table>
+</div>
 
 ### P 5.36.2 Bypass Mode Change
 
 Select the requested mode for bypass panel.
 
-|**Default Value:**|0 (Drive)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|6801|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Drive)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6801</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Drive|Control the motor with the variable frequency converter.|
-|1|Bypass|Bypass drive control and connect the motor directly to the grid.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Drive</td><td>Control the motor with the variable frequency converter.</td></tr>
+<tr><td>1</td><td>Bypass</td><td>Bypass drive control and connect the motor directly to the grid.</td></tr>
+</table>
+</div>
 
 ### P 5.36.3 Bypass Auto Switch Delay
 
 Set the time delay before automatically switching to bypass mode when the drive unit reports a fault.
 
-|**Default Value:**|Parameter Type:|**Selection**||
-|---|---|---|---|
-|**Parameter Number:**|6802|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>Parameter Type:</td><td><strong>Selection</strong></td><td></td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6802</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Off|The feature is disabled.|
-|5|5 s|Fixed value: 5 s.|
-|10|10 s|Fixed value: 10 s.|
-|30|30 s|Fixed value: 30 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Off</td><td>The feature is disabled.</td></tr>
+<tr><td>5</td><td>5 s</td><td>Fixed value: 5 s.</td></tr>
+<tr><td>10</td><td>10 s</td><td>Fixed value: 10 s.</td></tr>
+<tr><td>30</td><td>30 s</td><td>Fixed value: 30 s.</td></tr>
+</table>
+</div>
 
 ### P 5.36.4 Unit Output Phase Sequence
 
 Set the output phase sequence of the panel unit. This function virtually swaps the output phases, which can be used to change the direction of motor rotation without having to physically rewire motor cables.
 
-|**Default Value:**<br>0 (UVW)|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>6803|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (UVW)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6803</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0259-17.png){width=720px}
 
 <span id="page-260"></span>
 
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|UVW|Select the normal phase sequence.||
-|1|WVU|Select the reverse phase sequence.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>UVW</td><td>Select the normal phase sequence.</td></tr>
+<tr><td>1</td><td>WVU</td><td>Select the reverse phase sequence.</td></tr>
+</table>
+</div>

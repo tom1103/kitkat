@@ -64,37 +64,49 @@ The drawing shows a single-source setup where the master sends the torque signal
 
 ### 7-02 Speed PID Proportional Gain
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 1|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the speed controller proportional gain. The proportional gain amplifies the error (that is the deviation between the feedback signal and the setpoint). This parameter is used with parameter 1-00 Configuration Mode [0] Speed open loop and [1] Speed closed loop control. Quick control is obtained at high amplification. Increasing amplification makes the process less stable. For values with 4 decimals, use parameter 30-83 Speed PID Proportional Gain.
 
 ### 7-03 Speed PID Integral Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1.0 - 20000 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1.0 - 20000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the speed controller integral time, which determines the time the internal PID control takes to correct errors. The greater the error, the more quickly the gain increases. The integral time causes a delay of the signal and therefore a dampening effect and can be used to eliminate steady-state speed error. Obtain quick control through a short integral time, though if the integral time is too short, the process becomes unstable. An excessively long integral time disables the integral action, leading to major deviations from the required reference, since the process regulator takes too long to regulate errors. This parameter is used with [0] Speed open loop and [1] Speed closed loop control, set in parameter 1-00 Configuration Mode.
 
 ### 7-04 Speed PID Differentiation Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 200 ms|
-|---|---|---|---|
-|**Setup:**|Alll setups|**Conversion index:**|-4|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 200 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>Alll setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the speed controller differentiation time. The differentiator does not react to constant error. It provides gain proportional to the rate of change of the speed feedback. The quicker the error changes, the stronger the gain from the differentiator. The gain is proportional with the speed at which errors change. Setting this parameter to 0 disables the differentiator. This parameter is used with parameter 1-00 Configuration Mode, [1] Speed closed loop control.
 
 ### 7-05 Speed PID Diff. Gain Limit
 
-|**Default value:**|5|**Parameter type:**|Range, 1 - 20|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>5</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 20</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set a limit for the gain provided by the differentiator. Consider limiting the gain at higher frequencies. For example, set up a pure D- link at low frequencies and a constant D-link at higher frequencies. This parameter is used with parameter 1-00 Configuration Mode, [1] Speed closed loop control.
 
@@ -102,10 +114,13 @@ Set a limit for the gain provided by the differentiator. Consider limiting the g
 
 ### 7-06 Speed PID Lowpass Filter Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.1 - 100 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 100 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Severe filtering can be detrimental to dynamic performance. This parameter is used with parameter 1-00 Configuration Mode, [1] Speed closed loop and [2] Torque control. Adjust the filter time in flux sensorless to 3–5 ms.
 
@@ -113,12 +128,15 @@ Set a time constant for the speed control low-pass filter. The low-pass filter i
 
 **Table 35: Speed PID Low-pass Filter Time**
 
-|**Encoder PPR**|**Parameter**7-06 Speed PID Lowpass Filter Time**[ms]**|
-|---|---|
-|512|10|
-|1024|5|
-|2048|2|
-|4096|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Encoder PPR</strong></th><th><strong>Parameter</strong> 7-06 Speed PID Lowpass Filter Time <strong>[ms]</strong></th></tr>
+<tr><td>512</td><td>10</td></tr>
+<tr><td>1024</td><td>5</td></tr>
+<tr><td>2048</td><td>2</td></tr>
+<tr><td>4096</td><td>1</td></tr>
+</table>
+</div>
 
 <span id="page-211"></span>
 
@@ -128,10 +146,13 @@ Set a time constant for the speed control low-pass filter. The low-pass filter i
 
 ### 7-08 Speed PID Feed Forward Factor
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 500%|
-|---|---|---|---|
-|**Setup**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 500%</td></tr>
+<tr><td><strong>Setup</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 The reference signal bypasses the speed controller by the amount specified. This feature increases the dynamic performance of the speed control loop.
 

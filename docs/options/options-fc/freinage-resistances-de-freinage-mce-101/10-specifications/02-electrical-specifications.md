@@ -19,12 +19,13 @@
 
 <span id="page-99"></span>
 
-|- With temperature switch, steel grid brake resistors, IP20|100% of continuous power rating @ 40 °C (104 °F)|
-|---|---|
-|- Without temperature switch, aluminum-housed brake resistors,|Minimum 80% of continuous power rating @ 40 °C (104 °F)|
-|IP54 and IP65||
-|- With temperature switch, aluminum-housed brake resistors, IP54|Temperature switch enables at ≥ 80% of the continuous power|
-|and IP65|rating @ 40 °C (104 °F)|
-|Electrical data temperature switch:||
-|- Steel grid brake resistors, IP20|10 A, 250 V AC, normally closed (NC). Enables at 260 °C (500 °F)|
-|- Aluminum-housed brake resistors, IP54 and IP65|2 A, 250 V AC, normally closed (NC). Enables at 180 °C (356 °F)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>- With temperature switch, steel grid brake resistors, IP20</td><td>100% of continuous power rating @ 40 °C (104 °F)</td></tr>
+<tr><td>- Without temperature switch, aluminum-housed brake resistors,<br>IP54 and IP65</td><td>Minimum 80% of continuous power rating @ 40 °C (104 °F)</td></tr>
+<tr><td>- With temperature switch, aluminum-housed brake resistors, IP54 and IP65</td><td>Temperature switch enables at ≥ 80% of the continuous power rating @ 40 °C (104 °F)</td></tr>
+<tr><td>Electrical data temperature switch:</td><td></td></tr>
+<tr><td>- Steel grid brake resistors, IP20</td><td>10 A, 250 V AC, normally closed (NC). Enables at 260 °C (500 °F)</td></tr>
+<tr><td>- Aluminum-housed brake resistors, IP54 and IP65</td><td>2 A, 250 V AC, normally closed (NC). Enables at 180 °C (356 °F)</td></tr>
+</table>
+</div>

@@ -60,19 +60,22 @@ Temps de réaction = délai entre l'arrêt de l'alimentation de l'entrée STO et
 
 - **Données de la norme EN CEI 61508 (faible sollicitation)**
 
-|**Abrév.**|**Réf.**|**Description**|
-|---|---|---|
-|Cat.|EN ISO<br>13849-1|Catégorie, niveau « B, 1-4 »|
-|FIT||Taux de défaillance : 1E-9 heures|
-|HFT|CEI 61508|Tolérance aux défaillances du matériel :<br>HFT = n signifie que n+1 défaillances<br>peuvent entraîner une perte de la<br>fonction de sécurité|
-|MTTFd|EN ISO<br>13849-1|Durée moyenne de fonctionnement<br>avant défaillance Unité : années|
-|PFH|CEI 61508|Probabilité de défaillance dangereuse<br>par heure. Cette valeur doit être prise<br>en compte si le dispositif de sécurité<br>fonctionne à forte sollicitation (plus<br>d'une fois par an) ou en mode de<br>fonctionnement continu, lorsque la<br>fréquence des demandes de fonction-<br>nement sur un système lié à la sécurité<br>est supérieure à une foispar an.|
-|PFD|CEI 61508|Probabilité moyenne de défaillance à la<br>sollicitation : valeur utilisée pour un<br>fonctionnement à faible demande.|
-|PL|EN ISO<br>13849-1|Niveau discret utilisé pour spécifier la<br>capacité de pièces liées à la sécurité de<br>systèmes de contrôle à exécuter une<br>fonction de sécurité dans des conditions<br>prévisibles. Niveaux a-e|
-|SFF|CEI 61508|Pourcentage de défaillance en sécurité<br>[%] : pourcentage des défaillances de<br>sécurité et pannes dangereuses<br>détectées d'une fonction de sécurité ou<br>d'un sous-système lié à toutes les<br>pannes.|
-|SIL|CEI 61508|Niveau d'intégrité de sécurité|
-|STO|EN<br>61800-5-2|Absence sûre du couple|
-|SS1|EN 61800<br>-5-2|Arrêt de sécurité 1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abrév.</strong></th><th><strong>Réf.</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Cat.</td><td>EN ISO 13849-1</td><td>Catégorie, niveau « B, 1-4 »</td></tr>
+<tr><td>FIT</td><td></td><td>Taux de défaillance : 1E-9 heures</td></tr>
+<tr><td>HFT</td><td>CEI 61508</td><td>Tolérance aux défaillances du matériel : HFT = n signifie que n+1 défaillances peuvent entraîner une perte de la fonction de sécurité</td></tr>
+<tr><td>MTTFd</td><td>EN ISO 13849-1</td><td>Durée moyenne de fonctionnement avant défaillance Unité : années</td></tr>
+<tr><td>PFH</td><td>CEI 61508</td><td>Probabilité de défaillance dangereuse par heure. Cette valeur doit être prise en compte si le dispositif de sécurité fonctionne à forte sollicitation (plus d'une fois par an) ou en mode de fonctionnement continu, lorsque la fréquence des demandes de fonction-nement sur un système lié à la sécurité est supérieure à une fois par an.</td></tr>
+<tr><td>PFD</td><td>CEI 61508</td><td>Probabilité moyenne de défaillance à la sollicitation : valeur utilisée pour un fonctionnement à faible demande.</td></tr>
+<tr><td>PL</td><td>EN ISO 13849-1</td><td>Niveau discret utilisé pour spécifier la capacité de pièces liées à la sécurité de systèmes de contrôle à exécuter une fonction de sécurité dans des conditions prévisibles. Niveaux a-e</td></tr>
+<tr><td>SFF</td><td>CEI 61508</td><td>Pourcentage de défaillance en sécurité [%] : pourcentage des défaillances de sécurité et pannes dangereuses détectées d'une fonction de sécurité ou d'un sous-système lié à toutes les pannes.</td></tr>
+<tr><td>SIL</td><td>CEI 61508</td><td>Niveau d'intégrité de sécurité</td></tr>
+<tr><td>STO</td><td>EN 61800-5-2</td><td>Absence sûre du couple</td></tr>
+<tr><td>SS1</td><td>EN 61800 -5-2</td><td>Arrêt de sécurité 1</td></tr>
+</table>
+</div>
 
 - Valeur PFDavg pour un essai sur 1 an : 1E-10
 
@@ -178,12 +181,14 @@ Un relais de sécurité évalue les signaux du bouton d'arrêt d'urgence et déc
 
 **Illustration 2.2 Installation pour obtenir une catégorie d'arrêt 0 (EN 60204-1) avec catégorie de sécurité 3/PL « d » (ISO 13849-1) ou SIL 2 (EN 62061).**
 
-|1|Relais de sécurité (cat. 3, PL d ou SIL2)|
-|---|---|
-|2|Bouton d'arrêt d'urgence|
-|3|Bouton Reset|
-|4|Câble protégé contre les courts-circuits (s'il n'est pas|
-||installé dans l'armoire IP54)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Relais de sécurité (cat. 3, PL d ou SIL2)</td></tr>
+<tr><td>2</td><td>Bouton d'arrêt d'urgence</td></tr>
+<tr><td>3</td><td>Bouton Reset</td></tr>
+<tr><td>4</td><td>Câble protégé contre les courts-circuits (s'il n'est pas installé dans l'armoire IP54)</td></tr>
+</table>
+</div>
 
 **Tableau 2.3 Légende de l'Illustration 2.2**
 
@@ -217,11 +222,14 @@ Les entrées de l'absence sûre du couple T37 (STO) peuvent être connectées di
 
 **Illustration 2.6 Exemple de mise en parallèle de plusieurs variateurs de fréquence**
 
-|1|Relais de sécurité|
-|---|---|
-|2|Bouton d'arrêt d'urgence|
-|3|Bouton Reset|
-|4|24 V CC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Relais de sécurité</td></tr>
+<tr><td>2</td><td>Bouton d'arrêt d'urgence</td></tr>
+<tr><td>3</td><td>Bouton Reset</td></tr>
+<tr><td>4</td><td>24 V CC</td></tr>
+</table>
+</div>
 
 **Tableau 2.4 Légende de l'Illustration 2.3 à l'Illustration 2.6**
 
@@ -347,15 +355,18 @@ Le principal avantage de l'utilisation d'un variateur de fréquence pour régule
 
 Comme indiqué sur la figure (les lois de la proportionnalité ), le débit est régulé en modifiant les tr/min. En diminuant la vitesse de 20 % seulement par rapport à la vitesse nominale, le débit est également réduit de 20 % car il est directement proportionnel aux tr/min. La consommation d'électricité est, quant à elle, réduite de 50 %. Si le système en question doit fournir un débit correspondant à 100 % seulement quelques jours par an, tandis que la moyenne est inférieure à 80 % du débit nominal le reste de l'année, la quantité d'énergie économisée peut être supérieure à 50 %.
 
-|**Les lois de laproportionnalité**|
-|---|
-|L'Illustration 2.10décrit le rapport entre débit, pression et<br>puissance consommée en tr/min.|
-|Q = débit<br>P =puissance|
-|Q1= débit nominal<br>P1= puissance nominale|
-|Q2= débit réduit<br>P2= puissance réduite|
-|H =pression<br>n = régulation de vitesse|
-|H1= pression nominale<br>n1= vitesse nominale|
-|H2= pression réduite<br>n2= vitesse réduite|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Les lois de la proportionnalité</strong></th></tr>
+<tr><td colspan="2">L'Illustration 2.10 décrit le rapport entre débit, pression et puissance consommée en tr/min.</td></tr>
+<tr><td>Q = débit</td><td>P = puissance</td></tr>
+<tr><td>Q1 = débit nominal</td><td>P1 = puissance nominale</td></tr>
+<tr><td>Q2 = débit réduit</td><td>P2 = puissance réduite</td></tr>
+<tr><td>H = pression</td><td>n = régulation de vitesse</td></tr>
+<tr><td>H1 = pression nominale</td><td>n1 = vitesse nominale</td></tr>
+<tr><td>H2 = pression réduite</td><td>n2 = vitesse réduite</td></tr>
+</table>
+</div>
 
 **Tableau 2.5 Abréviations utilisées dans les équations**
 
@@ -395,17 +406,20 @@ L'exemple suivant est calculé sur la base des caractéristiques d'une pompe tir
 
 **Illustration 2.13 Exemple avec un débit variable**
 
-|**m**<sup>**3**</sup>**/h**|**Répartition**||**Régulation par vanne**||**Contrôle par variateur de fréquence**||
-|---|---|---|---|---|---|---|
-||**%**|**Heures**|**Puissance**|**Consommation**|**Puissance**|**Consommation**|
-||||**A1-B1**|**kWh**|**A1-C1**|**kWh**|
-|350|5|438|42,5|18,615|42,5|18,615|
-|300|15|1314|38,5|50,589|29,0|38,106|
-|250|20|1752|35,0|61,320|18,5|32,412|
-|200|20|1752|31,5|55,188|11,5|20,148|
-|150|20|1752|28,0|49,056|6,5|11,388|
-|100|20|1752|23,0|40,296|3,5|6,132|
-|**Σ**|100|8760||275,064||26,801|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>m<sup>3</sup>/h</strong></th><th colspan="2"><strong>Répartition</strong></th><th colspan="2"><strong>Régulation par vanne</strong></th><th colspan="2"><strong>Contrôle par variateur de fréquence</strong></th></tr>
+<tr><td></td><td><strong>%</strong></td><td><strong>Heures</strong></td><td><strong>Puissance</strong></td><td><strong>Consommation</strong></td><td><strong>Puissance</strong></td><td><strong>Consommation</strong></td></tr>
+<tr><td></td><td></td><td></td><td><strong>A1-B1</strong></td><td><strong>kWh</strong></td><td><strong>A1-C1</strong></td><td><strong>kWh</strong></td></tr>
+<tr><td>350</td><td>5</td><td>438</td><td>42,5</td><td>18,615</td><td>42,5</td><td>18,615</td></tr>
+<tr><td>300</td><td>15</td><td>1314</td><td>38,5</td><td>50,589</td><td>29,0</td><td>38,106</td></tr>
+<tr><td>250</td><td>20</td><td>1752</td><td>35,0</td><td>61,320</td><td>18,5</td><td>32,412</td></tr>
+<tr><td>200</td><td>20</td><td>1752</td><td>31,5</td><td>55,188</td><td>11,5</td><td>20,148</td></tr>
+<tr><td>150</td><td>20</td><td>1752</td><td>28,0</td><td>49,056</td><td>6,5</td><td>11,388</td></tr>
+<tr><td>100</td><td>20</td><td>1752</td><td>23,0</td><td>40,296</td><td>3,5</td><td>6,132</td></tr>
+<tr><td><strong>Σ</strong></td><td>100</td><td>8760</td><td></td><td>275,064</td><td></td><td>26,801</td></tr>
+</table>
+</div>
 
 **Tableau 2.7 Consommation**
 
@@ -445,10 +459,13 @@ L'exemple présenté à la page suivante révèle que bon nombre d'équipements 
 
 ## 2.7.10 Sans variateur de fréquence
 
-|D.D.C.|=|Contrôle digital directE.M.S.||=|Système degestion de l'énergie|
-|---|---|---|---|---|---|
-|V.A.V.|=|Volume d'air variable||||
-|Capteur P|=|Pression|Capteur T|=|Température|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>D.D.C.</td><td>=</td><td>Contrôle digital direct</td><td>E.M.S.</td><td>=</td><td>Système de gestion de l'énergie</td></tr>
+<tr><td>V.A.V.</td><td>=</td><td colspan="4">Volume d'air variable</td></tr>
+<tr><td>Capteur P</td><td>=</td><td>Pression</td><td>Capteur T</td><td>=</td><td>Température</td></tr>
+</table>
+</div>
 
 **Tableau 2.9 Abréviations utilisées dans Illustration 2.15 et Illustration 2.16**
 

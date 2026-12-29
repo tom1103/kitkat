@@ -6,40 +6,51 @@
 
 Shows the actual position of the master in position units.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|350|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>350</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.16.1.2 Master Speed
 
 Shows the actual speed of the master after the gear box.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|352|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>352</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.16.1.3 Virtual Master Status
 
 Shows the status of the Virtual Master profile.
 
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1175|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1175</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Idle||
-|1|Active||
-|2|Done|FeatureStatusDoneText.|
-|3|Error|FeatureStatusErrorText.|
-|4|Aborted|FeatureStatusAbortedText.|
-|6|At Reference|FeatureStatusAtReferenceText.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Idle</td><td></td></tr>
+<tr><td>1</td><td>Active</td><td></td></tr>
+<tr><td>2</td><td>Done</td><td>FeatureStatusDoneText.</td></tr>
+<tr><td>3</td><td>Error</td><td>FeatureStatusErrorText.</td></tr>
+<tr><td>4</td><td>Aborted</td><td>FeatureStatusAbortedText.</td></tr>
+<tr><td>6</td><td>At Reference</td><td>FeatureStatusAtReferenceText.</td></tr>
+</table>
+</div>
 
 <span id="page-291"></span>
 
@@ -49,29 +60,38 @@ The following are the selections for the parameter.
 
 Select a source that provides the master signal.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|351|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>351</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled||
-|2|Feedback Device 1|Source is device 1 of Encoder/Resolver Option OC7M0.|
-|3|Feedback Device 2|Source is device 2 of Encoder/Resolver Option OC7M0.|
-|4|Virtual Master|Source is the virtual master.|
-|5|Basic I/O Feedback|The source is basic I/O feedback.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td></td></tr>
+<tr><td>2</td><td>Feedback Device 1</td><td>Source is device 1 of Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>3</td><td>Feedback Device 2</td><td>Source is device 2 of Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>4</td><td>Virtual Master</td><td>Source is the virtual master.</td></tr>
+<tr><td>5</td><td>Basic I/O Feedback</td><td>The source is basic I/O feedback.</td></tr>
+</table>
+</div>
 
 ### P 5.16.2.2 Master Home Input
 
 Select a digital input for activating homing of the master. The actual master position is set to the value of the master home position.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>354|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>354</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -79,30 +99,37 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the master home position.
 
-|**Default Value:**|0|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|355|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>355</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.16.2.4 Virtual Output Source Selection
 
 Select the source for the virtual output of Encoder/Resolver Option OC7M0.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4109|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4109</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 <span id="page-292"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Actual Position|Uses the actual position as the source for the virtual output of<br>Encoder/Resolver Option OC7M0.|
-|2|Position Demanded|Uses the demanded position as source for the virtual output of<br>Encoder/Resolver Option OC7M0.|
-|3|Virtual Master|Uses the virtual master as the source for the virtual output of|
-|||Encoder/Resolver Option OC7M0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Actual Position</td><td>Uses the actual position as the source for the virtual output of Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>2</td><td>Position Demanded</td><td>Uses the demanded position as source for the virtual output of Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>3</td><td>Virtual Master</td><td>Uses the virtual master as the source for the virtual output of Encoder/Resolver Option OC7M0.</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -110,10 +137,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a digital input for starting the configured virtual master.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1172|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1172</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -121,56 +151,74 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the speed reference source for the virtual master.
 
-|**Default Value:**|5 (Preset reference)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1173|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5 (Preset reference)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1173</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Fieldbus reference|Use reference from the fieldbus.|
-|3|Reference 1 input|Use the reference from I/O reference 1.|
-|4|Reference 2 input|Use the reference from I/O reference 2.|
-|5|Preset reference|Use reference from the preset reference.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Fieldbus reference</td><td>Use reference from the fieldbus.</td></tr>
+<tr><td>3</td><td>Reference 1 input</td><td>Use the reference from I/O reference 1.</td></tr>
+<tr><td>4</td><td>Reference 2 input</td><td>Use the reference from I/O reference 2.</td></tr>
+<tr><td>5</td><td>Preset reference</td><td>Use reference from the preset reference.</td></tr>
+</table>
+</div>
 
 ### P 5.16.2.7 Virtual Master Ramp Selection
 
 Select the set of ramp type and ramp times for the virtual master.
 
-|**Default Value:**|0 (Ramp 1)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1174|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ramp 1)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1174</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-293"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|4|Bit Selection|Use digital inputs to select ramp.|
-|0|Ramp 1|Use ramp 1.|
-|1|Ramp 2|Use ramp 2.|
-|2|Ramp 3|Use ramp 3.|
-|3|Ramp 4|Use ramp 4.|
-|5|Variable Ramp.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>4</td><td>Bit Selection</td><td>Use digital inputs to select ramp.</td></tr>
+<tr><td>0</td><td>Ramp 1</td><td>Use ramp 1.</td></tr>
+<tr><td>1</td><td>Ramp 2</td><td>Use ramp 2.</td></tr>
+<tr><td>2</td><td>Ramp 3</td><td>Use ramp 3.</td></tr>
+<tr><td>3</td><td>Ramp 4</td><td>Use ramp 4.</td></tr>
+<tr><td>5</td><td>Variable Ramp.</td><td></td></tr>
+</table>
+</div>
 
 ### P 5.16.2.8 Virtual Master Ramp Reference
 
 Set the ramp reference for the virtual master.
 
-|**Default Value:**|0.00|**Parameter Type:**|Range (0.00 — 0.00)|
-|---|---|---|---|
-|**Parameter Number:**|1176|**Unit:**|RpmWithoutPolePair|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 0.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1176</td><td><strong>Unit:</strong></td><td>RpmWithoutPolePair</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.16.2.9 Virtual Master Reversing Input
 
 Select an input for inverting the reference of the virtual master. The reverse command does not provide a start signal.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1177|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1177</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>

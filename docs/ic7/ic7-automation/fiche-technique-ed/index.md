@@ -108,13 +108,16 @@ Les variateurs en armoire iC7-Automation sont disponibles en tailles d’armoire
 
 ## Options de commande
 
-|**Extensions fonctionnelles**|**Description**|
-|---|---|
-|E/S à usage général OC7C0|Carte d’extension d’E/S à usage général (3xDI, 2xDO, 2xAI et 1xAO)|
-|Relay Option OC7R0|Carte d’extension d’E/S de relais, avec 3 relais|
-|Encoder/Resolver Option OC7M0|Carte d’extension de codeur/résolveur<br>(TTL, HTL, SinCos, SSI, HIPERFACE, EnDat, BiSS et résolveur)|
-|Mesure de la température OC7T0|Carte d’extension pour la mesure de la température avec 5 canaux|
-|I/O and Relay Option OC7C1|Extension d’E/S|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Extensions fonctionnelles</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>E/S à usage général OC7C0</td><td>Carte d’extension d’E/S à usage général (3xDI, 2xDO, 2xAI et 1xAO)</td></tr>
+<tr><td>Relay Option OC7R0</td><td>Carte d’extension d’E/S de relais, avec 3 relais</td></tr>
+<tr><td>Encoder/Resolver Option OC7M0</td><td>Carte d’extension de codeur/résolveur<br>(TTL, HTL, SinCos, SSI, HIPERFACE, EnDat, BiSS et résolveur)</td></tr>
+<tr><td>Mesure de la température OC7T0</td><td>Carte d’extension pour la mesure de la température avec 5 canaux</td></tr>
+<tr><td>I/O and Relay Option OC7C1</td><td>Extension d’E/S</td></tr>
+</table>
+</div>
 
 <span id="page-3"></span>
 
@@ -142,53 +145,26 @@ Les variateurs en armoire iC7-Automation sont disponibles en tailles d’armoire
 
 ## Options d’armoire
 
-|Dispositif d’entrée secteur|+GAXX|Aucun|
-|---|---|---|
-||+GACO|Contacteur secteur et interrupteur|
-||+GAMS|Interrupteur d’alimentation|
-||+GACB|Disjoncteur d’air fixe|
-|Alimentation du dispositif de mise à la terre<br>+GCXX||Aucun|
-||+GCEP|Alimentation disp. mise terre|
-||+GCES|Interrupteur mise à la terre|
-|Commande réchauffage moteur|+IAXX|Aucun|
-||+IAMH|Oui|
-|Réchauffage d’armoire|+IBXX|Aucun|
-||+IBCH|Oui|
-|Commande de ventilateur moteur|+ICXX|Aucun|
-||+ICFC|Commande de ventilateur moteur|
-||+ICF1|Com./alim. vent. mot. 2,5-4 A|
-||+ICF2|Com./alim. vent. mot. 4-6,3 A|
-||+ICF3|Com./alim. vent. mot. 6,3-10 A|
-||+ICF4|Com./alim. vent. mot. 10-16 A|
-|Commande de frein du moteur|+IDXX|Aucun|
-||+IDBC|Commande de frein du moteur|
-|Alimentation de commande|+IFXX|Aucun|
-||+IFCS|24 V CC|
-|Prise d’entretien|+IGXX|Aucun|
-||+IGS0|Prise 230 V CA CEE 7/3|
-||+IGS1|Prise 115 V CA, États-Unis|
-||+IGS2|Prise 230 V CA, R.-U.|
-|Alim. tension auxiliaire|+IHAT|Transformateur de tension CA|
-||+IHAS|Bornes d’alimentation CA|
-|Voyants lumineux de porte|+IIXX|Aucun|
-||+IICD|Marche,prêt, défaillance|
-|Bouton d’arrêt d’urgence|+ILXX|Aucun|
-||+ILSS|Poussoir STO/SS1 surporte|
-|Sens du câblage secteur|+KCIB|Entrée inférieure|
-||+KCIT|Entrée supérieure|
-||+KDOB|Entrée inférieure|
-||+KDOT|Entrée supérieure|
-|Plaque d’entrée des câbles|+KFXX|Avecpresse-étoupes standard|
-||+KFCP|Plaque vierge sans orifices (UL)|
-|Filtre de sortie|+MAXX|Aucun|
-||+MAC2|Common-mode Filter|
-||+MAU1|dU/dt Filter|
-||+MAU2|Filtre dU/dt et CM|
-|Options de refroid. par air|+OAXX|Normal|
-||+OAOF|Bride deprise à air de refroidissement|
-||+OABC|Refroidissementpar canal arrière|
-|Options de maintenance|+QAXX|Aucun|
-||+QALS|Sup. levagepour modulepuiss.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Dispositif d’entrée secteur</td><td>+GAXX<br>+GACO<br>+GAMS<br>+GACB</td><td>Aucun<br>Contacteur secteur et interrupteur<br>Interrupteur d’alimentation<br>Disjoncteur d’air ﬁxe</td></tr>
+<tr><td>Alimentation du dispositif de mise à la terre</td><td>+GCXX<br>+GCEP<br>+GCES</td><td>Aucun<br>Alimentation disp. mise terre<br>Interrupteur mise à la terre</td></tr>
+<tr><td>Commande réchauﬀage moteur</td><td>+IAXX<br>+IAMH</td><td>Aucun<br>Oui</td></tr>
+<tr><td>Réchauﬀage d’armoire</td><td>+IBXX<br>+IBCH</td><td>Aucun<br>Oui</td></tr>
+<tr><td>Commande de ventilateur moteur</td><td>+ICXX<br>+ICFC<br>+ICF1<br>+ICF2<br>+ICF3<br>+ICF4</td><td>Aucun<br>Commande de ventilateur moteur<br>Com./alim. vent. mot. 2,5-4 A<br>Com./alim. vent. mot. 4-6,3 A<br>Com./alim. vent. mot. 6,3-10 A<br>Com./alim. vent. mot. 10-16 A</td></tr>
+<tr><td>Commande de frein du moteur</td><td>+IDXX<br>+IDBC</td><td>Aucun<br>Commande de frein du moteur</td></tr>
+<tr><td>Alimentation de commande</td><td>+IFXX<br>+IFCS</td><td>Aucun<br>24 V CC</td></tr>
+<tr><td>Prise d’entretien</td><td>+IGXX<br>+IGS0<br>+IGS1<br>+IGS2</td><td>Aucun<br>Prise 230 V CA CEE 7/3<br>Prise 115 V CA, États-Unis<br>Prise 230 V CA, R.-U.</td></tr>
+<tr><td>Alim. tension auxiliaire</td><td>+IHAT<br>+IHAS</td><td>Transformateur de tension CA<br>Bornes d’alimentation CA</td></tr>
+<tr><td>Voyants lumineux de porte</td><td>+IIXX<br>+IICD</td><td>Aucun<br>Marche, prêt, défaillance</td></tr>
+<tr><td>Bouton d’arrêt d’urgence</td><td>+ILXX<br>+ILSS</td><td>Aucun<br>Poussoir STO/SS1 sur porte</td></tr>
+<tr><td>Sens du câblage secteur</td><td>+KCIB<br>+KCIT<br>+KDOB<br>+KDOT</td><td>Entrée inférieure<br>Entrée supérieure<br>Entrée inférieure<br>Entrée supérieure</td></tr>
+<tr><td>Plaque d’entrée des câbles</td><td>+KFXX<br>+KFCP</td><td>Avec presse-étoupes standard<br>Plaque vierge sans oriﬁces (UL)</td></tr>
+<tr><td>Filtre de sortie</td><td>+MAXX<br>+MAC2<br>+MAU1<br>+MAU2</td><td>Aucun<br>Common-mode Filter<br>dU/dt Filter<br>Filtre dU/dt et CM</td></tr>
+<tr><td>Options de refroid. par air</td><td>+OAXX<br>+OAOF<br>+OABC</td><td>Normal<br>Bride de prise à air de refroidissement<br>Refroidissement par canal arrière</td></tr>
+<tr><td>Options de maintenance</td><td>+QAXX<br>+QALS</td><td>Aucun<br>Sup. levage pour module puiss.</td></tr>
+</table>
+</div>
 
 **AM480047856372fr-000601**|© Copyright Danfoss Drives|2026.05
 

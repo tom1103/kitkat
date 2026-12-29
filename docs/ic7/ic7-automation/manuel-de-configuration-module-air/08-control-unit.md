@@ -30,12 +30,15 @@ l It is recommended to use shielded/twisted pair signal cables.
 
 **Table 22: Maximum Power Consumption of the Control Unit Components**
 
-|**Component**|**Power consumption [W]**|
-|---|---|
-|Control unit, including control panel|6|
-|Star coupler board|4|
-|I/O and Relay Option, 250 mA at 24 Vout|8|
-|Any other option board, 1 pcs|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Component</strong></th><th><strong>Power consumption [W]</strong></th></tr>
+<tr><td>Control unit, including control panel</td><td>6</td></tr>
+<tr><td>Star coupler board</td><td>4</td></tr>
+<tr><td>I/O and Relay Option, 250 mA at 24 Vout</td><td>8</td></tr>
+<tr><td>Any other option board, 1 pcs</td><td>4</td></tr>
+</table>
+</div>
 
 The system modules are controlled with the modular control unit. The control and I/O board circuits are DVC As circuits. The control unit and the system modules are connected via fiber optics. When 2 or more parallel system modules are used, a star coupler board is needed. The modular control unit provides an interface towards the customer's upper control system. The control unit includes 2 Ethernet ports for a fieldbus connection. Daisy chaining the fieldbus is supported for typical protocols, such as Modbus TCP and PROFINET RT. Additional functional extensions can be added to incorporate analog and digital inputs and outputs as well as other functionality such as temperature measurement or voltage measurement. A control panel is available for local control.
 
@@ -85,29 +88,35 @@ See more information on the option boards in the relevant installation guides an
 
 <span id="page-76"></span>
 
-|A|Status indicators (FAULT, WARN, READY)|B<br>Fieldbus indicators (ST, X1, X2) and Ethernet port<br>indicators (X0)|
-|---|---|---|
-|1|Control panel connector (X9)|2<br>Fiber optic link to power unit (X80)|
-|3|24 V DC supply (X62)|4<br>microSD card|
-|5|RTC battery holder|6<br>Ethernet port (X0)|
-|7|Ethernet port (X1)|8<br>Ethernet port (X2)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Status indicators (FAULT, WARN, READY)</td><td>B</td><td>Fieldbus indicators (ST, X1, X2) and Ethernet port indicators (X0)</td></tr>
+<tr><td>1</td><td>Control panel connector (X9)</td><td>2</td><td>Fiber optic link to power unit (X80)</td></tr>
+<tr><td>3</td><td>24 V DC supply (X62)</td><td>4</td><td>microSD card</td></tr>
+<tr><td>5</td><td>RTC battery holder</td><td>6</td><td>Ethernet port (X0)</td></tr>
+<tr><td>7</td><td>Ethernet port (X1)</td><td>8</td><td>Ethernet port (X2)</td></tr>
+</table>
+</div>
 
 ## 8.3 Definitions of the Indicator Lights on the Control Board
 
 **Table 23: Definitions of the Indicator Lights on the Control Board**
 
-|**Indicator name**|**Function (color)**|**Description**|
-|---|---|---|
-|Fault|On (red)|Fault active|
-|Warn|On (yellow)|Warning active|
-|Ready|On (white)|Ready for operation|
-||Blinking 1 Hz (white)|Power on, not ready|
-|Fault+Warn+Ready|Blinking (red + yellow + white)|Winking from an external application. Can be used for identifying where the<br>external application is wirelessly connected to.|
-|X0 link activity|Off|No link|
-||On (green)|Link OK, no data|
-||Blinking (green)|Link OK, data communication|
-|X0 link speed|Off|No link or 10 Mbps link|
-||On (orange)|100 Mbps link|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indicator name</strong></th><th><strong>Function (color)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Fault</td><td>On (red)</td><td>Fault active</td></tr>
+<tr><td>Warn</td><td>On (yellow)</td><td>Warning active</td></tr>
+<tr><td rowspan="2">Ready</td><td>On (white)</td><td>Ready for operation</td></tr>
+<tr><td>Blinking 1 Hz (white)</td><td>Power on, not ready</td></tr>
+<tr><td>Fault+Warn+Ready</td><td>Blinking (red + yellow + white)</td><td>Winking from an external application. Can be used for identifying where the external application is wirelessly connected to.</td></tr>
+<tr><td rowspan="3">X0 link activity</td><td>Off</td><td>No link</td></tr>
+<tr><td>On (green)</td><td>Link OK, no data</td></tr>
+<tr><td>Blinking (green)</td><td>Link OK, data communication</td></tr>
+<tr><td rowspan="2">X0 link speed</td><td>Off</td><td>No link or 10 Mbps link</td></tr>
+<tr><td>On (orange)</td><td>100 Mbps link</td></tr>
+</table>
+</div>
 
 For the description of the fieldbus indicators (ST, X1, X2), see the relevant application guide.
 
@@ -115,18 +124,21 @@ For the description of the fieldbus indicators (ST, X1, X2), see the relevant ap
 
 **Table 24: Control Board Connections**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X1|Ethernet port (used for fieldbus)|RJ45|
-|X2|Ethernet port (used for fieldbus)|RJ45|
-|X0|Ethernet port (used for the PC tool)|RJ45|
-|Micro SD|microSD card|Micro SD|
-|X62|24 V DC supply|2 x 3 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|X33 for inverter module|STO terminal|1 x 10 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|Option bus|Option bus (internal connection)|Custom|
-|X80|Fiber optic link to power unit or star coupler board|LC-duplex|
-|X9|Control panel terminal|iX Industrial|
-|RTC battery|RTC battery|Battery type:<br>l<br>Panasonic BR1632A (3 V +125 °C)<br>l<br>Jauch Quartz CR1632 (246335) (3 V, +85 °C)<br>l<br>Renata Batteries CR1632 (3 V, +85 °C)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X1</td><td>Ethernet port (used for fieldbus)</td><td>RJ45</td></tr>
+<tr><td>X2</td><td>Ethernet port (used for fieldbus)</td><td>RJ45</td></tr>
+<tr><td>X0</td><td>Ethernet port (used for the PC tool)</td><td>RJ45</td></tr>
+<tr><td>Micro SD</td><td>microSD card</td><td>Micro SD</td></tr>
+<tr><td>X62</td><td>24 V DC supply</td><td>2 x 3 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>X33 for inverter module</td><td>STO terminal</td><td>1 x 10 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>Option bus</td><td>Option bus (internal connection)</td><td>Custom</td></tr>
+<tr><td>X80</td><td>Fiber optic link to power unit or star coupler board</td><td>LC-duplex</td></tr>
+<tr><td>X9</td><td>Control panel terminal</td><td>iX Industrial</td></tr>
+<tr><td>RTC battery</td><td>RTC battery</td><td>Battery type:<br>• Panasonic BR1632A (3 V +125 °C)<br>• Jauch Quartz CR1632 (246335) (3 V, +85 °C)<br>• Renata Batteries CR1632 (3 V, +85 °C)</td></tr>
+</table>
+</div>
 
 <span id="page-77"></span>
 
@@ -136,40 +148,47 @@ For the description of the fieldbus indicators (ST, X1, X2), see the relevant ap
 
 **Table 25: STO Terminal Signals (X33) for the Inverter Module**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|41A<sup>(1)(1)</sup>|24 V|+ 24 V DC Output|
-|41B<sup>(1)</sup>|24 V|+ 24 V DC Output|
-|42|S.INA+|+ Safe Input Channel A|
-|43|S.INB+|+ Safe Input Channel B|
-|44|S.FB+|+ STO Feedback|
-|45A<sup>(1)</sup>|GND|0 V/GND|
-|45B<sup>(1)</sup>|GND|0 V/GND|
-|46|S.INA-|- Safe Input Channel A|
-|47|S.INB-|- Safe Input Channel B|
-|48|S.FB-|- STO Feedback|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>41A<sup>(1)(1)</sup></td><td>24 V</td><td>+ 24 V DC Output</td></tr>
+<tr><td>41B<sup>(1)</sup></td><td>24 V</td><td>+ 24 V DC Output</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ Safe Input Channel A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ Safe Input Channel B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ STO Feedback</td></tr>
+<tr><td>45A<sup>(1)</sup></td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>45B<sup>(1)</sup></td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>46</td><td>S.INA-</td><td>- Safe Input Channel A</td></tr>
+<tr><td>47</td><td>S.INB-</td><td>- Safe Input Channel B</td></tr>
+<tr><td>48</td><td>S.FB-</td><td>- STO Feedback</td></tr>
+</table>
+</div>
 
 _1) Terminals 41A, 41B, 45A, and 45B have double pins to make connections easier._
 
 **Table 26: 24 V DC Supply Signals (X62)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|101|+24 V input|Internal +24 V DC, 60 W control supply|
-|102|GND|Power supply ground|
-|61|+24 V external input|External +24 V DC control supply, maximum 10 A.<br>Must be fuse-protected.|
-|||Possible to daisy chain for multiple controllers.|
-|62|GND|Power supply ground|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>101</td><td>+24 V input</td><td>Internal +24 V DC, 60 W control supply</td></tr>
+<tr><td>102</td><td>GND</td><td>Power supply ground</td></tr>
+<tr><td>61</td><td>+24 V external input</td><td>External +24 V DC control supply, maximum 10 A.<br>Must be fuse-protected.<br>Possible to daisy chain for multiple controllers.</td></tr>
+<tr><td>62</td><td>GND</td><td>Power supply ground</td></tr>
+</table>
+</div>
 
 <span id="page-78"></span>
 
 **Table 26: 24 V DC Supply Signals (X62) -** (continued)
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|63|+24 V output|+24 V DC output for daisy chain, only available when the +24 V DC external input control|
-|||supply is used.|
-|64|GND|Power supply ground|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>63</td><td>+24 V output</td><td>+24 V DC output for daisy chain, only available when the +24 V DC external input control supply is used.</td></tr>
+<tr><td>64</td><td>GND</td><td>Power supply ground</td></tr>
+</table>
+</div>
 
 For the circuit diagrams of the control unit, see 10.3.13 <u>Wiring Diagrams of the +24 V Supply for the Control Unit.</u>
 
@@ -225,30 +244,36 @@ The star coupler board can be installed next to the control unit. The star coupl
 
 **Figure 69: Example Control Connection with a Star Coupler Board: 3 Power Units in Parallel**
 
-|1<br>Control board|2<br>Star coupler board|
-|---|---|
-|3<br>3 power units||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Control board</td><td>2</td><td>Star coupler board</td></tr>
+<tr><td>3</td><td>3 power units</td><td></td><td></td></tr>
+</table>
+</div>
 
 ## 8.6 Definitions of the Indicator Lights on the Star Coupler Board
 
 **Table 27: Definitions of the Indicator Lights on the Star Coupler Board**
 
-|**Indicator name**|**Function (color)**|**Description**|
-|---|---|---|
-|Configuration status|Off|During booting, until the software configuration is executed.|
-||Blinking 10 Hz<br>(green)|Software updating.|
-||On (green)|Board configuration succeeded and all port communication works as intended.|
-||On (red)|Board configuration failed or any port communication failed on startup or during<br>run.|
-|24 V power status|On (white)|Star coupler board is powered.<sup>(1)</sup>|
-|Power unit link status (X301–|Off|No link established.|
-|X316)|On (green)|Link established.|
-|Control link status|Off|No link established.|
-||On (green)|Link established.|
-|Ethernet speed|Off|No link or 10 Mbps link|
-||On (orange)|100 Mbps link|
-|Ethernet link activity|Off|No link|
-||On (green)|Link OK, no data|
-||Blinking (green)|Link OK, data communication|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indicator name</strong></th><th><strong>Function (color)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="4">Configuration status</td><td>Off</td><td>During booting, until the software configuration is executed.</td></tr>
+<tr><td>Blinking 10 Hz (green)</td><td>Software updating.</td></tr>
+<tr><td>On (green)</td><td>Board configuration succeeded and all port communication works as intended.</td></tr>
+<tr><td>On (red)</td><td>Board configuration failed or any port communication failed on startup or during run.</td></tr>
+<tr><td>24 V power status</td><td>On (white)</td><td>Star coupler board is powered.<sup>(1)</sup></td></tr>
+<tr><td rowspan="2">Power unit link status (X301– X316)</td><td>Off</td><td>No link established.</td></tr>
+<tr><td>On (green)</td><td>Link established.</td></tr>
+<tr><td rowspan="2">Control link status</td><td>Off</td><td>No link established.</td></tr>
+<tr><td>On (green)</td><td>Link established.</td></tr>
+<tr><td rowspan="2">Ethernet speed</td><td>Off</td><td>No link or 10 Mbps link</td></tr>
+<tr><td>On (orange)</td><td>100 Mbps link</td></tr>
+<tr><td rowspan="3">Ethernet link activity</td><td>Off</td><td>No link</td></tr>
+<tr><td>On (green)</td><td>Link OK, no data</td></tr>
+<tr><td>Blinking (green)</td><td>Link OK, data communication</td></tr>
+</table>
+</div>
 
 _1) If there is no software on the star coupler board or the software cannot be executed, the indicator light does not turn on._
 
@@ -258,19 +283,25 @@ _1) If there is no software on the star coupler board or the software cannot be 
 
 **Table 28: Star Coupler Board Connections**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X7|Ethernet port|RJ45|
-|X65|24 V DC supply|2 x spring force connector 2.5 mm<sup>2</sup>|
-|X90|Fiber optic link to control board|LC-duplex|
-|X301–X316|Fiber optic link to power unit|LC-duplex|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X7</td><td>Ethernet port</td><td>RJ45</td></tr>
+<tr><td>X65</td><td>24 V DC supply</td><td>2 x spring force connector 2.5 mm<sup>2</sup></td></tr>
+<tr><td>X90</td><td>Fiber optic link to control board</td><td>LC-duplex</td></tr>
+<tr><td>X301–X316</td><td>Fiber optic link to power unit</td><td>LC-duplex</td></tr>
+</table>
+</div>
 
 **Table 29: 24 V DC Supply Signals (X65)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|61|+24 V external input|External +24 V DC star coupler supply, maximum 10 A. Must be fuse-protected.|
-|62|GND|Power supply ground|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>61</td><td>+24 V external input</td><td>External +24 V DC star coupler supply, maximum 10 A. Must be fuse-protected.</td></tr>
+<tr><td>62</td><td>GND</td><td>Power supply ground</td></tr>
+</table>
+</div>
 
 ## 8.8 I/O and Relay Option (OC7C1) Connections
 
@@ -280,37 +311,42 @@ _1) If there is no software on the star coupler board or the software cannot be 
 
 **Table 30: I/O and Relay Option (OC7C1) Signals**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X13|I/O terminal|2 x 11 spring-force connector 0.2–1.5 mm<sup>2</sup>|
-|X51|Thermistor input|1 x 2 spring-force connector 0.25–2.5 mm<sup>2</sup>|
-|X101|Relay 1|1 x 3 spring-force connector 0.25–2.5 mm<sup>2</sup>|
-|X102|Relay 2|1 x 3 spring-force connector 0.25–2.5 mm<sup>2</sup>|
-|X103|Relay 3|1 x 2 spring-force connector 0.25–2.5 mm<sup>2</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X13</td><td>I/O terminal</td><td>2 x 11 spring-force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>X51</td><td>Thermistor input</td><td>1 x 2 spring-force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X101</td><td>Relay 1</td><td>1 x 3 spring-force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X102</td><td>Relay 2</td><td>1 x 3 spring-force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X103</td><td>Relay 3</td><td>1 x 2 spring-force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+</table>
+</div>
 
 <span id="page-82"></span>
 
 **Table 31: I/O Terminal Signals (X13)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|11|+24 Vout|Control voltage output.|
-|12|+24 Vout|24 V DC (-15...+20%)<br>Maximum current 200 mA<br>Short-circuit protected|
-|13|DI 1|Configurable digital input, galvanically isolated.|
-|14|DI 2|24 V DC, 0 < 5 V, 1 > 15 V.|
-|15|DI 3|Input load 7.5 mA constant current + 10 kΩresistive load, maximum pulse frequency 100 kHz.|
-|16|DI 4||
-|17|DI 5||
-|18|DI 6||
-|19|DGND|Digital input ground, not isolated by default.|
-|20|DGND|When using the internal +24 Voutsupply, connect the external jump wire between DGND and GND.<br>When using the external +24 V DC supply, remove the external jump wire between DGND and GND.|
-|21|DO 1|Configurable digital output.<sup>(1)</sup>|
-|22|DO 2|Push-pull 24 V/50 mA<br>Open collector (NPN/PNP) 48 V/50 mA<br>Short-circuit protected|
-|23|GND|I/O ground.|
-|24|GND|Ground for digital outputs, +10 V Ref, +24 Vout, analog inputs, and analog outputs.|
-|31|AO 1|Configurable analog output.<br>Voltage mode:<br>l<br>0...10 V<br>l<br>RL≥ 1 kΩ<br>l<br>Accuracy ≤ ± 0.5% of full scale<br>l<br>Short-circuit protected<br>Current mode:<br>l<br>0...20 mA<br>l<br>RL≤ 600Ω<br>l<br>Accuracy ≤ ± 0.5% of full scale|
-|||l<br>Short-circuit protected|
-|32|+10 V ref.|10 V (0...+3%), maximum current 10 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>11</td><td>+24 Vout</td><td rowspan="2">Control voltage output.<br>24 V DC (-15...+20%)<br>Maximum current 200 mA<br>Short-circuit protected</td></tr>
+<tr><td>12</td><td>+24 Vout</td></tr>
+<tr><td>13</td><td>DI 1</td><td rowspan="6">Configurable digital input, galvanically isolated.<br>24 V DC, 0 &lt; 5 V, 1 &gt; 15 V.<br>Input load 7.5 mA constant current + 10 kΩ resistive load, maximum pulse frequency 100 kHz.</td></tr>
+<tr><td>14</td><td>DI 2</td></tr>
+<tr><td>15</td><td>DI 3</td></tr>
+<tr><td>16</td><td>DI 4</td></tr>
+<tr><td>17</td><td>DI 5</td></tr>
+<tr><td>18</td><td>DI 6</td></tr>
+<tr><td>19</td><td>DGND</td><td rowspan="2">Digital input ground, not isolated by default.<br>When using the internal +24 Vout supply, connect the external jump wire between DGND and GND. When using the external +24 V DC supply, remove the external jump wire between DGND and GND.</td></tr>
+<tr><td>20</td><td>DGND</td></tr>
+<tr><td>21</td><td>DO 1</td><td rowspan="2">Configurable digital output.<sup>(1)</sup><br>Push-pull 24 V/50 mA<br>Open collector (NPN/PNP) 48 V/50 mA<br>Short-circuit protected</td></tr>
+<tr><td>22</td><td>DO 2</td></tr>
+<tr><td>23</td><td>GND</td><td rowspan="2">I/O ground.<br>Ground for digital outputs, +10 V Ref, +24 Vout, analog inputs, and analog outputs.</td></tr>
+<tr><td>24</td><td>GND</td></tr>
+<tr><td>31</td><td>AO 1</td><td>Configurable analog output.<br>Voltage mode:<br>• 0...10 V<br>• RL ≥ 1 kΩ<br>• Accuracy ≤ ± 0.5% of full scale<br>• Short-circuit protected<br>Current mode:<br>• 0...20 mA<br>• RL ≤ 600 Ω<br>• Accuracy ≤ ± 0.5% of full scale<br>• Short-circuit protected</td></tr>
+<tr><td>32</td><td>+10 V ref.</td><td>10 V (0...+3%), maximum current 10 mA</td></tr>
+</table>
+</div>
 
 <span id="page-83"></span>
 
@@ -336,10 +372,13 @@ _1) Digital outputs are not recommended for main circuit breaker control, use re
 
 **Table 32: Thermistor Input Signals (X51)**
 
-|**Terminal**|**Function**|**Description**|
-|---|---|---|
-|71|TI+|Thermistor input, galvanically isolated. Rtrip= 4 kΩ|
-|72|TI-||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>71</td><td>TI+</td><td rowspan="2">Thermistor input, galvanically isolated. Rtrip = 4 kΩ</td></tr>
+<tr><td>72</td><td>TI-</td></tr>
+</table>
+</div>
 
 **Table 33: Relay 1 Signals (X101)**
 
@@ -383,18 +422,21 @@ The analog inputs are protected in overvoltage conditions.
 
 **Table 36: Analog Input Types, Values, and Tolerances**
 
-|**Parameter**|**Value**|
-|---|---|
-|Measuring range: voltage mode|-10...+10 V|
-|Measuring range: current mode|-20...+20 mA|
-|Input impedance|Voltage mode ≈ 10 kΩ|
-||Current mode ≈ 200Ω|
-|Accuracy|0.5% of full scale|
-|Reaction time|0...90% step: < 1 ms|
-|Number of inputs|2|
-|Overvoltage limit|+15/-15 V|
-|Overcurrent limit|+32/-32 mA|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Measuring range: voltage mode</td><td>-10...+10 V</td></tr>
+<tr><td>Measuring range: current mode</td><td>-20...+20 mA</td></tr>
+<tr><td rowspan="2">Input impedance</td><td>Voltage mode ≈ 10 kΩ</td></tr>
+<tr><td>Current mode ≈ 200 Ω</td></tr>
+<tr><td>Accuracy</td><td>0.5% of full scale</td></tr>
+<tr><td>Reaction time</td><td>0...90% step: &lt; 1 ms</td></tr>
+<tr><td>Number of inputs</td><td>2</td></tr>
+<tr><td>Overvoltage limit</td><td>+15/-15 V</td></tr>
+<tr><td>Overcurrent limit</td><td>+32/-32 mA</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ### 8.9.2 Analog Outputs
 
@@ -404,13 +446,16 @@ The analog output is protected in overvoltage conditions.
 
 **Table 37: Analog Output Types and Values**
 
-|**Parameter**|**Value**|
-|---|---|
-|Output voltage range|0...10 V|
-|Output current range|0...20 mA|
-|Accuracy|0.5% of full scale|
-|Reaction time|0...90% step: <1 ms|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Output voltage range</td><td>0...10 V</td></tr>
+<tr><td>Output current range</td><td>0...20 mA</td></tr>
+<tr><td>Accuracy</td><td>0.5% of full scale</td></tr>
+<tr><td>Reaction time</td><td>0...90% step: &lt;1 ms</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 <span id="page-85"></span>
 
@@ -428,16 +473,18 @@ Digital inputs are overvoltage protected.
 
 **Table 38: Digital Inputs Logic Levels and Other Requirements**
 
-|**Parameter**|**Value**|
-|---|---|
-|Recommended operation voltage|0...24 V +20%/-10%|
-|Overvoltage limit|33 V|
-|Logic level|0 = VTL≤ 5 V|
-||1 = VTH≥ 15 V|
-|Input load|7.5 mA constant current and 10 kΩresistive load|
-|Reaction time|< 5 µs|
-|Maximum frequency|100 kHz|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Recommended operation voltage</td><td>0...24 V +20%/-10%</td></tr>
+<tr><td>Overvoltage limit</td><td>33 V</td></tr>
+<tr><td>Logic level</td><td>0 = VTL ≤ 5 V<br>1 = VTH ≥ 15 V</td></tr>
+<tr><td>Input load</td><td>7.5 mA constant current and 10 kΩ resistive load</td></tr>
+<tr><td>Reaction time</td><td>&lt; 5 µs</td></tr>
+<tr><td>Maximum frequency</td><td>100 kHz</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ### 8.9.4 Digital Outputs
 
@@ -449,15 +496,17 @@ The digital outputs are short-circuit protected.
 
 **Table 39: Digital Output Voltage and Current**
 
-|**Parameter**|**Value**|
-|---|---|
-|Output voltage|0 = max 2 V|
-||1 = min 20 V|
-|Rated current|±50 mA|
-|Overcurrent limit|±80 mA|
-|Maximum voltage when used as open collector output|48 V|
-|Maximum frequency|100 kHz|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Output voltage</td><td>0 = max 2 V<br>1 = min 20 V</td></tr>
+<tr><td>Rated current</td><td>±50 mA</td></tr>
+<tr><td>Overcurrent limit</td><td>±80 mA</td></tr>
+<tr><td>Maximum voltage when used as open collector output</td><td>48 V</td></tr>
+<tr><td>Maximum frequency</td><td>100 kHz</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 _1) Control unit power supply 24 V +20%/-10% and I_ load _max 50 mA_
 
@@ -467,15 +516,18 @@ The I/O and Relay Option has 3 relay outputs. Relay 1 and Relay 2 have NO and NC
 
 **Table 40: Relay Output Values**
 
-|**Parameter**|**Value**|
-|---|---|
-|Rated voltage|250 V AC|
-|Maximum switching voltage|400 V AC|
-|Rated current|8 A|
-|Breaking capacity maximum|2000 VA|
-|Operate time maximum|9 ms|
-|Release time maximum|5 ms|
-|DC breaking capacity|SeeFigure<br>72<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Rated voltage</td><td>250 V AC</td></tr>
+<tr><td>Maximum switching voltage</td><td>400 V AC</td></tr>
+<tr><td>Rated current</td><td>8 A</td></tr>
+<tr><td>Breaking capacity maximum</td><td>2000 VA</td></tr>
+<tr><td>Operate time maximum</td><td>9 ms</td></tr>
+<tr><td>Release time maximum</td><td>5 ms</td></tr>
+<tr><td>DC breaking capacity</td><td>See Figure 72.</td></tr>
+</table>
+</div>
 
 ![](_img/p0086-08.png){width=682px}
 
@@ -493,13 +545,16 @@ iC7 Series Air-cooled System Modules > Design Guide > Control Unit
 
 **Table 41: Analog Reference Voltage Output Values**
 
-|**Parameter**|**Value**|
-|---|---|
-|Nominal voltage|10 V|
-|Accuracy|-3...+3% of nominal voltage|
-|Maximum output current|10 mA|
-|Short-circuit current|13 mA|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Nominal voltage</td><td>10 V</td></tr>
+<tr><td>Accuracy</td><td>-3...+3% of nominal voltage</td></tr>
+<tr><td>Maximum output current</td><td>10 mA</td></tr>
+<tr><td>Short-circuit current</td><td>13 mA</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ### 8.9.7 24 V DC Voltage Output
 
@@ -507,13 +562,16 @@ The I/O and Relay Option contains 1 voltage output of 24 V DC.
 
 **Table 42: 24 V DC Voltage Output**
 
-|**Parameter**|**Value**|
-|---|---|
-|Nominal voltage|24 V|
-|Accuracy|-15...+20%|
-|Maximum output current|200 mA|
-|Short-circuit current|250 mA|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Nominal voltage</td><td>24 V</td></tr>
+<tr><td>Accuracy</td><td>-15...+20%</td></tr>
+<tr><td>Maximum output current</td><td>200 mA</td></tr>
+<tr><td>Short-circuit current</td><td>250 mA</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ### 8.9.8 Thermistor Input
 
@@ -521,10 +579,13 @@ The I/O and Relay Option contains 1 thermistor input. Thermistor input has basic
 
 **Table 43: Thermistor Input**
 
-|**Parameter**|**Value**|
-|---|---|
-|Electrical fast transient (EFT)|2 kV|
-|Sensor|Rtrip4.0 kΩ (PTC)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+<tr><td>Sensor</td><td>Rtrip 4.0 kΩ (PTC)</td></tr>
+</table>
+</div>
 
 ## 8.10 Assembling the Control Unit Mounting Plates
 
@@ -590,10 +651,13 @@ IMPORTANT: It is recommended to install Option Extender OC7F2 in the 2nd slot on
 
 <span id="page-90"></span>
 
-|1|Option connector|2<br>Option terminal cover|
-|---|---|---|
-|3|Option board|4<br>Fixing point at the top|
-|5|Fixing point at the middle|6<br>Fixing point at the bottom|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Option connector</td><td>2</td><td>Option terminal cover</td></tr>
+<tr><td>3</td><td>Option board</td><td>4</td><td>Fixing point at the top</td></tr>
+<tr><td>5</td><td>Fixing point at the middle</td><td>6</td><td>Fixing point at the bottom</td></tr>
+</table>
+</div>
 
 3. Use the screw to attach the board to the fixing point at the top.
 

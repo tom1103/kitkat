@@ -212,12 +212,14 @@ Verifique se os itens fornecidos e as informações na etiqueta do produto corre
 
 Figura **1: Exemplo de uma etiqueta de produto**
 
-|1|Código do tipo|2<br>Código (P/N) e número de série (S/N)|
-|---|---|---|
-|3|Valor nominal da potência|4<br>Tensão, frequência e corrente de entrada/saída|
-|5|Características nominais de proteção do gabinete|6<br>Tamanho do gabinete|
-||metálico||
-|7|Código 2D|8<br>Etiqueta do produto com tempo de descarga|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Código do tipo</td><td>2</td><td>Código (P/N) e número de série (S/N)</td></tr>
+<tr><td>3</td><td>Valor nominal da potência</td><td>4</td><td>Tensão, frequência e corrente de entrada/saída</td></tr>
+<tr><td>5</td><td>Características nominais de proteção do gabinete metálico</td><td>6</td><td>Tamanho do gabinete</td></tr>
+<tr><td>7</td><td>Código 2D</td><td>8</td><td>Etiqueta do produto com tempo de descarga</td></tr>
+</table>
+</div>
 
 ## 1.8 Instalação compatível com EMC
 

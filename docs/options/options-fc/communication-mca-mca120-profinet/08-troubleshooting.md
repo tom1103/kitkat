@@ -24,34 +24,43 @@ NOTE: Coasting, quick stop, and DC brake functions are active for logic 0.
 
 **Table 45: [0] Digital Input**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|No coast/DC brake/Q-stop|
-|1|0|No coast/DC brake/Q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 If [1] Serial communication is selected, commands are activated only when given via serial communicatio.
 
 **Table 46: [1] Serial Communication**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|No coast/DC brake/Q-stop|
-|1|0|Coast/DC brake/q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>Coast/DC brake/q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 If [2] Logic AND is selected, both signals must be activated to perform the function.
 
 **Table 47: [2] Logic AND**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|No coast/DC brake/Q-stop|
-|1|0|No coast/DC brake/Q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 <span id="page-108"></span>
 
@@ -59,12 +68,15 @@ If [3] Logic OR is selected, activation of 1 signal activates the function.
 
 **Table 48: [3] Logic OR**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|Coast/DC brake/Q-stop|
-|1|0|Coast/DC brake/Q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 The control mode affects the functions of parameter 8-53 Start Select and parameter 8-54 Reversing Select as follows:
 
@@ -72,162 +84,195 @@ If [0] Digital input is selected, the terminals control the start and reversing 
 
 **Table 49: [0] Digital Input**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Stop/Counterclockwise|
-|0|1|Stop/Counterclockwise|
-|1|0|Start/clockwise|
-|1|1|Start/clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>1</td><td>0</td><td>Start/clockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/clockwise</td></tr>
+</table>
+</div>
 
 If [1] Serial communication is selected, commands are activated only when given via serial communication.
 
 **Table 50: [1] Serial Communication**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Stop/Counterclockwise|
-|0|1|Start/Clockwise|
-|1|0|Stop/Counterclockwise|
-|1|1|Start/Clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Start/Clockwise</td></tr>
+<tr><td>1</td><td>0</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/Clockwise</td></tr>
+</table>
+</div>
 
 If [2] Logic AND is selected, both signals must be activated to perform the function.
 
 **Table 51: [2] Logic AND**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Stop/Counterclockwise|
-|0|1|Stop/Counterclockwise|
-|1|0|Stop/Counterclockwise|
-|1|1|Start/Clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>1</td><td>0</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/Clockwise</td></tr>
+</table>
+</div>
 
 If [3] Logic OR is selected, activation of 1 signal activates the function.
 
 **Table 52: [3] Logic OR**
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Stop/Counterclockwise|
-|0|1|Start/Clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/Counterclockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Start/Clockwise</td></tr>
+</table>
+</div>
 
 <span id="page-109"></span>
 
 **Table 52: [3] Logic OR -** (continued)
 
-|**Terminal**|**Bits 02/03/04**|**Function**|
-|---|---|---|
-|1|0|Start/Clockwise|
-|1|1|Start/Clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bits 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>1</td><td>0</td><td>Start/Clockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/Clockwise</td></tr>
+</table>
+</div>
 
 The control mode affects the functions of parameter 8-55 Setup Select and parameter 8-56 Preset Reference Selectas follows: If [0] Digital input is selected, the terminals control the setup and preset reference functions.
 
 **Table 53: [0] Digital Input**
 
-|**Terminal**||**Bits 00/0**|**1, 13/14**|**Function**|
-|---|---|---|---|---|
-|**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset ref. setup number**|
-|0|0|0|0|1|
-|0|0|0|1|1|
-|0|0|1|0|1|
-|0|0|1|1|1|
-|0|1|0|0|2|
-|0|1|0|1|2|
-|0|1|1|0|2|
-|0|1|1|1|2|
-|1|0|0|0|3|
-|1|0|0|1|3|
-|1|0|1|0|3|
-|1|0|1|1|3|
-|1|1|0|0|4|
-|1|1|0|1|4|
-|1|1|1|0|4|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bits 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Preset ref. setup number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 If [1] Serial Communication is selected, commands are activated only when given via serial communication.
 
 **Table 54: [1] Serial Communication**
 
-|**Terminal**||**Bits 00/0**|**1, 13/14**|**Function**|
-|---|---|---|---|---|
-|**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset ref. setup number**|
-|0|0|0|0|1|
-|0|0|0|1|2|
-|0|0|1|0|3|
-|0|0|1|1|4|
-|0|1|0|0|1|
-|0|1|0|1|2|
-|0|1|1|0|3|
-|0|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bits 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Preset ref. setup number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 <span id="page-110"></span>
 
 **Table 54: [1] Serial Communication -** (continued)
 
-|**Terminal**||**Bits 00/**|**01, 13/14**|**Function**|
-|---|---|---|---|---|
-|1|0|0|0|1|
-|1|0|0|1|2|
-|1|0|1|0|3|
-|1|0|1|1|4|
-|1|1|0|0|1|
-|1|1|0|1|2|
-|1|1|1|0|3|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bits 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 If [2] Logic AND is selected, both signals must be activated to perform the function.
 
 **Table 55: [2] Logic AND**
 
-|**Terminal**||**Bits 00/0**|**1, 13/14**|**Function**|
-|---|---|---|---|---|
-|**MSB**|**LSB**|**MSB**|**LSB**|**Preset ref. setup number**|
-|0|0|0|0|1|
-|0|0|0|1|1|
-|0|0|1|0|1|
-|0|0|1|1|1|
-|0|1|0|0|1|
-|0|1|0|1|2|
-|0|1|1|0|1|
-|0|1|1|1|2|
-|1|0|0|0|1|
-|1|0|0|1|1|
-|1|0|1|0|3|
-|1|0|1|1|3|
-|1|1|0|0|1|
-|1|1|0|1|2|
-|1|1|1|0|3|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bits 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>MSB</strong></td><td><strong>LSB</strong></td><td><strong>MSB</strong></td><td><strong>LSB</strong></td><td><strong>Preset ref. setup number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 If [3] Logic OR is selected, activation of 1 signal activates the function.
 
 **Table 56: [3] Logic OR**
 
-|**Terminal**||**Bits 00/01,**|**13/14**|**Function**|
-|---|---|---|---|---|
-|**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset ref. setup number**|
-|0|0|0|0|1|
-|0|0|0|1|2|
-|0|0|1|0|3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bits 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Preset ref. setup number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+</table>
+</div>
 
 <span id="page-111"></span>
 
 **Table 56: [3] Logic OR -** (continued)
 
-|**Terminal**||**Bits 00/**|**01, 13/14**|**Function**|
-|---|---|---|---|---|
-|0|0|1|1|4|
-|0|1|0|0|2|
-|0|1|0|1|2|
-|0|1|1|0|4|
-|0|1|1|1|4|
-|1|0|0|0|3|
-|1|0|0|1|4|
-|1|0|1|0|3|
-|1|0|1|1|4|
-|1|1|0|0|4|
-|1|1|0|1|2|
-|1|1|1|0|4|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bits 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 ## 8.2 Warnings and Alarms
 
@@ -267,117 +312,132 @@ PROFINET alarm words and warning words are shown on the drive display in hex for
 
 **Table 57: Parameter 16-90 Alarm Word**
 
-|**Bit (hex)**|**Unit diagnose bit**|**Alarm word (Parameter 16-90**<br>**Alarm Word)**|**Alarm number**|
-|---|---|---|---|
-|00000001|48|Brake check|28|
-|00000002|49|Power card overtemperature|69|
-|00000004|50|Ground fault|14|
-|00000008|51|Control card overtemperature|65|
-|00000010|52|Control word timeout|18|
-|00000020|53|Overcurrent|13|
-|00000040|54|Torque limit|12|
-|00000080|55|Motor thermistor overtempera-<br>ture|11|
-|00000100|40|Motor ETR overtemperature|10|
-|00000200|41|Inverter overloaded|9|
-|00000400|42|DC-link undervoltage|8|
-|00000800|43|DC-link overvoltage|7|
-|00001000|44|Short circuit|16|
-|00004000|46|Mains phase loss|4|
-|00008000|47|AMA not OK|52|
-|00010000|32|Live zero error|2|
-|00020000|33|Internal fault|38|
-|00040000|34|Brake overload|26|
-|00080000|35|Motor phase U is missing|30|
-|00100000|36|Motor phase V is missing|31|
-|00200000|37|Motor phase W is missing|32|
-|00400000|38|Fieldbus comm. fault|34|
-|00800000|39|24 V supply fault|47|
-|01000000|24|Mains failure|36|
-|04000000|26|Brake resistor short circuit|25|
-|08000000|27|Brake chopper fault|27|
-|10000000|28|Option change|67|
-|20000000|29|Drive initialization|80|
-|80000000|31|Mechanical brake low|63|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Unit diagnose bit</strong></th><th><strong>Alarm word (Parameter 16-90 Alarm Word)</strong></th><th><strong>Alarm number</strong></th></tr>
+<tr><td>00000001</td><td>48</td><td>Brake check</td><td>28</td></tr>
+<tr><td>00000002</td><td>49</td><td>Power card overtemperature</td><td>69</td></tr>
+<tr><td>00000004</td><td>50</td><td>Ground fault</td><td>14</td></tr>
+<tr><td>00000008</td><td>51</td><td>Control card overtemperature</td><td>65</td></tr>
+<tr><td>00000010</td><td>52</td><td>Control word timeout</td><td>18</td></tr>
+<tr><td>00000020</td><td>53</td><td>Overcurrent</td><td>13</td></tr>
+<tr><td>00000040</td><td>54</td><td>Torque limit</td><td>12</td></tr>
+<tr><td>00000080</td><td>55</td><td>Motor thermistor overtempera-ture</td><td>11</td></tr>
+<tr><td>00000100</td><td>40</td><td>Motor ETR overtemperature</td><td>10</td></tr>
+<tr><td>00000200</td><td>41</td><td>Inverter overloaded</td><td>9</td></tr>
+<tr><td>00000400</td><td>42</td><td>DC-link undervoltage</td><td>8</td></tr>
+<tr><td>00000800</td><td>43</td><td>DC-link overvoltage</td><td>7</td></tr>
+<tr><td>00001000</td><td>44</td><td>Short circuit</td><td>16</td></tr>
+<tr><td>00004000</td><td>46</td><td>Mains phase loss</td><td>4</td></tr>
+<tr><td>00008000</td><td>47</td><td>AMA not OK</td><td>52</td></tr>
+<tr><td>00010000</td><td>32</td><td>Live zero error</td><td>2</td></tr>
+<tr><td>00020000</td><td>33</td><td>Internal fault</td><td>38</td></tr>
+<tr><td>00040000</td><td>34</td><td>Brake overload</td><td>26</td></tr>
+<tr><td>00080000</td><td>35</td><td>Motor phase U is missing</td><td>30</td></tr>
+<tr><td>00100000</td><td>36</td><td>Motor phase V is missing</td><td>31</td></tr>
+<tr><td>00200000</td><td>37</td><td>Motor phase W is missing</td><td>32</td></tr>
+<tr><td>00400000</td><td>38</td><td>Fieldbus comm. fault</td><td>34</td></tr>
+<tr><td>00800000</td><td>39</td><td>24 V supply fault</td><td>47</td></tr>
+<tr><td>01000000</td><td>24</td><td>Mains failure</td><td>36</td></tr>
+<tr><td>04000000</td><td>26</td><td>Brake resistor short circuit</td><td>25</td></tr>
+<tr><td>08000000</td><td>27</td><td>Brake chopper fault</td><td>27</td></tr>
+<tr><td>10000000</td><td>28</td><td>Option change</td><td>67</td></tr>
+<tr><td>20000000</td><td>29</td><td>Drive initialization</td><td>80</td></tr>
+<tr><td>80000000</td><td>31</td><td>Mechanical brake low</td><td>63</td></tr>
+</table>
+</div>
 
 <span id="page-113"></span>
 
 **Table 58: Parameter 16-92 Warning Word**
 
-|**Bit (hex)**|**Unit diagnose bit**|**Warning word (Parameter**<br>**16-92 Warning Word)**|**Alarm number**|
-|---|---|---|---|
-|00000001|112|Brake check|28|
-|00000002|113|Power card overtemperature|69|
-|00000004|114|Ground fault|14|
-|00000008|115|Control card|65|
-|00000010|116|Control word timeout|18|
-|00000020|117|Overcurrent|13|
-|00000040|118|Torque limit|12|
-|00000080|119|Motor thermistor overtempera-<br>ture|11|
-|00000100|104|Motor ETR overtemperature|10|
-|00000200|105|Inverter overloaded|9|
-|00000400|106|DC-link undervoltage|8|
-|00000800|107|DC-link overvoltage|7|
-|00004000|110|Mains phase loss|4|
-|00008000|111|No motor|3|
-|00010000|96|Live zero error|2|
-|00040000|98|Brake overload|26|
-|00080000|99|Brake resistor short circuit|25|
-|00100000|100|Brake chopper fault|27|
-|00400000|102|Fieldbus comm. fault|34|
-|00800000|103|24 V supply fault|47|
-|01000000|88|Mains failure|36|
-|02000000|89|Current limit|59|
-|10000000|92|Encoder loss|61|
-|40000000|94|Unused|-|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Unit diagnose bit</strong></th><th><strong>Warning word (Parameter 16-92 Warning Word)</strong></th><th><strong>Alarm number</strong></th></tr>
+<tr><td>00000001</td><td>112</td><td>Brake check</td><td>28</td></tr>
+<tr><td>00000002</td><td>113</td><td>Power card overtemperature</td><td>69</td></tr>
+<tr><td>00000004</td><td>114</td><td>Ground fault</td><td>14</td></tr>
+<tr><td>00000008</td><td>115</td><td>Control card</td><td>65</td></tr>
+<tr><td>00000010</td><td>116</td><td>Control word timeout</td><td>18</td></tr>
+<tr><td>00000020</td><td>117</td><td>Overcurrent</td><td>13</td></tr>
+<tr><td>00000040</td><td>118</td><td>Torque limit</td><td>12</td></tr>
+<tr><td>00000080</td><td>119</td><td>Motor thermistor overtempera-ture</td><td>11</td></tr>
+<tr><td>00000100</td><td>104</td><td>Motor ETR overtemperature</td><td>10</td></tr>
+<tr><td>00000200</td><td>105</td><td>Inverter overloaded</td><td>9</td></tr>
+<tr><td>00000400</td><td>106</td><td>DC-link undervoltage</td><td>8</td></tr>
+<tr><td>00000800</td><td>107</td><td>DC-link overvoltage</td><td>7</td></tr>
+<tr><td>00004000</td><td>110</td><td>Mains phase loss</td><td>4</td></tr>
+<tr><td>00008000</td><td>111</td><td>No motor</td><td>3</td></tr>
+<tr><td>00010000</td><td>96</td><td>Live zero error</td><td>2</td></tr>
+<tr><td>00040000</td><td>98</td><td>Brake overload</td><td>26</td></tr>
+<tr><td>00080000</td><td>99</td><td>Brake resistor short circuit</td><td>25</td></tr>
+<tr><td>00100000</td><td>100</td><td>Brake chopper fault</td><td>27</td></tr>
+<tr><td>00400000</td><td>102</td><td>Fieldbus comm. fault</td><td>34</td></tr>
+<tr><td>00800000</td><td>103</td><td>24 V supply fault</td><td>47</td></tr>
+<tr><td>01000000</td><td>88</td><td>Mains failure</td><td>36</td></tr>
+<tr><td>02000000</td><td>89</td><td>Current limit</td><td>59</td></tr>
+<tr><td>10000000</td><td>92</td><td>Encoder loss</td><td>61</td></tr>
+<tr><td>40000000</td><td>94</td><td>Unused</td><td>-</td></tr>
+</table>
+</div>
 
 **Table 59: Parameter 9-53 PROFIBUS Warning Word**
 
-|**Bit (hex)**|**Unit diagnose bit**|**PROFIBUS warning word (parameter 9-53**<br>**PROFIBUS Warning Word)**|
-|---|---|---|
-|00000001|160|Connection with DP-master is not OK.|
-|00000002|161|Unused|
-|00000004|162|FDL (fieldbus data link layer) is not OK.|
-|00000008|163|Clear data command received.|
-|00000010|164|Actual value is not updated.|
-|00000020|165|Baud rate search.|
-|00000040|166|PROFIBUS ASIC is not transmitting.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Unit diagnose bit</strong></th><th><strong>PROFIBUS warning word (parameter 9-53 PROFIBUS Warning Word)</strong></th></tr>
+<tr><td>00000001</td><td>160</td><td>Connection with DP-master is not OK.</td></tr>
+<tr><td>00000002</td><td>161</td><td>Unused</td></tr>
+<tr><td>00000004</td><td>162</td><td>FDL (fieldbus data link layer) is not OK.</td></tr>
+<tr><td>00000008</td><td>163</td><td>Clear data command received.</td></tr>
+<tr><td>00000010</td><td>164</td><td>Actual value is not updated.</td></tr>
+<tr><td>00000020</td><td>165</td><td>Baud rate search.</td></tr>
+<tr><td>00000040</td><td>166</td><td>PROFIBUS ASIC is not transmitting.</td></tr>
+</table>
+</div>
 
 <span id="page-114"></span>
 
 **Table 59: Parameter 9-53 PROFIBUS Warning Word -** (continued)
 
-|**Bit (hex)**|**Unit diagnose bit**|**PROFIBUS warning word (parameter 9-53**<br>**PROFIBUS Warning Word)**|
-|---|---|---|
-|00000080|167|Initializing of PROFIBUS is not OK.|
-|00000100|152|Drive is tripped.|
-|00000200|153|Internal CAN error.|
-|00000400|154|Wrong configuration data from PLC.|
-|00000800|155|Wrong ID sent by PLC.|
-|00001000|156|Internal fault occurred.|
-|00002000|157|Not configured.|
-|00004000|158|Timeout active.|
-|00008000|159|Warning 34 active.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Unit diagnose bit</strong></th><th><strong>PROFIBUS warning word (parameter 9-53 PROFIBUS Warning Word)</strong></th></tr>
+<tr><td>00000080</td><td>167</td><td>Initializing of PROFIBUS is not OK.</td></tr>
+<tr><td>00000100</td><td>152</td><td>Drive is tripped.</td></tr>
+<tr><td>00000200</td><td>153</td><td>Internal CAN error.</td></tr>
+<tr><td>00000400</td><td>154</td><td>Wrong configuration data from PLC.</td></tr>
+<tr><td>00000800</td><td>155</td><td>Wrong ID sent by PLC.</td></tr>
+<tr><td>00001000</td><td>156</td><td>Internal fault occurred.</td></tr>
+<tr><td>00002000</td><td>157</td><td>Not configured.</td></tr>
+<tr><td>00004000</td><td>158</td><td>Timeout active.</td></tr>
+<tr><td>00008000</td><td>159</td><td>Warning 34 active.</td></tr>
+</table>
+</div>
 
 **Table 60: Parameter 16-84 Comm. Option STW**
 
-|**Bit (Hex)**|**Comm. option STW (parameter 16-84Â Comm. Option STW)**|
-|---|---|
-|00000001|Parameterization OK|
-|00000002|Configuration OK|
-|00000004|Clearmode active|
-|00000008|Baud rate search|
-|00000010|Waiting for parameterization|
-|00000020|Waiting for configuration|
-|00000040|In data exchange|
-|00000080|Not used|
-|00000100|Not used|
-|00000200|Not used|
-|00000400|Not used|
-|00000800|MCL2/1 connected|
-|00001000|MCL2/2 connected|
-|00002000|MCL2/3 connected|
-|00004000|Data transport active|
-|00008000|Not used|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (Hex)</strong></th><th><strong>Comm. option STW (parameter 16-84Â Comm. Option STW)</strong></th></tr>
+<tr><td>00000001</td><td>Parameterization OK</td></tr>
+<tr><td>00000002</td><td>Configuration OK</td></tr>
+<tr><td>00000004</td><td>Clearmode active</td></tr>
+<tr><td>00000008</td><td>Baud rate search</td></tr>
+<tr><td>00000010</td><td>Waiting for parameterization</td></tr>
+<tr><td>00000020</td><td>Waiting for configuration</td></tr>
+<tr><td>00000040</td><td>In data exchange</td></tr>
+<tr><td>00000080</td><td>Not used</td></tr>
+<tr><td>00000100</td><td>Not used</td></tr>
+<tr><td>00000200</td><td>Not used</td></tr>
+<tr><td>00000400</td><td>Not used</td></tr>
+<tr><td>00000800</td><td>MCL2/1 connected</td></tr>
+<tr><td>00001000</td><td>MCL2/2 connected</td></tr>
+<tr><td>00002000</td><td>MCL2/3 connected</td></tr>
+<tr><td>00004000</td><td>Data transport active</td></tr>
+<tr><td>00008000</td><td>Not used</td></tr>
+</table>
+</div>
 
 <span id="page-115"></span>
 
@@ -385,32 +445,35 @@ PROFINET alarm words and warning words are shown on the drive display in hex for
 
 **Table 61: Description of Alarm Word, Warning Word, and Extended Status Word**
 
-|**Bit**|**Hex**|**Dec**|**Alarm word**<br>**(parameter**<br>**16-90 Alarm**<br>**Word)**|**Alarm word**<br>**2 (parameter**<br>**16-91 Alarm**<br>**Word 2)**|**Warning word**<br>**(parameter**<br>**16-92 Warning**<br>**Word)**|**Warning word**<br>**2 (parameter**<br>**16-93 Warning**<br>**Word 2)**|**Extended status**<br>**word (parame-**<br>**ter 16-94 Ext.**<br>**Status Word)**|
-|---|---|---|---|---|---|---|---|
-|0|00000001|1|Brake check|ServiceTrip,<br>Read/Write|Brake check|–|Ramping|
-|1|00000002|2|Pwr. card temp|ServiceTrip, (re-<br>served)|Pwr. card temp|–|AMA tuning|
-|2|00000004|4|Ground fault|ServiceTrip,<br>Typecode/Spare<br>part|Ground fault|–|Start CW/CCW|
-|3|00000008|8|Ctrl. card temp|ServiceTrip, (re-<br>served)|Ctrl. card temp|–|Slow down|
-|4|00000010|16|Ctrl. word TO|ServiceTrip, (re-<br>served)|Ctrl. word TO|–|Catch up|
-|5|00000020|32|Overcurrent|–|Overcurrent|–|Feedback high|
-|6|00000040|64|Torque limit|–|Torque limit|–|Feedback low|
-|7|00000080|128|Motor Th. over|–|Motor Th. over|–|Output current<br>high|
-|8|00000100|256|Motor ETR over|–|Motor ETR over|–|Output current<br>low|
-|9|00000200|512|Inverter overld.|–|Inverter overld.|–|Output freq.<br>high|
-|10|00000400|1024|DC undervolt|–|DC undervolt|–|Output freq. low|
-|11|00000800|2048|DC overvolt|–|DC overvolt|–|Brake check OK|
-|12|00001000|4096|Short circuit|–|DC voltage low|–|Braking max|
-|13|00002000|8192|Inrush fault|–|DC voltage high|–|Braking|
-|14|00004000|16384|Mains ph. loss|–|Mains ph. loss|–|Out of speed<br>range|
-|15|00008000|32768|AMA not OK|–|No motor|–|OVC active|
-|16|00010000|65536|Live zero error|–|Live zero error|–|AC brake|
-|17|00020000|131072|Internal fault|KTY error|10 V low|KTY Warn|Password time-<br>lock|
-|18|00040000|262144|Brake overload|Fans error|Brake overload|Fans warn|Password pro-<br>tection|
-|19|00080000|524288|U phase loss|ECB error|Brake resistor|ECB Warn|–|
-|20|00100000|1048576|V phase loss|–|Brake IGBT|–|–|
-|21|00200000|2097152|W phase loss|–|Speed limit|–|–|
-|22|00400000|4194304|Fieldbus fault|–|Fieldbus fault|–|Unused|
-|23|00800000|8388608|24 V supply low|–|24 V supply low|–|Unused|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hex</strong></th><th><strong>Dec</strong></th><th><strong>Alarm word (parameter 16-90 Alarm Word)</strong></th><th><strong>Alarm word</strong><br><strong>2 (parameter 16-91 Alarm Word 2)</strong></th><th><strong>Warning word (parameter 16-92 Warning Word)</strong></th><th><strong>Warning word 2 (parameter 16-93 Warning Word 2)</strong></th><th><strong>Extended status word (parame-ter 16-94 Ext. Status Word)</strong></th></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Brake check</td><td>ServiceTrip, Read/Write</td><td>Brake check</td><td>–</td><td>Ramping</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>Pwr. card temp</td><td>ServiceTrip, (re-served)</td><td>Pwr. card temp</td><td>–</td><td>AMA tuning</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Ground fault</td><td>ServiceTrip, Typecode/Spare part</td><td>Ground fault</td><td>–</td><td>Start CW/CCW</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Ctrl. card temp</td><td>ServiceTrip, (re-served)</td><td>Ctrl. card temp</td><td>–</td><td>Slow down</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Ctrl. word TO</td><td>ServiceTrip, (re-served)</td><td>Ctrl. word TO</td><td>–</td><td>Catch up</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Overcurrent</td><td>–</td><td>Overcurrent</td><td>–</td><td>Feedback high</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Torque limit</td><td>–</td><td>Torque limit</td><td>–</td><td>Feedback low</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Motor Th. over</td><td>–</td><td>Motor Th. over</td><td>–</td><td>Output current high</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Motor ETR over</td><td>–</td><td>Motor ETR over</td><td>–</td><td>Output current low</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Inverter overld.</td><td>–</td><td>Inverter overld.</td><td>–</td><td>Output freq. high</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>DC undervolt</td><td>–</td><td>DC undervolt</td><td>–</td><td>Output freq. low</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>DC overvolt</td><td>–</td><td>DC overvolt</td><td>–</td><td>Brake check OK</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Short circuit</td><td>–</td><td>DC voltage low</td><td>–</td><td>Braking max</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>Inrush fault</td><td>–</td><td>DC voltage high</td><td>–</td><td>Braking</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Mains ph. loss</td><td>–</td><td>Mains ph. loss</td><td>–</td><td>Out of speed range</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>AMA not OK</td><td>–</td><td>No motor</td><td>–</td><td>OVC active</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>Live zero error</td><td>–</td><td>Live zero error</td><td>–</td><td>AC brake</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>Internal fault</td><td>KTY error</td><td>10 V low</td><td>KTY Warn</td><td>Password time-lock</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>Brake overload</td><td>Fans error</td><td>Brake overload</td><td>Fans warn</td><td>Password pro-tection</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>U phase loss</td><td>ECB error</td><td>Brake resistor</td><td>ECB Warn</td><td>–</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>V phase loss</td><td>–</td><td>Brake IGBT</td><td>–</td><td>–</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>W phase loss</td><td>–</td><td>Speed limit</td><td>–</td><td>–</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>Fieldbus fault</td><td>–</td><td>Fieldbus fault</td><td>–</td><td>Unused</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>24 V supply low</td><td>–</td><td>24 V supply low</td><td>–</td><td>Unused</td></tr>
+</table>
+</div>
 
 ![](_img/p0115-04.png){width=720px}
 
@@ -418,16 +481,19 @@ PROFINET alarm words and warning words are shown on the drive display in hex for
 
 **Table 61: Description of Alarm Word, Warning Word, and Extended Status Word -** (continued)
 
-|**Bit**|**Hex**|**Dec**|**Alarm word**<br>**(parameter**<br>**16-90 Alarm**<br>**Word)**|**Alarm word**<br>**2 (parameter**<br>**16-91 Alarm**<br>**Word 2)**|**Warning word**<br>**(parameter**<br>**16-92 Warning**<br>**Word)**|**Warning word**<br>**2 (parameter**<br>**16-93 Warning**<br>**Word 2)**|**Extended status**<br>**word (parame-**<br>**ter 16-94 Ext.**<br>**Status Word)**|
-|---|---|---|---|---|---|---|---|
-|24|01000000|16777216|Mains failure|–|Mains failure|–|Unused|
-|25|02000000|33554432|1.8 V supply low|–|Current limit|–|Unused|
-|26|04000000|67108864|Brake resistor|–|Low temp|–|Unused|
-|27|08000000|134217728|Brake IGBT|–|Voltage limit|–|Unused|
-|28|10000000|268435456|Option change|–|Encoder loss|–|Unused|
-|29|20000000|536870912|Drive initialized|–|Output freq. lim.|–|Unused|
-|30|40000000|1073741824|Safe stop (A68)|PTC 1 Safe stop<br>(A71)|Safe stop (W68)|PTC 1 Safe stop<br>(W71)|Unused|
-|31|80000000|2147483648|Mech. brake low|Dangerous fail-<br>ure (A72)|Extended status<br>word|–|Unused|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hex</strong></th><th><strong>Dec</strong></th><th><strong>Alarm word (parameter 16-90 Alarm Word)</strong></th><th><strong>Alarm word</strong><br><strong>2 (parameter 16-91 Alarm Word 2)</strong></th><th><strong>Warning word (parameter 16-92 Warning Word)</strong></th><th><strong>Warning word 2 (parameter 16-93 Warning Word 2)</strong></th><th><strong>Extended status word (parame-ter 16-94 Ext. Status Word)</strong></th></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Mains failure</td><td>–</td><td>Mains failure</td><td>–</td><td>Unused</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>1.8 V supply low</td><td>–</td><td>Current limit</td><td>–</td><td>Unused</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>Brake resistor</td><td>–</td><td>Low temp</td><td>–</td><td>Unused</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>Brake IGBT</td><td>–</td><td>Voltage limit</td><td>–</td><td>Unused</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>Option change</td><td>–</td><td>Encoder loss</td><td>–</td><td>Unused</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Drive initialized</td><td>–</td><td>Output freq. lim.</td><td>–</td><td>Unused</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>Safe stop (A68)</td><td>PTC 1 Safe stop (A71)</td><td>Safe stop (W68)</td><td>PTC 1 Safe stop (W71)</td><td>Unused</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>Mech. brake low</td><td>Dangerous fail-ure (A72)</td><td>Extended status word</td><td>–</td><td>Unused</td></tr>
+</table>
+</div>
 
 The alarm words, warning words and extended status words can be read out via serial bus or optional fieldbus for diagnosis. See also parameter 16-94 Ext. Status Word.
 
@@ -435,116 +501,128 @@ The alarm words, warning words and extended status words can be read out via ser
 
 **Table 62: Alarm/Warning Code List**
 
-|**Number**|**Description**|**Warning**|**Alarm/trip**|**Alarm/triplock**|**Parameter**<br>**reference**|
-|---|---|---|---|---|---|
-|1|10 V low|X||||
-|2|Live zero error|(X)|(X)||Parameter6-01<br>Live Zero Timeout<br>Function|
-|3|No motor|(X)|||Parameter1-80<br>Function at Stop|
-|4|Mains phase loss|(X)|(X)|(X)|Parameter14-12<br>Function at Mains<br>Imbalance|
-|5|DC link voltage high|X||||
-|6|DC link voltage low|X||||
-|7|DC overvoltage|X|X|||
-|8|DC undervoltage|X|X|||
-|9|Inverter overloaded|X|X|||
-|10|Motor overtempera-<br>ture|(X)|(X)||Parameter1-90<br>Motor Thermal<br>Protection|
-|11|Motor thermistor<br>overtemperature|(X)|(X)||Parameter1-90<br>Motor Thermal<br>Protection|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Description</strong></th><th><strong>Warning</strong></th><th><strong>Alarm/trip</strong></th><th><strong>Alarm/triplock</strong></th><th><strong>Parameter reference</strong></th></tr>
+<tr><td>1</td><td>10 V low</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td>Live zero error</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 6-01<br>Live Zero Timeout Function</td></tr>
+<tr><td>3</td><td>No motor</td><td>(X)</td><td></td><td></td><td>Parameter 1-80 Function at Stop</td></tr>
+<tr><td>4</td><td>Mains phase loss</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Parameter 14-12 Function at Mains Imbalance</td></tr>
+<tr><td>5</td><td>DC link voltage high</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>DC link voltage low</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td>DC overvoltage</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>8</td><td>DC undervoltage</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>9</td><td>Inverter overloaded</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>10</td><td>Motor overtempera-ture</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 1-90 Motor Thermal Protection</td></tr>
+<tr><td>11</td><td>Motor thermistor overtemperature</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 1-90 Motor Thermal Protection</td></tr>
+</table>
+</div>
 
 ![](_img/p0116-07.png){width=701px}
 
 <span id="page-117"></span>
 
-|**Number**|**Description**|**Warning**|**Alarm/trip**|**Alarm/triplock**|**Parameter**<br>**reference**|
-|---|---|---|---|---|---|
-|12|Torque limit|X|X|||
-|13|Overcurrent|X|X|X||
-|14|Earth fault|X|X|X||
-|15|Hardware mismatch||X|X||
-|16|Short circuit||X|X||
-|17|Control word time-<br>out|(X)|(X)||Parameter8-04<br>Control Word<br>Timeout Function|
-|22|Hoist mech. brake|||||
-|23|Internal fan fault|X||||
-|24|External fan fault|X|||Parameter14-53 Fan<br>Monitor|
-|25|Brake resistor short-<br>circuited|X||||
-|26|Brake resistor power<br>limit|(X)|(X)||Parameter2-13<br>Brake Power<br>Monitoring|
-|27|Brake chopper<br>short-circuited|X|X|||
-|28|Brake check|(X)|(X)||Parameter2-15<br>Brake Check|
-|29|Heat sink temp|X|X|X||
-|30|Motor phase U miss-<br>ing|(X)|(X)|(X)|Parameter4-58<br>Missing Motor Phase<br>Function|
-|31|Motor phase V miss-<br>ing|(X)|(X)|(X)|Parameter4-58<br>Missing Motor Phase<br>Function|
-|32|Motor phase W<br>missing|(X)|(X)|(X)|Parameter4-58<br>Missing Motor Phase<br>Function|
-|33|Inrush fault||X|X||
-|34|Fieldbus communi-<br>cation fault|X|X|||
-|36|Mains failure|X|X|||
-|38|Internal fault||X|X||
-|39|Heat sink sensor||X|X||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Description</strong></th><th><strong>Warning</strong></th><th><strong>Alarm/trip</strong></th><th><strong>Alarm/triplock</strong></th><th><strong>Parameter reference</strong></th></tr>
+<tr><td>12</td><td>Torque limit</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>13</td><td>Overcurrent</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>14</td><td>Earth fault</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>15</td><td>Hardware mismatch</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>16</td><td>Short circuit</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>17</td><td>Control word time-out</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 8-04 Control Word Timeout Function</td></tr>
+<tr><td>22</td><td>Hoist mech. brake</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>23</td><td>Internal fan fault</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>24</td><td>External fan fault</td><td>X</td><td></td><td></td><td>Parameter 14-53 Fan Monitor</td></tr>
+<tr><td>25</td><td>Brake resistor short-circuited</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>26</td><td>Brake resistor power limit</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 2-13 Brake Power Monitoring</td></tr>
+<tr><td>27</td><td>Brake chopper short-circuited</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>28</td><td>Brake check</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 2-15 Brake Check</td></tr>
+<tr><td>29</td><td>Heat sink temp</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>30</td><td>Motor phase U miss-ing</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Parameter 4-58 Missing Motor Phase Function</td></tr>
+<tr><td>31</td><td>Motor phase V miss-ing</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Parameter 4-58 Missing Motor Phase Function</td></tr>
+<tr><td>32</td><td>Motor phase W missing</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Parameter 4-58 Missing Motor Phase Function</td></tr>
+<tr><td>33</td><td>Inrush fault</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>34</td><td>Fieldbus communi-cation fault</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>36</td><td>Mains failure</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>38</td><td>Internal fault</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>39</td><td>Heat sink sensor</td><td></td><td>X</td><td>X</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-118"></span>
 
-|**Number**|**Description**|**Warning**|**Alarm/trip**|**Alarm/triplock**|**Parameter**<br>**reference**|
-|---|---|---|---|---|---|
-|40|Overload of digital<br>output terminal 27|(X)|||Parameter5-00<br>Digital I/O Mode,<br>parameter 5-01<br>Terminal 27 Mode|
-|41|Overload of digital<br>output terminal 29|(X)|||Parameter5-00<br>Digital I/O Mode,<br>parameter 5-02<br>Terminal 29 Mode|
-|42|Overload of digital<br>output on X30/6|(X)|||Parameter5-32<br>Term X30/6 Digi Out<br>(MCB 101)|
-|42|Overload of digital<br>output on X30/7|(X)|||Parameter5-33<br>Term X30/7 Digi Out<br>(MCB 101)|
-|46|Pwr. card supply||X|X||
-|47|24 V supply low|X|X|X||
-|48|1.8 V supply low||X|X||
-|49|Speed limit|X||||
-|50|AMA calibration<br>failed||X|||
-|51|AMA check Unom<br>and Inom||X|||
-|52|AMA low Inom||X|||
-|53|AMA motor too big||X|||
-|54|AMA motor too<br>small||X|||
-|55|AMA parameter out<br>of range||X|||
-|56|AMA interrupted by<br>user||X|||
-|57|AMA timeout||X|||
-|58|AMA internal fault|X|X|||
-|59|Current limit|X||||
-|61|Tracking error|(X)|(X)||Parameter4-30<br>Motor Feedback<br>Loss Function|
-|62|Output frequency at<br>maximum limit|X||||
-|63|Mechanical brake||(X)||Parameter2-20|
-||low||||Release Brake<br>Current|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Description</strong></th><th><strong>Warning</strong></th><th><strong>Alarm/trip</strong></th><th><strong>Alarm/triplock</strong></th><th><strong>Parameter reference</strong></th></tr>
+<tr><td>40</td><td>Overload of digital output terminal 27</td><td>(X)</td><td></td><td></td><td>Parameter 5-00 Digital I/O Mode, parameter 5-01 Terminal 27 Mode</td></tr>
+<tr><td>41</td><td>Overload of digital output terminal 29</td><td>(X)</td><td></td><td></td><td>Parameter 5-00 Digital I/O Mode, parameter 5-02 Terminal 29 Mode</td></tr>
+<tr><td>42</td><td>Overload of digital output on X30/6</td><td>(X)</td><td></td><td></td><td>Parameter 5-32 Term X30/6 Digi Out (MCB 101)</td></tr>
+<tr><td>42</td><td>Overload of digital output on X30/7</td><td>(X)</td><td></td><td></td><td>Parameter 5-33 Term X30/7 Digi Out (MCB 101)</td></tr>
+<tr><td>46</td><td>Pwr. card supply</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>47</td><td>24 V supply low</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>48</td><td>1.8 V supply low</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>49</td><td>Speed limit</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>50</td><td>AMA calibration failed</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>51</td><td>AMA check U nom and I nom</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>52</td><td>AMA low I nom</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>53</td><td>AMA motor too big</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>54</td><td>AMA motor too small</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>55</td><td>AMA parameter out of range</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>56</td><td>AMA interrupted by user</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>57</td><td>AMA timeout</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>58</td><td>AMA internal fault</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>59</td><td>Current limit</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>61</td><td>Tracking error</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 4-30 Motor Feedback Loss Function</td></tr>
+<tr><td>62</td><td>Output frequency at maximum limit</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>63</td><td>Mechanical brake low</td><td></td><td>(X)</td><td></td><td>Parameter 2-20 Release Brake Current</td></tr>
+</table>
+</div>
 
 <span id="page-119"></span>
 
-|**Number**|**Description**|**Warning**|**Alarm/trip**|**Alarm/triplock**|**Parameter**<br>**reference**|
-|---|---|---|---|---|---|
-|64|Voltage limit|X||||
-|65|Control board<br>overtemperature|X|X|X||
-|66|Heat sink tempera-<br>ture low|X||||
-|67|Option configura-<br>tion has changed||X|||
-|68|Safe stop|(X)|(X)<sup>(1)(1)</sup>||Parameter5-19<br>Terminal 37 Safe|
-||||||Stop|
-|69|Pwr. card temp||X|X||
-|70|Illegal FC configura-<br>tion|||X||
-|71|PTC 1 safe stop|X|X<sup>(1)</sup>||Parameter5-19<br>Terminal 37 Safe<br>Stop|
-|72|Dangerous failure|||X<sup>(1)</sup>|Parameter5-19<br>Terminal 37 Safe<br>Stop|
-|73|Safe stop auto<br>restart|||||
-|77|Reduced power<br>mode|X|||Parameter14-59<br>Actual Number of<br>Inverter Units|
-|79|Illegal PS config||X|X||
-|80|The drive initialized<br>to default value||X|||
-|81|CSIV corrupt|||||
-|82|CSIV parameter error|||||
-|85|Profibus/Profisafe er-<br>ror|||||
-|90|Encoder loss|(X)|(X)||Parameter17-61<br>Feedback Signal<br>Monitoring|
-|91|Analog input 54<br>wrong settings|||X|S202|
-|100-199|See Operating In-<br>structions for MCO<br>305|||||
-|243|Brake IGBT|X|X|||
-|244|Heat sink temp|X|X|X||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Description</strong></th><th><strong>Warning</strong></th><th><strong>Alarm/trip</strong></th><th><strong>Alarm/triplock</strong></th><th><strong>Parameter reference</strong></th></tr>
+<tr><td>64</td><td>Voltage limit</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>65</td><td>Control board overtemperature</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+<tr><td>66</td><td>Heat sink tempera-ture low</td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>67</td><td>Option configura-tion has changed</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>68</td><td>Safe stop</td><td>(X)</td><td>(X)<sup>(1)(1)</sup></td><td></td><td>Parameter 5-19 Terminal 37 Safe Stop</td></tr>
+<tr><td>69</td><td>Pwr. card temp</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>70</td><td>Illegal FC configura-tion</td><td></td><td></td><td>X</td><td></td></tr>
+<tr><td>71</td><td>PTC 1 safe stop</td><td>X</td><td>X<sup>(1)</sup></td><td></td><td>Parameter 5-19 Terminal 37 Safe Stop</td></tr>
+<tr><td>72</td><td>Dangerous failure</td><td></td><td></td><td>X<sup>(1)</sup></td><td>Parameter 5-19 Terminal 37 Safe Stop</td></tr>
+<tr><td>73</td><td>Safe stop auto restart</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>77</td><td>Reduced power mode</td><td>X</td><td></td><td></td><td>Parameter 14-59 Actual Number of Inverter Units</td></tr>
+<tr><td>79</td><td>Illegal PS config</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>80</td><td>The drive initialized to default value</td><td></td><td>X</td><td></td><td></td></tr>
+<tr><td>81</td><td>CSIV corrupt</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>82</td><td>CSIV parameter error</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>85</td><td>Profibus/Profisafe er-ror</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>90</td><td>Encoder loss</td><td>(X)</td><td>(X)</td><td></td><td>Parameter 17-61 Feedback Signal Monitoring</td></tr>
+<tr><td>91</td><td>Analog input 54 wrong settings</td><td></td><td></td><td>X</td><td>S202</td></tr>
+<tr><td>100-199</td><td>See Operating In-structions for MCO 305</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>243</td><td>Brake IGBT</td><td>X</td><td>X</td><td></td><td></td></tr>
+<tr><td>244</td><td>Heat sink temp</td><td>X</td><td>X</td><td>X</td><td></td></tr>
+</table>
+</div>
 
 ![](_img/p0119-03.png){width=720px}
 
 <span id="page-120"></span>
 
-|**Number**|**Description**|**Warning**|**Alarm/trip**|**Alarm/triplock**|**Parameter**<br>**reference**|
-|---|---|---|---|---|---|
-|245|Heat sink sensor||X|X||
-|246|Pwr.card supply||X|X||
-|247|Pwr.card temp||X|X||
-|248|Illegal PS config||X|X||
-|250|New spare part|||X|Parameter14-23|
-||||||Typecode Setting|
-|251|New type code||X|X||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Description</strong></th><th><strong>Warning</strong></th><th><strong>Alarm/trip</strong></th><th><strong>Alarm/triplock</strong></th><th><strong>Parameter reference</strong></th></tr>
+<tr><td>245</td><td>Heat sink sensor</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>246</td><td>Pwr.card supply</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>247</td><td>Pwr.card temp</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>248</td><td>Illegal PS config</td><td></td><td>X</td><td>X</td><td></td></tr>
+<tr><td>250</td><td>New spare part</td><td></td><td></td><td>X</td><td>Parameter 14-23 Typecode Setting</td></tr>
+<tr><td>251</td><td>New type code</td><td></td><td>X</td><td>X</td><td></td></tr>
+</table>
+</div>
 
 _1) Cannot be auto reset via parameter_ 14-20 Reset Mode _._
 
@@ -558,10 +636,13 @@ A trip lock occurs when an alarm has been issued and there is a risk of damage t
 
 **Table 63: LED Indication**
 
-|Warning|Yellow|
-|---|---|
-|Alarm|Flashing red|
-|Trip lock|Yellow and red|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Warning</td><td>Yellow</td></tr>
+<tr><td>Alarm</td><td>Flashing red</td></tr>
+<tr><td>Trip lock</td><td>Yellow and red</td></tr>
+</table>
+</div>
 
 ## 8.7 LED Status
 
@@ -569,11 +650,14 @@ The VLT® PROFINET MCA 120 has 3 bicolored LEDs that allow a fast and detailed d
 
 **Table 64: LED Label**
 
-|**LED label**|**Description**|
-|---|---|
-|MS|Module status, reflects the activity on the PROFINET.|
-|NS1|Network status 1, reflects the activity on port 1.|
-|NS2|Network status 2, reflects the activity on port 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>MS</td><td>Module status, reflects the activity on the PROFINET.</td></tr>
+<tr><td>NS1</td><td>Network status 1, reflects the activity on port 1.</td></tr>
+<tr><td>NS2</td><td>Network status 2, reflects the activity on port 2.</td></tr>
+</table>
+</div>
 
 <span id="page-121"></span>
 
@@ -583,27 +667,31 @@ The VLT® PROFINET MCA 120 has 3 bicolored LEDs that allow a fast and detailed d
 
 **Table 65: MS: Module Status**
 
-|**State**|**LED**|
-|---|---|
-|No IP address assigned.|Off|
-|No communication to the|Green|
-|PROFINET module. The mod-<br>ule is waiting for a configuration<br>telegram from the controller.||
-|I/O AR established|Solid green|
-|Supervisor AR established, No I/|Green|
-|O AR||
-|Internal error|Red|
-|Wink|Yellow|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th></tr>
+<tr><td>No IP address assigned.</td><td></td><td>Off</td></tr>
+<tr><td>No communication to the PROFINET module. The mod-ule is waiting for a configuration telegram from the controller.</td><td></td><td>Green</td></tr>
+<tr><td>I/O AR established</td><td></td><td>Solid green</td></tr>
+<tr><td>Supervisor AR established, No I/O AR</td><td></td><td>Green</td></tr>
+<tr><td>Internal error</td><td></td><td>Red</td></tr>
+<tr><td>Wink</td><td></td><td>Yellow</td></tr>
+</table>
+</div>
 
 **Table 66: NS1 + NS2: Network Status (1 per Port)**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Power off|||No power or no link on the cor-<br>responding port.|
-|Power on||Solid red|IP address conflict.|
-|||Green|Waiting for configuration|
-|Running||Green|In data exchange mode.|
-|||Red|Wrong configuration|
-|Data exchange||Yellow|No increment in "in Octets"<br>counter of corresponding port<br>in the last 60 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Power off</td><td></td><td></td><td>No power or no link on the cor-responding port.</td></tr>
+<tr><td rowspan="2">Power on</td><td></td><td>Solid red</td><td>IP address conflict.</td></tr>
+<tr><td></td><td>Green</td><td>Waiting for configuration</td></tr>
+<tr><td rowspan="2">Running</td><td></td><td>Green</td><td>In data exchange mode.</td></tr>
+<tr><td></td><td>Red</td><td>Wrong configuration</td></tr>
+<tr><td>Data exchange</td><td></td><td>Yellow</td><td>No increment in "in Octets" counter of corresponding port in the last 60 s.</td></tr>
+</table>
+</div>
 
 During normal operation, the MS and at least 1 NS LED shows a constant green light.
 

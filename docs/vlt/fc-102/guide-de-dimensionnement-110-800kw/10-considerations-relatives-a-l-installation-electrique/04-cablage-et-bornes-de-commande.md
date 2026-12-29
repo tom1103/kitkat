@@ -4,12 +4,15 @@ Les câbles de commande doivent être blindés et le blindage doit être relié 
 
 ![](../_img/p0163-05.png){width=289px}
 
-|1|Les câbles de commande et de communication série<br>doivent être installés à l'aide d'étriers de serrage aux deux<br>extrémités afin d'assurer le meilleur contact électrique<br>possible.|
-|---|---|
-|2|Ne pas utiliser des extrémités de câble torsadées (queues<br>de cochon), car elles augmentent l'impédance du blindage<br>aux fréquences élevées.|
-|3|Si le potentiel de la terre entre le variateur et le PLC est<br>différent, du bruit électrique peut se produire et nuire à<br>l'ensemble du système. Installer un câble d'égalisation à<br>côté du câble de commande. Section min. du câble :<br>16 mm² (6 AWG).|
-|4|En présence de câbles de commande longs, des boucles<br>de mise à la terre de 50/60 Hz sont possibles. Relier l'une<br>des extrémités du blindage à la terre via un condensateur<br>100 nF (fils courts).|
-|5|Lorsque des câbles de communication série sont utilisés,<br>éliminer les courants de bruit à basse fréquence entre les<br>deux variateurs en connectant une extrémité du blindage<br>à la borne 61. Cette borne est reliée à la terre via une<br>liaison RC interne. Utiliser une paire torsadée afin de<br>réduire l'interférence mode différentiel entre les<br>conducteurs.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Les câbles de commande et de communication série doivent être installés à l'aide d'étriers de serrage aux deux extrémités aﬁn d'assurer le meilleur contact électrique possible.</td></tr>
+<tr><td>2</td><td>Ne pas utiliser des extrémités de câble torsadées (queues de cochon), car elles augmentent l'impédance du blindage aux fréquences élevées.</td></tr>
+<tr><td>3</td><td>Si le potentiel de la terre entre le variateur et le PLC est diﬀérent, du bruit électrique peut se produire et nuire à l'ensemble du système. Installer un câble d'égalisation à côté du câble de commande. Section min. du câble :<br>16 mm² (6 AWG).</td></tr>
+<tr><td>4</td><td>En présence de câbles de commande longs, des boucles de mise à la terre de 50/60 Hz sont possibles. Relier l'une des extrémités du blindage à la terre via un condensateur 100 nF (ﬁls courts).</td></tr>
+<tr><td>5</td><td>Lorsque des câbles de communication série sont utilisés, éliminer les courants de bruit à basse fréquence entre les deux variateurs en connectant une extrémité du blindage à la borne 61. Cette borne est reliée à la terre via une liaison RC interne. Utiliser une paire torsadée aﬁn de réduire l'interférence mode diﬀérentiel entre les conducteurs.</td></tr>
+</table>
+</div>
 
 **Illustration 10.4 Exemples de mise à la terre**
 
@@ -47,11 +50,14 @@ L’Illustration 10.6 présente les connecteurs de variateur amovibles. Les fonc
 
 **Illustration 10.7 Numéros des bornes situés sur les connecteurs**
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|61|–|–|Filtre RC intégré pour<br>la connexion du<br>blindage de câble en<br>cas de problèmes de<br>CEM.|
-|68 (+)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|Interface RS485. Un<br>commutateur (BUS<br>TER.) est prévu sur la|
-|69 (-)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|carte de commande<br>pour la résistance de<br>terminaison du bus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>61</td><td>–</td><td>–</td><td>Filtre RC intégré pour la connexion du blindage de câble en cas de problèmes de CEM.</td></tr>
+<tr><td>68 (+)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td><td rowspan="2">Interface RS485. Un commutateur (BUS TER.) est prévu sur la carte de commande pour la résistance de terminaison du bus.</td></tr>
+<tr><td>69 (-)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 10.5 Descriptions des bornes de communication série**
 
@@ -73,15 +79,18 @@ L’Illustration 10.6 présente les connecteurs de variateur amovibles. Les fonc
 
 - Bornes sur un équipement intégré en option. Voir les instructions fournies avec l’équipement optionnel.
 
-||||13) et la borne 37.<br>Cela permet au<br>variateur de<br>fonctionner avec les<br>valeurs de program-<br>mation par défaut.|**Borne**||**Paramètre**||**Réglage**<br>**par défaut**||**Description**||
-|---|---|---|---|---|---|---|---|---|---|---|---|
+|13) et la borne 37.<br>Cela permet au<br>variateur de<br>fonctionner avec les<br>valeurs de program-<br>mation par défaut.|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
+|---|---|---|---|---|
 
 ![](../_img/p0165-04.png){width=294px}
 
-|**Borne**|**Paramètre**|**Réglage**<br>**par défaut**|**Description**|
-|---|---|---|---|
-|01, 02, 03|Paramétre 5-40<br>Function Relay<br>[0]|[0] Inactif|Sortie relais RT. Pour<br>tension CA ou CC et<br>des charges résistives|
-|04, 05, 06|Paramétre 5-40<br>Function Relay<br>[1]|[0] Inactif|ou inductives.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>01, 02, 03</td><td>Paramétre 5-40 Function Relay [0]</td><td>[0] Inactif</td><td rowspan="2">Sortie relais RT. Pour tension CA ou CC et des charges résistives ou inductives.</td></tr>
+<tr><td>04, 05, 06</td><td>Paramétre 5-40 Function Relay [1]</td><td>[0] Inactif</td></tr>
+</table>
+</div>
 
 **Tableau 10.6 Descriptions des bornes d’entrée/sortie digitale**
 

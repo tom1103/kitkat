@@ -152,40 +152,46 @@ C2: For commercial installations, only when installed by professionals C3: For i
 
 ## Key specifications (continued)
 
-|**Power options**||
-|---|---|
-|Mains input variants|Fused disconnect and circuit breaker|
-|Output filters (integrated)|Common-mode filter|
-|Output filters<sup>4]</sup>(external)|dU/dt filters,  sine-wave filters|
-|**Functional extension options**||
-|General Purpose I/O OC7C0|General purpose I/O extension<br>board (3xDI, 2xDO, 2xAI, 1xAO,<br>temperature measurement)|
-|Relay Option OC7R0|Relay I/O extension board, with 3<br>relays (2 NO/NC , 1 NO up to 250 V<br>AC/2 A)|
-|Temperature Measurement<br>OC7T0 <sup>4]</sup>|Temperature measurement<br>extension board with 5 sensor<br>inputs, Pt100, Pt1000, Ni1000, and<br>KTY81|
-|Temperature and Analog I/O<br>OC7T2<sup>4]</sup>|Temperature measurement and<br>analog I/O option board<br>(3 x AI, 3 x AO,  3 sensor inputs)|
-|**Fieldbus options (embedded)**||
-|Ethernet control board <sup>4]</sup>|Modbus TCP, BACnet IP, EtherNet/IP,<br>PROFINET RT, EtherCAT|
-|Serial standard, B5S board|Modbus RTU, BACnet MSTP|
-|Other protocols|MQTT|
-|**Ease-of-use**||
-|Control panel||
-|– Display|2.8” graphical, 9 line, greyscale,<br>high resolution|
-|– Buttons|“Undo”, “on-board manual”,<br>Drive/Bypass (HOA) etc.<br>Tactile feedback buttons for<br>operation, local/remote control<br>(HOA) and easy navigation|
-|Commissioning|Guided setup and setup assistant|
-|Parameter backup and restore||
-|Event log|Clear fault and warning messages|
-|Commissioning tools|MyDrive® Insight*|
-|Engineering tools|MyDrive® Harmonics, MyDrive®<br>Select, MyDrive® Energy|
-|Easy cable installation|–  Pluggable terminals for units up to<br>22 kW (30 hp).<br>–  Increased wire bend space for<br>customer power connections<br>–  I/O connections consistent with<br>frequency converter, front and<br>center on bypass control shelf|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Power options</strong></th><th></th></tr>
+<tr><td>Mains input variants</td><td>Fused disconnect and circuit breaker</td></tr>
+<tr><td>Output ﬁlters (integrated)</td><td>Common-mode ﬁlter</td></tr>
+<tr><td>Output ﬁlters <sup>4]</sup> (external)</td><td>dU/dt ﬁlters, sine-wave ﬁlters</td></tr>
+<tr><td><strong>Functional extension options</strong></td><td></td></tr>
+<tr><td>General Purpose I/O OC7C0</td><td>General purpose I/O extension board (3xDI, 2xDO, 2xAI, 1xAO, temperature measurement)</td></tr>
+<tr><td>Relay Option OC7R0</td><td>Relay I/O extension board, with 3 relays (2 NO/NC , 1 NO up to 250 V AC/2 A)</td></tr>
+<tr><td>Temperature Measurement<br>OC7T0 <sup>4]</sup></td><td>Temperature measurement extension board with 5 sensor inputs, Pt100, Pt1000, Ni1000, and KTY81</td></tr>
+<tr><td>Temperature and Analog I/O OC7T2 <sup>4]</sup></td><td>Temperature measurement and analog I/O option board<br>(3 x AI, 3 x AO, 3 sensor inputs)</td></tr>
+<tr><td><strong>Fieldbus options (embedded)</strong></td><td></td></tr>
+<tr><td>Ethernet control board <sup>4]</sup></td><td>Modbus TCP, BACnet IP, EtherNet/IP, PROFINET RT, EtherCAT</td></tr>
+<tr><td>Serial standard, B5S board</td><td>Modbus RTU, BACnet MSTP</td></tr>
+<tr><td>Other protocols</td><td>MQTT</td></tr>
+<tr><td><strong>Ease-of-use</strong></td><td></td></tr>
+<tr><td>Control panel</td><td></td></tr>
+<tr><td>– Display</td><td>2.8” graphical, 9 line, greyscale, high resolution</td></tr>
+<tr><td>– Buttons</td><td>“Undo”, “on-board manual”, Drive/Bypass (HOA) etc.<br>Tactile feedback buttons for operation, local/remote control (HOA) and easy navigation</td></tr>
+<tr><td>Commissioning</td><td>Guided setup and setup assistant</td></tr>
+<tr><td>Parameter backup and restore</td><td></td></tr>
+<tr><td>Event log</td><td>Clear fault and warning messages</td></tr>
+<tr><td>Commissioning tools</td><td>MyDrive® Insight*</td></tr>
+<tr><td>Engineering tools</td><td>MyDrive® Harmonics, MyDrive® Select, MyDrive® Energy</td></tr>
+<tr><td>Easy cable installation</td><td>– Pluggable terminals for units up to 22 kW (30 hp).<br>– Increased wire bend space for customer power connections<br>– I/O connections consistent with frequency converter, front and center on bypass control shelf</td></tr>
+</table>
+</div>
 
-|**Dedicated HVAC features**||
-|---|---|
-|Fire mode protection|Basic and advanced fire mode<br>protection|
-|Cooling tower optimization|Algorithm built-in|
-|Enthalpy|Wet bulb temp and dew point<br>conversion|
-|Reference (set-point)|Feedback, range|
-|PID loops|x 3 (internal, dampers, valve<br>actuators)|
-|Condition-based monitoring|Stator windings, load envelope,<br>vibration, and cavitation detection|
-|Energy|kWh counter, RunHours, kW|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Dedicated HVAC features</strong></th><th></th></tr>
+<tr><td>Fire mode protection</td><td>Basic and advanced ﬁre mode protection</td></tr>
+<tr><td>Cooling tower optimization</td><td>Algorithm built-in</td></tr>
+<tr><td>Enthalpy</td><td>Wet bulb temp and dew point conversion</td></tr>
+<tr><td>Reference (set-point)</td><td>Feedback, range</td></tr>
+<tr><td>PID loops</td><td>x 3 (internal, dampers, valve actuators)</td></tr>
+<tr><td>Condition-based monitoring</td><td>Stator windings, load envelope, vibration, and cavitation detection</td></tr>
+<tr><td>Energy</td><td>kWh counter, RunHours, kW</td></tr>
+</table>
+</div>
 
 **AM563740496455en-010102** | © Copyright Danfoss Drives | 2026.09
 

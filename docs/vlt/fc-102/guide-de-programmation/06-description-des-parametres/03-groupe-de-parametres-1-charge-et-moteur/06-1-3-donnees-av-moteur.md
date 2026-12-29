@@ -18,10 +18,13 @@ Une manière simple de vérifier la somme des valeurs X1 + Xh consiste à divise
 
 ### 1-30 Résistance stator (Rs)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,0140 à 140,0000 Ohm|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,0140 à 140,0000 Ohm</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Régler la valeur de la résistance du stator phase au commun. Saisir la valeur de la fiche technique du moteur ou effectuer une AMA sur un moteur froid.
 
@@ -35,10 +38,13 @@ La valeur du paramètre est mise à jour après chaque étalonnage de couple si 
 
 ### 1-31 Résistance rotor (Rr)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,0100 à 100,0000 Ohm|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,0100 à 100,0000 Ohm</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -54,10 +60,13 @@ Régler la valeur de la résistance du rotor Rr afin d’améliorer la performan
 
 ### 1-33 Réactance fuite stator (X1)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,0400 à 400,0000 Ohm|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,0400 à 400,0000 Ohm</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -77,14 +86,20 @@ La valeur du paramètre est mise à jour après chaque étalonnage de couple si 
 
 ### 1-34 Réactance de fuite rotor (X2)
 
-|Valeur par défaut :<br>Dépend de la taille|Type de paramètre :|Plage, 0,0400 à 400,0000 Ohm|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,0400 à 400,0000 Ohm</td></tr>
+</table>
+</div>
 
 <span id="page-96"></span>
 
-|Process :|Tous les process|Indice de conversion :|-4|
-|---|---|---|---|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -104,10 +119,13 @@ La valeur du paramètre est mise à jour après chaque étalonnage de couple si 
 
 ### 1-35 Réactance principale (Xh)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 1,0000 à 10000,0000<br>[Ohm]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-4|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1,0000 à 10000,0000 [Ohm]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-4</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -131,16 +149,22 @@ La valeur du paramètre est mise à jour après chaque étalonnage de couple si 
 
 ### 1-36 Résistance perte de fer (Rfe)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 10000,000 Ohm|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 10000,000 Ohm</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0096-24.png){width=701px}
 
 <span id="page-97"></span>
 
-|Type de données :<br>Uint32|Changement pendant<br>l’exploitation :|Faux|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -150,10 +174,13 @@ Saisir la valeur de la résistance de perte de fer équivalente (RFe) pour compe
 
 ### 1-37 Inductance axe d (Ld)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,001 à 1000,0 mH|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-6|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,001 à 1000,0 mH</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-6</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Saisir l’inductance de l’axe direct moteur PM de la phase au point commun. Celle-ci se trouve sur la fiche technique des moteurs à magnétisation permanente. Si seules les données phase à phase sont disponibles, diviser la valeur phase à phase par 2 pour obtenir la valeur de la phase au commun (point de début). Il est aussi possible de mesurer la valeur avec un inductancemètre, qui tient également compte de l’inductance du câble. Diviser la valeur mesurée par 2 et saisir le résultat. Ce paramètre est uniquement actif lorsque le paramètre 1-10 Construction moteur est réglé sur [1] PM, SPM non saillant (moteur à magnétisation permanente) ou [5] Sync. Reluctance. Pour une sélection avec une décimale, utiliser ce paramètre. Pour une sélection avec trois décimales, utiliser le paramètre 30-80 d-axis Inductance (Ld).
 
@@ -163,19 +190,25 @@ La valeur du paramètre est mise à jour après chaque étalonnage de couple si 
 
 ### 1-38 Inductance axe q (Lq)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,001 à 1000 mH|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-6|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,001 à 1000 mH</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-6</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Régler la valeur d’inductance de l’axe q. Voir la fiche technique du moteur.
 
 ### 1-39 Pôles moteur
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 2 à 255|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 2 à 255</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -185,10 +218,13 @@ Saisir le nombre de pôles du moteur. Le nombre de pôles du moteur doit toujour
 
 ### 1-40 FCEM à 1000 tr/min.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 1 à 9000 V|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Indice de conversion :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1 à 9000 V</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Indice de conversion :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -200,29 +236,37 @@ Dans un exemple où la tension est de 320 V et le tr/min est de 1 800, la FCEM �
 
 ### 1-44 d-axis Inductance Sat. (LdSat)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,001 à 1000 mH|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-6|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,001 à 1000 mH</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-6</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre correspond à la saturation de l’inductance de Ld. Idéalement, ce paramètre a la même valeur que le paramètre 1-37 Inductance axe d (Ld). Si le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction à 200 % de la valeur nominale.
 
 ### 1-45 q-axis Inductance Sat. (LqSat)
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,001 à 1000 mH|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-6|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,001 à 1000 mH</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-6</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre correspond à la saturation de l’inductance de Lq. Idéalement, ce paramètre a la même valeur que le paramètre 1-38 Inductance axe q (Lq). Si le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction à 200 % de la valeur nominale.
 
 ### 1-46 Gain détection position
 
-|Valeur par défaut :|120 %|Type de paramètre :|Plage, 20 à 200 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>120 %</td><td>Type de paramètre :</td><td>Plage, 20 à 200 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0098-16.png){width=701px}
 
@@ -232,28 +276,33 @@ Règle l’amplitude de l’impulsion d’essai pendant la détection de positio
 
 1-47 Étal.couple à vit.basse
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour optimiser le couple estimé sur toute la plage de vitesse. Le couple estimé est calculé à partir de la puissance de l’arbre Parbre = Pm - Rs x I<sup>2</sup> . S’assurer que la valeur Rs est correcte. La valeur Rs dans cette formule est égale à la perte de puissance dans le moteur, le câble et le variateur. Lorsque ce paramètre est actif, le variateur calcule la valeur Rs à la mise sous tension, afin de garantir une estimation de couple et des performances optimales. Utiliser cette fonction lorsqu’il n’est pas possible d’ajuster le paramètre 1-30 Résistance stator (Rs) sur chaque variateur pour compenser la longueur de câble, les pertes du variateur et l’écart de température sur le moteur.
 
-|**Option**|**Nom**|**Description**|||
-|---|---|---|---|---|
-|[0]*|Inactif||||
-|[1]|1er dém. après tens°|Étalonne lors du premier démarrage après la mise sous tension<br>et conserve cette valeur jusqu’à la réinitialisation par un cycle de<br>puissance.|||
-|[2]|Chaque dém.|Étalonne à chaque démarrage pour compenser une éventuelle<br>modification de la température du moteur depuis le dernier<br>démarrage. La valeur est réinitialisée après un cycle de puissance.|||
-|[3]|1st start with store|Le variateur étalonne le couple lors du premier démarrage après la<br>mise sous tension. Cette option sert à mettre à jour les paramètres<br>du moteur :<br>l<br>l<br>l<br>l|Paramètre 1-30 Résistance stator (Rs) .<br>Paramètre 1-33 Réactance fuite stator (X1).<br>Paramètre 1-34 Réactance de fuite rotor (X2) .<br>Paramètre 1-37 Inductance axe d (Ld).||
-|[4]|Every start with store|Le variateur étalonne le couple à chaque démarrage pour<br>compenser une éventuelle modification de la température du<br>moteur depuis le dernier démarrage. Cette option sert à mettre à<br>jour les paramètres du moteur :<br>l<br>l<br>l<br>l|Paramètre 1-30 Résistance stator (Rs) .<br>Paramètre 1-33 Réactance fuite stator (X1).<br>Paramètre 1-34 Réactance de fuite rotor (X2) .<br>Paramètre 1-37 Inductance axe d (Ld).||
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[0]*|Inactif|||
+|[1]|1er dém. après tens°|Étalonne lors du premier démarrage après la mise sous tension<br>et conserve cette valeur jusqu’à la réinitialisation par un cycle de<br>puissance.||
+|[2]|Chaque dém.|Étalonne à chaque démarrage pour compenser une éventuelle<br>modification de la température du moteur depuis le dernier<br>démarrage. La valeur est réinitialisée après un cycle de puissance.||
+|[3]|1st start with store|Le variateur étalonne le couple lors du premier démarrage après la<br>mise sous tension. Cette option sert à mettre à jour les paramètres<br>du moteur :<br>l<br>l<br>l<br>l|Paramètre 1-30 Résistance stator (Rs) .<br>Paramètre 1-33 Réactance fuite stator (X1).<br>Paramètre 1-34 Réactance de fuite rotor (X2) .<br>Paramètre 1-37 Inductance axe d (Ld).|
+|[4]|Every start with store|Le variateur étalonne le couple à chaque démarrage pour<br>compenser une éventuelle modification de la température du<br>moteur depuis le dernier démarrage. Cette option sert à mettre à<br>jour les paramètres du moteur :<br>l<br>l<br>l<br>l|Paramètre 1-30 Résistance stator (Rs) .<br>Paramètre 1-33 Réactance fuite stator (X1).<br>Paramètre 1-34 Réactance de fuite rotor (X2) .<br>Paramètre 1-37 Inductance axe d (Ld).|
 
 1-48 d-axis Inductance Sat. Point
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :||Plage, 1 à 500 %|
-|---|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :||0|
-|Type de données :|Int16|Changement pendant<br>l’exploitation :||Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1 à 500 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-100"></span>
 
@@ -265,10 +314,13 @@ Sélectionner le point de saturation d’inductance axe d. Le variateur utilise 
 
 ### 1-49 q-axis Inductance Sat. Point
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 1 à 500 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 1 à 500 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 

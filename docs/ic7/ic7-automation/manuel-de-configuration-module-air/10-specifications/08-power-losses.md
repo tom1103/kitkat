@@ -46,19 +46,22 @@ The specifications for the values in the table:
 
 ### Table 99: Power Losses of NFE Modules without Options, 380–500 V
 
-|**Model code**|**Frame**|**Rated current**<br>**IL[A]**|**Total power**<br>**losses [kW]**|**Main cooling**<br>**channel power**<br>**losses [kW]**|**AC choke losses**<br>**[kW]**|
-|---|---|---|---|---|---|
-|iC7-60SA3N05-730A|NR11|730|3.4|3.2|1.04|
-|iC7-60SA3N05-869A||869|3.0|2.8|1.23|
-|iC7-60SA3N05-1094||1094|3.6|3.3|1.44|
-|iC7-60SA3N05-1420|2 x NR11|1420|4.5|4.2|1.96|
-|iC7-60SA3N05-1600||1600|5.3|4.9|2.02|
-|iC7-60SA3N05-2090||2090|6.8|6.2|2.60|
-|iC7-60SA3N05-2450|3 x NR11|2450|8.2|7.6|3.19|
-|iC7-60SA3N05-3130||3130|10.3|9.3|3.88|
-|iC7-60SA3N05-4170|4 x NR11|4170|13.7|12.4|5.17|
-|iC7-60SA3N05-5210|5 x NR11|5210|17.1|15.5|6.46|
-|iC7-60SA3N05-6260|6 x NR11|6260|20.5|18.6|7.76|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Model code</strong></th><th><strong>Frame</strong></th><th><strong>Rated current IL[A]</strong></th><th><strong>Total power losses [kW]</strong></th><th><strong>Main cooling channel power losses [kW]</strong></th><th><strong>AC choke losses [kW]</strong></th></tr>
+<tr><td>iC7-60SA3N05-730A</td><td rowspan="3">NR11</td><td>730</td><td>3.4</td><td>3.2</td><td>1.04</td></tr>
+<tr><td>iC7-60SA3N05-869A</td><td>869</td><td>3.0</td><td>2.8</td><td>1.23</td></tr>
+<tr><td>iC7-60SA3N05-1094</td><td>1094</td><td>3.6</td><td>3.3</td><td>1.44</td></tr>
+<tr><td>iC7-60SA3N05-1420</td><td rowspan="3">2 x NR11</td><td>1420</td><td>4.5</td><td>4.2</td><td>1.96</td></tr>
+<tr><td>iC7-60SA3N05-1600</td><td>1600</td><td>5.3</td><td>4.9</td><td>2.02</td></tr>
+<tr><td>iC7-60SA3N05-2090</td><td>2090</td><td>6.8</td><td>6.2</td><td>2.60</td></tr>
+<tr><td>iC7-60SA3N05-2450</td><td rowspan="2">3 x NR11</td><td>2450</td><td>8.2</td><td>7.6</td><td>3.19</td></tr>
+<tr><td>iC7-60SA3N05-3130</td><td>3130</td><td>10.3</td><td>9.3</td><td>3.88</td></tr>
+<tr><td>iC7-60SA3N05-4170</td><td>4 x NR11</td><td>4170</td><td>13.7</td><td>12.4</td><td>5.17</td></tr>
+<tr><td>iC7-60SA3N05-5210</td><td>5 x NR11</td><td>5210</td><td>17.1</td><td>15.5</td><td>6.46</td></tr>
+<tr><td>iC7-60SA3N05-6260</td><td>6 x NR11</td><td>6260</td><td>20.5</td><td>18.6</td><td>7.76</td></tr>
+</table>
+</div>
 
 <span id="page-200"></span>
 
@@ -76,20 +79,23 @@ The specifications for the values in the table:
 
 **Table 100: Power Losses of NFE Modules without Options, 525–690 V**
 
-|**Model code**|**Frame**|**Rated current**<br>**IL[A]**|**Total power**<br>**losses [kW]**|**Main cooling**<br>**channel power**<br>**losses [kW]**|**AC choke losses**<br>**[kW]**|
-|---|---|---|---|---|---|
-|iC7-60SA3N07-504A|NR11|504|1.9|1.8|0.5|
-|iC7-60SA3N07-605A||605|2.6|2.4|0.7|
-|iC7-60SA3N07-806A||806|4.1|3.9|1.3|
-|iC7-60SA3N07-1007||1007|4.7|4.4|1.3|
-|iC7-60SA3N07-1150|2 x NR11|1150|4.9|4.6|1.4|
-|iC7-60SA3N07-1500||1500|7.2|6.8|2.2|
-|iC7-60SA3N07-1960||1960|9.0|8.5|2.3|
-|iC7-60SA3N07-2300|3 x NR11|2300|11.1|10.6|3.5|
-|iC7-60SA3N07-2900||2900|13.2|12.5|3.4|
-|iC7-60SA3N07-3850|4 x NR11|3850|17.5|16.5|4.5|
-|iC7-60SA3N07-4800|5 x NR11|4800|21.8|20.5|5.6|
-|iC7-60SA3N07-5750|6 x NR11|5750|26.1|24.5|6.7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Model code</strong></th><th><strong>Frame</strong></th><th><strong>Rated current IL[A]</strong></th><th><strong>Total power losses [kW]</strong></th><th><strong>Main cooling channel power losses [kW]</strong></th><th><strong>AC choke losses [kW]</strong></th></tr>
+<tr><td>iC7-60SA3N07-504A</td><td rowspan="4">NR11</td><td>504</td><td>1.9</td><td>1.8</td><td>0.5</td></tr>
+<tr><td>iC7-60SA3N07-605A</td><td>605</td><td>2.6</td><td>2.4</td><td>0.7</td></tr>
+<tr><td>iC7-60SA3N07-806A</td><td>806</td><td>4.1</td><td>3.9</td><td>1.3</td></tr>
+<tr><td>iC7-60SA3N07-1007</td><td>1007</td><td>4.7</td><td>4.4</td><td>1.3</td></tr>
+<tr><td>iC7-60SA3N07-1150</td><td rowspan="3">2 x NR11</td><td>1150</td><td>4.9</td><td>4.6</td><td>1.4</td></tr>
+<tr><td>iC7-60SA3N07-1500</td><td>1500</td><td>7.2</td><td>6.8</td><td>2.2</td></tr>
+<tr><td>iC7-60SA3N07-1960</td><td>1960</td><td>9.0</td><td>8.5</td><td>2.3</td></tr>
+<tr><td>iC7-60SA3N07-2300</td><td rowspan="2">3 x NR11</td><td>2300</td><td>11.1</td><td>10.6</td><td>3.5</td></tr>
+<tr><td>iC7-60SA3N07-2900</td><td>2900</td><td>13.2</td><td>12.5</td><td>3.4</td></tr>
+<tr><td>iC7-60SA3N07-3850</td><td>4 x NR11</td><td>3850</td><td>17.5</td><td>16.5</td><td>4.5</td></tr>
+<tr><td>iC7-60SA3N07-4800</td><td>5 x NR11</td><td>4800</td><td>21.8</td><td>20.5</td><td>5.6</td></tr>
+<tr><td>iC7-60SA3N07-5750</td><td>6 x NR11</td><td>5750</td><td>26.1</td><td>24.5</td><td>6.7</td></tr>
+</table>
+</div>
 
 ## 10.8.4 Power Losses of AFE Modules without Options, 380–440 V
 
@@ -109,39 +115,44 @@ The specifications for the values in the table:
 
 **Table 101: Power Losses of AFE Modules without Options, 380–440 V**
 
-|**Model code**<sup>(1)</sup>|**Frame**|**Rated current**|**4 kHz**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**|
-|||||**losses [kW]**|
-|iC7-60SA3x05-317A|AM10|317|2.1|1.9|
-|iC7-60SA3x05-400A||400|2.7|2.5|
-|iC7-60SA3x05-514A||514|3.9|3.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong><sup>(1)</sup></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>4 kHz</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SA3x05-317A</td><td rowspan="3">AM10</td><td>317</td><td>2.1</td><td>1.9</td></tr>
+<tr><td>iC7-60SA3x05-400A</td><td>400</td><td>2.7</td><td>2.5</td></tr>
+<tr><td>iC7-60SA3x05-514A</td><td>514</td><td>3.9</td><td>3.5</td></tr>
+</table>
+</div>
 
 <span id="page-201"></span>
 
 **Table 101: Power Losses of AFE Modules without Options, 380–440 V -** (continued)
 
-|**Model code**<sup>(1)</sup>|**Frame**|**Rated current**|**4 kHz**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SA3x05-580A|AM11|580|3.8|3.5|
-|iC7-60SA3x05-650A||650|4.5|4.1|
-|iC7-60SA3x05-730A||730|5.2|4.8|
-|iC7-60SA3x05-816A||816|6.2|5.7|
-|iC7-60SA3x05-920A|2 x AM10|920|6.6|5.9|
-|iC7-60SA3x05-1030||1030|7.8|7.1|
-|iC7-60SA3x05-1210|2 x AM11|1210|8.1|7.4|
-|iC7-60SA3x05-1410||1410|10.0|9.1|
-|iC7-60SA3x05-1630||1630|12.4|11.3|
-|iC7-60SA3x05-1860|3 x AM11|1860|12.7|11.5|
-|iC7-60SA3x05-2120||2120|15.1|13.7|
-|iC7-60SA3x05-2450||2450|18.7|17.0|
-|iC7-60SA3x05-2800|4 x AM11|2800|19.9|18.1|
-|iC7-60SA3x05-3270||3270|24.9|22.7|
-|iC7-60SA3x05-3650|5 x AM11|3650|26.2|23.8|
-|iC7-60SA3x05-4080||4080|31.1|28.3|
-|iC7-60SA3x05-4500|6 x AM11|4500|33.0|30.0|
-|iC7-60SA3x05-4900||4900|37.4|33.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong><sup>(1)</sup></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>4 kHz</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SA3x05-580A</td><td rowspan="4">AM11</td><td>580</td><td>3.8</td><td>3.5</td></tr>
+<tr><td>iC7-60SA3x05-650A</td><td>650</td><td>4.5</td><td>4.1</td></tr>
+<tr><td>iC7-60SA3x05-730A</td><td>730</td><td>5.2</td><td>4.8</td></tr>
+<tr><td>iC7-60SA3x05-816A</td><td>816</td><td>6.2</td><td>5.7</td></tr>
+<tr><td>iC7-60SA3x05-920A</td><td rowspan="2">2 x AM10</td><td>920</td><td>6.6</td><td>5.9</td></tr>
+<tr><td>iC7-60SA3x05-1030</td><td>1030</td><td>7.8</td><td>7.1</td></tr>
+<tr><td>iC7-60SA3x05-1210</td><td rowspan="3">2 x AM11</td><td>1210</td><td>8.1</td><td>7.4</td></tr>
+<tr><td>iC7-60SA3x05-1410</td><td>1410</td><td>10.0</td><td>9.1</td></tr>
+<tr><td>iC7-60SA3x05-1630</td><td>1630</td><td>12.4</td><td>11.3</td></tr>
+<tr><td>iC7-60SA3x05-1860</td><td rowspan="3">3 x AM11</td><td>1860</td><td>12.7</td><td>11.5</td></tr>
+<tr><td>iC7-60SA3x05-2120</td><td>2120</td><td>15.1</td><td>13.7</td></tr>
+<tr><td>iC7-60SA3x05-2450</td><td>2450</td><td>18.7</td><td>17.0</td></tr>
+<tr><td>iC7-60SA3x05-2800</td><td rowspan="2">4 x AM11</td><td>2800</td><td>19.9</td><td>18.1</td></tr>
+<tr><td>iC7-60SA3x05-3270</td><td>3270</td><td>24.9</td><td>22.7</td></tr>
+<tr><td>iC7-60SA3x05-3650</td><td rowspan="2">5 x AM11</td><td>3650</td><td>26.2</td><td>23.8</td></tr>
+<tr><td>iC7-60SA3x05-4080</td><td>4080</td><td>31.1</td><td>28.3</td></tr>
+<tr><td>iC7-60SA3x05-4500</td><td rowspan="2">6 x AM11</td><td>4500</td><td>33.0</td><td>30.0</td></tr>
+<tr><td>iC7-60SA3x05-4900</td><td>4900</td><td>37.4</td><td>33.9</td></tr>
+</table>
+</div>
 
 _1) Model codes starting with iC7-60SA3A05 or iC7-60SA3H05_
 
@@ -163,39 +174,44 @@ The specifications for the values in the table:
 
 **Table 102: Power Losses of AFE Modules without Options, 441–500 V**
 
-|**Model code**<sup>(1)</sup>|**Frame**|**Rated current**|**4 kHz**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**|
-|||||**losses [kW]**|
-|iC7-60SA3x05-317A|AM10|309|2.2|2.1|
-|iC7-60SA3x05-400A||380|2.9|2.6|
-|iC7-60SA3x05-514A||463|3.8|3.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong><sup>(1)</sup></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>4 kHz</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SA3x05-317A</td><td rowspan="3">AM10</td><td>309</td><td>2.2</td><td>2.1</td></tr>
+<tr><td>iC7-60SA3x05-400A</td><td>380</td><td>2.9</td><td>2.6</td></tr>
+<tr><td>iC7-60SA3x05-514A</td><td>463</td><td>3.8</td><td>3.5</td></tr>
+</table>
+</div>
 
 <span id="page-202"></span>
 
 **Table 102: Power Losses of AFE Modules without Options, 441–500 V -** (continued)
 
-|**Model code**<sup>(1)</sup>|**Frame**|**Rated current**|**4 kHz**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SA3x05-580A|AM11|520|3.7|3.4|
-|iC7-60SA3x05-650A||585|4.4|4.0|
-|iC7-60SA3x05-730A||650|5.0|4.6|
-|iC7-60SA3x05-816A||731|5.9|5.5|
-|iC7-60SA3x05-920A|2 x AM10|825|6.4|5.8|
-|iC7-60SA3x05-1030||930|7.6|7.0|
-|iC7-60SA3x05-1210|2 x AM11|1080|7.8|7.2|
-|iC7-60SA3x05-1410||1250|9.5|8.7|
-|iC7-60SA3x05-1630||1460|11.8|10.9|
-|iC7-60SA3x05-1860|3 x AM11|1670|12.2|11.3|
-|iC7-60SA3x05-2120||1910|14.6|13.4|
-|iC7-60SA3x05-2450||2190|17.8|16.3|
-|iC7-60SA3x05-2800|4 x AM11|2510|19.1|17.6|
-|iC7-60SA3x05-3270||2920|23.7|21.8|
-|iC7-60SA3x05-3650|5 x AM11|3290|25.3|23.2|
-|iC7-60SA3x05-4080||3650|29.6|27.2|
-|iC7-60SA3x05-4500|6 x AM11|4010|31.1|28.6|
-|iC7-60SA3x05-4900||4390|35.6|32.8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong><sup>(1)</sup></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>4 kHz</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SA3x05-580A</td><td rowspan="4">AM11</td><td>520</td><td>3.7</td><td>3.4</td></tr>
+<tr><td>iC7-60SA3x05-650A</td><td>585</td><td>4.4</td><td>4.0</td></tr>
+<tr><td>iC7-60SA3x05-730A</td><td>650</td><td>5.0</td><td>4.6</td></tr>
+<tr><td>iC7-60SA3x05-816A</td><td>731</td><td>5.9</td><td>5.5</td></tr>
+<tr><td>iC7-60SA3x05-920A</td><td rowspan="2">2 x AM10</td><td>825</td><td>6.4</td><td>5.8</td></tr>
+<tr><td>iC7-60SA3x05-1030</td><td>930</td><td>7.6</td><td>7.0</td></tr>
+<tr><td>iC7-60SA3x05-1210</td><td rowspan="3">2 x AM11</td><td>1080</td><td>7.8</td><td>7.2</td></tr>
+<tr><td>iC7-60SA3x05-1410</td><td>1250</td><td>9.5</td><td>8.7</td></tr>
+<tr><td>iC7-60SA3x05-1630</td><td>1460</td><td>11.8</td><td>10.9</td></tr>
+<tr><td>iC7-60SA3x05-1860</td><td rowspan="3">3 x AM11</td><td>1670</td><td>12.2</td><td>11.3</td></tr>
+<tr><td>iC7-60SA3x05-2120</td><td>1910</td><td>14.6</td><td>13.4</td></tr>
+<tr><td>iC7-60SA3x05-2450</td><td>2190</td><td>17.8</td><td>16.3</td></tr>
+<tr><td>iC7-60SA3x05-2800</td><td rowspan="2">4 x AM11</td><td>2510</td><td>19.1</td><td>17.6</td></tr>
+<tr><td>iC7-60SA3x05-3270</td><td>2920</td><td>23.7</td><td>21.8</td></tr>
+<tr><td>iC7-60SA3x05-3650</td><td rowspan="2">5 x AM11</td><td>3290</td><td>25.3</td><td>23.2</td></tr>
+<tr><td>iC7-60SA3x05-4080</td><td>3650</td><td>29.6</td><td>27.2</td></tr>
+<tr><td>iC7-60SA3x05-4500</td><td rowspan="2">6 x AM11</td><td>4010</td><td>31.1</td><td>28.6</td></tr>
+<tr><td>iC7-60SA3x05-4900</td><td>4390</td><td>35.6</td><td>32.8</td></tr>
+</table>
+</div>
 
 _1) Model codes starting with iC7-60SA3A05 or iC7-60SA3H05_
 
@@ -219,34 +235,38 @@ The specifications for the values in the table:
 
 **Table 103: Power Losses of AFE Modules without Options, 525–690 V**
 
-|**Model code**<sup>(1)</sup>|**Frame**|**Rated current**<br>**IL [A]**|**3 kHz**<br>**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|---|---|---|---|---|
-|iC7-60SA3x07-236A|AM10|236|3.0|2.8|
-|iC7-60SA3x07-300A||300|3.8|3.6|
-|iC7-60SA3x07-334A||334|4.3|4.1|
-|iC7-60SA3x07-380A||380|5.0|4.7|
-|iC7-60SA3x07-425A|AM11|425|4.7|4.5|
-|iC7-60SA3x07-475A||475|5.4|5.2|
-|iC7-60SA3x07-530A||530|6.2|6.0|
-|iC7-60SA3x07-595A|2 x AM10|595|7.6|7.2|
-|iC7-60SA3x07-670A||670|8.6|8.2|
-|iC7-60SA3x07-760A||760|10.0|9.5|
-|iC7-60SA3x07-850A|2 x AM11|850|9.5|9.1|
-|iC7-60SA3x07-945A||945|10.8|10.3|
-|iC7-60SA3x07-1060||1060|12.5|11.9|
-|iC7-60SA3x07-1190|3 x AM11|1190|13.1|12.5|
-|iC7-60SA3x07-1325||1325|14.9|14.2|
-|iC7-60SA3x07-1590||1590|18.7|17.9|
-|iC7-60SA3x07-1780|4 x AM11|1780|20.1|19.2|
-|iC7-60SA3x07-2120||2120|25.0|23.8|
-|iC7-60SA3x07-2380|5 x AM11|2380|27.3|26.0|
-|iC7-60SA3x07-2650||2650|31.2|29.8|
-|iC7-60SA3x07-2970|6 x AM11|2970|34.4|32.8|
-|iC7-60SA3x07-3180||3180|37.4|35.7|
-|iC7-60SA3x07-3350|7 x AM11|3350|38.4|36.7|
-|iC7-60SA3x07-3710||3710|43.7|41.7|
-|iC7-60SA3x07-4000|8 x AM11|4000|46.4|44.3|
-|iC7-60SA3x07-4240||4240|49.9|47.6|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong><sup>(1)</sup></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SA3x07-236A</td><td rowspan="4">AM10</td><td>236</td><td>3.0</td><td>2.8</td></tr>
+<tr><td>iC7-60SA3x07-300A</td><td>300</td><td>3.8</td><td>3.6</td></tr>
+<tr><td>iC7-60SA3x07-334A</td><td>334</td><td>4.3</td><td>4.1</td></tr>
+<tr><td>iC7-60SA3x07-380A</td><td>380</td><td>5.0</td><td>4.7</td></tr>
+<tr><td>iC7-60SA3x07-425A</td><td rowspan="3">AM11</td><td>425</td><td>4.7</td><td>4.5</td></tr>
+<tr><td>iC7-60SA3x07-475A</td><td>475</td><td>5.4</td><td>5.2</td></tr>
+<tr><td>iC7-60SA3x07-530A</td><td>530</td><td>6.2</td><td>6.0</td></tr>
+<tr><td>iC7-60SA3x07-595A</td><td rowspan="3">2 x AM10</td><td>595</td><td>7.6</td><td>7.2</td></tr>
+<tr><td>iC7-60SA3x07-670A</td><td>670</td><td>8.6</td><td>8.2</td></tr>
+<tr><td>iC7-60SA3x07-760A</td><td>760</td><td>10.0</td><td>9.5</td></tr>
+<tr><td>iC7-60SA3x07-850A</td><td rowspan="3">2 x AM11</td><td>850</td><td>9.5</td><td>9.1</td></tr>
+<tr><td>iC7-60SA3x07-945A</td><td>945</td><td>10.8</td><td>10.3</td></tr>
+<tr><td>iC7-60SA3x07-1060</td><td>1060</td><td>12.5</td><td>11.9</td></tr>
+<tr><td>iC7-60SA3x07-1190</td><td rowspan="3">3 x AM11</td><td>1190</td><td>13.1</td><td>12.5</td></tr>
+<tr><td>iC7-60SA3x07-1325</td><td>1325</td><td>14.9</td><td>14.2</td></tr>
+<tr><td>iC7-60SA3x07-1590</td><td>1590</td><td>18.7</td><td>17.9</td></tr>
+<tr><td>iC7-60SA3x07-1780</td><td rowspan="2">4 x AM11</td><td>1780</td><td>20.1</td><td>19.2</td></tr>
+<tr><td>iC7-60SA3x07-2120</td><td>2120</td><td>25.0</td><td>23.8</td></tr>
+<tr><td>iC7-60SA3x07-2380</td><td rowspan="2">5 x AM11</td><td>2380</td><td>27.3</td><td>26.0</td></tr>
+<tr><td>iC7-60SA3x07-2650</td><td>2650</td><td>31.2</td><td>29.8</td></tr>
+<tr><td>iC7-60SA3x07-2970</td><td rowspan="2">6 x AM11</td><td>2970</td><td>34.4</td><td>32.8</td></tr>
+<tr><td>iC7-60SA3x07-3180</td><td>3180</td><td>37.4</td><td>35.7</td></tr>
+<tr><td>iC7-60SA3x07-3350</td><td rowspan="2">7 x AM11</td><td>3350</td><td>38.4</td><td>36.7</td></tr>
+<tr><td>iC7-60SA3x07-3710</td><td>3710</td><td>43.7</td><td>41.7</td></tr>
+<tr><td>iC7-60SA3x07-4000</td><td rowspan="2">8 x AM11</td><td>4000</td><td>46.4</td><td>44.3</td></tr>
+<tr><td>iC7-60SA3x07-4240</td><td>4240</td><td>49.9</td><td>47.6</td></tr>
+</table>
+</div>
 
 _1) Model codes starting with iC7-60SA3A05 or iC7-60SA3H05_
 
@@ -254,22 +274,27 @@ _1) Model codes starting with iC7-60SA3A05 or iC7-60SA3H05_
 
 ### Table 104: Power Losses of LCL Filter, 380–500 V
 
-|**Protection rating**|**Frame**|**Voltage [V]**|**Rated current [A]**|**Rated total power**|
-|---|---|---|---|---|
-|||||**losses [kW]**|
-|IP00|LCL10|380–500|514|4.5|
-|IP00 with an IP54 segregated cooling channel||380–500|514|4.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection rating</strong></th><th><strong>Frame</strong></th><th><strong>Voltage [V]</strong></th><th><strong>Rated current [A]</strong></th><th><strong>Rated total power losses [kW]</strong></th></tr>
+<tr><td>IP00</td><td rowspan="2">LCL10</td><td>380–500</td><td>514</td><td>4.5</td></tr>
+<tr><td>IP00 with an IP54 segregated cooling channel</td><td>380–500</td><td>514</td><td>4.5</td></tr>
+</table>
+</div>
 
 <span id="page-204"></span>
 
 **Table 104: Power Losses of LCL Filter, 380–500 V -** (continued)
 
-|**Protection rating**|**Frame**|**Voltage [V]**|**Rated current [A]**|**Rated total power**<br>**losses [kW]**|
-|---|---|---|---|---|
-|IP00|LCL11|380–500|816|5.9|
-|IP00 with an IP54 segregated cooling channel||380–500|816|5.1|
-|IP00 with an IP54 segregated cooling channel|LCL11W|380–500|820|5.5|
-|IP00 with an IP54 segregated cooling channel|LC11W|380–500|820|4.4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection rating</strong></th><th><strong>Frame</strong></th><th><strong>Voltage [V]</strong></th><th><strong>Rated current [A]</strong></th><th><strong>Rated total power losses [kW]</strong></th></tr>
+<tr><td>IP00</td><td rowspan="2">LCL11</td><td>380–500</td><td>816</td><td>5.9</td></tr>
+<tr><td>IP00 with an IP54 segregated cooling channel</td><td>380–500</td><td>816</td><td>5.1</td></tr>
+<tr><td>IP00 with an IP54 segregated cooling channel</td><td>LCL11W</td><td>380–500</td><td>820</td><td>5.5</td></tr>
+<tr><td>IP00 with an IP54 segregated cooling channel</td><td>LC11W</td><td>380–500</td><td>820</td><td>4.4</td></tr>
+</table>
+</div>
 
 Approximately 95% of the power losses exit through the main cooling channel and 5% through the auxiliary cooling channel.
 
@@ -277,12 +302,15 @@ Approximately 95% of the power losses exit through the main cooling channel and 
 
 **Table 105: Power Losses of LCL Filter, 525–690 V**
 
-|**Protection rating**|**Frame**|**Voltage [V]**|**Rated current [A]**|**Rated total power**<br>**losses [kW]**|
-|---|---|---|---|---|
-|IP00|LCL10|525–690|380|5.8|
-|IP00 with an IP54 segregated cooling channel||525–690|380|4.7|
-|IP00|LCL11|525–690|530|7.5|
-|IP00 with an IP54 segregated cooling channel||525–690|530|6.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection rating</strong></th><th><strong>Frame</strong></th><th><strong>Voltage [V]</strong></th><th><strong>Rated current [A]</strong></th><th><strong>Rated total power losses [kW]</strong></th></tr>
+<tr><td>IP00</td><td rowspan="2">LCL10</td><td>525–690</td><td>380</td><td>5.8</td></tr>
+<tr><td>IP00 with an IP54 segregated cooling channel</td><td>525–690</td><td>380</td><td>4.7</td></tr>
+<tr><td>IP00</td><td rowspan="2">LCL11</td><td>525–690</td><td>530</td><td>7.5</td></tr>
+<tr><td>IP00 with an IP54 segregated cooling channel</td><td>525–690</td><td>530</td><td>6.9</td></tr>
+</table>
+</div>
 
 Approximately 95% of the power losses exit through the main cooling channel and 5% through the auxiliary cooling channel.
 
@@ -302,40 +330,46 @@ The specifications for the values in the table:
 
 **Table 106: Power Losses of Inverter Modules without Options, 380–440 V**
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN05-385A|IM10|385|2.3|2.1|
-|iC7-60SAIN05-480A||480|3.1|2.7|
-|iC7-60SAIN05-590A||590|4.3|3.8|
-|iC7-60SAIN05-658A|IM11|658|4.1|3.7|
-|iC7-60SAIN05-730A||730|4.8|4.4|
-|iC7-60SAIN05-820A||820|5.8|5.2|
-|iC7-60SAIN05-880A||880|6.5|5.8|
-|iC7-60SAIN05-1000|2 x IM10|1000|6.5|5.8|
-|iC7-60SAIN05-1100||1100|7.6|6.8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-385A</td><td rowspan="3">IM10</td><td>385</td><td>2.3</td><td>2.1</td></tr>
+<tr><td>iC7-60SAIN05-480A</td><td>480</td><td>3.1</td><td>2.7</td></tr>
+<tr><td>iC7-60SAIN05-590A</td><td>590</td><td>4.3</td><td>3.8</td></tr>
+<tr><td>iC7-60SAIN05-658A</td><td rowspan="4">IM11</td><td>658</td><td>4.1</td><td>3.7</td></tr>
+<tr><td>iC7-60SAIN05-730A</td><td>730</td><td>4.8</td><td>4.4</td></tr>
+<tr><td>iC7-60SAIN05-820A</td><td>820</td><td>5.8</td><td>5.2</td></tr>
+<tr><td>iC7-60SAIN05-880A</td><td>880</td><td>6.5</td><td>5.8</td></tr>
+<tr><td>iC7-60SAIN05-1000</td><td rowspan="2">2 x IM10</td><td>1000</td><td>6.5</td><td>5.8</td></tr>
+<tr><td>iC7-60SAIN05-1100</td><td>1100</td><td>7.6</td><td>6.8</td></tr>
+</table>
+</div>
 
 <span id="page-205"></span>
 
 **Table 106: Power Losses of Inverter Modules without Options, 380–440 V -** (continued)
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN05-1260|2 x IM11|1260|7.7|7.0|
-|iC7-60SAIN05-1450||1450|9.6|8.6|
-|iC7-60SAIN05-1710||1710|12.4|11.2|
-|iC7-60SAIN05-1760|3 x IM11|1760|10.5|9.5|
-|iC7-60SAIN05-1960||1960|12.3|11.1|
-|iC7-60SAIN05-2150||2150|14.1|12.8|
-|iC7-60SAIN05-2510||2510|18.1|16.3|
-|iC7-60SAIN05-2640|4 x IM11|2640|16.6|15.0|
-|iC7-60SAIN05-2880||2880|19.0|17.1|
-|iC7-60SAIN05-3280||3280|23.2|20.9|
-|iC7-60SAIN05-3600|5 x IM11|3600|23.7|21.4|
-|iC7-60SAIN05-4060||4060|28.4|25.6|
-|iC7-60SAIN05-4320|6 x IM11|4320|28.5|25.7|
-|iC7-60SAIN05-4870||4870|34.1|30.7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-1260</td><td rowspan="3">2 x IM11</td><td>1260</td><td>7.7</td><td>7.0</td></tr>
+<tr><td>iC7-60SAIN05-1450</td><td>1450</td><td>9.6</td><td>8.6</td></tr>
+<tr><td>iC7-60SAIN05-1710</td><td>1710</td><td>12.4</td><td>11.2</td></tr>
+<tr><td>iC7-60SAIN05-1760</td><td rowspan="4">3 x IM11</td><td>1760</td><td>10.5</td><td>9.5</td></tr>
+<tr><td>iC7-60SAIN05-1960</td><td>1960</td><td>12.3</td><td>11.1</td></tr>
+<tr><td>iC7-60SAIN05-2150</td><td>2150</td><td>14.1</td><td>12.8</td></tr>
+<tr><td>iC7-60SAIN05-2510</td><td>2510</td><td>18.1</td><td>16.3</td></tr>
+<tr><td>iC7-60SAIN05-2640</td><td rowspan="3">4 x IM11</td><td>2640</td><td>16.6</td><td>15.0</td></tr>
+<tr><td>iC7-60SAIN05-2880</td><td>2880</td><td>19.0</td><td>17.1</td></tr>
+<tr><td>iC7-60SAIN05-3280</td><td>3280</td><td>23.2</td><td>20.9</td></tr>
+<tr><td>iC7-60SAIN05-3600</td><td rowspan="2">5 x IM11</td><td>3600</td><td>23.7</td><td>21.4</td></tr>
+<tr><td>iC7-60SAIN05-4060</td><td>4060</td><td>28.4</td><td>25.6</td></tr>
+<tr><td>iC7-60SAIN05-4320</td><td rowspan="2">6 x IM11</td><td>4320</td><td>28.5</td><td>25.7</td></tr>
+<tr><td>iC7-60SAIN05-4870</td><td>4870</td><td>34.1</td><td>30.7</td></tr>
+</table>
+</div>
 
 ## 10.8.10 Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 380–440 V
 
@@ -357,40 +391,46 @@ The specifications for the values in the table:
 
 **Table 107: Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 380–440 V**
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN05-385A|IR10|385|2.9|2.6|
-|iC7-60SAIN05-480A||480|3.8|3.4|
-|iC7-60SAIN05-590A||590|5.1|4.7|
-|iC7-60SAIN05-658A|IR11|658|5.1|4.7|
-|iC7-60SAIN05-730A||730|5.9|5.4|
-|iC7-60SAIN05-820A||820|7.0|6.5|
-|iC7-60SAIN05-880A||880|7.8|7.2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-385A</td><td rowspan="3">IR10</td><td>385</td><td>2.9</td><td>2.6</td></tr>
+<tr><td>iC7-60SAIN05-480A</td><td>480</td><td>3.8</td><td>3.4</td></tr>
+<tr><td>iC7-60SAIN05-590A</td><td>590</td><td>5.1</td><td>4.7</td></tr>
+<tr><td>iC7-60SAIN05-658A</td><td rowspan="4">IR11</td><td>658</td><td>5.1</td><td>4.7</td></tr>
+<tr><td>iC7-60SAIN05-730A</td><td>730</td><td>5.9</td><td>5.4</td></tr>
+<tr><td>iC7-60SAIN05-820A</td><td>820</td><td>7.0</td><td>6.5</td></tr>
+<tr><td>iC7-60SAIN05-880A</td><td>880</td><td>7.8</td><td>7.2</td></tr>
+</table>
+</div>
 
 <span id="page-206"></span>
 
 **Table 107: Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 380–440 V -** (continued)
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN05-1000|2 x IR10|1000|8.0|7.3|
-|iC7-60SAIN05-1100||1100|9.2|8.4|
-|iC7-60SAIN05-1260|2 x IR11|1260|9.6|8.9|
-|iC7-60SAIN05-1450||1450|11.7|10.8|
-|iC7-60SAIN05-1710||1710|15.1|13.8|
-|iC7-60SAIN05-1760|3 x IR11|1760|13.1|12.1|
-|iC7-60SAIN05-1960||1960|15.2|14.0|
-|iC7-60SAIN05-2150||2150|17.3|15.9|
-|iC7-60SAIN05-2510||2510|21.9|20.2|
-|iC7-60SAIN05-2640|4 x IR11|2640|20.5|18.9|
-|iC7-60SAIN05-2880||2880|23.2|21.4|
-|iC7-60SAIN05-3280||3280|28.2|25.9|
-|iC7-60SAIN05-3600|5 x IR11|3600|29.0|26.7|
-|iC7-60SAIN05-4060||4060|34.5|31.7|
-|iC7-60SAIN05-4320|6 x IR11|4320|34.9|32.1|
-|iC7-60SAIN05-4870||4870|41.4|38.0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-1000</td><td rowspan="2">2 x IR10</td><td>1000</td><td>8.0</td><td>7.3</td></tr>
+<tr><td>iC7-60SAIN05-1100</td><td>1100</td><td>9.2</td><td>8.4</td></tr>
+<tr><td>iC7-60SAIN05-1260</td><td rowspan="3">2 x IR11</td><td>1260</td><td>9.6</td><td>8.9</td></tr>
+<tr><td>iC7-60SAIN05-1450</td><td>1450</td><td>11.7</td><td>10.8</td></tr>
+<tr><td>iC7-60SAIN05-1710</td><td>1710</td><td>15.1</td><td>13.8</td></tr>
+<tr><td>iC7-60SAIN05-1760</td><td rowspan="4">3 x IR11</td><td>1760</td><td>13.1</td><td>12.1</td></tr>
+<tr><td>iC7-60SAIN05-1960</td><td>1960</td><td>15.2</td><td>14.0</td></tr>
+<tr><td>iC7-60SAIN05-2150</td><td>2150</td><td>17.3</td><td>15.9</td></tr>
+<tr><td>iC7-60SAIN05-2510</td><td>2510</td><td>21.9</td><td>20.2</td></tr>
+<tr><td>iC7-60SAIN05-2640</td><td rowspan="3">4 x IR11</td><td>2640</td><td>20.5</td><td>18.9</td></tr>
+<tr><td>iC7-60SAIN05-2880</td><td>2880</td><td>23.2</td><td>21.4</td></tr>
+<tr><td>iC7-60SAIN05-3280</td><td>3280</td><td>28.2</td><td>25.9</td></tr>
+<tr><td>iC7-60SAIN05-3600</td><td rowspan="2">5 x IR11</td><td>3600</td><td>29.0</td><td>26.7</td></tr>
+<tr><td>iC7-60SAIN05-4060</td><td>4060</td><td>34.5</td><td>31.7</td></tr>
+<tr><td>iC7-60SAIN05-4320</td><td rowspan="2">6 x IR11</td><td>4320</td><td>34.9</td><td>32.1</td></tr>
+<tr><td>iC7-60SAIN05-4870</td><td>4870</td><td>41.4</td><td>38.0</td></tr>
+</table>
+</div>
 
 ## 10.8.11 Power Losses of Inverter Modules without Options, 440–500 V
 
@@ -408,40 +448,46 @@ The specifications for the values in the table:
 
 **Table 108: Power Losses of Inverter Modules without Options, 440–500 V**
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN05-385A|IM10|385|2.5|2.3|
-|iC7-60SAIN05-480A||480|3.4|3.1|
-|iC7-60SAIN05-590A||531|4.0|3.6|
-|iC7-60SAIN05-658A|IM11|590|3.9|3.5|
-|iC7-60SAIN05-730A||658|4.5|4.1|
-|iC7-60SAIN05-820A||730|5.2|4.8|
-|iC7-60SAIN05-880A||820|6.3|5.7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-385A</td><td rowspan="3">IM10</td><td>385</td><td>2.5</td><td>2.3</td></tr>
+<tr><td>iC7-60SAIN05-480A</td><td>480</td><td>3.4</td><td>3.1</td></tr>
+<tr><td>iC7-60SAIN05-590A</td><td>531</td><td>4.0</td><td>3.6</td></tr>
+<tr><td>iC7-60SAIN05-658A</td><td rowspan="4">IM11</td><td>590</td><td>3.9</td><td>3.5</td></tr>
+<tr><td>iC7-60SAIN05-730A</td><td>658</td><td>4.5</td><td>4.1</td></tr>
+<tr><td>iC7-60SAIN05-820A</td><td>730</td><td>5.2</td><td>4.8</td></tr>
+<tr><td>iC7-60SAIN05-880A</td><td>820</td><td>6.3</td><td>5.7</td></tr>
+</table>
+</div>
 
 <span id="page-207"></span>
 
 **Table 108: Power Losses of Inverter Modules without Options, 440–500 V -** (continued)
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN05-1000|2 x IM10|920|6.4|5.8|
-|iC7-60SAIN05-1100||1030|7.7|7.0|
-|iC7-60SAIN05-1260|2 x IM11|1150|7.4|6.7|
-|iC7-60SAIN05-1450||1300|8.9|8.1|
-|iC7-60SAIN05-1710||1570|11.9|10.9|
-|iC7-60SAIN05-1760|3 x IM11|1750|11.4|10.3|
-|iC7-60SAIN05-1960||1900|12.9|11.7|
-|iC7-60SAIN05-2150||2040|14.3|13.0|
-|iC7-60SAIN05-2510||2340|17.7|16.2|
-|iC7-60SAIN05-2640|4 x IM11|2480|16.7|15.2|
-|iC7-60SAIN05-2880||2630|18.2|16.6|
-|iC7-60SAIN05-3280||3050|22.6|20.6|
-|iC7-60SAIN05-3600|5 x IM11|3500|24.7|22.5|
-|iC7-60SAIN05-4060||3780|27.8|25.3|
-|iC7-60SAIN05-4320|6 x IM11|4090|28.6|26.1|
-|iC7-60SAIN05-4870||4530|33.3|30.3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-1000</td><td rowspan="2">2 x IM10</td><td>920</td><td>6.4</td><td>5.8</td></tr>
+<tr><td>iC7-60SAIN05-1100</td><td>1030</td><td>7.7</td><td>7.0</td></tr>
+<tr><td>iC7-60SAIN05-1260</td><td rowspan="3">2 x IM11</td><td>1150</td><td>7.4</td><td>6.7</td></tr>
+<tr><td>iC7-60SAIN05-1450</td><td>1300</td><td>8.9</td><td>8.1</td></tr>
+<tr><td>iC7-60SAIN05-1710</td><td>1570</td><td>11.9</td><td>10.9</td></tr>
+<tr><td>iC7-60SAIN05-1760</td><td rowspan="4">3 x IM11</td><td>1750</td><td>11.4</td><td>10.3</td></tr>
+<tr><td>iC7-60SAIN05-1960</td><td>1900</td><td>12.9</td><td>11.7</td></tr>
+<tr><td>iC7-60SAIN05-2150</td><td>2040</td><td>14.3</td><td>13.0</td></tr>
+<tr><td>iC7-60SAIN05-2510</td><td>2340</td><td>17.7</td><td>16.2</td></tr>
+<tr><td>iC7-60SAIN05-2640</td><td rowspan="3">4 x IM11</td><td>2480</td><td>16.7</td><td>15.2</td></tr>
+<tr><td>iC7-60SAIN05-2880</td><td>2630</td><td>18.2</td><td>16.6</td></tr>
+<tr><td>iC7-60SAIN05-3280</td><td>3050</td><td>22.6</td><td>20.6</td></tr>
+<tr><td>iC7-60SAIN05-3600</td><td rowspan="2">5 x IM11</td><td>3500</td><td>24.7</td><td>22.5</td></tr>
+<tr><td>iC7-60SAIN05-4060</td><td>3780</td><td>27.8</td><td>25.3</td></tr>
+<tr><td>iC7-60SAIN05-4320</td><td rowspan="2">6 x IM11</td><td>4090</td><td>28.6</td><td>26.1</td></tr>
+<tr><td>iC7-60SAIN05-4870</td><td>4530</td><td>33.3</td><td>30.3</td></tr>
+</table>
+</div>
 
 ## 10.8.12 Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 440–500 V
 
@@ -463,41 +509,46 @@ The specifications for the values in the table:
 
 **Table 109: Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 440–500 V**
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**|
-|||||**losses [kW]**|
-|iC7-60SAIN05-385A|IR10|385|3.3|3.1|
-|iC7-60SAIN05-480A||480|4.3|4.0|
-|iC7-60SAIN05-590A||531|5.0|4.7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-385A</td><td rowspan="3">IR10</td><td>385</td><td>3.3</td><td>3.1</td></tr>
+<tr><td>iC7-60SAIN05-480A</td><td>480</td><td>4.3</td><td>4.0</td></tr>
+<tr><td>iC7-60SAIN05-590A</td><td>531</td><td>5.0</td><td>4.7</td></tr>
+</table>
+</div>
 
 <span id="page-208"></span>
 
 **Table 109: Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 440–500 V -** (continued)
 
-|**Model code**|**Frame**|**Rated current**|**3 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN05-658A|IR11|590|5.0|4.6|
-|iC7-60SAIN05-730A||658|5.7|5.3|
-|iC7-60SAIN05-820A||730|6.5|6.1|
-|iC7-60SAIN05-880A||820|7.8|7.2|
-|iC7-60SAIN05-1000|2 x IR10|920|8.2|7.6|
-|iC7-60SAIN05-1100||1030|9.7|8.9|
-|iC7-60SAIN05-1260|2 x IR11|1150|9.6|8.9|
-|iC7-60SAIN05-1450||1300|11.3|10.5|
-|iC7-60SAIN05-1710||1570|14.7|13.7|
-|iC7-60SAIN05-1760|3 x IR11|1750|14.6|13.6|
-|iC7-60SAIN05-1960||1900|16.4|15.2|
-|iC7-60SAIN05-2150||2040|18.0|16.7|
-|iC7-60SAIN05-2510||2340|21.9|20.4|
-|iC7-60SAIN05-2640|4 x IR11|2480|21.2|19.8|
-|iC7-60SAIN05-2880||2630|23.0|21.4|
-|iC7-60SAIN05-3280||3050|28.1|26.1|
-|iC7-60SAIN05-3600|5 x IM11|3500|31.0|28.8|
-|iC7-60SAIN05-4060||3780|34.6|32.1|
-|iC7-60SAIN05-4320|6 x IM11|4090|36.0|33.4|
-|iC7-60SAIN05-4870||4530|41.4|38.4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>3 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN05-658A</td><td rowspan="4">IR11</td><td>590</td><td>5.0</td><td>4.6</td></tr>
+<tr><td>iC7-60SAIN05-730A</td><td>658</td><td>5.7</td><td>5.3</td></tr>
+<tr><td>iC7-60SAIN05-820A</td><td>730</td><td>6.5</td><td>6.1</td></tr>
+<tr><td>iC7-60SAIN05-880A</td><td>820</td><td>7.8</td><td>7.2</td></tr>
+<tr><td>iC7-60SAIN05-1000</td><td rowspan="2">2 x IR10</td><td>920</td><td>8.2</td><td>7.6</td></tr>
+<tr><td>iC7-60SAIN05-1100</td><td>1030</td><td>9.7</td><td>8.9</td></tr>
+<tr><td>iC7-60SAIN05-1260</td><td rowspan="3">2 x IR11</td><td>1150</td><td>9.6</td><td>8.9</td></tr>
+<tr><td>iC7-60SAIN05-1450</td><td>1300</td><td>11.3</td><td>10.5</td></tr>
+<tr><td>iC7-60SAIN05-1710</td><td>1570</td><td>14.7</td><td>13.7</td></tr>
+<tr><td>iC7-60SAIN05-1760</td><td rowspan="4">3 x IR11</td><td>1750</td><td>14.6</td><td>13.6</td></tr>
+<tr><td>iC7-60SAIN05-1960</td><td>1900</td><td>16.4</td><td>15.2</td></tr>
+<tr><td>iC7-60SAIN05-2150</td><td>2040</td><td>18.0</td><td>16.7</td></tr>
+<tr><td>iC7-60SAIN05-2510</td><td>2340</td><td>21.9</td><td>20.4</td></tr>
+<tr><td>iC7-60SAIN05-2640</td><td rowspan="3">4 x IR11</td><td>2480</td><td>21.2</td><td>19.8</td></tr>
+<tr><td>iC7-60SAIN05-2880</td><td>2630</td><td>23.0</td><td>21.4</td></tr>
+<tr><td>iC7-60SAIN05-3280</td><td>3050</td><td>28.1</td><td>26.1</td></tr>
+<tr><td>iC7-60SAIN05-3600</td><td rowspan="2">5 x IM11</td><td>3500</td><td>31.0</td><td>28.8</td></tr>
+<tr><td>iC7-60SAIN05-4060</td><td>3780</td><td>34.6</td><td>32.1</td></tr>
+<tr><td>iC7-60SAIN05-4320</td><td rowspan="2">6 x IM11</td><td>4090</td><td>36.0</td><td>33.4</td></tr>
+<tr><td>iC7-60SAIN05-4870</td><td>4530</td><td>41.4</td><td>38.4</td></tr>
+</table>
+</div>
 
 ## 10.8.13 Power Losses of Inverter Modules without Options, 525–690 V
 
@@ -517,35 +568,38 @@ The specifications for the values in the table:
 
 **Table 110: Power Losses of Inverter Modules without Options, 525–690 V**
 
-|**Model code**|**Frame**|**Rated current**|**2 kHz DPWM**||
-|---|---|---|---|---|
-|||**IL [A]**|**Total power losses [kW]**|**Main cooling channel power**<br>**losses [kW]**|
-|iC7-60SAIN07-261A|IM10|261|2.6|2.4|
-|iC7-60SAIN07-325A||325|3.3|3.1|
-|iC7-60SAIN07-365A||365|3.8|3.6|
-|iC7-60SAIN07-416A||416|4.5|4.2|
-|iC7-60SAIN07-465A|IM11|465|4.0|3.7|
-|iC7-60SAIN07-525A||525|4.7|4.4|
-|iC7-60SAIN07-590A||590|5.4|5.1|
-|iC7-60SAIN07-650A|2 x IM10|650|6.6|6.2|
-|iC7-60SAIN07-730A||730|7.6|7.2|
-|iC7-60SAIN07-820A||820|8.8|8.3|
-|iC7-60SAIN07-945A|2 x IM11|945|8.1|7.7|
-|iC7-60SAIN07-1060||1060|9.4|8.9|
-|iC7-60SAIN07-1180||1180|10.9|10.2|
-|iC7-60SAIN07-1300|3 x IM11|1300|11.0|10.3|
-|iC7-60SAIN07-1500||1500|13.1|12.3|
-|iC7-60SAIN07-1770||1770|16.3|15.3|
-|iC7-60SAIN07-1950|4 x IM11|1950|16.9|15.9|
-|iC7-60SAIN07-2360||2360|21.7|20.4|
-|iC7-60SAIN07-2600|5 x IM11|2600|23.0|21.6|
-|iC7-60SAIN07-2950||2950|27.2|25.5|
-|iC7-60SAIN07-3250|6 x IM11|3250|29.1|27.3|
-|iC7-60SAIN07-3540||3540|32.6|30.6|
-|iC7-60SAIN07-3800|7 x IM11|3800|34.1|32.0|
-|iC7-60SAIN07-4130||4130|38.0|35.7|
-|iC7-60SAIN07-4400|8 x IM11|4400|39.6|37.2|
-|iC7-60SAIN07-4720||4720|43.5|40.8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated current IL [A]</strong></th><th colspan="2"><strong>2 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN07-261A</td><td rowspan="4">IM10</td><td>261</td><td>2.6</td><td>2.4</td></tr>
+<tr><td>iC7-60SAIN07-325A</td><td>325</td><td>3.3</td><td>3.1</td></tr>
+<tr><td>iC7-60SAIN07-365A</td><td>365</td><td>3.8</td><td>3.6</td></tr>
+<tr><td>iC7-60SAIN07-416A</td><td>416</td><td>4.5</td><td>4.2</td></tr>
+<tr><td>iC7-60SAIN07-465A</td><td rowspan="3">IM11</td><td>465</td><td>4.0</td><td>3.7</td></tr>
+<tr><td>iC7-60SAIN07-525A</td><td>525</td><td>4.7</td><td>4.4</td></tr>
+<tr><td>iC7-60SAIN07-590A</td><td>590</td><td>5.4</td><td>5.1</td></tr>
+<tr><td>iC7-60SAIN07-650A</td><td rowspan="3">2 x IM10</td><td>650</td><td>6.6</td><td>6.2</td></tr>
+<tr><td>iC7-60SAIN07-730A</td><td>730</td><td>7.6</td><td>7.2</td></tr>
+<tr><td>iC7-60SAIN07-820A</td><td>820</td><td>8.8</td><td>8.3</td></tr>
+<tr><td>iC7-60SAIN07-945A</td><td rowspan="3">2 x IM11</td><td>945</td><td>8.1</td><td>7.7</td></tr>
+<tr><td>iC7-60SAIN07-1060</td><td>1060</td><td>9.4</td><td>8.9</td></tr>
+<tr><td>iC7-60SAIN07-1180</td><td>1180</td><td>10.9</td><td>10.2</td></tr>
+<tr><td>iC7-60SAIN07-1300</td><td rowspan="3">3 x IM11</td><td>1300</td><td>11.0</td><td>10.3</td></tr>
+<tr><td>iC7-60SAIN07-1500</td><td>1500</td><td>13.1</td><td>12.3</td></tr>
+<tr><td>iC7-60SAIN07-1770</td><td>1770</td><td>16.3</td><td>15.3</td></tr>
+<tr><td>iC7-60SAIN07-1950</td><td rowspan="2">4 x IM11</td><td>1950</td><td>16.9</td><td>15.9</td></tr>
+<tr><td>iC7-60SAIN07-2360</td><td>2360</td><td>21.7</td><td>20.4</td></tr>
+<tr><td>iC7-60SAIN07-2600</td><td rowspan="2">5 x IM11</td><td>2600</td><td>23.0</td><td>21.6</td></tr>
+<tr><td>iC7-60SAIN07-2950</td><td>2950</td><td>27.2</td><td>25.5</td></tr>
+<tr><td>iC7-60SAIN07-3250</td><td rowspan="2">6 x IM11</td><td>3250</td><td>29.1</td><td>27.3</td></tr>
+<tr><td>iC7-60SAIN07-3540</td><td>3540</td><td>32.6</td><td>30.6</td></tr>
+<tr><td>iC7-60SAIN07-3800</td><td rowspan="2">7 x IM11</td><td>3800</td><td>34.1</td><td>32.0</td></tr>
+<tr><td>iC7-60SAIN07-4130</td><td>4130</td><td>38.0</td><td>35.7</td></tr>
+<tr><td>iC7-60SAIN07-4400</td><td rowspan="2">8 x IM11</td><td>4400</td><td>39.6</td><td>37.2</td></tr>
+<tr><td>iC7-60SAIN07-4720</td><td>4720</td><td>43.5</td><td>40.8</td></tr>
+</table>
+</div>
 
 ## 10.8.14 Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 525-690 V
 
@@ -567,32 +621,35 @@ The specifications for the values in the table:
 
 **Table 111: Power Losses of Inverter Modules with dU/dt Filter, 150 m (492 ft) Motor Cables, 525-690 V**
 
-|**Model code**|**Frame**|**Rated cur-**|**2 kHz DPWM**|||
-|---|---|---|---|---|---|
-|||**rent IL [A]**|**Total power losses [kW]**|**Main cooling channel**<br>**power losses [kW]**|**Filter losses [kW]**|
-|iC7-60SAIN07-261A|IM10|261|3.8|2.4|1.2|
-|iC7-60SAIN07-325A||325|4.4|3.1|1.0|
-|iC7-60SAIN07-365A||365|4.9|3.6|1.1|
-|iC7-60SAIN07-416A||416|5.7|4.2|1.2|
-|iC7-60SAIN07-465A|IM11|465|5.4|3.7|1.4|
-|iC7-60SAIN07-525A||525|6.2|4.4|1.5|
-|iC7-60SAIN07-590A||590|7.0|5.1|1.6|
-|iC7-60SAIN07-650A|2 x IM10|650|8.7|6.2|2.1|
-|iC7-60SAIN07-730A||730|9.8|7.2|2.2|
-|iC7-60SAIN07-820A||820|11.2|8.3|2.4|
-|iC7-60SAIN07-945A|2 x IM11|945|11.0|7.7|2.9|
-|iC7-60SAIN07-1060||1060|12.4|8.9|3.0|
-|iC7-60SAIN07-1180||1180|14.1|10.2|3.2|
-|iC7-60SAIN07-1300|3 x IM11|1300|15.1|10.3|4.1|
-|iC7-60SAIN07-1500||1500|17.5|12.3|4.4|
-|iC7-60SAIN07-1770||1770|21.1|15.3|4.8|
-|iC7-60SAIN07-1950|4 x IM11|1950|22.7|15.9|5.8|
-|iC7-60SAIN07-2360||2360|28.2|20.4|6.5|
-|iC7-60SAIN07-2600|5 x IM11|2600|30.5|21.6|7.5|
-|iC7-60SAIN07-2950||2950|35.2|25.5|8.1|
-|iC7-60SAIN07-3250|6 x IM11|3250|38.3|27.3|9.2|
-|iC7-60SAIN07-3540||3540|42.3|30.6|9.7|
-|iC7-60SAIN07-3800|7 x IM11|3800|44.8|32.0|10.7|
-|iC7-60SAIN07-4130||4130|49.3|35.7|11.3|
-|iC7-60SAIN07-4400|8 x IM11|4400|51.9|37.2|12.3|
-|iC7-60SAIN07-4720||4720|56.4|40.8|12.9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Model code</strong></th><th rowspan="2"><strong>Frame</strong></th><th rowspan="2"><strong>Rated cur-rent IL [A]</strong></th><th colspan="3"><strong>2 kHz DPWM</strong></th></tr>
+<tr><td><strong>Total power losses [kW]</strong></td><td><strong>Main cooling channel power losses [kW]</strong></td><td><strong>Filter losses [kW]</strong></td></tr>
+<tr><td>iC7-60SAIN07-261A</td><td rowspan="4">IM10</td><td>261</td><td>3.8</td><td>2.4</td><td>1.2</td></tr>
+<tr><td>iC7-60SAIN07-325A</td><td>325</td><td>4.4</td><td>3.1</td><td>1.0</td></tr>
+<tr><td>iC7-60SAIN07-365A</td><td>365</td><td>4.9</td><td>3.6</td><td>1.1</td></tr>
+<tr><td>iC7-60SAIN07-416A</td><td>416</td><td>5.7</td><td>4.2</td><td>1.2</td></tr>
+<tr><td>iC7-60SAIN07-465A</td><td rowspan="3">IM11</td><td>465</td><td>5.4</td><td>3.7</td><td>1.4</td></tr>
+<tr><td>iC7-60SAIN07-525A</td><td>525</td><td>6.2</td><td>4.4</td><td>1.5</td></tr>
+<tr><td>iC7-60SAIN07-590A</td><td>590</td><td>7.0</td><td>5.1</td><td>1.6</td></tr>
+<tr><td>iC7-60SAIN07-650A</td><td rowspan="3">2 x IM10</td><td>650</td><td>8.7</td><td>6.2</td><td>2.1</td></tr>
+<tr><td>iC7-60SAIN07-730A</td><td>730</td><td>9.8</td><td>7.2</td><td>2.2</td></tr>
+<tr><td>iC7-60SAIN07-820A</td><td>820</td><td>11.2</td><td>8.3</td><td>2.4</td></tr>
+<tr><td>iC7-60SAIN07-945A</td><td rowspan="3">2 x IM11</td><td>945</td><td>11.0</td><td>7.7</td><td>2.9</td></tr>
+<tr><td>iC7-60SAIN07-1060</td><td>1060</td><td>12.4</td><td>8.9</td><td>3.0</td></tr>
+<tr><td>iC7-60SAIN07-1180</td><td>1180</td><td>14.1</td><td>10.2</td><td>3.2</td></tr>
+<tr><td>iC7-60SAIN07-1300</td><td rowspan="3">3 x IM11</td><td>1300</td><td>15.1</td><td>10.3</td><td>4.1</td></tr>
+<tr><td>iC7-60SAIN07-1500</td><td>1500</td><td>17.5</td><td>12.3</td><td>4.4</td></tr>
+<tr><td>iC7-60SAIN07-1770</td><td>1770</td><td>21.1</td><td>15.3</td><td>4.8</td></tr>
+<tr><td>iC7-60SAIN07-1950</td><td rowspan="2">4 x IM11</td><td>1950</td><td>22.7</td><td>15.9</td><td>5.8</td></tr>
+<tr><td>iC7-60SAIN07-2360</td><td>2360</td><td>28.2</td><td>20.4</td><td>6.5</td></tr>
+<tr><td>iC7-60SAIN07-2600</td><td rowspan="2">5 x IM11</td><td>2600</td><td>30.5</td><td>21.6</td><td>7.5</td></tr>
+<tr><td>iC7-60SAIN07-2950</td><td>2950</td><td>35.2</td><td>25.5</td><td>8.1</td></tr>
+<tr><td>iC7-60SAIN07-3250</td><td rowspan="2">6 x IM11</td><td>3250</td><td>38.3</td><td>27.3</td><td>9.2</td></tr>
+<tr><td>iC7-60SAIN07-3540</td><td>3540</td><td>42.3</td><td>30.6</td><td>9.7</td></tr>
+<tr><td>iC7-60SAIN07-3800</td><td rowspan="2">7 x IM11</td><td>3800</td><td>44.8</td><td>32.0</td><td>10.7</td></tr>
+<tr><td>iC7-60SAIN07-4130</td><td>4130</td><td>49.3</td><td>35.7</td><td>11.3</td></tr>
+<tr><td>iC7-60SAIN07-4400</td><td rowspan="2">8 x IM11</td><td>4400</td><td>51.9</td><td>37.2</td><td>12.3</td></tr>
+<tr><td>iC7-60SAIN07-4720</td><td>4720</td><td>56.4</td><td>40.8</td><td>12.9</td></tr>
+</table>
+</div>

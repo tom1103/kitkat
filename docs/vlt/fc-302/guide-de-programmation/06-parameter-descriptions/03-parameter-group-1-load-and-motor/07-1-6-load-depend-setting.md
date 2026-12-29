@@ -12,10 +12,13 @@ The following parameters are only available in FC 302:
 
 ### 1-60 Low Speed Load Compensation
 
-|**Default value:**|100%|**Parameter type:**|Range, 0 - 300%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 300%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the % value to compensate voltage in relation to load when the motor is running at low speed and obtain the optimum U/f characteristic. The motor size determines the frequency range within which this parameter is active.
 
@@ -27,36 +30,48 @@ Enter the % value to compensate voltage in relation to load when the motor is ru
 
 ### 1-61 High Speed Load Compensation
 
-|**Default value:**|100%|**Parameter type:**|Range, 0 - 300%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 300%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Parameter 1-61 High Speed Load Compensation only has effect when parameter 1-10 Motor Construction = [0] Asynchron.
 
 Enter the % value to compensate voltage in relation to load when the motor is running at high speed and obtain the optimum U/f characteristic. The motor size determines the frequency range within which this parameter is active.
 
-|**Motor size**|**Changeover**|
-|---|---|
-|0.25–7.5 kW|>10 Hz|
-|11–45 kW|>5 Hz|
-|55–maximum powerHz size kW|>3–4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Motor size</strong></th><th><strong>Changeover</strong></th></tr>
+<tr><td>0.25–7.5 kW</td><td>&gt;10 Hz</td></tr>
+<tr><td>11–45 kW</td><td>&gt;5 Hz</td></tr>
+<tr><td>55–maximum powerHz size kW</td><td>&gt;3–4</td></tr>
+</table>
+</div>
 
 ### 1-62 Slip Compensation
 
-|**Default value:**|Size related|**Parameter type:**|Range, -500 - 500%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, -500 - 500%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the % value for slip compensation to compensate for tolerances in the value of nM,N. Slip compensation is calculated automatically, that is on the basis of the nominal motor speed nM,N. This function is not active when parameter 1-00 Configuration Mode is set to [1] Speed closed loop or [2] Torque torque control with speed feedback or when parameter 1-01 Motor Control Principle is set to [0] U/f.
 
 ### 1-63 Slip Compensation Time Constant
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.05 - 5 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.05 - 5 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Parameter 1-63 Slip Compensation Time Constant only has effect when parameter 1-10 Motor Construction = [0] Asynchron.
 
@@ -64,10 +79,13 @@ Enter the slip compensation reaction speed. A high value results in slow reactio
 
 ### 1-64 Resonance Damping
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 1000%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-110"></span>
 
@@ -77,10 +95,13 @@ Enter the resonance damping value. Set parameter 1-64 Resonance Damping and para
 
 ### 1-65 Resonance Damping Time Constant
 
-|**Default value:**|5 ms|**Parameter type:**|Range,|1 - 50 ms|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3||
-|**Data type:**|Uint8|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>5 ms</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 50 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Parameter 1-65 Resonance Damping Time Constant only has effect when parameter 1-10 Motor Construction = [0] Asynchron.
 
@@ -88,10 +109,13 @@ Set parameter 1-64 Resonance Damping and parameter 1-65 Resonance Damping Time C
 
 ### 1-66 Min. Current at Low Speed
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: If parameter 40-50 Flux Sensorless Model Shift is set to [0] Off, this parameter is ignored.
 
@@ -99,34 +123,45 @@ Enter the minimum motor current at low speed, see parameter 1-53 Model Shift Fre
 
 ### 1-67 Load Type
 
-|**Default setting:**|[0] Passive load|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default setting:</strong></td><td>[0] Passive load</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-111"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Passive load|For conveyors, fans, and pump applications.|
-|[1]|Active load|For hoisting applications. This option allows the drive to ramp<br>up at 0 RPM. When[1] Active Loadis selected, set parameter<br>1-66 Min. Current at Low Speedto a level which corresponds to<br>maximum torque.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Passive load</td><td>For conveyors, fans, and pump applications.</td></tr>
+<tr><td>[1]</td><td>Active load</td><td>For hoisting applications. This option allows the drive to ramp<br>up at 0 RPM. When [1] Active Load is selected, set parameter<br>1-66 Min. Current at Low Speed to a level which corresponds to maximum torque.</td></tr>
+</table>
+</div>
 
 ### 1-68 Motor Inertia
 
-|**Default value:**|0 kgm|**Parameter type:**|Range, 0.0000 - 10000.0000|
-|---|---|---|---|
-||||kgm<sup>2</sup>|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 kgm</td><td><strong>Parameter type:</strong></td><td>Range, 0.0000 - 10000.0000 kgm<sup>2</sup></td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Enter the motor inertia to obtain an improved torque readout and therefore a better estimate of the mechanical torque on the shaft. Available in flux control principle only.
 
 ### 1-69 System Inertia
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0000 - 10000.0000 kgm<sup>2</sup>|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0000 - 10000.0000 kgm<sup>2</sup></td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
